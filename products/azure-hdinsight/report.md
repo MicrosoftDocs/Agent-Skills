@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-07-12'
+generated_at: '2026-12-15'
 category_descriptions:
   configuration: 'Configuring and tuning HDInsight clusters: networking/VPN, Ambari/Hive/Spark/HBase
     settings, autoscale, monitoring/logging, SSH/Jupyter/VS Code access, and script-based
@@ -13,9 +13,9 @@ category_descriptions:
   deployment: Creating, configuring, migrating, and automating HDInsight clusters
     (Hadoop, HBase, Kafka) using portal, CLI, PowerShell, ARM/REST, Data Factory,
     Marketplace, AMA, and runbooks
-  best-practices: Best practices for designing, securing, monitoring, scaling, and
-    tuning HDInsight clusters and workloads (Hadoop, Spark, Hive, HBase, Kafka), including
-    storage, migration, and performance optimization.
+  best-practices: Performance, scaling, security, monitoring, and migration best practices
+    for HDInsight clusters and workloads (Hive, Spark, HBase, Kafka, storage, OS,
+    and gateway configuration).
   troubleshooting: 'Diagnosing and fixing HDInsight cluster issues: creation/auth,
     networking, storage, Ambari/HDFS/Hive/HBase/Kafka/Spark/YARN problems, performance,
     disk/CPU, and known error codes/workarounds.'
@@ -30,15 +30,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure HDInsight development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  working with HDInsight Spark/Hive/Kafka/HBase clusters, Ambari/Oozie pipelines,
-  or Azure-integrated storage/BI, and other Azure HDInsight related development tasks.
-  Not for Azure Databricks (use azure-databricks), Azure Synapse Analytics (use azure-synapse-analytics),
-  Azure Stream Analytics (use azure-stream-analytics).
-use_when: Use when working with HDInsight Spark/Hive/Kafka/HBase clusters, Ambari/Oozie
-  pipelines, or Azure-integrated storage/BI, and other Azure HDInsight related development
-  tasks.
+  working with HDInsight Spark/Hive/Kafka clusters, Ambari/Oozie pipelines, or SQL/Cosmos
+  DB/Power BI integrations, and other Azure HDInsight related development tasks. Not
+  for Azure Databricks (use azure-databricks), Azure Synapse Analytics (use azure-synapse-analytics),
+  Azure Stream Analytics (use azure-stream-analytics), Azure Data Explorer (use azure-data-explorer).
+use_when: Use when working with HDInsight Spark/Hive/Kafka clusters, Ambari/Oozie
+  pipelines, or SQL/Cosmos DB/Power BI integrations, and other Azure HDInsight related
+  development tasks.
 confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synapse
-  Analytics (use azure-synapse-analytics), Azure Stream Analytics (use azure-stream-analytics).
+  Analytics (use azure-synapse-analytics), Azure Stream Analytics (use azure-stream-analytics),
+  Azure Data Explorer (use azure-data-explorer).
 ---
 # Azure HDInsight Crawl Report
 
@@ -52,8 +53,8 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 426
+- **Updated Pages**: 2
+- **Unchanged**: 424
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-hdinsight/azure-hdinsight.csv`
 
@@ -73,6 +74,13 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 | *(Unclassified)* | 89 | 20.9% |
 
 ## Changes
+
+### Updated Pages
+
+- [Best practices - storage](https://learn.microsoft.com/en-us/azure/hdinsight/hadoop/apache-hadoop-on-premises-migration-best-practices-storage)
+  - Updated: 2024-07-24T08:00:00.000Z → 2026-12-07T08:00:00.000Z
+- [High availability of data](https://learn.microsoft.com/en-us/azure/hdinsight/kafka/apache-kafka-high-availability)
+  - Updated: 2024-06-15T08:00:00.000Z → 2026-12-03T23:27:00.000Z
 
 ## Classified Pages
 
@@ -197,6 +205,7 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 | [Use ID Broker for credential management](https://learn.microsoft.com/en-us/azure/hdinsight/domain-joined/identity-broker) | security | 0.80 | Explains configuration of HDInsight ID Broker for modern OAuth auth and MFA with Entra and Entra Domain Services; includes product-specific auth flows and settings. |
 | [Use SDK for .NET](https://learn.microsoft.com/en-us/azure/hdinsight/hadoop/apache-hadoop-use-hive-dotnet-sdk) | integrations | 0.80 | Uses HDInsight .NET SDK types and method signatures to submit Hive jobs; includes SDK-specific parameters and patterns that qualify as integration details. |
 | [ZooKeeperHiveClientException - HiveServer2 configs](https://learn.microsoft.com/en-us/azure/hdinsight/interactive-query/interactive-query-troubleshoot-zookeeperhiveclientexception-hiveserver-configs) | troubleshooting | 0.80 | Troubleshooting Zeppelin Hive JDBC interpreter misconfiguration; includes exact URL formats and HDInsight endpoints. |
+| [Best practices - storage](https://learn.microsoft.com/en-us/azure/hdinsight/hadoop/apache-hadoop-on-premises-migration-best-practices-storage) | best-practices | 0.78 | The page focuses on concrete, product-specific recommendations for how to store and organize data when migrating on-premises Hadoop clusters to Azure HDInsight. It goes beyond generic theory and provides actionable guidance tied to HDInsight and Azure storage behavior (for example, how to structure data, choose storage options, and handle edge cases during migration). While it’s framed as best practices rather than configuration tables or limits, the content is specific to this migration scenario and not just conceptual, so it fits the best-practices sub-skill. |
 | [Create ESP clusters and sync with on-premises](https://learn.microsoft.com/en-us/azure/hdinsight/domain-joined/apache-domain-joined-create-configure-enterprise-security-cluster) | security | 0.78 | Step-by-step configuration of ESP clusters with Entra ID, DNS, and domain integration; includes HDInsight-specific security roles and setup details. |
 | [Sample script to use when Cluster creation fails with DomainNotFound Error](https://learn.microsoft.com/en-us/azure/hdinsight/domain-joined/sample-script) | troubleshooting | 0.78 | Provides a concrete script to diagnose/resolve DomainNotFound creation failures; tightly coupled to a specific error scenario and its remediation. |
 | [Share Hive metastore with Synapse Spark](https://learn.microsoft.com/en-us/azure/hdinsight/share-hive-metastore-with-synapse) | integrations | 0.78 | Describes configuration parameters and connection details for integrating Synapse Spark with an external HDInsight Hive Metastore, including product-specific metastore settings. |
@@ -252,7 +261,6 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 | [Best practices - data migration](https://learn.microsoft.com/en-us/azure/hdinsight/hadoop/apache-hadoop-on-premises-migration-best-practices-data-migration) | best-practices | 0.70 | Data migration best practices tailored to HDInsight; likely includes concrete patterns and steps beyond generic migration advice. |
 | [Best practices - infrastructure](https://learn.microsoft.com/en-us/azure/hdinsight/hadoop/apache-hadoop-on-premises-migration-best-practices-infrastructure) | best-practices | 0.70 | Gives concrete infrastructure recommendations for HDInsight; part of a best-practices series with product-specific guidance. |
 | [Best practices - security and DevOps](https://learn.microsoft.com/en-us/azure/hdinsight/hadoop/apache-hadoop-on-premises-migration-best-practices-security-devops) | security | 0.70 | Security and DevOps recommendations specific to HDInsight; likely includes concrete security configurations and operational patterns. |
-| [Best practices - storage](https://learn.microsoft.com/en-us/azure/hdinsight/hadoop/apache-hadoop-on-premises-migration-best-practices-storage) | best-practices | 0.70 | Provides storage recommendations specific to HDInsight (e.g., account types, layout); product-specific best-practices content. |
 | [Business continuity architecture](https://learn.microsoft.com/en-us/azure/hdinsight/hdinsight-business-continuity-architecture) | architecture-patterns | 0.70 | Presents multiple BC architectures with pros/cons and scenario-based guidance, which are product-specific architectural patterns. |
 | [Cluster Reliability Issues](https://learn.microsoft.com/en-us/azure/hdinsight/cluster-reliability-issues) | troubleshooting | 0.70 | Documents a reliability issue for clusters using images dated February 2022 or older, with guidance on impact and likely remediation, which is specific troubleshooting information. |
 | [Cluster availability - Apache Ambari](https://learn.microsoft.com/en-us/azure/hdinsight/hdinsight-cluster-availability) | best-practices | 0.70 | Shows concrete steps and configuration examples for Ambari alerts and Azure Monitor alerts (for example, heartbeat not received in five hours), which are product-specific operational best practices. |
@@ -285,6 +293,7 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 | [HDInsight versions](https://learn.microsoft.com/en-us/azure/hdinsight/hdinsight-component-versioning) | configuration | 0.70 | Lists specific OSS components and their versions; version matrices are expert configuration/reference data not generally known. |
 | [HDInsight virtual network architecture](https://learn.microsoft.com/en-us/azure/hdinsight/hdinsight-virtual-network-architecture) | architecture-patterns | 0.70 | Explains detailed VNet resource layout for HDInsight clusters; provides product-specific network architecture patterns for on-premises connectivity. |
 | [High availability case study](https://learn.microsoft.com/en-us/azure/hdinsight/hdinsight-high-availability-case-study) | architecture-patterns | 0.70 | Case study of HA/DR solution architecture with cost and design trade-offs; provides concrete architectural patterns for HDInsight. |
+| [High availability of data](https://learn.microsoft.com/en-us/azure/hdinsight/kafka/apache-kafka-high-availability) | best-practices | 0.70 | The page provides product-specific guidance on how to configure and rebalance Kafka partition replicas in Azure HDInsight to align with Azure fault domains and rack awareness. It describes concrete DO/DO NOT style recommendations and operational steps that are specific to Kafka on HDInsight rather than generic Kafka theory, but does not focus on numeric limits, decision matrices, or configuration parameter tables. |
 | [Hive replication](https://learn.microsoft.com/en-us/azure/hdinsight/interactive-query/apache-hive-replication) | configuration | 0.70 | How-to for Hive replication of metastore and ADLS data; includes replication configuration parameters and operational details. |
 | [Information about using HDInsight on Linux](https://learn.microsoft.com/en-us/azure/hdinsight/hdinsight-hadoop-linux-information) | best-practices | 0.70 | Calls out concrete behavioral differences and gotchas between generic Hadoop-on-Linux and HDInsight’s implementation, which are product-specific best practices and edge cases. |
 | [Kafka FAQ](https://learn.microsoft.com/en-us/azure/hdinsight/kafka/kafka-faq) | limits-quotas | 0.70 | Kafka FAQ pages for HDInsight typically include concrete, product-specific details such as maximum broker counts per cluster type, partition/throughput guidance, retention and disk usage behaviors, and Azure-specific constraints (for example, supported versions, replication factors, and networking limitations). These are not generic Kafka concepts and often include exact numeric limits or tightly scoped behaviors unique to Kafka on HDInsight, which qualify as expert knowledge. Among the available categories, limits-quotas best fits because the FAQ is likely to document concrete service limits and constraints rather than stepwise configuration, troubleshooting flows, or architecture patterns. |
@@ -370,7 +379,6 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 | [Extract, transform, and load at scale](https://learn.microsoft.com/en-us/azure/hdinsight/hadoop/apache-hadoop-etl-at-scale) | decision-making | 0.65 | Summarizes how various HDInsight/Hadoop components support ETL at scale and how to use them in the ETL process; likely includes guidance on which components to use for which ETL scenarios, fitting decision-making. |
 | [Failure spark job debugging in IntelliJ (preview)](https://learn.microsoft.com/en-us/azure/hdinsight/spark/apache-spark-intellij-tool-failure-debug) | troubleshooting | 0.65 | Step-by-step guidance for using HDInsight Tools in Azure Toolkit for IntelliJ to debug Spark failure scenarios, including product-specific debug configuration and flows. |
 | [High availability components](https://learn.microsoft.com/en-us/azure/hdinsight/hdinsight-high-availability-components) | architecture-patterns | 0.65 | Details HA architecture and failover mechanisms specific to HDInsight, including how components interact for availability. |
-| [High availability of data](https://learn.microsoft.com/en-us/azure/hdinsight/kafka/apache-kafka-high-availability) | best-practices | 0.65 | Covers how to place replicas across Azure fault domains and rebalance partitions; this is product-specific HA configuration guidance and gotchas. |
 | [Install custom apps](https://learn.microsoft.com/en-us/azure/hdinsight/hdinsight-apps-install-custom-applications) | integrations | 0.65 | Covers installing non-marketplace apps (example: Hue) on HDInsight; likely includes app-specific configuration and HDInsight integration patterns. |
 | [Jupyter Notebook kernels](https://learn.microsoft.com/en-us/azure/hdinsight/spark/apache-spark-jupyter-notebook-kernels) | configuration | 0.65 | Details the specific PySpark, PySpark3, and Spark kernels available on HDInsight, with product-specific kernel selection and usage patterns that go beyond generic Jupyter knowledge. |
 | [Manage HDInsight clusters - .NET SDK](https://learn.microsoft.com/en-us/azure/hdinsight/hdinsight-administer-use-dotnet-sdk) | integrations | 0.65 | Focuses on HDInsight .NET SDK usage; likely details SDK methods and parameters, which are product-specific integration patterns. |

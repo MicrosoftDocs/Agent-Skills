@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-09-20'
+generated_at: '2026-12-15'
 category_descriptions:
-  decision-making: Guidance on choosing Azure network architectures and services (load
-    balancing, DDoS, firewall/WAF, hybrid/multicloud, private access, egress/ingress)
-    for specific deployment scenarios.
+  decision-making: Guidance on choosing Azure network designs and services (load balancing,
+    DDoS, firewalls, VPN/ExpressRoute, private access, egress) for hybrid, multicloud,
+    and migration scenarios.
   architecture-patterns: 'Designing secure Azure network topologies: Zero Trust, hub-spoke,
     flat VNets, IP/subnet planning, multi-region and global transit (Virtual WAN),
     and common workload network patterns.'
@@ -21,14 +21,13 @@ category_descriptions:
     best practices.
 skill_description: Expert knowledge for Azure Networking development including troubleshooting,
   best practices, decision making, architecture & design patterns, security, and configuration.
-  Use when designing VNets/VWAN, load balancers, firewalls/WAF, DDoS protection, or
-  Virtual Network Manager policies, and other Azure Networking related development
-  tasks. Not for Azure Virtual Network (use azure-virtual-network), Azure Virtual
-  Network Manager (use azure-virtual-network-manager), Azure Virtual WAN (use azure-virtual-wan),
+  Use when designing VNets/VWAN, configuring VPN/ExpressRoute, Azure Firewall/WAF/NSGs,
+  DDoS, or private egress, and other Azure Networking related development tasks. Not
+  for Azure Virtual Network (use azure-virtual-network), Azure Virtual Network Manager
+  (use azure-virtual-network-manager), Azure Virtual WAN (use azure-virtual-wan),
   Azure Network Watcher (use azure-network-watcher).
-use_when: Use when designing VNets/VWAN, load balancers, firewalls/WAF, DDoS protection,
-  or Virtual Network Manager policies, and other Azure Networking related development
-  tasks.
+use_when: Use when designing VNets/VWAN, configuring VPN/ExpressRoute, Azure Firewall/WAF/NSGs,
+  DDoS, or private egress, and other Azure Networking related development tasks.
 confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), Azure
   Virtual Network Manager (use azure-virtual-network-manager), Azure Virtual WAN (use
   azure-virtual-wan), Azure Network Watcher (use azure-network-watcher).
@@ -45,8 +44,8 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 53
+- **Updated Pages**: 1
+- **Unchanged**: 52
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-networking/azure-networking.csv`
 
@@ -54,15 +53,20 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 9 | 17.0% |
+| architecture-patterns | 8 | 15.1% |
 | best-practices | 1 | 1.9% |
 | configuration | 2 | 3.8% |
-| decision-making | 14 | 26.4% |
+| decision-making | 15 | 28.3% |
 | security | 11 | 20.8% |
 | troubleshooting | 2 | 3.8% |
 | *(Unclassified)* | 14 | 26.4% |
 
 ## Changes
+
+### Updated Pages
+
+- [IP address planning](https://learn.microsoft.com/en-us/azure/networking/design-guide/ip-planning)
+  - Updated: 2026-07-01T13:16:00.000Z → 2026-11-24T08:00:00.000Z
 
 ## Classified Pages
 
@@ -92,6 +96,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Centralized network management](https://learn.microsoft.com/en-us/azure/networking/design-guide/azure-virtual-network-manager) | configuration | 0.70 | Describes Azure Virtual Network Manager constructs (network groups, connectivity, security admin rules, IPAM) and centralized configuration patterns across subscriptions. |
 | [Common workload patterns](https://learn.microsoft.com/en-us/azure/networking/design-guide/workload-patterns) | architecture-patterns | 0.70 | Describes specific workload-based network patterns and when to use each, mapping workloads to design-guide articles; pattern selection is product-specific. |
 | [DDoS protection](https://learn.microsoft.com/en-us/azure/networking/design-guide/ddos) | decision-making | 0.70 | Compares infrastructure protection, Network Protection, and IP Protection tiers with guidance on which tier to choose for different workloads. |
+| [IP address planning](https://learn.microsoft.com/en-us/azure/networking/design-guide/ip-planning) | decision-making | 0.70 | The page provides product-specific guidance on how to plan IP address ranges, avoid overlapping address spaces, choose between public IP types, and evaluate IPv6 dual-stack support for Azure virtual networks. It focuses on making design and selection decisions for IP allocation strategies in Azure rather than just explaining concepts, aligning best with decision-making. While it may include some sizing guidance, it is primarily about choosing appropriate address spaces and configurations for different scenarios. |
 | [Multi-region networking](https://learn.microsoft.com/en-us/azure/networking/design-guide/multi-region) | architecture-patterns | 0.70 | Provides Azure-specific patterns (hub-per-region, Virtual WAN multi-hub) for high availability, latency, and data residency across regions. |
 | [Network security Zero Trust recommendations](https://learn.microsoft.com/en-us/azure/networking/security/zero-trust-network-security) | security | 0.70 | Zero Trust recommendations for Azure network security services are product-specific security guidance with concrete checks and remediation steps, going beyond generic concepts. |
 | [Network security groups and ASGs](https://learn.microsoft.com/en-us/azure/networking/design-guide/network-application-security-groups) | security | 0.70 | Explains Azure-specific security constructs (NSGs, ASGs, service tags) and rule patterns, offering concrete product-focused security configuration guidance. |
@@ -103,7 +108,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Accelerated connections on NVAs and VMs](https://learn.microsoft.com/en-us/azure/networking/nva-accelerated-connections) | best-practices | 0.65 | Explains product-specific feature behavior and how to use Accelerated Connections with Accelerated Networking to improve CPS and connection handling, implying concrete configuration guidance. |
 | [Azure Policy built-in definitions](https://learn.microsoft.com/en-us/azure/networking/policy-reference) | configuration | 0.65 | Indexes built-in Azure Policy definitions for networking; these policies encode product-specific configuration and compliance rules that are not generic knowledge. |
 | [Cross-cloud](https://learn.microsoft.com/en-us/azure/networking/design-guide/cross-cloud) | decision-making | 0.65 | Provides a guided path for connecting Azure to AWS/Google Cloud or migrating from other clouds, including scenario-based connectivity choices. |
-| [IP address planning](https://learn.microsoft.com/en-us/azure/networking/design-guide/ip-planning) | architecture-patterns | 0.65 | Provides detailed guidance on private/public IP allocation, avoiding overlaps, choosing IP types, and IPv6 dual-stack planning specific to Azure VNets. |
 | [Lift and shift](https://learn.microsoft.com/en-us/azure/networking/design-guide/lift-and-shift) | decision-making | 0.65 | Provides a sequenced path and stage-by-stage decisions for migrating on-premises workloads to Azure IaaS, guiding which networking options to choose at each step. |
 | [Migrate and modernize](https://learn.microsoft.com/en-us/azure/networking/design-guide/migrate-modernize) | decision-making | 0.65 | Guides selection of networking approaches for PaaS, containers, and managed databases with a structured path and scenario-based recommendations. |
 | [Network monitoring](https://learn.microsoft.com/en-us/azure/networking/design-guide/monitor) | troubleshooting | 0.65 | Explains how to use Network Watcher, flow logs, Traffic Analytics, and Azure Monitor Network Insights for diagnosing connectivity and security issues. |

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   limits-quotas: Limits, quotas, and regional caps for Content Safety/Moderator (image
     & term lists, custom categories, code protected-material checks) and how to configure
@@ -11,9 +11,9 @@ category_descriptions:
   configuration: Configuring and running Azure AI Content Safety and Prompt Shields
     Docker containers, and setting up/using text blocklists to filter unsafe or disallowed
     content.
-  integrations: Patterns and code samples for calling Content Safety/Prompt Shields
-    APIs, defining custom categories, detecting groundedness, provenance, and multimodal
-    (text/image/media) safety signals.
+  integrations: Implementing and calling Content Safety/Prompt Shields APIs (custom
+    categories, groundedness, attack detection, multimodal analysis) and integration
+    patterns for using them in your apps.
   security: Details on how Azure AI Content Safety encrypts data at rest, including
     encryption models, key management options, and compliance/security considerations.
   best-practices: Tuning Content Safety thresholds, categories, and prompts to reduce
@@ -23,57 +23,62 @@ category_descriptions:
 skill_description: Expert knowledge for Content Safety in Foundry Control Plane development
   including troubleshooting, best practices, decision making, limits & quotas, security,
   configuration, integrations & coding patterns, and deployment. Use when using Content
-  Safety/Prompt Shields APIs, Docker containers, text blocklists, custom categories,
-  or groundedness checks, and other Content Safety in Foundry Control Plane related
-  development tasks. Not for Azure Content Understanding in Foundry Tools (use azure-content-understanding),
+  Safety/Prompt Shields APIs, Docker containers, blocklists, custom categories, or
+  attack detection, and other Content Safety in Foundry Control Plane related development
+  tasks. Not for Azure Content Understanding in Foundry Tools (use azure-content-understanding),
   Azure Speech in Foundry Tools (use azure-speech), Azure Security (use azure-security),
-  Azure Sentinel (use azure-sentinel).
-use_when: Use when using Content Safety/Prompt Shields APIs, Docker containers, text
-  blocklists, custom categories, or groundedness checks, and other Content Safety
-  in Foundry Control Plane related development tasks.
+  Microsoft Foundry (use microsoft-foundry).
+use_when: Use when using Content Safety/Prompt Shields APIs, Docker containers, blocklists,
+  custom categories, or attack detection, and other Content Safety in Foundry Control
+  Plane related development tasks.
 confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use azure-content-understanding),
   Azure Speech in Foundry Tools (use azure-speech), Azure Security (use azure-security),
-  Azure Sentinel (use azure-sentinel).
+  Microsoft Foundry (use microsoft-foundry).
 ---
 # Content Safety in Foundry Control Plane Crawl Report
 
 ## Summary
 
-- **Total Pages**: 50
-- **Fetched**: 50
+- **Total Pages**: 48
+- **Fetched**: 48
 - **Fetch Failed**: 0
-- **Classified**: 21
-- **Unclassified**: 29
+- **Classified**: 20
+- **Unclassified**: 28
 
 ### Incremental Update
 - **New Pages**: 0
 - **Updated Pages**: 2
-- **Unchanged**: 48
-- **Deleted Pages**: 0
+- **Unchanged**: 46
+- **Deleted Pages**: 2
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-content-safety/azure-content-safety.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| best-practices | 1 | 2.0% |
-| configuration | 3 | 6.0% |
-| decision-making | 2 | 4.0% |
-| deployment | 3 | 6.0% |
-| integrations | 6 | 12.0% |
-| limits-quotas | 4 | 8.0% |
-| security | 1 | 2.0% |
-| troubleshooting | 1 | 2.0% |
-| *(Unclassified)* | 29 | 58.0% |
+| best-practices | 1 | 2.1% |
+| configuration | 3 | 6.2% |
+| decision-making | 2 | 4.2% |
+| deployment | 3 | 6.2% |
+| integrations | 5 | 10.4% |
+| limits-quotas | 4 | 8.3% |
+| security | 1 | 2.1% |
+| troubleshooting | 1 | 2.1% |
+| *(Unclassified)* | 28 | 58.3% |
 
 ## Changes
 
 ### Updated Pages
 
-- [Azure AI Content Safety overview](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview)
-  - Updated: 2026-10-20T08:00:00.000Z → 2026-11-06T08:00:00.000Z
-- [What's new](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/whats-new)
-  - Updated: 2026-10-22T22:16:00.000Z → 2026-11-06T23:13:00.000Z
+- [Azure AI Content Safety FAQ](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/faq)
+  - Updated: 2026-09-18T22:15:00.000Z → 2026-11-30T23:13:00.000Z
+- [Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-jailbreak)
+  - Updated: 2026-10-14T22:16:00.000Z → 2026-11-25T04:04:00.000Z
+
+### Deleted Pages
+
+- ~~Content Provenance Detection~~ (https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/provenance-detection)
+- ~~Use Content Provenance Detection API~~ (https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/how-to-provenance-detection)
 
 ## Classified Pages
 
@@ -89,7 +94,6 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [Install and run containers](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/containers/install-run-container) | configuration | 0.70 | Install/run articles for Azure AI service containers typically include container image names, required environment variables, configuration parameters, and command-line flags specific to the product. These are product-specific configuration details (e.g., keys, endpoint variables, port mappings, required settings) that qualify as expert knowledge beyond generic Docker usage. |
 | [Migrate from public preview to GA](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/migrate-to-general-availability) | decision-making | 0.70 | Guides upgrading code from public preview to GA; involves product-specific migration steps and decisions about API/behavior changes. |
 | [Prompt Shields container](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/containers/prompt-shields-container) | configuration | 0.70 | A how-to guide for installing and running the Prompt Shields container with Docker typically includes container image names, environment variables, command-line arguments, and configuration parameters unique to this product, which qualify as expert configuration knowledge. |
-| [Use Content Provenance Detection API](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/how-to-provenance-detection) | integrations | 0.70 | How-to guide for the Azure AI Content Safety Content Provenance Detection API that likely includes request/response schemas, endpoint URLs, supported media types, and specific parameters for detecting C2PA credentials and invisible watermarks. These are product-specific integration details (API usage patterns and parameters) that go beyond generic knowledge. |
 | [Use a blocklist](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/use-blocklist) | configuration | 0.70 | Describes using custom blocklistItems to extend classifiers; the full article typically includes specific API parameters and structures for blocklists, which are product-specific configuration details. |
 | [Use custom categories (rapid) (preview)](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/custom-categories-rapid) | integrations | 0.70 | How-to guide for the custom categories (rapid) API; such content typically documents incident definitions, request bodies, and parameter options specific to this API, making it an integration-focused skill. |
 | [Content Safety containers overview](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/containers/container-overview) | deployment | 0.65 | Container overview pages for Azure AI services typically include product-specific deployment and runtime details (supported container images for text/image/prompt shields, connectivity modes, licensing/entitlement requirements, and constraints for connected vs. disconnected use). These are deployment-focused constraints unique to Content Safety containers and not just generic Docker usage, so they qualify as expert deployment knowledge. |
@@ -97,7 +101,7 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [Image analysis container](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/containers/image-container) | deployment | 0.65 | Shows how to download, install, and run the image analysis container; product-specific deployment guidance. |
 | [Limited access](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/limited-access) | decision-making | 0.65 | Explains which features are limited access (disconnected containers, embedded SDK), for which use cases, and how to request access—guidance for choosing these options vs standard service. |
 | [Multimodal moderation (preview)](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-multimodal) | integrations | 0.65 | Multimodal quickstart describes how to call the API to analyze images and associated text; likely includes specific API routes, parameters, and payload formats, which are product-specific integration details. |
-| [Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-jailbreak) | integrations | 0.65 | Quickstart for using the Prompt Shields API with product-specific request fields (userPrompt, documents) and how they map to different analyses. This is concrete integration behavior and parameter usage unique to Azure AI Content Safety, fitting the integrations & coding patterns category. |
+| [Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-jailbreak) | integrations | 0.65 | Quickstart describes concrete use of the Prompt Shields API with product-specific request fields (userPrompt, documents array) and how they map to different analyses. This is an integration-focused, code-level pattern unique to Azure AI Content Safety rather than a generic tutorial, matching the integrations sub-skill. |
 | [Protected material detection for code (preview)](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-protected-material-code) | limits-quotas | 0.65 | Includes a specific cutoff date for the code scanner/indexer (only current through April 6, 2023), which is a concrete temporal limit on coverage that an LLM wouldn’t know generically. |
 | [Text analysis container](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/containers/text-container) | deployment | 0.65 | Covers installing and running the analyze text container; product-specific deployment pattern for this containerized workload. |
 
@@ -107,7 +111,6 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 |-----------|------------|--------|
 | [Harm categories](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/harm-categories) | 0.50 | Describes harm categories and severity levels conceptually; while it defines categories, the summary doesn’t indicate numeric thresholds, configuration tables, or detailed mappings beyond general classification, so it’s treated as conceptual rather than expert configuration/best-practices content. |
 | [Protected material detection](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/protected-material) | 0.50 | Explains what protected material detection does and types of content flagged; summary doesn’t show specific configuration parameters, numeric thresholds, or detailed mappings that would qualify as expert configuration or best-practices content. |
-| [Azure AI Content Safety FAQ](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/faq) | 0.40 | FAQ likely mixes conceptual and support information but description/summary doesn’t indicate detailed error codes, configs, or numeric limits; without clear evidence of such specifics, it’s treated as non-expert overview/support content. |
 | [Content Moderator REST API](https://learn.microsoft.com/en-us/azure/ai-services/content-moderator/api-reference) | 0.40 | API reference summary mentions available APIs but does not show specific parameter tables, limits, or error codes in the provided text. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/content-moderator/language-support) | 0.40 | Language support list likely contains ISO codes, but summary only mentions using ISO 639-3 codes conceptually without detailed tables or constraints. |
 | [Task Adherence](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/task-adherence) | 0.40 | Conceptual description of Task Adherence feature and objectives; no explicit configuration tables or numeric thresholds indicated. |
@@ -117,7 +120,6 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [Text moderation](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-text) | 0.35 | Quickstart for text analysis; references input limits elsewhere but doesn’t itself list numeric limits or detailed configuration tables. |
 | [Check text against custom terms](https://learn.microsoft.com/en-us/azure/ai-services/content-moderator/term-lists-quickstart-dotnet) | 0.30 | Custom term list quickstart; summary is conceptual and does not expose specific limits, configuration tables, or error mappings. |
 | [Check video content](https://learn.microsoft.com/en-us/azure/ai-services/content-moderator/video-moderation-api) | 0.30 | Video moderation quickstart; summary indicates sample usage but no specific quotas, configs, or troubleshooting details. |
-| [Content Provenance Detection](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/provenance-detection) | 0.30 | Provenance detection overview; focuses on what the API does and use cases, without detailed configuration values, limits, or troubleshooting content. |
 | [Custom categories (preview)](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/custom-categories) | 0.30 | Describes what custom categories are and how they can be used; summary suggests conceptual usage patterns rather than detailed configuration tables, limits, or error diagnostics. |
 | [Embedded Content Safety (preview)](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/embedded-content-safety) | 0.30 | The embedded content safety page, as summarized, is primarily a conceptual/overview description of on-device scenarios and retirement notice. There is no clear indication of detailed configuration parameters, limits, or deployment matrices; thus it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Export or delete account data](https://learn.microsoft.com/en-us/azure/ai-services/content-moderator/export-delete-data) | 0.30 | Data export/delete overview; summary focuses on control over data and deprecation, without detailed security configs or API parameters. |
@@ -128,6 +130,7 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [Text moderation](https://learn.microsoft.com/en-us/azure/ai-services/content-moderator/text-moderation-api) | 0.30 | Text moderation overview; summary is conceptual and deprecation-focused, without detailed configs, limits, or troubleshooting mappings. |
 | [Use customer-managed keys](https://learn.microsoft.com/en-us/azure/ai-services/content-moderator/encrypt-data-at-rest) | 0.30 | Encryption at rest overview; summary is high-level and lacks specific encryption configuration options or key management details. |
 | [Use Content Safety in Foundry portal](https://learn.microsoft.com/en-us/azure/foundry-classic/ai-services/content-safety-overview) | 0.25 | Portal overview (classic) for Content Safety; primarily an interface/feature overview without detailed limits, configs, or troubleshooting mappings in summary. |
+| [Azure AI Content Safety FAQ](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/faq) | 0.20 | FAQ pages often mix conceptual and general usage information; based on the summary, it appears high-level without specific limits, config tables, error-code mappings, or other product-specific expert details required by any sub-skill type. |
 | [Azure AI Content Safety overview](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview) | 0.20 | High-level overview of Azure AI Content Safety and guardrails; no specific limits, configuration parameters, error codes, or decision matrices with quantified trade-offs. |
 | [Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | 0.20 | Conceptual description of Prompt Shields behavior and attack types; no concrete limits, configuration tables, error codes, or product-specific parameter references that meet any sub-skill detection criteria. |
 | [REST API samples in C#](https://learn.microsoft.com/en-us/azure/ai-services/content-moderator/samples-rest) | 0.20 | Code samples via REST; summary does not show specific configuration parameters, limits, or error codes. |

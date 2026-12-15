@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-08-31'
+generated_at: '2026-12-15'
 category_descriptions:
   integrations: Running Resource Graph queries via CLI, PowerShell, REST, Logic Apps,
     Power BI; creating shared queries and alerts; and retrieving resource change history
@@ -13,21 +13,21 @@ category_descriptions:
   best-practices: Guidance on designing Azure Resource Graph queries to avoid throttling,
     including efficient patterns, batching, pagination, and performance-friendly query
     structures.
-  configuration: 'Configuring Resource Graph usage: keyboard shortcuts, supported
-    resource types, and defining/deploying shared queries via Bicep and ARM templates.'
+  configuration: Configuring Resource Graph Explorer (shortcuts, supported tables)
+    and creating/deploying shared query definitions via Bicep and ARM templates.
   troubleshooting: Diagnosing and fixing Azure Resource Graph issues with alerts,
     query syntax/runtime errors, and Power BI connector connectivity, auth, and data
     refresh problems.
 skill_description: Expert knowledge for Azure Resource Graph development including
   troubleshooting, best practices, decision making, limits & quotas, configuration,
   and integrations & coding patterns. Use when querying via CLI/PowerShell/REST, using
-  GET/LIST vs Query, handling paging/quotas, or Power BI ARG reports, and other Azure
-  Resource Graph related development tasks. Not for Azure Monitor (use azure-monitor),
+  Query vs GET/LIST APIs, handling paging/quotas, or Power BI ARG reports, and other
+  Azure Resource Graph related development tasks. Not for Azure Monitor (use azure-monitor),
   Azure Policy (use azure-policy), Cost Management (use azure-cost-management), Azure
   Resource Manager (use azure-resource-manager).
-use_when: Use when querying via CLI/PowerShell/REST, using GET/LIST vs Query, handling
-  paging/quotas, or Power BI ARG reports, and other Azure Resource Graph related development
-  tasks.
+use_when: Use when querying via CLI/PowerShell/REST, using Query vs GET/LIST APIs,
+  handling paging/quotas, or Power BI ARG reports, and other Azure Resource Graph
+  related development tasks.
 confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Policy (use azure-policy),
   Cost Management (use azure-cost-management), Azure Resource Manager (use azure-resource-manager).
 ---
@@ -43,8 +43,8 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Policy (use
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 34
+- **Updated Pages**: 1
+- **Unchanged**: 33
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-resource-graph/azure-resource-graph.csv`
 
@@ -62,6 +62,11 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Policy (use
 
 ## Changes
 
+### Updated Pages
+
+- [Supported Azure Resource Manager resource types](https://learn.microsoft.com/en-us/azure/governance/resource-graph/reference/supported-tables-resources)
+  - Updated: 2025-03-13T17:09:00.000Z → 2026-11-17T20:56:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
@@ -72,13 +77,13 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Policy (use
 | [Alerts](https://learn.microsoft.com/en-us/azure/governance/resource-graph/troubleshoot/alerts) | troubleshooting | 0.80 | Troubleshooting guide for ARG alerts with Log Analytics; likely organized by specific symptoms and resolutions for this integration. |
 | [Paginate query results with Azure PowerShell](https://learn.microsoft.com/en-us/azure/governance/resource-graph/paginate-powershell) | limits-quotas | 0.80 | Explicitly states default maximum of 1,000 records per query and use of skipToken to control page size; concrete numeric limit. |
 | [Power BI connector](https://learn.microsoft.com/en-us/azure/governance/resource-graph/troubleshoot/power-bi-connector) | troubleshooting | 0.80 | Focused on diagnosing and fixing issues with the ARG Power BI connector; product-specific error scenarios and resolutions. |
-| [Supported Azure Resource Manager resource types](https://learn.microsoft.com/en-us/azure/governance/resource-graph/reference/supported-tables-resources) | configuration | 0.80 | Comprehensive list of supported Azure Resource Manager resource types and their mapping to Resource Graph tables; detailed product-specific reference. |
 | [Guidance for throttled requests](https://learn.microsoft.com/en-us/azure/governance/resource-graph/concepts/guidance-for-throttled-requests) | best-practices | 0.75 | Provides concrete guidance on grouping, staggering, paginating, and parallelizing queries to avoid throttling; product-specific usage patterns and gotchas. |
 | [Run ARG query with Power BI connector](https://learn.microsoft.com/en-us/azure/governance/resource-graph/power-bi-connector-quickstart) | integrations | 0.75 | Describes Power BI connector behavior, default tenant scope, and option to return all records beyond the 1,000-record default; product-specific connector settings. |
 | [Choose the right query strategy for Azure Resource Graph](https://learn.microsoft.com/en-us/azure/governance/resource-graph/choose-query-strategy) | decision-making | 0.70 | Explains when to use ARG vs resource provider APIs and how to choose between ARG Query API and Get/List API. Provides product-specific guidance on control plane behavior and hybrid query strategies to support concrete technology selection decisions, rather than generic concepts. |
 | [Differences between the Azure Resource Graph GET/LIST API and Azure Resource Graph Query service](https://learn.microsoft.com/en-us/azure/governance/resource-graph/concepts/get-list-query-service-differences) | decision-making | 0.70 | Compares GET/LIST API and Query service with focus on latency and throttling quotas; helps decide which to use for different scenarios. |
 | [Keyboard shortcuts](https://learn.microsoft.com/en-us/azure/governance/resource-graph/reference/keyboard-shortcuts) | configuration | 0.70 | Lists specific keyboard shortcuts and their actions; effectively a configuration/reference table for Explorer behavior. |
 | [Run a query - REST](https://learn.microsoft.com/en-us/azure/governance/resource-graph/first-query-rest-api) | integrations | 0.70 | Describes REST endpoint, API version, and request body for Resource Graph queries; includes product-specific REST parameters. |
+| [Supported Azure Resource Manager resource types](https://learn.microsoft.com/en-us/azure/governance/resource-graph/reference/supported-tables-resources) | configuration | 0.70 | Page lists the exact Azure Resource Manager resource types and their corresponding Azure Resource Graph tables, which is product-specific reference data not generally known to LLMs. It’s essentially a configuration/compatibility matrix of which resources are queryable via Resource Graph, fitting best under configuration. |
 | [Work with large data sets](https://learn.microsoft.com/en-us/azure/governance/resource-graph/concepts/work-with-data) | limits-quotas | 0.70 | Discusses getting, formatting, paging, and skipping records for large datasets and references throttling guidance; likely includes concrete record and request limits. |
 | [Get resource changes](https://learn.microsoft.com/en-us/azure/governance/resource-graph/changes/get-resource-changes) | integrations | 0.68 | The page describes how to retrieve resource changes at scale using Azure Resource Graph and Change Analysis, which typically involves product-specific Kusto query patterns, resource change schema details, and API/query parameters unique to Azure Resource Graph. These are integration/coding patterns rather than just conceptual guidance, and represent expert knowledge not generally known from training. |
 | [Create a shared query - Azure CLI](https://learn.microsoft.com/en-us/azure/governance/resource-graph/shared-query-azure-cli) | integrations | 0.65 | Uses az graph shared-query experimental commands; includes specific CLI parameters and behavior unique to Resource Graph. |

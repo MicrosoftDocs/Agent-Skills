@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-09-20'
+generated_at: '2026-12-15'
 category_descriptions:
   best-practices: Guidance on organizing and structuring Azure Deployment Environments
     catalogs, including repo layout, template grouping, naming, and governance for
@@ -12,9 +12,9 @@ category_descriptions:
   architecture-patterns: Guidance on designing resilient, scalable Azure Deployment
     Environments architectures, including fault tolerance, high availability, redundancy,
     and best practices for robust environment design.
-  decision-making: Guidance on planning, executing, and managing the retirement or
-    replacement of Azure Deployment Environments, including migration and decommissioning
-    considerations.
+  decision-making: Guidance on planning and executing migration as Azure Deployment
+    Environments is retired, including timelines, alternatives, and steps to move
+    existing projects.
   integrations: Using Azure Developer CLI and ADE CLI to create environments, build
     custom container images, and manage custom image workflows for Azure Deployment
     Environments
@@ -30,17 +30,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Deployment Environments development
   including troubleshooting, best practices, decision making, architecture & design
   patterns, limits & quotas, security, configuration, integrations & coding patterns,
-  and deployment. Use when defining environment.yaml, configuring dev centers/projects,
-  using ADE/Dev CLI, custom images, or CI/CD deployments, and other Azure Deployment
-  Environments related development tasks. Not for Azure DevTest Labs (use azure-devtest-labs),
-  Azure Dev Box (use azure-dev-box), Azure Managed Applications (use azure-managed-applications),
-  Azure Resource Manager (use azure-resource-manager).
-use_when: Use when defining environment.yaml, configuring dev centers/projects, using
+  and deployment. Use when configuring environment.yaml, ADE/Dev Center projects,
   ADE/Dev CLI, custom images, or CI/CD deployments, and other Azure Deployment Environments
+  related development tasks. Not for Azure DevTest Labs (use azure-devtest-labs),
+  Azure Dev Box (use azure-dev-box), Azure Integration Environments (use azure-integration-environments),
+  Azure App Service (use azure-app-service).
+use_when: Use when configuring environment.yaml, ADE/Dev Center projects, ADE/Dev
+  CLI, custom images, or CI/CD deployments, and other Azure Deployment Environments
   related development tasks.
 confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure Dev
-  Box (use azure-dev-box), Azure Managed Applications (use azure-managed-applications),
-  Azure Resource Manager (use azure-resource-manager).
+  Box (use azure-dev-box), Azure Integration Environments (use azure-integration-environments),
+  Azure App Service (use azure-app-service).
 ---
 # Azure Deployment Environments Crawl Report
 
@@ -54,8 +54,8 @@ confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure D
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 32
+- **Updated Pages**: 1
+- **Unchanged**: 31
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-deployment-environments/azure-deployment-environments.csv`
 
@@ -75,6 +75,11 @@ confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure D
 | *(Unclassified)* | 10 | 31.2% |
 
 ## Changes
+
+### Updated Pages
+
+- [Azure Deployment Environments retirement guide](https://learn.microsoft.com/en-us/azure/deployment-environments/deployment-environments-retirement-guide)
+  - Updated: 2026-09-14T17:12:00.000Z → 2026-11-30T23:13:00.000Z
 
 ## Classified Pages
 
@@ -96,11 +101,11 @@ confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure D
 | [Add & delete project environment types](https://learn.microsoft.com/en-us/azure/deployment-environments/how-to-configure-project-environment-types) | configuration | 0.70 | Explains adding, updating, enabling, disabling, and deleting project environment types, with concrete project-level deployment settings and permission configurations. These are specific configuration operations for ADE projects. |
 | [Automate with Azure Pipelines (CI/CD)](https://learn.microsoft.com/en-us/azure/deployment-environments/tutorial-deploy-environments-in-cicd-azure-devops) | deployment | 0.70 | Tutorial on using ADE within Azure Pipelines; likely includes pipeline configuration, tasks, and constraints specific to ADE deployments. |
 | [Automatically delete an environment](https://learn.microsoft.com/en-us/azure/deployment-environments/how-to-schedule-environment-deletion) | configuration | 0.70 | Describes how to set expiration dates and times for environments; includes product-specific settings and constraints for scheduled deletion. |
+| [Azure Deployment Environments retirement guide](https://learn.microsoft.com/en-us/azure/deployment-environments/deployment-environments-retirement-guide) | decision-making | 0.70 | The page provides a dated retirement deadline (February 22, 2027) and prescriptive guidance on inventorying resources, selecting replacement workflows (Microsoft service, Azure service, or partner solution), migrating users, and cleaning up resources. This is concrete, product-specific decision guidance about choosing and planning replacement technologies and migration paths rather than a generic overview, fitting the decision-making sub-skill. |
 | [Configure Azure Deployment Environments](https://learn.microsoft.com/en-us/azure/deployment-environments/quickstart-create-and-configure-devcenter) | configuration | 0.70 | Quickstart for setting up dev center, attaching identities, and catalogs typically includes specific resource names, settings, and configuration steps unique to Azure Deployment Environments, which qualifies as configuration-focused expert knowledge. |
 | [Configure dev center environment types](https://learn.microsoft.com/en-us/azure/deployment-environments/how-to-configure-devcenter-environment-types) | configuration | 0.70 | Describes how to define and configure dev center environment types, including specific environment-type settings and permission options per type. This is product-specific configuration of environment-type objects rather than a conceptual overview. |
 | [Create an environment from an azd template](https://learn.microsoft.com/en-us/azure/deployment-environments/how-to-configure-azure-developer-cli-deployment-environments) | integrations | 0.70 | Shows how to configure ADE and azd together using azd templates; likely includes specific CLI parameters and configuration values unique to this integration. |
 | [Configure ARM or Bicep container image](https://learn.microsoft.com/en-us/azure/deployment-environments/how-to-configure-extensibility-model-custom-image) | integrations | 0.68 | Covers ADE’s extensibility model for custom container images, including how to reference images from registries like ACR/Docker Hub in environment definitions and use Bicep-based container images. This is a product-specific integration pattern between ADE, container registries, and IaC templates with concrete configuration details. |
-| [Azure Deployment Environments retirement guide](https://learn.microsoft.com/en-us/azure/deployment-environments/deployment-environments-retirement-guide) | decision-making | 0.65 | Retirement guide likely includes concrete migration and replacement workflow guidance, comparing alternative Microsoft/partner services and outlining steps and considerations for different scenarios, which fits decision-making. Content is specific to this product’s retirement and not generic knowledge. |
 | [Reliability in Azure Deployment Environments](https://learn.microsoft.com/en-us/azure/deployment-environments/concept-reliability-deployment-environments) | architecture-patterns | 0.65 | Covers reliability and availability patterns (zones, DR) specific to ADE; describes how ADE uses these mechanisms and likely includes pattern guidance for resiliency. |
 
 ## Unclassified Pages

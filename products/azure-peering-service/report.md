@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-09-06'
+generated_at: '2026-12-15'
 category_descriptions:
   limits-quotas: Prefix size, routing, and configuration requirements your IP prefixes
     must meet to use Azure Peering Service, including validation and compliance constraints.
@@ -27,8 +27,8 @@ confusable_not_for: Not for Azure Internet Peering (use azure-internet-peering),
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 10
+- **Updated Pages**: 1
+- **Unchanged**: 9
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-peering-service/azure-peering-service.csv`
 
@@ -40,6 +40,11 @@ confusable_not_for: Not for Azure Internet Peering (use azure-internet-peering),
 | *(Unclassified)* | 9 | 90.0% |
 
 ## Changes
+
+### Updated Pages
+
+- [FAQ](https://learn.microsoft.com/en-us/azure/peering-service/faq)
+  - Updated: 2026-02-25T23:33:00.000Z → 2026-11-26T06:13:00.000Z
 
 ## Classified Pages
 
@@ -55,8 +60,8 @@ confusable_not_for: Not for Azure Internet Peering (use azure-internet-peering),
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/peering-service/cli) | 0.40 | CLI how-to for managing connections; similar to other task guides, mainly shows commands and basic usage, not deep configuration matrices or limits. |
 | [Azure PowerShell](https://learn.microsoft.com/en-us/azure/peering-service/powershell) | 0.40 | PowerShell how-to for managing connections; likely focused on example commands rather than exhaustive parameter reference tables or product-specific limits. |
 | [Azure Peering Service customer walkthrough](https://learn.microsoft.com/en-us/azure/peering-service/customer-walkthrough) | 0.30 | Customer walkthrough for activation and optimization appears to be a procedural guide; summary does not indicate explicit limits, configuration tables, or decision matrices beyond general steps. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/peering-service/faq) | 0.30 | FAQ content is largely conceptual and descriptive (what the Peering Service is, general behavior, and high-level guidance). It does not prominently list concrete numeric limits/quotas, configuration parameter tables, error-code-based troubleshooting flows, or decision matrices with quantified trade-offs. As such, it does not meet the thresholds for any expert-knowledge sub-skill type. |
 | [Locations and partners](https://learn.microsoft.com/en-us/azure/peering-service/location-partners) | 0.30 | Lists locations and partners; while specific, it is catalog/reference data rather than expert configuration, limits, or troubleshooting guidance. |
 | [Peering Service connection](https://learn.microsoft.com/en-us/azure/peering-service/connection) | 0.30 | Explains what a Peering Service connection is and its attributes conceptually; no indication of parameter tables, limits, or detailed configuration semantics. |
 | [About Peering Service](https://learn.microsoft.com/en-us/azure/peering-service/about) | 0.20 | High-level overview of Azure Peering Service concepts and benefits without detailed limits, configuration parameters, or decision matrices. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/peering-service/azure-portal) | 0.20 | This page is a portal how-to for creating, changing, or deleting a Peering Service connection. Such articles typically focus on UI steps and basic operations rather than listing detailed limits, quotas, configuration parameter tables, or error-code-based troubleshooting. The summary suggests procedural guidance only, without the kind of expert, product-specific reference data required by the sub-skill types. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/peering-service/faq) | - | FAQ content is primarily conceptual and explanatory about Azure Peering Service behavior and usage, without detailed numeric limits, configuration parameter tables, error-code mappings, or decision matrices that meet the expert-knowledge criteria for any sub-skill type. |

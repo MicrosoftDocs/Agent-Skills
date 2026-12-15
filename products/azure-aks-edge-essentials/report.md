@@ -1,17 +1,18 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
-  security: 'Securing AKS Edge/Hybrid/Arc: auth (Entra, AD, gMSA, SSO), RBAC, workload
-    identity, SSH hardening, cert/key management, image validation, and security bulletins/mitigations.'
-  troubleshooting: Troubleshooting AKS Edge/Hybrid/Arc cluster failures, upgrades,
-    networking, storage, auth, encryption, logs, and diagnostics, including common
-    error patterns and recovery steps.
-  limits-quotas: Hardware, scale, and IP requirements, tested limits, preview/support
-    restrictions, and supported Kubernetes versions for AKS Edge/Hybrid, Azure Local,
-    bare metal, and Windows Server.
+  security: Authentication, RBAC, SSH hardening, cert/key management, image validation,
+    and container security for AKS Arc, Hybrid, Edge, Windows Server, and Azure Local
+    clusters
+  troubleshooting: 'Diagnosing and fixing AKS Edge/Hybrid/Arc issues: cluster creation/upgrade
+    failures, networking, storage, encryption, auth, node health, logs, and Azure
+    Local integration errors.'
+  limits-quotas: System requirements, scale limits, IP capacity planning, support
+    policies, and Kubernetes version/preview limitations for AKS Edge, AKS on Azure
+    Local, bare metal, Windows Server, and Arc clusters.
   configuration: 'Configuring AKS Edge/Hybrid/Arc clusters: networking, storage, load
-    balancers, autoscaling, GPU, proxies, Arc connectivity, offline/online updates,
-    and advanced cluster/node settings.'
+    balancers, autoscaling, GPU, proxies, Arc connectivity, templates (ARM/Bicep/REST),
+    updates, and install/uninstall steps.'
   integrations: Integrations, APIs, and PowerShell for connecting AKS Edge/Hybrid
     to Arc, IoT/OPC/ONVIF, TPM, storage/backup, metrics, AI models, CSI plugins, and
     Key Vault secrets.
@@ -30,17 +31,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Kubernetes Service Edge Essentials development
   including troubleshooting, best practices, decision making, architecture & design
   patterns, limits & quotas, security, configuration, integrations & coding patterns,
-  and deployment. Use when managing AKS Edge/Hybrid with Arc, Azure Local, Windows
-  Server nodes, IoT/OPC/ONVIF, or TPM workloads, and other Azure Kubernetes Service
+  and deployment. Use when managing AKS Edge/Arc clusters, Azure Local deployments,
+  SDN VNet design, IoT/OPC/ONVIF, or TPM workloads, and other Azure Kubernetes Service
   Edge Essentials related development tasks. Not for Azure Kubernetes Service (AKS)
-  (use azure-kubernetes-service), Azure Stack Edge (use azure-stack-edge), Azure Container
-  Apps (use azure-container-apps), Azure Container Instances (use azure-container-instances).
-use_when: Use when managing AKS Edge/Hybrid with Arc, Azure Local, Windows Server
-  nodes, IoT/OPC/ONVIF, or TPM workloads, and other Azure Kubernetes Service Edge
+  (use azure-kubernetes-service), Azure Stack Edge (use azure-stack-edge), Azure IoT
+  Edge (use azure-iot-edge), Azure Container Apps (use azure-container-apps).
+use_when: Use when managing AKS Edge/Arc clusters, Azure Local deployments, SDN VNet
+  design, IoT/OPC/ONVIF, or TPM workloads, and other Azure Kubernetes Service Edge
   Essentials related development tasks.
 confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
-  Azure Stack Edge (use azure-stack-edge), Azure Container Apps (use azure-container-apps),
-  Azure Container Instances (use azure-container-instances).
+  Azure Stack Edge (use azure-stack-edge), Azure IoT Edge (use azure-iot-edge), Azure
+  Container Apps (use azure-container-apps).
 ---
 # Azure Kubernetes Service Edge Essentials Crawl Report
 

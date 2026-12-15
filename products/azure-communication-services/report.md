@@ -1,26 +1,27 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   decision-making: Planning and decision guides for migrating ACS chat/calling/telephony,
     integrating with Teams/Teams Phone, choosing PSTN/number options, and understanding
     pricing, licensing, and gov cloud interop.
-  configuration: Configuring logging, metrics, monitoring, routing, and domain/sender
-    settings for ACS calling, chat, SMS, email, Rooms, Job Router, and Teams interoperability.
+  configuration: 'Configuring ACS resources: logging/metrics, call/chat/SMS/email
+    diagnostics, Teams/direct routing, Job Router routing, UI/email domain setup,
+    and monitoring/quality for voice, video, and messaging.'
   limits-quotas: Limits, quotas, eligibility rules, and regional restrictions for
     ACS calling, phone numbers, email, Teams interop, metrics, SDK support, and direct
     routing features.
   troubleshooting: Diagnosing and fixing ACS issues across calling, SMS, email, PSTN/direct
     routing, Teams, WhatsApp, devices, audio/video quality, and collecting logs/diagnostics
     for detailed troubleshooting.
-  security: 'Security, auth, and compliance for ACS: identity and API auth, Teams/Rooms
-    interop security, email/sender auth, encryption, data residency/privacy, telephony/emergency
-    calling, and secure webhooks.'
-  best-practices: Best practices for ACS calling, SMS, email, Teams interop, auth,
-    IDs, spam/reputation, network/VDI tuning, UX design, logging, and job routing
-    to build reliable, production-ready apps
-  integrations: Patterns and code samples for integrating ACS calling, chat, SMS,
-    email, WhatsApp, Job Router, and UI libraries with Teams, OpenAI, bots, telephony,
-    push/events, and advanced media/AI features.
+  security: 'Authentication, identity, encryption, compliance, and privacy for ACS:
+    securing chat, calling, email, Teams interop, webhooks, managed identity, emergency
+    calling, and government cloud usage.'
+  best-practices: Best practices for ACS calling, Teams integration, auth, identifiers,
+    messaging compliance, spam/reputation, call quality, logging, UX design, and virtual
+    appointment/VDI optimization.
+  integrations: Patterns and samples for integrating ACS calling, chat, SMS, email,
+    WhatsApp, Job Router, Rooms, and UI libraries with other Azure services, Teams,
+    telephony, bots, and AI features.
   architecture-patterns: Architectural guidance and patterns for integrating ACS with
     Teams via Call Automation, building contact centers, and using ExpressRoute for
     private, secure connectivity.
@@ -29,32 +30,33 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Communication Services development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when building ACS calling, chat, SMS, email, Teams interop, or PSTN/Direct Routing
-  solutions, and other Azure Communication Services related development tasks. Not
-  for Azure Notification Hubs (use azure-notification-hubs), Azure SignalR Service
-  (use azure-signalr-service), Azure Web PubSub (use azure-web-pubsub), Azure AI Bot
-  Service (use azure-bot-service).
-use_when: Use when building ACS calling, chat, SMS, email, Teams interop, or PSTN/Direct
-  Routing solutions, and other Azure Communication Services related development tasks.
-confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs),
-  Azure SignalR Service (use azure-signalr-service), Azure Web PubSub (use azure-web-pubsub),
-  Azure AI Bot Service (use azure-bot-service).
+  Use when building ACS chat/calling, SMS/email/WhatsApp, Teams interop, Job Router,
+  or telephony/Direct Routing, and other Azure Communication Services related development
+  tasks. Not for Azure AI Bot Service (use azure-bot-service), Azure Notification
+  Hubs (use azure-notification-hubs), Azure Web PubSub (use azure-web-pubsub), Azure
+  SignalR Service (use azure-signalr-service).
+use_when: Use when building ACS chat/calling, SMS/email/WhatsApp, Teams interop, Job
+  Router, or telephony/Direct Routing, and other Azure Communication Services related
+  development tasks.
+confusable_not_for: Not for Azure AI Bot Service (use azure-bot-service), Azure Notification
+  Hubs (use azure-notification-hubs), Azure Web PubSub (use azure-web-pubsub), Azure
+  SignalR Service (use azure-signalr-service).
 ---
 # Azure Communication Services Crawl Report
 
 ## Summary
 
-- **Total Pages**: 523
-- **Fetched**: 523
+- **Total Pages**: 522
+- **Fetched**: 522
 - **Fetch Failed**: 0
-- **Classified**: 402
-- **Unclassified**: 121
+- **Classified**: 406
+- **Unclassified**: 116
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 521
-- **Deleted Pages**: 0
+- **Updated Pages**: 6
+- **Unchanged**: 516
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-communication-services/azure-communication-services.csv`
 
 ## Classification Statistics
@@ -62,24 +64,36 @@ confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 3 | 0.6% |
-| best-practices | 23 | 4.4% |
-| configuration | 67 | 12.8% |
+| best-practices | 24 | 4.6% |
+| configuration | 68 | 13.0% |
 | decision-making | 23 | 4.4% |
 | deployment | 3 | 0.6% |
-| integrations | 129 | 24.7% |
+| integrations | 131 | 25.1% |
 | limits-quotas | 62 | 11.9% |
 | security | 24 | 4.6% |
 | troubleshooting | 68 | 13.0% |
-| *(Unclassified)* | 121 | 23.1% |
+| *(Unclassified)* | 116 | 22.2% |
 
 ## Changes
 
 ### Updated Pages
 
+- [Overview](https://learn.microsoft.com/en-us/azure/communication-services/concepts/identity-model)
+  - Updated: 2025-11-06T18:18:00.000Z → 2026-11-19T23:26:00.000Z
+- [Access tokens for end users](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/identity/access-tokens)
+  - Updated: 2025-03-06T23:16:00.000Z → 2026-09-23T17:12:00.000Z
+- [Provisioning and authorization](https://learn.microsoft.com/en-us/azure/communication-services/concepts/interop/tpe/teams-phone-extensibility-provisioning)
+  - Updated: 2026-09-23T17:12:00.000Z → 2026-12-03T12:41:00.000Z
 - [Answer Teams Phone calls from Call Automation](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-answer-teams-calls)
-  - Updated: 2026-09-23T17:12:00.000Z → 2026-11-07T06:11:00.000Z
-- [Access Teams Phone without going through the Teams client](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-access-teams-phone)
-  - Updated: 2026-09-23T17:12:00.000Z → 2026-11-07T06:11:00.000Z
+  - Updated: 2026-11-07T06:11:00.000Z → 2026-12-03T12:41:00.000Z
+- [Emergency Calling](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-emergency-call)
+  - Updated: 2026-09-23T17:12:00.000Z → 2026-12-03T12:41:00.000Z
+- [Place a server outbound call](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-server-outbound-call)
+  - Updated: 2026-09-07T17:14:00.000Z → 2026-12-03T12:41:00.000Z
+
+### Deleted Pages
+
+- ~~Authenticate Microsoft Entra ID users~~ (https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/identity/microsoft-entra-id-authentication-integration)
 
 ## Classified Pages
 
@@ -233,6 +247,7 @@ confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs
 | [Slovenia](https://learn.microsoft.com/en-us/azure/communication-services/concepts/numbers/phone-number-management-for-slovenia) | limits-quotas | 0.74 | Slovenia-specific tables document availability, eligibility, and restrictions, representing concrete regulatory constraints for ACS numbers. |
 | [Benefits of migrating chat from Twilio Conversations Chat to Azure Communication Services](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/migrating-to-azure-communication-services-chat) | decision-making | 0.72 | Tutorial compares Twilio Conversations and ACS Chat SDK, outlining differences and migration steps, which is explicit decision and migration guidance. |
 | [How to migrate voice and video from Twilio Video to Azure Communication Services](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/migrating-to-azure-communication-services-calling) | decision-making | 0.72 | Tutorial compares Twilio Video and ACS Calling with concrete differences and code changes, guiding migration decisions and paths. |
+| [Provisioning and authorization](https://learn.microsoft.com/en-us/azure/communication-services/concepts/interop/tpe/teams-phone-extensibility-provisioning) | configuration | 0.72 | A provisioning article for Teams Phone extensibility is likely to include product-specific configuration steps and parameters (for example, resource account setup, required IDs, policy settings, and ACS linkage) that go beyond generic knowledge. These are typically expressed as concrete settings and values unique to Teams Phone extensibility, fitting the configuration sub-skill. |
 | [Set up SMTP authentication](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/send-email-smtp/smtp-authentication) | security | 0.72 | Explains using a Microsoft Entra application/service principal to create SMTP auth credentials; includes specific identity and permission configuration. |
 | [Add a bot to your chat app](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/chat/quickstart-botframework-integration) | integrations | 0.70 | Quickstart for connecting Bot Framework bots via ACS chat channel; includes ACS channel configuration and SDK integration details unique to this product. |
 | [Add real-time transcription](https://learn.microsoft.com/en-us/azure/communication-services/how-tos/call-automation/real-time-transcription-tutorial) | integrations | 0.70 | How-to includes concrete configuration and API usage for enabling transcription, including parameters and event handling unique to this feature. |
@@ -291,9 +306,11 @@ confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs
 | [Music mode](https://learn.microsoft.com/en-us/azure/communication-services/concepts/voice-video-calling/music-mode) | limits-quotas | 0.70 | Mentions concrete audio constraints such as 32-kHz sampling rate at 128 kbps and guidance on reducing bitrate when bandwidth is insufficient, which are product-specific numeric limits. |
 | [Native calling SDK](https://learn.microsoft.com/en-us/azure/communication-services/concepts/voice-video-calling/known-issues-native) | troubleshooting | 0.70 | A 'known issues' page for native SDKs typically lists specific bugs, edge cases, and sometimes error behaviors/workarounds that are product-specific and not generally known from training, fitting troubleshooting. |
 | [Network recommendations](https://learn.microsoft.com/en-us/azure/communication-services/concepts/voice-video-calling/network-requirements) | best-practices | 0.70 | Provides concrete network requirements and recommendations (bandwidth, firewall, QoS) specific to ACS real-time media, which are product-specific best practices. |
+| [Overview](https://learn.microsoft.com/en-us/azure/communication-services/concepts/identity-model) | security | 0.70 | The page describes Azure Communication Services' identity-agnostic model and how to map application users to ACS identities and manage their access tokens. This is product-specific identity and token handling guidance, including how identities are created, associated, and used for access control, which falls under security. It goes beyond generic concepts and provides ACS-specific patterns for identity and token management. |
 | [Overview](https://learn.microsoft.com/en-us/azure/communication-services/concepts/voice-video-calling/calling-sdk-features) | limits-quotas | 0.70 | Overview explicitly mentions platform and browser support information and feature capabilities/limitations; such pages typically include detailed support matrices and constraints that qualify as limits/quotas. |
 | [Pass contextual data between calls](https://learn.microsoft.com/en-us/azure/communication-services/how-tos/call-automation/custom-context) | integrations | 0.70 | How-to for passing contextual information; likely includes specific headers, payload schemas, and SDK parameters for context propagation unique to ACS Call Automation. |
 | [Pass user-to-user information (UUI) data in a header](https://learn.microsoft.com/en-us/azure/communication-services/how-tos/calling-sdk/call-context) | configuration | 0.70 | Describes passing user-to-user information in headers; likely includes specific header names, formats, and constraints, which are configuration details unique to ACS calling SDKs. |
+| [Place a server outbound call](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-server-outbound-call) | integrations | 0.70 | A how-to for placing server-initiated outbound calls via Teams Phone extensibility using the .NET Call Automation SDK will contain detailed API usage, parameter names, and configuration values specific to ACS and Teams resource accounts. These are product-specific integration and coding patterns rather than generic calling examples, fitting the integrations sub-skill. |
 | [Prevent phone numbers from being flagged as spam](https://learn.microsoft.com/en-us/azure/communication-services/concepts/telephony/prevent-spam-flag) | best-practices | 0.70 | Provides concrete behavioral and configuration guidance to prevent spam flagging; product- and carrier-specific gotchas. |
 | [Pricing](https://learn.microsoft.com/en-us/azure/communication-services/concepts/pricing/teams-interop-pricing) | decision-making | 0.70 | Pricing concept doc for Teams interop; likely includes scenario-based cost breakdowns and criteria that help decide how to structure usage, which is decision-making guidance. |
 | [Proxy your calling traffic](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/proxy-calling-support-tutorial) | configuration | 0.70 | Describes configuring custom proxy/TURN servers for ACS media and signaling; will include specific configuration properties, URLs, and behavior differences from defaults. |
@@ -324,13 +341,13 @@ confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs
 | [Access raw audio and video](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/voice-video-calling/get-started-raw-media-access) | integrations | 0.68 | Quickstart for Unity raw media access will include SDK-specific APIs, parameter names, and configuration patterns for generating and sending custom video frames, which are product-specific integration details beyond generic LLM knowledge. |
 | [Add audio and video calling to your WebView application](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/voice-video-calling/get-started-webview) | integrations | 0.68 | Describes using ACS Web SDK inside Android WebView; will include WebView-specific settings, initialization code, and constraints unique to this integration. |
 | [Add file sharing in chat](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/file-sharing-tutorial-acs-chat) | integrations | 0.68 | Tutorial for wiring ACS UI Library chat to Azure Blob Storage for file sharing; likely includes product-specific configuration values (containers, SAS, SDK options) that go beyond generic knowledge. |
+| [Answer Teams Phone calls from Call Automation](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-answer-teams-calls) | integrations | 0.68 | A quickstart on answering Teams Phone Extensibility calls from Azure Communication Services Call Automation will usually contain SDK-specific parameters, request payloads, and configuration details for integrating ACS Call Automation with Teams resource accounts. These product-specific API and configuration patterns qualify as integrations & coding patterns rather than generic tutorial content. |
 | [Call diagnostics logs](https://learn.microsoft.com/en-us/azure/communication-services/concepts/analytics/logs/call-diagnostics-log-schema) | configuration | 0.68 | Explains diagnostics log structure per EndpointId and media stream; includes field definitions and semantics unique to ACS diagnostics. |
 | [Call diagnostics updates logs](https://learn.microsoft.com/en-us/azure/communication-services/concepts/analytics/logs/call-diagnostics-updates-log-schema) | configuration | 0.68 | Describes properties of diagnostics updates logs and differences from base diagnostics schema, including CallUpdatesVersion; detailed schema knowledge. |
 | [Call summary logs](https://learn.microsoft.com/en-us/azure/communication-services/concepts/analytics/logs/call-summary-log-schema) | configuration | 0.68 | Defines call summary log fields like participantId and endpointId and how logs are generated per participant; these are detailed schema definitions unique to ACS. |
 | [Call summary updates logs](https://learn.microsoft.com/en-us/azure/communication-services/concepts/analytics/logs/call-summary-updates-log-schema) | configuration | 0.68 | Schema article describes specific log properties (for example, CallUpdatesVersion) and their meanings, which are detailed configuration/telemetry fields unique to ACS. |
 | [Enable closed captions for Teams interop](https://learn.microsoft.com/en-us/azure/communication-services/how-tos/calling-sdk/closed-captions-teams-interop-how-to) | integrations | 0.68 | How-to for Teams interoperability captions will include ACS and Teams-specific configuration steps and constraints that are unique to this integration. |
 | [Hydrating messageId using EmailClient](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/send-email-advanced/hydrate-email-client-with-message-id) | integrations | 0.68 | Quickstart focused on a specific EmailClient capability (hydrating messageId) with SDK usage patterns and parameters that are product-specific and not generic email knowledge. |
-| [Place a server outbound call](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-server-outbound-call) | integrations | 0.68 | The article is a how-to showing concrete, product-specific code and configuration for using the Azure Communication Services Call Automation .NET SDK to place server-initiated outbound PSTN calls via Teams Phone Extensibility. It includes specific SDK methods, parameters, and integration patterns unique to this service, which qualify as expert integration knowledge beyond generic calling concepts. |
 | [Use Event Grid to send calling push notifications](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/add-voip-push-notifications-event-grid) | integrations | 0.68 | Tutorial shows product-specific integration of Azure Communication Services calling events with Event Grid and Azure Notification Hubs, including event types, payload usage, and configuration steps unique to this scenario. This is concrete integration knowledge beyond generic concepts, but not focused on limits, security, or deployment matrices. |
 | [View email events](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/handle-email-events) | integrations | 0.68 | Quickstart shows product-specific event types and payload handling for Azure Communication Services Email via Event Grid, including event schema details and configuration parameters for subscribing and processing delivery and engagement events. This is concrete integration knowledge (event names, structure, and wiring) that goes beyond generic LLM training. |
 | [Automate email resource management](https://learn.microsoft.com/en-us/azure/communication-services/samples/email-resource-management) | deployment | 0.66 | Automation sample for creating ACS and Email resources, managing domains, DNS, and verification; focuses on deployment and provisioning patterns. |
@@ -341,6 +358,7 @@ confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs
 | [Send email using SMTP](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/send-email-smtp/send-email-smtp) | integrations | 0.66 | Quickstart for using SMTP to send emails to ACS; includes SMTP endpoint, ports, and protocol-specific parameters unique to ACS. |
 | [View calling events](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/voice-video-calling/handle-calling-events) | integrations | 0.66 | Quickstart for viewing/handling calling events via Event Grid will include event types, schemas, and configuration details specific to ACS calling. |
 | [Accept or decline a job](https://learn.microsoft.com/en-us/azure/communication-services/how-tos/router-sdk/accept-decline-offer) | integrations | 0.65 | Describes using SDKs to handle offers; likely includes method names, parameters, and event handling patterns specific to Job Router. |
+| [Access tokens for end users](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/identity/access-tokens) | integrations | 0.65 | The quickstart shows how to use the Azure Communication Services Identity SDK to create and manage access tokens for end users, including product-specific SDK usage patterns and parameters for authenticating identities to ACS. While it is a quickstart, it contains ACS-specific integration code and token management patterns that go beyond generic SDK usage, fitting the integrations & coding patterns category. |
 | [Active Call Transfer](https://learn.microsoft.com/en-us/azure/communication-services/how-tos/calling-sdk/active-call-transfer) | integrations | 0.65 | Preview feature describing APIs to move active calls between clients, with product-specific methods and constraints. |
 | [Add Calling and Chat SDK in an Android application](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/voice-video-calling/get-started-android-calling-chat-sdk) | integrations | 0.65 | Shows how to use Calling and Chat SDKs together in Android; likely includes SDK-specific configuration and code patterns unique to ACS, fitting integrations. |
 | [Add augmented reality filters to video calls](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/add-video-augmented-reality-tutorial) | integrations | 0.65 | Tutorial focuses on integrating ACS with a third-party effects SDK (DeepAR); likely includes concrete SDK usage patterns and configuration parameters specific to this integration. |
@@ -365,7 +383,7 @@ confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs
 | [Control media access](https://learn.microsoft.com/en-us/azure/communication-services/how-tos/calling-sdk/media-access) | integrations | 0.65 | How-to for controlling media access for individual participants using ACS SDKs; involves specific API calls and behavior unique to ACS–Teams integration. |
 | [Customize voice prompts to users with play action](https://learn.microsoft.com/en-us/azure/communication-services/how-tos/call-automation/play-action) | integrations | 0.65 | How-to includes concrete code and parameters for invoking play actions, including configuration of prompts and targets, which are product-specific integration details. |
 | [Email domains and sender authentication](https://learn.microsoft.com/en-us/azure/communication-services/concepts/email/email-domain-and-sender-authentication) | security | 0.65 | Sender authentication for ACS Email typically involves product-specific DNS records and authentication parameters; although not visible in the summary, this concept page is likely to contain concrete configuration details unique to the service. |
-| [Emergency Calling](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-emergency-call) | security | 0.65 | Emergency call handling and calling policies are security/compliance-related and typically include specific policy names and behavior rules for emergency scenarios. |
+| [Emergency Calling](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-emergency-call) | best-practices | 0.65 | Content describing how emergency calls work for TPE users and how different calling policies affect handling is likely to include concrete, product-specific guidance (for example, which policies to apply, how to configure them, and edge cases around emergency routing). This maps to best-practices because it focuses on correct and safe configuration and behavior for a specialized scenario. |
 | [Enable spotlight](https://learn.microsoft.com/en-us/azure/communication-services/how-tos/calling-sdk/spotlight) | integrations | 0.65 | Shows how to implement spotlight capability with ACS Calling SDKs, including specific methods and state handling unique to this product. |
 | [Enable volume indicator controls](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/voice-video-calling/get-started-volume-indicator) | integrations | 0.65 | Quickstart for obtaining audio stream volume in ACS calling apps likely includes specific SDK APIs, parameters, and usage patterns unique to this product. |
 | [Escalate a job](https://learn.microsoft.com/en-us/azure/communication-services/how-tos/router-sdk/escalate-job) | configuration | 0.65 | Shows how to escalate jobs using Exception Policies, which likely includes specific policy configuration fields and values. |
@@ -492,8 +510,6 @@ confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs
 
 | TOC Title | Confidence | Reason |
 |-----------|------------|--------|
-| [Access tokens for end users](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/identity/access-tokens) | 0.50 | Quickstart for creating access tokens; likely code samples and basic flows rather than detailed configuration tables or limits. |
-| [Authenticate Microsoft Entra ID users](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/identity/microsoft-entra-id-authentication-integration) | 0.50 | Quickstart for Entra ID integration; mostly step-by-step setup, not a catalog of security roles or configuration matrices. |
 | [Understanding Simulcast](https://learn.microsoft.com/en-us/azure/communication-services/concepts/voice-video-calling/simulcast) | 0.50 | Simulcast description appears conceptual (what it is and why); summary does not show numeric thresholds, bitrate matrices, or configuration tables that would qualify as expert limits or patterns. |
 | [Add chat to your app](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/chat/get-started) | 0.45 | Quickstart for adding chat; primarily step-by-step SDK usage, not a catalog of configuration options or limits. |
 | [Data Channel overview](https://learn.microsoft.com/en-us/azure/communication-services/concepts/voice-video-calling/data-channel) | 0.45 | Data Channel overview is conceptual; summary does not show concrete configuration tables, limits, or detailed API parameter references beyond high-level description. |
@@ -515,7 +531,6 @@ confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs
 | [Local preview mirroring](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/voice-video-calling/local-preview-mirroring) | 0.40 | Turning off local preview mirroring is a simple UI/SDK behavior change; summary does not suggest detailed configuration tables, limits, or error mappings. |
 | [Meeting capabilities](https://learn.microsoft.com/en-us/azure/communication-services/concepts/interop/guest/meeting-capabilities) | 0.40 | Describes capabilities of Teams external users in meetings at a conceptual/feature level; summary doesn't indicate numeric limits, config tables, or error mappings. |
 | [Meeting capabilities](https://learn.microsoft.com/en-us/azure/communication-services/concepts/interop/teams-user/meeting-capabilities) | 0.40 | Lists Teams meeting capabilities for Teams users; appears as a capability overview rather than detailed configuration, limits, or troubleshooting content. |
-| [Overview](https://learn.microsoft.com/en-us/azure/communication-services/concepts/identity-model) | 0.40 | Identity model concept page; explains key concepts, but summary does not indicate specific RBAC roles, token lifetimes, or config parameters. |
 | [Overview](https://learn.microsoft.com/en-us/azure/communication-services/resources/troubleshooting/voice-video-calling/audio-issues/overview) | 0.40 | Overview of audio issues; high-level factors without explicit error codes or detailed mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/communication-services/resources/troubleshooting/voice-video-calling/call-setup-issues/overview) | 0.40 | Overview of call setup issues; likely conceptual description of steps without detailed error-code-to-solution mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/communication-services/resources/troubleshooting/voice-video-calling/device-issues/overview) | 0.40 | Overview of device and permission issues; mostly conceptual explanation of permission types without detailed error mappings. |
@@ -547,7 +562,6 @@ confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs
 | [Overview](https://learn.microsoft.com/en-us/azure/communication-services/concepts/teams-interop) | 0.30 | Teams interoperability overview is conceptual; summary does not indicate detailed configuration tables, limits, or error mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/communication-services/concepts/telephony/telephony-concept) | 0.30 | Described as a concepts page for PSTN integration; likely high-level explanation of capabilities rather than detailed limits, configs, or troubleshooting mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/calling-widget/calling-widget-overview) | 0.30 | Tutorial overview for calling a Teams voice application; likely high-level and example-focused rather than configuration reference or limits. |
-| [Provisioning and authorization](https://learn.microsoft.com/en-us/azure/communication-services/concepts/interop/tpe/teams-phone-extensibility-provisioning) | 0.30 | Provisioning article is likely a step-by-step setup guide without detailed configuration tables, limits, or decision matrices; more tutorial than expert reference. |
 | [Register WhatsApp Business Account](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/advanced-messaging/whatsapp/connect-whatsapp-business-account) | 0.30 | Onboarding/registration quickstart for WhatsApp Business Account; mostly procedural setup without detailed limits, configuration matrices, or error mappings. |
 | [Rooms insights](https://learn.microsoft.com/en-us/azure/communication-services/concepts/analytics/insights/rooms-insights) | 0.30 | Conceptual description of Rooms insights dashboards; no detailed error mappings, limits, or configuration parameter tables indicated. |
 | [SDK features](https://learn.microsoft.com/en-us/azure/communication-services/concepts/email/sdk-features) | 0.30 | Concept article about email client libraries; likely focuses on features and basic usage rather than detailed configuration tables, quotas, or troubleshooting mappings. |
@@ -609,7 +623,6 @@ confusable_not_for: Not for Azure Notification Hubs (use azure-notification-hubs
 | [What is Azure Communication Services?](https://learn.microsoft.com/en-us/azure/communication-services/overview) | 0.10 | High-level product overview of Azure Communication Services without concrete limits, configs, or error details. |
 | [Access Teams Phone without going through the Teams client](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-access-teams-phone) | - | Quickstart for accessing a user's Teams Phone via Teams Phone Extensibility; describes consent and basic call handling but lacks numeric limits, decision matrices, detailed configuration parameter tables, or troubleshooting mappings that would qualify as expert knowledge. |
 | [Advanced messaging for WhatsApp terms of service](https://learn.microsoft.com/en-us/azure/communication-services/concepts/advanced-messaging/whatsapp/whatsapp-terms-of-service) | - | Terms of service and data transfer explanation; no product-specific technical limits, configs, or error details. |
-| [Answer Teams Phone calls from Call Automation](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-answer-teams-calls) | - | Quickstart focused on using Call Automation to answer Teams Phone Extensibility calls; primarily step-by-step usage and conceptual guidance without detailed limits, configuration tables, error-code mappings, or other expert-only reference data. |
 | [Pricing](https://learn.microsoft.com/en-us/azure/communication-services/concepts/advanced-messaging/whatsapp/pricing) | - | Pricing overview; summary doesn't show concrete per-message or tier-specific numeric prices or quotas. |
 | [Teams Phone extensibility quick start](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/tpe/teams-phone-extensibility-quickstart) | - | Quickstart-style provisioning and usage guide for Teams Phone Extensibility with Azure Communication Services; based on the description, it focuses on how an ISV can provision and guide tenants rather than listing detailed limits, configuration parameter tables, error codes, or decision matrices. Lacks the specific numeric limits, RBAC role lists, or product-specific configuration tables required for expert-knowledge classification. |
 | [Voice and video terminology](https://learn.microsoft.com/en-us/azure/communication-services/concepts/voice-video-calling/about-call-types) | - | Conceptual overview of call types (voice, video, PSTN); no indication of numeric limits, configs, or troubleshooting details. |

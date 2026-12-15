@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   limits-quotas: Limits, quotas, and behaviors for Private Link/Endpoints, including
     per‑resource availability checks, VNet endpoint scaling, and common limit-related
@@ -39,13 +39,13 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 - **Total Pages**: 59
 - **Fetched**: 59
 - **Fetch Failed**: 0
-- **Classified**: 29
-- **Unclassified**: 30
+- **Classified**: 28
+- **Unclassified**: 31
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 58
+- **Updated Pages**: 2
+- **Unchanged**: 57
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-private-link/azure-private-link.csv`
 
@@ -55,18 +55,20 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 |------|-------|------------|
 | architecture-patterns | 1 | 1.7% |
 | best-practices | 1 | 1.7% |
-| configuration | 18 | 30.5% |
+| configuration | 17 | 28.8% |
 | decision-making | 2 | 3.4% |
 | limits-quotas | 3 | 5.1% |
 | security | 4 | 6.8% |
-| *(Unclassified)* | 30 | 50.8% |
+| *(Unclassified)* | 31 | 52.5% |
 
 ## Changes
 
 ### Updated Pages
 
-- [Increase Private Endpoint virtual network limits](https://learn.microsoft.com/en-us/azure/private-link/increase-private-endpoint-vnet-limits)
-  - Updated: 2026-08-07T05:14:00.000Z → 2026-11-05T06:10:00.000Z
+- [What is a network security perimeter?](https://learn.microsoft.com/en-us/azure/private-link/network-security-perimeter-concepts)
+  - Updated: 2026-10-02T08:00:00.000Z → 2026-11-09T08:00:00.000Z
+- [Configure service tag access on inbound rules](https://learn.microsoft.com/en-us/azure/private-link/configure-network-security-perimeter-service-tag)
+  - Updated: 2026-10-02T08:00:00.000Z → 2026-11-11T17:56:00.000Z
 
 ## Classified Pages
 
@@ -85,7 +87,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Configure a standard service endpoint - Azure portal](https://learn.microsoft.com/en-us/azure/private-link/configure-service-endpoint-standard-portal) | configuration | 0.70 | Step-by-step configuration of standard service endpoints with NSP and network identifiers; includes specific Azure resource settings and associations that are product-specific configuration knowledge beyond generic concepts. |
 | [Configure a standard service endpoint - PowerShell](https://learn.microsoft.com/en-us/azure/private-link/configure-service-endpoint-standard-powershell) | configuration | 0.70 | PowerShell-based configuration steps with specific cmdlets, parameter names, and resource wiring for standard service endpoints and NSP; represents detailed configuration knowledge unique to this Azure feature. |
 | [Configure a standard service endpoint - Terraform](https://learn.microsoft.com/en-us/azure/private-link/configure-service-endpoint-standard-terraform) | configuration | 0.70 | Quickstart includes Terraform resource definitions and Azure-specific parameters (network identifier, network security perimeter, subnet/service endpoint configuration) that represent product-specific configuration details rather than generic concepts. |
-| [Configure service tag access on inbound rules](https://learn.microsoft.com/en-us/azure/private-link/configure-network-security-perimeter-service-tag) | configuration | 0.70 | How-to article for configuring inbound access rules using Azure service tags in an NSP profile. Contains product-specific configuration steps and parameters (for NSP profiles and service tag-based rules), which qualify as configuration expert knowledge beyond generic concepts. |
 | [Cost optimization](https://learn.microsoft.com/en-us/azure/private-link/private-link-cost-optimization) | decision-making | 0.70 | Cost optimization guidance for a specific service usually includes scenario-based recommendations and trade-offs between security and cost, qualifying as decision-making content. |
 | [Disable SNAT for traffic through NVA](https://learn.microsoft.com/en-us/azure/private-link/private-link-disable-snat) | configuration | 0.70 | Describes enabling SNAT bypass via a specific tag on NVA VMs; this is product-specific configuration behavior with named settings that an LLM is unlikely to know from training. |
 | [Disable network policies for a Private Link service](https://learn.microsoft.com/en-us/azure/private-link/disable-private-link-service-network-policy) | configuration | 0.70 | Explains the required subnet setting privateLinkServiceNetworkPolicies for Azure Private Link service, including when it must be disabled and how portal vs. scripted deployments handle it. This is product-specific configuration knowledge tied to a named setting rather than generic networking concepts. |
@@ -111,6 +112,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Connect to a storage account](https://learn.microsoft.com/en-us/azure/private-link/tutorial-private-endpoint-storage-portal) | 0.35 | Storage + Private Endpoint tutorial; scenario-based, not a reference for limits, configuration matrices, or troubleshooting. |
 | [Approve private link connections across subscriptions](https://learn.microsoft.com/en-us/azure/private-link/how-to-approve-private-link-cross-subscription) | 0.30 | How-to for approving private endpoint connections across subscriptions; procedural guidance without detailed RBAC role tables, limits, or error-code mappings. |
 | [Configure an application security group](https://learn.microsoft.com/en-us/azure/private-link/configure-asg-private-endpoint) | 0.30 | Appears to be a how-to guide for associating application security groups with private endpoints. Likely focuses on step-by-step configuration rather than detailed limits, configuration parameter tables, security role definitions, or troubleshooting error codes. No evidence from the summary of numeric limits, RBAC role names, or specialized configuration matrices that would qualify as expert knowledge under the defined categories. |
+| [Configure service tag access on inbound rules](https://learn.microsoft.com/en-us/azure/private-link/configure-network-security-perimeter-service-tag) | 0.30 | Describes how to configure an inbound access rule using service tags at a high level, but the summary does not show concrete configuration parameter tables, specific values, or product-unique settings; appears more like a procedural tutorial than expert reference content. |
 | [Create a Private Link service - PowerShell](https://learn.microsoft.com/en-us/azure/private-link/create-private-link-service-powershell) | 0.30 | Quickstart tutorial for creating a Private Link service with PowerShell; step-by-step but not a configuration reference, limits table, or troubleshooting guide. |
 | [Create a private endpoint - ARM template](https://learn.microsoft.com/en-us/azure/private-link/create-private-endpoint-template) | 0.30 | ARM template quickstart; example template but not a parameter reference or decision/troubleshooting guide. |
 | [Create a private endpoint - Azure CLI](https://learn.microsoft.com/en-us/azure/private-link/create-private-endpoint-cli) | 0.30 | CLI quickstart; focuses on basic creation steps rather than exhaustive configuration options or expert-only constraints. |
@@ -133,6 +135,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Create a network security perimeter - PowerShell](https://learn.microsoft.com/en-us/azure/private-link/create-network-security-perimeter-powershell) | 0.20 | Quickstart showing how to create a network security perimeter using Azure PowerShell. It’s primarily a step-by-step tutorial without detailed configuration tables, limits, quotas, or product-specific error codes; it focuses on basic resource creation rather than expert-only details. |
 | [Private Link service](https://learn.microsoft.com/en-us/azure/private-link/private-link-service-overview) | 0.20 | Conceptual overview of Azure Private Link service from provider side; lacks numeric limits, config matrices, or troubleshooting details. |
 | [What is Azure Private Link?](https://learn.microsoft.com/en-us/azure/private-link/private-link-overview) | 0.20 | High-level overview of Azure Private Link features and concepts; no detailed limits, configuration tables, error codes, or product-specific decision matrices. |
-| [What is a network security perimeter?](https://learn.microsoft.com/en-us/azure/private-link/network-security-perimeter-concepts) | 0.20 | Conceptual overview of Azure Network Security Perimeter; no specific limits, configuration parameter tables, error codes, or detailed decision matrices. Primarily explains what an NSP is and its high-level behavior. |
 | [What is a private endpoint?](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview) | 0.20 | Overview of private endpoints and concepts; no detailed limits, configuration tables, or product-specific error/decision data. |
+| [What is a network security perimeter?](https://learn.microsoft.com/en-us/azure/private-link/network-security-perimeter-concepts) | 0.10 | Primarily a conceptual overview of Azure Network Security Perimeter and its purpose; no specific limits, configuration tables, error codes, or product-specific parameter details are evident in the summary. |
 | [Support and troubleshooting](https://learn.microsoft.com/en-us/azure/private-link/private-link-support-help) | - | Support/help options page without technical limits, configuration parameters, error codes, or product-specific diagnostic details. |

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-09-27'
+generated_at: '2026-12-15'
 category_descriptions:
   best-practices: Best practices for scaling, customizing models (brands, language,
     speech), using AI agents for real-time insights, and designing disaster recovery/failover
@@ -13,9 +13,9 @@ category_descriptions:
   configuration: 'Configuring Video Indexer: camera and live analysis setup, custom
     AI insights, OpenAI-based summarization, indexing options, speaker identities,
     regions, and monitoring/diagnostics.'
-  limits-quotas: Limits, quotas, formats, and language support for Video Indexer,
-    plus how to configure, monitor, and summarize live camera recording durations
-    and events.
+  limits-quotas: Limits, quotas, formats, and behaviors for Video Indexer (recording
+    durations, event summaries, language support/capabilities) and how to view/manage
+    these constraints.
   deployment: Deploying Azure AI Video Indexer via Arc extension or ARM templates,
     and creating/managing real-time extensions for live video processing and integration.
   integrations: Using Video Indexer APIs, widgets, and low-code tools to call the
@@ -27,14 +27,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure AI Video Indexer development including
   troubleshooting, best practices, decision making, limits & quotas, security, configuration,
   integrations & coding patterns, and deployment. Use when configuring live camera
-  analysis, custom AI insights, OpenAI summaries, Video Indexer APIs, or face redaction,
-  and other Azure AI Video Indexer related development tasks. Not for Azure AI Vision
-  (use azure-ai-vision), Azure AI Search (use azure-cognitive-search).
-use_when: Use when configuring live camera analysis, custom AI insights, OpenAI summaries,
-  Video Indexer APIs, or face redaction, and other Azure AI Video Indexer related
-  development tasks.
-confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Search
-  (use azure-cognitive-search).
+  analysis, custom insights, OpenAI summaries, APIs/widgets, or face redaction, and
+  other Azure AI Video Indexer related development tasks. Not for Azure AI Vision
+  (use azure-ai-vision), Azure AI Custom Vision (use azure-custom-vision), Azure AI
+  Face (use azure-face), Azure AI Document Intelligence (use azure-document-intelligence).
+use_when: Use when configuring live camera analysis, custom insights, OpenAI summaries,
+  APIs/widgets, or face redaction, and other Azure AI Video Indexer related development
+  tasks.
+confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Custom
+  Vision (use azure-custom-vision), Azure AI Face (use azure-face), Azure AI Document
+  Intelligence (use azure-document-intelligence).
 ---
 # Azure AI Video Indexer Crawl Report
 
@@ -43,13 +45,13 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Sear
 - **Total Pages**: 83
 - **Fetched**: 83
 - **Fetch Failed**: 0
-- **Classified**: 37
-- **Unclassified**: 46
+- **Classified**: 38
+- **Unclassified**: 45
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 83
+- **Updated Pages**: 3
+- **Unchanged**: 80
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-video-indexer/azure-video-indexer.csv`
 
@@ -62,12 +64,21 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Sear
 | decision-making | 4 | 4.8% |
 | deployment | 2 | 2.4% |
 | integrations | 3 | 3.6% |
-| limits-quotas | 4 | 4.8% |
+| limits-quotas | 5 | 6.0% |
 | security | 6 | 7.2% |
 | troubleshooting | 1 | 1.2% |
-| *(Unclassified)* | 46 | 55.4% |
+| *(Unclassified)* | 45 | 54.2% |
 
 ## Changes
+
+### Updated Pages
+
+- [FAQ](https://learn.microsoft.com/en-us/azure/azure-video-indexer/faq)
+  - Updated: 2025-12-18T23:08:00.000Z → 2026-12-04T07:04:00.000Z
+- [Azure AI Video Indexer enabled by Azure Arc](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/)
+  - Updated: 2026-06-16T17:09:00Z → 2026-12-04T07:04:00Z
+- [Azure AI Video Indexer documentation](https://learn.microsoft.com/en-us/azure/azure-video-indexer/cloud/)
+  - Updated: 2026-06-16T17:09:00Z → 2026-12-04T07:04:00Z
 
 ## Classified Pages
 
@@ -88,6 +99,7 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Sear
 | [Connect Logic Apps](https://learn.microsoft.com/en-us/azure/azure-video-indexer/logic-apps-connector-arm-accounts) | integrations | 0.70 | Describes using Logic Apps and Power Automate connectors with Video Indexer; likely includes connector action/trigger names, parameters, and API-specific configuration details. |
 | [Create event summary](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/live-event-summary) | limits-quotas | 0.70 | Explicitly states a numeric constraint: summaries are available for up to six-hour segments of recorded footage. This is a product-specific limit that an LLM wouldn’t know from training, fitting the limits-quotas category. |
 | [Deploy extension](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/live-extension) | deployment | 0.70 | Article on creating, updating, and deleting extensions for real-time analysis. Likely includes extension configuration options, supported real-time scenarios, and constraints tied to the Arc-enabled deployment model, which are product-specific deployment details. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/azure-video-indexer/faq) | limits-quotas | 0.70 | FAQ pages for Azure services typically include product-specific constraints (for example, maximum video length, supported file formats, indexing concurrency, region availability, and account-level quotas). These are exact behavioral and capacity details that aren't reliably known from general training data and align best with the limits-quotas category. |
 | [Language support](https://learn.microsoft.com/en-us/azure/azure-video-indexer/language-support) | limits-quotas | 0.70 | Provides comprehensive list of languages by feature; effectively a capability/limits matrix for language-related features. |
 | [Limited access features](https://learn.microsoft.com/en-us/azure/azure-video-indexer/limited-access-features) | security | 0.70 | Page describes Limited Access facial recognition features, including who is eligible, required registration and approval, and constraints on use. This is product-specific security/compliance configuration and access control guidance (eligibility, approval process) that an LLM wouldn't reliably infer from training. |
 | [Manage cameras](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/live-manage-camera) | configuration | 0.70 | Describes the Camera management page fields and editable information per camera. This is UI/setting-level configuration specific to Video Indexer’s real-time extension, matching the configuration sub-skill. |
@@ -139,7 +151,6 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Sear
 | [Detect scenes, shots & keyframes](https://learn.microsoft.com/en-us/azure/azure-video-indexer/scene-shot-keyframe-detection-insight) | 0.30 | Describes how to view and use scene, shot, and keyframe detection insights; appears more like a feature usage guide than a detailed configuration, limits, or troubleshooting reference. |
 | [Edit transcript lines](https://learn.microsoft.com/en-us/azure/azure-video-indexer/edit-transcript-lines-portal) | 0.30 | Transcript editing UI how-to; generic feature usage without product-specific configuration tables or limits. |
 | [Extract entities](https://learn.microsoft.com/en-us/azure/azure-video-indexer/named-entities-insight) | 0.30 | Named entities extraction overview; summary doesn’t indicate detailed parameters or quotas. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/azure-video-indexer/faq) | 0.30 | FAQ pages often mix conceptual answers, pricing/availability notes, and light troubleshooting, but typically lack the structured, detailed error-code mappings, configuration tables, or numeric limits required by the defined sub-skill types. This page is described only as general Q&A about Azure AI Video Indexer without clear evidence of specific limits, configuration parameters, or decision matrices. |
 | [Identify labels](https://learn.microsoft.com/en-us/azure/azure-video-indexer/labels-identification-insight) | 0.30 | Labels identification insight description; mostly conceptual and UX-level behavior. |
 | [Mark areas of interest](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/live-area-interest) | 0.30 | From the summary, this appears to be a scenario/tutorial on defining Areas of Interest in live footage and viewing counters, without mention of specific configuration tables, limits, error codes, or product-specific numeric thresholds. Likely general usage guidance rather than expert configuration, limits, or troubleshooting details. |
 | [Release notes](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/release-notes) | 0.30 | Release notes primarily list features, fixes, and known issues over time. While they may contain some technical details, they are not organized as limits, configuration references, troubleshooting mappings, or decision guidance per the defined sub-skill types, and typically serve as change logs rather than reusable expert patterns. |
@@ -148,16 +159,16 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Sear
 | [Switch tenants](https://learn.microsoft.com/en-us/azure/azure-video-indexer/switch-tenants-portal) | 0.30 | Explains how to switch tenants in the portal; mostly UI navigation without detailed configuration parameters, limits, or troubleshooting mappings. |
 | [Translate transcripts](https://learn.microsoft.com/en-us/azure/azure-video-indexer/transcription-translation-lid-insight) | 0.30 | Appears to be a conceptual/how-to description of transcription, translation, and language identification features without explicit numeric limits, configuration tables, or product-specific error/diagnostic details. |
 | [Upload and index media](https://learn.microsoft.com/en-us/azure/azure-video-indexer/upload-index-media) | 0.30 | Appears to be a how-to/tutorial for uploading and indexing media via the Azure AI Video Indexer portal with advanced settings, but no evidence of detailed limits, configuration parameter tables, error-code-based troubleshooting, or other product-specific expert data as defined in the sub-skill types. |
-| [Azure AI Video Indexer enabled by Azure Arc](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/) | 0.20 | The page description indicates a high-level overview of Azure AI Video Indexer enabled by Azure Arc, without evidence of numeric limits, configuration tables, error-code-based troubleshooting, or decision matrices. It appears to be conceptual/introductory documentation rather than detailed expert guidance. |
+| [Azure AI Video Indexer enabled by Azure Arc](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/) | 0.20 | The Arc-enabled Video Indexer documentation page is described as a general overview of the solution and its capabilities at the edge, without indication of specific limits, configuration tables, error codes, or decision matrices. It appears to be conceptual/marketing-style content rather than detailed expert knowledge. |
 | [Call APIs](https://learn.microsoft.com/en-us/azure/azure-video-indexer/video-indexer-use-apis) | 0.20 | Intro to using the API and getting credentials; summary suggests basic onboarding rather than detailed API parameter tables or product-specific configuration nuances. |
 | [Connect to other AI models](https://learn.microsoft.com/en-us/azure/azure-video-indexer/generative_ai_with_vi) | 0.20 | Describes supported generative AI models and general ways to add AI capabilities, but summary suggests a conceptual overview rather than detailed configuration tables, limits, or error-resolution content. |
 | [Insights overview](https://learn.microsoft.com/en-us/azure/azure-video-indexer/insights-overview) | 0.20 | Insights overview with links; conceptual description of insight types without detailed configs. |
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/live-analysis) | 0.20 | Overview of real-time analysis capabilities and scenarios. The summary indicates descriptive content about features, not detailed configuration parameters, limits, or troubleshooting mappings. |
 | [View closed captions](https://learn.microsoft.com/en-us/azure/azure-video-indexer/view-closed-captions) | 0.20 | How-to UI usage for viewing captions; no product-specific limits, configs, or error mappings. |
 | [What is VI enabled by Azure Arc?](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/azure-video-indexer-enabled-by-arc-overview) | 0.20 | High-level overview of Azure AI Video Indexer enabled by Arc; no specific limits, configuration tables, error codes, or product-specific numeric thresholds. |
-| [Azure AI Video Indexer documentation](https://learn.microsoft.com/en-us/azure/azure-video-indexer/cloud/) | 0.10 | Landing/overview page for Azure AI Video Indexer; describes what the service is and high-level capabilities without specific limits, configuration parameters, error codes, or decision matrices. |
 | [Create prompts](https://learn.microsoft.com/en-us/azure/azure-video-indexer/prompt-overview) | 0.10 | Conceptual overview of using LLM prompts with Video Indexer; describes capabilities and scenarios but not detailed configuration options, limits, or troubleshooting mappings. |
 | [Release notes](https://learn.microsoft.com/en-us/azure/azure-video-indexer/release-notes) | 0.10 | Release notes index/landing page; summary indicates it just links to updates rather than containing detailed technical guidance itself. |
 | [Summaries overview](https://learn.microsoft.com/en-us/azure/azure-video-indexer/text-summarization-overview) | 0.10 | High-level overview of textual summarization capabilities and use cases without specific limits, configuration parameters, error codes, or product-specific decision matrices. |
 | [Try web portal](https://learn.microsoft.com/en-us/azure/azure-video-indexer/try-vi-web-portal-quickstart) | 0.10 | Quickstart walkthrough for using the web portal; focuses on basic usage steps, not detailed configuration, limits, or troubleshooting data. |
 | [What is Azure AI Video Indexer (VI)?](https://learn.microsoft.com/en-us/azure/azure-video-indexer/video-indexer-overview) | 0.10 | High-level overview of Azure AI Video Indexer capabilities and deployment options without specific limits, configuration parameters, or detailed patterns. |
+| [Azure AI Video Indexer documentation](https://learn.microsoft.com/en-us/azure/azure-video-indexer/cloud/) | - | Landing/overview page for Azure AI Video Indexer; description is conceptual and marketing-style without specific limits, configuration parameters, error codes, or decision matrices. |

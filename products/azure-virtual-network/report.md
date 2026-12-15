@@ -1,54 +1,54 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
   decision-making: 'Guidance on choosing VNet-related options: MANA support for VM
     sizes, upgrading Basic to Standard public IPs, routing preference and unmetered
     CDN traffic, cost trade-offs, and VNet integration for isolation.'
-  configuration: 'Configuring Azure Virtual Network components: IPs (public/private/IPv4/IPv6),
-    routing, peering, DNS, MTU, DHCP, monitoring, Azure CNI, and gateway/firewall/load
-    balancer settings.'
+  configuration: 'Configuring Azure virtual networks: IPs, routing, peering, DNS,
+    MTU, DHCP, public IP/SNAT, IPv4/IPv6 prefixes, monitoring, and network adapters/CNI
+    for VMs and Kubernetes.'
   limits-quotas: 'Network resource limits and behaviors for Azure VMs/VNets: accelerated
     networking support, public IP quotas, VM throughput caps, and Virtual Network
     scale/performance constraints.'
   best-practices: 'Designing secure, high-performance VNets: NSG rule patterns, traffic
     flow, VM throughput tuning, TCP/IP optimization, and secure use of VNet service
     endpoints.'
+  architecture-patterns: 'Designing Azure VNet architectures: IPv6-only peering for
+    overlapping VNets, subnet extension for migrations, hybrid two-tier app layouts,
+    and overall topology/connectivity planning.'
   deployment: Guidance for upgrading Azure Basic public IP addresses to Standard SKU,
     including requirements, steps, and considerations for network resources and downtime.
   security: 'Securing Virtual Networks: network policies, encryption, service tags,
     service endpoint policies, and applying Azure Policy/security controls to VNets
     and Kubernetes traffic.'
-  architecture-patterns: 'Designing VNet architectures: subnet extension for migrations,
-    VNet peering, hybrid two-tier apps, traffic mirroring with TAP, topology planning,
-    and custom routing options.'
 skill_description: Expert knowledge for Azure Virtual Network development including
   best practices, decision making, architecture & design patterns, limits & quotas,
-  security, configuration, and deployment. Use when configuring IPs/routing, VNet
-  peering, NSGs/service endpoints, gateways/firewalls, or upgrading Basic to Standard
-  IPs, and other Azure Virtual Network related development tasks. Not for Azure Networking
-  (use azure-networking), Azure Virtual Network Manager (use azure-virtual-network-manager),
-  Azure Virtual WAN (use azure-virtual-wan), Azure Route Server (use azure-route-server).
-use_when: Use when configuring IPs/routing, VNet peering, NSGs/service endpoints,
-  gateways/firewalls, or upgrading Basic to Standard IPs, and other Azure Virtual
-  Network related development tasks.
-confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtual
-  Network Manager (use azure-virtual-network-manager), Azure Virtual WAN (use azure-virtual-wan),
-  Azure Route Server (use azure-route-server).
+  security, configuration, and deployment. Use when configuring VNet peering/DNS,
+  public IP/SNAT, NSGs/service endpoints, IPv6/overlap, or VM throughput limits, and
+  other Azure Virtual Network related development tasks. Not for Azure Virtual Network
+  Manager (use azure-virtual-network-manager), Azure Virtual WAN (use azure-virtual-wan),
+  Azure VPN Gateway (use azure-vpn-gateway), Azure ExpressRoute (use azure-expressroute).
+use_when: Use when configuring VNet peering/DNS, public IP/SNAT, NSGs/service endpoints,
+  IPv6/overlap, or VM throughput limits, and other Azure Virtual Network related development
+  tasks.
+confusable_not_for: Not for Azure Virtual Network Manager (use azure-virtual-network-manager),
+  Azure Virtual WAN (use azure-virtual-wan), Azure VPN Gateway (use azure-vpn-gateway),
+  Azure ExpressRoute (use azure-expressroute).
 ---
 # Azure Virtual Network Crawl Report
 
 ## Summary
 
-- **Total Pages**: 132
-- **Fetched**: 132
+- **Total Pages**: 134
+- **Fetched**: 134
 - **Fetch Failed**: 0
-- **Classified**: 57
-- **Unclassified**: 75
+- **Classified**: 60
+- **Unclassified**: 74
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 132
+- **New Pages**: 2
+- **Updated Pages**: 6
+- **Unchanged**: 126
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-virtual-network/azure-virtual-network.csv`
 
@@ -56,16 +56,36 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 3 | 2.3% |
-| best-practices | 5 | 3.8% |
-| configuration | 32 | 24.2% |
+| architecture-patterns | 4 | 3.0% |
+| best-practices | 5 | 3.7% |
+| configuration | 34 | 25.4% |
 | decision-making | 6 | 4.5% |
-| deployment | 1 | 0.8% |
+| deployment | 1 | 0.7% |
 | limits-quotas | 4 | 3.0% |
 | security | 6 | 4.5% |
-| *(Unclassified)* | 75 | 56.8% |
+| *(Unclassified)* | 74 | 55.2% |
 
 ## Changes
+
+### New Pages
+
+- [Configure IPv6-only peering](https://learn.microsoft.com/en-us/azure/virtual-network/configure-ipv6-only-vnet-peering)
+- [Enable Guest RDMA (Preview) on Azure Boost VMs](https://learn.microsoft.com/en-us/azure/virtual-network/guest-rdma)
+
+### Updated Pages
+
+- [Virtual network routing appliance](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-routing-appliance-overview)
+  - Updated: 2026-08-27T08:00:00.000Z → 2026-11-24T23:14:00.000Z
+- [Traffic routing](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-udr-overview)
+  - Updated: 2026-03-31T08:00:00.000Z → 2026-11-24T08:00:00.000Z
+- [Create a routing appliance](https://learn.microsoft.com/en-us/azure/virtual-network/how-to-create-virtual-network-routing-appliance)
+  - Updated: 2026-08-19T08:00:00.000Z → 2026-11-24T23:14:00.000Z
+- [Virtual network peering](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-peering-overview)
+  - Updated: 2026-10-20T05:13:00.000Z → 2026-11-03T08:00:00.000Z
+- [Route network traffic](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-create-route-table)
+  - Updated: 2026-02-11T06:12:00.000Z → 2026-11-24T23:14:00.000Z
+- [MANA on Network Virtual Appliances (NVAs) for existing VM sizes](https://learn.microsoft.com/en-us/azure/virtual-network/accelerated-networking-mana-network-virtual-appliance-opt-out)
+  - Updated: 2026-08-06T22:11:00.000Z → 2026-12-09T23:08:00.000Z
 
 ## Classified Pages
 
@@ -83,14 +103,17 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 | [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/virtual-network/policy-reference) | configuration | 0.70 | Index of built-in policy definitions; each policy has a specific name, effect, and conditions that are product-specific configuration artifacts. |
 | [Azure services network isolation](https://learn.microsoft.com/en-us/azure/virtual-network/vnet-integration-for-azure-services) | decision-making | 0.70 | Compares private endpoints, service endpoints, and dedicated deployments for isolation; helps decide which integration method to use for different services and scenarios. |
 | [Concepts and best practices](https://learn.microsoft.com/en-us/azure/virtual-network/concepts-and-best-practices) | best-practices | 0.70 | Explicitly includes best practices for address spaces, subnets, regions, and security; product-specific design recommendations. |
+| [Configure IPv6-only peering](https://learn.microsoft.com/en-us/azure/virtual-network/configure-ipv6-only-vnet-peering) | architecture-patterns | 0.70 | Describes a product-specific peering pattern (IPv6-only peering) for dual-stack VNets with overlapping IPv4 ranges, including when to use it and how it differs from standard peering. This is a specialized Azure networking design pattern rather than generic IPv6 knowledge. |
 | [Configure advertised gateway prefixes](https://learn.microsoft.com/en-us/azure/virtual-network/how-to-advertised-gateway-prefixes) | configuration | 0.70 | Operational how-to for a specific Azure Virtual Network feature (summarizedGatewayPrefixes). Likely includes exact property names, required formats (CIDR), and portal fields unique to this feature. This is product-specific configuration rather than generic networking knowledge. |
 | [Configure subnet peering](https://learn.microsoft.com/en-us/azure/virtual-network/how-to-configure-subnet-peering) | configuration | 0.70 | How-to page for subnet peering likely includes product-specific configuration steps, required settings, and options (e.g., which subnets can be selected, flags like 'allow forwarded traffic', 'use remote gateways'), which are detailed configuration parameters unique to Azure Virtual Network rather than generic concepts. |
+| [Create a routing appliance](https://learn.microsoft.com/en-us/azure/virtual-network/how-to-create-virtual-network-routing-appliance) | configuration | 0.70 | Described as a how-to for creating and configuring standalone routing appliances and shared capacity pools using portal, PowerShell, and CLI. This implies product-specific configuration steps and parameters (for shared capacity, appliance settings, eligibility), which go beyond generic knowledge and align with configuration-focused expert details. |
 | [Deploy a DHCP server on an Azure VM](https://learn.microsoft.com/en-us/azure/virtual-network/how-to-dhcp-azure) | configuration | 0.70 | Describes Azure-specific DHCP relay behavior (no broadcasts) and detailed port/protocol requirements plus configuration steps for a highly available DHCP server in Azure, including product-specific networking constraints. |
 | [Deploy container networking](https://learn.microsoft.com/en-us/azure/virtual-network/deploy-container-networking) | configuration | 0.70 | Page is a how-to for deploying the Azure Virtual Network CNI plug-in into VMs/Kubernetes clusters. These CNI deployment docs typically include plugin-specific configuration files, parameter names, and required values (for example, networkPlugin=azure, subnet CIDRs, IP allocation settings) that are unique to Azure CNI and not just generic Kubernetes knowledge. This matches the configuration category: product-specific settings and parameters with allowed values. |
 | [Disable peering route propagation](https://learn.microsoft.com/en-us/azure/virtual-network/configure-disable-peering-route-propagation) | configuration | 0.70 | The article describes a specific Azure Virtual Network feature (disabling peering route propagation) and shows how to configure it via portal, CLI, and PowerShell. It focuses on a product-specific setting that controls system-generated IPv4/IPv6 peering routes for subnets associated with a route table, including its behavior, benefits, and limitations. This is detailed configuration knowledge about a relatively new/public preview capability that isn't generic networking theory, so it qualifies as expert configuration knowledge rather than conceptual overview. |
+| [Enable Guest RDMA (Preview) on Azure Boost VMs](https://learn.microsoft.com/en-us/azure/virtual-network/guest-rdma) | configuration | 0.70 | Covers enabling Guest RDMA on Azure Boost VMs, including Linux requirements, ARM template setup, supported VM sizes, and live migration guidance. This involves product-specific configuration parameters and supported-size details that go beyond generic RDMA concepts. |
 | [Firewall](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-firewall) | configuration | 0.70 | The article describes how to manage public IP addresses for Azure Firewall, including creating a firewall with an existing public IP, changing IP configuration, and adding IP configurations. This is product-specific configuration guidance for Azure Firewall public IP usage, likely including specific setting names and constraints, fitting the configuration sub-skill. |
 | [Linux VMs](https://learn.microsoft.com/en-us/azure/virtual-network/accelerated-networking-mana-linux) | configuration | 0.70 | Page is a how-to for enabling and using MANA on Linux VMs, with product-specific configuration steps and options (adapter usage, VM/network requirements). It goes beyond conceptual overview into concrete setup details, but is focused on configuring the adapter rather than limits, architecture, or troubleshooting. |
-| [MANA on Network Virtual Appliances (NVAs) for existing VM sizes](https://learn.microsoft.com/en-us/azure/virtual-network/accelerated-networking-mana-network-virtual-appliance-opt-out) | configuration | 0.70 | Describes how to use Azure Policy to manage MANA deployments and opt-out behavior for NVAs on existing VM series. This implies product-specific configuration options and policy parameters controlling whether NVAs run on MANA-capable hardware, which fits the configuration sub-skill (specific settings and policy-based controls). |
+| [MANA on Network Virtual Appliances (NVAs) for existing VM sizes](https://learn.microsoft.com/en-us/azure/virtual-network/accelerated-networking-mana-network-virtual-appliance-opt-out) | configuration | 0.70 | Explains how to control MANA behavior for NVAs on existing VM series, including use of the LegacyVMNVA tag and Azure Policy. This is product-specific configuration guidance with concrete tag names and policy usage, not generic networking advice. |
 | [MANA support for existing VM sizes](https://learn.microsoft.com/en-us/azure/virtual-network/accelerated-networking-mana-existing-sizes) | decision-making | 0.70 | Targets customers on existing VM sizes and discusses differing benefits versus newer VM series. This kind of content typically includes SKU/series-specific guidance or matrices indicating which VM sizes support MANA and how they benefit, helping users choose VM series or plan migrations. That aligns best with decision-making (tier/SKU selection and migration considerations). |
 | [Manage public IP addresses](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/virtual-network-public-ip-address) | configuration | 0.70 | Page is a how-to for creating and managing Azure public IP resources and includes product-specific configurable settings (SKU, allocation method, association behavior, etc.). These are concrete configuration options unique to Azure Virtual Network public IPs rather than generic networking concepts. |
 | [Monitor data reference](https://learn.microsoft.com/en-us/azure/virtual-network/monitor-virtual-network-reference) | configuration | 0.70 | Monitoring reference pages for Azure services usually enumerate all metrics, logs, dimensions, and categories with exact names, units, and sometimes value ranges (for example, metric names, log table names, and category identifiers) that an LLM is unlikely to know reliably from training. This is structured, product-specific reference data that fits configuration-like knowledge for monitoring/diagnostics. |
@@ -175,7 +198,6 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 | [Configure virtual network TAP - Azure portal](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-virtual-network-tap-portal) | 0.30 | Portal tutorial for TAP creation; mainly step-by-step without clear indication of full configuration reference. |
 | [Connect virtual networks](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-connect-virtual-networks) | 0.30 | Step-by-step tutorial for creating VNet peering; no limits tables, error codes, or product-specific configuration matrices beyond generic portal/CLI steps. |
 | [Container networking](https://learn.microsoft.com/en-us/azure/virtual-network/container-networking-overview) | 0.30 | Conceptual overview of container networking with Azure CNI; high-level explanation without detailed config parameters or limits. |
-| [Create a routing appliance](https://learn.microsoft.com/en-us/azure/virtual-network/how-to-create-virtual-network-routing-appliance) | 0.30 | A how-to guide for creating a routing appliance in the Azure portal. Based on the summary, it focuses on step-by-step creation and general GA status, without exposing detailed configuration parameter tables, limits, or troubleshooting error-code mappings. |
 | [Create a virtual machine with static private IP](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/virtual-networks-static-private-ip) | 0.30 | Explains static private IP assignment for a VM; no explicit numeric limits, config parameter tables, or troubleshooting mappings. |
 | [Create and associate service endpoint policies](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-service-endpoint-policies) | 0.30 | How-to for creating and associating service endpoint policies; primarily procedural without detailed config parameter tables or troubleshooting mappings. |
 | [Create public IP address - Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/create-public-ip-cli) | 0.30 | Quickstart using Azure CLI to create public IP; standard tutorial content without detailed parameter reference or limits. |
@@ -190,8 +212,7 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-encryption-overview) | 0.30 | Appears to be a conceptual/overview page describing what Virtual Network encryption is and where it applies (VMs, scale sets, peered VNets). The summary does not indicate specific configuration parameters, limits, error codes, or detailed security configuration (such as RBAC roles or exact settings). It reads as a feature overview rather than expert-level configuration, limits, or troubleshooting content. |
 | [Public IP prefix](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/public-ip-address-prefix) | 0.30 | From the summary, the page is a conceptual description of what a public IP address prefix is and how to create it. It does not clearly indicate specific numeric limits, configuration parameter tables, or other detailed constraints; it appears to be an overview of the concept and basic usage. |
 | [Restrict network access to PaaS resources](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-restrict-network-access-to-resources) | 0.30 | Tutorial for restricting access with service endpoints; mostly wizard-driven steps, not deep configuration or troubleshooting content. |
-| [Route network traffic](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-create-route-table) | 0.30 | Route table tutorial showing how to create custom routes; no detailed routing limits, decision matrices, or troubleshooting mappings. |
-| [Traffic routing](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-udr-overview) | 0.30 | Appears to be a conceptual overview of Azure virtual network routing and user-defined routes; summary does not indicate specific numeric limits, configuration parameter tables, or error-code-based troubleshooting. Likely explains how routing works rather than providing expert-only configuration or limits. |
+| [Route network traffic](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-create-route-table) | 0.30 | Tutorial-style guidance on creating and using Azure route tables; likely step-by-step UI/portal instructions without detailed limits, quotas, or product-specific configuration tables. No indication of error codes, RBAC role lists, or decision matrices. |
 | [View and modify hostnames](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-viewing-and-modifying-hostnames) | 0.30 | Basic instructions for viewing and changing hostnames; not a deep configuration reference or pattern. |
 | [Configure Routing Preference for an AKS cluster](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/routing-preference-azure-kubernetes-service-cli) | 0.28 | Tutorial for AKS routing preference via CLI; focuses on how-to steps, not on limits, detailed configuration tables, or troubleshooting. |
 | [Configure internet routing preference for a virtual machine](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-routing-preference-virtual-machine) | 0.28 | Tutorial on configuring routing preference for a VM; procedural guidance without detailed numeric thresholds, limits, or troubleshooting mappings. |
@@ -202,9 +223,10 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 | [Create public IP prefix - PowerShell](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/create-public-ip-prefix-powershell) | 0.20 | Quickstart focused on creating a public IP prefix with PowerShell; it appears to be a step-by-step tutorial without tables of limits, quotas, configuration matrices, or product-specific error codes. No clear expert-only numeric constraints or specialized troubleshooting/decision guidance are indicated in the summary. |
 | [Create public IP prefix - Terraform](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/create-public-ip-prefix-terraform) | 0.20 | Quickstart Terraform tutorial for creating a public IP prefix; focuses on basic creation/change/delete workflow without detailed configuration parameter tables, limits, or troubleshooting content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-tap-overview) | 0.20 | Page is an overview of Azure virtual network TAP with conceptual description and partner mention; no detailed limits, configuration tables, error codes, or product-specific numeric constraints are evident from the summary. |
-| [Virtual network peering](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-peering-overview) | 0.20 | Page is an overview of Azure Virtual Network peering explaining how it works and its benefits; the summary does not indicate specific limits, configuration parameters, or decision matrices that would qualify as expert knowledge. |
-| [Virtual network routing appliance](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-routing-appliance-overview) | 0.20 | Primarily a conceptual/marketing-style overview of routing appliances with no detailed limits, configuration tables, error codes, or decision matrices. It describes what the feature is and its benefits, but not product-specific parameters, quotas, or troubleshooting mappings. |
 | [What is Azure Virtual Network IP Services?](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/ip-services-overview) | 0.20 | High-level overview of IP services; no indication of numeric limits, detailed settings tables, or troubleshooting content. |
 | [What is Azure Virtual Network?](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview) | 0.20 | High-level overview of Azure Virtual Network concepts and capabilities without detailed limits, configs, or error mappings. |
 | [Create a virtual network](https://learn.microsoft.com/en-us/azure/virtual-network/quickstart-create-virtual-network) | 0.10 | Quickstart tutorial showing multiple ways to create a virtual network and related resources; it is step-by-step how-to content without detailed limits, configuration parameter tables, error-code troubleshooting, or decision matrices. No product-specific expert details beyond what a generic LLM would already know. |
 | [Support and troubleshooting](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-support-help) | - | Support/help options page; no product-specific limits, configuration parameters, error codes, or decision matrices. Primarily guidance on where to get assistance, not expert technical content. |
+| [Traffic routing](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-udr-overview) | - | Article describes how Azure routes virtual network traffic and user-defined routes conceptually; summary does not show concrete numeric limits, config tables, or troubleshooting mappings, so it is primarily conceptual routing guidance. |
+| [Virtual network peering](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-peering-overview) | - | Virtual network peering overview that explains how peering works, its benefits, and types of peering. Summary suggests conceptual content without detailed limits, configuration tables, or troubleshooting/error-code mappings. |
+| [Virtual network routing appliance](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-routing-appliance-overview) | - | High-level overview of Azure Virtual Network routing appliances; summary indicates conceptual description of what the appliance is and its benefits, without specific limits, configuration parameters, error codes, or decision matrices. |

@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
-  integrations: APIs, CLI, and Python SDK for automating CycleCloud, plus patterns
-    to integrate schedulers, monitoring, storage, events, and remote desktop tools
-    with CycleCloud clusters.
+  integrations: APIs, CLI, Python SDK, and config patterns for integrating CycleCloud
+    with schedulers (Slurm, Grid Engine, HTCondor, LSF, OpenPBS, HPC Pack), monitoring,
+    events, and storage.
   configuration: 'Designing and configuring CycleCloud clusters: templates, nodearrays,
     networking, storage, autoscaling, Slurm/Open OnDemand, deployment, CLI, proxies,
     monitoring, and customization.'
@@ -23,31 +23,32 @@ category_descriptions:
     health, Slurm 4 issues, and locating/logging detailed diagnostics for common errors.
 skill_description: Expert knowledge for Azure CycleCloud development including troubleshooting,
   best practices, decision making, architecture & design patterns, security, configuration,
-  integrations & coding patterns, and deployment. Use when automating CycleCloud via
-  API/CLI/SDK, configuring Slurm clusters, tuning HB/HC VMs, or securing access, and
-  other Azure CycleCloud related development tasks. Not for Azure Batch (use azure-batch),
-  Azure HDInsight (use azure-hdinsight), Azure Databricks (use azure-databricks),
-  Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
-use_when: Use when automating CycleCloud via API/CLI/SDK, configuring Slurm clusters,
-  tuning HB/HC VMs, or securing access, and other Azure CycleCloud related development
+  integrations & coding patterns, and deployment. Use when building Azure CycleCloud
+  HPC clusters with Slurm, autoscaling nodearrays, HB/HC VMs, and Python/CLI APIs,
+  and other Azure CycleCloud related development tasks. Not for Azure Batch (use azure-batch),
+  Azure HDInsight (use azure-hdinsight), Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
+  Azure Virtual Machines (use azure-virtual-machines).
+use_when: Use when building Azure CycleCloud HPC clusters with Slurm, autoscaling
+  nodearrays, HB/HC VMs, and Python/CLI APIs, and other Azure CycleCloud related development
   tasks.
 confusable_not_for: Not for Azure Batch (use azure-batch), Azure HDInsight (use azure-hdinsight),
-  Azure Databricks (use azure-databricks), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
+  Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Virtual Machines
+  (use azure-virtual-machines).
 ---
 # Azure CycleCloud Crawl Report
 
 ## Summary
 
-- **Total Pages**: 124
-- **Fetched**: 124
+- **Total Pages**: 125
+- **Fetched**: 125
 - **Fetch Failed**: 0
 - **Classified**: 99
-- **Unclassified**: 25
+- **Unclassified**: 26
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 124
+- **New Pages**: 1
+- **Updated Pages**: 3
+- **Unchanged**: 121
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cyclecloud/azure-cyclecloud.csv`
 
@@ -57,15 +58,28 @@ confusable_not_for: Not for Azure Batch (use azure-batch), Azure HDInsight (use 
 |------|-------|------------|
 | architecture-patterns | 3 | 2.4% |
 | best-practices | 2 | 1.6% |
-| configuration | 45 | 36.3% |
+| configuration | 45 | 36.0% |
 | decision-making | 7 | 5.6% |
 | deployment | 7 | 5.6% |
-| integrations | 17 | 13.7% |
-| security | 12 | 9.7% |
+| integrations | 17 | 13.6% |
+| security | 12 | 9.6% |
 | troubleshooting | 6 | 4.8% |
-| *(Unclassified)* | 25 | 20.2% |
+| *(Unclassified)* | 26 | 20.8% |
 
 ## Changes
+
+### New Pages
+
+- [8.11.0 Release Notes](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes/8-11-0?view=cyclecloud-8)
+
+### Updated Pages
+
+- [Previous Release - 2026.09.02](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes/ccws/2026-09-02?view=cyclecloud-8)
+  - Updated: 2026-09-01T22:21:00.000Z → 2026-09-02T08:00:00.000Z
+- [REST API Reference](https://learn.microsoft.com/en-us/azure/cyclecloud/api?view=cyclecloud-8)
+  - Updated: 2026-06-19T08:00:00.000Z → 2026-06-21T11:40:00.000Z
+- [Current Release - v8.x](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes?view=cyclecloud-8)
+  - Updated: 2026-10-21T08:00:00.000Z → 2026-11-25T08:00:00.000Z
 
 ## Classified Pages
 
@@ -100,7 +114,7 @@ confusable_not_for: Not for Azure Batch (use azure-batch), Azure HDInsight (use 
 | [Grid Engine](https://learn.microsoft.com/en-us/azure/cyclecloud/gridengine?view=cyclecloud-8) | integrations | 0.78 | Details how to enable Grid Engine via run_list and describes master/execute node roles in CycleCloud-specific templates. |
 | [HT Condor](https://learn.microsoft.com/en-us/azure/cyclecloud/htcondor?view=cyclecloud-8) | integrations | 0.78 | Describes HTCondor roles (central manager, schedulers, execute nodes) and how to enable via run_list in CycleCloud. |
 | [OpenPBS](https://learn.microsoft.com/en-us/azure/cyclecloud/openpbs?view=cyclecloud-8) | integrations | 0.78 | Scheduler integration guide with cluster type, configuration steps, and supported features is a product-specific integration pattern. |
-| [REST API Reference](https://learn.microsoft.com/en-us/azure/cyclecloud/api?view=cyclecloud-8) | integrations | 0.78 | REST API reference with endpoint paths, parameters, and response schemas is product-specific integration detail beyond generic LLM knowledge. |
+| [REST API Reference](https://learn.microsoft.com/en-us/azure/cyclecloud/api?view=cyclecloud-8) | integrations | 0.78 | As an API reference, this page lists concrete REST endpoints, request/response schemas, and parameter names specific to Azure CycleCloud. These product-specific API details (paths, parameter keys, expected formats) are not generally known from training and directly support programmatic integration patterns. |
 | [Security Best Practices](https://learn.microsoft.com/en-us/azure/cyclecloud/concepts/security-best-practices?view=cyclecloud-8) | best-practices | 0.78 | Page is explicitly a security best-practices guide for Azure CycleCloud, with concrete product-specific recommendations (for example, how to configure CycleCloud security, operational tips, and likely specific settings and gotchas). This aligns with the best-practices sub-skill; it goes beyond generic security theory and focuses on how to securely deploy and operate this specific service. |
 | [Configure ThinLinc with Open OnDemand](https://learn.microsoft.com/en-us/azure/cyclecloud/how-to/ccws/configure-thinlinc?view=cyclecloud-8) | integrations | 0.76 | Explains how to deploy and validate the Cendio ThinLinc integration with Open OnDemand in CycleCloud Workspace for Slurm. This is a concrete integration scenario with product-specific configuration and validation steps for connecting multiple systems, matching the integrations sub-skill. |
 | [Slurm 3.0 Scheduler Integration](https://learn.microsoft.com/en-us/azure/cyclecloud/slurm-3?view=cyclecloud-8) | integrations | 0.76 | Covers updated Slurm 3.0 functionality and configuration in CycleCloud, including new integration behaviors. |
@@ -182,10 +196,10 @@ confusable_not_for: Not for Azure Batch (use azure-batch), Azure HDInsight (use 
 | [CycleCloud Packages](https://learn.microsoft.com/en-us/azure/cyclecloud/packages?view=cyclecloud-8) | 0.40 | Release package download locations and formats are more distribution info than deep technical expert knowledge per the defined categories. |
 | [Start a Cluster](https://learn.microsoft.com/en-us/azure/cyclecloud/how-to/start-cluster?view=cyclecloud-8) | 0.40 | How-to for starting clusters via UI/CLI and describing orchestration flow; no detailed configuration tables, limits, or product-specific error mappings. |
 | [Terminate a Cluster](https://learn.microsoft.com/en-us/azure/cyclecloud/how-to/terminate-cluster?view=cyclecloud-8) | 0.40 | Describes termination behavior and states conceptually; lacks specific configuration parameters, limits, or structured troubleshooting content. |
+| [8.11.0 Release Notes](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes/8-11-0?view=cyclecloud-8) | 0.30 | Individual release notes page likely focuses on new features and fixes but, based on the summary, does not clearly expose structured limits, configuration tables, error-code mappings, or other detailed expert patterns required by the defined sub-skill types. |
 | [8.9.1 Release Notes](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes/8-9-1?view=cyclecloud-8) | 0.30 | Per-version release notes typically describe new features and resolved issues but rarely include structured limits/quotas, configuration tables, or error-code-based troubleshooting; no evidence of such expert-knowledge patterns in the summary. |
 | [8.9.3 Release Notes](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes/8-9-3?view=cyclecloud-8) | 0.30 | The individual release notes page for v8.9.3 is described only as listing new features, enhancements, and resolved issues, with a note about security-related fixes. Without evidence of detailed configuration values, limits, or troubleshooting mappings, it is primarily change-log/marketing-style information rather than reusable expert operational knowledge for the skill system. |
 | [Cost & Usage Tracking](https://learn.microsoft.com/en-us/azure/cyclecloud/concepts/usage-tracking?view=cyclecloud-8) | 0.30 | High-level description of cost and usage tracking; summary does not indicate specific configuration parameters, limits, or decision matrices. |
-| [Current Release - v8.x](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes?view=cyclecloud-8) | 0.30 | High-level release notes index summarizing versions; no indication of detailed limits, configs, error codes, or other structured expert data per sub-skill definitions. |
 | [Deploy CycleCloud Workspace for Slurm](https://learn.microsoft.com/en-us/azure/cyclecloud/qs-deploy-ccws?view=cyclecloud-8) | 0.30 | Quickstart deployment guide for Workspace for Slurm via Marketplace; procedural steps without deep configuration matrices, limits, or specialized troubleshooting. |
 | [Install - via Marketplace](https://learn.microsoft.com/en-us/azure/cyclecloud/qs-install-marketplace?view=cyclecloud-8) | 0.30 | Quickstart for installing via Marketplace; mostly step-by-step provisioning with generic commands and no detailed config tables, limits, or product-specific best-practice nuances. |
 | [User Management](https://learn.microsoft.com/en-us/azure/cyclecloud/concepts/user-management?view=cyclecloud-8) | 0.30 | Explains user types and general management; likely procedural UI steps without detailed RBAC role names or security configuration parameters. |
@@ -193,7 +207,8 @@ confusable_not_for: Not for Azure Batch (use azure-batch), Azure HDInsight (use 
 | [Create a Cluster](https://learn.microsoft.com/en-us/azure/cyclecloud/how-to/create-cluster?view=cyclecloud-8) | 0.20 | Page appears to be a how-to guide for creating clusters via CLI or web UI from templates. Based on the summary, it likely focuses on procedural steps rather than detailed configuration tables, limits, error codes, or product-specific best practices with quantified impact. No indication of numerical limits, RBAC roles, or decision matrices, so it doesn't meet the expert-knowledge criteria for any sub-skill type. |
 | [Create a Cluster](https://learn.microsoft.com/en-us/azure/cyclecloud/tutorials/tutorial?view=cyclecloud-8) | 0.20 | Tutorial/learning path style content for first cluster creation; likely step-by-step but not focused on detailed limits, configs tables, or troubleshooting matrices. |
 | [Current Release - 2026.10.23](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes/ccws/2026-10-23?view=cyclecloud-8) | 0.20 | Release notes summary; provided snippet doesn't show concrete limits, configs, error codes, or other structured expert details. Without access to specific numeric limits, configuration tables, or troubleshooting mappings, it doesn't clearly match any sub-skill type. |
-| [Previous Release - 2026.09.02](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes/ccws/2026-09-02?view=cyclecloud-8) | 0.20 | Similar CycleCloud Workspace for Slurm release notes; the description indicates high-level new features and issues, but no visible expert content such as limits, configuration parameter tables, or error-code-based troubleshooting. |
+| [Current Release - v8.x](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes?view=cyclecloud-8) | 0.20 | High-level release notes index summarizing versions and current release; does not indicate detailed technical limits, configuration parameters, error codes, or other expert-level specifics. Primarily navigational/overview content. |
+| [Previous Release - 2026.09.02](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes/ccws/2026-09-02?view=cyclecloud-8) | 0.20 | Release notes summary for a specific CycleCloud Workspace for Slurm version; description indicates new features and open issues but does not mention specific limits, configuration parameters, error codes, or other detailed technical data that match any sub-skill detection criteria. |
 | [Clusters & Nodes](https://learn.microsoft.com/en-us/azure/cyclecloud/concepts/clusters?view=cyclecloud-8) | 0.10 | Conceptual explanation of clusters, nodes, and templates; no indication of configuration tables, limits, or troubleshooting content. |
 | [Core](https://learn.microsoft.com/en-us/azure/cyclecloud/concepts/core?view=cyclecloud-8) | 0.10 | Conceptual architecture overview of HPC and CycleCloud core concepts without product-specific numeric thresholds, configs, or error mappings. |
 | [Scheduling](https://learn.microsoft.com/en-us/azure/cyclecloud/concepts/scheduling?view=cyclecloud-8) | 0.10 | Scheduling concepts and autoscaling overview; describes REST API and Python library at a high level, not detailed config or error handling. |

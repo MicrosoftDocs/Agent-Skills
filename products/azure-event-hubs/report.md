@@ -1,22 +1,22 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
   integrations: Patterns and code for integrating Event Hubs with .NET, Kafka (clients,
     Streams, Connect, Debezium), Flink, Spark, Akka, schema/JSON registry, and adding
     metadata or managing hubs programmatically
-  troubleshooting: 'Diagnosing and fixing Event Hubs errors: Kafka/AMQP issues, .NET
-    and ARM exceptions, auth failures, Blob checkpoint problems, and connectivity
-    troubleshooting.'
+  troubleshooting: 'Diagnosing and fixing Event Hubs issues: Kafka migration/clients,
+    AMQP and .NET exceptions, ARM errors, auth failures, blob checkpoint problems,
+    connectivity and consumer errors.'
   decision-making: Guidance on choosing Event Hubs tiers, auto-inflate settings, geo-replication
     modes, and planning migrations from Apache Kafka to Event Hubs.
-  security: 'Securing Event Hubs: auth with Entra ID/managed identities/SAS, RBAC,
-    encryption and CMK, TLS settings, and network controls (firewalls, VNets, Private
-    Link, NSP, policy/compliance).'
+  security: Authentication, authorization, encryption, TLS, and network access control
+    for Event Hubs, including Entra ID, SAS, managed identities, firewalls, VNets,
+    Private Link, and compliance policies.
   limits-quotas: Event Hubs limits, quotas, and tier differences; max message sizes,
     capture intervals, platform behaviors, and governance via application groups.
   configuration: 'Configuring Event Hubs behavior: partitions, retention, cleanup,
-    geo-DR, replication, log compaction, Avro capture, monitoring, app groups, and
-    using the local emulator.'
+    geo-replication, emulator, DNS, metrics/logs, Avro capture, application groups,
+    and log compaction.'
   architecture-patterns: 'Patterns and guidance for Event Hubs reliability: availability/consistency
     design, geo-disaster recovery, and building/operating replication tasks (often
     with Azure Functions).'
@@ -29,32 +29,31 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Event Hubs development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  using Kafka clients, Flink/Spark, geo-replication, Entra ID/RBAC auth, or Event
-  Hubs Capture/Avro, and other Azure Event Hubs related development tasks. Not for
-  Azure Service Bus (use azure-service-bus), Azure Event Grid (use azure-event-grid),
-  Azure Notification Hubs (use azure-notification-hubs), Azure Web PubSub (use azure-web-pubsub).
-use_when: Use when using Kafka clients, Flink/Spark, geo-replication, Entra ID/RBAC
-  auth, or Event Hubs Capture/Avro, and other Azure Event Hubs related development
-  tasks.
-confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Event
-  Grid (use azure-event-grid), Azure Notification Hubs (use azure-notification-hubs),
-  Azure Web PubSub (use azure-web-pubsub).
+  using Kafka clients, geo-replication, Entra ID/SAS auth, Avro capture, or the Event
+  Hubs emulator, and other Azure Event Hubs related development tasks. Not for Azure
+  Service Bus (use azure-service-bus), Azure Notification Hubs (use azure-notification-hubs),
+  Azure Relay (use azure-relay), Azure Stream Analytics (use azure-stream-analytics).
+use_when: Use when using Kafka clients, geo-replication, Entra ID/SAS auth, Avro capture,
+  or the Event Hubs emulator, and other Azure Event Hubs related development tasks.
+confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Notification
+  Hubs (use azure-notification-hubs), Azure Relay (use azure-relay), Azure Stream
+  Analytics (use azure-stream-analytics).
 ---
 # Azure Event Hubs Crawl Report
 
 ## Summary
 
-- **Total Pages**: 115
-- **Fetched**: 115
+- **Total Pages**: 116
+- **Fetched**: 116
 - **Fetch Failed**: 0
-- **Classified**: 72
+- **Classified**: 73
 - **Unclassified**: 43
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 115
-- **Deleted Pages**: 0
+- **New Pages**: 2
+- **Updated Pages**: 1
+- **Unchanged**: 113
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-event-hubs/azure-event-hubs.csv`
 
 ## Classification Statistics
@@ -63,16 +62,30 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 |------|-------|------------|
 | architecture-patterns | 2 | 1.7% |
 | best-practices | 3 | 2.6% |
-| configuration | 8 | 7.0% |
+| configuration | 9 | 7.8% |
 | decision-making | 3 | 2.6% |
 | deployment | 3 | 2.6% |
-| integrations | 13 | 11.3% |
+| integrations | 13 | 11.2% |
 | limits-quotas | 6 | 5.2% |
-| security | 25 | 21.7% |
+| security | 25 | 21.6% |
 | troubleshooting | 9 | 7.8% |
-| *(Unclassified)* | 43 | 37.4% |
+| *(Unclassified)* | 43 | 37.1% |
 
 ## Changes
+
+### New Pages
+
+- [Partitioned DNS](https://learn.microsoft.com/en-us/azure/event-hubs/partitioned-dns)
+- [Azure Event Hubs troubleshooting guide](https://learn.microsoft.com/en-us/azure/event-hubs/troubleshooting-guide)
+
+### Updated Pages
+
+- [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/event-hubs/policy-reference)
+  - Updated: 2024-02-06T08:00:00.000Z → 2025-08-06T05:10:00.000Z
+
+### Deleted Pages
+
+- ~~Troubleshoot connectivity issues~~ (https://learn.microsoft.com/en-us/azure/event-hubs/troubleshooting-guide)
 
 ## Classified Pages
 
@@ -92,10 +105,10 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | [Compare tiers](https://learn.microsoft.com/en-us/azure/event-hubs/compare-tiers) | limits-quotas | 0.85 | Explicitly compares Basic, Standard, Premium, and Dedicated tiers focusing on features and quotas; such comparison pages typically contain detailed numeric limits and tier-specific constraints that qualify as expert limits/quotas knowledge. |
 | [Configure properties for an event hub](https://learn.microsoft.com/en-us/azure/event-hubs/configure-event-hub-properties) | configuration | 0.85 | Explicitly about configuring status, partition count, cleanup policy, and retention; such pages usually list property names, allowed ranges, and defaults, which are expert configuration details. |
 | [Enable managed identity for a namespace](https://learn.microsoft.com/en-us/azure/event-hubs/enable-managed-identity) | security | 0.85 | Covers enabling system- and user-assigned managed identities with specific portal/ARM settings and role assignments, which are product-specific security configuration details. |
-| [Troubleshoot connectivity issues](https://learn.microsoft.com/en-us/azure/event-hubs/troubleshooting-guide) | troubleshooting | 0.85 | Organized around connectivity symptoms (permanent vs transient failures) and how to diagnose and resolve them. Likely includes specific checks (firewall, connection strings, network configuration) and symptom→cause→solution guidance unique to Event Hubs, matching the troubleshooting criteria. |
 | [Authenticate with a managed identity](https://learn.microsoft.com/en-us/azure/event-hubs/authenticate-managed-identity) | security | 0.80 | Describes how to configure and use managed identities with Event Hubs, including Entra ID scopes, resource IDs, and Event Hubs–specific authentication flows. Contains product-specific security configuration details beyond generic managed identity concepts. |
 | [Authenticate with a shared access signature](https://learn.microsoft.com/en-us/azure/event-hubs/authenticate-shared-access-signature) | security | 0.80 | Provides product-specific SAS token structure, required fields, and code samples for C#, Java, and Node.js, including how to construct and use SAS for Event Hubs. These are concrete authentication patterns and parameters unique to Event Hubs, fitting the security sub-skill. |
 | [Authorize access with Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/event-hubs/authorize-access-azure-active-directory) | security | 0.80 | Explains how to use Azure RBAC with Event Hubs, including specific built-in roles, their permissions, and how they map to Event Hubs operations. This is product-specific authorization configuration, matching the security sub-skill. |
+| [Azure Event Hubs troubleshooting guide](https://learn.microsoft.com/en-us/azure/event-hubs/troubleshooting-guide) | troubleshooting | 0.80 | Described as a troubleshooting guide organized by symptom for Azure Event Hubs, covering connectivity, consumer groups, authentication, checkpoints, Kafka clients, and exceptions. This is product-specific troubleshooting content mapping issues to guidance, beyond generic debugging advice. |
 | [Connect Akka Streams to an event hub](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-kafka-akka-streams-tutorial) | integrations | 0.80 | Tutorial for wiring Akka Streams through Event Hubs' Kafka endpoint; includes concrete configuration and client settings unique to this integration. |
 | [Connect Apache Flink to an event hub](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-kafka-flink-tutorial) | integrations | 0.80 | Tutorial for configuring Flink to use Event Hubs via Kafka protocol; includes concrete connector and endpoint configuration details. |
 | [Connect Apache Spark to an event hub](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-kafka-spark-tutorial) | integrations | 0.80 | Shows how to configure Spark (v2.4+) and Kafka (v2.0+) to stream to/from Event Hubs; includes product-specific connection properties. |
@@ -119,7 +132,6 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | [Authentication modes for capture destination](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-capture-managed-identity) | security | 0.70 | Explains authentication modes for Capture using managed identities to Blob/Data Lake; likely includes specific role assignments, RBAC scopes, and configuration steps unique to this feature. |
 | [Authorize access with a shared access signature](https://learn.microsoft.com/en-us/azure/event-hubs/authorize-access-shared-access-signature) | security | 0.70 | Covers shared access signature authorization rules and policies for Event Hubs, and explicitly mentions SAS best practices. This normally includes specific rights (Send, Listen, Manage), rule scopes, and policy configurations unique to Event Hubs, which fits the security sub-skill with product-specific RBAC-like permissions and configuration details. |
 | [Auto inflate overview](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-auto-inflate) | decision-making | 0.70 | Explains how Auto Inflate works specifically for Azure Event Hubs, including when to use it for variable traffic patterns and that it is only supported on the Standard tier. This is concrete, product-specific guidance to decide whether to enable the feature, fitting decision-making. It is not just a conceptual overview and includes tier-specific constraints. |
-| [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/event-hubs/policy-reference) | security | 0.70 | Lists specific built-in policy definitions and their scopes for Event Hubs, which are security/compliance configuration artifacts. |
 | [Configure TLS version for client](https://learn.microsoft.com/en-us/azure/event-hubs/transport-layer-security-configure-client-version) | security | 0.70 | Shows client-side TLS configuration with concrete parameter names and version values for Event Hubs connectivity, which are product-specific security patterns. |
 | [Configure minimum required TLS version](https://learn.microsoft.com/en-us/azure/event-hubs/transport-layer-security-configure-minimum-version) | security | 0.70 | Page provides product-specific security configuration for Azure Event Hubs, including how to enforce a minimum TLS version at the namespace level and the exact supported TLS versions. This is concrete security configuration guidance (TLS policy behavior and enforcement) that goes beyond generic TLS concepts. |
 | [Event replication task patterns](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-federation-patterns) | architecture-patterns | 0.70 | Provides detailed implementation guidance for specific replication patterns unique to Event Hubs federation, going beyond conceptual overview into concrete pattern usage. |
@@ -130,6 +142,7 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | [JSON Schema with Apache Kafka applications](https://learn.microsoft.com/en-us/azure/event-hubs/schema-registry-json-schema-kafka) | integrations | 0.70 | Shows Kafka producer/consumer integration with Azure Schema Registry, including schema ID usage and client configuration parameters that are specific to this integration. |
 | [Kafka migration guide for Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/apache-kafka-migration-guide) | decision-making | 0.70 | Migration guide with assessment, configuration changes, and validation; provides concrete guidance on when/how to move workloads and what to change. |
 | [Manage Application Groups](https://learn.microsoft.com/en-us/azure/event-hubs/resource-governance-with-app-groups) | configuration | 0.70 | Application groups governance typically exposes named settings (quotas, limits per group, metrics) and tier constraints (premium/dedicated only), which are product-specific configuration details. |
+| [Partitioned DNS](https://learn.microsoft.com/en-us/azure/event-hubs/partitioned-dns) | configuration | 0.70 | The page explains how to prepare applications for partitioned DNS changes and configure private DNS zones specifically for Azure Event Hubs and Service Bus. This involves product-specific endpoint patterns and DNS zone names, which are detailed configuration settings rather than generic DNS concepts. |
 | [Scalability](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-scalability) | best-practices | 0.70 | Scalability guide likely includes concrete recommendations on partition counts, throughput units, and scaling strategies specific to Event Hubs. |
 | [Security controls by Azure Policy](https://learn.microsoft.com/en-us/azure/event-hubs/security-controls-policy) | security | 0.70 | Lists specific Azure Policy built-ins and compliance controls for Event Hubs; includes concrete policy definitions and mappings to standards. |
 | [Stream large messages](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-quickstart-stream-large-messages) | limits-quotas | 0.70 | Quickstart explicitly mentions large messages up to 20 MB and is about configuring a dedicated cluster for this capability; this is a specific size constraint that typical training data may not capture. |
@@ -140,6 +153,7 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | [Geo-replication](https://learn.microsoft.com/en-us/azure/event-hubs/geo-replication) | decision-making | 0.68 | The page compares synchronous vs asynchronous geo-replication modes for Event Hubs, explains trade-offs (for example, data loss risk vs latency/throughput), and provides guidance on when to use each mode and how to manage secondary regions. This is product-specific decision guidance rather than just conceptual replication theory, so it fits the decision-making sub-skill. |
 | [Add custom data to events](https://learn.microsoft.com/en-us/azure/event-hubs/add-custom-data-event) | integrations | 0.65 | Explains how to attach key-value metadata to EventData objects and how consumers use it; includes product-specific event structure and coding patterns. |
 | [Application groups](https://learn.microsoft.com/en-us/azure/event-hubs/resource-governance-overview) | limits-quotas | 0.65 | Resource governance with application groups implies applying quotas and access policies per group; this page likely includes group-level quota settings and constraints specific to Premium/Dedicated tiers. |
+| [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/event-hubs/policy-reference) | security | 0.65 | Lists built-in Azure Policy definitions specifically for Azure Event Hubs. These policies encode security and compliance configurations (policy names, effects, scopes) that are product-specific and not generally known, fitting the security sub-skill focused on RBAC/policy configuration. |
 | [Capture event data in Event Hubs](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-capture-overview) | limits-quotas | 0.65 | Capture overview describes controlling storage by time or size intervals and differentiates Standard, Premium, and Dedicated capacity units; likely includes specific interval ranges or size constraints that are product-specific. |
 | [Client-side schema enforcement](https://learn.microsoft.com/en-us/azure/event-hubs/schema-registry-client-side-enforcement) | integrations | 0.65 | Describes concrete client-side validation/serialization patterns against Schema Registry when producing/consuming events; includes product-specific usage details beyond generic concepts. |
 | [Configure geo-disaster recovery](https://learn.microsoft.com/en-us/azure/event-hubs/configure-geo-disaster-recovery) | configuration | 0.65 | A how-to article for setting up geo-disaster recovery pairing and failover between Event Hubs namespaces. Such configuration guides typically include specific setting names, ARM/CLI/PowerShell parameters, and allowed values unique to this feature, which qualifies as product-specific configuration expert knowledge. |

@@ -35,8 +35,8 @@ confusable_not_for: Not for Azure Local (use azure-local), Microsoft Foundry (us
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 17
-- **Unchanged**: 6
+- **Updated Pages**: 0
+- **Unchanged**: 23
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/microsoft-foundry-local/microsoft-foundry-local.csv`
 
@@ -51,43 +51,6 @@ confusable_not_for: Not for Azure Local (use azure-local), Microsoft Foundry (us
 | *(Unclassified)* | 8 | 34.8% |
 
 ## Changes
-
-### Updated Pages
-
-- [What is Foundry Local?](https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local)
-  - Updated: 2026-08-04T17:12:00.000Z → 2026-10-22T08:00:00.000Z
-- [Get Started](https://learn.microsoft.com/en-us/azure/foundry-local/get-started)
-  - Updated: 2026-07-14T22:18:00.000Z → 2026-11-03T23:07:00.000Z
-- [Build a multi-turn chat assistant](https://learn.microsoft.com/en-us/azure/foundry-local/tutorials/tutorial-build-chat-assistant)
-  - Updated: 2026-06-27T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [Build an AI assistant with tool calling](https://learn.microsoft.com/en-us/azure/foundry-local/tutorials/tutorial-build-tool-calling-assistant)
-  - Updated: 2026-06-18T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [Build a voice-to-text note taker](https://learn.microsoft.com/en-us/azure/foundry-local/tutorials/tutorial-build-voice-to-text-note-taker)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [Build a document summarizer](https://learn.microsoft.com/en-us/azure/foundry-local/tutorials/tutorial-build-document-summarizer)
-  - Updated: 2026-07-01T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [Build a RAG application](https://learn.microsoft.com/en-us/azure/foundry-local/tutorials/tutorial-build-rag-app)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [Foundry Local Architecture](https://learn.microsoft.com/en-us/azure/foundry-local/concepts/foundry-local-architecture)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-10-22T08:00:00.000Z
-- [Use native chat completions API](https://learn.microsoft.com/en-us/azure/foundry-local/how-to/how-to-use-native-chat-completions)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [Generate text embeddings](https://learn.microsoft.com/en-us/azure/foundry-local/how-to/how-to-generate-embeddings)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [Use chat completions via REST server](https://learn.microsoft.com/en-us/azure/foundry-local/how-to/how-to-integrate-with-inference-sdks)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [Transcribe audio (speech-to-text)](https://learn.microsoft.com/en-us/azure/foundry-local/how-to/how-to-transcribe-audio)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [Live transcribe audio (speech-to-text) from a microphone](https://learn.microsoft.com/en-us/azure/foundry-local/how-to/how-to-live-transcribe-audio)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [Integrate with LangChain](https://learn.microsoft.com/en-us/azure/foundry-local/how-to/how-to-use-langchain-with-foundry-local)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-10-19T22:12:00.000Z
-- [Compile Hugging Face models to run on Foundry Local](https://learn.microsoft.com/en-us/azure/foundry-local/how-to/how-to-compile-hugging-face-models)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-10-19T22:12:00.000Z
-- [Use tool calling](https://learn.microsoft.com/en-us/azure/foundry-local/how-to/how-to-use-tool-calling-with-foundry-local)
-  - Updated: 2026-06-15T08:00:00.000Z → 2026-11-03T23:07:00.000Z
-- [SDK guide](https://learn.microsoft.com/en-us/azure/foundry-local/reference/reference-sdk-current)
-  - Updated: 2026-08-05T08:00:00.000Z → 2026-11-03T23:07:00.000Z
 
 ## Classified Pages
 

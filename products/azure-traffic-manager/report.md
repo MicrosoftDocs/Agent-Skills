@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
   configuration: Configuring Traffic Manager profiles, routing methods (weighted,
     geographic, subnet, MultiValue, nested), endpoints, monitoring/logs, and IaC setup
@@ -41,13 +41,13 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 - **Total Pages**: 46
 - **Fetched**: 46
 - **Fetch Failed**: 0
-- **Classified**: 27
-- **Unclassified**: 19
+- **Classified**: 26
+- **Unclassified**: 20
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 46
+- **Updated Pages**: 2
+- **Unchanged**: 44
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-traffic-manager/azure-traffic-manager.csv`
 
@@ -58,13 +58,20 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | architecture-patterns | 4 | 8.7% |
 | best-practices | 1 | 2.2% |
 | configuration | 15 | 32.6% |
-| decision-making | 2 | 4.3% |
+| decision-making | 1 | 2.2% |
 | integrations | 2 | 4.3% |
 | security | 1 | 2.2% |
 | troubleshooting | 2 | 4.3% |
-| *(Unclassified)* | 19 | 41.3% |
+| *(Unclassified)* | 20 | 43.5% |
 
 ## Changes
+
+### Updated Pages
+
+- [Traffic View](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-traffic-view-overview)
+  - Updated: 2025-02-12T05:33:00.000Z → 2026-11-25T18:21:00.000Z
+- [FAQs](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-faqs)
+  - Updated: 2026-10-05T08:00:00.000Z → 2026-11-06T08:00:00.000Z
 
 ## Classified Pages
 
@@ -93,7 +100,6 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Control traffic with weighted endpoints](https://learn.microsoft.com/en-us/azure/traffic-manager/tutorial-traffic-manager-weighted-endpoint-routing) | configuration | 0.60 | Includes the specific allowed weight range (1–1000) and how weights affect routing, which is a concrete product-specific configuration constraint. |
 | [Create a Traffic Manager profile - Terraform](https://learn.microsoft.com/en-us/azure/traffic-manager/quickstart-create-traffic-manager-profile-terraform) | configuration | 0.60 | Terraform configuration for Traffic Manager with HCL resource blocks and arguments; contains product-specific configuration fields and values. |
 | [Manage profiles](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-manage-profiles) | configuration | 0.60 | Profile management article; includes profile-level settings and options that are product-specific configuration details. |
-| [Traffic View](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-traffic-view-overview) | decision-making | 0.60 | Describes how to interpret Traffic View data to understand user bases and traffic patterns, guiding decisions on endpoint placement and routing configuration. |
 | [Use Azure App Gateway with Azure Traffic Manager](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-use-with-application-gateway) | architecture-patterns | 0.60 | Describes how to layer global (Traffic Manager) and regional (App Gateway) load balancing; product-specific architectural pattern and when to use it. |
 | [Verify Traffic Manager settings](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-testing-settings) | troubleshooting | 0.60 | Focused on verifying settings and testing routing; likely includes specific commands, DNS query patterns, and symptom-based checks for misconfiguration. |
 | [Use Azure App Service with Azure Traffic Manager](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-use-azure-app-service) | architecture-patterns | 0.55 | Shows how to use Traffic Manager with App Service for multi-region distribution; product-specific pattern for web app deployments. |
@@ -105,7 +111,7 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Configure performance routing in Traffic Manager](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-configure-performance-routing-method) | 0.40 | Performance routing configuration article appears conceptual with basic steps; summary does not indicate detailed parameter tables or numeric thresholds. |
 | [Configure subnet override - Azure CLI](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-subnet-override-cli) | 0.40 | Describes the subnet override feature conceptually and how traffic is directed based on source IP ranges; likely a feature explanation/tutorial without detailed configuration parameter tables, limits, or troubleshooting matrices that would qualify as expert knowledge. |
 | [Real User Measurements](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-rum-overview) | 0.40 | RUM overview; mostly conceptual explanation of how measurements work, not a detailed config or troubleshooting reference. |
-| [FAQs](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-faqs) | 0.30 | FAQ format likely covers common questions but, based on the summary, does not clearly expose specific numeric limits, configuration matrices, or detailed error-code troubleshooting required for expert-knowledge classification. |
+| [FAQs](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-faqs) | 0.30 | FAQ content is likely conceptual and explanatory (how it works, general usage) without detailed limits, configuration parameters, or troubleshooting mappings with specific error codes. |
 | [IPv6 and DNS record types](https://learn.microsoft.com/en-us/azure/traffic-manager/dns-record-types) | 0.30 | Explains supported DNS record types (A, AAAA, CNAME) and IPv6/IPv4 support. This is largely conceptual and descriptive; it doesn’t appear to provide product-specific limits, configuration parameter tables, or decision matrices beyond standard DNS behavior. |
 | [Route traffic based on user's subnet](https://learn.microsoft.com/en-us/azure/traffic-manager/tutorial-traffic-manager-subnet-routing) | 0.30 | Subnet routing tutorial; mainly scenario and portal steps, likely without detailed parameter tables or numeric constraints. |
 | [Strictly typed profiles](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-strictly-typed-profiles) | 0.30 | Explains the Strictly Typed Profiles feature and behavior conceptually; no detailed configuration parameter tables, numeric thresholds, or error-code-based troubleshooting content. |
@@ -120,4 +126,5 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Endpoint types](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-endpoint-types) | 0.20 | Describes endpoint types conceptually (Azure endpoints, external endpoints, nested endpoints) without numeric limits, configuration parameter tables, or troubleshooting mappings. |
 | [How Traffic Manager works](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-how-it-works) | 0.20 | Explains how Traffic Manager works at the DNS level and routing concepts; appears architectural and conceptual without concrete limits, configuration tables, or error-resolution mappings. |
 | [Point your Internet domain to Traffic Manager](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-point-internet-domain) | 0.20 | Primarily a how-to for creating a CNAME to point a custom domain to a Traffic Manager profile. No configuration tables, limits, error codes, or product-specific parameters beyond a basic DNS record example. |
+| [Traffic View](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-traffic-view-overview) | 0.20 | High-level introduction to Traffic View and its purpose; no specific limits, configuration tables, error codes, or product-specific settings with exact values. |
 | [What is Traffic Manager?](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-overview) | 0.20 | High-level overview of Azure Traffic Manager; describes what it is and basic behavior without detailed limits, configuration tables, error codes, or product-specific decision matrices. |

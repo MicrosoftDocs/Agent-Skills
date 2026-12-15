@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   configuration: 'Configuring Azure Managed Lustre/CSI: prerequisites, client install/upgrade,
     auto-mounts, ARM parameters, scaling capacity/throughput, and setting up monitoring,
@@ -9,8 +9,8 @@ category_descriptions:
   integrations: Integrating Azure Managed Lustre with Blob, Linux clients, Terraform,
     and AKS; using the CSI driver for static/dynamic mounts; and importing, exporting,
     migrating, and restoring data via Blob/AzCopy
-  security: 'Securing Azure Managed Lustre: secure boot, firewalls/NSGs, CMK encryption,
-    root squash access control, CSI image integrity, and virtual network encryption
+  security: 'Securing Azure Managed Lustre: boot security, firewalls/NSGs, CMK encryption,
+    root squash access controls, CSI image integrity, and virtual network encryption
     configuration.'
   limits-quotas: Configuring and managing user, group, and project storage quotas
     in Azure Managed Lustre, including setup steps, commands, and best practices for
@@ -26,15 +26,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Managed Lustre development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, and integrations & coding patterns. Use
-  when sizing AML filesystems, integrating Blob/CSI, tuning AKS clients, securing
-  CMK/root squash, or fixing perf issues, and other Azure Managed Lustre related development
+  when mounting AML via CSI, integrating with Blob/AzCopy, tuning HPC I/O, setting
+  quotas, or securing CMK/NSGs, and other Azure Managed Lustre related development
   tasks. Not for Azure NetApp Files (use azure-netapp-files), Azure Virtual Machines
-  (use azure-virtual-machines), Azure Virtual Network (use azure-virtual-network).
-use_when: Use when sizing AML filesystems, integrating Blob/CSI, tuning AKS clients,
-  securing CMK/root squash, or fixing perf issues, and other Azure Managed Lustre
-  related development tasks.
+  (use azure-virtual-machines), Azure Virtual Network (use azure-virtual-network),
+  Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
+use_when: Use when mounting AML via CSI, integrating with Blob/AzCopy, tuning HPC
+  I/O, setting quotas, or securing CMK/NSGs, and other Azure Managed Lustre related
+  development tasks.
 confusable_not_for: Not for Azure NetApp Files (use azure-netapp-files), Azure Virtual
-  Machines (use azure-virtual-machines), Azure Virtual Network (use azure-virtual-network).
+  Machines (use azure-virtual-machines), Azure Virtual Network (use azure-virtual-network),
+  Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
 ---
 # Azure Managed Lustre Crawl Report
 
@@ -48,8 +50,8 @@ confusable_not_for: Not for Azure NetApp Files (use azure-netapp-files), Azure V
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 38
+- **Updated Pages**: 1
+- **Unchanged**: 37
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-managed-lustre/azure-managed-lustre.csv`
 
@@ -69,17 +71,22 @@ confusable_not_for: Not for Azure NetApp Files (use azure-netapp-files), Azure V
 
 ## Changes
 
+### Updated Pages
+
+- [Configure a network security group](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/configure-network-security-group)
+  - Updated: 2026-07-29T08:00:00.000Z → 2026-12-02T18:30:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
 | [Troubleshoot cluster performance issues](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/troubleshoot-performance) | troubleshooting | 0.86 | The page is explicitly a troubleshooting guide for Azure Managed Lustre performance, organized around common performance symptoms and how to diagnose and resolve them. It contains product-specific troubleshooting steps and likely maps symptoms to causes and resolutions, which qualifies as expert troubleshooting knowledge beyond generic debugging advice. |
 | [Troubleshoot cluster deployment failures](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/troubleshoot-deployment) | troubleshooting | 0.85 | Explicit troubleshooting guide for deployment; likely organized by error codes/messages and causes with specific resolutions unique to this service. |
-| [Configure a network security group](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/configure-network-security-group) | security | 0.80 | Page describes configuring Network Security Group rules specifically for Azure Managed Lustre, as part of a Zero Trust strategy. It likely includes product-specific ports, protocols, and rule configurations required to securely access the service, which matches the security sub-skill type (RBAC/NSG-style security configuration details). |
 | [Optimize Azure Managed Lustre performance](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/optimize-performance) | best-practices | 0.80 | Provides product-specific performance tuning guidance (e.g., VM sizes, accelerated networking, AZ placement, routing) with concrete configuration recommendations. |
 | [Set and configure Lustre quotas](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/lustre-quotas) | limits-quotas | 0.80 | Quota article will include specific quota types, commands, and likely numeric examples/constraints for storage limits, which are detailed quota configurations. |
 | [Use Azure Managed Lustre with Secure Boot](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/client-secure-boot) | security | 0.80 | Details how Lustre client kernel modules behave under Secure Boot and when/how to customize UEFI Secure Boot keys so modules load; includes product-specific security configuration behavior. |
 | [Use customer-managed encryption keys](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/customer-managed-encryption-keys) | security | 0.80 | Explains how to integrate Key Vault CMKs with Managed Lustre, including key scopes and configuration parameters, which are product-specific security settings. |
+| [Configure a network security group](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/configure-network-security-group) | security | 0.78 | The page describes how to configure Network Security Group rules specifically for Azure Managed Lustre, which likely includes product-specific ports, protocols, and IP/endpoint requirements that must be allowed or blocked. These are concrete security configuration details (NSG rule settings) unique to this service, fitting the security sub-skill type. |
 | [Monitoring reference for metrics and logs](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/monitor-file-system-reference) | configuration | 0.78 | Monitoring reference pages for Azure services typically list all available metrics, dimensions, and log categories with exact names, units, and sometimes default/aggregation behavior. These are product-specific configuration details that LLMs are unlikely to know from training and are needed to correctly configure monitoring, alerts, and dashboards. The content is not about limits/quotas or troubleshooting, but rather a catalog of monitoring configuration options (metric names, log categories, dimensions) for Azure Managed Lustre. |
 | [Validate CSI driver image security](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-image-security) | security | 0.78 | Provides concrete security steps using Notation CLI and AKS Image Integrity, including commands, key handling, and policy configuration specific to Azure Lustre CSI images. These are detailed, product-specific security configuration instructions. |
 | [Install the CSI driver](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-install) | configuration | 0.76 | Provides concrete Helm chart values, versioned driver references (v0.6.0), and AKS preparation steps, including configuration parameters and verification commands. These are detailed, product-specific configuration instructions. |

@@ -1,13 +1,14 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   security: Configuring customer-managed key (CMK) encryption for Azure Container
     Storage using Elastic SAN volumes, including setup steps and security considerations.
   decision-making: Pricing and billing models (v1 and current), cost implications,
     and guidance on choosing LRS vs ZRS and configuring multi-zone redundancy for
     Azure Container Storage.
-  configuration: Configuring Azure Container Storage pools, DACS, node placement,
-    and setting up Prometheus/Grafana monitoring and Elastic SAN integration.
+  configuration: 'Configuring Azure Container Storage and DACS: storage pool parameters,
+    AKS/Elastic SAN setup, node affinity, BlobFuse2 tuning, and Prometheus/Grafana
+    monitoring dashboards.'
   deployment: Installing and uninstalling Azure Container Storage on AKS or Arc-enabled
     clusters, including setup steps, CLI commands, and safe removal procedures.
   best-practices: Guidance on sizing, configuring, and maintaining DACS cache capacity
@@ -24,17 +25,17 @@ category_descriptions:
     access.
 skill_description: Expert knowledge for Azure Container Storage development including
   troubleshooting, best practices, decision making, limits & quotas, security, configuration,
-  integrations & coding patterns, and deployment. Use when configuring DACS pools,
-  Elastic SAN CMK encryption, AKS deployment, BlobFuse2, or Run:ai + vLLM, and other
-  Azure Container Storage related development tasks. Not for Azure Blob Storage (use
-  azure-blob-storage), Azure Files (use azure-files), Azure Elastic SAN (use azure-elastic-san),
-  Azure Managed Lustre (use azure-managed-lustre).
-use_when: Use when configuring DACS pools, Elastic SAN CMK encryption, AKS deployment,
-  BlobFuse2, or Run:ai + vLLM, and other Azure Container Storage related development
+  integrations & coding patterns, and deployment. Use when configuring DACS cache,
+  Elastic SAN pools, BlobFuse2, AKS/Arc deployments, or Run:ai+vLLM workloads, and
+  other Azure Container Storage related development tasks. Not for Azure Blob Storage
+  (use azure-blob-storage), Azure Files (use azure-files), Azure Elastic SAN (use
+  azure-elastic-san), Azure NetApp Files (use azure-netapp-files).
+use_when: Use when configuring DACS cache, Elastic SAN pools, BlobFuse2, AKS/Arc deployments,
+  or Run:ai+vLLM workloads, and other Azure Container Storage related development
   tasks.
 confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Files
-  (use azure-files), Azure Elastic SAN (use azure-elastic-san), Azure Managed Lustre
-  (use azure-managed-lustre).
+  (use azure-files), Azure Elastic SAN (use azure-elastic-san), Azure NetApp Files
+  (use azure-netapp-files).
 ---
 # Azure Container Storage Crawl Report
 
@@ -47,9 +48,9 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 - **Unclassified**: 17
 
 ### Incremental Update
-- **New Pages**: 8
-- **Updated Pages**: 8
-- **Unchanged**: 25
+- **New Pages**: 0
+- **Updated Pages**: 2
+- **Unchanged**: 39
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-container-storage/azure-container-storage.csv`
 
@@ -58,10 +59,10 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | Type | Count | Percentage |
 |------|-------|------------|
 | best-practices | 1 | 2.4% |
-| configuration | 8 | 19.5% |
+| configuration | 9 | 22.0% |
 | decision-making | 4 | 9.8% |
 | deployment | 3 | 7.3% |
-| integrations | 3 | 7.3% |
+| integrations | 2 | 4.9% |
 | limits-quotas | 2 | 4.9% |
 | security | 1 | 2.4% |
 | troubleshooting | 2 | 4.9% |
@@ -69,35 +70,12 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 
 ## Changes
 
-### New Pages
-
-- [What is distributed accelerator for cloud storage? (preview)](https://learn.microsoft.com/en-us/azure/storage/container-storage/distributed-accelerator-for-cloud-storage-overview)
-- [Get started with distributed accelerator for cloud storage on AKS](https://learn.microsoft.com/en-us/azure/storage/container-storage/distributed-accelerator-for-cloud-storage-quickstart)
-- [Use distributed accelerator for cloud storage with BlobFuse2](https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-blobfuse2)
-- [Use distributed accelerator for cloud storage with the Python client](https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-python)
-- [Use distributed accelerator for cloud storage with Run:ai Model Streamer](https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-model-streamer)
-- [Manage distributed accelerator for cloud storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/manage-distributed-accelerator-for-cloud-storage)
-- [Monitor distributed accelerator for cloud storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/monitor-distributed-accelerator-for-cloud-storage)
-- [Troubleshoot distributed accelerator for cloud storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/troubleshoot-distributed-accelerator-for-cloud-storage)
-
 ### Updated Pages
 
-- [What is Azure Container Storage?](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-introduction)
-  - Updated: 2026-02-05T06:11:00.000Z → 2026-11-06T23:12:00.000Z
-- [Install Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/install-container-storage-aks)
-  - Updated: 2026-02-12T12:10:00.000Z → 2026-11-06T23:12:00.000Z
-- [Connect with Prometheus](https://learn.microsoft.com/en-us/azure/storage/container-storage/enable-monitoring)
-  - Updated: 2026-02-12T12:10:00.000Z → 2026-11-06T23:12:00.000Z
-- [Remove Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/remove-container-storage)
-  - Updated: 2026-02-06T06:10:00.000Z → 2026-11-06T23:12:00.000Z
+- [Use distributed accelerator for cloud storage with BlobFuse2](https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-blobfuse2)
+  - Updated: 2026-11-06T23:12:00.000Z → 2026-11-09T06:14:00.000Z
 - [Release notes for Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-release-notes)
-  - Updated: 2026-08-20T22:11:00.000Z → 2026-11-06T23:12:00.000Z
-- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-faq)
-  - Updated: 2026-02-06T06:10:00.000Z → 2026-11-06T23:12:00.000Z
-- [Understand billing](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-billing)
-  - Updated: 2026-02-05T06:11:00.000Z → 2026-11-06T23:12:00.000Z
-- [Install Azure Container Storage using Azure Arc (optional)](https://learn.microsoft.com/en-us/azure/storage/container-storage/install-container-storage-azure-arc)
-  - Updated: 2026-02-12T12:10:00.000Z → 2026-10-30T08:00:00.000Z
+  - Updated: 2026-11-06T23:12:00.000Z → 2026-12-03T23:27:00.000Z
 
 ## Classified Pages
 
@@ -108,9 +86,9 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | [Troubleshoot Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/troubleshoot-container-storage) | troubleshooting | 0.85 | Explicit troubleshooting article; likely organized by symptoms with specific error messages, causes, and resolutions for this product. |
 | [Configure encryption](https://learn.microsoft.com/en-us/azure/storage/container-storage/configure-encryption-for-elastic-san) | security | 0.80 | Describes configuring encryption with customer-managed keys in Key Vault; likely includes specific CLI parameters, Key Vault resource IDs, and role/permission requirements. |
 | [Monitor distributed accelerator for cloud storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/monitor-distributed-accelerator-for-cloud-storage) | configuration | 0.80 | Describes scraping DACS Prometheus metrics, including specific metric endpoints, metric names, and pipeline configuration details unique to DACS and Azure Container Storage. |
+| [Use distributed accelerator for cloud storage with BlobFuse2](https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-blobfuse2) | configuration | 0.78 | A how-to article for using distributed accelerator with BlobFuse2 on AKS almost certainly includes product-specific configuration details: CSI driver parameters, BlobFuse2 mount options, cache settings, and possibly performance-related configuration values unique to Azure Blob Container Storage and DACS. These are concrete, service-specific settings that go beyond generic knowledge and fit the configuration sub-skill. |
 | [Connect with Prometheus](https://learn.microsoft.com/en-us/azure/storage/container-storage/enable-monitoring) | configuration | 0.75 | Explains enabling monitoring via Azure Monitor managed Prometheus for specific ACS versions; likely includes configuration options, version-specific requirements, and settings unique to this service. |
 | [Install Azure Container Storage using Azure Arc (optional)](https://learn.microsoft.com/en-us/azure/storage/container-storage/install-container-storage-azure-arc) | deployment | 0.75 | Manual installation guide using Azure Arc CLI for ACS 1.x; likely includes specific commands, flags, and version-specific deployment requirements unique to this product. |
-| [Use distributed accelerator for cloud storage with BlobFuse2](https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-blobfuse2) | integrations | 0.75 | Describes configuring BlobFuse2 with DACS, including CSI driver usage, PV/PVC setup, and performance notes; likely contains product-specific mount options and configuration parameters for this integration. |
 | [Get started with distributed accelerator for cloud storage on AKS](https://learn.microsoft.com/en-us/azure/storage/container-storage/distributed-accelerator-for-cloud-storage-quickstart) | configuration | 0.70 | Quickstart for enabling DACS via AKS extension and authorizing Blob access; likely includes specific extension parameters, Kubernetes resource names, and configuration steps unique to DACS. |
 | [Install Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/install-container-storage-aks) | deployment | 0.70 | Tutorial for installing Azure Container Storage on AKS, likely includes AKS extension details, supported flows (installer-only vs installer+capability), and product-specific deployment behavior and constraints beyond generic Kubernetes deployment. |
 | [Manage distributed accelerator for cloud storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/manage-distributed-accelerator-for-cloud-storage) | best-practices | 0.70 | Article on health checks, capacity planning, prefetching, scaling cache servers, and maintenance; likely contains concrete recommendations and product-specific operational guidance for DACS. |
@@ -144,8 +122,8 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | [Use volume snapshot and restore](https://learn.microsoft.com/en-us/azure/storage/container-storage/volume-snapshot-restore-version-1) | 0.40 | Snapshot and restore tutorial for v1; standard Kubernetes snapshot patterns without product-specific limits or decision matrices. |
 | [Volume snapshots](https://learn.microsoft.com/en-us/azure/storage/container-storage/volume-snapshot-restore) | 0.40 | How-to for taking and restoring snapshots; typical Kubernetes patterns without product-specific limits, configs, or decision matrices. |
 | [Remove Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/remove-container-storage-version-1) | 0.35 | Removal steps for v1; procedural cleanup without structured configuration, limits, or troubleshooting mappings. |
-| [Release notes for Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-release-notes) | 0.30 | Release notes overview; summary does not indicate detailed limits, configuration, or troubleshooting content, just general description of minor vs patch releases. |
 | [What is distributed accelerator for cloud storage? (preview)](https://learn.microsoft.com/en-us/azure/storage/container-storage/distributed-accelerator-for-cloud-storage-overview) | 0.30 | Conceptual overview of DACS; summary indicates high-level description of caching behavior but no specific limits, config parameters, or troubleshooting matrices. |
 | [Frequently asked questions](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-faq) | 0.20 | FAQ likely contains general Q&A; summary is high-level and does not show specific limits, configuration parameters, or error codes. |
 | [What is Azure Container Storage (version 1.x.x)?](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-introduction-version-1) | 0.20 | Introduction/overview for version 1.x.x; conceptual description without detailed limits, configs, or decision matrices. |
 | [What is Azure Container Storage?](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-introduction) | 0.20 | Introductory overview of Azure Container Storage capabilities without detailed limits, configuration tables, or product-specific decision/troubleshooting content. |
+| [Release notes for Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-release-notes) | - | Release notes typically list version changes, bug fixes, and new features but not structured limits, configuration matrices, or troubleshooting mappings. The summary indicates only general information about minor vs patch releases, with no evidence of specific limits, config parameters, or error codes, so it doesn't meet the expert-knowledge criteria for any sub-skill type. |

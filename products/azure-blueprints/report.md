@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   decision-making: 'Guidance on Azure Blueprints retirement: how to plan and execute
     migrations, choose replacement services, and answer common questions about impacts
@@ -41,8 +41,8 @@ confusable_not_for: Not for Azure Policy (use azure-policy), Azure Resource Mana
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 43
+- **Updated Pages**: 1
+- **Unchanged**: 42
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-blueprints/azure-blueprints.csv`
 
@@ -59,6 +59,11 @@ confusable_not_for: Not for Azure Policy (use azure-policy), Azure Resource Mana
 | *(Unclassified)* | 14 | 32.6% |
 
 ## Changes
+
+### Updated Pages
+
+- [Overview](https://learn.microsoft.com/en-us/azure/governance/blueprints/samples/caf-migrate-landing-zone/)
+  - Updated: 2024-09-11T18:38:00.000Z → 2026-11-25T23:11:00.000Z
 
 ## Classified Pages
 
@@ -104,11 +109,11 @@ confusable_not_for: Not for Azure Policy (use azure-policy), Azure Resource Mana
 | [Lifecycle of a blueprint](https://learn.microsoft.com/en-us/azure/governance/blueprints/concepts/lifecycle) | 0.40 | Conceptual explanation of blueprint lifecycle stages; does not focus on specific configuration parameters, limits, or troubleshooting mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/governance/blueprints/samples/azure-security-benchmark-foundation/) | 0.40 | Overview and architecture of a benchmark blueprint sample; mostly conceptual/architectural description without explicit configuration tables, limits, or error mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/governance/blueprints/samples/caf-foundation/) | 0.40 | CAF Foundation blueprint sample overview; focuses on architecture and purpose, with no clear indication of parameter tables or deployment constraints in the summary. |
-| [Overview](https://learn.microsoft.com/en-us/azure/governance/blueprints/samples/caf-migrate-landing-zone/) | 0.40 | CAF Migration landing zone blueprint sample overview; primarily architecture/overview content without explicit parameter tables or deployment constraints in the summary. |
 | [Overview](https://learn.microsoft.com/en-us/azure/governance/blueprints/samples/iso27001-ase-sql-workload/) | 0.40 | ASE/SQL workload blueprint sample overview; appears to be high-level architecture and mapping to ISO controls, not detailed configuration or troubleshooting content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/governance/blueprints/samples/iso27001-shared/) | 0.40 | Shared Services blueprint sample overview is primarily descriptive/architectural; summary does not indicate detailed configuration or security parameterization. |
 | [Create a blueprint - Azure PowerShell](https://learn.microsoft.com/en-us/azure/governance/blueprints/create-blueprint-powershell) | 0.30 | Quickstart for creating a blueprint with PowerShell; primarily procedural tutorial without configuration tables, limits, or detailed deployment constraints. |
 | [Create a blueprint - Portal](https://learn.microsoft.com/en-us/azure/governance/blueprints/create-blueprint-portal) | 0.30 | Quickstart tutorial for creating a blueprint in the portal; step-by-step usage but no detailed configuration tables, limits, or troubleshooting content. |
 | [Create from a blueprint sample](https://learn.microsoft.com/en-us/azure/governance/blueprints/tutorials/create-from-sample) | 0.20 | Tutorial on creating a blueprint from a sample; primarily step-by-step guidance without configuration matrices, limits, or specialized troubleshooting or best-practice content. |
+| [Overview](https://learn.microsoft.com/en-us/azure/governance/blueprints/samples/caf-migrate-landing-zone/) | 0.20 | Appears to be an overview/architecture description of a CAF migration landing zone blueprint sample and retirement notice, without detailed configuration tables, limits, error codes, or decision matrices with quantified trade-offs. |
 | [What is Azure Blueprints?](https://learn.microsoft.com/en-us/azure/governance/blueprints/overview) | 0.20 | Overview of Azure Blueprints with retirement notice; no detailed limits, configuration tables, error codes, or product-specific best practices. |
 | [Index](https://learn.microsoft.com/en-us/azure/governance/blueprints/samples/) | 0.10 | Index of sample blueprints; navigation/listing page without detailed technical content or expert-only parameters. |

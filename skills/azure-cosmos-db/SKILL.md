@@ -1,9 +1,9 @@
 ---
 name: azure-cosmos-db
-description: Expert knowledge for Azure Cosmos DB development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Cosmos DB SQL/Mongo/Cassandra APIs, change feed, multi-region HA, vector search, or Cosmos DB for PostgreSQL, and other Azure Cosmos DB related development tasks. Not for Azure DocumentDB (use azure-documentdb), Azure Table Storage (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure Blob Storage (use azure-blob-storage).
+description: Expert knowledge for Azure Cosmos DB development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Cosmos DB APIs (SQL, Mongo, Cassandra, Gremlin, PostgreSQL), change feed, multi-region HA, or vector search, and other Azure Cosmos DB related development tasks. Not for Azure DocumentDB (use azure-documentdb), Azure Table Storage (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure Data Explorer (use azure-data-explorer).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Cosmos DB Skill
@@ -24,14 +24,14 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Location | Description |
 |----------|----------|-------------|
-| Troubleshooting | L37-L87 | Diagnosing and fixing Cosmos DB issues: API-specific errors (Cassandra, Gremlin, MongoDB, PostgreSQL), SDK timeouts/403/404/429, CMK/connection problems, and KQL/log-based performance troubleshooting. |
-| Best Practices | L88-L141 | Performance, cost, partitioning, and resilience best practices for Cosmos DB (NoSQL, Mongo, Cassandra, PostgreSQL), including SDK tuning, RU optimization, change feed, autoscale, and vector search. |
-| Decision Making | L142-L192 | Guides for choosing Cosmos DB deployment, scaling, consistency, backup, pricing, and migration options across SQL, MongoDB, Cassandra, Table, and PostgreSQL APIs. |
-| Architecture & Design Patterns | L193-L218 | Patterns and reference architectures for AI agents, change feed, analytics, multi-region HA, SaaS/multi-tenant design, microservices, and vector/AI search on Cosmos DB and Cosmos DB for PostgreSQL. |
-| Limits & Quotas | L219-L253 | Limits, quotas, and behaviors for Cosmos DB throughput, partitions, backup/restore, serverless, APIs (Cassandra, Gremlin, Table), integrated cache, and PostgreSQL clusters. |
-| Security | L254-L320 | Securing Cosmos DB across APIs: identity/RBAC, keys & encryption, network isolation (VNet, Private Link, firewalls), TLS, auditing, data masking, policy/governance, and best‑practice hardening. |
-| Configuration | L321-L449 | Configuring and tuning Cosmos DB and Cosmos DB for PostgreSQL: throughput, indexing, backup/restore, consistency, monitoring, SDK performance, emulators, fleets, and feature support per API. |
-| Integrations & Coding Patterns | [integrations.md](integrations.md) | SDK patterns, bulk ops, change feed, vector search, Kafka/Spark/Kafka Connect, and language-specific samples for integrating apps and tools with all Azure Cosmos DB APIs. |
+| Troubleshooting | L37-L91 | Diagnosing and fixing Cosmos DB issues: API-specific errors (SQL, Mongo, Cassandra, Gremlin, PostgreSQL), SDK timeouts/403/404/429, performance, connectivity, CMK, backup, and ransomware. |
+| Best Practices | L92-L147 | Performance, cost, resiliency, and SDK tuning guidance for Cosmos DB (NoSQL, MongoDB, Cassandra, PostgreSQL), including partitioning, RU optimization, change feed, disaster recovery, and vector search. |
+| Decision Making | L148-L198 | Guides for choosing Cosmos DB deployment, scaling, consistency, backup, pricing, and migration options across SQL, MongoDB, Cassandra, Table, and PostgreSQL APIs. |
+| Architecture & Design Patterns | L199-L224 | Patterns and reference architectures for AI agents, change feed, analytics, multi-region HA, SaaS/multi-tenant design, microservices, and vector/AI search on Cosmos DB and Cosmos DB for PostgreSQL. |
+| Limits & Quotas | L225-L260 | Limits, quotas, and behaviors for Cosmos DB throughput, partitions, backup/restore, serverless, APIs (Core, Cassandra, Gremlin, Table), and PostgreSQL, plus related configuration and optimization. |
+| Security | L261-L331 | Securing Cosmos DB across APIs: identity/RBAC, keys & encryption, network isolation (VNet, Private Link, firewalls, TLS), auditing, ransomware protection, and policy/governance best practices. |
+| Configuration | L332-L463 | Configuring Cosmos DB and its APIs: throughput, indexing, backup/restore, fleets, emulators, monitoring/alerts, SDK tuning, PostgreSQL/Cassandra settings, and feature support. |
+| Integrations & Coding Patterns | [integrations.md](integrations.md) | SDK and tooling patterns for integrating apps, data pipelines, and AI with Cosmos DB (NoSQL, Mongo, Cassandra, Gremlin, PostgreSQL), including bulk ops, change feed, Kafka, Spark, and vector search. |
 | Deployment | [deployment.md](deployment.md) | Deploying and managing Cosmos DB (NoSQL, Cassandra, MongoDB, PostgreSQL, Table) with Bicep/ARM/Terraform, app deployments, bulk import/migration, restores, upgrades, and maintenance. |
 
 ### Troubleshooting
@@ -47,6 +47,7 @@ This skill requires **network access** to fetch documentation content:
 | Run advanced diagnostics queries for Cosmos DB Gremlin | https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/diagnostic-queries |
 | Troubleshoot common questions for Azure Cosmos DB Gremlin API | https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/faq |
 | Interpret Cosmos DB Gremlin response headers for debugging | https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/headers |
+| Troubleshoot and configure Azure Backup for Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/long-term-retention-backup-introduction |
 | Use diagnostics queries to troubleshoot Cosmos DB MongoDB | https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/diagnostic-queries |
 | Resolve common Azure Cosmos DB MongoDB error codes | https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/error-codes-solutions |
 | Resolve common issues for Azure Cosmos DB MongoDB API | https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/faq |
@@ -60,7 +61,9 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot connection issues to Azure Cosmos DB for PostgreSQL | https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/howto-troubleshoot-common-connection-issues |
 | Diagnose and fix read-only Azure Cosmos DB for PostgreSQL clusters | https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/howto-troubleshoot-read-only |
 | Run useful diagnostic queries on Cosmos DB for PostgreSQL clusters | https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/howto-useful-diagnostic-queries |
-| Troubleshoot Azure Cosmos DB Shell issues and errors | https://learn.microsoft.com/en-us/azure/cosmos-db/shell/troubleshooting |
+| Assess Cosmos DB damage after ransomware | https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-assess |
+| Detect ransomware activity in Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-detect |
+| Diagnose and fix Azure Cosmos DB Shell issues | https://learn.microsoft.com/en-us/azure/cosmos-db/shell/troubleshooting |
 | Use Azure SRE Agent to diagnose Cosmos DB issues | https://learn.microsoft.com/en-us/azure/cosmos-db/site-reliability-engineering-agent |
 | Fix Cosmos DB 400 bad request and partition key errors | https://learn.microsoft.com/en-us/azure/cosmos-db/troubleshoot-bad-request |
 | Troubleshoot Azure Functions trigger for Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/troubleshoot-changefeed-functions |
@@ -84,6 +87,7 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot Cosmos DB service unavailable connectivity errors | https://learn.microsoft.com/en-us/azure/cosmos-db/troubleshoot-service-unavailable |
 | Troubleshoot Cosmos DB 401 unauthorized access errors | https://learn.microsoft.com/en-us/azure/cosmos-db/troubleshoot-unauthorized |
 | Use Cosmos DB metrics and insights to debug common issues | https://learn.microsoft.com/en-us/azure/cosmos-db/use-metrics |
+| Diagnose Azure Cosmos DB health via VS Code account dashboard | https://learn.microsoft.com/en-us/azure/cosmos-db/vscode-extension/account-dashboard |
 
 ### Best Practices
 | Topic | URL |
@@ -93,6 +97,7 @@ This skill requires **network access** to fetch documentation content:
 | Follow best practices for Cosmos DB .NET SDK v3 | https://learn.microsoft.com/en-us/azure/cosmos-db/best-practice-dotnet |
 | Apply Java v4 Cosmos DB SDK best practices | https://learn.microsoft.com/en-us/azure/cosmos-db/best-practice-java |
 | Optimize Azure Cosmos DB with Python SDK best practices | https://learn.microsoft.com/en-us/azure/cosmos-db/best-practice-python |
+| Optimize Azure Cosmos DB Go SDK v1 usage | https://learn.microsoft.com/en-us/azure/cosmos-db/best-practices-go |
 | Optimize Azure Cosmos DB with JavaScript SDK best practices | https://learn.microsoft.com/en-us/azure/cosmos-db/best-practices-javascript |
 | Adapt Apache Cassandra apps to Cosmos DB Cassandra | https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/adoption |
 | Consume change feed from Cosmos DB Cassandra | https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/change-feed |
@@ -121,7 +126,7 @@ This skill requires **network access** to fetch documentation content:
 | Use MongoDB read preference with globally distributed Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/readpreference-global-distribution |
 | Use MongoDB aggregation pipelines on Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/tutorial-aggregation |
 | Optimize Azure Cosmos DB costs for dev and production workloads | https://learn.microsoft.com/en-us/azure/cosmos-db/optimize-costs |
-| Use Azure Cosmos DB partial document update effectively | https://learn.microsoft.com/en-us/azure/cosmos-db/partial-document-update-faq |
+| Use partial document update in Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/partial-document-update-faq |
 | Choose and manage partition keys in Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/partitioning |
 | Optimize performance of Cosmos DB .NET SDK v2 clients | https://learn.microsoft.com/en-us/azure/cosmos-db/performance-tips |
 | Optimize performance of Cosmos DB .NET SDK v3 clients | https://learn.microsoft.com/en-us/azure/cosmos-db/performance-tips-dotnet-sdk-v3 |
@@ -130,10 +135,11 @@ This skill requires **network access** to fetch documentation content:
 | Choose distribution columns in Cosmos DB for PostgreSQL | https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/howto-choose-distribution-column |
 | Optimize pgvector performance in Azure Cosmos DB for PostgreSQL | https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/howto-optimize-performance-pgvector |
 | Use priority-based execution for Cosmos DB workloads | https://learn.microsoft.com/en-us/azure/cosmos-db/priority-based-execution-faq |
+| Validate Cosmos DB ransomware recovery before cutover | https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-validate |
 | Estimate and manage Cosmos DB request units | https://learn.microsoft.com/en-us/azure/cosmos-db/request-units |
 | Apply best practices for scaling Cosmos DB throughput | https://learn.microsoft.com/en-us/azure/cosmos-db/scaling-provisioned-throughput-best-practices |
 | Design synthetic partition keys in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/synthetic-partition-keys |
-| Choose and configure Cosmos DB Spark throughput control | https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-control-spark |
+| Choose throughput control mode for Cosmos DB Spark | https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-control-spark |
 | Optimize Cosmos DB request unit consumption | https://learn.microsoft.com/en-us/azure/cosmos-db/understand-request-unit-consumption |
 | Optimize Azure Managed Cassandra performance | https://learn.microsoft.com/en-us/azure/managed-instance-apache-cassandra/best-practice-performance |
 | Apply resilience best practices to Cassandra apps | https://learn.microsoft.com/en-us/azure/managed-instance-apache-cassandra/resilient-applications |
@@ -230,6 +236,7 @@ This skill requires **network access** to fetch documentation content:
 | Throughput redistribution limits across Cosmos DB partitions | https://learn.microsoft.com/en-us/azure/cosmos-db/distribute-throughput-across-partitions-faq |
 | Azure Cosmos DB service limits and behaviors FAQ | https://learn.microsoft.com/en-us/azure/cosmos-db/faq |
 | Use Cosmos DB lifetime free tier limits | https://learn.microsoft.com/en-us/azure/cosmos-db/free-tier |
+| Use Microsoft Embedding 1 model with Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/microsoft-embedding-1 |
 | Reference stopwords for Cosmos DB full text search | https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/stopwords |
 | Review runtime limits for Cosmos DB Gremlin engine | https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/limits |
 | Scale beyond 20-GB logical partition limits with HPK | https://learn.microsoft.com/en-us/azure/cosmos-db/hierarchical-partition-keys-unlimited-scale |
@@ -248,7 +255,7 @@ This skill requires **network access** to fetch documentation content:
 | Understand performance limits of Cosmos DB serverless | https://learn.microsoft.com/en-us/azure/cosmos-db/serverless-performance |
 | Configure and understand Cosmos DB soft delete retention | https://learn.microsoft.com/en-us/azure/cosmos-db/soft-delete |
 | Review Azure Cosmos DB Table API limits and behaviors | https://learn.microsoft.com/en-us/azure/cosmos-db/table/faq |
-| Throughput bucket limits and throttling behavior in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-buckets-faq |
+| Understand throughput bucket limits and throttling | https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-buckets-faq |
 | Review throughput limits and regions for Cassandra | https://learn.microsoft.com/en-us/azure/managed-instance-apache-cassandra/faq |
 
 ### Security
@@ -295,6 +302,10 @@ This skill requires **network access** to fetch documentation content:
 | Enable private access with Private Link for Cosmos DB for PostgreSQL | https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/howto-private-access |
 | Configure TLS connection security for Azure Cosmos DB for PostgreSQL | https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/howto-ssl-connection-security |
 | Create Cosmos DB for PostgreSQL cluster with private access | https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/tutorial-private-access |
+| Contain active ransomware attacks on Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-contain |
+| Harden Cosmos DB after ransomware recovery | https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-harden |
+| Plan Cosmos DB ransomware recovery lifecycle | https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-overview |
+| Configure Cosmos DB protections against ransomware | https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-protect |
 | Reference data plane RBAC actions and roles in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/reference-data-plane-security |
 | Reference data plane RBAC actions and roles in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/reference-data-plane-security |
 | Apply Azure resource locks to Cosmos DB resources | https://learn.microsoft.com/en-us/azure/cosmos-db/resource-locks |
@@ -302,7 +313,7 @@ This skill requires **network access** to fetch documentation content:
 | Apply security considerations and best practices to Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/security-considerations |
 | Use Azure Policy regulatory compliance controls for Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/security-controls-policy |
 | Enforce minimum TLS version for Cosmos DB accounts | https://learn.microsoft.com/en-us/azure/cosmos-db/self-serve-minimum-tls-enforcement |
-| Apply security best practices to Cosmos DB Shell | https://learn.microsoft.com/en-us/azure/cosmos-db/shell/security |
+| Apply security best practices to Azure Cosmos DB Shell | https://learn.microsoft.com/en-us/azure/cosmos-db/shell/security |
 | Store Cosmos DB credentials securely in Azure Key Vault | https://learn.microsoft.com/en-us/azure/cosmos-db/store-credentials-key-vault |
 | Configure RBAC and Entra ID for Cosmos DB Table | https://learn.microsoft.com/en-us/azure/cosmos-db/table/how-to-connect-role-based-access-control |
 | Configure RBAC and Entra ID for Cosmos DB Table | https://learn.microsoft.com/en-us/azure/cosmos-db/table/how-to-connect-role-based-access-control |
@@ -332,6 +343,8 @@ This skill requires **network access** to fetch documentation content:
 | Use Windows Cosmos DB emulator command-line and PowerShell | https://learn.microsoft.com/en-us/azure/cosmos-db/emulator-windows-arguments |
 | Use Fleet Analytics to monitor Cosmos DB usage and cost | https://learn.microsoft.com/en-us/azure/cosmos-db/fleet-analytics |
 | Reference schema for Cosmos DB Fleet Analytics tables | https://learn.microsoft.com/en-us/azure/cosmos-db/fleet-analytics-schema-reference |
+| Configure and use Azure Cosmos DB hosted MCP server | https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/hosted-mcp-server |
+| Enable and connect Azure Cosmos DB hosted MCP server | https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/hosted-mcp-server-setup |
 | Configure hybrid vector and full-text search in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/hybrid-search |
 | Configure Sharded DiskANN vector indexes in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/sharded-diskann |
 | Enable and use CDC in Cosmos DB analytical store | https://learn.microsoft.com/en-us/azure/cosmos-db/get-started-change-data-capture |
@@ -418,6 +431,7 @@ This skill requires **network access** to fetch documentation content:
 | Provision Cosmos DB resources using Bicep | https://learn.microsoft.com/en-us/azure/cosmos-db/quickstart-template-bicep |
 | Provision Cosmos DB with ARM templates | https://learn.microsoft.com/en-us/azure/cosmos-db/quickstart-template-json |
 | Provision Cosmos DB with Terraform | https://learn.microsoft.com/en-us/azure/cosmos-db/quickstart-terraform |
+| Restore Azure Cosmos DB data after ransomware | https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-restore |
 | Restore Cosmos DB accounts using continuous backup | https://learn.microsoft.com/en-us/azure/cosmos-db/restore-account-continuous-backup |
 | Configure resource model for Cosmos DB same-account restore | https://learn.microsoft.com/en-us/azure/cosmos-db/restore-in-account-continuous-backup-resource-model |
 | Deploy Azure Cosmos DB accounts with ARM templates | https://learn.microsoft.com/en-us/azure/cosmos-db/samples-resource-manager-templates |
@@ -429,12 +443,12 @@ This skill requires **network access** to fetch documentation content:
 | Use Spring Data Azure Cosmos DB v5 features | https://learn.microsoft.com/en-us/azure/cosmos-db/sdk-java-spring-data-v5 |
 | Use Azure Cosmos DB Java SDK v4 effectively | https://learn.microsoft.com/en-us/azure/cosmos-db/sdk-java-v4 |
 | Configure Cosmos DB SDK observability with OpenTelemetry and App Insights | https://learn.microsoft.com/en-us/azure/cosmos-db/sdk-observability |
-| Use Azure Cosmos DB Shell for database management | https://learn.microsoft.com/en-us/azure/cosmos-db/shell/ |
+| Use Azure Cosmos DB Shell commands and workflows | https://learn.microsoft.com/en-us/azure/cosmos-db/shell/ |
 | Reference Azure Cosmos DB Shell commands and options | https://learn.microsoft.com/en-us/azure/cosmos-db/shell/command-reference |
-| Configure and use Cosmos DB Shell VS Code extension | https://learn.microsoft.com/en-us/azure/cosmos-db/shell/visual-studio-code |
+| Configure Azure Cosmos DB Shell in Visual Studio Code | https://learn.microsoft.com/en-us/azure/cosmos-db/shell/visual-studio-code |
 | Find RU charges for Azure Cosmos DB for Table operations | https://learn.microsoft.com/en-us/azure/cosmos-db/table/find-request-unit-charge |
 | Create and configure containers in Azure Cosmos DB for Table | https://learn.microsoft.com/en-us/azure/cosmos-db/table/how-to-create-container |
-| Configure throughput buckets for shared Cosmos DB containers | https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-buckets |
+| Configure throughput buckets for Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-buckets |
 | Configure throughput control groups in Cosmos DB Java SDK | https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-control-java |
 | Configure Cosmos DB time-to-live for automatic expiry | https://learn.microsoft.com/en-us/azure/cosmos-db/time-to-live |
 | Tune Java v4 Cosmos DB connection configuration | https://learn.microsoft.com/en-us/azure/cosmos-db/tune-connection-configurations-java-sdk-v4 |

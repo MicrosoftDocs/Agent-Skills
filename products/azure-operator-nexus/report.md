@@ -1,17 +1,18 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
-  configuration: 'Configuring and operating Azure Operator Nexus: cluster templates,
-    upgrades, Kubernetes, network fabric (BGP, ACLs, QoS, isolation domains, route
-    policies), monitoring, security, and automation.'
+  configuration: 'Configuring and operating Nexus clusters and network fabric: ARM/JSONC
+    templates, isolation domains, routing/BGP/ACL/QoS, Kubernetes settings, monitoring,
+    security, and staged/commit-based config changes.'
   security: 'Securing Nexus: identity/RBAC, managed identities, ACLs, SSH/serial access,
     break-glass methods, credential/Key Vault rotation, Defender/Policy, and secure
     VM/cluster connectivity.'
-  troubleshooting: Diagnosing and fixing Nexus bare-metal, storage, networking, Kubernetes,
-    and upgrade issues, including provisioning failures, pod/volume errors, connectivity,
-    and hardware validation problems.
-  decision-making: Guidance for planning Nexus cluster placement, choosing Nexus and
-    Kubernetes VM SKUs/versions, and mapping Nexus releases to supported storage software.
+  troubleshooting: 'Diagnosing and fixing Nexus issues: bare metal, storage, networking,
+    Kubernetes clusters, upgrades, connectivity, performance, and log/health problems
+    across Operator Nexus components.'
+  decision-making: Guidance on planning Nexus Kubernetes cluster placement, choosing
+    appropriate VM SKUs, and selecting/upgrading supported Kubernetes versions in
+    Azure Operator Nexus.
   architecture-patterns: Design patterns and reference architectures for resilient
     Nexus deployments, including rack-failure-tolerant control planes and near-edge
     storage topology and capacity planning.
@@ -27,13 +28,13 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Operator Nexus development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, and deployment. Use when managing Nexus
-  cluster templates, network fabric (BGP/ACLs/QoS), RBAC/Key Vault, bare metal, or
-  upgrades, and other Azure Operator Nexus related development tasks. Not for Azure
+  clusters, network fabric (BGP/ACL/QoS), isolation domains, bare metal lifecycle,
+  or upgrades, and other Azure Operator Nexus related development tasks. Not for Azure
   Operator Insights (use azure-operator-insights), Azure Operator Service Manager
   (use azure-operator-service-manager), Azure Networking (use azure-networking), Azure
   Virtual Network (use azure-virtual-network).
-use_when: Use when managing Nexus cluster templates, network fabric (BGP/ACLs/QoS),
-  RBAC/Key Vault, bare metal, or upgrades, and other Azure Operator Nexus related
+use_when: Use when managing Nexus clusters, network fabric (BGP/ACL/QoS), isolation
+  domains, bare metal lifecycle, or upgrades, and other Azure Operator Nexus related
   development tasks.
 confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights),
   Azure Operator Service Manager (use azure-operator-service-manager), Azure Networking
@@ -43,16 +44,16 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 
 ## Summary
 
-- **Total Pages**: 227
-- **Fetched**: 227
+- **Total Pages**: 229
+- **Fetched**: 229
 - **Fetch Failed**: 0
-- **Classified**: 166
-- **Unclassified**: 61
+- **Classified**: 169
+- **Unclassified**: 60
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 227
+- **New Pages**: 2
+- **Updated Pages**: 6
+- **Unchanged**: 221
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-operator-nexus/azure-operator-nexus.csv`
 
@@ -62,15 +63,35 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 |------|-------|------------|
 | architecture-patterns | 1 | 0.4% |
 | best-practices | 2 | 0.9% |
-| configuration | 69 | 30.4% |
+| configuration | 70 | 30.6% |
 | decision-making | 3 | 1.3% |
 | deployment | 3 | 1.3% |
-| limits-quotas | 9 | 4.0% |
-| security | 35 | 15.4% |
-| troubleshooting | 44 | 19.4% |
-| *(Unclassified)* | 61 | 26.9% |
+| limits-quotas | 8 | 3.5% |
+| security | 34 | 14.8% |
+| troubleshooting | 48 | 21.0% |
+| *(Unclassified)* | 60 | 26.2% |
 
 ## Changes
+
+### New Pages
+
+- [Recover OpenTelemetry collectors after storage-path loss](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-opentelemetry-storage-path-loss)
+- [Troubleshoot network device disk utilization](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-network-device-disk-utilization)
+
+### Updated Pages
+
+- [Network Packet Broker](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-configure-network-packet-broker)
+  - Updated: 2026-07-09T08:00:00.000Z → 2026-12-01T18:04:00.000Z
+- [How to upgrade os of terminal server](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-upgrade-os-of-terminal-server)
+  - Updated: 2026-10-29T17:04:00.000Z → 2026-11-26T18:04:00.000Z
+- [Review Microsoft troubleshooting activity](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-review-microsoft-troubleshooting-activity)
+  - Updated: 2026-10-15T22:04:00.000Z → 2026-11-18T21:35:00.000Z
+- [Terminal Server as an Azure Operator Nexus Resource](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-terminal-server-as-resource)
+  - Updated: 2026-10-29T17:04:00.000Z → 2026-11-12T08:00:00.000Z
+- [Supported Kubernetes versions](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-nexus-kubernetes-cluster-supported-versions)
+  - Updated: 2026-08-28T17:03:00.000Z → 2026-11-18T21:35:00.000Z
+- [Troubleshoot Nexus logs disrupted post prolonged disconnection period](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-logs-disrupted-post-prolonged-disconnection)
+  - Updated: 2025-09-17T16:51:00.000Z → 2026-11-30T23:04:00.000Z
 
 ## Classified Pages
 
@@ -90,7 +111,6 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [Troubleshoot NAKS Cluster Node Packet Loss](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-packet-loss) | troubleshooting | 0.90 | Provides detailed, Nexus-specific network diagnostics for packet loss between NAKS worker nodes. |
 | [Troubleshoot Neighbor Group Creation Error](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-neighbor-group-creation-error) | troubleshooting | 0.90 | Explains a specific AuthorizationFailed error tied to Microsoft.Resources/deployments/action and empty ipv6 array behavior in the portal, with resolution steps. |
 | [Troubleshoot Nexus Kubernetes Cluster pods stuck in ContainerCreating](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-nexus-kubernetes-cluster-pods) | troubleshooting | 0.90 | Provides detailed, Nexus-specific steps to diagnose and resolve pods stuck in ContainerCreating state. |
-| [Troubleshoot Nexus logs disrupted post prolonged disconnection period](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-logs-disrupted-post-prolonged-disconnection) | limits-quotas | 0.90 | Describes a specific 48-hour disconnection threshold causing token expiration and log loss, which is an exact time-based limit unique to this pipeline. |
 | [Troubleshoot NotReady KuberentesCluster node](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-not-ready-kubernetes-cluster-node) | troubleshooting | 0.90 | Provides Nexus-specific diagnosis and recovery steps when a KubernetesCluster node remains in NotReady. |
 | [Troubleshoot a Kubernetes Cluster Node in NotReady,Scheduling Disabled after Runtime Upgrade](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-kubernetes-cluster-node-cordoned) | troubleshooting | 0.90 | Targets the specific case where nodes fail to uncordon after runtime upgrade, with Nexus-specific remediation steps. |
 | [Troubleshoot failed volume attachments](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-failed-volume-attachments) | troubleshooting | 0.90 | Provides symptom→cause→solution guidance for Azure Resource Health alerts about failed volume attachments in Nexus clusters. |
@@ -98,6 +118,7 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [Troubleshoot unhealthy Container Storage Interface (CSI) pods](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-unhealthy-container-storage-interface) | troubleshooting | 0.90 | Maps unhealthy CSI pod alerts to likely storage issues and provides Nexus-specific remediation steps. |
 | [Volume error messages](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-volume-error-messages) | troubleshooting | 0.90 | The page lists specific error messages encountered when creating, expanding, or deleting volumes in Azure Operator Nexus, explaining what each error means and how to resolve it. This is detailed, product-specific error diagnosis and resolution content that fits the troubleshooting sub-skill. |
 | [Troubleshoot Degraded status](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-bare-metal-machine-degraded) | troubleshooting | 0.86 | The page is a product-specific troubleshooting guide for Azure Operator Nexus Bare Metal Machines in a Degraded state. It focuses on specific status messages and detailed status fields, mapping symptoms to likely causes and resolution steps. This is unique operational knowledge not generally known from training and fits the troubleshooting pattern of symptom → diagnosis → solution. |
+| [Troubleshoot Nexus logs disrupted post prolonged disconnection period](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-logs-disrupted-post-prolonged-disconnection) | troubleshooting | 0.86 | The page describes a specific failure mode where Nexus observability logs stop flowing after more than 48 hours of disconnection due to token expiration. It provides symptom → cause → resolution guidance unique to Azure Operator Nexus, including the 48-hour threshold and product-specific recovery steps, which qualify as expert troubleshooting knowledge. |
 | [Troubleshoot Warning status](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-bare-metal-machine-warning) | troubleshooting | 0.86 | Page is a troubleshooting guide organized around Bare Metal Machine warning status messages, mapping specific warning conditions and detailed status messages to likely causes and resolution steps unique to Azure Operator Nexus. |
 | [Configure role-based access control](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-kubernetes-cluster-aad-rbac) | security | 0.85 | Provides concrete RBAC role mappings, scope definitions, and Entra ID integration specifics for Nexus clusters that are product-specific. |
 | [Expand CSN shared storage](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-expand-csn-shared-storage) | limits-quotas | 0.85 | Contains explicit numeric capacity limits for the CSN-backed NFS storage pool (1 TiB default, 20 TiB maximum) and describes online expansion behavior. These are product-specific limits and operational constraints that qualify as expert knowledge under limits-quotas. |
@@ -114,6 +135,7 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [Troubleshoot issues with Azure Arc enrollment for virtual machines with managed identities](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-virtual-machines-arc-enroll-with-managed-identities) | troubleshooting | 0.85 | Covers common pitfalls and fixes when enrolling Nexus VMs with managed identities into Azure Arc, including product-specific steps. |
 | [Troubleshooting dual-stack configuration issues for Nexus Kubernetes cluster](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-kubernetes-cluster-dual-stack-configuration) | troubleshooting | 0.85 | Details configuration checks and fixes for dual-stack IP issues in Nexus clusters, beyond generic Kubernetes dual-stack guidance. |
 | [Access Control List configuration](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-acl-configuration) | configuration | 0.84 | Page describes detailed ACL traffic policy matching configuration, including specific match fields (dot1q, ethertype, fragment, protocol, etc.) and how they are used in Nexus. This is product-specific configuration knowledge with concrete parameter names and behaviors, fitting the configuration sub-skill. |
+| [Recover OpenTelemetry collectors after storage-path loss](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-opentelemetry-storage-path-loss) | troubleshooting | 0.84 | The article focuses on a specific failure scenario: CSI mounts returning I/O errors after a storage-path outage that prevent platform OpenTelemetry collector pods from starting. It gives a targeted mitigation procedure for the nc-platform-geneva-otel-statefulset, mapping symptoms to causes and recovery steps that are specific to Azure Operator Nexus, which fits the troubleshooting sub-skill. |
 | [How to enable System Assigned Managed Identity (SAMI) for the Network Fabric resource](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-enable-system-assigned-managed-identity-for-network-fabric-resource) | security | 0.82 | Describes enabling SAMI for Network Fabric resources, supported identity modes, constraints after association, identity transition rules, lock/commit behavior, and role requirements. These are detailed, product-specific identity and RBAC behaviors that go beyond generic managed identity knowledge. |
 | [How to set up break glass access](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-set-up-break-glass-access) | security | 0.82 | Covers IAM policies, identity model changes from v1.5 to v2.0, and specific configuration for emergency access; includes product-specific roles and security flows. |
 | [Best Practices for Bare Metal Machine Operations](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-bare-metal-best-practices) | best-practices | 0.80 | Explicit best-practices article with concrete prerequisites and pitfalls for BMM replace/reimage; product-specific operational guidance. |
@@ -133,6 +155,7 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [Route Policy configuration](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-route-policy-configuration) | configuration | 0.80 | Defines route policy structure (sequence numbers, conditions, actions) and how they map to ARM resources. This is detailed configuration schema and behavior specific to Operator Nexus routing. |
 | [Troubleshoot Multiple Storage appliances](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-multiple-storage-appliances) | troubleshooting | 0.80 | Documents recurring multi-appliance issues and their resolutions specific to Azure Operator Nexus storage architecture. |
 | [Troubleshoot Resource Health alerts](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-resource-health-alerts) | troubleshooting | 0.80 | Breaks down platform-emitted health alerts with descriptions and links to specific troubleshooting guides, mapping alerts to causes and actions. |
+| [Troubleshoot network device disk utilization](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-network-device-disk-utilization) | troubleshooting | 0.80 | The page provides a guided process to investigate and remediate high disk utilization on Arista EOS network devices within Azure Operator Nexus, including how to identify affected file systems, determine which customer-created files are eligible for cleanup, and verify recovery. This is symptom-driven, product-specific diagnostic and resolution guidance, matching the troubleshooting sub-skill. |
 | [BareMetal Run-Data-Extract Execution](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-baremetal-run-data-extract) | troubleshooting | 0.78 | Page documents the az networkcloud baremetalmachine run-data-extract command specifically for troubleshooting bare-metal machines, including product-specific diagnostic usage patterns and data collection details that are unique to Azure Operator Nexus and not general knowledge. |
 | [BareMetal Run-Read Execution](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-baremetal-run-read) | troubleshooting | 0.78 | Page describes using the Azure Operator Nexus 'az networkcloud baremetalmachine run-read-command' with a curated set of read-only diagnostics. This is product-specific troubleshooting guidance (symptom → diagnostic command usage) that an LLM is unlikely to know from training, including which command to use and how it surfaces information. |
 | [Cluster Manager Parameters JSON Example](https://learn.microsoft.com/en-us/azure/operator-nexus/clustermanager-parameters-jsonc-example) | configuration | 0.78 | An example clusterManager.parameters.jsonc file is a parameter configuration reference for ARM templates, showing exact parameter names, structures, and expected values for Azure Operator Nexus. This fits configuration, as it exposes detailed config schema not generally known. |
@@ -161,11 +184,11 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [Use Azure Policy with Operator Nexus resources](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-use-azure-policy) | security | 0.75 | Shows specific built-in policies, assignment scopes, and custom policy patterns tailored to Operator Nexus resources. |
 | [How to use Commit Workflow v2 in Azure Operator Nexus](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-use-commit-workflow-v2) | configuration | 0.74 | Describes staging, reviewing, committing, and discarding changes across resources using Commit V2; includes product-specific workflow operations and states. |
 | [How-to usage guide for Customer Managed Key Vault](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-usage-guide-for-customer-managed-key-vault) | security | 0.74 | Describes product-specific security configuration for using a customer-managed Azure Key Vault with Operator Nexus Network Fabric, including region-specific behavior (lack of automatic cross-region replication in certain regions) and concrete operational steps and patterns for password rotation and duplication. This is detailed, service-specific security/Key Vault usage rather than generic concepts. |
-| [Network Packet Broker](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-configure-network-packet-broker) | configuration | 0.74 | The page describes how to configure a Network Packet Broker in Azure Operator Nexus with product-specific settings and parameters (for mirroring, filtering, and forwarding traffic to vProbes) and includes troubleshooting for common configuration errors. This aligns best with the configuration sub-skill, as it focuses on concrete configuration steps and options rather than generic concepts. |
 | [Cluster](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-configure-cluster) | configuration | 0.72 | A 'how to configure cluster deployment' article for Operator Nexus is likely to include product-specific AzCLI commands, required/optional parameter names, and configuration options (for example, cluster properties, allowed values, and defaults) that are unique to this service and not generally known. This fits the configuration sub-skill, as it focuses on concrete settings rather than generic deployment concepts. |
 | [How to Configure Quality of Service (QoS) in Azure Operator Nexus](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-network-fabric-quality-of-service) | configuration | 0.72 | The page describes how to enable/disable and configure Quality of Service specifically for Azure Operator Nexus via Azure CLI, including product-specific commands, flags, and configuration parameters for the network fabric. These are detailed, service-specific configuration options that go beyond generic QoS concepts, fitting the configuration sub-skill type. |
 | [Network Fabric Controller](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-configure-network-fabric-controller) | configuration | 0.72 | The page provides Azure Operator Nexus–specific CLI commands and parameters to create, modify, check status, and delete a Network Fabric Controller. These commands and resource properties (such as required fields and structure for NFC configuration) are product-specific configuration details that go beyond generic CLI usage, fitting the configuration sub-skill. It is not focused on limits, troubleshooting, or deployment matrices. |
 | [Set up Defender for Cloud security](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-set-up-defender-for-cloud-security) | security | 0.72 | How-to guide for enabling and configuring Microsoft Defender for Cloud specifically on Azure Operator Nexus subscriptions. Likely includes product-specific security configuration steps, plan/feature enablement details, and required settings unique to Operator Nexus and its bare metal compute servers, which qualify as expert security configuration knowledge rather than generic concepts. |
+| [Supported Kubernetes versions](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-nexus-kubernetes-cluster-supported-versions) | decision-making | 0.72 | The page describes the specific Kubernetes versions supported by Azure Operator Nexus Kubernetes service, the versioning schema, and the lifecycle/end-of-support for each version bundle. This is product-specific guidance that helps users decide when and how to upgrade clusters based on supported versions and lifecycle, which fits decision-making. It goes beyond generic concepts by listing concrete supported versions and lifecycle rules that an LLM wouldn't reliably know from training. |
 | [Access Control List configuration examples](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-acl-examples) | security | 0.70 | Provides concrete ACL examples with specific match criteria and actions, representing product-specific security configuration patterns and edge cases. |
 | [Access Control Lists](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-access-control-lists) | configuration | 0.70 | Describes API-based ACL configuration for NNIs and ISD external networks with rule/action semantics; product-specific configuration model. |
 | [Apply ACLs to resources](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-apply-access-control-list) | security | 0.70 | Describes applying ACLs to NNIs, L3 external networks, and fabrics; expected to include resource-specific bindings, parameters, and sequences unique to Operator Nexus network security configuration. |
@@ -209,13 +232,14 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [Network Fabric Route Policy](https://learn.microsoft.com/en-us/azure/operator-nexus/how-to-route-policy) | configuration | 0.70 | Details route policy configuration with BGP community and extended community attributes; includes product-specific parameters and patterns. |
 | [Network Fabric Upgrades Template](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-upgrade-nexus-fabric-template) | deployment | 0.70 | Provides a parameterized template and step-by-step process to perform a reproducible end-to-end upgrade of an Azure Operator Nexus Network Fabric instance via Azure APIs and standard operating procedures. This is concrete, product-specific upgrade/deployment automation guidance, which qualifies as expert deployment knowledge rather than a generic tutorial. |
 | [Network Fabric resource update and commit](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-network-fabric-resource-update-commit) | configuration | 0.70 | Describes a specific resource update and commitConfiguration POST workflow; likely includes concrete API actions, states, and constraints unique to this product. |
+| [Network Packet Broker](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-configure-network-packet-broker) | configuration | 0.70 | A how-to for configuring the Network Packet Broker in Azure Operator Nexus is likely to include product-specific configuration parameters (for mirroring, filtering, forwarding traffic to vProbes), along with troubleshooting for common errors. These settings and error mappings are unique to Operator Nexus and not generally known, fitting the configuration sub-skill best. |
 | [Password By Key Vault Reference](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-key-vault-credential) | configuration | 0.70 | The page is a reference for using a Key Vault secret reference instead of a plaintext password when creating or updating an Azure Operator Nexus cluster. It will contain product-specific configuration details such as required URI format, parameter names, and how it interacts with secret-archive-settings, which are expert configuration details. |
-| [Review Microsoft troubleshooting activity](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-review-microsoft-troubleshooting-activity) | security | 0.70 | Describes where and how Microsoft-issued troubleshooting commands and outputs are stored and how to review them alongside Azure Activity Log. This is product-specific operational and security/audit guidance about log locations and access patterns, which fits security (auditing/compliance) and is unlikely to be known generically. |
+| [Review Microsoft troubleshooting activity](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-review-microsoft-troubleshooting-activity) | troubleshooting | 0.70 | The page describes where and how to access records of Microsoft-initiated troubleshooting commands and their outputs for Azure Operator Nexus, tied to Azure Activity Log events. This is product-specific troubleshooting guidance about locating and reviewing diagnostic artifacts, which qualifies as expert knowledge beyond generic debugging advice. |
 | [Rotate Credential API](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-rotate-credential-api) | configuration | 0.70 | The article describes using the az networkcloud cluster rotate-credential command, which implies product-specific CLI parameters, accepted values, and operation behavior for credential rotation. This is expert configuration/operations knowledge tied to a specific Azure Operator Nexus resource, not generic debugging or conceptual content, so it best fits the configuration sub-skill. |
 | [Route Policy Configuration Examples](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-nexus-route-policy-config-examples) | configuration | 0.70 | Provides concrete configuration examples for route policies, including property names and values. These examples encode product-specific configuration patterns beyond generic routing concepts. |
 | [Running BareMetal actions directly with nexusctl](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-baremetal-nexusctl) | troubleshooting | 0.70 | Break-glass tool with specific bare metal commands, flags, and constraints unique to Operator Nexus; includes operational caveats and likely command syntax not generally known. |
-| [Supported Kubernetes versions](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-nexus-kubernetes-cluster-supported-versions) | decision-making | 0.70 | Version support and lifecycle details for Azure Operator Nexus Kubernetes service are product-specific and include guidance on when and how to upgrade, and what to expect from the upgrade experience. These are concrete, service-specific decision criteria for choosing and planning Kubernetes versions, which an LLM is unlikely to know from training. |
 | [Supported VM sizes](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-nexus-kubernetes-cluster-sku) | decision-making | 0.70 | A SKU reference page for Operator Nexus Kubernetes clusters is typically a detailed, product-specific list of supported VM SKUs and their characteristics, used to choose appropriate node pool sizes. This is expert knowledge not derivable from general training data and directly supports capacity and SKU selection decisions, fitting the decision-making category better than others. |
+| [Terminal Server as an Azure Operator Nexus Resource](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-terminal-server-as-resource) | configuration | 0.70 | Describes how terminal servers and their physical interfaces (Net1, Net2, Net3) are represented as specific Azure Resource Manager resource types and child resources within Azure Operator Nexus. This is product-specific configuration/representation detail that isn't generic knowledge and is needed for automation and lifecycle management. |
 | [Tracking asynchronous operations](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-track-async-operations-cli) | configuration | 0.70 | Documents use of operationStatuses resource, headers (Azure-AsyncOperation, Location), and example URLs specific to Nexus providers. |
 | [Updating ExpressRoute Gateway Authorization Key in Azure Operator Nexus](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-update-expressroute-authorization-key) | security | 0.70 | Describes updating ExpressRoute gateway authorization keys; involves secure connectivity configuration and likely specific resource/parameter usage. |
 | [Virtual machine console service](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-use-vm-console-service) | security | 0.70 | Details configuration of VM Console Service, including Private Link Service usage and Nexus-specific access patterns. |
@@ -263,7 +287,6 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [How to replace network devices in Azure Operator Nexus Network Fabric](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-replace-network-devices) | 0.40 | The page describes an operational RMA/replacement process for specific network devices in Azure Operator Nexus Network Fabric, but based on the summary it does not expose detailed configuration parameters, limits, error codes, or decision matrices that match any defined sub-skill type. It appears to be a procedural how-to guide rather than expert-only numeric/configuration data. |
 | [How to replace terminal server](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-replace-terminal-server) | 0.40 | Step-by-step replacement procedure for a Nexus Network Fabric terminal server, but description suggests a procedural how-to without explicit configuration parameter tables, limits, or product-specific error/diagnostic mappings. Likely general operational runbook content rather than reusable expert-knowledge patterns as defined. |
 | [How to update a Network-to-Network Interconnect (NNI)](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-update-network-to-network-interconnect) | 0.40 | Explains how to update an NNI resource and mentions prerequisites and commit workflow, but the summary does not show concrete limits, configuration parameter tables, or troubleshooting mappings. It appears to be a procedural update guide rather than expert reference content per the defined categories. |
-| [How to upgrade os of terminal server](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-upgrade-os-of-terminal-server) | 0.40 | Manual OS upgrade runbook for a Terminal Server with checks and backup steps, but no clear indication of product-specific limits, configuration matrices, or error-code-based troubleshooting. Appears to be procedural guidance rather than the structured expert knowledge categories listed. |
 | [List of metrics collected](https://learn.microsoft.com/en-us/azure/operator-nexus/list-of-metrics-collected) | 0.40 | Page lists which metrics are emitted by Azure Operator Nexus components, but based on the description it appears to be a catalog of metric names rather than configuration parameters, limits, or troubleshooting mappings. It does not clearly fit limits-quotas, configuration, or other defined sub-skill types under the provided detection rules. |
 | [Network Fabric OptionA and OptionB](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-network-fabric-optiona-optionb) | 0.40 | Option A/B article appears to be conceptual BGP peering models; summary lacks concrete decision matrices or numeric thresholds. |
 | [Network Packet Broker](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-nexus-network-packet-broker) | 0.40 | Network Packet Broker overview; summary mentions capabilities but not detailed config parameters or limits. |
@@ -289,6 +312,7 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [Compute overview](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-compute) | 0.30 | Compute overview; lacks specific configuration parameters, limits, or troubleshooting content. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/operator-nexus/azure-operator-nexus-faq) | 0.30 | FAQ content is typically high-level Q&A without detailed numeric limits, configuration tables, or structured troubleshooting mappings. |
 | [How to disable or enable network interface](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-disable-enable-network-interface) | 0.30 | The page appears to be a procedural how-to for disabling/enabling a network interface in Nexus Network Fabric, likely step-by-step UI/CLI instructions without configuration tables, limits, error-code mappings, or product-specific decision matrices. It does not clearly match any of the defined sub-skill types (limits, architecture, best practices, troubleshooting, decision-making, security, integrations, configuration, deployment) under the required detection hints. |
+| [How to upgrade os of terminal server](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-upgrade-os-of-terminal-server) | 0.30 | The OS upgrade guide for a Terminal Server is described as a manual, step-by-step procedure with checks, backup, and validation. This sounds like a generic operational runbook without mention of product-specific limits, configuration tables, error codes, or decision matrices. It’s primarily procedural and unlikely to contain the kind of expert, parameterized or quantified knowledge required for any sub-skill type. |
 | [Network Fabric feature flags](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-network-fabric-feature-flags) | 0.30 | Page describes how feature flags work for Azure Operator Nexus Network Fabric and that they are properties of the Network Fabric resource. The summary suggests a conceptual explanation of feature flag states and usage, without specific limits, configuration parameter tables, error codes, or decision matrices that would qualify as expert knowledge under the defined sub-skill types. |
 | [Network-to-Network Interconnect (NNI)](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-network-to-network-interconnect) | 0.30 | Explains what Network-to-Network Interconnect is and its role in Nexus Network Fabric, but does not expose numeric limits, configuration tables, or detailed integration parameters. |
 | [PKI implementation](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-pki-implementation) | 0.30 | Describes PKI architecture conceptually; no specific certificate parameters, config tables, or role mappings. |
@@ -297,7 +321,6 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [Storage overview](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-storage) | 0.30 | Storage appliance overview; no explicit limits, config tables, or error mappings in summary. |
 | [Supported Storage Appliance Versions](https://learn.microsoft.com/en-us/azure/operator-nexus/reference-near-edge-storage-supported-versions) | 0.30 | Described as an overview of supported storage appliance software versions and lifecycle; no explicit mention of version-to-platform matrices, constraints, or other detailed parameters in the summary, so it appears more like high-level support information than a detailed configuration/limits reference. |
 | [Telco Input Template](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-telco-input-template) | 0.30 | Concept article about representing a Nexus instance in a template; summary suggests conceptual only. |
-| [Terminal Server as an Azure Operator Nexus Resource](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-terminal-server-as-resource) | 0.30 | Page appears to be a conceptual modeling overview of how terminal servers and their interfaces are represented as ARM resources in Azure Operator Nexus. The summary does not indicate presence of detailed configuration tables, limits, error codes, or product-specific best-practice guidance; it mainly describes resource types and relationships. |
 | [Upgrade Nexus Kubernetes cluster](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-kubernetes-cluster-upgrade) | 0.30 | The page is a how-to guide for upgrading an Azure Operator Nexus Kubernetes cluster. Based on the summary, it focuses on procedural steps (check for, configure, and apply upgrades) without mention of numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. It appears to be a standard lifecycle/upgrade tutorial rather than containing product-specific limits, configuration catalogs, or troubleshooting mappings that would qualify as expert knowledge under the defined sub-skill types. |
 | [Availability](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-nexus-availability) | 0.25 | Availability overview and planning topics; no explicit limits, thresholds, or configuration tables indicated. |
 | [Before you start deployment](https://learn.microsoft.com/en-us/azure/operator-nexus/howto-azure-operator-nexus-prerequisites) | 0.20 | Prerequisites/overview for creating Network Fabric Controller and Cluster Manager; summary mentions quotas conceptually but no specific numeric limits, configuration tables, or detailed settings. Lacks the concrete values or product-specific parameters required for any sub-skill type. |

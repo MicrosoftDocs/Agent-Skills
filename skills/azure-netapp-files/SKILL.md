@@ -1,9 +1,9 @@
 ---
 name: azure-netapp-files
-description: Expert knowledge for Azure NetApp Files development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing ANF for SAP/Oracle, AVS datastores, AzAcSnap backups, REST/PowerShell APIs, or S3/Object access, and other Azure NetApp Files related development tasks. Not for Azure Blob Storage (use azure-blob-storage), Azure Files (use azure-files), Azure Elastic SAN (use azure-elastic-san), Azure Managed Lustre (use azure-managed-lustre).
+description: Expert knowledge for Azure NetApp Files development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing ANF for SAP HANA/Oracle, AVS datastores, azacsnap backups, REST/PowerShell, or S3/Object API, and other Azure NetApp Files related development tasks. Not for Azure Files (use azure-files), Azure Blob Storage (use azure-blob-storage), Azure Elastic SAN (use azure-elastic-san), Azure Managed Lustre (use azure-managed-lustre).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure NetApp Files Skill
@@ -24,15 +24,15 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L37-L60 | Diagnosing and fixing Azure NetApp Files issues: volume/cache/pool errors, SMB/LDAP/Kerberos auth, networking, replication, encryption, locks, latency, snapshots, and AzAcSnap tool problems. |
-| Best Practices | L61-L82 | Performance and configuration best practices for Azure NetApp Files: NFS/SMB tuning, Linux/Oracle/AVD/AVS optimization, benchmarking, quotas, cloning, AzAcSnap, AD, Terraform, and VM SKU selection. |
-| Decision Making | L83-L96 | Guidance on choosing ANF service levels, volume types, data protection and replication, cost optimization (incl. reservations, cool access), SMB CA, migration, and SQL Server TCO. |
-| Architecture & Design Patterns | L97-L105 | Designing and deploying Azure NetApp Files for SAP HANA/Oracle, AVS datastores, VNet and AD topology, and high‑performance, multi-volume application architectures. |
-| Limits & Quotas | L106-L135 | Limits, quotas, and performance characteristics of Azure NetApp Files: volume sizes, throughput, cache, max files, backups/replication, SAP/Oracle/AVS benchmarks, and user/group/directory constraints. |
-| Security | L136-L173 | Configuring Azure NetApp Files security: encryption (CMK, HSM, double), Kerberos/LDAP/ACLs for NFS/SMB, ransomware protection, policies, and control/data plane access. |
-| Configuration | L174-L205 | Configuring Azure NetApp Files: SAP/Oracle AVGs, AzAcSnap backups, NFS/SMB/LDAP/AD, networking (VNets, vWAN), caching, QoS, metrics, logging, replication, and export/permissions. |
-| Integrations & Coding Patterns | L206-L220 | Using azacsnap with Azure NetApp Files, REST API and PowerShell operations, and integrating ANF with SAP HANA/Oracle AVGs, S3 clients, Databricks, and OneLake via object REST API. |
-| Deployment | L221-L232 | Deploying and configuring Azure NetApp Files for SAP HANA and Oracle (AVGs, HSR, DR, backups), managing cross-region replication, zone changes, ONTAP migration, and regional access. |
+| Troubleshooting | L37-L61 | Diagnosing and fixing Azure NetApp Files issues: volume/cache/pool errors, networking, replication, latency, locks, SMB/LDAP/Kerberos auth, snapshots, encryption, and AzAcSnap tool problems. |
+| Best Practices | L62-L83 | Performance and configuration best practices for Azure NetApp Files: NFS/SMB tuning, Linux/Oracle/AVD/AVS optimization, benchmarking, quotas, cloning, AzAcSnap, AD, Terraform, and VM SKU selection. |
+| Decision Making | L84-L98 | Guidance on choosing ANF service levels, volume types, replication and data protection, plus cost/TCO optimization, reservations, migration, and performance trade-offs. |
+| Architecture & Design Patterns | L99-L107 | Designing and deploying Azure NetApp Files for SAP HANA/Oracle, AVS datastores, VNet and AD topology, and high‑performance, multi-volume application architectures. |
+| Limits & Quotas | L108-L136 | Limits, quotas, and performance characteristics of Azure NetApp Files: volume sizes, throughput, cache, max files, backups/replication, SAP/Oracle/AVS benchmarks, and user/group/directory constraints. |
+| Security | L137-L174 | Configuring Azure NetApp Files security: encryption (CMK, HSM, double), Kerberos/LDAP/ACLs for NFS/SMB, ransomware protection, policies, and control/data plane access. |
+| Configuration | L175-L209 | Configuring Azure NetApp Files: volumes, protocols (NFS/SMB), SAP HANA/Oracle AVGs, AzAcSnap backups, AD/LDAP, networking, caching, QoS, logging, and replication monitoring. |
+| Integrations & Coding Patterns | L210-L224 | Using azacsnap with Azure NetApp Files, REST API and PowerShell operations, and integrating ANF with SAP HANA/Oracle AVGs, S3 clients, Databricks, and OneLake via object REST API. |
+| Deployment | L225-L236 | Deploying and configuring Azure NetApp Files for SAP HANA and Oracle (AVGs, HSR, DR, backups), managing cross-region replication, zone changes, ONTAP migration, and regional access. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -42,9 +42,9 @@ This skill requires **network access** to fetch documentation content:
 | Diagnose Azure NetApp Files Resource Provider errors and workarounds | https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-troubleshoot-resource-provider-errors |
 | Resolve stale file locks on ANF cache volumes | https://learn.microsoft.com/en-us/azure/azure-netapp-files/break-file-locks-cache-volume |
 | Resolve Azure NetApp Files networking issues | https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-networking |
-| Troubleshoot SMB access for Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-smb |
 | Reset SMB computer account password for NetApp cache volumes | https://learn.microsoft.com/en-us/azure/azure-netapp-files/reset-password-cache-volumes |
 | Diagnose and fix Azure NetApp Files application volume group errors | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-application-volume-groups |
+| Resolve asynchronous directory deletion problems in Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-asynchronous-directory-deletion |
 | Resolve SMB authentication and CIFS password reset failures in Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-authentication-password-reset-failure |
 | Diagnose and fix Azure NetApp Files cache volume errors | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-cache-volumes |
 | Resolve Azure NetApp Files capacity pool errors | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-capacity-pools |
@@ -54,6 +54,7 @@ This skill requires **network access** to fetch documentation content:
 | Diagnose Azure NetApp Files Entra Kerberos issues | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-entra-kerberos-authentication |
 | Troubleshoot and break Azure NetApp Files locks | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-file-locks |
 | Diagnose and fix Azure NetApp Files latency | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-latency-issues |
+| Diagnose SMB 3.0 domain controller issues for Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-smb-domain-controller-connections |
 | Resolve Azure NetApp Files snapshot policy management errors | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-snapshot-policies |
 | Troubleshoot LDAP user access issues on Azure NetApp Files volumes | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-user-access-ldap |
 | Diagnose and fix Azure NetApp Files volume errors | https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-volumes |
@@ -90,6 +91,7 @@ This skill requires **network access** to fetch documentation content:
 | Plan and execute migration to Azure NetApp Flexible service level | https://learn.microsoft.com/en-us/azure/azure-netapp-files/migrate-volumes-flexible-service-level |
 | Evaluate performance trade-offs of Azure NetApp Files cool access | https://learn.microsoft.com/en-us/azure/azure-netapp-files/performance-considerations-cool-access |
 | Choose Azure NetApp Files replication model | https://learn.microsoft.com/en-us/azure/azure-netapp-files/replication |
+| Evaluate requirements for Azure NetApp Files replication | https://learn.microsoft.com/en-us/azure/azure-netapp-files/replication-requirements |
 | Optimize Azure NetApp Files costs with reservations | https://learn.microsoft.com/en-us/azure/azure-netapp-files/reservations |
 | Assess SQL Server TCO with Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/solutions-benefits-azure-netapp-files-sql-server |
 | Choose Azure NetApp Files volume types by workload | https://learn.microsoft.com/en-us/azure/azure-netapp-files/workload-types |
@@ -128,7 +130,6 @@ This skill requires **network access** to fetch documentation content:
 | Understand large volume performance limits on Azure NetApp Files for Linux | https://learn.microsoft.com/en-us/azure/azure-netapp-files/performance-large-volumes-linux |
 | Assess Oracle performance on a single Azure NetApp Files volume | https://learn.microsoft.com/en-us/azure/azure-netapp-files/performance-oracle-single-volumes |
 | Understand Azure NetApp Files regional capacity quotas | https://learn.microsoft.com/en-us/azure/azure-netapp-files/regional-capacity-quota |
-| Check Azure NetApp Files replication requirements and limits | https://learn.microsoft.com/en-us/azure/azure-netapp-files/replication-requirements |
 | Restore individual Azure NetApp Files from backup | https://learn.microsoft.com/en-us/azure/azure-netapp-files/restore-single-file-backup |
 | Understand file and path length limits in Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/understand-path-lengths |
 | Configure volume language and character set limits in Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/understand-volume-languages |
@@ -174,7 +175,7 @@ This skill requires **network access** to fetch documentation content:
 ### Configuration
 | Topic | URL |
 |-------|-----|
-| Meet requirements for SAP HANA application volume groups on Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/application-volume-group-considerations |
+| Configure Azure NetApp Files application volume groups for SAP HANA | https://learn.microsoft.com/en-us/azure/azure-netapp-files/application-volume-group-considerations |
 | Configure first SAP HANA host volumes with Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/application-volume-group-deploy-first-host |
 | Meet requirements for Oracle application volume groups on Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/application-volume-group-oracle-considerations |
 | Use AzAcSnap backup command for snapshots | https://learn.microsoft.com/en-us/azure/azure-netapp-files/azacsnap-cmd-ref-backup |
@@ -185,11 +186,13 @@ This skill requires **network access** to fetch documentation content:
 | Configure AzAcSnap 11 preview features for Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/azacsnap-preview |
 | Configure NFS export policies for Azure NetApp Files volumes | https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-configure-export-policy |
 | Configure NFSv4.1 ID domain for Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-configure-nfsv41-domain |
+| Configure SMB volumes and AD requirements in Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-create-volumes-smb |
 | Use Azure NetApp Files metrics for performance monitoring | https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-metrics |
 | Register NetApp Resource Provider in Azure | https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-register |
 | Create capacity pool for Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-set-up-capacity-pool |
 | Configure policy-based backups for Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/backup-configure-policy-based |
 | Configure Azure NetApp Files cache volume requirements | https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-requirements |
+| Configure asynchronous directory deletion for Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-asynchronous-directory-deletion |
 | Configure Azure NetApp Files cache volumes | https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-cache-volumes |
 | Configure network features for Azure NetApp Files volumes | https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-network-features |
 | Configure NFS clients for Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-nfs-clients |
@@ -198,8 +201,9 @@ This skill requires **network access** to fetch documentation content:
 | Configure Active Directory connections for Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/create-active-directory-connections |
 | Configure dual-protocol NFS/SMB volumes with LDAP | https://learn.microsoft.com/en-us/azure/azure-netapp-files/create-volumes-dual-protocol |
 | View and monitor Azure NetApp Files replication health | https://learn.microsoft.com/en-us/azure/azure-netapp-files/cross-region-replication-display-health-status |
-| Configure and interpret Azure NetApp Files access logs | https://learn.microsoft.com/en-us/azure/azure-netapp-files/manage-file-access-logs |
+| Configure and manage file access logs in Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/manage-file-access-logs |
 | Manage manual QoS capacity pools in NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/manage-manual-qos-capacity-pool |
+| Modify Azure NetApp Files Active Directory connection settings | https://learn.microsoft.com/en-us/azure/azure-netapp-files/modify-active-directory-connections |
 | Configure SMB features and constants in Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/sever-message-block-support |
 | Configure DFS Namespaces and root consolidation with Azure NetApp Files | https://learn.microsoft.com/en-us/azure/azure-netapp-files/use-dfs-n-and-dfs-root-consolidation-with-azure-netapp-files |
 

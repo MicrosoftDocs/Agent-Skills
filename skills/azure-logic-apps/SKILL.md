@@ -1,9 +1,9 @@
 ---
 name: azure-logic-apps
-description: Expert knowledge for Azure Logic Apps development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Logic Apps with Azure/OpenAI, SAP/B2B, private endpoints, DevOps deployments, or DR/multi-region designs, and other Azure Logic Apps related development tasks. Not for Azure Functions (use azure-functions), Azure App Service (use azure-app-service), Azure Data Factory (use azure-data-factory), Azure Integration Environments (use azure-integration-environments).
+description: Expert knowledge for Azure Logic Apps development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Logic Apps with SAP/B2B EDI, Azure/OpenAI, private endpoints, DevOps deployments, or DR designs, and other Azure Logic Apps related development tasks. Not for Azure Functions (use azure-functions), Azure App Service (use azure-app-service), Azure Service Bus (use azure-service-bus), Azure Event Grid (use azure-event-grid).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-01"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Logic Apps Skill
@@ -26,13 +26,13 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L37-L52 | Diagnosing and fixing Logic Apps failures, throttling, and test errors, plus B2B (EDIFACT/X12) acknowledgment codes, metrics, alerts, and error-handling patterns. |
 | Best Practices | L53-L59 | Best practices for Logic Apps: error/exception handling patterns, using control functions and rulesets efficiently, advanced rule operations, and handling non‑Unicode text encodings. |
-| Decision Making | L60-L72 | Guidance on when and how to use Logic Apps vs other platforms, choose Standard vs Consumption, estimate and manage costs, and plan BizTalk/Power Automate migrations and B2B disaster recovery. |
-| Architecture & Design Patterns | L73-L85 | Patterns and architectures for Logic Apps: batching, API calling, DR/multi-region design, ordered messaging, rules engine behavior, and multi-agent/prompt-chaining workflows. |
-| Limits & Quotas | L86-L94 | Limits, quotas, and workarounds for Logic Apps: message size and chunking, pagination, SQL result size/timeouts, inline JavaScript limits, and full platform limit/config references. |
-| Security | L95-L111 | Securing Logic Apps: identities, OAuth/Easy Auth, private endpoints, certificates, cross-tenant/connector blocking, Defender for Cloud, and Azure Policy-based governance and compliance. |
-| Configuration | L112-L148 | Configuring Logic Apps runtime, triggers, storage, monitoring, B2B (EDI/AS2/X12), schemas/maps, branching/scopes, on-premises access, and local .NET/PowerShell execution. |
-| Integrations & Coding Patterns | L149-L256 | Patterns and SDKs for integrating Logic Apps with AI agents, Azure/OpenAI, SAP, IBM, storage, messaging, B2B/EDI, and for building, testing, and coding workflows in C#/Python. |
-| Deployment | L257-L276 | Deploying Logic Apps (Standard & Consumption) with DevOps, ARM/Bicep, VS Code, migration tools, deployment slots, and hybrid setups across subscriptions, regions, and environments |
+| Decision Making | L60-L71 | Guidance on when and how to use Logic Apps vs other platforms, choose Standard vs Consumption, estimate and manage costs, and plan BizTalk/Power Automate migrations and B2B disaster recovery. |
+| Architecture & Design Patterns | L72-L84 | Patterns and architectures for Logic Apps: batching, API calling, DR/multi-region design, ordered messaging, rules engine behavior, and multi-agent/prompt-chaining workflows. |
+| Limits & Quotas | L85-L93 | Limits, quotas, and workarounds for Logic Apps: message size and chunking, pagination, SQL result size/timeouts, inline JavaScript limits, and full platform limit/config references. |
+| Security | L94-L110 | Securing Logic Apps: identities, auth (OAuth, Entra, Easy Auth), private endpoints/storage, certificates, cross-tenant/connector blocking, Defender for Cloud, and Azure Policy governance. |
+| Configuration | L111-L147 | Configuring Logic Apps behavior: schedules, connections, telemetry, B2B/EDI settings, workflow JSON, branching/scopes, storage, redundancy, monitoring, and local code/function execution. |
+| Integrations & Coding Patterns | L148-L255 | Patterns and SDKs for integrating Logic Apps with AI agents, Azure/OpenAI, SAP, IBM, storage, messaging, B2B/EDI, and for building, testing, and coding workflows in C#/Python. |
+| Deployment | L256-L275 | Deploying Logic Apps (Standard & Consumption) with DevOps, ARM/Bicep, VS Code, migration tools, deployment slots, and hybrid infrastructure across regions/subscriptions. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -63,7 +63,6 @@ This skill requires **network access** to fetch documentation content:
 | Choose between Logic Apps Automation and other platforms | https://learn.microsoft.com/en-us/azure/logic-apps/automation/compare-automation-services |
 | Plan BizTalk to Azure Logic Apps migration with Migration Agent | https://learn.microsoft.com/en-us/azure/logic-apps/biztalk-server-migration-approaches |
 | Decide when to migrate BizTalk Server to Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/biztalk-server-migration-overview |
-| Estimate Azure Logic Apps Standard storage costs | https://learn.microsoft.com/en-us/azure/logic-apps/estimate-storage-costs |
 | Plan disaster recovery for Logic Apps B2B workloads | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-b2b-business-continuity |
 | Plan Logic Apps costs and pricing models | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-pricing |
 | Plan and manage Azure Logic Apps costs | https://learn.microsoft.com/en-us/azure/logic-apps/plan-manage-costs |
@@ -118,7 +117,7 @@ This skill requires **network access** to fetch documentation content:
 | Create Kusto queries for Logic Apps monitoring data | https://learn.microsoft.com/en-us/azure/logic-apps/create-monitoring-tracking-queries |
 | Configure and run local .NET functions in Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/create-run-custom-code-functions |
 | Configure app and host settings for Standard Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/edit-app-settings-host-settings |
-| Enable enhanced Application Insights telemetry for Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/enable-enhanced-telemetry-standard-workflows |
+| Configure enhanced telemetry for Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/enable-enhanced-telemetry-standard-workflows |
 | Install and configure on-premises data gateway for Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/install-on-premises-data-gateway-workflows |
 | Author and extend Logic Apps JSON workflow definitions | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-author-definitions |
 | Configure and handle content types in Logic Apps workflows | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-content-type |
@@ -139,7 +138,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure diagnostic logging for Logic Apps with Azure Monitor | https://learn.microsoft.com/en-us/azure/logic-apps/monitor-workflows-collect-diagnostic-data |
 | Configure Parse Document and Chunk Text actions in Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/parse-document-chunk-text |
 | Create Logic Apps via Azure CLI sample script | https://learn.microsoft.com/en-us/azure/logic-apps/sample-logic-apps-cli-script |
-| Configure SQL database storage for Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/set-up-sql-database-storage-standard |
+| Configure SQL storage for hybrid Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/set-up-sql-database-storage-standard |
 | Configure zone redundancy for Azure Logic Apps workflows | https://learn.microsoft.com/en-us/azure/logic-apps/set-up-zone-redundancy-availability-zones |
 | Configure mock outputs for Azure Logic Apps testing | https://learn.microsoft.com/en-us/azure/logic-apps/testing-framework/test-logic-apps-mock-data-static-results |
 | Configure B2B tracking schemas for Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/tracking-schemas-consumption |

@@ -1,15 +1,14 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
-  security: 'Securing Azure Container Registry: auth methods (Entra, managed identity,
-    tokens), RBAC/ABAC, network/firewall/VNet controls, encryption keys, image signing/verification,
-    policy/compliance, and Defender scanning.'
+  security: Securing ACR with auth, RBAC, network rules, encryption keys, image signing/verification,
+    policies, managed identities, and Defender scanning across tenants and registries.
   integrations: Integrating ACR with Kubernetes, ACI, GitHub Actions, ORAS, and ACR
     Transfer; configuring auth, pull secrets, Helm, artifact caching, webhooks, and
     image signing/verification.
-  configuration: 'Configuring ACR behavior: caching, retention/soft delete, purge,
-    locks, IPv6, webhooks, metrics/logs, and ACR Tasks (YAML, timers, patching, agent
-    pools, wildcard cache).'
+  configuration: 'Configuring ACR behavior: cache and wildcard rules, retention/soft
+    delete, purge, locks, IPv6, endpoints, tasks (YAML, timers, agent pools), webhooks,
+    monitoring, and patching.'
   decision-making: Guidance on choosing Kubernetes auth methods for ACR, deciding
     geo-replication strategy, and migrating image signing from Docker Content Trust
     to Notary Project
@@ -17,8 +16,8 @@ category_descriptions:
     safe image deletion, tagging/versioning strategies, and securing registries, images,
     and access.'
   troubleshooting: 'Diagnosing and fixing ACR issues: health checks, error codes,
-    login/auth, networking, performance, task logs, transfers, artifact cache/streaming,
-    Arc extension, and CMK problems.'
+    login/auth, network/transfer, performance, logs, artifact cache/streaming, Arc
+    extension, and CMK problems.'
   limits-quotas: Details on ACR SKUs, performance and feature limits, plus how image
     storage capacity, repository counts, and size quotas are calculated and enforced
   deployment: Using ARM templates to automate ACR quick tasks and data transfer, and
@@ -29,13 +28,13 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Container Registry development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when configuring ACR Tasks, geo-replication, connected registries, image signing,
-  or Kubernetes/ACI integrations, and other Azure Container Registry related development
+  Use when managing ACR auth/RBAC, geo-replication, connected registries, tasks/webhooks,
+  or Defender image scanning, and other Azure Container Registry related development
   tasks. Not for Azure Container Apps (use azure-container-apps), Azure Container
   Instances (use azure-container-instances), Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
   Azure Red Hat OpenShift (use azure-redhat-openshift).
-use_when: Use when configuring ACR Tasks, geo-replication, connected registries, image
-  signing, or Kubernetes/ACI integrations, and other Azure Container Registry related
+use_when: Use when managing ACR auth/RBAC, geo-replication, connected registries,
+  tasks/webhooks, or Defender image scanning, and other Azure Container Registry related
   development tasks.
 confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azure
   Container Instances (use azure-container-instances), Azure Kubernetes Service (AKS)
@@ -45,16 +44,16 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 
 ## Summary
 
-- **Total Pages**: 129
-- **Fetched**: 129
+- **Total Pages**: 133
+- **Fetched**: 133
 - **Fetch Failed**: 0
-- **Classified**: 93
-- **Unclassified**: 36
+- **Classified**: 95
+- **Unclassified**: 38
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 129
+- **New Pages**: 4
+- **Updated Pages**: 12
+- **Unchanged**: 117
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-container-registry/azure-container-registry.csv`
 
@@ -62,18 +61,52 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 2 | 1.6% |
-| best-practices | 5 | 3.9% |
-| configuration | 17 | 13.2% |
-| decision-making | 3 | 2.3% |
-| deployment | 2 | 1.6% |
-| integrations | 14 | 10.9% |
-| limits-quotas | 2 | 1.6% |
-| security | 36 | 27.9% |
-| troubleshooting | 12 | 9.3% |
-| *(Unclassified)* | 36 | 27.9% |
+| architecture-patterns | 2 | 1.5% |
+| best-practices | 5 | 3.8% |
+| configuration | 17 | 12.8% |
+| decision-making | 2 | 1.5% |
+| deployment | 2 | 1.5% |
+| integrations | 14 | 10.5% |
+| limits-quotas | 2 | 1.5% |
+| security | 39 | 29.3% |
+| troubleshooting | 12 | 9.0% |
+| *(Unclassified)* | 38 | 28.6% |
 
 ## Changes
+
+### New Pages
+
+- [Enable writable artifact cache repositories (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-writable-repos)
+- [Cache images from an Azure container registry in another tenant (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-cross-tenant)
+- [Cache private Google Artifact Registry images (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-gar)
+- [Cache private Amazon ECR images (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-ecr)
+
+### Updated Pages
+
+- [Tasks YAML](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-reference-yaml)
+  - Updated: 2024-09-19T17:07:00.000Z → 2026-11-19T08:00:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-faq)
+  - Updated: 2026-06-12T06:03:00.000Z → 2026-11-20T07:04:00.000Z
+- [Azure ABAC repository permissions](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-abac-repository-permissions)
+  - Updated: 2026-06-29T22:18:00.000Z → 2026-12-01T08:00:00.000Z
+- [Geo-replication](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-geo-replication)
+  - Updated: 2026-08-26T08:00:00.000Z → 2026-12-14T23:05:00.000Z
+- [Enable Customer managed key on your registry](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-enable-customer-managed-keys)
+  - Updated: 2026-10-14T22:10:00.000Z → 2026-11-17T23:12:00.000Z
+- [Automatically purge tags and manifests (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-auto-purge)
+  - Updated: 2026-08-28T08:00:00.000Z → 2026-11-20T07:04:00.000Z
+- [Artifact cache overview](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-overview)
+  - Updated: 2026-04-14T22:12:00.000Z → 2026-12-08T23:13:00.000Z
+- [Transfer artifacts - Overview (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-transfer-prerequisites)
+  - Updated: 2026-02-15T12:02:00.000Z → 2026-12-01T08:00:00.000Z
+- [Rotate or revoke a Customer managed key](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-rotate-revoke-customer-managed-keys)
+  - Updated: 2026-10-14T22:10:00.000Z → 2026-12-01T08:00:00.000Z
+- [Troubleshoot customer managed keys](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-troubleshoot-customer-managed-keys)
+  - Updated: 2026-10-14T22:10:00.000Z → 2026-10-30T08:00:00.000Z
+- [About ACR Tasks](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview)
+  - Updated: 2024-09-19T17:07:00.000Z → 2026-12-07T07:05:00.000Z
+- [Multi-step tasks](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-multi-step)
+  - Updated: 2024-09-19T17:07:00.000Z → 2026-11-20T07:04:00.000Z
 
 ## Classified Pages
 
@@ -86,13 +119,13 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Troubleshoot artifact cache](https://learn.microsoft.com/en-us/azure/container-registry/troubleshoot-artifact-cache) | troubleshooting | 0.90 | Explicit troubleshooting article organized around symptoms, causes, and solutions for artifact cache; likely includes product-specific error patterns and resolutions. |
 | [Troubleshoot performance issues](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-troubleshoot-performance) | troubleshooting | 0.90 | The page is explicitly a troubleshooting guide for ACR performance, organized around performance symptoms, likely including specific error messages, causes (e.g., network constraints, SKU limitations, throttling), and concrete resolutions. This matches the troubleshooting sub-skill definition: symptom → cause → solution mappings that are specific to Azure Container Registry and not generic debugging advice. |
 | [Troubleshoot transfer artifacts](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-transfer-troubleshooting) | troubleshooting | 0.88 | Explicit troubleshooting article for ACR Transfer; summary mentions specific technical limitation (artifact layer size up to 8 GB) and focuses on deployment failures, Key Vault and storage access, implying symptom→cause→solution mappings and product-specific constraints. |
+| [Tasks YAML](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-reference-yaml) | configuration | 0.86 | The page is a detailed YAML reference for Azure Container Registry Tasks, listing task properties, step types, built-in variables, and syntax. It includes product-specific parameter names, allowed values, and structure unique to ACR Tasks, which qualifies as configuration expert knowledge rather than a generic tutorial. |
 | [Troubleshoot artifact streaming](https://learn.microsoft.com/en-us/azure/container-registry/troubleshoot-artifact-streaming) | troubleshooting | 0.86 | The page is explicitly a troubleshooting guide for artifact streaming in Azure Container Registry, focused on diagnosing and resolving concrete issues. Such articles typically include product-specific error symptoms, log locations, and diagnostic steps unique to ACR artifact streaming, which qualify as expert knowledge under the troubleshooting category. |
 | [Authenticate with managed identity](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-authentication-managed-identity) | security | 0.85 | Product-specific security configuration using managed identities, including role assignments and registry access scopes. |
 | [Authenticate with service principal](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-auth-service-principal) | security | 0.85 | Shows how to configure service principals with push/pull permissions; includes RBAC roles and auth configuration details, fitting security. |
 | [Configure conditional access](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-configure-conditional-access) | security | 0.85 | Shows how to apply Conditional Access to ACR with specific policy settings and conditions; clearly security configuration. |
 | [Migrate agent pool permissions](https://learn.microsoft.com/en-us/azure/container-registry/tasks-agent-pools-permission-migration) | security | 0.85 | Page explains a future enforcement change requiring Microsoft.ContainerRegistry/registries/agentpools/read permission when using agentPoolName, and guides how to identify affected calls, update RBAC, validate access, and troubleshoot authorization failures. It includes product-specific permission names and security configuration behavior. |
 | [Registry best practices](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-best-practices) | best-practices | 0.85 | Explicit best-practices article with actionable recommendations for performance and cost, tailored to ACR features and behaviors. |
-| [Tasks YAML](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-reference-yaml) | configuration | 0.85 | Reference article listing commands, parameters, properties, and syntax for multi-step task YAML; includes detailed configuration options and allowed values unique to ACR Tasks. |
 | [Troubleshoot authentication issues](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-troubleshoot-login-authn-authz) | troubleshooting | 0.85 | Organized around login/auth symptoms with causes and resolutions, including specific error messages and ACR/AAD configuration steps, fitting troubleshooting criteria. |
 | [Troubleshoot connected registry](https://learn.microsoft.com/en-us/azure/container-registry/troubleshoot-connected-registry-arc) | troubleshooting | 0.85 | Lists common error messages when installing/updating the extension and how to resolve them; clear symptom-to-solution mappings. |
 | [Troubleshoot network issues](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-troubleshoot-access) | troubleshooting | 0.85 | Focuses on network issues with ACR behind VNets/firewalls, including product-specific diagnostics and configuration fixes, matching troubleshooting pattern. |
@@ -100,6 +133,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Authenticate from Azure Container Instances](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-auth-aci) | integrations | 0.80 | Integration pattern between ACI and ACR using Entra service principals; includes specific parameters and configuration steps unique to this integration. |
 | [Authenticate using Kubernetes pull secret](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-auth-kubernetes) | integrations | 0.80 | Shows how to create and use Kubernetes secrets with ACR credentials; includes kubectl/secret parameters and ACR-specific auth details, an integration pattern. |
 | [Authentication overview](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-authentication) | security | 0.80 | Details ACR-specific authentication options (Entra ID, service principals, admin credentials) and when to use them; includes security configuration specifics. |
+| [Cache images from an Azure container registry in another tenant (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-cross-tenant) | security | 0.80 | The article configures cross-tenant artifact cache using Microsoft Entra workload identity federation and a user-assigned managed identity. It includes product-specific identity setup (multitenant app, managed identity, federation configuration) and security-related parameters unique to ACR and Entra, which qualify as expert security configuration knowledge. |
 | [Configure public registry access](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-access-selected-networks) | security | 0.80 | Shows configuring IP network rules on the public endpoint, including tier constraints; network security configuration. |
 | [Configure registry for ACR-scoped Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-disable-authentication-as-arm) | security | 0.80 | Explains configuring registry to accept ARM-scoped vs ACR-scoped tokens; product-specific security behavior and settings. |
 | [Cross-tenant authentication from AKS](https://learn.microsoft.com/en-us/azure/container-registry/authenticate-aks-cross-tenant) | security | 0.80 | Details cross-tenant auth setup using AKS service principal; includes tenant-specific configuration and permissions, a security configuration scenario. |
@@ -109,13 +143,14 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Enable unauthenticated anonymous pull access](https://learn.microsoft.com/en-us/azure/container-registry/anonymous-pull-access) | security | 0.80 | Describes enabling unauthenticated pull, tier constraints (Standard/Premium), and security implications; product-specific security setting. |
 | [Restrict access using service endpoint (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-vnet) | security | 0.80 | Shows configuring VNet service endpoints for ACR; includes subnet/endpoint settings, a network security configuration scenario. |
 | [Tag and version images](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-image-tag-version) | best-practices | 0.80 | Provides concrete DO/DON'T strategies for image tags and versions in ACR deployments; product-specific lifecycle guidance. |
-| [Troubleshoot customer managed keys](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-troubleshoot-customer-managed-keys) | troubleshooting | 0.80 | Explicit troubleshooting article for CMK-enabled registries; likely organized by common problems with associated causes and resolutions, possibly including specific error messages and diagnostic steps unique to ACR. |
+| [Troubleshoot customer managed keys](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-troubleshoot-customer-managed-keys) | troubleshooting | 0.80 | The article explicitly aims to help troubleshoot and resolve common problems with customer-managed keys in Azure Container Registry. Such content typically includes specific error symptoms, causes, and resolutions unique to ACR key management, fitting the troubleshooting category with product-specific diagnostic and fix guidance. |
 | [Webhook schema](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-webhook-reference) | integrations | 0.80 | Page is a schema reference for the JSON payload of Azure Container Registry webhooks, detailing event fields and structure used when integrating ACR with external endpoints. This is product-specific integration detail (payload schema) that LLMs are unlikely to know from training. |
-| [Azure ABAC repository permissions](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-abac-repository-permissions) | security | 0.78 | The page describes Azure ABAC usage specifically for Azure Container Registry repositories, including repository-level permission conditions and how they extend Azure RBAC. It contains product-specific security configuration details (role assignments with repository attributes and conditions) that go beyond generic security concepts. |
+| [Azure ABAC repository permissions](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-abac-repository-permissions) | security | 0.78 | The page describes Azure ABAC for Azure Container Registry repositories with product-specific RBAC/ABAC role usage and repository-level condition attributes. It contains detailed, service-specific security configuration patterns (repository resource types, conditions in role assignments, and how to scope access), which qualify as expert security configuration knowledge beyond generic RBAC concepts. |
 | [RBAC overview](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-built-in-roles-overview) | security | 0.78 | RBAC overview pages for Azure services typically list specific built-in role names and their exact permissions/scopes, which are product-specific security details not reliably known from training. This fits the security sub-skill because it focuses on Entra RBAC roles and role assignments for Azure Container Registry. |
+| [Cache private Amazon ECR images (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-ecr) | security | 0.75 | Similar to the GAR page, this article details preview support for private Amazon ECR via managed identity federation, including Azure support enablement, registry resource ID usage, and identity configuration. These are product-specific security and identity settings that constitute expert knowledge. |
+| [Cache private Google Artifact Registry images (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-gar) | security | 0.75 | This page covers preview support for private Google Artifact Registry as an upstream via managed identity federation. It includes Azure-specific security and identity configuration steps, feature enablement requirements, and cache rule setup that are product- and integration-specific, not generic knowledge. |
 | [Cross-registry authentication](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-cross-registry-authentication) | security | 0.75 | Product-specific pattern for using managed identity to pull from another private registry, including CLI parameters and identity usage, which is security-focused configuration. |
 | [Customer managed keys - Overview](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-customer-managed-keys) | security | 0.75 | Tutorial for enabling customer-managed keys for ACR Premium using Key Vault/Managed HSM; typically includes specific security-related configuration steps, parameter names, and constraints unique to ACR encryption. |
-| [Enable Customer managed key on your registry](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-enable-customer-managed-keys) | security | 0.75 | Walkthrough for enabling CMK on ACR via CLI, portal, or ARM; contains concrete security configuration commands and parameters tied to ACR and Key Vault, which are product-specific security settings. |
 | [Enable managed identity on a task](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-authentication-managed-identity) | security | 0.75 | Shows how to enable system- or user-assigned managed identities on ACR Tasks via CLI, including specific parameters and scopes, which are product-specific security configuration details. |
 | [Endpoint reference](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-endpoint-reference) | configuration | 0.75 | Provides a detailed reference of ACR endpoint types (global, regional, dedicated data) and associated CLI flags; this is a configuration reference with product-specific parameters and behaviors. |
 | [External authentication using key vault](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-authentication-key-vault) | security | 0.75 | Details how an ACR Task uses managed identity to read secrets from Key Vault, including CLI and resource configuration, which is product-specific security integration. |
@@ -127,12 +162,13 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Access behind a firewall](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-firewall-rules) | security | 0.70 | Page describes exact registry REST/data endpoint domain patterns and how to configure firewall/proxy rules for ACR access; these are product-specific network/security configuration details that qualify as expert knowledge. |
 | [Artifact cache wildcard support](https://learn.microsoft.com/en-us/azure/container-registry/wildcards-artifact-cache) | configuration | 0.70 | Page explicitly 'lists the wildcards supported' for artifact cache; this is a product-specific configuration surface (supported wildcard patterns, their semantics, and constraints) that functions as a parameter/behavior reference not generally known from training. |
 | [Audit compliance using Azure Policy](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-azure-policy) | security | 0.70 | Shows how to assign built-in Azure Policy definitions to ACR; includes specific policy names/effects and compliance behavior, which are product-specific security/governance configurations. |
+| [Automatically purge tags and manifests (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-auto-purge) | configuration | 0.70 | The acr purge article goes beyond concept and describes a specific preview command with product-specific flags and behavior for deleting tags/manifests based on age and filters, including how to run it as an ACR Task. These command options and usage patterns are Azure Container Registry–specific configuration details that an LLM is unlikely to know from training. |
 | [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/container-registry/policy-reference) | security | 0.70 | Index of ACR-specific Azure Policy built-ins with names and links to definitions; these are concrete security/governance configurations unique to the product. |
 | [Dedicated data endpoints](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-dedicated-data-endpoints) | security | 0.70 | Explains dedicated data endpoint URLs, how they differ from default *.blob.core.windows.net endpoints, and how to scope firewall rules to mitigate data exfiltration; this is product-specific security configuration and endpoint behavior. |
+| [Enable Customer managed key on your registry](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-enable-customer-managed-keys) | security | 0.70 | The tutorial covers enabling customer-managed keys for a Premium Azure Container Registry using Azure Key Vault/Managed HSM, with product-specific security configuration steps and parameters (registry encryption settings, key references, and required setup). These are concrete, service-specific security configuration details rather than generic encryption concepts. |
 | [Enable artifact cache - CLI](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-cli) | configuration | 0.70 | Provides CLI-based steps and options to enable artifact cache, including authentication-related configuration. These are specific feature flags and commands unique to Azure Container Registry. |
 | [Enable artifact cache - Portal](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-portal) | configuration | 0.70 | Describes portal-based configuration of the artifact cache feature, including specific settings and options for ACR. This is detailed product configuration rather than conceptual guidance. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-faq) | troubleshooting | 0.70 | FAQ for Azure Container Registry typically includes specific error messages, known issues, and their resolutions (for example, login/pull/push failures, permission errors, region/replication issues). The summary explicitly mentions known issues and points to troubleshooting guidance, indicating symptom → cause → solution style content that is product-specific rather than conceptual. |
-| [Geo-replication](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-geo-replication) | decision-making | 0.70 | The page includes product-specific guidance on using geo-replication in Azure Container Registry, including SKU requirement (Premium), region selection behavior, and how pushes and pulls are routed across replicas. This is concrete, ACR-specific decision guidance rather than generic concepts, helping users decide when to enable geo-replication and how to configure regions for availability and performance. |
+| [Enable writable artifact cache repositories (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-writable-repos) | configuration | 0.70 | This page describes how to enable writable cache-backed repositories and push/import artifacts alongside cached upstream content. It necessarily includes ACR-specific configuration steps and settings (for cache rules and repository behavior) that are not generic and would be considered expert, product-specific configuration knowledge. |
 | [Kubernetes authentication scenarios](https://learn.microsoft.com/en-us/azure/container-registry/authenticate-kubernetes-options) | decision-making | 0.70 | Compares multiple auth mechanisms for different Kubernetes environments and scenarios; helps choose between options with scenario-based guidance, fitting decision-making. |
 | [Lock container images](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-image-lock) | configuration | 0.70 | Describes using az acr repository update with specific attribute flags to lock images/repositories from deletion or overwrite. This is product-specific configuration detail (exact command, parameters, and behavior) rather than generic concepts. |
 | [Manage network bypass policy for tasks](https://learn.microsoft.com/en-us/azure/container-registry/manage-network-bypass-policy-for-tasks) | security | 0.70 | Describes the networkRuleBypassAllowedForTasks setting, its security implications, and how it interacts with managed identities and network restrictions, which is product-specific security configuration. |
@@ -140,7 +176,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Monitoring data reference](https://learn.microsoft.com/en-us/azure/container-registry/monitor-container-registry-reference) | configuration | 0.70 | A monitoring data reference page for ACR typically lists all supported metrics, diagnostic log categories, dimensions, and sometimes specific field names and values. These are product-specific configuration and monitoring parameters (e.g., metric names, log categories, dimensions, and their meanings) that an LLM is unlikely to fully know from training. This aligns best with the configuration sub-skill, as it is a structured reference of monitoring-related settings and data schema rather than conceptual guidance. |
 | [Push and pull a Helm chart](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-helm-repos) | integrations | 0.70 | Shows how to store Helm charts as OCI artifacts in ACR with Helm 3; includes ACR-specific integration and repository behavior. |
 | [Retention policy for untagged manifests (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-retention-policy) | configuration | 0.70 | Describes product-specific retention policy settings for untagged manifests in Premium tier, including how to enable and configure the number-of-days parameter via portal and CLI. This is concrete configuration guidance rather than conceptual overview, but does not focus on numeric service limits/quotas. |
-| [Rotate or revoke a Customer managed key](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-rotate-revoke-customer-managed-keys) | security | 0.70 | Covers rotation, update, and revocation of CMKs for ACR; includes specific operational security procedures and configuration steps that are product-specific and not just conceptual. |
+| [Rotate or revoke a Customer managed key](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-rotate-revoke-customer-managed-keys) | security | 0.70 | The page focuses on operational steps to securely rotate, update, and revoke customer-managed keys for Azure Container Registry. While described as a tutorial, this is product-specific security configuration and key lifecycle guidance that goes beyond generic concepts, including how to maintain secure and continuous access when changing keys. |
 | [Run task on dedicated agent pool (preview)](https://learn.microsoft.com/en-us/azure/container-registry/tasks-agent-pools) | configuration | 0.70 | Page describes how to set up and use Azure Container Registry task agent pools, including product-specific configuration options (for example, associating pools with registries, selecting pools per task, and tier-specific availability). These are concrete configuration details unique to ACR tasks rather than generic concepts. |
 | [Secure deployment options](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-connected-registry-arc) | security | 0.70 | Details HTTPS/TLS/no-TLS, BYOC certificates, and trust distribution for the extension; contains concrete security configuration options. |
 | [Secure your Azure Container Registry deployment](https://learn.microsoft.com/en-us/azure/container-registry/secure-container-registry) | best-practices | 0.70 | Article explicitly provides security recommendations and best practices for securing ACR, likely including product-specific guidance (for example, network rules, access patterns, and configuration choices) that go beyond generic security concepts. |
@@ -152,8 +188,8 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Use ACR webhooks](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-webhook) | configuration | 0.70 | Page describes product-specific webhook configuration for Azure Container Registry, including event types (push, delete, etc.), scope options (registry, repository, tag), payload structure, and endpoint configuration. These are concrete, service-specific settings and behaviors that go beyond generic webhook knowledge, fitting the configuration sub-skill. |
 | [Validate container image signatures in AKS with Ratify and Azure Policy](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tutorial-verify-with-ratify-aks) | security | 0.70 | Shows concrete configuration of Ratify and Azure Policy on AKS clusters, including policy setup and verification behavior specific to ACR/AKS, which is product-specific security configuration. |
 | [Enable artifact cache from another ACR registry](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-acr-cli) | integrations | 0.68 | How-to article for enabling artifact cache between two Azure Container Registries using managed identity and Azure CLI/Bicep. While the summary doesn’t show tables, this scenario involves product-specific configuration (cache rule properties, upstream registry settings, identity usage) and CLI/Bicep parameters that are unique to ACR artifact caching, fitting the integrations & coding patterns category better than generic tutorials. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-faq) | troubleshooting | 0.68 | The FAQ for Azure Container Registry typically includes known issues, specific error behaviors, and service-specific guidance beyond conceptual information. While it’s framed as FAQ, such pages commonly map symptoms to causes and resolutions for ACR, which aligns best with troubleshooting expert knowledge. |
 | [About connected registry](https://learn.microsoft.com/en-us/azure/container-registry/intro-connected-registry) | architecture-patterns | 0.65 | Describes connected registry feature, scenarios, and when to use on-prem/remote replicas; includes ACR-specific architectural pattern. |
-| [Automatically purge tags and manifests (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-auto-purge) | configuration | 0.65 | Covers the acr purge preview command, including how to specify age filters and tag filters, and how to run it as an ACR Task. These are product-specific configuration and command parameters beyond generic knowledge. |
 | [Build image with Buildpacks (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-pack-build) | integrations | 0.65 | Shows product-specific CLI command (az acr pack build) and its parameters to integrate Cloud Native Buildpacks with ACR, which is an integration/coding pattern. |
 | [Content trust](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-content-trust) | security | 0.65 | Contains product-specific steps and constraints for enabling DCT on ACR, including tier requirement (Premium) and deprecation timelines; focuses on configuring signed image workflows rather than generic concepts. |
 | [Delete image data - CLI](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-delete) | best-practices | 0.65 | Focuses on strategies and concrete CLI patterns for deleting images and manifests to manage storage; product-specific operational guidance and gotchas, fitting best practices. |
@@ -169,7 +205,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [4 - Build on a schedule](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-scheduled) | configuration | 0.60 | Describes timer trigger configuration for ACR Tasks, including schedule expressions and task properties, which are product-specific configuration details. |
 | [Consume and maintain public content](https://learn.microsoft.com/en-us/azure/container-registry/tasks-consume-public-content) | architecture-patterns | 0.60 | Describes a concrete workflow pattern for managing public registry content in a private ACR, including steps and gating behavior specific to this service. |
 | [Import container images](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-import-images) | integrations | 0.60 | Explains importing images/OCI artifacts between registries using Azure APIs, with product-specific commands/parameters for cross-registry and public registry imports. This is an integration/coding pattern for ACR rather than a generic Docker workflow. |
-| [Multi-step tasks](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-multi-step) | configuration | 0.60 | Intro/reference for multi-step tasks; describes step types and execution behavior, which are specific to ACR Tasks configuration. |
 | [Quick task run with Resource Manager template](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-task-run-template) | deployment | 0.60 | Provides ARM template schema and parameters for deploying task runs, which is a product-specific deployment pattern using Azure Resource Manager. |
 | [View task logs](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-logs) | troubleshooting | 0.60 | Explains how to access and interpret ACR Task run logs for diagnosing issues, including product-specific commands and log locations, fitting troubleshooting patterns. |
 
@@ -192,8 +227,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [2a - Build on code commit](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tutorial-build-task) | 0.35 | Tutorial for code-commit-triggered builds; mostly procedural steps without extensive configuration reference or error mappings. |
 | [Build, push, and run image - CLI](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-quickstart-task-cli) | 0.35 | Quickstart tutorial for building an image; mostly step-by-step commands LLMs generally know, without detailed product-specific configuration matrices. |
 | [Use Grafana dashboards](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-dashboards-with-grafana) | 0.35 | Describes using integrated Grafana dashboards for ACR metrics visualization; appears to be a usage/tutorial-style article without detailed configuration parameter tables, limits, or troubleshooting mappings. |
-| [About ACR Tasks](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview) | 0.30 | Tasks overview; primarily conceptual description of ACR Tasks capabilities without deep configuration tables or limits. |
-| [Artifact cache overview](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-overview) | 0.30 | Overview of artifact cache benefits and behavior; summary suggests conceptual description (performance, availability, private access) without specific numeric limits, configuration parameter tables, or error codes. |
+| [Artifact cache overview](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-overview) | 0.30 | The artifact cache overview is primarily conceptual and marketing-style, explaining what the feature does (caching, geo-replication, private networks) without listing detailed configuration parameters, limits, or decision matrices. |
 | [Base image updates](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-base-images) | 0.30 | Background article on base image updates; conceptual explanation of triggers without detailed configuration tables or limits. |
 | [Build and push Java images - CLI](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-java-quickstart) | 0.30 | Java Spring Boot build-and-push tutorial; standard workflow, not product-specific expert reference. |
 | [Continuous patching concepts](https://learn.microsoft.com/en-us/azure/container-registry/key-concept-continuous-patching) | 0.30 | Key concepts/overview of continuous patching; likely conceptual description without detailed configuration tables, limits, or error mappings. |
@@ -201,15 +235,18 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Create container registry - Bicep](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-get-started-bicep) | 0.30 | Bicep quickstart for creating a registry; focuses on example template, not exhaustive configuration reference. |
 | [Get started with Azure Container Registry using Terraform](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-get-started-terraform) | 0.30 | Terraform quickstart for creating registry and resource group; no detailed tier constraints or config tables. |
 | [Monitor Container Registry](https://learn.microsoft.com/en-us/azure/container-registry/monitor-container-registry) | 0.30 | Monitoring overview for Azure Container Registry using Azure Monitor; summary suggests conceptual guidance on metrics/logs and alerts without specific numeric limits, config tables, or error-code-based troubleshooting. |
+| [Multi-step tasks](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-multi-step) | 0.30 | The page introduces multi-step tasks in ACR Tasks and describes their general behavior (build, test, patch workflows). Based on the summary, it appears to be a conceptual introduction rather than a detailed configuration reference, troubleshooting guide, or limits document, so it likely lacks the specific expert-level details required. |
 | [Push and pull an image](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-get-started-docker-cli) | 0.30 | Basic push/pull tutorial using Docker CLI; standard workflow without deep product-specific reference details. |
 | [Restrict access using private endpoint](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-private-endpoints) | 0.30 | Primarily a how-to for setting up Private Link/private endpoints for ACR. The summary suggests step-by-step configuration and conceptual description of private connectivity, but no clear indication of detailed parameter tables, limits, or security role definitions beyond generic Private Link usage. |
 | [Send events to Event Grid - CLI](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-event-grid-quickstart) | 0.30 | Event Grid quickstart wiring registry events to a sample app; tutorial-style, no deep config tables or error codes. |
-| [Transfer artifacts - Overview (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-transfer-prerequisites) | 0.30 | Described as an overview and prerequisites for ACR Transfer; likely focuses on conceptual feature description and high-level requirements rather than detailed config tables, limits, or troubleshooting mappings. |
+| [Transfer artifacts - Overview (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-transfer-prerequisites) | 0.30 | The ACR Transfer overview and prerequisites page, as described, is an in-depth overview of features and prerequisites but the summary does not indicate specific limits, configuration tables, or error codes. It appears more conceptual/introductory, so it likely lacks the detailed expert parameters required for classification. |
 | [View repositories](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-repositories) | 0.25 | Portal how-to for viewing repositories and tags; UI navigation, not expert configuration or limits. |
+| [About ACR Tasks](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview) | 0.20 | This is an overview of Azure Container Registry tasks and their capabilities (automation, triggers, patching). It reads as conceptual/feature explanation without clear evidence of detailed limits, configuration tables, error codes, or decision matrices, so it does not meet the expert-knowledge criteria. |
 | [About Container Registry](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro) | 0.20 | High-level introduction to Azure Container Registry without detailed limits, configs, or error mappings. |
 | [Configure Service Health alerts for Azure Container Registry](https://learn.microsoft.com/en-us/azure/container-registry/set-container-registry-service-health-alerts) | 0.20 | Page is a how-to for configuring Azure Service Health alerts for Azure Container Registry. It focuses on navigation and setup steps, without product-specific limits, configuration parameter tables, error-code-based troubleshooting, or security role/permission details. No expert-only numeric thresholds, quotas, or decision matrices are present. |
 | [Create container registry - CLI](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-get-started-azure-cli) | 0.20 | Quickstart showing basic creation and push/pull via CLI; no detailed limits, configs tables, or troubleshooting content. |
 | [Create container registry - Portal](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-get-started-portal) | 0.20 | Portal quickstart for creating a registry and pushing/pulling an image; procedural, not expert reference material. |
 | [Create container registry - PowerShell](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-get-started-powershell) | 0.20 | PowerShell quickstart for basic registry usage; no product-specific limits, configs, or error mappings. |
+| [Geo-replication](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-geo-replication) | 0.20 | The geo-replication page is primarily an overview of the feature and notes that it requires the Premium SKU, but the summary does not indicate detailed limits, configuration tables, or deployment/security specifics. It lacks the kind of numeric limits, configuration parameters, or decision matrices required for expert-knowledge classification. |
 | [Signing and verification overview](https://learn.microsoft.com/en-us/azure/container-registry/overview-sign-verify-artifacts) | 0.20 | Described as an overview of signing and verifying OCI artifacts. This is primarily conceptual supply chain security content without clear indication of detailed configuration parameters, role names, or error mappings; thus it does not meet the expert-knowledge criteria for any sub-skill. |
 | [Registries, repositories, and images](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-concepts) | 0.10 | Conceptual introduction to registries, repositories, images, and artifacts; no indication of numeric limits, configuration tables, or error/diagnostic details. |

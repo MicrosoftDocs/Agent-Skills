@@ -1,9 +1,9 @@
 ---
 name: azure-chaos-studio
-description: Expert knowledge for Chaos Studio development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when automating Chaos Studio via CLI/ARM/REST, configuring AKS agents, Private Link, CMK, or migrating to Workspaces, and other Chaos Studio related development tasks. Not for Azure Monitor (use azure-monitor), Azure Resiliency (use azure-resiliency), Azure Reliability (use azure-reliability), Azure Defender For Cloud (use azure-defender-for-cloud).
+description: Expert knowledge for Chaos Studio development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when scripting Chaos Studio via CLI/ARM/REST, configuring AKS extension/workspaces, or mapping faults to targets, and other Chaos Studio related development tasks. Not for Azure Resiliency (use azure-resiliency), Azure Reliability (use azure-reliability), Azure Defender For Cloud (use azure-defender-for-cloud).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-01"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Chaos Studio Skill
@@ -24,14 +24,14 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L36-L44 | Diagnosing and fixing Chaos Studio agent, workspace, scenario, and classic experiment issues, including status verification, known errors, and common deployment/runtime failures. |
-| Best Practices | L45-L50 | Guidance on designing Chaos Studio scenarios to test AKS node resilience and on filtering/targeting specific Azure resources when configuring chaos experiments. |
-| Decision Making | L51-L56 | Guidance on when to use Chaos Workspaces vs classic Experiments and how to migrate existing Chaos Studio classic experiments into Workspaces. |
-| Limits & Quotas | L57-L63 | Limits, quotas, and known issues for Chaos Studio classic and Workspaces preview, including experiment constraints, feature gaps, and current platform limitations. |
-| Security | L64-L77 | Networking, identity, RBAC, and encryption setup for Chaos Studio/AKS: agent connectivity, IP allowlists, Private Link, workspace roles, least-privilege access, and customer-managed keys. |
-| Configuration | L78-L91 | Configuring Chaos Studio experiments: workspaces, scenarios, targets (static/dynamic), virtual network injection, Azure Policy, and using fault/action libraries and templates. |
-| Integrations & Coding Patterns | L92-L113 | Patterns and examples for automating, integrating, and scripting Chaos Studio experiments and agents using CLI, ARM/Bicep, REST, Logic Apps, and Azure monitoring/telemetry tools. |
-| Deployment | L114-L121 | Checking OS/region/model compatibility, and deploying Chaos Studio classic experiments and targets using ARM templates, including version and fault support details. |
+| Troubleshooting | L36-L45 | Diagnosing and fixing Chaos Studio issues: agent status/errors, AKS extension install/faults, workspace/scenario problems, and classic experiment troubleshooting. |
+| Best Practices | L46-L51 | Guidance on designing Chaos Studio scenarios: testing AKS node resilience with workspaces and using filters/targeting to precisely select resources for experiments. |
+| Decision Making | L52-L57 | Guidance on when to use Chaos Studio Workspaces vs Experiments and how to migrate existing Experiments into the Workspaces model. |
+| Limits & Quotas | L58-L64 | Chaos Studio experiment and workspace limitations, supported scenarios, and service quotas like targets, faults, concurrency, and subscription-level caps. |
+| Security | L65-L77 | Networking, identity, RBAC, AKS auth, IP allowlists, CMK, Private Link, and least‑privilege role/Workspace configuration for securely running Chaos Studio experiments. |
+| Configuration | L78-L92 | Configuring Chaos Studio: AKS extension setup, workspaces/scenarios, target selection (static/dynamic), virtual network injection, Azure Policy, and mapping faults/actions to supported resources. |
+| Integrations & Coding Patterns | L93-L114 | Patterns and examples for automating, integrating, and scripting Chaos Studio experiments and agents using CLI, ARM/Bicep, REST, Logic Apps, and Azure monitoring/telemetry tools. |
+| Deployment | L115-L123 | OS/region/version support for Chaos Studio agents, fault support matrix by resource, and ARM template guidance for deploying classic experiments and targets |
 
 ### Troubleshooting
 | Topic | URL |
@@ -39,34 +39,34 @@ This skill requires **network access** to fetch documentation content:
 | Resolve known Chaos Studio agent issues | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-agent-known-issues |
 | Troubleshoot Azure Chaos Studio agent issues | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-agent-troubleshooting |
 | Verify and diagnose Chaos Studio agent status | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-agent-verify-status |
-| Troubleshoot Chaos Studio Workspaces and scenarios | https://learn.microsoft.com/en-us/azure/chaos-studio/troubleshoot-workspaces-scenarios |
+| Troubleshoot Chaos Studio AKS extension installation and faults | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-extension-troubleshoot |
+| Troubleshoot Chaos Studio Workspaces and Scenarios issues | https://learn.microsoft.com/en-us/azure/chaos-studio/troubleshoot-workspaces-scenarios |
 | Troubleshoot Azure Chaos Studio classic experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/troubleshooting |
 
 ### Best Practices
 | Topic | URL |
 |-------|-----|
-| Test AKS node resilience with Chaos Studio Workspaces | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-guidance |
+| Test AKS node resilience using Chaos Studio Workspaces | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-guidance |
 | Filter and target resources in Chaos Studio Scenarios | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspaces-resource-targeting |
 
 ### Decision Making
 | Topic | URL |
 |-------|-----|
-| Migrate from Chaos Studio classic experiments to Workspaces | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-migrate-from-classic |
-| Choose between Chaos Workspaces and Experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspaces-vs-experiments |
+| Migrate from Chaos Studio Experiments to Workspaces | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-migrate-from-classic |
+| Choose between Chaos Studio Workspaces and Experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspaces-vs-experiments |
 
 ### Limits & Quotas
 | Topic | URL |
 |-------|-----|
-| Review limitations and known issues for Chaos Experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-limitations |
+| Review Chaos Studio classic experiment limitations | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-limitations |
 | Review Chaos Studio classic service limits and quotas | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-service-limits |
-| Review Chaos Studio Workspaces preview limitations | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspaces-limitations |
+| Review Chaos Studio Workspaces limitations and constraints | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspaces-limitations |
 
 ### Security
 | Topic | URL |
 |-------|-----|
 | Understand Chaos Studio agent networking and identity | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-agent-concepts |
 | Configure AKS authentication for Chaos Experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-authentication |
-| Prepare AKS clusters and permissions for Chaos Studio | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-extension-install |
 | Authorize Chaos Studio IP ranges for AKS experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-ip-ranges |
 | Assign RBAC permissions for Chaos Studio experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-assign-experiment-permissions |
 | Configure customer-managed keys for Chaos Studio classic | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-configure-customer-managed-keys |
@@ -78,11 +78,12 @@ This skill requires **network access** to fetch documentation content:
 ### Configuration
 | Topic | URL |
 |-------|-----|
+| Install and manage the Chaos Studio AKS extension | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-extension-install |
+| Understand Chaos Studio AKS extension capabilities and requirements | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-extension-overview |
 | Use Chaos Studio fault and action library | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-fault-library |
-| Manage Chaos Studio Workspaces and Scenarios via CLI | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-manage-cli |
+| Manage Chaos Studio Workspaces and Scenarios with Azure CLI | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-manage-cli |
 | Set up virtual network injection for Chaos Studio | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-private-networking |
 | Run and manage classic Chaos Studio experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-run-experiment |
-| Use Chaos Studio scenario and outage templates | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-scenarios |
 | Configure target selection for classic experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-target-selection |
 | Configure targets and capabilities for classic experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-targets-capabilities |
 | Configure dynamic targets in portal for classic experiments | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-tutorial-dynamic-target-portal |
@@ -115,7 +116,8 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Check OS and fault support for Chaos Studio agent | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-agent-os-support |
-| Check regional availability for Chaos Studio models | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-region-availability |
+| Use Chaos Studio fault support matrix by resource | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-fault-support-matrix |
+| Check Chaos Studio regional availability by model | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-region-availability |
 | Check Chaos Studio classic version compatibility | https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-versions |
 | Deploy classic experiments with ARM template samples | https://learn.microsoft.com/en-us/azure/chaos-studio/sample-template-experiment |
 | Deploy Chaos Studio targets via ARM templates | https://learn.microsoft.com/en-us/azure/chaos-studio/sample-template-targets |

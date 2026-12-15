@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   security: 'Securing Web PubSub: authN/authZ for clients (Entra, keys, certs, managed
     identities, roles), network controls (private endpoints, firewalls, gateways),
@@ -13,8 +13,8 @@ category_descriptions:
   troubleshooting: Diagnosing and fixing Web PubSub errors, event handler/debug issues,
     service and Socket.IO problems, using resource/diagnostic logs and error codes
     for troubleshooting.
-  decision-making: Guidance on choosing chat SDK vs REST, selecting Web PubSub features
-    for your scenario, and understanding pricing, billing meters, and cost implications.
+  decision-making: Guidance on choosing Web PubSub Chat SDK vs REST, selecting appropriate
+    Web PubSub features, and understanding pricing, billing units, and cost implications.
   architecture-patterns: 'Architectural patterns for Web PubSub: multi-region resiliency,
     bridging MQTT with WebSocket/Web PubSub, and understanding Socket.IO support internals
     for integration design.'
@@ -28,15 +28,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Web PubSub development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  building real-time WebSocket/MQTT apps, using chat SDK/REST, Socket.IO, geo-replication,
-  or autoscale, and other Azure Web PubSub related development tasks. Not for Azure
-  SignalR Service (use azure-signalr-service), Azure Service Bus (use azure-service-bus),
-  Azure Event Hubs (use azure-event-hubs), Azure Relay (use azure-relay).
-use_when: Use when building real-time WebSocket/MQTT apps, using chat SDK/REST, Socket.IO,
-  geo-replication, or autoscale, and other Azure Web PubSub related development tasks.
+  building WebSocket/MQTT apps, using Chat SDK/REST, integrating Socket.IO, or scaling
+  multi-region PubSub, and other Azure Web PubSub related development tasks. Not for
+  Azure SignalR Service (use azure-signalr-service), Azure Relay (use azure-relay),
+  Azure Notification Hubs (use azure-notification-hubs), Azure Service Bus (use azure-service-bus).
+use_when: Use when building WebSocket/MQTT apps, using Chat SDK/REST, integrating
+  Socket.IO, or scaling multi-region PubSub, and other Azure Web PubSub related development
+  tasks.
 confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), Azure
-  Service Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs), Azure
-  Relay (use azure-relay).
+  Relay (use azure-relay), Azure Notification Hubs (use azure-notification-hubs),
+  Azure Service Bus (use azure-service-bus).
 ---
 # Azure Web PubSub Crawl Report
 
@@ -74,8 +75,8 @@ confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), A
 
 ### Updated Pages
 
-- [Manage network access control](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-secure-network-access-control)
-  - Updated: 2025-01-03T12:39:00.000Z → 2026-11-03T06:10:00.000Z
+- [SDKs and REST API](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-reference-sdk-and-rest)
+  - Updated: 2026-10-12T11:45:00.000Z → 2026-11-23T12:43:00.000Z
 
 ## Classified Pages
 
@@ -140,7 +141,7 @@ confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), A
 | [Move across regions](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-move-across-regions) | deployment | 0.70 | Describes region move constraints and ARM-template-based recreation; includes product-specific deployment limitations and steps. |
 | [Performance considerations](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/concept-performance) | limits-quotas | 0.70 | Performance guide and benchmarks typically include concrete throughput, connection counts, and latency metrics per unit/tier, which are numeric limits and planning thresholds. |
 | [Rotate access keys](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-secure-rotate-access-key) | security | 0.70 | Describes key rotation process and constraints (primary/secondary behavior); product-specific security operation guidance. |
-| [SDKs and REST API](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-reference-sdk-and-rest) | decision-making | 0.70 | Page is explicitly about choosing among client SDK, service SDKs, and REST API based on where code runs and operations performed. This is product-specific selection guidance that helps decide which development surface to use, fitting the decision-making sub-skill. |
+| [SDKs and REST API](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-reference-sdk-and-rest) | decision-making | 0.70 | The page provides product-specific guidance on when to choose the client SDK, service SDKs, or data-plane REST API based on where code runs and what operations are needed. This is concrete decision-making content about surfaces and usage scenarios, not just a conceptual overview, but it doesn’t focus on limits, configuration tables, or error troubleshooting. |
 | [Secure outbound traffic to Functions through shared private endpoints](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-secure-shared-private-endpoints) | security | 0.70 | Shows how to configure outbound private endpoints from Web PubSub to Functions; product-specific secure networking configuration. |
 | [Secure outbound traffic to Private Link service through shared private endpoints](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-secure-shared-private-endpoints-private-link-service) | security | 0.70 | Configures outbound shared private endpoints to Private Link Service; detailed secure networking setup specific to Web PubSub. |
 | [Use a managed identity](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-use-managed-identity) | security | 0.70 | Explains managed identity support (only one identity, system- or user-assigned) and how to configure it; product-specific identity behavior. |

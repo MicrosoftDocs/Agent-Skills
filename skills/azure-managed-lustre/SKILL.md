@@ -1,9 +1,9 @@
 ---
 name: azure-managed-lustre
-description: Expert knowledge for Azure Managed Lustre development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when sizing AML filesystems, integrating Blob/CSI, tuning AKS clients, securing CMK/root squash, or fixing perf issues, and other Azure Managed Lustre related development tasks. Not for Azure NetApp Files (use azure-netapp-files), Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Network (use azure-virtual-network).
+description: Expert knowledge for Azure Managed Lustre development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when mounting AML via CSI, integrating with Blob/AzCopy, tuning HPC I/O, setting quotas, or securing CMK/NSGs, and other Azure Managed Lustre related development tasks. Not for Azure NetApp Files (use azure-netapp-files), Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Network (use azure-virtual-network), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-01"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Managed Lustre Skill
@@ -29,7 +29,7 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L48-L52 | Guidance on using MLPerf Storage benchmarks to estimate performance needs and choose appropriate Azure Managed Lustre configurations and capacity. |
 | Architecture & Design Patterns | L53-L59 | Architectural patterns for Azure Managed Lustre: regional redundancy/failover, tiered checkpoint design, and AKS networking/CSI driver integration. |
 | Limits & Quotas | L60-L64 | Configuring and managing user, group, and project storage quotas in Azure Managed Lustre, including setup steps, commands, and best practices for capacity control. |
-| Security | L65-L75 | Securing Azure Managed Lustre: secure boot, firewalls/NSGs, CMK encryption, root squash access control, CSI image integrity, and virtual network encryption configuration. |
+| Security | L65-L75 | Securing Azure Managed Lustre: boot security, firewalls/NSGs, CMK encryption, root squash access controls, CSI image integrity, and virtual network encryption configuration. |
 | Configuration | L76-L89 | Configuring Azure Managed Lustre/CSI: prerequisites, client install/upgrade, auto-mounts, ARM parameters, scaling capacity/throughput, and setting up monitoring, metrics, and alerts. |
 | Integrations & Coding Patterns | L90-L102 | Integrating Azure Managed Lustre with Blob, Linux clients, Terraform, and AKS; using the CSI driver for static/dynamic mounts; and importing, exporting, migrating, and restoring data via Blob/AzCopy |
 

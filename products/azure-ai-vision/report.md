@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
   limits-quotas: 'Limits, thresholds, and taxonomies for Image Analysis: category
     lists, adult content scores, object/people detection constraints, smart-crop behavior,
@@ -42,8 +42,8 @@ confusable_not_for: Not for Azure AI Custom Vision (use azure-custom-vision), Az
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 45
+- **Updated Pages**: 6
+- **Unchanged**: 39
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-ai-vision/azure-ai-vision.csv`
 
@@ -59,6 +59,21 @@ confusable_not_for: Not for Azure AI Custom Vision (use azure-custom-vision), Az
 | *(Unclassified)* | 25 | 55.6% |
 
 ## Changes
+
+### Updated Pages
+
+- [What is Azure Vision?](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview)
+  - Updated: 2026-02-25T02:49:00.000Z → 2026-11-17T19:54:00.000Z
+- [Generate alt text for images](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/use-case-alt-text)
+  - Updated: 2026-04-01T06:05:00.000Z → 2026-10-19T22:12:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/sdk/overview-sdk)
+  - Updated: 2026-01-29T23:08:00.000Z → 2026-10-19T22:12:00.000Z
+- [Generate a smart-cropped thumbnail](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/generate-thumbnail)
+  - Updated: 2026-04-01T06:05:00.000Z → 2026-10-19T22:12:00.000Z
+- [Smart-cropped thumbnails](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-generate-thumbnails-40)
+  - Updated: 2026-04-01T06:05:00.000Z → 2026-10-19T22:12:00.000Z
+- [Multimodal embeddings](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-image-retrieval)
+  - Updated: 2025-09-16T08:00:00.000Z → 2026-11-17T19:54:00.000Z
 
 ## Classified Pages
 
@@ -94,23 +109,23 @@ confusable_not_for: Not for Azure AI Custom Vision (use azure-custom-vision), Az
 | [Face detection](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-detecting-faces) | 0.35 | Conceptual face detection description and policy notes; no explicit numeric limits or configuration parameter tables indicated. |
 | [Image captions](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-describe-images-40) | 0.35 | Concepts for image captions and dense captions; mostly descriptive of behavior, not detailed configuration or limits. |
 | [Image descriptions](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-describing-images) | 0.35 | Conceptual description of image descriptions and confidence scores; no explicit numeric limits or configuration parameters. |
-| [Multimodal embeddings](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-image-retrieval) | 0.35 | Conceptual explanation of multimodal embeddings and retrieval; summary does not indicate numeric limits, parameter tables, or decision matrices. |
 | [Optical Character Recognition](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-ocr) | 0.35 | Conceptual OCR description and positioning vs Document Intelligence; no clear evidence of numeric limits or detailed configuration parameters. |
-| [Overview](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/sdk/overview-sdk) | 0.35 | SDK overview and breaking changes note; likely conceptual and versioning information rather than structured configuration or integration parameter tables. |
 | [Brand detection](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-brand-detection) | 0.30 | Conceptual description of brand detection; summary does not indicate numeric limits, configuration parameters, or decision matrices. |
-| [Generate a smart-cropped thumbnail](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/generate-thumbnail) | 0.30 | How-to for generating smart-cropped thumbnails with Image Analysis 3.2; summary indicates basic API usage (specifying height/width) without exposing detailed configuration tables, limits, or error-code mappings. |
+| [Generate a smart-cropped thumbnail](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/generate-thumbnail) | 0.30 | How-to guide for generating smart-cropped thumbnails; summary indicates basic usage (specify height/width) but no visible expert-level limits, configs, or troubleshooting mappings. |
 | [Image tagging](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-tag-images-40) | 0.30 | Conceptual explanation of content tags; no indication of numeric limits, configuration tables, or decision matrices. |
 | [Image tagging](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-tagging-images) | 0.30 | Conceptual content tags description; lacks numeric limits, configuration tables, or decision matrices. |
 | [Image type detection](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-detecting-image-types) | 0.30 | Conceptual image type detection explanation; no numeric limits or configuration tables suggested. |
+| [Multimodal embeddings](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-image-retrieval) | 0.30 | Conceptual explanation of multimodal embeddings and image retrieval; focuses on theory and benefits, not on concrete limits, configuration parameters, or troubleshooting details. |
+| [Overview](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/sdk/overview-sdk) | 0.30 | SDK overview and breaking changes note, but summary does not show detailed parameter tables, config values, or error codes; appears to be conceptual/tour content. |
 | [Image Analysis overview](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis) | 0.25 | Service overview for Image Analysis 4.0; describes capabilities and deprecation but not specific limits, configs, or decision matrices. |
 | [OCR overview](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-ocr) | 0.25 | High-level OCR overview and deprecation warning; lacks evidence of numeric limits, configuration parameters, or decision matrices. |
 | [Version 3.2 quickstart](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/quickstarts-sdk/image-analysis-client-library) | 0.25 | Quickstart for tagging images; primarily tutorial code and basic configuration, not a reference of expert-only parameters or limits. |
 | [Version 4.0 quickstart](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/quickstarts-sdk/image-analysis-client-library-40) | 0.25 | Quickstart for Image Analysis 4.0; focuses on basic usage, not on exhaustive configuration, limits, or troubleshooting mappings. |
 | [Azure Vision FAQ](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/faq) | 0.20 | FAQ page description is generic and does not indicate presence of specific limits, configuration parameters, error codes, or other detailed product-specific data; likely high-level Q&A without the expert-knowledge patterns required for any sub-skill type. |
 | [Call the Background removal API (preview)](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/background-removal) | 0.20 | How-to/tutorial style description of a now-retired background removal feature; summary shows no specific configuration parameters, limits, or error-code-based troubleshooting. |
-| [Generate alt text for images](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/use-case-alt-text) | 0.20 | Primarily an overview/use-case page for generating image alt text with deprecation notice; no evidence of numeric limits, configuration tables, error codes, or product-specific parameters. |
+| [Generate alt text for images](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/use-case-alt-text) | 0.20 | Use-case/overview for generating alt text; content is conceptual and accessibility-focused without specific quotas, configs, error mappings, or SDK parameters. |
 | [Install the SDK](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/sdk/install-sdk) | 0.20 | Install guide for SDK; typically step-by-step commands without comprehensive configuration option tables or product-specific limits. |
-| [What is Azure Vision?](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview) | 0.20 | High-level product overview and deprecation notice without detailed limits, configuration parameters, or decision matrices. |
+| [Smart-cropped thumbnails](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-generate-thumbnails-40) | 0.20 | Concepts page explaining thumbnails and smart cropping; appears conceptual without detailed configuration tables, limits, or product-specific best-practice guidance. |
+| [What is Azure Vision?](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview) | 0.20 | High-level overview of Azure Vision product categories and deprecation notice; no detailed limits, configuration parameters, error codes, or product-specific patterns. |
 | [Background removal (preview)](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-background-removal) | 0.10 | Conceptual/retirement notice for background removal and Segment API; summary does not show detailed configuration, limits, or error-code-based troubleshooting. |
-| [Smart-cropped thumbnails](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-generate-thumbnails-40) | 0.10 | Conceptual explanation of smart-cropped thumbnails in Image Analysis 4.0; appears to be high-level concepts without concrete configuration parameters, limits, or troubleshooting content. |
 | [What's new](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/whats-new) | 0.10 | What's new/change log content; mostly release notes and marketing-style updates without structured limits, configs, or troubleshooting mappings. |

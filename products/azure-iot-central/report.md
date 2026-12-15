@@ -1,9 +1,6 @@
 ---
-generated_at: '2026-09-27'
+generated_at: '2026-12-15'
 category_descriptions:
-  architecture-patterns: Solution-level IoT Central architecture, using IoT Edge as
-    a gateway, and designing data transformation flows from devices to downstream
-    apps and storage.
   security: 'Securing IoT Central apps, devices, and APIs: device auth (SAS/X.509),
     private endpoints/VNet export, orgs/roles, multi-tenant access, and admin lifecycle/security
     policies.'
@@ -13,6 +10,9 @@ category_descriptions:
   configuration: 'Configuring IoT Central apps: device templates, branding, connectivity,
     telemetry mapping, data transforms, exports (ADX/Blob/Event Hubs/Service Bus),
     file uploads, REST/CLI management, and migration.'
+  architecture-patterns: Solution-level IoT Central architecture, using IoT Edge as
+    a gateway, and designing data transformation flows from devices to downstream
+    apps and storage.
   limits-quotas: IoT Central limits (devices, throughput, API calls), quotas, and
     supported client environments, including browser support and network/connectivity
     requirements.
@@ -48,13 +48,13 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 - **Total Pages**: 91
 - **Fetched**: 91
 - **Fetch Failed**: 0
-- **Classified**: 58
-- **Unclassified**: 33
+- **Classified**: 57
+- **Unclassified**: 34
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 91
+- **Updated Pages**: 1
+- **Unchanged**: 90
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-iot-central/azure-iot-central.csv`
 
@@ -62,7 +62,7 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 3 | 3.3% |
+| architecture-patterns | 2 | 2.2% |
 | best-practices | 1 | 1.1% |
 | configuration | 18 | 19.8% |
 | decision-making | 2 | 2.2% |
@@ -71,9 +71,14 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 | limits-quotas | 2 | 2.2% |
 | security | 12 | 13.2% |
 | troubleshooting | 3 | 3.3% |
-| *(Unclassified)* | 33 | 36.3% |
+| *(Unclassified)* | 34 | 37.4% |
 
 ## Changes
+
+### Updated Pages
+
+- [Architecture](https://learn.microsoft.com/en-us/azure/iot-central/core/concepts-architecture)
+  - Updated: 2025-04-15T08:00:00.000Z → 2026-12-07T08:00:00.000Z
 
 ## Classified Pages
 
@@ -132,7 +137,6 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 | [Use audit logs](https://learn.microsoft.com/en-us/azure/iot-central/core/howto-use-audit-logs) | troubleshooting | 0.62 | Explains audit log contents (who, what, when) and which entities are tracked, enabling diagnosis of configuration changes and access issues. |
 | [3 - Export data and visualize insights](https://learn.microsoft.com/en-us/azure/iot-central/retail/tutorial-in-store-analytics-export-data-visualize-insights) | integrations | 0.60 | Covers exporting telemetry and wiring it into Power BI; likely includes product-specific export configuration and Power BI integration parameters. |
 | [Application administration guide](https://learn.microsoft.com/en-us/azure/iot-central/core/overview-iot-central-admin) | security | 0.60 | Administration guide includes user management, security, and an explicit inactivity deletion policy with concrete activity examples, which is product-specific operational/security behavior. |
-| [Architecture](https://learn.microsoft.com/en-us/azure/iot-central/core/concepts-architecture) | architecture-patterns | 0.60 | Architecture article describing key elements like device management, security, integration, and extensibility; likely includes IoT Central–specific architectural patterns and how components fit together. |
 | [Data integration guide](https://learn.microsoft.com/en-us/azure/iot-central/core/overview-iot-central-solution-builder) | integrations | 0.60 | Integration guide describing how to connect IoT Central with other services in a typical IoT solution; likely includes product-specific integration patterns and configuration considerations. |
 | [Device connectivity guide](https://learn.microsoft.com/en-us/azure/iot-central/core/overview-iot-central-developer) | configuration | 0.60 | Device connectivity guide describing telemetry, properties, and commands; likely details message shapes and interaction patterns that are product-specific configuration/contract knowledge. |
 | [Explore the IoT Central APIs](https://learn.microsoft.com/en-us/azure/iot-central/core/tutorial-use-rest-api) | integrations | 0.60 | REST API tutorial for creating and managing applications, devices, and exports; likely includes specific API operations, parameters, and request/response patterns unique to IoT Central. |
@@ -173,5 +177,6 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 | [Create a water consumption monitoring app](https://learn.microsoft.com/en-us/azure/iot-central/government/tutorial-water-consumption-monitoring) | 0.20 | Water consumption monitoring tutorial; scenario-focused, not a configuration or limits reference. |
 | [Create a water quality monitoring app](https://learn.microsoft.com/en-us/azure/iot-central/government/tutorial-water-quality-monitoring) | 0.20 | Water quality monitoring tutorial; uses template and architecture but not detailed configuration parameters. |
 | [Tour of the API](https://learn.microsoft.com/en-us/azure/iot-central/core/overview-iot-central-api-tour) | 0.20 | Conceptual tour of REST API surface; likely lists operation groups but not deep config tables or error mappings. |
+| [Architecture](https://learn.microsoft.com/en-us/azure/iot-central/core/concepts-architecture) | 0.10 | Architecture article is a conceptual overview of IoT Central solution components (device management, security, integration, extensibility) without specific limits, configuration tables, error codes, or decision matrices. It doesn't include product-specific numeric thresholds, settings, or troubleshooting mappings that qualify as expert knowledge under the defined categories. |
 | [Tour of the UI](https://learn.microsoft.com/en-us/azure/iot-central/core/overview-iot-central-tour) | 0.10 | UI tour/overview; no detailed configuration parameters, limits, or troubleshooting content. |
 | [What is Azure IoT Central](https://learn.microsoft.com/en-us/azure/iot-central/core/overview-iot-central) | 0.10 | High-level product overview of Azure IoT Central without numeric limits, configuration tables, or detailed patterns. |

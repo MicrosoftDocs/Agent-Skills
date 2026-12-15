@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   limits-quotas: Limits, capacities, performance, and system requirements for Azure
     Stack Edge and Data Box Gateway devices, including supported VM sizes, GPU limits,
@@ -10,8 +10,9 @@ category_descriptions:
   configuration: 'Configuring and managing Azure Stack Edge/Data Box Gateway devices:
     networking, power, storage, Kubernetes/VMs, GPUs, monitoring, automation, and
     hardware/system requirements.'
-  security: 'Securing Azure Stack Edge: user access, certificates/TLS, Key Vault secrets,
-    VPN/BCDR, encryption, secure wipe, Kubernetes RBAC, and built-in security features/policies.'
+  security: 'Securing Azure Stack Edge: user access, certificates/TLS, VPN and encryption
+    setup, Key Vault secrets, RBAC, data erasure proofs, BCDR, and built-in Azure
+    Policy security features.'
   integrations: 'How to deploy and integrate workloads on Azure Stack Edge: IoT Edge
     modules, GPU-sharing/Kubernetes apps, DeepStream, Arc/Kubernetes GitOps, and connecting
     to local ARM.'
@@ -21,22 +22,22 @@ category_descriptions:
   deployment: Predeployment requirements and planning for Azure Stack Edge Pro GPU,
     including hardware, networking, certificates, capacity, and environment checks
     before deployment.
-  best-practices: 'Best practices for Azure Stack Edge Pro: device failure recovery,
-    GPU sharing/partitioning guidance, and operational guidelines for deployment,
-    monitoring, and maintenance.'
+  best-practices: Recovering from device failures, configuring and using GPU sharing
+    on Pro GPU models, and operational best practices for running and maintaining
+    Azure Stack Edge.
 skill_description: Expert knowledge for Azure Stack Edge development including troubleshooting,
   best practices, decision making, limits & quotas, security, configuration, integrations
   & coding patterns, and deployment. Use when deploying IoT Edge modules, GPU/Kubernetes
-  apps, DeepStream workloads, Arc GitOps, or local ARM integrations, and other Azure
-  Stack Edge related development tasks. Not for Azure IoT Edge (use azure-iot-edge),
-  Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Kubernetes
-  Service Edge Essentials (use azure-aks-edge-essentials), Azure Local (use azure-local).
+  apps, DeepStream workloads, VPN/TLS security, or Azure Arc GitOps, and other Azure
+  Stack Edge related development tasks. Not for Azure Data Box (use azure-data-box-family),
+  Azure IoT Edge (use azure-iot-edge), Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
+  Azure Kubernetes Service Edge Essentials (use azure-aks-edge-essentials).
 use_when: Use when deploying IoT Edge modules, GPU/Kubernetes apps, DeepStream workloads,
-  Arc GitOps, or local ARM integrations, and other Azure Stack Edge related development
+  VPN/TLS security, or Azure Arc GitOps, and other Azure Stack Edge related development
   tasks.
-confusable_not_for: Not for Azure IoT Edge (use azure-iot-edge), Azure Kubernetes
-  Service (AKS) (use azure-kubernetes-service), Azure Kubernetes Service Edge Essentials
-  (use azure-aks-edge-essentials), Azure Local (use azure-local).
+confusable_not_for: Not for Azure Data Box (use azure-data-box-family), Azure IoT
+  Edge (use azure-iot-edge), Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
+  Azure Kubernetes Service Edge Essentials (use azure-aks-edge-essentials).
 ---
 # Azure Stack Edge Crawl Report
 
@@ -49,36 +50,38 @@ confusable_not_for: Not for Azure IoT Edge (use azure-iot-edge), Azure Kubernete
 - **Unclassified**: 89
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 0
-- **Unchanged**: 233
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 4
+- **Unchanged**: 231
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-stack-edge/azure-stack-edge.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| best-practices | 2 | 0.9% |
+| best-practices | 3 | 1.3% |
 | configuration | 49 | 20.9% |
 | decision-making | 5 | 2.1% |
 | deployment | 1 | 0.4% |
 | integrations | 8 | 3.4% |
-| limits-quotas | 9 | 3.8% |
+| limits-quotas | 8 | 3.4% |
 | security | 23 | 9.8% |
 | troubleshooting | 49 | 20.9% |
 | *(Unclassified)* | 89 | 37.9% |
 
 ## Changes
 
-### New Pages
+### Updated Pages
 
-- [2610 - Current](https://learn.microsoft.com/en-us/azure/databox-gateway/data-box-gateway-2610-release-notes)
-- [2409](https://learn.microsoft.com/en-us/azure/databox-gateway/data-box-gateway-2409-release-notes)
-
-### Deleted Pages
-
-- ~~2409 - Current~~ (https://learn.microsoft.com/en-us/azure/databox-gateway/data-box-gateway-2409-release-notes)
+- [FAQ - Billing model](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-faq-billing-model)
+  - Updated: 2026-06-03T22:23:00.000Z → 2026-11-29T06:11:00.000Z
+- [Configure client TLS settings](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-configure-tls-settings)
+  - Updated: 2026-06-03T22:23:00.000Z → 2026-11-26T06:13:00.000Z
+- [FAQ - Operational guidelines](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-operational-guidelines-faq)
+  - Updated: 2026-08-03T05:10:00.000Z → 2026-11-26T06:13:00.000Z
+- [Reset, reactivate device](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-reset-reactivate-device)
+  - Updated: 2026-07-28T17:15:00.000Z → 2026-11-26T06:13:00.000Z
 
 ## Classified Pages
 
@@ -139,14 +142,14 @@ confusable_not_for: Not for Azure IoT Edge (use azure-iot-edge), Azure Kubernete
 | [Bandwidth schedules](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-manage-bandwidth-schedules) | configuration | 0.70 | Bandwidth scheduling feature is specific; article likely lists schedule parameters, allowed values, and behavior for upload/download operations. |
 | [Check network readiness](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-deploy-check-network-readiness) | configuration | 0.70 | Describes using Azure Stack Network Readiness Checker with specific tests, parameters, and outputs for this device’s deployment. |
 | [Configure MetalLB](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-configure-metallb-bgp-mode) | configuration | 0.70 | Configures MetalLB in BGP mode on Azure Stack Edge; likely includes specific BGP/MetalLB config parameters and values unique to this environment. |
-| [Configure client TLS settings](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-configure-tls-settings) | security | 0.70 | Provides product-specific TLS configuration guidance for Windows clients accessing Azure Stack Edge Pro GPU devices, including concrete OS-level settings and steps that are security-focused and not generic conceptual content. |
+| [Configure client TLS settings](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-configure-tls-settings) | security | 0.70 | The page provides product-specific security configuration guidance for enabling TLS 1.2 on Windows clients that access Azure Stack Edge Pro GPU devices. It likely includes concrete steps, registry or policy settings, and OS/version-specific guidance that go beyond generic TLS concepts and are tailored to this Azure hardware product, fitting the security sub-skill type. |
 | [Configure via Azure PowerShell](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-mini-r-configure-vpn-powershell) | security | 0.70 | VPN setup via Azure PowerShell will include specific parameters, address spaces, authentication options, and security-related configuration unique to this device. |
 | [Connect via Azure PowerShell](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-connect-resource-manager) | integrations | 0.70 | Shows how to connect via Azure PowerShell to a local ARM endpoint; likely includes endpoint URLs, ports, and authentication parameters unique to this product. |
 | [Create a VM with custom VM size](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-create-vm-with-custom-size) | configuration | 0.70 | Describes how to set custom cores, memory, and GPU count; includes specific configuration parameters and constraints for VM definitions on this device. |
 | [Create virtual switches and virtual networks via PowerShell](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-create-virtual-switch-powershell) | configuration | 0.70 | PowerShell-based creation of virtual switches on the device; includes cmdlets and parameters specific to Azure Stack Edge networking. |
 | [Enable proactive logging](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-proactive-log-collection) | configuration | 0.70 | Explains what is logged and how to enable/disable proactive log collection; likely includes specific toggles and settings unique to this device. |
 | [Enable remote support](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-remote-support-diagnostics-repair) | configuration | 0.70 | Covers enabling remote support with consent level and duration; implies specific configuration options and constraints for remote access. |
-| [FAQ - Operational guidelines](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-operational-guidelines-faq) | limits-quotas | 0.70 | FAQ-style operational guidance for Azure Stack Edge includes concrete, product-specific constraints (for example, supported operational behaviors, lifecycle rules, and hardware service limitations). These are not generic concepts and represent expert operational knowledge; the content is primarily about what is and isn’t allowed or supported, including specific limits on usage and operations. |
+| [FAQ - Operational guidelines](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-operational-guidelines-faq) | best-practices | 0.70 | An operational guidelines FAQ typically includes product-specific dos and don'ts, constraints, and edge-case behaviors for Azure Stack Edge hardware-as-a-service that go beyond generic concepts. These are actionable recommendations and gotchas unique to this service, fitting best-practices rather than limits-quotas or other categories. |
 | [For Azure Stack Edge](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-system-requirements) | configuration | 0.70 | System requirements for a specific device include supported OS versions, network prerequisites, and other concrete constraints that are expert configuration knowledge. |
 | [GPU extension](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-deploy-virtual-machine-install-gpu-extension) | configuration | 0.70 | Describes GPU driver extension installation via templates on Windows/Linux; likely includes extension name, publisher, type, version, and settings schema that are product-specific configuration details. |
 | [GPU shared workload](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-deploy-iot-edge-gpu-sharing) | integrations | 0.70 | Shows enabling NVIDIA MPS and wiring GPU workloads through IoT Edge deployment on Azure Stack Edge; contains product-specific integration and configuration details. |
@@ -304,7 +307,7 @@ confusable_not_for: Not for Azure IoT Edge (use azure-iot-edge), Azure Kubernete
 | [Azure Stack Edge Hardware Additional Terms](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-add-hardware-terms) | 0.30 | Documents additional hardware terms; legal/contractual content rather than technical limits, configuration, or troubleshooting details. |
 | [Create order](https://learn.microsoft.com/en-us/azure/azure-edge-hardware-center/azure-edge-hardware-center-create-order) | 0.30 | Step-by-step portal tutorial for creating an order; lacks detailed configuration tables or product-specific edge cases. |
 | [Open Support ticket](https://learn.microsoft.com/en-us/azure/azure-edge-hardware-center/azure-edge-hardware-center-contact-microsoft-support) | 0.30 | Describes how to open a support ticket; process guidance rather than technical troubleshooting or configuration. |
-| [Reset, reactivate device](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-reset-reactivate-device) | 0.30 | Summary indicates a procedural guide for resetting and reactivating an Azure Stack Edge device via UI, without clear evidence of detailed error codes, configuration parameter tables, or other expert-only specifics. It appears to be a standard how-to/reset guide rather than deep troubleshooting or configuration reference. |
+| [Reset, reactivate device](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-reset-reactivate-device) | 0.30 | The page describes how to reset and reactivate an Azure Stack Edge device, which is primarily a procedural, step-by-step guide. From the summary, it doesn’t clearly indicate detailed error codes, configuration tables, limits, or product-specific best-practice guidance; it appears to be standard operational instructions that an LLM could already approximate. |
 | [Track, cancel, return order](https://learn.microsoft.com/en-us/azure/azure-edge-hardware-center/azure-edge-hardware-center-manage-order) | 0.30 | Covers managing and tracking orders in portal; appears procedural without expert-only configuration or limits. |
 | [View use cases](https://learn.microsoft.com/en-us/azure/databox-gateway/data-box-gateway-use-cases) | 0.30 | Use-case descriptions and scenarios; decision context is high-level without explicit matrices or numeric thresholds. |
 | [What is Azure Stack Edge Pro 2?](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-pro-2-overview) | 0.30 | Overview of Azure Stack Edge Pro 2 benefits and scenarios; lacks detailed configuration or limits in the description. |
@@ -312,7 +315,7 @@ confusable_not_for: Not for Azure IoT Edge (use azure-iot-edge), Azure Kubernete
 | [What is local Azure Resource Manager?](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-local-resource-manager-overview) | 0.30 | Overview of local Azure Resource Manager; conceptual explanation of what it is, not detailed configuration or troubleshooting content. |
 | [2 - Install](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-pro-2-deploy-install) | 0.20 | Tutorial focuses on physical installation (unpack, rack, cable) and mentions approximate time; no indication of configuration parameter tables, limits, or detailed troubleshooting, so it does not meet any expert-knowledge sub-skill criteria. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/azure-edge-hardware-center/azure-edge-hardware-center-faq) | 0.20 | FAQ description suggests general Q&A about using Azure Edge Hardware Center and ordering devices, but doesn't indicate presence of numeric limits, configuration parameter tables, error-code-based troubleshooting, or other detailed expert content. Likely high-level usage and process information rather than the specific technical details required by any sub-skill type. |
-| [FAQ - Billing model](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-faq-billing-model) | 0.20 | FAQ focuses on billing model and pricing concepts for Azure Stack Edge Pro GPU; it does not expose technical limits, configuration parameters, error codes, or other product-specific expert details required by any sub-skill type. |
+| [FAQ - Billing model](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-faq-billing-model) | 0.20 | FAQ focuses on billing model and charges, not technical limits, configuration parameters, error codes, or deployment/security details. It’s primarily pricing and licensing information without product-specific technical expert knowledge as defined by the sub-skill types. |
 | [In English (en-us)](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-pro-2-safety) | 0.20 | General safety instructions and precautions; important but not in scope of the requested technical sub-skill types. |
 | [Ready safety](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-mini-r-safety) | 0.20 | Safety guide focuses on physical safety and handling; not configuration, limits, or troubleshooting knowledge for the AI skills context. |
 | [Ready safety](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-pro-r-safety) | 0.20 | Safety and health information; important but not within the requested technical sub-skill types. |

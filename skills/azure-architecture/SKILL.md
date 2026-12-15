@@ -1,9 +1,9 @@
 ---
 name: azure-architecture
-description: Expert guidance for designing Azure solutions using Azure Architecture. Covers reference architectures, solution ideas, design patterns, technology choices, architecture styles, best practices, anti-patterns, example workloads, and migration guides. Use when designing AKS/microservices, SAP on Azure, hybrid/Arc, GenAI/RAG, or mission-critical workloads, and other Azure Architecture related development tasks.
+description: Expert guidance for designing Azure solutions using Azure Architecture. Covers reference architectures, solution ideas, design patterns, technology choices, architecture styles, best practices, anti-patterns, example workloads, and migration guides. Use when designing AKS microservices, SAP/mainframe integrations, RAG/ML workloads, hybrid networks, or AWS/GCP-to-Azure migrations, and other Azure Architecture related development tasks.
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Architecture Skill
@@ -24,15 +24,15 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Reference Architectures | L37-L90 | End-to-end Azure solution blueprints: reference designs for ML, data platforms, networking, security, hybrid/Arc, AKS/microservices, SAP, VMs, App Service, and mission-critical architectures. |
-| Solution Ideas | L91-L131 | End-to-end solution patterns for AI, data, security, and infrastructure on Azure—covering MLOps, multimodal AI, analytics, mainframe/SAP migration, DevSecOps, and multilayer defense designs. |
-| Design Patterns | L132-L182 | Patterns for resilient, scalable, and secure app design on Azure: messaging, integration, API gateways, data partitioning, caching, identity, migration, and failure isolation. |
-| Technology Choices | L183-L217 | Guides for choosing Azure/Fabric services (AI/ML, data, analytics, storage, compute, networking, containers, messaging, search) and matching them to specific workload needs. |
-| Architecture Styles | L218-L229 | Guidance on Azure architecture styles (big compute, big data, event-driven, microservices, N-tier, web-queue-worker) and how to design, choose, and implement them for cloud solutions. |
-| Best Practices | L230-L291 | Best-practice patterns for Azure apps: GenAI/RAG, REST APIs, autoscaling, multitenancy, networking, AKS, Event Hubs, SAP, DR, security, monitoring, and operations. |
-| Anti-patterns | L292-L306 | Diagnosing and fixing common cloud performance anti-patterns (busy tiers, chatty I/O, no caching, noisy neighbors, retry storms, sync I/O) and applying scalable Azure design practices. |
-| Example Workloads | L307-L393 | End-to-end reference architectures and implementation guides for real-world Azure workloads: data platforms, caching, AKS, hybrid networking, IoT, mainframe migration, security, DR, and enterprise apps. |
-| Migration Guides | L394-L424 | Guides for migrating from AWS/GCP/on-prem (Oracle, Kafka, Kubernetes/EKS) to Azure, mapping services, architectures, identity, security, networking, and cost/ops differences. |
+| Reference Architectures | L37-L90 | End-to-end Azure solution blueprints: network/topology, hybrid, security, data, ML, AKS/microservices, SAP, VMs, and mission-critical architectures for enterprise deployments. |
+| Solution Ideas | L91-L130 | End-to-end solution patterns for AI, data, security, and migration on Azure: real-time inferencing, MLOps, analytics, multi-agent systems, DevSecOps, and mainframe/SAP integration. |
+| Design Patterns | L131-L181 | Patterns for resilient, scalable, secure app design on Azure: messaging, transactions, routing, identity, caching, sharding, legacy migration, and distributed systems best practices. |
+| Technology Choices | L182-L216 | Guides for choosing Azure/Fabric services (AI/ML, data, analytics, storage, compute, containers, networking, messaging, search) and matching technologies to workload and deployment needs. |
+| Architecture Styles | L217-L228 | Guidance on Azure architecture styles (big compute, big data, event-driven, microservices, N-tier, web-queue-worker) and how to design, choose, and implement them for cloud solutions. |
+| Best Practices | L229-L287 | Best-practice patterns for Azure apps: generative AI/RAG, REST APIs, autoscaling, multitenancy, networking, AKS, Event Hubs, Functions, DR, monitoring, security, and cost management. |
+| Anti-patterns | L288-L302 | Diagnosing and fixing common cloud performance anti-patterns (busy tiers, chatty I/O, no caching, noisy neighbors, retry storms, sync I/O) and applying scalable Azure design practices. |
+| Example Workloads | L303-L388 | End-to-end reference architectures and implementation guides for real-world Azure workloads (data, apps, IoT, hybrid, mainframe, SAP, security, networking, and Microsoft Fabric). |
+| Migration Guides | L389-L419 | Guides for mapping AWS/GCP services to Azure, comparing EKS vs AKS, and step‑by‑step migration of Kubernetes, Oracle, Kafka, identity, networking, and security to Azure. |
 
 ### Reference Architectures
 | Topic | URL |
@@ -42,9 +42,9 @@ This skill requires **network access** to fetch documentation content:
 | Implement baseline Foundry chat in an Azure landing zone | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-landing-zone |
 | Deploy MLOps v2 CI/CD and retraining architectures | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/machine-learning-operations-v2 |
 | Implement DR-ready Azure enterprise data platform architecture | https://learn.microsoft.com/en-us/azure/architecture/data-guide/disaster-recovery/dr-for-azure-data-platform-architecture |
-| Enterprise-hardened Azure Data Factory lakehouse architecture | https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/azure-data-factory-enterprise-hardened |
-| Mission-critical Azure Data Factory analytics architecture | https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/azure-data-factory-mission-critical |
-| Implement Azure Data Factory medallion lakehouse baseline | https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/azure-data-factory-on-azure-landing-zones-baseline |
+| Design enterprise-hardened Azure Data Factory architecture | https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/azure-data-factory-enterprise-hardened |
+| Build mission-critical Azure Data Factory workloads | https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/azure-data-factory-mission-critical |
+| Implement Azure Data Factory baseline landing zone | https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/azure-data-factory-on-azure-landing-zones-baseline |
 | Deploy MongoDB Atlas securely on Azure | https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/mongodb-atlas-baseline |
 | Move archive data from mainframes to Azure storage | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/mainframe/move-archive-data-mainframes |
 | Deploy a hub-spoke AKS cluster with Azure Firewall | https://learn.microsoft.com/en-us/azure/architecture/guide/aks/aks-firewall |
@@ -65,7 +65,7 @@ This skill requires **network access** to fetch documentation content:
 | Implement IPv6 dual-stack hub-spoke network in Azure | https://learn.microsoft.com/en-us/azure/architecture/networking/guide/ipv6-architecture |
 | Rehost mainframe COBOL apps on Azure with Raincode | https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/app-modernization/raincode-reference-architecture |
 | Deploy Microsoft Entra security for AWS identities | https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/aws/aws-azure-ad-security |
-| Host GPU-based ML and HPC workloads on AKS | https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-gpu/gpu-aks |
+| Run GPU-intensive workloads on AKS with Azure GPUs | https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-gpu/gpu-aks |
 | Deploy microservices applications on Azure Kubernetes Service | https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-microservices/aks-microservices |
 | Implement advanced AKS microservices architecture with scaling and tracing | https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-microservices/aks-microservices-advanced |
 | Deploy multiregion AKS baseline clusters for high availability | https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-multi-region/aks-multi-cluster |
@@ -100,15 +100,14 @@ This skill requires **network access** to fetch documentation content:
 | Forecast customer orders with Azure AI | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/next-order-forecasting |
 | Orchestrate MLOps pipelines with Azure Databricks | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/orchestrate-machine-learning-azure-databricks |
 | Design conversation analytics with Foundry Tools | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/unlock-insights-from-conversational-data |
-| Analyze call center conversations using Foundry and Azure AI | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/openai/architecture/call-center-openai-analytics |
 | Design polyglot persistence with Cosmos DB and SQL | https://learn.microsoft.com/en-us/azure/architecture/databases/idea/combine-relational-nosql |
 | Use Cosmos DB change feed for minimal storage replication | https://learn.microsoft.com/en-us/azure/architecture/databases/idea/minimal-storage-change-feed-replicate-data |
 | Plan migration of IBM z/OS OLTP workloads to Azure | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/mainframe/ibm-zos-online-transaction-processing-azure |
 | Integrate IBM message queues with Azure data platform | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/mainframe/integrate-ibm-message-queues-azure |
 | Simulate IoT device behavior with Azure Load Testing and custom plugins | https://learn.microsoft.com/en-us/azure/architecture/guide/testing/load-testing/load-testing-with-custom-plugins |
 | Design portable adaptive applications across diverse environments | https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/adaptive-apps |
-| Design dynamic multi-agent AI systems at scale | https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/ai-agents-at-scale |
-| Design AI Search skillsets for image and text enrichment | https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/ai-search-skillsets |
+| Architect dynamic multiagent AI systems at scale | https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/ai-agents-at-scale |
+| Design AI search skillsets for document images | https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/ai-search-skillsets |
 | Integrate Azure NetApp Files with Fabric and AI | https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/analytics-netapp-object-api |
 | Build real-time analytics using Azure Service Bus and Microsoft Fabric | https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/analytics-service-bus |
 | Create modern analytics architecture using Azure Databricks | https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/azure-databricks-modern-analytics-architecture |
@@ -132,7 +131,7 @@ This skill requires **network access** to fetch documentation content:
 ### Design Patterns
 | Topic | URL |
 |-------|-----|
-| Implement Transactional Outbox with Cosmos DB and Service Bus | https://learn.microsoft.com/en-us/azure/architecture/databases/guide/transactional-out-box-cosmos |
+| Implement transactional outbox with Cosmos DB and Service Bus | https://learn.microsoft.com/en-us/azure/architecture/databases/guide/transactional-out-box-cosmos |
 | Virtual hub extension pattern for shared services in Virtual WAN | https://learn.microsoft.com/en-us/azure/architecture/networking/guide/private-link-virtual-wan-dns-virtual-hub-extension-pattern |
 | Implement network-secure global ingress with Azure Front Door | https://learn.microsoft.com/en-us/azure/architecture/pattern-implementations/network-secure-ingress |
 | Implement the Ambassador pattern for helper services | https://learn.microsoft.com/en-us/azure/architecture/patterns/ambassador |
@@ -140,7 +139,7 @@ This skill requires **network access** to fetch documentation content:
 | Use the Asynchronous Request-Reply pattern for long tasks | https://learn.microsoft.com/en-us/azure/architecture/patterns/asynchronous-request-reply |
 | Design Backends for Frontends for tailored clients | https://learn.microsoft.com/en-us/azure/architecture/patterns/backends-for-frontends |
 | Apply the Bulkhead pattern to isolate failures | https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead |
-| Use the Cache-Aside pattern for on-demand caching | https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside |
+| Apply the Cache-Aside pattern for Azure data | https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside |
 | Apply the choreography pattern for distributed workflows | https://learn.microsoft.com/en-us/azure/architecture/patterns/choreography |
 | Use the Circuit Breaker pattern for resilient calls | https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker |
 | Implement the Claim Check messaging pattern in Azure | https://learn.microsoft.com/en-us/azure/architecture/patterns/claim-check |
@@ -155,21 +154,21 @@ This skill requires **network access** to fetch documentation content:
 | Implement the Gatekeeper security pattern on Azure | https://learn.microsoft.com/en-us/azure/architecture/patterns/gatekeeper |
 | Apply the Gateway Aggregation pattern for backend calls | https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-aggregation |
 | Implement gateway offloading for shared cross-cutting concerns | https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-offloading |
-| Use the Gateway Routing pattern for single-endpoint APIs | https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-routing |
+| Apply gateway routing for multi-service endpoints | https://learn.microsoft.com/en-us/azure/architecture/patterns/gateway-routing |
 | Apply the Geode pattern for geo-distributed services | https://learn.microsoft.com/en-us/azure/architecture/patterns/geodes |
 | Design health endpoint monitoring for resilient services | https://learn.microsoft.com/en-us/azure/architecture/patterns/health-endpoint-monitoring |
 | Implement the Idempotent Consumer messaging pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/idempotent-consumer |
 | Use index table pattern to optimize data queries | https://learn.microsoft.com/en-us/azure/architecture/patterns/index-table |
-| Implement the Leader Election pattern for coordination | https://learn.microsoft.com/en-us/azure/architecture/patterns/leader-election |
+| Implement leader election in distributed systems | https://learn.microsoft.com/en-us/azure/architecture/patterns/leader-election |
 | Apply materialized view pattern for efficient querying | https://learn.microsoft.com/en-us/azure/architecture/patterns/materialized-view |
-| Apply the Messaging Bridge pattern to integrate systems | https://learn.microsoft.com/en-us/azure/architecture/patterns/messaging-bridge |
-| Implement the Pipes and Filters integration pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/pipes-and-filters |
+| Use messaging bridge to integrate message systems | https://learn.microsoft.com/en-us/azure/architecture/patterns/messaging-bridge |
+| Design pipelines with pipes and filters pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/pipes-and-filters |
 | Design and implement Priority Queue messaging pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/priority-queue |
 | Apply the Publisher-Subscriber pattern on Azure | https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber |
 | Implement the Quarantine pattern for software supply chain | https://learn.microsoft.com/en-us/azure/architecture/patterns/quarantine |
 | Apply the Queue-Based Load Leveling pattern on Azure | https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling |
 | Apply the Rate Limiting design pattern in Azure | https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern |
-| Implement the Retry pattern for transient faults | https://learn.microsoft.com/en-us/azure/architecture/patterns/retry |
+| Handle transient failures with retry pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/retry |
 | Use the Saga pattern for distributed transaction consistency | https://learn.microsoft.com/en-us/azure/architecture/patterns/saga |
 | Implement the Scheduler Agent Supervisor pattern in Azure | https://learn.microsoft.com/en-us/azure/architecture/patterns/scheduler-agent-supervisor |
 | Apply the Sequential Convoy messaging pattern in Azure | https://learn.microsoft.com/en-us/azure/architecture/patterns/sequential-convoy |
@@ -178,7 +177,7 @@ This skill requires **network access** to fetch documentation content:
 | Implement static content hosting on Azure | https://learn.microsoft.com/en-us/azure/architecture/patterns/static-content-hosting |
 | Apply the Strangler Fig pattern for legacy migration | https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig |
 | Implement the Throttling pattern for resilient Azure apps | https://learn.microsoft.com/en-us/azure/architecture/patterns/throttling |
-| Secure direct access using the Valet Key pattern | https://learn.microsoft.com/en-us/azure/architecture/patterns/valet-key |
+| Secure direct resource access using valet key | https://learn.microsoft.com/en-us/azure/architecture/patterns/valet-key |
 
 ### Technology Choices
 | Topic | URL |
@@ -197,20 +196,20 @@ This skill requires **network access** to fetch documentation content:
 | Select the right Microsoft Fabric deployment pattern | https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/fabric-deployment-patterns |
 | Select Azure services for NLP workloads | https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/natural-language-processing |
 | Choose Azure data pipeline orchestration services | https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/pipeline-orchestration-data-movement |
-| Choose the right Azure search data store | https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/search-options |
+| Choose an Azure search data store for applications | https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/search-options |
 | Compare Azure real-time stream processing services | https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/stream-processing |
-| Compare Azure data store models for workloads | https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/understand-data-store-models |
+| Evaluate Azure data models for workload design | https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/understand-data-store-models |
 | Select the right Azure container hosting service | https://learn.microsoft.com/en-us/azure/architecture/guide/choose-azure-container-service |
 | Apply architectural considerations for Azure containers | https://learn.microsoft.com/en-us/azure/architecture/guide/container-service-general-considerations |
 | Choose Kubernetes options for Azure edge compute | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/choose-kubernetes-edge-compute-option |
 | Select the right Azure compute hosting model | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree |
-| Prepare to choose Azure data stores | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-stores-getting-started |
+| Select the right Azure data store for workloads | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-stores-getting-started |
 | Select appropriate Azure hybrid deployment options | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/hybrid-considerations |
 | Select Azure load balancing services for applications | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/load-balancing-overview |
 | Choose Azure messaging services for async workloads | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/messaging |
 | Choose the right Azure storage service for workloads | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/storage-options |
 | Use Azure technology choice guides for solution design | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/technology-choices-overview |
-| Choose the right Azure vector search service | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/vector-search |
+| Select an Azure service for vector search workloads | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/vector-search |
 | Choose Azure compute platform for microservices workloads | https://learn.microsoft.com/en-us/azure/architecture/microservices/design/compute-options |
 | Choose hybrid connectivity options for Azure VNets | https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/hybrid-networking/hybrid-connectivity-options |
 | Choose between VNet peering and VPN gateways for spoke connectivity | https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/hybrid-networking/virtual-network-peering |
@@ -254,6 +253,7 @@ This skill requires **network access** to fetch documentation content:
 | Build AKS CI/CD pipelines using Azure Pipelines | https://learn.microsoft.com/en-us/azure/architecture/guide/aks/aks-cicd-azure-pipelines |
 | Implement high availability for multitier AKS applications | https://learn.microsoft.com/en-us/azure/architecture/guide/aks/aks-high-availability |
 | Implement blue-green deployment strategy for AKS clusters | https://learn.microsoft.com/en-us/azure/architecture/guide/aks/blue-green-deployment-for-aks |
+| Handle resource readiness in Bicep deployments | https://learn.microsoft.com/en-us/azure/architecture/guide/devops/deployment-scripts-property-check |
 | Scale Azure IoT Hub solutions to millions of devices | https://learn.microsoft.com/en-us/azure/architecture/guide/iot/scale-iot-solution-azure |
 | Implement cost management and allocation in multitenant Azure solutions | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/cost-management-allocation |
 | Design storage and data strategies for multitenant Azure systems | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/storage-data |
@@ -261,15 +261,11 @@ This skill requires **network access** to fetch documentation content:
 | Design multitenant partitioning with Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/cosmos-db |
 | Build multitenant event-driven systems with Event Hubs | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/event-hubs |
 | Apply multitenant isolation using Azure Files shares | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/files |
-| Use Azure Managed Redis for multitenant caching | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/managed-redis |
-| Design multitenant messaging with Azure Queue Storage | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/queue-storage |
 | Design multitenant messaging with Azure Service Bus | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/service-bus |
 | Implement multitenant strategies with Azure SQL Database | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/sql-database |
-| Partition multitenant data in Azure Table Storage | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/table-storage |
 | Secure inbound and outbound internet for SAP on Azure | https://learn.microsoft.com/en-us/azure/architecture/guide/sap/sap-internet-inbound-outbound |
 | Apply Azure network best practices for SAP landscapes | https://learn.microsoft.com/en-us/azure/architecture/guide/sap/sap-whole-landscape |
 | Apply best practices for workloads on Azure Spot VMs | https://learn.microsoft.com/en-us/azure/architecture/guide/spot/spot-eviction |
-| Continuously validate deployments with load and chaos testing | https://learn.microsoft.com/en-us/azure/architecture/guide/testing/mission-critical-deployment-testing |
 | Design hybrid DNS for Azure and on-premises | https://learn.microsoft.com/en-us/azure/architecture/hybrid/hybrid-dns-infra |
 | Implement CI/CD for AKS microservices with Azure DevOps and Helm | https://learn.microsoft.com/en-us/azure/architecture/microservices/ci-cd-kubernetes |
 | Design Azure networks to prevent IPv4 address exhaustion | https://learn.microsoft.com/en-us/azure/architecture/networking/guide/internet-protocol-version-4-exhaustion |
@@ -309,7 +305,6 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Automate document classification with Azure Durable Functions | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/automate-document-classification-durable-functions |
 | Implement automated PDF forms processing on Azure | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/automate-pdf-forms-processing |
-| Index blob content and metadata with Azure AI Search | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/search-blob-metadata |
 | Implement a secure Azure research environment for regulated data | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/secure-compute-for-research |
 | Design a medallion lakehouse with Azure Data Factory | https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/azure-data-factory-on-azure-landing-zones-index |
 | Build cache-aside pattern with Redis and PostgreSQL | https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/cache-aside-azure-managed-redis-postgresql |
@@ -318,7 +313,7 @@ This skill requires **network access** to fetch documentation content:
 | Design write-through caching with Redis and Azure SQL | https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/write-through-caching-azure-sql-managed-redis |
 | Implement image text extraction with Power Automate and AI Builder | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/ai/extract-object-text |
 | Expose multitenant AKS applications via Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/aks-agic/aks-agc |
-| Secure AKS workloads with Azure Front Door, WAF, and Private Link | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/aks-front-door/aks-front-door |
+| Securely expose AKS workloads via Azure Front Door | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/aks-front-door/aks-front-door |
 | Implement enterprise BI on Microsoft Fabric from on-premises data | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/analytics/enterprise-bi-microsoft-fabric |
 | Implement MongoDB Atlas to Microsoft Fabric sync | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/analytics/sync-mongodb-atlas-fabric-analytics |
 | Migrate legacy web apps using Azure API Management | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/apim-api-scenario |
@@ -329,7 +324,7 @@ This skill requires **network access** to fetch documentation content:
 | Apply SRE principles to scalable Azure APIs | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/scalable-apps-performance-modeling-site-reliability |
 | Implement multiregion BCDR for Azure Virtual Desktop | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/azure-virtual-desktop/azure-virtual-desktop-multi-region-bcdr |
 | Implement automated certificate lifecycle management on Azure | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/certificate-lifecycle/ |
-| Implement a scalable Azure data warehouse and analytics pipeline | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/data/data-warehouse |
+| Implement a Fabric data warehouse and analytics pipeline | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/data/data-warehouse |
 | Run Esri ArcGIS Pro on Azure Virtual Desktop | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/data/esri-arcgis-azure-virtual-desktop |
 | Implement a greenfield lakehouse data platform on Microsoft Fabric | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/data/greenfield-lakehouse-fabric |
 | Implement near real-time lakehouse processing with Synapse | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/data/real-time-lakehouse-data-processing |
@@ -338,7 +333,7 @@ This skill requires **network access** to fetch documentation content:
 | Implement APIOps CLI for automated API Management deployments | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/devops/automated-api-deployments-apiops |
 | Automate Microsoft 365 tenant configuration with Azure DevOps | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/devops/manage-microsoft-365-tenant-configuration-microsoft365dsc-devops |
 | Implement resilient enterprise file shares with Azure NetApp Files | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/file-storage/enterprise-file-shares-disaster-recovery |
-| Deploy resilient Moodle with Azure NetApp Files | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/file-storage/moodle-azure-netapp-files |
+| Implement Moodle on Azure NetApp Files storage | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/file-storage/moodle-azure-netapp-files |
 | Run Oracle Database on Azure with NetApp Files | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/file-storage/oracle-azure-netapp-files |
 | Run SQL Server on Azure VMs with Azure NetApp Files | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/file-storage/sql-server-azure-netapp-files |
 | Implement computer forensics chain of custody on Azure | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/forensics/ |
@@ -394,7 +389,7 @@ This skill requires **network access** to fetch documentation content:
 ### Migration Guides
 | Topic | URL |
 |-------|-----|
-| Map AWS services and concepts to Azure for migration | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/ |
+| Map AWS services and concepts to Azure equivalents | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/ |
 | Map AWS accounts and organizations to Azure structures | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/accounts |
 | Map AWS analytics services to Azure equivalents | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/analytics |
 | Map and compare AWS compute services to Azure | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/compute |
@@ -412,7 +407,7 @@ This skill requires **network access** to fetch documentation content:
 | Map AWS messaging services to Azure equivalents | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/messaging |
 | Compare AWS and Azure networking services for migration | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/networking |
 | Compare AWS and Azure regions and zones for resiliency | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/regions-zones |
-| Understand Azure vs AWS resource management models | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/resources |
+| Compare AWS and Azure resource management models | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/resources |
 | Map AWS identity services to Azure equivalents | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/security-identity |
 | Compare Azure and AWS storage services for migration | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/storage |
 | Migrate on-premises Oracle databases to Azure VMs | https://learn.microsoft.com/en-us/azure/architecture/databases/idea/migrate-oracle-azure-iaas |

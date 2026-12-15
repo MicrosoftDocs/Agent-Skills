@@ -1,14 +1,14 @@
 ---
 name: azure-nutanix
-description: Expert knowledge for Azure Nutanix development including decision making. Use when selecting NC2 on Azure regions, VM SKUs, and planning capacity, performance, availability, or cost, and other Azure Nutanix related development tasks. Not for Azure VMware Solution (use azure-vmware-solution), Azure Baremetal Infrastructure (use azure-baremetal-infrastructure), Azure Virtual Machines (use azure-virtual-machines), Azure Stack Edge (use azure-stack-edge).
+description: Expert knowledge for Azure Nutanix development including deployment. Use when selecting Azure regions, VM SKUs, NC2 compatibility options, performance tiers, or cost profiles, and other Azure Nutanix related development tasks. Not for Azure VMware Solution (use azure-vmware-solution), Azure Baremetal Infrastructure (use azure-baremetal-infrastructure), Azure Virtual Machines (use azure-virtual-machines), Azure Stack Edge (use azure-stack-edge).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-01"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Nutanix Skill
 
-This skill provides expert guidance for Azure Nutanix. Covers decision making. It combines local quick-reference content with remote documentation fetching capabilities.
+This skill provides expert guidance for Azure Nutanix. Covers deployment. It combines local quick-reference content with remote documentation fetching capabilities.
 
 ## How to Use This Skill
 
@@ -24,9 +24,9 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Decision Making | L29-L32 | Guidance on choosing NC2 on Azure regions and VM SKUs, including capacity, performance, availability, and cost considerations for deployment planning. |
+| Deployment | L29-L32 | Guidance on choosing Azure regions and VM SKUs for Nutanix NC2 deployments, including compatibility, performance, and cost considerations. |
 
-### Decision Making
+### Deployment
 | Topic | URL |
 |-------|-----|
-| Select NC2 on Azure regions and SKUs | https://learn.microsoft.com/en-us/azure/nutanix/available-regions-skus |
+| Select Azure regions and SKUs for Nutanix NC2 | https://learn.microsoft.com/en-us/azure/nutanix/available-regions-skus |

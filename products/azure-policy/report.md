@@ -1,15 +1,15 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
-  configuration: 'Designing, assigning, and automating Azure Policy and Machine Configuration:
-    JSON structures, effects, guest config packages, identities, compliance, remediation,
-    tags, and exemptions.'
+  configuration: 'Designing, assigning, and managing Azure Policy and Machine Configuration:
+    JSON structures, effects, guest config packages, inventory, compliance, remediation,
+    and programmatic policy operations.'
   deployment: How to deploy and assign Machine Configuration packages via ARM/Bicep/Terraform/REST,
     publish them to storage, export policy for policy-as-code, and enforce Azure Policy
     in DevOps pipelines
-  security: Azure Policy security baselines, guest configuration, and detailed mappings
-    to global/regional compliance frameworks (CIS, NIST, FedRAMP, PCI, ISO, HIPAA,
-    SOC 2, SWIFT, etc.) for Azure and Azure Government
+  security: Using Azure Policy for security baselines, guest/machine configuration,
+    and mapping built‑in policies to regulatory/compliance frameworks (CIS, NIST,
+    FedRAMP, PCI, ISO, HIPAA, etc.) across clouds.
   best-practices: Best practices for safely testing and deploying Azure Policy and
     Machine/Guest Configuration, including PSDSC behavior changes, impact evaluation,
     and safe rollout strategies.
@@ -19,40 +19,41 @@ category_descriptions:
   decision-making: Guidance on planning migrations from DSC/Automanage to Machine
     Configuration/Azure Policy and choosing recommended policy definitions for managing
     and securing VMs.
-  integrations: Patterns for writing reusable Azure Policy definitions (operators,
-    fields, effects, tags, initiatives) and integrating/automating them via Terraform,
-    Kubernetes/Gatekeeper, VS Code, Event Grid, and Resource Graph
+  integrations: 'Patterns and integrations for using Azure Policy: authoring reusable
+    definitions (effects, operators, fields, parameters, tags), grouping into initiatives,
+    Terraform-based assignment, Kubernetes/Gatekeeper, VS Code aliases, deployIfNotExists,
+    and querying/compliance via Resource Graph/Event Grid.'
   architecture-patterns: Designing Azure Policy-as-Code workflows, integrating with
     CI/CD, GitOps, and approvals, and structuring policy repos, environments, and
     automation for scalable governance.
 skill_description: Expert knowledge for Azure Policy development including troubleshooting,
   best practices, decision making, architecture & design patterns, security, configuration,
   integrations & coding patterns, and deployment. Use when authoring JSON policies,
-  Machine Configuration, DevOps policy-as-code, Terraform/Gatekeeper, or CI/CD governance,
-  and other Azure Policy related development tasks. Not for Azure Blueprints (use
-  azure-blueprints), Azure Resource Manager (use azure-resource-manager), Azure Role-based
-  access control (use azure-rbac), Azure Security (use azure-security).
-use_when: Use when authoring JSON policies, Machine Configuration, DevOps policy-as-code,
-  Terraform/Gatekeeper, or CI/CD governance, and other Azure Policy related development
+  using deployIfNotExists, Machine Configuration, Kubernetes/Gatekeeper, or Resource
+  Graph, and other Azure Policy related development tasks. Not for Azure Blueprints
+  (use azure-blueprints), Azure Role-based access control (use azure-rbac), Azure
+  Resource Manager (use azure-resource-manager), Azure Security (use azure-security).
+use_when: Use when authoring JSON policies, using deployIfNotExists, Machine Configuration,
+  Kubernetes/Gatekeeper, or Resource Graph, and other Azure Policy related development
   tasks.
-confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resource
-  Manager (use azure-resource-manager), Azure Role-based access control (use azure-rbac),
+confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Role-based
+  access control (use azure-rbac), Azure Resource Manager (use azure-resource-manager),
   Azure Security (use azure-security).
 ---
 # Azure Policy Crawl Report
 
 ## Summary
 
-- **Total Pages**: 219
-- **Fetched**: 219
+- **Total Pages**: 226
+- **Fetched**: 226
 - **Fetch Failed**: 0
-- **Classified**: 189
-- **Unclassified**: 30
+- **Classified**: 194
+- **Unclassified**: 32
 
 ### Incremental Update
-- **New Pages**: 4
-- **Updated Pages**: 10
-- **Unchanged**: 205
+- **New Pages**: 7
+- **Updated Pages**: 6
+- **Unchanged**: 213
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-policy/azure-policy.csv`
 
@@ -60,47 +61,42 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 1 | 0.5% |
+| architecture-patterns | 1 | 0.4% |
 | best-practices | 4 | 1.8% |
-| configuration | 37 | 16.9% |
+| configuration | 41 | 18.1% |
 | decision-making | 4 | 1.8% |
-| deployment | 8 | 3.7% |
-| integrations | 26 | 11.9% |
-| security | 105 | 47.9% |
+| deployment | 8 | 3.5% |
+| integrations | 26 | 11.5% |
+| security | 106 | 46.9% |
 | troubleshooting | 4 | 1.8% |
-| *(Unclassified)* | 30 | 13.7% |
+| *(Unclassified)* | 32 | 14.2% |
 
 ## Changes
 
 ### New Pages
 
-- [Red Hat Enterprise Linux](https://learn.microsoft.com/en-us/azure/governance/policy/samples/stig-linux/rhel-ado)
-- [Ubuntu](https://learn.microsoft.com/en-us/azure/governance/policy/samples/stig-linux/ubuntu-ado)
-- [Overview](https://learn.microsoft.com/en-us/azure/governance/policy/samples/guest-configuration-baseline-stig-linux)
-- [Oracle Linux](https://learn.microsoft.com/en-us/azure/governance/policy/samples/stig-linux/oracle-ado)
+- [Remediate security baselines](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/assign-security-baselines/remediate-security-baselines)
+- [Machine Inventory overview](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/overview)
+- [Enable Machine Inventory](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/enable-machine-inventory)
+- [View and query machine inventory](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/view-and-query-machine-inventory)
+- [Enable Microsoft Configuration Manager Connected Inventory](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/configuration-manager-connected-inventory)
+- [Create and test policy definitions with Azure Copilot (preview)](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/author-policy-with-copilot)
+- [Assign Azure Baseline Security](https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/assign-absm)
 
 ### Updated Pages
 
-- [Windows agent release notes](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/windows)
-  - Updated: 2026-10-29T05:12:00.000Z → 2026-11-07T06:11:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/governance/policy/samples/guest-configuration-baseline-cis-linux)
-  - Updated: 2026-09-22T11:41:00.000Z → 2026-11-06T18:42:00.000Z
-- [CIS Security Benchmarks - AlmaLinux](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-linux/alma-ado)
-  - Updated: 2026-09-11T08:00:00.000Z → 2026-11-06T18:42:00.000Z
-- [CIS Security Benchmarks - Azure Linux](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-linux/azure-linux-ado)
-  - Updated: 2026-09-11T08:00:00.000Z → 2026-11-06T18:42:00.000Z
-- [CIS Security Benchmarks - Debian Linux](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-linux/debian-ado)
-  - Updated: 2026-09-11T08:00:00.000Z → 2026-11-06T18:42:00.000Z
-- [CIS Security Benchmarks - Oracle Linux](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-linux/oracle-ado)
-  - Updated: 2026-09-11T08:00:00.000Z → 2026-11-06T18:42:00.000Z
-- [CIS Security Benchmarks - Red Hat Enterprise Linux](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-linux/rhel-ado)
-  - Updated: 2026-09-11T08:00:00.000Z → 2026-11-06T18:42:00.000Z
-- [CIS Security Benchmarks - Rocky Linux](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-linux/rocky-ado)
-  - Updated: 2026-09-11T08:00:00.000Z → 2026-11-06T18:42:00.000Z
-- [CIS Security Benchmarks - SUSE Linux Enterprise](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-linux/suse-ado)
-  - Updated: 2026-09-11T08:00:00.000Z → 2026-11-06T18:42:00.000Z
-- [CIS Security Benchmarks - Ubuntu Linux](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-linux/ubuntu-ado)
-  - Updated: 2026-09-11T08:00:00.000Z → 2026-11-06T18:42:00.000Z
+- [Policy rule](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/definition-structure-policy-rule)
+  - Updated: 2026-10-27T17:14:00.000Z → 2026-11-24T12:47:00.000Z
+- [Deny action](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deny-action)
+  - Updated: 2025-03-04T08:00:00.000Z → 2026-12-04T18:14:00.000Z
+- [Assign a policy - Terraform](https://learn.microsoft.com/en-us/azure/governance/policy/assign-policy-terraform)
+  - Updated: 2025-04-04T22:04:00.000Z → 2026-12-03T23:27:00.000Z
+- [Apply MFA self-enforcement through Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/mfa-enforcement)
+  - Updated: 2026-07-06T17:11:00.000Z → 2026-12-08T06:14:00.000Z
+- [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies)
+  - Updated: 2026-10-27T08:00:00.000Z → 2026-11-23T08:00:00.000Z
+- [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies)
+  - Updated: 2026-10-27T08:00:00.000Z → 2026-11-23T08:00:00.000Z
 
 ## Classified Pages
 
@@ -185,6 +181,7 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 | [Author policies for array properties](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/author-policies-for-arrays) | configuration | 0.70 | Covers array parameters, language expressions, [*] alias evaluation, and append patterns with examples; detailed configuration and rule-writing patterns. |
 | [Azure Policy extension for VS Code](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/extension-for-vscode) | integrations | 0.70 | Explains installing and using the VS Code extension to look up aliases, review resources, and export/evaluate definitions; integration-specific configuration and behavior. |
 | [Azure Policy for Kubernetes](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/policy-for-kubernetes) | integrations | 0.70 | Explains integration with Gatekeeper/OPA, AKS/on-prem clusters, and how the add-on/extension governs cluster components; detailed integration pattern. |
+| [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies) | configuration | 0.70 | The page is a catalog of Azure Policy built-in definitions, each with specific names, categories, and links to source definitions. This is product-specific configuration knowledge (which built-in policies exist and how they are organized) that an LLM is unlikely to fully know from training. It’s not limits, troubleshooting, or architecture guidance, but rather detailed configuration options for Azure Policy. |
 | [CIS Microsoft Azure Foundations Benchmark 1.1.0](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-azure-1-1-0) | security | 0.70 | Provides control-to-policy mappings for CIS Azure Foundations 1.1.0; specific security benchmark implementation details. |
 | [CIS Microsoft Azure Foundations Benchmark 1.1.0](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-azure-1-1-0) | security | 0.70 | Provides control-to-policy mappings for CIS Azure Foundations 1.1.0; specific security benchmark implementation details. |
 | [CIS Microsoft Azure Foundations Benchmark 1.3.0](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-azure-1-3-0) | security | 0.70 | Control mappings for CIS 1.3.0 to Azure Policy initiatives; product-specific security compliance configuration. |
@@ -223,6 +220,7 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 | [Overview](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/assign-configuration/overview) | deployment | 0.70 | Covers deployment of configurations via templates and Azure Policy; product-specific deployment patterns across multiple machines. |
 | [Prerequisites and Environment Setup](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/overview/02-setup-prerequisites) | configuration | 0.70 | Prerequisites page typically lists required extensions, identities, and versions; product-specific configuration requirements beyond generic knowledge. |
 | [React to policy state change events](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/event-overview) | integrations | 0.70 | Describes how Policy events are pushed via Event Grid to Functions/Logic Apps/custom listeners; includes integration-specific behavior and configuration. |
+| [Remediate security baselines](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/assign-security-baselines/remediate-security-baselines) | security | 0.70 | How-to guidance for customizing and remediating security baselines with Azure Machine Configuration, including product-specific remediation behavior and configuration-drift handling. Contains concrete, service-specific steps and options for targeting remediation and managing compliance, which go beyond generic security concepts. |
 | [Remediation structure](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/remediation-structure) | configuration | 0.70 | Explains remediation task definition, how it deploys templates/modify operations, and identity usage; product-specific configuration. |
 | [Route policy state change events](https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/route-state-change-events) | integrations | 0.70 | Shows how to configure Event Grid subscriptions for policy state changes using Azure CLI, including event types, endpoints, and subscription parameters specific to this integration. |
 | [SOC 2 Type 2](https://learn.microsoft.com/en-us/azure/governance/policy/samples/gov-soc-2) | security | 0.70 | Provides specific mapping between SOC 2 control requirements and Azure Policy regulatory compliance initiatives for Azure Government. The exact control-to-policy associations and initiative composition are product-specific security/compliance implementation details. |
@@ -248,8 +246,7 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 | [RBI ITF NBFC v2017](https://learn.microsoft.com/en-us/azure/governance/policy/samples/rbi-itf-nbfc-2017) | security | 0.68 | RBI IT Framework for NBFC control mappings to Azure Policy; region-specific security/compliance configuration. |
 | [RBI ITF NBFC v2017](https://learn.microsoft.com/en-us/azure/governance/policy/samples/rbi-itf-nbfc-2017) | security | 0.68 | RBI IT Framework for NBFC control mappings to Azure Policy; region-specific security/compliance configuration. |
 | [Add to network group](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-add-to-network-group) | configuration | 0.65 | Describes a niche effect specific to Microsoft.Network.Data mode and how to configure dynamic network group membership; product-specific behavior and constraints. |
-| [Apply MFA self-enforcement through Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/mfa-enforcement) | security | 0.65 | Guides configuring Azure Policy assignments to enforce MFA across Azure clients, involving security-specific policy settings and mappings to authentication requirements. |
-| [Assign a policy - Terraform](https://learn.microsoft.com/en-us/azure/governance/policy/assign-policy-terraform) | integrations | 0.65 | Quickstart includes concrete Terraform configuration (HCL) for Azure Policy assignments, with product-specific fields and patterns that qualify as integration/coding details beyond generic knowledge. |
+| [Assign a policy - Terraform](https://learn.microsoft.com/en-us/azure/governance/policy/assign-policy-terraform) | integrations | 0.65 | Quickstart focuses on using Terraform/HCL to assign Azure Policy. While the summary is high-level, this type of page typically includes product-specific resource types, arguments, and configuration blocks (for example, azurerm_policy_assignment attributes, version handling, and parameter structures) that are unique to Azure Policy’s Terraform integration. Those concrete config details qualify as expert, integration-focused knowledge beyond generic Terraform usage. |
 | [Azure Policy resource graph queries](https://learn.microsoft.com/en-us/azure/governance/policy/samples/resource-graph-samples) | integrations | 0.65 | Collection of concrete Resource Graph queries targeting Azure Policy tables and resource types; product-specific query patterns and fields. |
 | [Azure Policy resource graph queries](https://learn.microsoft.com/en-us/azure/governance/policy/samples/resource-graph-samples) | integrations | 0.65 | Collection of concrete Resource Graph queries targeting Azure Policy tables and resource types; product-specific query patterns and fields. |
 | [Behavioral changes for PowerShell DSC](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/psdsc-in-machine-configuration) | best-practices | 0.65 | Details notable differences in how DSC is implemented; implies product-specific behavioral gotchas and recommended patterns. |
@@ -258,6 +255,8 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 | [Deploy resources](https://learn.microsoft.com/en-us/azure/governance/policy/samples/pattern-deploy-resources) | integrations | 0.65 | Concrete deployIfNotExists policy examples integrating ARM templates; product-specific deployment/config pattern and effect behavior. |
 | [Deploy resources](https://learn.microsoft.com/en-us/azure/governance/policy/samples/pattern-deploy-resources) | integrations | 0.65 | Concrete deployIfNotExists policy examples integrating ARM templates; product-specific deployment/config pattern and effect behavior. |
 | [Docker host security baseline](https://learn.microsoft.com/en-us/azure/governance/policy/samples/guest-configuration-baseline-docker) | security | 0.65 | Details specific configuration settings for Docker hosts as enforced by guest configuration; security baseline implementation details. |
+| [Enable Machine Inventory](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/enable-machine-inventory) | configuration | 0.65 | How-to article for enabling machine inventory using Azure built-in policies on Azure VMs and Arc-enabled servers. Likely includes specific policy definitions, assignment scopes, and configuration options that are product-specific and not just generic guidance. |
+| [Enable Microsoft Configuration Manager Connected Inventory](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/configuration-manager-connected-inventory) | configuration | 0.65 | Explains how to enable Connected Inventory for Configuration Manager device collections and surface that data in Azure. Involves product-specific configuration steps and mappings between ConfigMgr collections and Azure representations, which are detailed, non-generic configuration knowledge. |
 | [Evaluate the impact of a new policy](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/evaluate-impact) | best-practices | 0.65 | Provides process guidance on introducing new policy definitions, including effect-specific behavior and recommended evaluation steps; product-specific best practices. |
 | [Guest configuration resource graph queries](https://learn.microsoft.com/en-us/azure/governance/policy/samples/resource-graph-samples-guest-configuration) | integrations | 0.65 | Concrete Resource Graph queries for guest configuration resources and tables; product-specific query patterns and schema. |
 | [Implement Azure Policy with Azure DevOps](https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/policy-devops-pipelines) | deployment | 0.65 | Describes integrating Azure Policy evaluation into Azure Pipelines with release pipeline configuration, including product-specific steps and constraints for pre/post-deployment checks. |
@@ -267,6 +266,7 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 | [Programmatically create policies](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/programmatically-create) | configuration | 0.65 | Shows how to use CLI, PowerShell, and REST to define and manage policies; includes API/command parameters specific to Azure Policy. |
 | [RMIT Malaysia](https://learn.microsoft.com/en-us/azure/governance/policy/samples/rmit-malaysia) | security | 0.65 | RMIT Malaysia control mappings to Azure Policy initiatives; specialized security/compliance implementation details. |
 | [RMIT Malaysia](https://learn.microsoft.com/en-us/azure/governance/policy/samples/rmit-malaysia) | security | 0.65 | RMIT Malaysia control mappings to Azure Policy initiatives; specialized security/compliance implementation details. |
+| [Assign Azure Baseline Security](https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/assign-absm) | security | 0.60 | The tutorial is about assigning Azure Baseline Security Mode (Azure BSM) and reviewing included policies and compliance. Such a page typically lists specific built-in security policies, their effects, and enforcement scopes, which are product-specific security configurations. These details go beyond generic security concepts and qualify as expert security configuration knowledge tied to Azure Policy and Azure BSM. |
 | [Basics](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/definition-structure-basics) | configuration | 0.60 | Describes concrete schema elements like fields, aliases, array aliases, and conditions with product-specific behavior; configuration language reference. |
 | [Count operator](https://learn.microsoft.com/en-us/azure/governance/policy/samples/pattern-count-operator) | integrations | 0.60 | Demonstrates count operator over [*] aliases with concrete JSON; product-specific operator semantics. |
 | [Count operator](https://learn.microsoft.com/en-us/azure/governance/policy/samples/pattern-count-operator) | integrations | 0.60 | Demonstrates count operator over [*] aliases with concrete JSON; product-specific operator semantics. |
@@ -294,6 +294,7 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 | [Tags](https://learn.microsoft.com/en-us/azure/governance/policy/samples/pattern-tags) | integrations | 0.60 | Concrete policy examples for tag inheritance and modification using modify effect and remediation; product-specific tagging patterns. |
 | [Value operator](https://learn.microsoft.com/en-us/azure/governance/policy/samples/pattern-value-operator) | integrations | 0.60 | Shows value operator behavior, interaction with template functions, and implicit deny on evaluation failure; product-specific language semantics. |
 | [Value operator](https://learn.microsoft.com/en-us/azure/governance/policy/samples/pattern-value-operator) | integrations | 0.60 | Shows value operator behavior, interaction with template functions, and implicit deny on evaluation failure; product-specific language semantics. |
+| [View and query machine inventory](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/view-and-query-machine-inventory) | configuration | 0.60 | Describes how to view inventory in the portal and query it via Azure Resource Graph, with concrete query patterns and resource schema usage. These product-specific query details and examples constitute expert configuration/usage knowledge beyond generic querying concepts. |
 | [Virtual machine recommended policies](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/recommended-policies) | decision-making | 0.60 | Guides which recommended policies to apply to virtual machines and how maturity affects selection; decision guidance specific to Azure VMs. |
 
 ## Unclassified Pages
@@ -306,13 +307,16 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 | [Append](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-append) | 0.40 | Explains append effect conceptually with examples; no detailed config matrices or numeric constraints. |
 | [Basics](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-basics) | 0.40 | Overview of Azure Policy effects and behavior; lacks detailed numeric thresholds, config tables, or error mappings. |
 | [Deny](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deny) | 0.35 | Deny effect description is conceptual; no specific configuration parameters or limits. |
-| [Deny action](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deny-action) | 0.35 | Describes denyAction effect and DELETE support; mostly conceptual without detailed config matrices. |
 | [Audit](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-audit) | 0.30 | Describes audit effect behavior at a high level; no expert-only configuration or limits. |
+| [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies) | 0.30 | This is an index of built-in policy definitions with links out to individual policies. The page itself mainly provides navigation and categorization (tags, regulatory compliance, etc.) without embedding the actual policy definitions, limits, or configuration tables. As a navigation list, it doesn’t contain the expert-level technical details required for any sub-skill type. |
 | [Compliance states](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/compliance-states) | 0.30 | Explains compliance states conceptually; no detailed configuration or numeric data indicated. |
+| [Deny action](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deny-action) | 0.30 | Describes the denyAction effect conceptually (currently only DELETE supported) but does not indicate detailed configuration parameters, limits, or troubleshooting mappings; primarily conceptual behavior of a single effect. |
 | [Index](https://learn.microsoft.com/en-us/azure/governance/policy/samples/) | 0.30 | Index/navigation page listing other documentation; no detailed limits, configs, or error mappings itself. |
 | [Overview](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/) | 0.30 | High-level overview page that primarily links to platform-specific release notes; no indication of concrete limits, configuration tables, error codes, or other structured expert details. |
+| [Policy rule](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/definition-structure-policy-rule) | 0.30 | Appears to be a conceptual explanation of Azure Policy rule structure (if/then, logical operators, effects) without specific limits, configuration tables, or product-unique error/diagnostic details. |
 | [Scope](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/scope) | 0.30 | Conceptual explanation of scope; no detailed config parameters or numeric thresholds. |
 | [Security baselines overview](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/assign-security-baselines/overview-page) | 0.30 | High-level overview of security baselines; summary suggests conceptual description without detailed settings or parameters. |
+| [Apply MFA self-enforcement through Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/mfa-enforcement) | 0.20 | Tutorial about self-enforcing MFA via Azure Policy is likely a step-by-step scenario guide. The summary suggests conceptual and procedural guidance (apply policy assignments, gather audit events) but doesn’t indicate specific error codes, configuration tables, or detailed RBAC/identity settings. It reads as a scenario tutorial rather than a configuration, security, or troubleshooting reference with expert-level details. |
 | [Assign a policy - ARM template](https://learn.microsoft.com/en-us/azure/governance/policy/assign-policy-template) | 0.20 | Quickstart for creating policy assignments with ARM templates; example-focused tutorial without comprehensive configuration option tables or limits. |
 | [Assign a policy - Azure CLI](https://learn.microsoft.com/en-us/azure/governance/policy/assign-policy-azurecli) | 0.20 | Quickstart for using Azure CLI to assign policies; focuses on basic commands and workflow, not on detailed configuration options, limits, or error diagnostics. |
 | [Assign a policy - Azure PowerShell](https://learn.microsoft.com/en-us/azure/governance/policy/assign-policy-powershell) | 0.20 | Quickstart for using Azure PowerShell to assign policies; procedural guide without expert-level configuration matrices, limits, or troubleshooting mappings. |
@@ -321,10 +325,9 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 | [Assign a policy - REST](https://learn.microsoft.com/en-us/azure/governance/policy/assign-policy-rest-api) | 0.20 | Quickstart for using REST API to create policy assignments; shows basic API usage but lacks detailed parameter tables, limits, or specialized troubleshooting content. |
 | [Built-in initiatives](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-initiatives) | 0.20 | Index of built-in Azure Policy initiatives; navigation list without detailed technical guidance or configurations. |
 | [Built-in initiatives](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-initiatives) | 0.20 | Index of built-in Azure Policy initiatives; navigation list without detailed technical guidance or configurations. |
-| [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies) | 0.20 | Index of built-in Azure Policy definitions; primarily navigation links without detailed limits, configs, or troubleshooting content. |
-| [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies) | 0.20 | Index of built-in Azure Policy definitions; primarily navigation links without detailed limits, configs, or troubleshooting content. |
 | [Create and manage Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/create-and-manage) | 0.20 | Tutorial is about creating and managing policies conceptually and procedurally; summary shows no product-specific limits, configs, or error mappings. |
-| [Policy rule](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/definition-structure-policy-rule) | 0.20 | Page explains the structure of Azure Policy definition rules (if/then, logical operators, effects) at a conceptual and syntactic level. The summary does not indicate specific numeric limits, configuration parameter tables, error codes, or product-specific thresholds/decision matrices. It is primarily a conceptual/structural reference rather than expert-only configuration, troubleshooting, or limits content. |
+| [Create and test policy definitions with Azure Copilot (preview)](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/author-policy-with-copilot) | 0.20 | Tutorial-style walkthrough for using Azure Copilot to author and simulate policies; likely step-by-step UI guidance rather than detailed configuration tables, limits, or error-code-based troubleshooting. |
+| [Machine Inventory overview](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/overview) | 0.20 | High-level overview of machine inventory capabilities and supported scenarios. Describes what the feature does but doesn’t expose detailed configuration parameters, limits, or troubleshooting mappings. |
 | [Remediation options](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/concepts/remediation-options) | 0.20 | Content appears to describe remediation behavior and options for Azure Policy machine configuration at a conceptual level (continuous remediation, remediation tasks, Safe Deployment framework) without exposing concrete limits, configuration parameter tables, error codes, or decision matrices with quantified trade-offs. It reads more like a feature explanation/how-to than a detailed reference with expert-only specifics. |
 | [What is Azure Machine Configuration?](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/overview/01-overview-concepts) | 0.20 | Overview of Azure Machine Configuration concepts and scenarios; no detailed limits, configs, error codes, or product-specific numeric thresholds. |
 | [Azure Policy glossary](https://learn.microsoft.com/en-us/azure/governance/policy/policy-glossary) | 0.10 | Glossary of Azure Policy terms; definitional content without configuration parameters, limits, or troubleshooting mappings. |

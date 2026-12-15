@@ -1,9 +1,9 @@
 ---
 name: azure-health-data-services
-description: Expert knowledge for Azure Health Data Services development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using FHIR/DICOM APIs, bulk import/export, de-identification, Synapse integration, or SMART on FHIR, and other Azure Health Data Services related development tasks. Not for Azure Health Bot (use azure-health-bot), Azure Data Factory (use azure-data-factory), Azure Data Explorer (use azure-data-explorer), Azure Synapse Analytics (use azure-synapse-analytics).
+description: Expert knowledge for Azure Health Data Services development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using FHIR/DICOM APIs, bulk import/export, de-identification, Synapse integration, or SMART on FHIR, and other Azure Health Data Services related development tasks. Not for Azure Health Bot (use azure-health-bot), Azure Data Manager for Agriculture (use azure-data-manager-for-agri), Azure Energy Data Services (use azure-energy-data-services).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Health Data Services Skill
@@ -30,9 +30,9 @@ This skill requires **network access** to fetch documentation content:
 | Architecture & Design Patterns | L61-L68 | BCDR planning, reliable de-identification deployments, and reference architectures for integrating DICOM service with Azure Data Lake and digital pathology workflows. |
 | Limits & Quotas | L69-L77 | Autoscaling, capacity, DR behavior, deprecation impacts, de-identification language/locale support, and DICOM service requirements, quotas, and limits. |
 | Security | L78-L118 | Configuring auth, RBAC, policies, keys, network/Private Link, SMART on FHIR, and client/identity setup for secure access to FHIR, DICOM, and de-identification in Azure Health Data Services. |
-| Configuration | L119-L167 | Configuring Azure FHIR/DICOM services: CORS, logging, storage, search, versioning, bulk import/export, de-identification, CARIN/Da Vinci profiles, and custom audit/validation settings. |
+| Configuration | L119-L167 | Configuring Azure FHIR and DICOM services: CORS, logging, storage, bulk import/export, de-identification, profiles, search, history, events, and interoperability operations (CARIN, Da Vinci, etc.). |
 | Integrations & Coding Patterns | L168-L204 | Patterns and code samples for calling FHIR/DICOM APIs, bulk import/export, search and updates, de-identification, event workflows, and integrating with Synapse, Logic Apps, and other Azure services. |
-| Deployment | L205-L220 | Guides for deploying and moving Azure Health Data Services (FHIR, DICOM, de-identification, workspaces) using portal, ARM, Bicep, PowerShell, and CLI across subscriptions and storage options. |
+| Deployment | L205-L221 | Deploying and moving FHIR, DICOM, de-identification services and workspaces using ARM, Bicep, portal, CLI, PowerShell, plus checking regional availability. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -143,7 +143,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure CORS settings for DICOM service | https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/configure-cross-origin-resource-sharing |
 | Customize image location URLs in DICOM responses | https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/dicom-proxy-url-support |
 | Understand DICOM service v1 conformance and APIs | https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/dicom-services-conformance-statement |
-| Implement Azure DICOM service v2 conformance | https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/dicom-services-conformance-statement-v2 |
+| Implement Azure DICOM service v2 per conformance spec | https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/dicom-services-conformance-statement-v2 |
 | Enable and query DICOM diagnostic logging | https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/enable-diagnostic-logging |
 | Configure bulk import for Azure DICOM service | https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/import-files |
 | Disable FHIR and DICOM events by deleting subscriptions | https://learn.microsoft.com/en-us/azure/healthcare-apis/events/events-disable-delete-workspace |
@@ -218,3 +218,4 @@ This skill requires **network access** to fetch documentation content:
 | Deploy DICOM service using Azure portal | https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/deploy-dicom-services-in-azure |
 | Deploy DICOM service backed by Azure Data Lake Storage | https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/deploy-dicom-services-in-azure-data-lake |
 | Deploy FHIR service via Azure portal | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/deploy-azure-portal |
+| Check Azure Health Data Services regional availability | https://learn.microsoft.com/en-us/azure/healthcare-apis/services-features-regional-availability |

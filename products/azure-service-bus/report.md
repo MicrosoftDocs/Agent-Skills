@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   security: Securing Service Bus with Entra ID, SAS, keys, TLS, networking (VNet,
     Private Link, firewalls), policies, compliance, and best practices for auth, encryption,
@@ -10,17 +10,18 @@ category_descriptions:
   integrations: Patterns and code for integrating Service Bus with JMS (1.1/2.0),
     ActiveMQ, RabbitMQ, Event Grid, Logic Apps, Functions, plus batch message deletion
     and interoperability over AMQP.
-  architecture-patterns: Patterns for designing resilient, geo-replicated, multi-namespace,
-    and partitioned Service Bus architectures, including federation, autoforwarding
-    chains, and message replication with NServiceBus.
+  architecture-patterns: Patterns for designing resilient, replicated, partitioned,
+    and federated Service Bus topologies, including NServiceBus integration, geo-replication,
+    autoforwarding, and multi-namespace outage handling.
   decision-making: Guidance for choosing Service Bus vs other messaging options, selecting
     tiers and SDKs, and planning geo-disaster recovery and migrations (Standard→Premium)
     for your workloads.
   best-practices: 'Designing reliable, high-performance Service Bus messaging: message
     design, filters, locks/settlement, duplicate detection, prefetch, timeouts/retries,
     metrics, and maintenance to avoid loss/duplicates.'
-  limits-quotas: Details on Service Bus quotas, metrics, throttling limits, and FAQs
-    about capacity, message size, throughput, and how throttling behaves and is reported.
+  limits-quotas: 'Service Bus metrics, quotas, and throttling: monitoring limits,
+    per-namespace/entity caps, throughput constraints, and how throttling is triggered
+    and handled.'
   deployment: Deploying Service Bus namespaces and entities (queues, topics, subscriptions,
     rules) using ARM/Bicep templates, and moving namespaces across Azure regions.
   troubleshooting: 'Diagnosing and fixing Service Bus issues: AMQP errors, SDK/Resource
@@ -29,16 +30,15 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Service Bus development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  securing with Entra/SAS, configuring queues/topics, using sessions/forwarding, JMS/AMQP
-  integration, or geo-DR, and other Azure Service Bus related development tasks. Not
-  for Azure Event Hubs (use azure-event-hubs), Azure Queue Storage (use azure-queue-storage),
-  Azure Notification Hubs (use azure-notification-hubs), Azure Relay (use azure-relay).
-use_when: Use when securing with Entra/SAS, configuring queues/topics, using sessions/forwarding,
-  JMS/AMQP integration, or geo-DR, and other Azure Service Bus related development
-  tasks.
-confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Queue Storage
-  (use azure-queue-storage), Azure Notification Hubs (use azure-notification-hubs),
-  Azure Relay (use azure-relay).
+  using queues/topics, sessions & forwarding, JMS/AMQP interop, geo-replication, or
+  ARM/Bicep deployment, and other Azure Service Bus related development tasks. Not
+  for Azure Event Hubs (use azure-event-hubs), Azure Relay (use azure-relay), Azure
+  Queue Storage (use azure-queue-storage), Azure Web PubSub (use azure-web-pubsub).
+use_when: Use when using queues/topics, sessions & forwarding, JMS/AMQP interop, geo-replication,
+  or ARM/Bicep deployment, and other Azure Service Bus related development tasks.
+confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Relay (use
+  azure-relay), Azure Queue Storage (use azure-queue-storage), Azure Web PubSub (use
+  azure-web-pubsub).
 ---
 # Azure Service Bus Crawl Report
 
@@ -47,13 +47,13 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Queue
 - **Total Pages**: 131
 - **Fetched**: 131
 - **Fetch Failed**: 0
-- **Classified**: 94
-- **Unclassified**: 37
+- **Classified**: 93
+- **Unclassified**: 38
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 131
+- **Updated Pages**: 3
+- **Unchanged**: 128
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-service-bus/azure-service-bus.csv`
 
@@ -67,12 +67,21 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Queue
 | decision-making | 6 | 4.6% |
 | deployment | 7 | 5.3% |
 | integrations | 9 | 6.9% |
-| limits-quotas | 4 | 3.1% |
+| limits-quotas | 3 | 2.3% |
 | security | 21 | 16.0% |
 | troubleshooting | 6 | 4.6% |
-| *(Unclassified)* | 37 | 28.2% |
+| *(Unclassified)* | 38 | 29.0% |
 
 ## Changes
+
+### Updated Pages
+
+- [Monitoring data reference](https://learn.microsoft.com/en-us/azure/service-bus-messaging/monitor-service-bus-reference)
+  - Updated: 2026-10-20T05:13:00.000Z → 2026-11-10T08:00:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-faq)
+  - Updated: 2026-07-20T22:11:00.000Z → 2026-11-20T23:21:00.000Z
+- [Handling outages and disasters](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-outages-disasters)
+  - Updated: 2026-02-02T06:11:00.000Z → 2026-11-24T23:14:00.000Z
 
 ## Classified Pages
 
@@ -100,8 +109,6 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Queue
 | [Secure your Service Bus deployment](https://learn.microsoft.com/en-us/azure/service-bus-messaging/secure-service-bus) | security | 0.80 | Provides Service Bus–specific security recommendations and best practices (Zero Trust aligned) for securing namespaces, entities, and data, which go beyond generic security concepts and include product-specific guidance. |
 | [Subscription Rule SQL action syntax](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-sql-rule-action) | configuration | 0.80 | Reference for SQL action expressions with exact syntax and capabilities, which are product-specific configuration rules. |
 | [Authentication and authorization](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-authentication-and-authorization) | security | 0.78 | Deep, product-specific security guidance on Service Bus auth models (SAS vs Microsoft Entra ID), including how each mechanism works and how to choose the appropriate model. Contains concrete configuration patterns and security-specific behavior that go beyond generic auth concepts. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-faq) | limits-quotas | 0.78 | FAQ includes concrete Service Bus-specific behaviors and numeric constraints (for example, message size, connection and entity limits, lock durations, and other operational limits) that qualify as expert knowledge beyond generic conceptual information. |
-| [Monitoring data reference](https://learn.microsoft.com/en-us/azure/service-bus-messaging/monitor-service-bus-reference) | limits-quotas | 0.78 | Monitoring reference pages for Azure services typically include detailed metric names, dimensions, and explicit mappings to quota and capacity limits, including which metrics indicate throttling and how usage relates to specific numeric limits. This constitutes expert knowledge of exact monitoring signal names and their relationship to Service Bus quotas that an LLM is unlikely to know from training. The summary explicitly mentions correlating quota and capacity concerns with metric display and REST API names, and identifying limits without dedicated usage metrics, which aligns with the limits-quotas category. |
 | [Prevent message loss and duplicates](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-message-loss-and-duplicates) | best-practices | 0.78 | The article explains concrete, product-specific patterns and DO/DON'T guidance for receive/settle modes, entity configuration, and processing patterns to avoid message loss and duplicate processing. This is actionable best-practices content tied to Azure Service Bus semantics rather than generic messaging theory. |
 | [Choose between JMS and native SDK (Java)](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-jms-versus-native-sdk) | decision-making | 0.77 | Explicitly compares JMS vs native Java SDK for Service Bus with feature coverage, tier requirements, and programming model differences to help select the right library. This is product-specific technology selection guidance with concrete criteria. |
 | [Network security](https://learn.microsoft.com/en-us/azure/service-bus-messaging/network-security) | security | 0.76 | Network security article covers Service Bus–specific use of service tags, IP firewall rules, service endpoints, and private endpoints, which are concrete security settings and configurations. |
@@ -113,6 +120,7 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Queue
 | [Message replication task patterns](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-federation-patterns) | architecture-patterns | 0.75 | Provides detailed guidance for specific replication task patterns, which are product-specific architecture patterns with concrete implementation advice. |
 | [Partitioned queues and topics](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-partitioning) | architecture-patterns | 0.75 | Explains partitioning behavior, throughput and availability implications, and when to use partitioned entities—Service Bus–specific architecture guidance. |
 | [Send a message with Microsoft Entra ID authentication](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-rest-send-entra-token-how-to) | security | 0.75 | Walkthrough for obtaining Entra ID access tokens and using them in REST calls; likely includes specific OAuth scopes, token acquisition parameters, and HTTP authorization header usage, which are product-specific security configuration details. |
+| [Handling outages and disasters](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-outages-disasters) | architecture-patterns | 0.72 | The article describes concrete, product-specific resilience patterns for Azure Service Bus using multiple namespaces, including when to use geo-disaster recovery vs custom multi-namespace designs and how to structure applications to tolerate regional outages. This is architecture guidance specific to Service Bus rather than generic high-level concepts, and focuses on outage/disaster patterns and trade-offs. |
 | [.NET](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-amqp-dotnet) | configuration | 0.70 | Migration-focused article describing AMQP configuration and serialization differences between WindowsAzure.ServiceBus and Azure.Messaging.ServiceBus; likely includes specific configuration parameters and behavior differences that are product- and version-specific. |
 | [ARM template](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-resource-manager-namespace-queue) | deployment | 0.70 | Page is a quickstart showing an Azure Resource Manager template defining a Service Bus namespace and queue, including specific ARM resource types, properties, and parameter structures that are product-specific deployment details rather than generic concepts. |
 | [ARM template](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-resource-manager-namespace-topic) | deployment | 0.70 | Page provides an ARM template for deploying a Service Bus namespace with topic and subscription, including concrete JSON schema, resource definitions, and parameters that represent product-specific deployment configuration patterns. |
@@ -139,7 +147,6 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Queue
 | [Enable partitions for queues or topics in premium tier](https://learn.microsoft.com/en-us/azure/service-bus-messaging/enable-partitions-premium) | configuration | 0.70 | Page provides concrete, product-specific steps and options to enable partitioning on Service Bus Premium namespaces via portal, PowerShell, CLI, and multiple SDKs. It focuses on how to configure this feature (specific flags/parameters and where to set them), which is configuration-oriented rather than conceptual. While the summary doesn’t show numeric limits, the detailed article contains expert, implementation-specific configuration knowledge that isn’t generic. |
 | [Enable sessions for a queue or subscription](https://learn.microsoft.com/en-us/azure/service-bus-messaging/enable-message-sessions) | configuration | 0.70 | How-to article for enabling sessions via portal, CLI, PowerShell, and SDKs; necessarily includes specific property names, flags, and configuration options for queues/subscriptions, which are configuration details. |
 | [Geo-Disaster Recovery (metadata only)](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-geo-dr) | decision-making | 0.70 | Provides product-specific guidance on configuring Geo-DR, including Premium-only availability and namespace pairing behavior, which drives DR design decisions. |
-| [Handling outages and disasters](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-outages-disasters) | architecture-patterns | 0.70 | Describes patterns for using multiple namespaces to handle outages/disasters, including when to use Geo-DR/Geo-Replication versus multi-namespace patterns—architecture-specific guidance. |
 | [Java Message Service (JMS) Developer guide](https://learn.microsoft.com/en-us/azure/service-bus-messaging/jms-developer-guide) | integrations | 0.70 | JMS 2.0 developer guide for Service Bus includes API usage patterns, configuration details, and Service Bus–specific integration behavior for the JMS client. These are concrete coding and integration patterns beyond generic JMS knowledge. |
 | [Java Message Service (JMS) and AMQP](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-java-how-to-use-jms-api-amqp) | integrations | 0.70 | Shows how to use Apache Qpid JMS with Service Bus over AMQP; likely includes concrete connection URLs, configuration properties, and code patterns specific to this integration, which qualify as integration-focused expert knowledge. |
 | [Message replication and cross-region federation](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-federation-overview) | architecture-patterns | 0.70 | Covers cross-region federation and replication patterns using autoforwarding and routing topologies, which are Service Bus–specific architecture patterns. |
@@ -148,6 +155,7 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Queue
 | [Messages, payloads, and serialization](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messages-payloads) | best-practices | 0.70 | Explains detailed, product-specific message structure, metadata handling, routing, and serialization patterns, including recommended ways to structure payloads and properties for Service Bus. |
 | [Migrate from ActiveMQ to Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/migrate-jms-activemq-to-servicebus) | integrations | 0.70 | Migration guide with product-specific JMS/AMQP configuration patterns and code-level changes unique to Azure Service Bus versus ActiveMQ/Amazon MQ. |
 | [Monitor Azure Service Bus](https://learn.microsoft.com/en-us/azure/service-bus-messaging/monitor-service-bus) | configuration | 0.70 | Explains how to wire Service Bus to Azure Monitor with specific metric/log categories and configuration steps beyond generic monitoring concepts. |
+| [Monitoring data reference](https://learn.microsoft.com/en-us/azure/service-bus-messaging/monitor-service-bus-reference) | limits-quotas | 0.70 | A monitoring data reference for Service Bus typically includes exact metric names, REST API names, and mappings to quota and capacity limits. The summary explicitly mentions correlating quota and capacity concerns with metric display names and identifying limits without dedicated usage metrics, which implies specific numeric limits and detailed mappings that qualify as expert knowledge under limits-quotas. |
 | [Network security perimeter](https://learn.microsoft.com/en-us/azure/service-bus-messaging/network-security-perimeter) | security | 0.70 | The page explains how to associate a Service Bus namespace with a network security perimeter, including product-specific integration behavior between Service Bus and other PaaS services like Key Vault. It focuses on securing traffic within the perimeter and blocking unauthorized access, which is concrete, service-specific security configuration guidance rather than a generic overview. |
 | [Prefetch messages](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-prefetch) | best-practices | 0.70 | Describes product-specific behavior of the prefetch buffer, how messages are fetched and served, and how turning prefetch on/off interacts with buffered messages—concrete, implementation-specific guidance beyond generic concepts. |
 | [Premium messaging](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-premium-messaging) | decision-making | 0.70 | Describes when to choose the Premium tier for predictable throughput, latency, and large messages (up to 100 MB); provides tier-specific capabilities and guidance for production workloads, fitting decision-making criteria. |
@@ -210,6 +218,7 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Queue
 | [AMQP overview](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-amqp-overview) | 0.20 | High-level overview of AMQP 1.0 support in Service Bus; primarily conceptual and standards-focused without product-specific limits, configs, or detailed patterns. |
 | [AMQP protocol guide](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-amqp-protocol-guide) | 0.20 | Appears to be a protocol support/behavior description for AMQP 1.0 in Service Bus and Event Hubs, likely more conceptual/protocol-level than configuration tables, limits, or troubleshooting mappings. No clear indication of numeric limits, config parameter tables, or error-code-based troubleshooting from the summary. |
 | [Azure PowerShell](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-tutorial-topics-subscriptions-powershell) | 0.20 | Primarily a step-by-step PowerShell quickstart for creating Service Bus topics, subscriptions, and filters. It shows example commands and basic usage but does not present configuration parameter tables, limits, error-code-based troubleshooting, or product-specific best-practice guidance beyond generic tutorial content. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-faq) | 0.20 | A general FAQ page usually mixes conceptual answers and common questions; the summary does not indicate presence of specific numeric limits, error-code mappings, or configuration tables. Without clear evidence of detailed limits, configuration parameters, or troubleshooting mappings, it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Message deferral](https://learn.microsoft.com/en-us/azure/service-bus-messaging/message-deferral) | 0.20 | Primarily a conceptual explanation of message deferral behavior in Azure Service Bus; summary does not indicate specific limits, configuration parameters, error codes, or product-specific numeric thresholds. |
 | [Service Bus samples](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-samples) | 0.20 | Sample index/links page; no detailed limits, configs, error mappings, or product-specific parameter tables are described in the summary. |
 | [Queues, topics, and subscriptions](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-queues-topics-subscriptions) | 0.10 | Conceptual overview of queues, topics, and subscriptions; focuses on what/when conceptually without numeric limits, configs, or decision matrices. |

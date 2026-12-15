@@ -1,25 +1,26 @@
 ---
-generated_at: '2026-05-17'
+generated_at: '2026-12-15'
 category_descriptions:
   security: 'Authentication and network security for Azure Relay: Entra ID and SAS
     auth, managed identities, IP firewall, virtual network rules, and Private Link
     Service configuration.'
+  integrations: Guides for building and migrating apps using Azure Relay Hybrid Connections,
+    including .NET and Node.js WebSocket APIs and low-level protocol implementation
+    details.
   troubleshooting: Diagnosing and fixing common Azure Relay exceptions, including
     connection, authentication, quota, and configuration errors, with guidance on
     causes and resolutions.
-  integrations: Using Azure Relay Hybrid Connections from .NET and Node.js (WebSockets),
-    plus low-level protocol details for implementing custom clients and integrations
   configuration: Network and firewall requirements for Azure Relay, including which
     ports/protocols to open for Hybrid Connections and WCF relays and how to configure
     them.
 skill_description: Expert knowledge for Azure Relay development including troubleshooting,
-  security, configuration, and integrations & coding patterns. Use when configuring
-  Hybrid Connections, WCF relays, Entra ID/SAS auth, Private Link, or .NET/Node.js
-  Relay clients, and other Azure Relay related development tasks. Not for Azure Service
-  Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs), Azure Web
-  PubSub (use azure-web-pubsub), Azure Application Gateway (use azure-application-gateway).
-use_when: Use when configuring Hybrid Connections, WCF relays, Entra ID/SAS auth,
-  Private Link, or .NET/Node.js Relay clients, and other Azure Relay related development
+  security, configuration, and integrations & coding patterns. Use when using Hybrid
+  Connections, WebSocket APIs (.NET/Node), Entra ID/SAS auth, firewalls/VNet rules,
+  or Private Link, and other Azure Relay related development tasks. Not for Azure
+  Service Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs), Azure
+  Web PubSub (use azure-web-pubsub), Azure Application Gateway (use azure-application-gateway).
+use_when: Use when using Hybrid Connections, WebSocket APIs (.NET/Node), Entra ID/SAS
+  auth, firewalls/VNet rules, or Private Link, and other Azure Relay related development
   tasks.
 confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Event
   Hubs (use azure-event-hubs), Azure Web PubSub (use azure-web-pubsub), Azure Application
@@ -29,14 +30,14 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 
 ## Summary
 
-- **Total Pages**: 27
-- **Fetched**: 27
+- **Total Pages**: 28
+- **Fetched**: 28
 - **Fetch Failed**: 0
-- **Classified**: 11
+- **Classified**: 12
 - **Unclassified**: 16
 
 ### Incremental Update
-- **New Pages**: 0
+- **New Pages**: 1
 - **Updated Pages**: 0
 - **Unchanged**: 27
 - **Deleted Pages**: 0
@@ -46,13 +47,17 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| configuration | 1 | 3.7% |
-| integrations | 3 | 11.1% |
-| security | 6 | 22.2% |
-| troubleshooting | 1 | 3.7% |
-| *(Unclassified)* | 16 | 59.3% |
+| configuration | 1 | 3.6% |
+| integrations | 4 | 14.3% |
+| security | 6 | 21.4% |
+| troubleshooting | 1 | 3.6% |
+| *(Unclassified)* | 16 | 57.1% |
 
 ## Changes
+
+### New Pages
+
+- [Migrate WCF Relay to Hybrid Connections](https://learn.microsoft.com/en-us/azure/azure-relay/migrate-wcf-relay-to-hybrid-connections-how-to)
 
 ## Classified Pages
 
@@ -67,6 +72,7 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | [Configure private endpoints](https://learn.microsoft.com/en-us/azure/azure-relay/private-link-service) | security | 0.75 | Details integrating Relay with Private Link Service and private endpoints; includes Relay-specific security and network configuration patterns. |
 | [.NET](https://learn.microsoft.com/en-us/azure/azure-relay/relay-hybrid-connections-dotnet-api-overview) | integrations | 0.70 | Summarizes key .NET Standard client APIs; likely includes method signatures, parameters, and usage patterns specific to Relay Hybrid Connections. |
 | [Hybrid Connections protocol](https://learn.microsoft.com/en-us/azure/azure-relay/relay-hybrid-connections-protocol) | integrations | 0.70 | Protocol guide for client-side interactions; likely includes specific HTTP/WebSocket headers, query parameters, and connection patterns unique to Hybrid Connections. |
+| [Migrate WCF Relay to Hybrid Connections](https://learn.microsoft.com/en-us/azure/azure-relay/migrate-wcf-relay-to-hybrid-connections-how-to) | integrations | 0.70 | The page provides product-specific migration guidance between WCF Relay and Hybrid Connections, including how to update packages, authentication, listeners, senders, and application contracts. This involves concrete, Azure Relay–specific integration and coding patterns that go beyond generic knowledge, but does not focus on limits, security, or deployment matrices. |
 | [Node](https://learn.microsoft.com/en-us/azure/azure-relay/relay-hybrid-connections-node-ws-api-overview) | integrations | 0.70 | Overview of Node.js API and hyco-ws package; contains product-specific API usage and parameters for integrating Node apps with Relay. |
 | [Overview (authentication and authorization)](https://learn.microsoft.com/en-us/azure/azure-relay/relay-authentication-and-authorization) | security | 0.70 | Describes SAS and Entra ID authentication specifics for Relay; likely includes token formats, claim scopes, and Relay-specific auth details beyond generic security concepts. |
 

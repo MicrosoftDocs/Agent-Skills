@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-08-16'
+generated_at: '2026-12-15'
 category_descriptions:
   integrations: Using Bastion with AKS private clusters, VM scale sets, and native
     Windows/Linux clients, including RDP/SSH setup and file transfer workflows through
@@ -8,9 +8,9 @@ category_descriptions:
     hardening, and applying security benchmark best practices for Bastion deployments.'
   decision-making: Guidance on choosing and upgrading Bastion SKU tiers and using
     IP-based Bastion connections across VNets, subscriptions, and environments.
-  configuration: Configuring Bastion settings, Kerberos, monitoring/diagnostics, metrics/logs,
-    native client access, session monitoring/recording, and shareable links for secure
-    remote access.
+  configuration: Configuring Bastion settings, auth (Kerberos), monitoring/metrics/logs,
+    native client access, RDP/SSH Vision, session management/recording, and shareable
+    links.
   limits-quotas: Configuring Azure Bastion host scaling limits, including max concurrent
     RDP/SSH sessions, connection thresholds, and how to adjust or plan capacity for
     different SKUs.
@@ -22,32 +22,32 @@ category_descriptions:
     guidance for secure remote access.'
 skill_description: Expert knowledge for Azure Bastion development including best practices,
   decision making, architecture & design patterns, limits & quotas, security, configuration,
-  and integrations & coding patterns. Use when configuring Bastion for AKS private
-  clusters, VM scale sets, Entra ID auth, hub/spoke VNets, or IP-based cross-VNet
-  access, and other Azure Bastion related development tasks. Not for Azure Virtual
-  Network (use azure-virtual-network), Azure Virtual Network Manager (use azure-virtual-network-manager),
-  Azure VPN Gateway (use azure-vpn-gateway), Azure Firewall (use azure-firewall).
-use_when: Use when configuring Bastion for AKS private clusters, VM scale sets, Entra
-  ID auth, hub/spoke VNets, or IP-based cross-VNet access, and other Azure Bastion
-  related development tasks.
+  and integrations & coding patterns. Use when configuring Bastion for AKS/VM access,
+  Entra auth, native RDP/SSH, session recording, or hub-spoke VNets, and other Azure
+  Bastion related development tasks. Not for Azure Virtual Network (use azure-virtual-network),
+  Azure VPN Gateway (use azure-vpn-gateway), Azure Firewall (use azure-firewall),
+  Azure Web Application Firewall (use azure-web-application-firewall).
+use_when: Use when configuring Bastion for AKS/VM access, Entra auth, native RDP/SSH,
+  session recording, or hub-spoke VNets, and other Azure Bastion related development
+  tasks.
 confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), Azure
-  Virtual Network Manager (use azure-virtual-network-manager), Azure VPN Gateway (use
-  azure-vpn-gateway), Azure Firewall (use azure-firewall).
+  VPN Gateway (use azure-vpn-gateway), Azure Firewall (use azure-firewall), Azure
+  Web Application Firewall (use azure-web-application-firewall).
 ---
 # Azure Bastion Crawl Report
 
 ## Summary
 
-- **Total Pages**: 40
-- **Fetched**: 40
+- **Total Pages**: 41
+- **Fetched**: 41
 - **Fetch Failed**: 0
-- **Classified**: 24
+- **Classified**: 25
 - **Unclassified**: 16
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 40
+- **New Pages**: 1
+- **Updated Pages**: 1
+- **Unchanged**: 39
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-bastion/azure-bastion.csv`
 
@@ -55,32 +55,42 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 3 | 7.5% |
-| best-practices | 1 | 2.5% |
-| configuration | 8 | 20.0% |
-| decision-making | 3 | 7.5% |
-| integrations | 5 | 12.5% |
-| limits-quotas | 1 | 2.5% |
-| security | 3 | 7.5% |
-| *(Unclassified)* | 16 | 40.0% |
+| architecture-patterns | 3 | 7.3% |
+| best-practices | 1 | 2.4% |
+| configuration | 9 | 22.0% |
+| decision-making | 3 | 7.3% |
+| integrations | 5 | 12.2% |
+| limits-quotas | 1 | 2.4% |
+| security | 3 | 7.3% |
+| *(Unclassified)* | 16 | 39.0% |
 
 ## Changes
+
+### New Pages
+
+- [RDP/SSH Vision](https://learn.microsoft.com/en-us/azure/bastion/rdp-ssh-vision)
+
+### Updated Pages
+
+- [Bastion configuration settings](https://learn.microsoft.com/en-us/azure/bastion/configuration-settings)
+  - Updated: 2026-08-12T22:14:00.000Z → 2026-11-17T19:39:00.000Z
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
 | [Bastion SKU comparison](https://learn.microsoft.com/en-us/azure/bastion/bastion-sku-comparison) | decision-making | 0.80 | SKU comparison pages for Azure services usually include feature/limit comparison tables and guidance on when to choose each tier; this directly supports tier/SKU selection with criteria and trade-offs, matching the decision-making category. |
-| [Bastion configuration settings](https://learn.microsoft.com/en-us/azure/bastion/configuration-settings) | configuration | 0.80 | Explicitly about Bastion configuration settings; such pages usually contain setting names, allowed values, and defaults, which are expert configuration knowledge. |
 | [Secure Bastion](https://learn.microsoft.com/en-us/azure/bastion/secure-bastion) | security | 0.80 | Provides actionable security guidance aligned to Microsoft Cloud Security Benchmark; likely includes Bastion-specific security settings, RBAC roles, and configuration recommendations. |
 | [Work with NSGs](https://learn.microsoft.com/en-us/azure/bastion/bastion-nsg) | security | 0.80 | NSG configuration for Bastion necessarily involves specific inbound/outbound rules, ports, and possibly service tags that are product-specific security settings; this matches the security category with concrete configuration guidance. |
 | [Bastion monitoring data reference](https://learn.microsoft.com/en-us/azure/bastion/monitor-bastion-reference) | configuration | 0.78 | The page is a monitoring data reference for Azure Bastion, listing specific Azure Monitor metrics, diagnostic log categories, and their fields. These are product-specific configuration/telemetry parameters (metric names, dimensions, log categories, schema fields) that an LLM is unlikely to fully know from training. It does not focus on limits, troubleshooting, or decision-making, but rather on the detailed configuration of what monitoring data is available and how it is structured. |
+| [Bastion configuration settings](https://learn.microsoft.com/en-us/azure/bastion/configuration-settings) | configuration | 0.75 | The page is explicitly about Azure Bastion configuration settings and discusses the available resources and settings. This aligns with product-specific configuration options (setting names, behaviors, and allowed values) that an LLM is unlikely to fully know from training. It’s not about limits, architecture, or deployment; it focuses on how Bastion can be configured. |
 | [Bastion and VNet peering](https://learn.microsoft.com/en-us/azure/bastion/vnet-peering) | architecture-patterns | 0.70 | Describes how a single Bastion host can serve peered VNets, a product-specific architecture pattern with deployment implications. |
 | [Configure Microsoft Entra ID authentication](https://learn.microsoft.com/en-us/azure/bastion/bastion-entra-id-authentication) | security | 0.70 | Configures Microsoft Entra ID auth for Bastion RDP/SSH, including role assignments and VM extensions; this implies specific RBAC roles, auth settings, and security parameters unique to Bastion. |
 | [Configure host scaling](https://learn.microsoft.com/en-us/azure/bastion/configure-host-scaling) | limits-quotas | 0.70 | Host scaling for Bastion Standard SKU implies specific instance/scale-unit limits and concurrent connection capacities that are product- and SKU-specific. This kind of article typically documents exact numeric ranges for scale units and their impact on concurrent sessions, which are not generally known from training data and fit the limits-quotas category. |
 | [Configure session recording](https://learn.microsoft.com/en-us/azure/bastion/session-recording) | configuration | 0.70 | The page describes how to configure Bastion session recording, including storage account/container usage and SAS URL handling. Such a feature article for a specific Azure service typically includes product-specific settings (for example, where to store recordings, required permissions, and portal/ARM configuration options) that qualify as expert configuration knowledge beyond generic concepts. |
 | [Connect to an AKS cluster](https://learn.microsoft.com/en-us/azure/bastion/bastion-connect-to-aks-private-cluster) | integrations | 0.70 | Integration pattern between Bastion and AKS private clusters, likely with specific commands and configuration parameters for tunneling. |
 | [Design architecture](https://learn.microsoft.com/en-us/azure/bastion/design-architecture) | architecture-patterns | 0.70 | Discusses multiple Bastion deployment architectures by SKU and options; this is explicit architecture guidance for the service. |
+| [RDP/SSH Vision](https://learn.microsoft.com/en-us/azure/bastion/rdp-ssh-vision) | configuration | 0.70 | The article describes how to enable Azure Bastion RDP Vision and SSH Vision and review their insights, which implies product-specific configuration steps and settings (for preview AI analysis of RDP recordings and SSH command logs). These are detailed, Bastion-specific configuration behaviors that go beyond generic knowledge, but the summary doesn’t indicate numeric limits or decision matrices, so configuration is the best fit. |
 | [View or upgrade SKU](https://learn.microsoft.com/en-us/azure/bastion/upgrade-sku) | decision-making | 0.70 | Contains product-specific guidance about upgrading SKUs, including irreversibility (cannot downgrade without delete/recreate) and advice to plan based on long-term requirements. This is concrete decision guidance around SKU changes and their operational implications. |
 | [About IP-based connection](https://learn.microsoft.com/en-us/azure/bastion/connect-ip-address) | decision-making | 0.65 | The article covers supported scenarios, SKU requirements, and limitations for IP-based connections, which implies guidance on when IP-based connections are appropriate and which SKUs are required; this aligns with decision-making around feature/SKU selection and usage scenarios. |
 | [Configure Kerberos authentication](https://learn.microsoft.com/en-us/azure/bastion/kerberos-authentication-portal) | configuration | 0.65 | Kerberos setup for Bastion will involve specific configuration parameters and SKU requirements (Basic or higher), which are product-specific settings. |

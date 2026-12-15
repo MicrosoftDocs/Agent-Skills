@@ -1,38 +1,40 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
-  limits-quotas: ELM cutover/sync timing and read-only windows, Git repo size/usage
-    limits, and billing rules/quotas for GitHub Advanced Security in Azure Repos.
-  integrations: Integrating Azure Repos with CLIs, automation, and collaboration tools
-    (Slack/Teams), plus detailed TFVC and Git command usage, branch policies, PR status
-    servers, and SARIF scanner integration.
-  decision-making: Guidance on choosing and planning migrations (TFVC/SVN to Git,
-    Azure Repos to GitHub), selecting Git vs TFVC, workspace types, and storage options
-    for large files in Azure Repos.
-  configuration: 'Configuring Azure Repos/TFVC: branch policies, PR checks/notifications,
-    Copilot reviews, security/CodeQL/secret scanning, Git/VS settings, and TFVC check-in
-    policies, workspaces, and project options'
-  troubleshooting: 'Diagnosing and fixing Git/TFVC issues in Azure Repos: merge/index.lock/RPC
-    errors, undo/recover changes, ELM migration, and troubleshooting Copilot, CodeQL,
-    dependency, and secret scanning.'
-  security: 'Securing Azure Repos and TFVC: auth methods (PAT/SSH/Entra, credential
-    managers, Xcode/Go), permissions/policies, branch protection, secure imports,
-    and GitHub Advanced Security scanning.'
-  best-practices: 'Best practices for Git/TFVC in Azure Repos: branching, merges,
-    commit identity, .gitignore, performance, cross‑platform compatibility, large
-    file cleanup, repo health, and workspace maintenance.'
+  limits-quotas: 'Limits, timing, and billing rules for Azure Repos: ELM cutover/sync
+    windows, Git repo size/usage quotas, and GitHub Advanced Security licensing in
+    Azure DevOps.'
+  integrations: Integrating Azure Repos with tools (CLI, Azure Functions, Slack/Teams,
+    scanners) and automating workflows, plus detailed TFVC/tf.exe command usage for
+    version control tasks.
+  decision-making: Guidance on choosing Git vs TFVC, local vs server workspaces, and
+    planning migrations from TFVC/SVN/Azure DevOps to Git or GitHub, including handling
+    large files.
+  best-practices: 'Git and TFVC repo hygiene: branching, merges, performance tuning,
+    filename and binary issues, author/email and .gitignore management, and workspace
+    cleanup after migrations or user changes.'
+  configuration: 'Configuring Azure Repos/TFVC behavior: branch and PR policies, notifications,
+    status checks, Copilot reviews, Git/TFVC settings, check‑in policies, workspaces,
+    proxies, and security scanning.'
+  troubleshooting: 'Diagnosing and fixing Git/Azure Repos and TFVC issues: merge conflicts,
+    locks, index/RPC errors, undo/recovery, and troubleshooting Copilot, CodeQL, dependency,
+    and secret scanning.'
+  security: Securing Azure Repos and TFVC with auth methods (PAT/SSH/Entra/credential
+    managers), permissions, branch policies/locks, and GitHub Advanced Security scanning
+    and dependency/secret management.
   architecture-patterns: Designing and choosing TFVC branching structures/strategies,
     planning strategic branches, implementing feature isolation, and managing branches
     for DevOps workflows in Azure Repos.
 skill_description: Expert knowledge for Azure Repos development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, and integrations & coding patterns. Use when managing Git/TFVC
-  repos, branch policies/PR checks, ELM migrations, GA Security, or SARIF scanners,
+  repos, branch/PR policies, Copilot/CodeQL scans, TFVC migrations, or auth/permissions,
   and other Azure Repos related development tasks. Not for Azure DevOps (use azure-devops),
   Azure Pipelines (use azure-pipelines), Azure Boards (use azure-boards), Azure Test
   Plans (use azure-test-plans).
-use_when: Use when managing Git/TFVC repos, branch policies/PR checks, ELM migrations,
-  GA Security, or SARIF scanners, and other Azure Repos related development tasks.
+use_when: Use when managing Git/TFVC repos, branch/PR policies, Copilot/CodeQL scans,
+  TFVC migrations, or auth/permissions, and other Azure Repos related development
+  tasks.
 confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (use
   azure-pipelines), Azure Boards (use azure-boards), Azure Test Plans (use azure-test-plans).
 ---
@@ -48,8 +50,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 8
-- **Unchanged**: 212
+- **Updated Pages**: 12
+- **Unchanged**: 208
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-repos/azure-repos.csv`
 
@@ -58,8 +60,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 5 | 2.3% |
-| best-practices | 11 | 5.0% |
-| configuration | 28 | 12.7% |
+| best-practices | 12 | 5.5% |
+| configuration | 27 | 12.3% |
 | decision-making | 6 | 2.7% |
 | integrations | 49 | 22.3% |
 | limits-quotas | 4 | 1.8% |
@@ -71,22 +73,30 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 
 ### Updated Pages
 
-- [Git Repositories](https://learn.microsoft.com/en-us/azure/devops/repos/git/?view=azure-devops)
-  - Updated: 2026-08-13T00:04:00Z → 2026-11-03T19:17:00Z
-- [TFVC repositories](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/?view=azure-devops)
-  - Updated: 2025-04-02T20:50:00Z → 2026-11-03T19:17:00Z
-- [Configure instructions](https://learn.microsoft.com/en-us/azure/devops/repos/git/configure-copilot-code-review-instructions?view=azure-devops)
-  - Updated: 2026-08-03T22:03:00.000Z → 2026-11-03T19:17:00.000Z
+- [Secure repositories and pull requests](https://learn.microsoft.com/en-us/azure/devops/repos/git/secure-repositories-pull-requests?view=azure-devops)
+  - Updated: 2026-07-10T21:03:00.000Z → 2026-11-08T08:00:00.000Z
+- [Set branch policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies?view=azure-devops)
+  - Updated: 2026-07-17T01:06:00.000Z → 2026-11-08T08:00:00.000Z
+- [Troubleshooting and FAQs](https://learn.microsoft.com/en-us/azure/devops/repos/git/copilot-code-reviews-faq?view=azure-devops)
+  - Updated: 2026-08-06T18:03:00.000Z → 2026-11-18T21:48:00.000Z
+- [1. Learn about Enterprise Live Migrations](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/overview?view=azure-devops)
+  - Updated: 2026-09-10T08:00:00.000Z → 2026-12-10T23:05:00.000Z
+- [2. Complete prerequisites](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/prerequisites?view=azure-devops)
+  - Updated: 2026-09-10T08:00:00.000Z → 2026-12-10T23:05:00.000Z
+- [5. Cutover to GitHub](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/cut-over-to-github?view=azure-devops)
+  - Updated: 2026-08-06T22:04:00.000Z → 2026-11-18T21:48:00.000Z
+- [6. Complete post-migration tasks](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/post-migration?view=azure-devops)
+  - Updated: 2026-09-11T00:04:00.000Z → 2026-11-18T21:48:00.000Z
+- [ELM CLI reference](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/elm-cli-reference?view=azure-devops)
+  - Updated: 2026-09-10T08:00:00.000Z → 2026-11-18T21:48:00.000Z
+- [Cross-platform compatibility](https://learn.microsoft.com/en-us/azure/devops/repos/git/os-compatibility?view=azure-devops)
+  - Updated: 2025-10-27T22:02:00.000Z → 2026-12-04T19:07:00.000Z
 - [Configure GitHub Advanced Security](https://learn.microsoft.com/en-us/azure/devops/repos/security/configure-github-advanced-security-features?view=azure-devops)
-  - Updated: 2026-10-17T00:04:00.000Z → 2026-11-06T08:00:00.000Z
-- [Configure dependency scanning](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-dependency-scanning?view=azure-devops)
-  - Updated: 2026-10-12T13:06:00.000Z → 2026-11-06T08:00:00.000Z
-- [Configure code scanning](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-code-scanning?view=azure-devops)
-  - Updated: 2026-10-12T13:06:00.000Z → 2026-11-06T08:00:00.000Z
+  - Updated: 2026-11-06T08:00:00.000Z → 2026-12-09T08:00:00.000Z
 - [Copilot Autofix for code security alerts](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-autofix?view=azure-devops)
-  - Updated: 2026-10-17T00:04:00.000Z → 2026-11-06T08:00:00.000Z
+  - Updated: 2026-11-06T08:00:00.000Z → 2026-12-01T19:06:00.000Z
 - [Billing for GitHub Advanced Security](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-billing?view=azure-devops)
-  - Updated: 2026-10-17T00:04:00.000Z → 2026-11-06T08:00:00.000Z
+  - Updated: 2026-11-06T08:00:00.000Z → 2026-11-30T08:00:00.000Z
 
 ## Classified Pages
 
@@ -96,37 +106,35 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [RPC failures & http.postBuffer](https://learn.microsoft.com/en-us/azure/devops/repos/git/rpc-failures-http-postbuffer?view=azure-devops) | troubleshooting | 0.90 | Centers on specific 'RPC failed' errors during git push and explains why not to blindly change http.postBuffer, providing Azure DevOps–specific diagnosis and remedies. |
 | [Troubleshoot code scanning](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-code-scanning-troubleshoot?view=azure-devops) | troubleshooting | 0.90 | Troubleshooting page for code scanning with CodeQL; mentions exit codes and their meanings, and likely maps specific CodeQL/CLI errors and statuses to causes and fixes, which is expert, product-specific troubleshooting information. |
 | [Secret scanning patterns](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-secret-scan-patterns?view=azure-devops) | security | 0.86 | The page documents the exact secret scanning patterns used by GitHub Advanced Security for Azure DevOps, including specific pattern names, matching rules, and product-specific detection behavior. These are detailed, vendor-specific security configurations that an LLM wouldn't reliably infer from general training data, and they directly relate to how secrets are identified and protected in Azure DevOps. |
+| [5. Cutover to GitHub](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/cut-over-to-github?view=azure-devops) | limits-quotas | 0.85 | This page specifies exact operational limits and timing constraints for ELM cutover: cutover must be completed within 21 days of initial sync, typical completion time under 30 minutes, and the repository being read-only during that window with pushes and PR updates blocked but cloning allowed. These are precise, product-specific limits and behaviors that qualify as limits-quotas. |
 | [Troubleshoot dependency scanning](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-dependency-scanning-troubleshoot?view=azure-devops) | troubleshooting | 0.85 | Explicit troubleshooting guide for dependency scanning; such pages usually map specific error messages or statuses to causes and resolutions for GitHub Advanced Security in Azure DevOps, which is product-specific troubleshooting knowledge. |
 | [4. Monitor the migration](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/monitor-migration?view=azure-devops) | limits-quotas | 0.80 | Explicitly states that periodic syncs run for up to 21 days and that cutover must occur within this window. This is a concrete time-bound limit unique to the service, matching the limits-quotas criteria. Also references specific CLI command (az devops migrations list) and stage field, but the standout expert detail is the 21-day limit. |
-| [5. Cutover to GitHub](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/cut-over-to-github?view=azure-devops) | limits-quotas | 0.80 | Contains specific operational limits: cutover must complete within 21 days of initial sync and typically finishes in under 30 minutes during which the repository is read-only. These are precise time constraints and behavioral limits that qualify as limits-quotas. |
 | [About branches & branch policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies-overview?view=azure-devops) | configuration | 0.80 | Contains a table of branch policy types with defaults and descriptions (e.g., minimum reviewers, linked work items); detailed product-specific configuration options. |
-| [Billing for GitHub Advanced Security](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-billing?view=azure-devops) | limits-quotas | 0.80 | Defines specific licensing and billing rules: each active committer to a protected repo consumes a license, and a committer is active if present in a push within the last 90 days, with monthly billing to the associated Azure subscription. These are precise, product-specific quantitative rules (time window, per-committer licensing) that qualify as limits/quotas-style expert knowledge. |
 | [Configure custom target branches for pull requests](https://learn.microsoft.com/en-us/azure/devops/repos/git/pull-request-targets?view=azure-devops) | configuration | 0.80 | Defines a specific YAML file (.azuredevops/pull_request_targets.yml) and list structure (pull_request_targets) to control PR target suggestions—clear configuration schema. |
 | [Create a pull request status server](https://learn.microsoft.com/en-us/azure/devops/repos/git/create-pr-status-server?view=azure-devops) | integrations | 0.80 | Shows how to listen to PR events and post status via PR Status API; includes API parameters and integration patterns unique to Azure DevOps. |
-| [ELM CLI reference](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/elm-cli-reference?view=azure-devops) | integrations | 0.80 | Provides a CLI reference with specific commands, parameters, and status/stage values for running Enterprise Live Migrations. This is product-specific API/CLI parameter knowledge and return codes that qualify as integration/coding patterns. |
+| [ELM CLI reference](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/elm-cli-reference?view=azure-devops) | integrations | 0.80 | This CLI reference lists specific Azure DevOps ELM commands, parameters, status and stage values, and guidance on when to use cutover now vs cutover set. It is a detailed API/CLI parameter reference unique to the ELM integration tooling, matching the integrations & coding patterns category with product-specific command semantics. |
 | [Git Authentication Overview](https://learn.microsoft.com/en-us/azure/devops/repos/git/auth-overview?view=azure-devops) | security | 0.80 | Dedicated authentication overview with product-specific auth methods, recommendations, and likely scopes; fits security configuration guidance. |
 | [Migrate custom check-in policy](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/tfvc-check-in-policy-migrate-guide?view=azure-devops) | configuration | 0.80 | Details migration from PolicyBase to CheckinPolicyBase, including code changes and workarounds, which are highly product-specific configuration and coding patterns. |
 | [Set branch permissions](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-permissions?view=azure-devops) | security | 0.80 | Covers branch-level security and permissions, including inheritance/overrides tied to Azure DevOps repo permissions—product-specific RBAC behavior. |
 | [Troubleshoot ELM](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/troubleshoot?view=azure-devops) | troubleshooting | 0.80 | Explicitly a troubleshooting article for Enterprise Live Migrations. References JSON output from `az devops migrations status` and the `errorMessage` field, and is described as diagnosing and resolving common creation, validation, synchronization, cutover, CLI, and post-migration errors—matching symptom → cause → solution patterns with product-specific commands. |
 | [Troubleshoot secret scanning](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-secret-scanning-troubleshoot?view=azure-devops) | troubleshooting | 0.80 | Organized around common secret scanning problems with causes and resolutions specific to Advanced Security in Azure DevOps. |
-| [Troubleshooting and FAQs](https://learn.microsoft.com/en-us/azure/devops/repos/git/copilot-code-reviews-faq?view=azure-devops) | troubleshooting | 0.80 | The FAQ is explicitly positioned as troubleshooting for Copilot code review, covering billing, data handling, and custom instructions. Such pages typically include symptom → cause → solution mappings and product-specific behaviors (for example, why comments aren’t appearing, how billing is applied, how data is processed) that qualify as expert troubleshooting knowledge beyond generic debugging advice. |
 | [Use Azure Functions to create custom branch policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/create-pr-status-server-with-azure-functions?view=azure-devops) | integrations | 0.80 | Uses Azure Functions with PR Status API to validate PRs; contains configuration and integration details across Azure DevOps and Functions. |
 | [Work item completion on commit](https://learn.microsoft.com/en-us/azure/devops/repos/git/resolution-mentions?view=azure-devops) | configuration | 0.80 | Describes specific keywords and workflows that auto-resolve work items when commits reach default branch—product-specific configuration behavior. |
 | [Permissions for GitHub Advanced Security](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-permissions?view=azure-devops) | security | 0.78 | Page is focused on configuring permissions and authentication for GitHub Advanced Security for Azure DevOps, which typically includes specific RBAC role names, access levels, and authentication mechanisms (Microsoft Entra ID, PAT scopes). These are product-specific security settings and permission scopes that qualify as expert security configuration knowledge. |
 | [Repository settings and policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/repository-settings?view=azure-devops) | configuration | 0.78 | Repository settings and policies in Azure Repos are product-specific configuration options (e.g., global repo options, branch-related settings) that an LLM is unlikely to know in detail from training. This page is about configuring those options, not just conceptual Git usage, so it fits the configuration sub-skill. |
-| [Set branch policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies?view=azure-devops) | configuration | 0.78 | The page describes concrete, product-specific branch policy settings (e.g., required reviewers, build validations, status checks, merge strategies) and how to configure them via the Azure DevOps web portal and CLI. These are detailed configuration options unique to Azure Repos, matching the configuration sub-skill definition. |
 | [Set repository permissions (Security)](https://learn.microsoft.com/en-us/azure/devops/repos/git/set-git-repository-permissions?view=azure-devops) | security | 0.78 | Page focuses on setting Git repository permissions in Azure DevOps, including specific permission names, inheritance behavior between project, repository, and branch levels, and how to grant/restrict actions for users and groups. This is product-specific security/RBAC configuration rather than generic Git concepts. |
 | [Branch strategy](https://learn.microsoft.com/en-us/azure/devops/repos/git/git-branching-guidance?view=azure-devops) | best-practices | 0.75 | Provides concrete branching strategy guidance and collaboration patterns tailored to Azure Repos; actionable product-specific best practices. |
 | [Control access to TFVC](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/control-access-team-foundation-version-control?view=azure-devops) | security | 0.75 | Details TFVC permission model (Allow/Deny, inheritance, groups); includes product-specific permission semantics that qualify as security configuration. |
 | [Local and server workspaces](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/decide-between-using-local-server-workspace?view=azure-devops) | decision-making | 0.75 | Directly guides users in selecting local vs server workspace types, explaining trade-offs and scenarios, which is product-specific decision-making guidance. |
 | [Optimize performance](https://learn.microsoft.com/en-us/azure/devops/repos/git/optimize-repository-performance?view=azure-devops) | best-practices | 0.72 | The page provides product-specific, actionable guidance for improving Git repository performance in Azure Repos (for example, recommendations on handling large files, repository structure, and operations that impact clone/fetch performance). These are concrete DO/DON'T patterns tailored to Azure DevOps Git behavior rather than generic Git theory, fitting the best-practices category. |
-| [2. Complete prerequisites](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/prerequisites?view=azure-devops) | configuration | 0.70 | Lists product-specific prerequisites such as required access, authentication setup, tooling, and agent configuration for Enterprise Live Migrations. These are concrete environment and account configuration requirements unique to ELM that an LLM is unlikely to infer. |
+| [Secure repositories and pull requests](https://learn.microsoft.com/en-us/azure/devops/repos/git/secure-repositories-pull-requests?view=azure-devops) | security | 0.72 | The page describes product-specific security configuration for Azure Repos: concrete guidance on repository permissions, branch permissions, branch policies, and integrating GitHub Advanced Security status checks before pull requests merge. It focuses on how to restrict direct changes, enforce reviewer and work item requirements, and configure secure-by-default patterns unique to Azure DevOps, which goes beyond generic security concepts. |
+| [2. Complete prerequisites](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/prerequisites?view=azure-devops) | configuration | 0.70 | The prerequisites page describes concrete, product-specific setup requirements across Azure DevOps and GitHub Enterprise Cloud: required access, authentication artifacts (PATs, service connections), agent registration, and tooling installation, all organized by where to configure them (portal, GitHub UI, CLI). These are detailed configuration steps and conditions unique to ELM, not generic migration advice. |
 | [Add check-in policies](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/add-check-policies?view=azure-devops) | configuration | 0.70 | Describes how to add check-in policies and what they enforce (e.g., associating work items), which are TFVC-specific configuration options. |
 | [Authenticate with SSH](https://learn.microsoft.com/en-us/azure/devops/repos/git/use-ssh-keys-to-authenticate?view=azure-devops) | security | 0.70 | Page contains product-specific SSH URL formats (old vs new), concrete SSH endpoint hostnames, and detailed steps for configuring SSH keys for Azure Repos. These are authentication configuration details unique to Azure DevOps, which fits the security sub-skill type. |
 | [Available pull request status checks](https://learn.microsoft.com/en-us/azure/devops/repos/git/available-pr-status-checks?view=azure-devops) | configuration | 0.70 | Reference for built-in PR status checks with required Genre/Name identifiers and usage in branch policies; provides product-specific configuration values and formats for status checks. |
 | [Compare Git and TFVC](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/comparison-git-tfvc?view=azure-devops) | decision-making | 0.70 | Explicitly positioned as guidance to choose version control type; likely includes comparison of Git vs TFVC with criteria and trade-offs specific to Azure Repos. |
 | [Configure](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/configure-command?view=azure-devops) | configuration | 0.70 | Admin command to view/change project source control settings; likely lists specific configuration options and allowed values. |
-| [Configure GitHub Advanced Security](https://learn.microsoft.com/en-us/azure/devops/repos/security/configure-github-advanced-security-features?view=azure-devops) | security | 0.70 | Configuration-focused page for enabling GitHub Advanced Security features (secret, repo, code, dependency scanning) in Azure DevOps. Likely includes product-specific security settings, feature toggles, and permission-related details unique to GitHub Advanced Security for Azure DevOps, which go beyond generic security concepts. |
+| [Configure GitHub Advanced Security](https://learn.microsoft.com/en-us/azure/devops/repos/security/configure-github-advanced-security-features?view=azure-devops) | security | 0.70 | Configuration-focused page for enabling GitHub Advanced Security features (secret, repo, code, and dependency scanning) specifically for Azure DevOps Repos. It likely includes product-specific security feature toggles, scope options, and prerequisites unique to this integration, which go beyond generic security concepts. |
 | [Configure branch policy for an external service](https://learn.microsoft.com/en-us/azure/devops/repos/git/pr-status-policy?view=azure-devops) | configuration | 0.70 | Page describes how to configure a branch policy that requires status from an external PR status server using the PR Status API. This involves product-specific configuration of branch policies and integration parameters unique to Azure DevOps Repos, going beyond generic Git or CI concepts. |
 | [Configure check-in notes](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/configure-check-notes?view=azure-devops) | configuration | 0.70 | Describes adding and configuring check-in notes via Visual Studio settings, including required fields, which is TFVC-specific configuration. |
 | [Configure check-out settings](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/configure-check-out-settings?view=azure-devops) | configuration | 0.70 | Admin-focused configuration of check-out settings; likely includes specific options and allowed values for concurrent editing, fitting configuration sub-skill. |
@@ -134,7 +142,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Configure dependency scanning](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-dependency-scanning?view=azure-devops) | security | 0.70 | Describes how to configure dependency scanning with GitHub Advanced Security for Azure DevOps. This typically includes product-specific security configuration steps, required enablement conditions, and possibly scope/permissions for scanning, which qualify as expert security configuration knowledge rather than generic concepts. |
 | [Configure secret scanning](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-secret-scanning?view=azure-devops) | configuration | 0.70 | Step-by-step setup with product-specific options and configuration values for enabling secret scanning and push protection. |
 | [Create and work with workspaces](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/create-work-workspaces?view=azure-devops) | configuration | 0.70 | Explains workspace behavior and options (e.g., multiple workspaces, mappings) in TFVC, which are product-specific configuration details. |
-| [Cross-platform compatibility](https://learn.microsoft.com/en-us/azure/devops/repos/git/os-compatibility?view=azure-devops) | best-practices | 0.70 | Covers file system incompatibilities across OSes and how to protect repos; includes specific recommendations and patterns to avoid cross-platform issues. |
+| [Cross-platform compatibility](https://learn.microsoft.com/en-us/azure/devops/repos/git/os-compatibility?view=azure-devops) | best-practices | 0.70 | The cross-platform compatibility page describes platform-specific filesystem behaviors and limitations (Windows, macOS, Linux) and how Git commits can create incompatible file/folder names across platforms. It provides concrete, product-focused guidance on protecting repos from these incompatibilities, which are nuanced, platform-specific gotchas, fitting best-practices for Azure Repos Git usage. |
 | [Edit check-in policies](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/edit-check-policies?view=azure-devops) | configuration | 0.70 | Shows how administrators modify existing check-in policies and their requirements, which is detailed TFVC configuration behavior. |
 | [Enable or disable check-in policies](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/enable-disable-check-policies?view=azure-devops) | configuration | 0.70 | Covers enabling/disabling check-in policies at the project level, a product-specific configuration capability. |
 | [Extend pull request workflows with pull request status](https://learn.microsoft.com/en-us/azure/devops/repos/git/pull-request-status?view=azure-devops) | integrations | 0.70 | Describes PR workflow extensibility using status and policy; involves PR Status API and external integrations with specific parameters and behaviors. |
@@ -169,12 +177,12 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Resolve](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/resolve-command?view=azure-devops) | integrations | 0.70 | Command reference for tf resolve with conflict resolution modes specific to TFVC. |
 | [Rollback](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/rollback-command-team-foundation-version-control?view=azure-devops) | integrations | 0.70 | Explains tf rollback command semantics and how it creates pending changes, which is TFVC-specific behavior. |
 | [SSH passphrases](https://learn.microsoft.com/en-us/azure/devops/repos/git/gcm-ssh-passphrase?view=azure-devops) | security | 0.70 | Explains concrete security trade-offs and recommendations for SSH passphrases when using Azure Repos, including product-specific authentication context. |
-| [Secure repositories and pull requests](https://learn.microsoft.com/en-us/azure/devops/repos/git/secure-repositories-pull-requests?view=azure-devops) | security | 0.70 | Covers Azure Repos-specific repository and branch permissions, branch policies, and integration of GitHub Advanced Security checks; includes concrete security configuration patterns unique to Azure DevOps. |
 | [Set TFVC permissions (Security)](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/set-tfvc-repository-permissions?view=azure-devops) | security | 0.70 | Explicitly about managing access to TFVC repository; likely lists specific permission names and scopes, fitting product-specific security configuration. |
 | [Shelve](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/shelve-command?view=azure-devops) | integrations | 0.70 | Details tf shelve command options and shelving behavior unique to TFVC. |
 | [Status](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/status-command?view=azure-devops) | integrations | 0.70 | Documents tf status/stat command options and pending change candidate semantics unique to TFVC. |
 | [Supported ecosystems and build configurations](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-dependency-scanning-ecosystems?view=azure-devops) | security | 0.70 | Page documents exactly which package ecosystems are supported and how dependency scanning behaves (e.g., support for direct/transitive vs. vendored dependencies, need for package restore in pipelines). These are product-specific security capabilities and constraints that an LLM wouldn't reliably infer from training, fitting the security sub-skill best. |
 | [Test impact for partially mapped repositories](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/test-impact-for-partially-mapped-tfvc-repositories?view=azure-devops) | configuration | 0.70 | Explains how Test Impact Analysis behaves with partially mapped TFVC repositories and how to configure it in Azure DevOps, which is a product-specific configuration scenario. |
+| [Troubleshooting and FAQs](https://learn.microsoft.com/en-us/azure/devops/repos/git/copilot-code-reviews-faq?view=azure-devops) | troubleshooting | 0.70 | The FAQ-style page is explicitly for troubleshooting Copilot code review in Azure Repos, focusing on billing, data handling, and custom instructions. Such content typically includes specific error/symptom explanations, configuration nuances, and resolution steps unique to Copilot’s integration with Azure DevOps, which fits the troubleshooting sub-skill type rather than generic conceptual guidance. |
 | [Undelete](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/undelete-command?view=azure-devops) | integrations | 0.70 | CLI reference for tf undelete with TFVC-specific behavior around visibility and check-in. |
 | [Undo](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/undo-command?view=azure-devops) | integrations | 0.70 | Describes tf undo command syntax and pending change handling specific to TFVC. |
 | [Undo changes](https://learn.microsoft.com/en-us/azure/devops/repos/git/undo?view=azure-devops) | troubleshooting | 0.70 | Covers multiple undo scenarios (symptoms) with specific Git operations and flows to fix them; practical troubleshooting of history/state issues. |
@@ -185,7 +193,9 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Workspaces](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/workspaces-command?view=azure-devops) | integrations | 0.70 | Documents tf workspaces command and its handling of cached username/computer changes, which is TFVC-specific. |
 | [tf git permission](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/git-permission-command?view=azure-devops) | integrations | 0.70 | Documents the tf git permission command, including parameters and ACL behavior—product-specific command/API integration details. |
 | [Manage large files](https://learn.microsoft.com/en-us/azure/devops/repos/git/manage-large-files?view=azure-devops) | decision-making | 0.68 | The article provides product-specific guidance on when to use Git, Azure Artifacts, or Git LFS for large and binary files, and how to decide what to keep in Git versus move out or remove from history. This is concrete decision guidance between Azure DevOps options rather than a generic Git overview, matching the decision-making sub-skill. It does not focus on numeric limits, configuration tables, or error codes. |
-| [1. Learn about Enterprise Live Migrations](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/overview?view=azure-devops) | decision-making | 0.65 | Describes two concrete migration paths (full cutover vs hybrid) and when to use each, providing product-specific migration strategy guidance that helps decide how to adopt ELM. While high-level, it contains scenario-based decision information unique to this migration feature. |
+| [Set branch policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies?view=azure-devops) | security | 0.68 | The article covers detailed configuration of branch policies in Azure DevOps, including requiring pull requests, reviewers, builds, and status checks before merging. These are product-specific security and protection settings (access control on branches, enforcement of checks) with concrete configuration steps in the Azure DevOps portal and CLI, which qualifies as expert security configuration knowledge rather than generic Git or branching concepts. |
+| [1. Learn about Enterprise Live Migrations](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/overview?view=azure-devops) | decision-making | 0.65 | Although an overview, this ELM introduction includes product-specific migration behavior (continuous sync, minimal disruption, use of Azure DevOps CLI vs portal, data residency focus) and describes the migration workflow stages unique to this feature. This is specialized guidance for choosing and planning the ELM-based migration path rather than generic Git/GitHub concepts, fitting decision-making around using ELM for Azure DevOps to GitHub Enterprise Cloud. |
+| [6. Complete post-migration tasks](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/post-migration?view=azure-devops) | best-practices | 0.65 | The post-migration page outlines concrete, product-specific recommendations for what to do after ELM cutover: validating the GitHub repository, restoring branch protections/rulesets, reclaiming mannequins, and preparing teams to use GitHub as the system of record. These are actionable DO/DO NOT style steps tailored to this migration scenario, fitting best-practices. |
 | [About branching strategies](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/branching-strategies-with-tfvc?view=azure-devops) | architecture-patterns | 0.65 | Provides TFVC-specific branching strategies and when to use them for different team sizes and structures, which is design-pattern guidance tailored to this product. |
 | [About pull requests](https://learn.microsoft.com/en-us/azure/devops/repos/git/about-pull-requests?view=azure-devops) | security | 0.65 | Discusses pull request permissions and guidelines; includes Azure DevOps-specific permission behaviors and policy interactions. |
 | [Add](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/add-command?view=azure-devops) | integrations | 0.65 | Documents tf add behavior and parameters; product-specific CLI usage that underpins automated integrations and scripts. |
@@ -193,6 +203,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Authenticate with Git Credential Manager](https://learn.microsoft.com/en-us/azure/devops/repos/git/set-up-credential-managers?view=azure-devops) | security | 0.65 | Describes using Git Credential Manager with Azure Repos and GitHub, including supported identity types (Microsoft account, Entra ID) and MFA/2FA behavior. This is product-specific authentication configuration and secure access pattern information. |
 | [Azure Repos with Microsoft Teams](https://learn.microsoft.com/en-us/azure/devops/repos/integrations/repos-teams?view=azure-devops) | integrations | 0.65 | Covers the Azure Repos app for Microsoft Teams, including supported repo types and the lack of GitHub integration. This is specific integration behavior and configuration between Azure Repos and Teams. |
 | [Azure Repos with Slack](https://learn.microsoft.com/en-us/azure/devops/repos/integrations/repos-slack?view=azure-devops) | integrations | 0.65 | Describes using the Azure Repos app for Slack to subscribe to specific repository events (pushes, check-ins, PR lifecycle). This is a concrete product integration pattern between Azure Repos and Slack, beyond generic conceptual content. |
+| [Billing for GitHub Advanced Security](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-billing?view=azure-devops) | limits-quotas | 0.65 | Contains specific, non-obvious billing rules: each active committer to at least one enabled repo consumes a license; an active committer is defined as present in a push within the last 90 days; billed monthly to the associated Azure subscription. These are precise, product-specific quantitative rules that function as usage limits/quotas for licensing. |
 | [Branch](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/branch-command?view=azure-devops) | integrations | 0.65 | Describes tf branch semantics and usage; includes product-specific command parameters and behavior for automation. |
 | [Checkin](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/checkin-command?view=azure-devops) | integrations | 0.65 | Details tf checkin behavior and parameters; core CLI integration point with product-specific options. |
 | [Checkout (or Edit)](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/checkout-or-edit-command?view=azure-devops) | integrations | 0.65 | Documents tf checkout/edit semantics and parameters; specific to TFVC CLI usage. |
@@ -226,7 +237,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Changeset](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/changeset-command?view=azure-devops) | integrations | 0.60 | Covers tf changeset options and attributes; product-specific CLI reference useful for tooling and automation. |
 | [Clean up files when users leave](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/clean-up-files-when-users-leave?view=azure-devops) | best-practices | 0.60 | Admin guidance for disposing of a departing member’s files; likely includes specific TFVC steps and edge cases, fitting product-specific operational best practices. |
 | [Complete pull requests](https://learn.microsoft.com/en-us/azure/devops/repos/git/complete-pull-requests?view=azure-devops) | best-practices | 0.60 | Describes completion options, auto-completion, and revert/abandon flows—detailed PR lifecycle behaviors specific to Azure Repos. |
-| [Copilot Autofix for code security alerts](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-autofix?view=azure-devops) | security | 0.60 | Explains how to use Copilot Autofix for remediation of code and dependency vulnerabilities in GitHub Advanced Security for Azure DevOps. While focused on remediation workflow, it likely includes product-specific behavior, prerequisites, and security-related usage patterns for alerts, which are not generic Copilot concepts. |
 | [Create repo - CLI](https://learn.microsoft.com/en-us/azure/devops/repos/git/share-your-code-in-git-cmdline?view=azure-devops) | integrations | 0.60 | Shows command-line integration between Git and Azure DevOps via Azure CLI; likely includes specific CLI parameters and patterns unique to Azure Repos. |
 | [Dir](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/dir-command?view=azure-devops) | integrations | 0.60 | tf dir command reference; includes parameters and behaviors for querying TFVC server contents, useful for automation. |
 | [Migrate from Subversion (SVN) to Git](https://learn.microsoft.com/en-us/azure/devops/repos/git/perform-migration-from-svn-to-git?view=azure-devops) | decision-making | 0.60 | Provides concrete guidance on when to choose tip-only vs history-preserving migrations from Subversion to Git in Azure DevOps, including trade-offs and recommended approaches. This is migration decision-making rather than a generic overview. |
@@ -267,12 +277,12 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Understand dates in Git](https://learn.microsoft.com/en-us/azure/devops/repos/git/git-dates?view=azure-devops) | 0.35 | Explains Git author vs commit dates and commands like git log; mostly generic Git behavior, not Azure-specific expert configuration. |
 | [View and manage past versions](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/view-manage-past-versions?view=azure-devops) | 0.35 | Overview of viewing/managing past versions; mostly conceptual and navigational without expert-only specifics. |
 | [View changes using annotate](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/view-file-changes-using-annotate?view=azure-devops) | 0.35 | Annotate/blame usage in Visual Studio; generic version-control feature usage. |
-| [6. Complete post-migration tasks](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/post-migration?view=azure-devops) | 0.30 | Post-migration activities like validating repositories, reviewing branch rulesets, and reclaiming mannequins are described at a procedural level without detailed configuration tables, limits, or error mappings; it reads more as a checklist/tutorial than expert reference content. |
 | [Change the default branch](https://learn.microsoft.com/en-us/azure/devops/repos/git/change-default-branch?view=azure-devops) | 0.30 | How-to steps for changing default branch; no config tables, limits, or product-specific error/decision matrices. |
 | [Check in your work](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/check-your-work-team-codebase?view=azure-devops) | 0.30 | How-to for checking in work via Visual Studio; no numeric limits, config tables, error-code mappings, or product-specific decision/security details. |
 | [Commit, share, and sync your code](https://learn.microsoft.com/en-us/azure/devops/repos/git/gitquickstart?view=azure-devops) | 0.30 | Step-by-step tutorial for basic Git operations with Visual Studio; no configuration matrices, limits, or product-specific troubleshooting. |
 | [Compare files](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/compare-files?view=azure-devops) | 0.30 | Explains how to compare files; generic feature usage without product-specific limits or configuration references. |
 | [Compare folders](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/compare-folders?view=azure-devops) | 0.30 | Folder comparison UI usage; no configuration matrices, limits, or troubleshooting mappings. |
+| [Copilot Autofix for code security alerts](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-autofix?view=azure-devops) | 0.30 | Describes how to use Copilot Autofix for code security alerts conceptually (generate fix, review, open PR). From the summary, it appears to be workflow/tutorial content without specific configuration parameters, error codes, or product-specific settings tables. |
 | [Copy changes with cherry-pick](https://learn.microsoft.com/en-us/azure/devops/repos/git/cherry-pick?view=azure-devops) | 0.30 | Cherry-pick usage tutorial; no product-specific configuration schema, limits, or troubleshooting mappings. |
 | [Create a readme](https://learn.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops) | 0.30 | Provides general tips on writing README files (audiences, Markdown usage). This is generic documentation and communication advice without Azure DevOps–specific configuration, limits, or troubleshooting details. |
 | [Delete or restore](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/delete-restore-files-folders?view=azure-devops) | 0.30 | Describes delete/restore operations; no expert-only limits, security matrices, or detailed troubleshooting content. |

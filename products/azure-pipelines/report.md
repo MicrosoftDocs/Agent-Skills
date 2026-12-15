@@ -1,18 +1,18 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   security: 'Securing Azure Pipelines: auth for agents and service connections, secrets/Key
     Vault, permissions and approvals, artifact/repo protection, policy/compliance
     checks, and secure YAML practices.'
-  configuration: 'Configuring Azure Pipelines: agents, triggers, variables, environments,
-    YAML schema, and detailed setup for built-in tasks, deployments, artifacts, and
-    test/analytics behavior.'
+  configuration: 'Configuring Azure Pipelines: agents, triggers, environments, variables,
+    jobs/stages, YAML schema, and detailed setup for built-in tasks, artifacts, deployments,
+    and test/analytics behavior.'
+  limits-quotas: Limits, quotas, and concurrency for Microsoft/GitHub-hosted agents,
+    parallel jobs, run retention, large Universal Packages, and tracking agent image
+    deprecations.
   decision-making: 'Guidance on choosing GitHub-hosted agents and planning migrations:
     from Jenkins, from Classic to YAML pipelines, and from retiring Azure Pipelines
     tasks.'
-  limits-quotas: 'Managing Azure Pipelines capacity: hosted agent image lifecycle,
-    agent pool concurrency, parallel job limits, large package handling, and run retention
-    configuration.'
   deployment: 'Deploying apps and packages with Azure Pipelines: configuring agents,
     containers, artifacts, classic releases, databases, and Kubernetes/VM/web app
     deployments.'
@@ -31,15 +31,15 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Pipelines development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  configuring YAML pipelines, agents, service connections, Key Vault secrets, or web/Kubernetes
-  deployments, and other Azure Pipelines related development tasks. Not for Azure
-  DevOps (use azure-devops), Azure Boards (use azure-boards), Azure Repos (use azure-repos),
-  Azure Test Plans (use azure-test-plans).
-use_when: Use when configuring YAML pipelines, agents, service connections, Key Vault
-  secrets, or web/Kubernetes deployments, and other Azure Pipelines related development
-  tasks.
-confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use azure-boards),
-  Azure Repos (use azure-repos), Azure Test Plans (use azure-test-plans).
+  configuring YAML pipelines, GitHub-hosted agents, service connections, Key Vault
+  secrets, or web app/Kubernetes deployments, and other Azure Pipelines related development
+  tasks. Not for Azure DevOps (use azure-devops), Azure Test Plans (use azure-test-plans),
+  Azure Boards (use azure-boards), Azure Repos (use azure-repos).
+use_when: Use when configuring YAML pipelines, GitHub-hosted agents, service connections,
+  Key Vault secrets, or web app/Kubernetes deployments, and other Azure Pipelines
+  related development tasks.
+confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Test Plans (use
+  azure-test-plans), Azure Boards (use azure-boards), Azure Repos (use azure-repos).
 ---
 # Azure Pipelines Crawl Report
 
@@ -48,13 +48,13 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 - **Total Pages**: 579
 - **Fetched**: 579
 - **Fetch Failed**: 0
-- **Classified**: 518
-- **Unclassified**: 61
+- **Classified**: 519
+- **Unclassified**: 60
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 578
+- **Updated Pages**: 6
+- **Unchanged**: 573
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-pipelines/azure-pipelines.csv`
 
@@ -68,17 +68,27 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | decision-making | 4 | 0.7% |
 | deployment | 51 | 8.8% |
 | integrations | 25 | 4.3% |
-| limits-quotas | 6 | 1.0% |
+| limits-quotas | 7 | 1.2% |
 | security | 44 | 7.6% |
 | troubleshooting | 8 | 1.4% |
-| *(Unclassified)* | 61 | 10.5% |
+| *(Unclassified)* | 60 | 10.4% |
 
 ## Changes
 
 ### Updated Pages
 
-- [Deprecation schedule](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/hosted-deprecation-schedule?view=azure-devops)
-  - Updated: 2026-10-30T22:08:00.000Z → 2026-10-31T08:00:00.000Z
+- [About agents & agent pools](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops)
+  - Updated: 2026-08-18T08:00:00.000Z → 2026-11-13T08:00:00.000Z
+- [Microsoft-hosted agents](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/hosted?view=azure-devops)
+  - Updated: 2026-10-06T08:00:00.000Z → 2026-11-09T08:00:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/github-hosted-faq?view=azure-devops)
+  - Updated: 2026-08-17T17:49:00.000Z → 2026-11-10T19:02:00.000Z
+- [Node.js runners](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/nodejs-runners?view=azure-devops)
+  - Updated: 2026-09-14T22:04:00.000Z → 2026-11-18T21:48:00.000Z
+- [Task types & usage](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/tasks?view=azure-devops)
+  - Updated: 2026-10-28T08:00:00.000Z → 2026-11-13T08:00:00.000Z
+- [resources.webhooks.webhook](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/resources-webhooks-webhook?view=azure-pipelines)
+  - Updated: 2026-09-23T08:00:00.000Z → 2026-11-27T08:00:00.000Z
 
 ## Classified Pages
 
@@ -399,7 +409,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | [resources.containers.container.trigger](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/resources-containers-container-trigger?view=azure-pipelines) | configuration | 0.80 | resources.containers.container.trigger schema with allowed values (none, true, tag filters); specific configuration syntax. |
 | [resources.packages.package](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/resources-packages-package?view=azure-pipelines) | configuration | 0.80 | resources.packages.package schema with fields for NuGet/npm GitHub packages; detailed configuration parameters. |
 | [resources.pipelines.pipeline.trigger.branches](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/resources-pipelines-pipeline-trigger-branches?view=azure-pipelines) | configuration | 0.80 | resources.pipelines.pipeline.trigger.branches schema with include/exclude lists; detailed configuration. |
-| [resources.webhooks.webhook](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/resources-webhooks-webhook?view=azure-pipelines) | configuration | 0.80 | resources.webhooks.webhook schema with fields for endpoint, filters, secrets; detailed configuration. |
 | [schedules.cron](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/schedules-cron?view=azure-pipelines) | configuration | 0.80 | schedules.cron schema describing cron field usage and related options; detailed configuration. |
 | [stages.template](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/stages-template?view=azure-pipelines) | configuration | 0.80 | stages.template schema describing template inclusion syntax and parameters; configuration details. |
 | [steps.reviewApp](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/steps-review-app?view=azure-pipelines) | configuration | 0.80 | Defines YAML inputs and behavior for reviewApp step, including how PRs deploy to dynamic environments; these are specific configuration options. |
@@ -437,7 +446,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | [Logging commands](https://learn.microsoft.com/en-us/azure/devops/pipelines/scripts/logging-commands?view=azure-devops) | integrations | 0.78 | The page documents Azure Pipelines logging command syntax and behavior (e.g., ##vso commands, parameters, and effects) that are product-specific integration patterns between scripts and the Azure Pipelines agent. It includes concrete command names, parameter names, and usage patterns that go beyond generic knowledge and are needed for agents to interact programmatically with the service. |
 | [ManualIntervention@8](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-intervention-v8?view=azure-pipelines) | configuration | 0.78 | Documents inputs like instructions, timeout, approvers, and behavior for manual intervention, which are configuration parameters. |
 | [ManualValidation@1](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/manual-validation-v1?view=azure-pipelines) | configuration | 0.78 | Lists task inputs for manual validation (instructions, timeout, on-approval behavior), which are specific configuration options. |
-| [Microsoft-hosted agents](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/hosted?view=azure-devops) | limits-quotas | 0.78 | Microsoft-hosted agents documentation typically includes exact concurrent job limits, per-organization parallelism, timeouts, and sometimes per-image constraints (e.g., maximum job duration, disk space, or number of parallel jobs per plan). These are numeric, plan-specific limits that change over time and are not reliably known from pretraining, matching the limits-quotas criteria. |
 | [PackerBuild@0](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/packer-build-v0?view=azure-pipelines) | configuration | 0.78 | PackerBuild@0 task reference defines task-specific inputs and options (e.g., template paths, variables, Azure connections) with exact parameter names and behaviors, fitting configuration expert knowledge. |
 | [PublishPipelineMetadata@0](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/publish-pipeline-metadata-v0?view=azure-pipelines) | configuration | 0.78 | Reference for a specific pipeline task with detailed input parameters and usage constraints, which are concrete configuration options unique to this task. |
 | [PublishToAzureServiceBus@0](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/publish-to-azure-service-bus-v0?view=azure-pipelines) | configuration | 0.78 | Task reference pages for Azure Pipelines typically include a full YAML schema and parameter tables (e.g., connection type, queue/topic names, message body options, timeouts, booleans) with allowed values and defaults. These are product-specific configuration options that an LLM is unlikely to know precisely from training, matching the configuration sub-skill criteria. |
@@ -467,6 +475,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | [postRouteTrafficHook](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/post-route-traffic-hook?view=azure-pipelines) | configuration | 0.78 | YAML schema for postRouteTrafficHook with timing/monitoring semantics is configuration-specific. |
 | [preDeployHook](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/pre-deploy-hook?view=azure-pipelines) | configuration | 0.78 | Defines YAML fields for preDeployHook used before deployment, which are configuration options. |
 | [resources.webhooks](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/resources-webhooks?view=azure-pipelines) | configuration | 0.78 | resources.webhooks schema listing webhook resources; specific configuration structure. |
+| [resources.webhooks.webhook](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/resources-webhooks-webhook?view=azure-pipelines) | configuration | 0.78 | The YAML schema page for resources.webhooks.webhook documents product-specific configuration parameters (such as required fields, allowed values, and structure) for defining webhook resources in Azure DevOps pipelines. This is detailed schema/configuration information that isn't generally known from training and fits the configuration sub-skill type. |
 | [resources.webhooks.webhook.filters](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/resources-webhooks-webhook-filters?view=azure-pipelines) | configuration | 0.78 | resources.webhooks.webhook.filters schema describing list of filters; configuration parameters. |
 | [routeTrafficHook](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/route-traffic-hook?view=azure-pipelines) | configuration | 0.78 | YAML schema for routeTrafficHook with specific usage in deployment strategies is configuration detail. |
 | [IISWebAppDeployment@1](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/iisweb-app-deployment-v1?view=azure-pipelines) | configuration | 0.77 | Documents MSDeploy-related inputs and IIS site/app pool options for IISWebAppDeployment@1, which are configuration details. |
@@ -482,6 +491,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | [gulp@1](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/gulp-v1?view=azure-pipelines) | configuration | 0.76 | Provides gulp@1 task parameters, flags, and defaults specific to Azure Pipelines, which are configuration details. |
 | [Anaconda](https://learn.microsoft.com/en-us/azure/devops/pipelines/ecosystems/anaconda?view=azure-devops) | integrations | 0.75 | Covers how to configure Azure Pipelines to work with Anaconda environments, including environment setup commands and pipeline configuration details that are specific to this integration. |
 | [Azure Resource Manager service connection](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/connect-to-azure?view=azure-devops) | security | 0.75 | The page explains how to use Azure Resource Manager service connections, including who can disable them and how pipelines authenticate to Azure resources like Key Vault and App Service. This is product-specific security and identity configuration guidance (service connection behavior, permissions, and secure deployment flows) rather than a generic overview. |
+| [Microsoft-hosted agents](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/hosted?view=azure-devops) | limits-quotas | 0.75 | Microsoft-hosted agents documentation typically includes detailed tables of available images, concurrent job limits per organization, timeouts, and other numeric constraints specific to Azure DevOps Services. These are exact limits and quotas that change over time and are not reliably known from training data. |
 | [Secure agents, projects, and containers](https://learn.microsoft.com/en-us/azure/devops/pipelines/security/misc?view=azure-devops) | security | 0.75 | Page provides concrete, product-specific security recommendations for Azure Pipelines (e.g., how to secure agents, projects, repositories, and containers, and how to configure access and isolation). This fits the security sub-skill as it contains Azure DevOps–specific secure configuration patterns rather than generic security concepts. |
 | [Slack](https://learn.microsoft.com/en-us/azure/devops/pipelines/integrations/slack?view=azure-devops) | integrations | 0.75 | Describes using the Azure Pipelines Slack app, managing subscriptions, and supported events; includes product-specific configuration options and constraints (e.g., service-only availability). |
 | [Define container jobs](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/container-phases?view=azure-devops) | configuration | 0.74 | Page describes detailed, product-specific configuration for running Azure Pipelines jobs in containers (e.g., container image syntax, service containers, container-specific job settings, and YAML schema fields). These are concrete configuration parameters and patterns unique to Azure Pipelines rather than generic container concepts. |
@@ -493,7 +503,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | [Specify demands](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/pool-demands?view=azure-pipelines) | configuration | 0.72 | This is a schema reference page for the pool.demands property in Azure Pipelines YAML. Such pages enumerate specific configuration keys, allowed values, and semantics for how demands are expressed and evaluated for private agent pools. These details (exact property names, structure, and behavior) are product-specific configuration knowledge that an LLM is unlikely to fully infer without the documentation. |
 | [.NET Core](https://learn.microsoft.com/en-us/azure/devops/pipelines/ecosystems/dotnet-core?view=azure-devops) | integrations | 0.70 | Contains Azure Pipelines YAML/task snippets and product-specific configuration patterns for building, testing, and deploying .NET Core projects (e.g., specific tasks, inputs, and pipeline structures), which are integration/coding patterns beyond generic CI knowledge. |
 | [.NET Framework](https://learn.microsoft.com/en-us/azure/devops/pipelines/apps/aspnet/build-aspnet-4?view=azure-devops) | integrations | 0.70 | Provides Azure Pipelines configuration and task usage specific to building ASP.NET .NET Framework apps, including product-specific YAML/classic task parameters and patterns, which qualify as integration/coding patterns. |
-| [About agents & agent pools](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops) | configuration | 0.70 | The agents page includes product-specific details about different agent types, how jobs are run, and configuration options unique to Azure Pipelines agents (such as capabilities, demands, and agent pools). These are concrete, implementation-focused settings rather than just conceptual overview, fitting the configuration sub-skill. It doesn’t primarily focus on limits, patterns, or troubleshooting. |
 | [Access Azure DevOps with Microsoft Entra workload identity](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/add-devops-entra-service-connection?view=azure-devops) | security | 0.70 | The page describes creating an Azure DevOps service connection using Microsoft Entra workload identity federation. This involves product-specific security configuration: service connection types, Entra workload identity/federated credential setup, and how service principals or managed identities are authorized to access Azure DevOps without PATs. These are concrete, product-specific auth and RBAC-style configurations that qualify as expert security knowledge. |
 | [Azure SQL database](https://learn.microsoft.com/en-us/azure/devops/pipelines/targets/azure-sqldb?view=azure-devops) | deployment | 0.70 | Task-focused deployment article with Azure SQL–specific pipeline configuration, task names, and parameters that go beyond generic CI/CD knowledge. |
 | [Azure Web Apps architecture](https://learn.microsoft.com/en-us/azure/devops/pipelines/architectures/devops-pipelines-azure-web-apps-architecture?view=azure-devops) | architecture-patterns | 0.70 | Provides Azure Web Apps–specific CI/CD architecture patterns using Azure Pipelines, focusing on when and how to deploy web apps via this service. |
@@ -516,6 +525,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | [Enable Test Impact Analysis (TIA)](https://learn.microsoft.com/en-us/azure/devops/pipelines/test/test-impact-analysis?view=azure-devops) | best-practices | 0.70 | TIA article generally documents enabling flags, task parameters, and constraints (e.g., supported test types, branch conditions) that are product-specific and actionable best practices. |
 | [Enable flaky test management](https://learn.microsoft.com/en-us/azure/devops/pipelines/test/flaky-test-management?view=azure-devops) | best-practices | 0.70 | Flaky test management is an Azure Pipelines feature; documentation typically includes how to mark tests flaky, UI locations, and behavior rules, which are product-specific practices and configurations. |
 | [Expressions](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/expressions?view=azure-devops) | configuration | 0.70 | Explains expression syntax, evaluation rules, and usage; these are product-specific configuration semantics. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/github-hosted-faq?view=azure-devops) | limits-quotas | 0.70 | A FAQ for GitHub-hosted agents commonly covers concurrent job limits, runtime timeouts, storage or log size constraints, and other numeric restrictions specific to this integration. These are expert, product-specific limits and quotas rather than conceptual guidance. |
 | [GitHub Enterprise Server](https://learn.microsoft.com/en-us/azure/devops/pipelines/repos/github-enterprise?view=azure-devops) | deployment | 0.70 | Differentiates scenarios based on network reachability and agent type; effectively a deployment support matrix with product-specific constraints. |
 | [GitHub-hosted agents (PAYG)](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/github-hosted?view=azure-devops) | decision-making | 0.70 | GitHub-hosted agents (PAYG) documentation describes specific VM configurations, per-minute billing rates by OS/size, and guidance on when to use these agents versus Microsoft-hosted ones. This provides quantified trade-offs and selection guidance between options, matching decision-making with embedded numeric constraints. |
 | [Grant version control permissions to the build service](https://learn.microsoft.com/en-us/azure/devops/pipelines/scripts/git-commands?view=azure-devops) | integrations | 0.70 | Explains how Git commands behave on Microsoft-hosted vs self-hosted agents, including authentication and checkout details; these are integration patterns and environment-specific behaviors. |
@@ -526,7 +536,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | [Migrate Classic pipelines to YAML](https://learn.microsoft.com/en-us/azure/devops/pipelines/release/from-classic-pipelines?view=azure-devops) | decision-making | 0.70 | Migration guidance from Classic to YAML; includes which pipeline types can be exported, limitations (e.g., release pipelines), and likely decision points on how to restructure pipelines. |
 | [Migrate from Jenkins](https://learn.microsoft.com/en-us/azure/devops/pipelines/migrate/from-jenkins?view=azure-devops) | decision-making | 0.70 | Migration guide comparing Jenkins and Azure Pipelines; likely includes mapping of concepts, configuration differences, and recommendations for when/how to move workloads. |
 | [Migrate from Travis](https://learn.microsoft.com/en-us/azure/devops/pipelines/migrate/from-travis?view=azure-devops) | deployment | 0.70 | Page provides concrete, product-specific mapping from .travis.yml to azure-pipelines.yml (e.g., how Travis language, matrix, build, test, and deployment settings translate to Azure Pipelines syntax and features). This is expert, migration-focused deployment knowledge that includes detailed configuration patterns unique to Azure Pipelines and not just generic CI/CD concepts. |
-| [Node.js runners](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/nodejs-runners?view=azure-devops) | configuration | 0.70 | Page documents exactly which Node.js versions are shipped with the Azure Pipelines agent, including deprecation/removal timelines and the presence of Node.js 24. These are product-specific configuration details and version constraints that change over time and are unlikely to be reliably known from training data, fitting the configuration category best. |
+| [Node.js runners](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/nodejs-runners?view=azure-devops) | configuration | 0.70 | The page describes which Node.js versions are shipped with the Azure Pipelines agent, including deprecation/removal dates and guidance for task authors to update to Node.js 24. These are product-specific configuration details (available runtimes, version support timelines) that an LLM would not reliably know from training. |
 | [Pipeline completion triggers](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/pipeline-triggers?view=azure-devops) | configuration | 0.70 | Details how to define pipeline triggers based on other pipelines’ completion, including YAML schema/parameters unique to Azure Pipelines. |
 | [Pipeline options for Git repositories](https://learn.microsoft.com/en-us/azure/devops/pipelines/repos/pipeline-options-for-git?view=azure-devops) | configuration | 0.70 | Describes multiple options under Get Sources, including advanced settings; this page typically lists specific option names and behaviors, fitting configuration reference. |
 | [Provision agents for deployment groups](https://learn.microsoft.com/en-us/azure/devops/pipelines/release/deployment-groups/howto-provision-deployment-group-agents?view=azure-devops) | deployment | 0.70 | Provides OS-specific commands and configuration steps for installing Azure Pipelines deployment agents in deployment groups. |
@@ -547,6 +557,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | [Specify conditions](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/conditions?view=azure-devops) | configuration | 0.70 | Details condition syntax and usage in YAML, including specific keywords and expression patterns unique to Azure Pipelines. |
 | [Subversion](https://learn.microsoft.com/en-us/azure/devops/pipelines/repos/subversion?view=azure-devops) | deployment | 0.70 | Specifies that YAML pipelines do not work with Subversion and distinguishes hosted vs self-hosted agent scenarios, a deployment support/constraints matrix. |
 | [Task retirement announcement](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/task-retirement?view=azure-devops) | decision-making | 0.70 | A task retirement announcement page lists specific tasks, their retirement dates, removal dates, and recommended replacement tasks. It provides concrete timelines and explicit mapping from old to new tasks, helping users decide when and how to migrate. This is expert, product-specific guidance for choosing replacement tasks and planning upgrades, which aligns with the decision-making sub-skill (migration considerations and upgrade paths with specific schedules). |
+| [Task types & usage](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/tasks?view=azure-devops) | configuration | 0.70 | The page describes detailed, product-specific configuration of Azure Pipelines tasks: task inputs, conditions (such as `condition`, `continueOnError`, `enabled`), how tasks are defined and referenced, and schema-related details. These are concrete configuration options and behavior patterns unique to Azure Pipelines rather than generic concepts, fitting the configuration sub-skill type. |
 | [Templates](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates?view=azure-devops) | best-practices | 0.70 | Contains product-specific guidance on structuring and reusing YAML templates (e.g., template types, parameterization, inclusion patterns, security considerations) that go beyond generic CI/CD knowledge and represent concrete, Azure DevOps–specific patterns and gotchas. |
 | [Types of triggers](https://learn.microsoft.com/en-us/azure/devops/pipelines/build/triggers?view=azure-devops) | configuration | 0.70 | The page describes detailed YAML and classic pipeline trigger configuration, including specific trigger types, syntax, and parameters unique to Azure Pipelines. These are product-specific configuration options (e.g., how to define CI, scheduled, and PR triggers) that go beyond generic CI/CD knowledge and match the configuration sub-skill criteria. |
 | [Universal Packages](https://learn.microsoft.com/en-us/azure/devops/pipelines/artifacts/universal-packages?view=azure-devops) | limits-quotas | 0.70 | Explicitly states package size limit (up to 4 TiB) and covers Universal Package task usage; the size constraint is a concrete quota. |
@@ -633,13 +644,13 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | [Pipeline run sequence](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/runs?view=azure-devops) | 0.35 | Describes lifecycle of pipeline runs and behavior; may include some guidance but not organized as troubleshooting or detailed config reference. |
 | [Python to web app](https://learn.microsoft.com/en-us/azure/devops/pipelines/ecosystems/python-webapp?view=azure-devops) | 0.35 | Tutorial for CI/CD of Python web apps to App Service; mostly procedural without detailed configuration matrices or product-specific constraints. |
 | [Use approvals and gates](https://learn.microsoft.com/en-us/azure/devops/pipelines/release/deploy-using-approvals?view=azure-devops) | 0.35 | Tutorial-style content on using approvals and gates; likely step-by-step rather than a configuration or limits reference. |
+| [About agents & agent pools](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops) | 0.30 | General explanation of what agents are and types of agents; summary does not indicate specific limits, configuration tables, error codes, or product-specific settings beyond conceptual usage. |
 | [Artifacts in Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/artifacts/artifacts-overview?view=azure-devops) | 0.30 | Overview of artifacts; mostly conceptual description of capabilities without deep configuration details. |
 | [Build multiple branches](https://learn.microsoft.com/en-us/azure/devops/pipelines/build/ci-build-git?view=azure-devops) | 0.30 | Tutorial-style CI trigger setup; summary doesn’t indicate numeric limits, config tables, or error-code mappings. |
 | [Create & manage agent pools](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/pools-queues?view=azure-devops) | 0.30 | Organizational concept for agent pools; summary doesn’t indicate numeric limits, config tables, or error mappings. |
 | [Create Classic pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/release/create-classic-pipelines?view=azure-devops) | 0.30 | Step-by-step Classic pipeline creation; mostly procedural without deep config matrices or limits. |
 | [Deploy a virtual machine scale set](https://learn.microsoft.com/en-us/azure/devops/pipelines/apps/cd/azure/deploy-virtual-scale-set-java?view=azure-devops) | 0.30 | Tutorial-style VM scale set deployment; likely step-by-step CLI and pipeline example without detailed config matrices or product-specific constraints. |
 | [Deploy from multiple branches](https://learn.microsoft.com/en-us/azure/devops/pipelines/release/deploy-multiple-branches?view=azure-devops) | 0.30 | The page is a how-to/tutorial for configuring classic release pipelines to deploy different branches to different stages. It describes steps and UI actions but does not present product-specific limits, configuration parameter tables, error-code-based troubleshooting, or quantified decision criteria. The content is procedural rather than expert reference material, so it does not meet any sub-skill type’s detection criteria. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/github-hosted-faq?view=azure-devops) | 0.30 | FAQ pages often mix conceptual and procedural content; based on the summary, this one focuses on preview status and general questions about GitHub-hosted agents without clear indication of detailed limits, configuration tables, or error-code-based troubleshooting. Lacking evidence of specific numeric limits, config parameters, or error mappings, it doesn’t meet the expert-knowledge criteria. |
 | [File matching patterns](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/file-matching-patterns?view=azure-devops) | 0.30 | Reference for file matching patterns is largely generic globbing behavior; not focused on Azure-specific limits, configs, or error codes beyond what an LLM likely already knows. |
 | [Node.js tutorial](https://learn.microsoft.com/en-us/azure/devops/pipelines/ecosystems/nodejs-tutorial?view=azure-devops) | 0.30 | Step-by-step tutorial to build and deploy a Node.js app; mainly workflow guidance without detailed config tables, limits, or product-specific error mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/devops/pipelines/ecosystems/kubernetes/deploy?view=azure-devops) | 0.30 | Appears to be a how-to/tutorial style page on deploying to Kubernetes with Azure Pipelines. From the summary, it focuses on using specific tasks and service connections, but does not clearly indicate detailed configuration parameter tables, limits, error-code-based troubleshooting, or deployment matrices with tier-specific constraints. Likely general guidance and examples rather than expert-knowledge reference content. |
@@ -662,7 +673,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | [Overview](https://learn.microsoft.com/en-us/azure/devops/pipelines/overview-azure?view=azure-devops) | 0.20 | High-level overview of deploying to Azure services; summary suggests conceptual/marketing orientation. |
 | [PHP](https://learn.microsoft.com/en-us/azure/devops/pipelines/ecosystems/php?view=azure-devops) | 0.20 | Primarily a step-by-step tutorial for building and deploying PHP apps with Azure Pipelines; it does not emphasize product-specific configuration tables, limits, or error mappings beyond what an LLM is likely to know from general CI/CD patterns. |
 | [Release pipelines overview](https://learn.microsoft.com/en-us/azure/devops/pipelines/release/?view=azure-devops) | 0.20 | High-level overview of classic release pipelines; primarily conceptual without detailed configuration tables or constraints. |
-| [Task types & usage](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/tasks?view=azure-devops) | 0.20 | This page describes task types and usage conceptually (what tasks are, how they fit into jobs, basic usage). It doesn’t appear to be a parameter or limits reference, nor a troubleshooting or best-practices guide with product-specific gotchas. It’s primarily conceptual guidance that an LLM can infer from general knowledge of Azure Pipelines. |
 | [View pipeline history (Classic)](https://learn.microsoft.com/en-us/azure/devops/pipelines/release/history?view=azure-devops) | 0.20 | How to view Classic pipeline history; navigation/usage content without expert-level configuration or limits. |
 | [Key concepts](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/key-pipelines-concepts?view=azure-devops) | 0.10 | Conceptual explanation of key Azure Pipelines concepts; describes terms and components but not detailed limits, configuration matrices, or error-resolution mappings. |
 | [Sign up for Azure Pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/pipelines-sign-up?view=azure-devops) | 0.10 | Sign-up/get-started page for Azure Pipelines; focuses on account creation and basic onboarding without product-specific limits, configuration tables, error codes, or decision matrices. |

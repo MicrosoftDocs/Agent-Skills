@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-18'
+generated_at: '2026-12-15'
 category_descriptions:
   configuration: Configuring Azure Advisor alerts, digests, and recommendation states
     via portal, ARM/Bicep, tags, and workbooks to control how and when recommendations
@@ -36,13 +36,13 @@ confusable_not_for: Not for Cost Management (use azure-cost-management), Azure M
 - **Total Pages**: 33
 - **Fetched**: 33
 - **Fetch Failed**: 0
-- **Classified**: 24
-- **Unclassified**: 9
+- **Classified**: 23
+- **Unclassified**: 10
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 33
+- **Updated Pages**: 1
+- **Unchanged**: 32
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-advisor/azure-advisor.csv`
 
@@ -53,12 +53,17 @@ confusable_not_for: Not for Cost Management (use azure-cost-management), Azure M
 | best-practices | 9 | 27.3% |
 | configuration | 6 | 18.2% |
 | decision-making | 5 | 15.2% |
-| integrations | 2 | 6.1% |
+| integrations | 1 | 3.0% |
 | limits-quotas | 1 | 3.0% |
 | security | 1 | 3.0% |
-| *(Unclassified)* | 9 | 27.3% |
+| *(Unclassified)* | 10 | 30.3% |
 
 ## Changes
+
+### Updated Pages
+
+- [Advisor MCP Tools](https://learn.microsoft.com/en-us/azure/advisor/advisor-mcp-tools)
+  - Updated: 2026-06-01T22:08:00.000Z → 2026-11-17T23:10:00.000Z
 
 ## Classified Pages
 
@@ -66,7 +71,6 @@ confusable_not_for: Not for Cost Management (use azure-cost-management), Azure M
 |-----------|------|------------|--------|
 | [ARM template](https://learn.microsoft.com/en-us/azure/advisor/advisor-alerts-arm) | configuration | 0.75 | ARM template example for Advisor alerts will include JSON schema, property names, and allowed values for alert configuration, which are expert configuration details. |
 | [Bicep](https://learn.microsoft.com/en-us/azure/advisor/advisor-alerts-bicep) | configuration | 0.75 | Bicep-based alert creation implies concrete resource types, properties, and parameter names for Advisor alerts, which are product-specific configuration details. |
-| [Advisor MCP Tools](https://learn.microsoft.com/en-us/azure/advisor/advisor-mcp-tools) | integrations | 0.70 | Describes Azure Advisor MCP tools for AI agents, including how to query recommendations via MCP-compatible clients and apply rules to ARM/Terraform; this is a product-specific integration pattern between Advisor and MCP/AI tools, likely with specific tool commands or parameters. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/advisor/advisor-alerts-portal) | configuration | 0.70 | Shows how to create Advisor alerts based on activity log events with subscription/resource group scoping and alert configuration options; likely includes specific alert rule parameters and settings. |
 | [Cost](https://learn.microsoft.com/en-us/azure/advisor/advisor-reference-cost-recommendations) | best-practices | 0.70 | Page is a catalog of concrete, product-specific cost recommendations (e.g., which resources to right-size, shut down, or change SKUs). These are actionable DO/DO-NOT style guidelines unique to Azure Advisor rather than generic concepts, fitting best-practices. |
 | [Get recommendations in Azure Resource Graph](https://learn.microsoft.com/en-us/azure/advisor/advisor-azure-resource-graph) | integrations | 0.70 | Describes how Advisor data is exposed in Azure Resource Graph, including the specific table name (advisorresources) and schema for querying recommendations. This is a product-specific integration pattern with concrete data structures and query usage, fitting the integrations category. |
@@ -102,3 +106,4 @@ confusable_not_for: Not for Cost Management (use azure-cost-management), Azure M
 | [Use Azure Advisor resiliency reviews](https://learn.microsoft.com/en-us/azure/advisor/advisor-resiliency-reviews) | 0.20 | Describes resiliency reviews and their purpose in broad terms; no indication of detailed configuration parameters, limits, or decision matrices with quantified trade-offs. |
 | [What's new?](https://learn.microsoft.com/en-us/azure/advisor/advisor-release-notes) | 0.20 | Release notes summary page linking to updates, videos, and blogs; no indication of detailed limits, configs, error codes, or other structured expert knowledge per the defined categories. |
 | [What is Azure Advisor?](https://learn.microsoft.com/en-us/azure/advisor/advisor-overview) | 0.10 | High-level introduction and FAQ for Azure Advisor; no detailed limits, configuration tables, error codes, or product-specific numeric thresholds. |
+| [Advisor MCP Tools](https://learn.microsoft.com/en-us/azure/advisor/advisor-mcp-tools) | - | Page describes Azure Advisor MCP tools conceptually for AI agents; based on the summary, it doesn't list concrete configuration parameters, limits, error codes, or product-specific settings in tables or matrices, so none of the expert-knowledge sub-skill types apply. |

@@ -24,23 +24,21 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Best Practices | L33-L39 | Monitoring, securing, and tuning Azure Queue Storage: metrics/logging, alerts, encryption, access control, and performance/scalability patterns and checklists. |
-| Limits & Quotas | L40-L45 | Scalability and size limits for Azure Queue Storage, including max queues/messages, throughput, message size, and total storage constraints. |
-| Security | L46-L60 | Securing Queue Storage: Entra ID/RBAC/ABAC auth, portal/CLI/PowerShell access control, client-side encryption, passwordless migration, and security best practices. |
-| Configuration | L61-L66 | Setting up metrics, logs, and alerts for Azure Queue Storage, and understanding/using the collected monitoring data to troubleshoot performance and reliability issues. |
-| Integrations & Coding Patterns | L67-L75 | Client library how-tos for using Azure Queue Storage with .NET, Java, JavaScript, Python, and PowerShell, including setup, auth, CRUD operations, and common coding patterns. |
+| Best Practices | L33-L38 | Monitoring, securing, and tuning Azure Queue Storage: metrics/logging, alerts, encryption, access control, and performance/scalability patterns and checklists. |
+| Limits & Quotas | L39-L43 | Scalability and size limits for Azure Queue Storage, including max queues/messages, throughput, message size, and total storage constraints. |
+| Security | L44-L58 | Securing Queue Storage: Entra ID/RBAC/ABAC auth, portal/CLI/PowerShell access control, client-side encryption, passwordless migration, and security best practices. |
+| Configuration | L59-L64 | Setting up metrics, logs, and alerts for Azure Queue Storage, and understanding/using the collected monitoring data to troubleshoot performance and reliability issues. |
+| Integrations & Coding Patterns | L65-L73 | Client library how-tos for using Azure Queue Storage with .NET, Java, JavaScript, Python, and PowerShell, including setup, auth, CRUD operations, and common coding patterns. |
 
 ### Best Practices
 | Topic | URL |
 |-------|-----|
 | Best practices for monitoring Queue Storage | https://learn.microsoft.com/en-us/azure/storage/queues/queues-storage-monitoring-scenarios |
 | Apply security best practices to Queue Storage | https://learn.microsoft.com/en-us/azure/storage/queues/security-recommendations |
-| Performance and scalability checklist for queues | https://learn.microsoft.com/en-us/azure/storage/queues/storage-performance-checklist |
 
 ### Limits & Quotas
 | Topic | URL |
 |-------|-----|
-| Understand Azure Queue Storage scalability limits | https://learn.microsoft.com/en-us/azure/storage/queues/scalability-targets |
 | Understand Azure Queue Storage size limits | https://learn.microsoft.com/en-us/azure/storage/queues/storage-queues-introduction |
 
 ### Security

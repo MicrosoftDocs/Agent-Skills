@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   architecture-patterns: 'Designing Azure Route Server network topologies: dual-homed,
     multi-region, anycast, hub-spoke, NVAs, path selection, route injection, and routing
@@ -37,16 +37,16 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ## Summary
 
-- **Total Pages**: 33
-- **Fetched**: 33
+- **Total Pages**: 34
+- **Fetched**: 34
 - **Fetch Failed**: 0
 - **Classified**: 22
-- **Unclassified**: 11
+- **Unclassified**: 12
 
 ### Incremental Update
-- **New Pages**: 6
-- **Updated Pages**: 6
-- **Unchanged**: 21
+- **New Pages**: 1
+- **Updated Pages**: 0
+- **Unchanged**: 33
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-route-server/azure-route-server.csv`
 
@@ -54,39 +54,19 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 9 | 27.3% |
-| best-practices | 5 | 15.2% |
-| configuration | 3 | 9.1% |
-| limits-quotas | 2 | 6.1% |
-| security | 2 | 6.1% |
-| troubleshooting | 1 | 3.0% |
-| *(Unclassified)* | 11 | 33.3% |
+| architecture-patterns | 9 | 26.5% |
+| best-practices | 5 | 14.7% |
+| configuration | 3 | 8.8% |
+| limits-quotas | 2 | 5.9% |
+| security | 2 | 5.9% |
+| troubleshooting | 1 | 2.9% |
+| *(Unclassified)* | 12 | 35.3% |
 
 ## Changes
 
 ### New Pages
 
-- [Configure dual-stack Route Server - PowerShell (preview)](https://learn.microsoft.com/en-us/azure/route-server/tutorial-configure-route-server-nva-dual-stack-powershell)
-- [Enable IPv4/IPv6 dual-stack (preview)](https://learn.microsoft.com/en-us/azure/route-server/enable-route-server-dual-stack)
-- [Configure customer-controlled maintenance](https://learn.microsoft.com/en-us/azure/route-server/configure-customer-controlled-maintenance)
-- [View effective routes](https://learn.microsoft.com/en-us/azure/route-server/view-route-server-effective-routes)
-- [Configure dual-stack route maps - Portal (preview)](https://learn.microsoft.com/en-us/azure/route-server/route-maps-dual-stack-portal)
-- [Apply route maps to an NVA in a spoke](https://learn.microsoft.com/en-us/azure/route-server/route-maps-scenario-spoke-network-virtual-appliance)
-
-### Updated Pages
-
-- [Route Server FAQ](https://learn.microsoft.com/en-us/azure/route-server/route-server-faq)
-  - Updated: 2026-10-13T05:17:00.000Z → 2026-11-03T18:18:00.000Z
-- [About route maps](https://learn.microsoft.com/en-us/azure/route-server/route-maps-about)
-  - Updated: 2026-07-30T16:45:00.000Z → 2026-11-03T18:18:00.000Z
-- [Configure route maps](https://learn.microsoft.com/en-us/azure/route-server/route-maps-how-to)
-  - Updated: 2026-08-18T17:35:00.000Z → 2026-11-03T18:18:00.000Z
-- [Prepend routes](https://learn.microsoft.com/en-us/azure/route-server/route-maps-scenario-prepend-routes)
-  - Updated: 2026-07-30T16:45:00.000Z → 2026-11-03T18:18:00.000Z
-- [Tag routes with BGP communities](https://learn.microsoft.com/en-us/azure/route-server/route-maps-scenario-tag-bgp-communities)
-  - Updated: 2026-07-30T16:45:00.000Z → 2026-11-03T18:18:00.000Z
-- [Drop inbound routes](https://learn.microsoft.com/en-us/azure/route-server/route-maps-scenario-drop-inbound-routes)
-  - Updated: 2026-07-30T16:45:00.000Z → 2026-11-03T18:18:00.000Z
+- [About Integrated NVA](https://learn.microsoft.com/en-us/azure/route-server/about-integrated-network-virtual-appliances)
 
 ## Classified Pages
 
@@ -129,4 +109,5 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Enable IPv4/IPv6 dual-stack (preview)](https://learn.microsoft.com/en-us/azure/route-server/enable-route-server-dual-stack) | 0.30 | Portal-based how-to for enabling dual-stack mode; summary suggests procedural steps rather than detailed limits, configuration matrices, or specialized troubleshooting. |
 | [Monitor Route Server](https://learn.microsoft.com/en-us/azure/route-server/monitor-route-server) | 0.30 | The page describes how to monitor Azure Route Server with Azure Monitor and interpret metrics. This is primarily procedural/observability guidance without clear evidence of configuration parameter tables, numeric limits, or product-specific error/diagnostic mappings; it reads more like a monitoring tutorial than a configuration, limits, or troubleshooting reference. |
 | [Peer Route Server with NVA](https://learn.microsoft.com/en-us/azure/route-server/peer-route-server-with-virtual-appliance) | 0.30 | Tutorial-style walkthrough for deploying Route Server and configuring BGP peering with an NVA. Based on the description, it focuses on step-by-step setup and verification rather than product-specific limits, configuration matrices, or detailed troubleshooting with error codes. Lacks clear evidence of expert-only details per the defined categories. |
+| [About Integrated NVA](https://learn.microsoft.com/en-us/azure/route-server/about-integrated-network-virtual-appliances) | 0.20 | Appears to be a conceptual overview of integrated network virtual appliances in Azure Route Server/virtual networks without detailed limits, configuration tables, error codes, or product-specific decision matrices. |
 | [What is Azure Route Server?](https://learn.microsoft.com/en-us/azure/route-server/overview) | 0.20 | High-level service overview of Azure Route Server without detailed limits, configs, or error mappings. |

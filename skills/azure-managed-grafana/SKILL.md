@@ -1,9 +1,9 @@
 ---
 name: azure-managed-grafana
-description: Expert knowledge for Azure Managed Grafana development including troubleshooting, decision making, limits & quotas, security, configuration, and integrations & coding patterns. Use when integrating Azure data sources, configuring private endpoints, managing Entra auth/RBAC, or upgrading plans, and other Azure Managed Grafana related development tasks. Not for Azure Monitor (use azure-monitor).
+description: Expert knowledge for Azure Managed Grafana development including troubleshooting, decision making, limits & quotas, security, configuration, and integrations & coding patterns. Use when wiring Azure Monitor/AKS Prometheus, configuring auth/MCP, private endpoints, plugins, or SMTP alerts, and other Azure Managed Grafana related development tasks. Not for Azure Monitor (use azure-monitor), Azure Container Apps (use azure-container-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-01"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Managed Grafana Skill
@@ -28,8 +28,8 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L40-L45 | Planning and executing Grafana decisions: choosing/activating Enterprise plans, migrating from self‑hosted or Azure Grafana Essential, and upgrading Azure Managed Grafana (incl. v12). |
 | Limits & Quotas | L46-L52 | Details on Managed Grafana regional availability, quotas and constraints, plus how to use features like reporting and image rendering within those limits. |
 | Security | L53-L66 | Securing Managed Grafana: encryption, auth (Entra, identities, tokens), RBAC and dashboard permissions, private endpoints, Azure Monitor access, group sync, and security best practices. |
-| Configuration | L67-L78 | Configuring Managed Grafana instances: access/MCP, instance settings, private endpoints, outbound IPs, zone redundancy, plugins, diagnostics/logs, and SMTP email alert setup. |
-| Integrations & Coding Patterns | L79-L88 | Integrating Grafana with Azure AI agents and monitoring tools: MCP setup, AI Foundry dashboards, alerts, Prometheus/AKS, and Azure Data Explorer data sources. |
+| Configuration | L67-L79 | Configuring Azure Managed Grafana: instance settings, auth/MCP, private endpoints, outbound IPs, zone redundancy, plugins, diagnostics/logs, and SMTP email alerts. |
+| Integrations & Coding Patterns | L80-L90 | Patterns and guides for wiring Azure agents, AI Foundry, alerts, AKS Prometheus, and Data Explorer into Managed Grafana dashboards, MCP, and private monitoring setups. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -67,7 +67,8 @@ This skill requires **network access** to fetch documentation content:
 ### Configuration
 | Topic | URL |
 |-------|-----|
-| Configure Azure Managed Grafana MCP server access | https://learn.microsoft.com/en-us/azure/managed-grafana/grafana-mcp-server |
+| Use Azure Monitor dashboards global MCP endpoint | https://learn.microsoft.com/en-us/azure/managed-grafana/azure-monitor-dashboards-mcp-server |
+| Configure Azure Managed Grafana MCP server authentication | https://learn.microsoft.com/en-us/azure/managed-grafana/grafana-mcp-server |
 | Configure Azure Managed Grafana instance settings | https://learn.microsoft.com/en-us/azure/managed-grafana/grafana-settings |
 | Connect Managed Grafana to data sources via private endpoints | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-connect-to-data-source-privately |
 | Configure deterministic outbound IPs for Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-deterministic-ip |
@@ -84,5 +85,6 @@ This skill requires **network access** to fetch documentation content:
 | Integrate AI coding agents with Grafana monitoring | https://learn.microsoft.com/en-us/azure/managed-grafana/grafana-opentelemetry-app-insights |
 | Configure Grafana MCP with Azure AI Foundry agents | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-configure-mcp-for-ai-foundry |
 | Add Azure Data Explorer as a Grafana data source | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-connect-azure-data-explorer |
+| Integrate Azure SRE Agent with Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-integrate-with-sre-agent |
 | Integrate Azure Monitor alerts with Azure Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-use-azure-monitor-alerts |
 | Connect AKS Prometheus to Managed Grafana privately | https://learn.microsoft.com/en-us/azure/managed-grafana/tutorial-mpe-oss-prometheus |

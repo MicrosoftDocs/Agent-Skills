@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-08-09'
+generated_at: '2026-12-15'
 category_descriptions:
   troubleshooting: 'Diagnosing and fixing Azure Data Box and Data Box Disk issues:
     audit/order logs, validation and unlock errors, SMB/REST/upload copy failures,
@@ -14,22 +14,24 @@ category_descriptions:
     (REST APIs, VHD to managed disks, file share to SharePoint, Commvault, OpenText,
     Veeam migrations).
   limits-quotas: Limits on capacity, files, connections, and usage for Data Box, Data
-    Box Disk, and Data Box Heavy devices, including quotas, supported configurations,
-    and operational constraints.
+    Box Disk, and Data Box Heavy devices, including operational constraints and supported
+    configurations.
   best-practices: Guidance on preserving NTFS ACLs, file permissions, and metadata
     when copying data to Azure Data Box and Data Box Disk using supported tools and
     settings
 skill_description: Expert knowledge for Azure Data Box development including troubleshooting,
   best practices, limits & quotas, security, configuration, and integrations & coding
-  patterns. Use when using Data Box/Disk/Heavy for offline data copy, SMB/NFS uploads,
-  REST APIs, CMKs/Key Vault, or NTFS ACL preservation, and other Azure Data Box related
+  patterns. Use when using Data Box/Heavy/Disk for SMB/NFS copies, REST APIs, Key
+  Vault CMKs, Customer Lockbox, or blob tiering, and other Azure Data Box related
   development tasks. Not for Azure Import Export (use azure-import-export), Azure
-  Stack Edge (use azure-stack-edge), Azure Virtual Machines (use azure-virtual-machines).
-use_when: Use when using Data Box/Disk/Heavy for offline data copy, SMB/NFS uploads,
-  REST APIs, CMKs/Key Vault, or NTFS ACL preservation, and other Azure Data Box related
-  development tasks.
+  Stack Edge (use azure-stack-edge), Azure Virtual Machines (use azure-virtual-machines),
+  Azure Blob Storage (use azure-blob-storage).
+use_when: Use when using Data Box/Heavy/Disk for SMB/NFS copies, REST APIs, Key Vault
+  CMKs, Customer Lockbox, or blob tiering, and other Azure Data Box related development
+  tasks.
 confusable_not_for: Not for Azure Import Export (use azure-import-export), Azure Stack
-  Edge (use azure-stack-edge), Azure Virtual Machines (use azure-virtual-machines).
+  Edge (use azure-stack-edge), Azure Virtual Machines (use azure-virtual-machines),
+  Azure Blob Storage (use azure-blob-storage).
 ---
 # Azure Data Box Crawl Report
 
@@ -43,8 +45,8 @@ confusable_not_for: Not for Azure Import Export (use azure-import-export), Azure
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 79
+- **Updated Pages**: 2
+- **Unchanged**: 77
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-data-box-family/azure-data-box-family.csv`
 
@@ -61,6 +63,13 @@ confusable_not_for: Not for Azure Import Export (use azure-import-export), Azure
 | *(Unclassified)* | 28 | 35.4% |
 
 ## Changes
+
+### Updated Pages
+
+- [FAQ](https://learn.microsoft.com/en-us/azure/databox/data-box-disk-faq)
+  - Updated: 2026-01-22T19:36:00.000Z → 2026-11-26T06:13:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/databox/data-box-faq)
+  - Updated: 2026-08-03T05:10:00.000Z → 2026-11-29T06:11:00.000Z
 
 ## Classified Pages
 
@@ -84,8 +93,8 @@ confusable_not_for: Not for Azure Import Export (use azure-import-export), Azure
 | [For Data Box Blob storage](https://learn.microsoft.com/en-us/azure/databox/data-box-system-requirements-rest) | configuration | 0.80 | Lists supported API versions, SDKs, and differences from Azure Storage; these are precise compatibility details and constraints. |
 | [Use Customer Lockbox](https://learn.microsoft.com/en-us/azure/databox/data-box-customer-lockbox) | security | 0.80 | Describes how Lockbox requests are initiated and tracked for Data Box orders, including access flows and approval steps, which are product-specific security behaviors. |
 | [Validation issues](https://learn.microsoft.com/en-us/azure/databox/data-box-disk-troubleshoot) | troubleshooting | 0.80 | Focused on using logs to troubleshoot validation issues during deployment; log-based diagnosis is product-specific troubleshooting knowledge. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/databox/data-box-disk-faq) | limits-quotas | 0.78 | FAQ for Azure Data Box Disk typically includes concrete device and order limits (for example, max number of disks per order, per subscription, supported data sizes, region-specific constraints, and time windows for shipping/returns). These are numeric, product-specific limits and operational constraints that change over time and are not reliably known from model pretraining, fitting the limits-quotas category. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/databox/data-box-faq) | limits-quotas | 0.78 | FAQ pages for hardware-based services like Azure Data Box typically include precise, product-specific constraints that aren't broadly known: maximum data capacity per device (TB/GB values), supported file sizes, throughput expectations, shipping and processing time windows, limits on number of devices per order or subscription, supported regions and data center locations, and device-specific capabilities (for Data Box vs Next Gen vs Heavy). These are concrete numerical limits and constraints that match the limits-quotas criteria and represent expert knowledge beyond generic conceptual information. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/databox/data-box-disk-faq) | limits-quotas | 0.78 | Data Box Disk FAQs typically include precise operational constraints such as maximum/minimum disk sizes, number of disks per order, supported file sizes, throughput expectations, shipping and processing time windows, and region-specific availability. These are product-specific numeric limits and quotas that an LLM is unlikely to know from training, matching the limits-quotas criteria. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/databox/data-box-faq) | limits-quotas | 0.78 | FAQ pages for Data Box devices typically include very specific, product‑unique details such as maximum data capacity per device, per-order limits, supported file sizes, throughput expectations, shipping and processing time windows, and constraints that differ between Data Box, Data Box Next Gen, and Data Box Heavy. These are expressed as exact numbers and device-specific limits that an LLM wouldn't reliably know from training, fitting the limits-quotas category better than general FAQ or conceptual content. |
 | [Review requirements](https://learn.microsoft.com/en-us/azure/databox/data-box-disk-system-requirements) | configuration | 0.78 | System requirements pages typically list OS versions, network ports, and other concrete parameters; this is product-specific configuration knowledge not inferable from general training. |
 | [Review requirements](https://learn.microsoft.com/en-us/azure/databox/data-box-heavy-system-requirements) | configuration | 0.78 | System requirements page will list supported OS versions, network ports, and other concrete parameters for clients and device; product-specific configuration knowledge. |
 | [Manage via local web UI](https://learn.microsoft.com/en-us/azure/databox/data-box-local-web-ui-admin) | configuration | 0.75 | Focuses on local web UI tasks such as diagnostics, software updates, and device operations; these involve specific UI options and settings. |

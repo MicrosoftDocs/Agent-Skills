@@ -44,8 +44,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 5
-- **Unchanged**: 119
+- **Updated Pages**: 0
+- **Unchanged**: 124
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-boards/azure-boards.csv`
 
@@ -63,19 +63,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | *(Unclassified)* | 90 | 72.6% |
 
 ## Changes
-
-### Updated Pages
-
-- [Query FAQs](https://learn.microsoft.com/en-us/azure/devops/boards/queries/query-faqs?view=azure-devops)
-  - Updated: 2026-07-23T21:03:00.000Z → 2026-11-03T19:17:00.000Z
-- [Delivery Plans FAQs](https://learn.microsoft.com/en-us/azure/devops/boards/plans/faqs?view=azure-devops)
-  - Updated: 2026-07-23T21:03:00.000Z → 2026-11-03T19:17:00.000Z
-- [Excel FAQs](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/office/faqs?view=azure-devops)
-  - Updated: 2026-07-23T21:03:00.000Z → 2026-11-03T19:17:00.000Z
-- [FAQs](https://learn.microsoft.com/en-us/azure/devops/boards/faqs?view=azure-devops)
-  - Updated: 2026-08-24T22:05:00.000Z → 2026-11-03T19:17:00.000Z
-- [Work item form caching](https://learn.microsoft.com/en-us/azure/devops/boards/faqs?view=azure-devops)
-  - Updated: 2026-08-24T22:05:00.000Z → 2026-11-03T19:17:00.000Z
 
 ## Classified Pages
 

@@ -1,9 +1,9 @@
 ---
 name: azure-firewall
-description: Expert knowledge for Azure Firewall development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring TLS inspection, DNS proxy, SNAT/DNAT, hub-spoke routing, or AKS/AVD/M365 protection, and other Azure Firewall related development tasks. Not for Azure DDoS Protection (use azure-ddos-protection), Azure Virtual Network (use azure-virtual-network), Azure Web Application Firewall (use azure-web-application-firewall), Azure Firewall Manager (use azure-firewall-manager).
+description: Expert knowledge for Azure Firewall development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Azure Firewall rules, DNS proxy, hub-spoke routing, DNAT/SNAT, or AKS and SFTP traffic, and other Azure Firewall related development tasks. Not for Azure Firewall Manager (use azure-firewall-manager), Azure Web Application Firewall (use azure-web-application-firewall), Azure Virtual Network (use azure-virtual-network), Azure Networking (use azure-networking).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Firewall Skill
@@ -26,13 +26,13 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L37-L42 | Diagnosing Azure Firewall issues using known limitations, packet captures, and Sentinel log analysis for malware detection and traffic investigation. |
 | Best Practices | L43-L48 | Guidance on Azure Firewall DNS proxy behavior/caching and techniques to tune rules, throughput, and configuration for better performance and lower latency. |
-| Decision Making | L49-L56 | Guidance on choosing the right Azure Firewall SKU by features and performance, plus step-by-step deployment of Azure Firewall Basic using the portal and policy. |
+| Decision Making | L49-L56 | Guidance on choosing the right Azure Firewall SKU, comparing Basic/Standard/Premium features and performance, and deploying Azure Firewall Basic via portal and policy. |
 | Architecture & Design Patterns | L57-L67 | Design patterns for Azure Firewall deployment: hub-spoke routing, forced tunneling, SLB integration, management NIC use, AVD/M365 protection, and DNAT for overlapping private networks. |
 | Limits & Quotas | L68-L79 | Configuring Azure Firewall scale limits: multiple public IPs, SNAT port scaling with NAT Gateway/V2, prescaling capacity ranges, and TCP session idle timeout settings. |
-| Security | L80-L93 | Configuring Azure Firewall security: TLS inspection and CA certs, threat intelligence, roles/access, DNAT and hybrid protection, AKS protection, and best-practice secure deployments. |
-| Configuration | L94-L117 | Configuring Azure Firewall behavior: rules, IP groups, DNS/proxy, SNAT/DNAT, availability zones, dual-stack, maintenance windows, logging/monitoring, and automation via Bicep/ARM/Terraform/PowerShell. |
-| Integrations & Coding Patterns | L118-L122 | Configuring Azure Firewall to securely access Azure Storage via SFTP, including required rules, network paths, and integration patterns for SFTP traffic. |
-| Deployment | L123-L131 | Guides for deploying Azure Firewall (Standard/Premium, dual stack), automating via Bicep/ARM/Terraform, changing SKUs, and integrating with Azure DDoS Protection. |
+| Security | L80-L97 | Configuring Azure Firewall security: threat protection (malware, prompts, apps), TLS/certificates, DLP, AKS protection, roles/permissions, best practices, and secure hybrid/inbound deployments. |
+| Configuration | L98-L123 | Configuring Azure Firewall behavior: rules, IP groups, DNS/FQDN/SQL/FTP/HTTP settings, geolocation/SNAT/DNAT, availability zones, maintenance windows, logging, and bulk management. |
+| Integrations & Coding Patterns | L124-L128 | Configuring Azure Firewall to securely access Azure Storage via SFTP, including required rules, network paths, and integration patterns for SFTP traffic. |
+| Deployment | L129-L139 | Guides for deploying Azure Firewall (Standard/Premium) with AKS/containers, IP Groups, DDoS, and using ARM, Bicep, Terraform, plus SKU change and premium config steps. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -51,7 +51,7 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Select the appropriate Azure Firewall SKU | https://learn.microsoft.com/en-us/azure/firewall/choose-firewall-sku |
 | Deploy Azure Firewall Basic with portal and policy | https://learn.microsoft.com/en-us/azure/firewall/deploy-firewall-basic-portal-policy |
-| Choose the right Azure Firewall SKU by features | https://learn.microsoft.com/en-us/azure/firewall/features-by-sku |
+| Compare Azure Firewall features by SKU | https://learn.microsoft.com/en-us/azure/firewall/features-by-sku |
 | Choose Azure Firewall SKU based on performance benchmarks | https://learn.microsoft.com/en-us/azure/firewall/firewall-performance |
 
 ### Architecture & Design Patterns
@@ -80,6 +80,10 @@ This skill requires **network access** to fetch documentation content:
 ### Security
 | Topic | URL |
 |-------|-----|
+| Configure Advanced Application Threat Protection for Azure Firewall | https://learn.microsoft.com/en-us/azure/firewall/configure-application-threat-protection |
+| Enable Advanced Malware Threat Protection in Azure Firewall | https://learn.microsoft.com/en-us/azure/firewall/configure-malware-protection |
+| Set up network DLP with Azure Firewall and Purview | https://learn.microsoft.com/en-us/azure/firewall/configure-network-dlp |
+| Configure Prompt Threat Protection in Azure Firewall | https://learn.microsoft.com/en-us/azure/firewall/configure-prompt-threat-protection |
 | Configure TLS inspection certificates for Firewall Premium | https://learn.microsoft.com/en-us/azure/firewall/premium-certificates |
 | Configure Enterprise CA certificates for Firewall Premium TLS | https://learn.microsoft.com/en-us/azure/firewall/premium-deploy-certificates-enterprise-ca |
 | Implement Azure Firewall Premium security features | https://learn.microsoft.com/en-us/azure/firewall/premium-features |
@@ -103,10 +107,12 @@ This skill requires **network access** to fetch documentation content:
 | Configure Azure Firewall availability zones via ARM template | https://learn.microsoft.com/en-us/azure/firewall/deploy-template |
 | Configure Azure Firewall availability zones with Terraform | https://learn.microsoft.com/en-us/azure/firewall/deploy-terraform |
 | Configure DNS servers and DNS proxy for Azure Firewall | https://learn.microsoft.com/en-us/azure/firewall/dns-settings |
+| Configure FQDN filtering in Azure Firewall | https://learn.microsoft.com/en-us/azure/firewall/domain-filtering-overview |
 | Use Azure Firewall Policy Draft and Deployment | https://learn.microsoft.com/en-us/azure/firewall/draft-deploy |
 | Analyze Azure Firewall data using workbooks | https://learn.microsoft.com/en-us/azure/firewall/firewall-workbook |
 | Use Azure Firewall FQDN tags in application rules | https://learn.microsoft.com/en-us/azure/firewall/fqdn-tags |
 | Configure FTP modes and security on Azure Firewall | https://learn.microsoft.com/en-us/azure/firewall/ftp-support |
+| Set up geolocation filtering in Azure Firewall | https://learn.microsoft.com/en-us/azure/firewall/geo-ip-filtering |
 | Configure IP Groups for Azure Firewall rules | https://learn.microsoft.com/en-us/azure/firewall/ip-groups |
 | Configure and analyze Azure Firewall monitoring logs | https://learn.microsoft.com/en-us/azure/firewall/monitor-firewall |
 | Reference Azure Firewall monitoring logs and metrics | https://learn.microsoft.com/en-us/azure/firewall/monitor-firewall-reference |
@@ -124,7 +130,9 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Change Azure Firewall Standard and Premium SKUs | https://learn.microsoft.com/en-us/azure/firewall/change-sku |
+| Deploy Azure Firewall for AKS containers | https://learn.microsoft.com/en-us/azure/firewall/deploy-firewall-for-containers |
 | Deploy and configure Azure Firewall Premium environments | https://learn.microsoft.com/en-us/azure/firewall/premium-deploy |
+| Deploy Azure Firewall for Containers via ARM | https://learn.microsoft.com/en-us/azure/firewall/quick-create-containers-template |
 | Deploy Azure Firewall and IP Groups using Bicep | https://learn.microsoft.com/en-us/azure/firewall/quick-create-ipgroup-bicep |
 | Deploy Azure Firewall and IP Groups via ARM template | https://learn.microsoft.com/en-us/azure/firewall/quick-create-ipgroup-template |
 | Deploy Azure Firewall and IP Groups using Terraform | https://learn.microsoft.com/en-us/azure/firewall/quick-create-ipgroup-terraform |

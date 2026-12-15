@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   integrations: Patterns and steps for wiring Azure compute and Foundry agents to
     external services like Confluent Cloud and MongoDB Atlas using Service Connector
@@ -33,49 +33,57 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Migrate (use 
 
 ## Summary
 
-- **Total Pages**: 108
-- **Fetched**: 108
+- **Total Pages**: 98
+- **Fetched**: 98
 - **Fetch Failed**: 0
-- **Classified**: 23
-- **Unclassified**: 85
+- **Classified**: 22
+- **Unclassified**: 76
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 3
-- **Unchanged**: 105
-- **Deleted Pages**: 6
+- **Updated Pages**: 5
+- **Unchanged**: 93
+- **Deleted Pages**: 10
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-partner-solutions/azure-partner-solutions.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 1 | 0.9% |
-| configuration | 10 | 9.3% |
-| integrations | 2 | 1.9% |
-| security | 2 | 1.9% |
-| troubleshooting | 8 | 7.4% |
-| *(Unclassified)* | 85 | 78.7% |
+| architecture-patterns | 1 | 1.0% |
+| configuration | 9 | 9.2% |
+| integrations | 2 | 2.0% |
+| security | 2 | 2.0% |
+| troubleshooting | 8 | 8.2% |
+| *(Unclassified)* | 76 | 77.6% |
 
 ## Changes
 
 ### Updated Pages
 
-- [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/faq)
-  - Updated: 2026-05-26T17:19:00.000Z → 2026-11-03T18:18:00.000Z
-- [Create Confluent resources](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/create-confluent-resources)
-  - Updated: 2026-01-28T08:00:00.000Z → 2026-11-03T08:00:00.000Z
-- [Fix common errors](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/troubleshoot)
-  - Updated: 2025-09-19T08:00:00.000Z → 2026-11-03T18:18:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/faq)
+  - Updated: 2026-09-02T17:21:00.000Z → 2026-11-26T06:13:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/qumulo/faq)
+  - Updated: 2026-07-20T22:11:00.000Z → 2026-11-26T06:13:00.000Z
+- [Partner services](https://learn.microsoft.com/en-us/azure/partner-solutions/partners)
+  - Updated: 2026-10-12T08:00:00.000Z → 2026-11-17T20:56:00.000Z
+- [Everpure Cloud](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/)
+  - Updated: 2026-08-27T17:12:00Z → 2026-11-26T06:13:00Z
+- [Qumulo](https://learn.microsoft.com/en-us/azure/partner-solutions/qumulo/)
+  - Updated: 2026-05-26T17:19:00Z → 2026-11-26T06:13:00Z
 
 ### Deleted Pages
 
-- ~~Astro~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/astronomer/)
-- ~~Create an Apache Airflow deployment on Astro~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/astronomer/create)
-- ~~FAQ~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/astronomer/faq)
-- ~~Manage your Apache Airflow on Astro resource~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/astronomer/manage)
-- ~~What is Apache Airflow on Astro – An Azure Native ISV Service?~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/astronomer/overview)
-- ~~Astro resources and developer tools~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/astronomer/tools)
+- ~~Arize AI~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/)
+- ~~Create a resource~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/create)
+- ~~FAQ~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/faq)
+- ~~Manage a resource~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/manage)
+- ~~What is Arize AI?~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/overview)
+- ~~LambdaTest - HyperExecute~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/)
+- ~~Create a resource~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/create)
+- ~~FAQ~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/faq)
+- ~~Manage your resource~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/manage)
+- ~~What is LambdaTest - HyperExecute?~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/overview)
 
 ## Classified Pages
 
@@ -103,7 +111,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Migrate (use 
 | [Manage your resource](https://learn.microsoft.com/en-us/azure/partner-solutions/dell/manage) | configuration | 0.65 | Managing settings, metrics, and logs for a Dell PowerScale resource suggests product-specific configuration options (named settings, logging/metrics configuration, possibly with allowed values). These are configuration details unique to this integration and fit the configuration sub-skill. |
 | [Manage resources](https://learn.microsoft.com/en-us/azure/partner-solutions/qumulo/manage) | configuration | 0.62 | A 'manage settings' article for Azure Native Qumulo is likely to enumerate specific resource settings, their names, allowed values, and possibly defaults (for example, capacity, performance tiers, networking or access parameters) rather than just walking through the UI. That aligns with the configuration sub-skill, which focuses on concrete configuration options and their valid ranges for this product. |
 | [Manage](https://learn.microsoft.com/en-us/azure/partner-solutions/new-relic/manage) | configuration | 0.60 | Managing service settings usually involves product-specific configuration options (for example, plan settings, data collection toggles, integration flags) that go beyond generic portal usage and are unique to this integration. |
-| [Manage your resource](https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/manage) | configuration | 0.60 | Managing settings for LambdaTest - HyperExecute resources suggests product-specific configuration options and toggles in the Azure portal. |
 
 ## Unclassified Pages
 
@@ -113,14 +120,11 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Migrate (use 
 | [Create a connector to Azure Cosmos DB](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/add-cosmos-db-connector) | 0.40 | Tutorial for creating a Cosmos DB connector; similar to index 26, focused on walkthrough rather than config matrices. |
 | [Create a connector to Blob Storage](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/add-confluent-connectors) | 0.40 | Tutorial for creating a Blob Storage connector; likely shows steps and some fields but not a full configuration reference with defaults/ranges. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/informatica/faq) | 0.40 | Informatica Intelligent Data Management Cloud FAQ is described as answering common questions about using the Azure Native ISV service; absent mention of limits, configuration matrices, or error-code-based troubleshooting, it is likely high-level usage guidance rather than expert configuration or troubleshooting content. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/faq) | 0.40 | LambdaTest HyperExecute FAQ focuses on resource creation and management; the description does not indicate detailed numeric limits, configuration parameter tables, or structured troubleshooting content, so it likely does not meet the expert-knowledge criteria. |
 | [Manage](https://learn.microsoft.com/en-us/azure/partner-solutions/datadog/manage) | 0.40 | Covers day-to-day management of Datadog integration (metrics, logs, agents, multi-subscription); summary suggests general management guidance rather than explicit config parameter tables or quantified best practices. |
 | [Manage a resource](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/manage) | 0.40 | Managing Confluent Cloud resource settings; summary does not indicate detailed parameter tables or limits. |
-| [Manage a resource](https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/manage) | 0.40 | Managing Arize AI settings; summary does not show detailed parameter tables or limits. |
 | [Manage confluent connectors](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/manage-confluent-connectors) | 0.40 | Managing Azure Confluent Connectors; summary mentions filtering and statuses but not detailed config parameters or limits. |
 | [Resources and developer tools](https://learn.microsoft.com/en-us/azure/partner-solutions/mongo-db/tools) | 0.35 | Developer resources and tools article likely links to external tools and docs; summary doesn’t indicate detailed Azure-specific configuration or troubleshooting content. |
 | [Confluent resources and developer tools](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/confluent-tools) | 0.30 | Page about Confluent resources and developer tools; likely a curated links/tools overview rather than detailed configuration or troubleshooting content. |
-| [Create a resource](https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/create) | 0.30 | Quickstart for creating Arize AI resource; basic portal steps rather than exhaustive configuration reference. |
 | [Create a resource](https://learn.microsoft.com/en-us/azure/partner-solutions/palo-alto/create) | 0.30 | Quickstart for creating a Cloud NGFW resource; primarily portal creation steps, not detailed configuration matrices or expert troubleshooting. |
 | [Create a resource - Azure CLI](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/create-cli) | 0.30 | Quickstart for creating Confluent resource via CLI; focuses on basic creation flow, not full configuration matrices. |
 | [Create a resource - Azure PowerShell](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/create-powershell) | 0.30 | Quickstart for creating Confluent resource via PowerShell; basic example usage rather than exhaustive config. |
@@ -130,7 +134,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Migrate (use 
 | [Create an NGINXaaS deployment](https://learn.microsoft.com/en-us/azure/partner-solutions/nginx/create) | 0.30 | Quickstart for creating NGINXaaS via Marketplace; likely basic provisioning steps without deep configuration tables or expert-only parameters. |
 | [Create new Datadog organization](https://learn.microsoft.com/en-us/azure/partner-solutions/datadog/create) | 0.30 | Quickstart for creating a Datadog resource; primarily step-by-step portal instructions without detailed configuration parameter tables or product-specific edge cases. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/faq) | 0.30 | FAQ pages often mix conceptual and procedural answers; based on the summary, this one appears to provide general Q&A about using Confluent Cloud on Azure without clearly indicating presence of numeric limits, detailed configuration tables, or error-code-based troubleshooting. Lacking evidence of the specific expert patterns required, it should not be classified. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/faq) | 0.30 | FAQ for Azure Native Arize AI Cloud Service; summary suggests general Q&A about the SaaS platform, not specific limits, configs, or error mappings. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/dell/faq) | 0.30 | Dell PowerScale on Azure FAQ is described generically as answering common questions; without indication of numeric limits, configuration parameter tables, or error-code mappings, it is more likely conceptual/usage oriented than expert-knowledge focused. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/elastic/faq) | 0.30 | FAQ for Elastic on Azure; description indicates general questions, not detailed error-code mappings, limits, or config parameter tables. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/mongo-db/faq) | 0.30 | FAQ for MongoDB Atlas on Azure is likely high-level Q&A about setup, management, and support without structured limits, config tables, or detailed error-to-solution mappings; treated as general FAQ rather than expert troubleshooting or configuration content. |
@@ -142,9 +145,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Migrate (use 
 | [Manage](https://learn.microsoft.com/en-us/azure/partner-solutions/elastic/manage) | 0.30 | Manage Elastic resource via portal; summary shows general management guidance without detailed config tables, limits, or troubleshooting mappings. |
 | [Manage your resource](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/manage) | 0.30 | Describes managing Everpure Cloud settings and connecting to AVS; summary suggests operational guidance but not detailed configuration tables, limits, or troubleshooting mappings. |
 | [What is Apache Kafka & Apache Flink on Confluent Cloud?](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/overview) | 0.30 | Overview of Confluent Cloud offering on Azure; summary is descriptive, no explicit limits, configs, or decision matrices. |
-| [What is Arize AI?](https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/overview) | 0.30 | Overview of Arize AI Cloud Service; conceptual description of capabilities. |
 | [Create Dynatrace resource](https://learn.microsoft.com/en-us/azure/partner-solutions/dynatrace/create) | 0.25 | Dynatrace resource creation quickstart is primarily procedural; summary doesn’t show detailed configuration parameter tables or expert-only constraints. |
-| [Create a resource](https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/create) | 0.25 | Quickstart for creating a LambdaTest resource via portal; appears to be basic creation steps without deep configuration matrices. |
 | [Create a resource](https://learn.microsoft.com/en-us/azure/partner-solutions/mongo-db/create) | 0.25 | Quickstart for creating a MongoDB Atlas resource in Azure portal; primarily procedural without clear expert-level configuration tables. |
 | [Create an Informatica IDMC organization](https://learn.microsoft.com/en-us/azure/partner-solutions/informatica/create) | 0.25 | Quickstart for creating an Informatica IDMC deployment via portal/Marketplace; primarily procedural without clear expert-level configuration matrices. |
 | [Link to existing Dynatrace resource](https://learn.microsoft.com/en-us/azure/partner-solutions/dynatrace/link-to-existing-resources) | 0.25 | Linking to an existing Dynatrace resource is a portal operation; while billing notes exist, summary doesn’t clearly indicate detailed configuration matrices or limits. |
@@ -158,7 +159,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Migrate (use 
 | [Dell PowerScale](https://learn.microsoft.com/en-us/azure/partner-solutions/dell/) | 0.20 | Page appears to be a high-level overview/marketing-style description of Dell PowerScale as an Azure Native Integration without detailed limits, configuration tables, error codes, or decision matrices that meet the expert-knowledge criteria. |
 | [Dynatrace](https://learn.microsoft.com/en-us/azure/partner-solutions/dynatrace/) | 0.20 | Landing/overview for Azure Native Dynatrace Service; description focuses on experience and workflow, not expert configuration or limits. |
 | [F5](https://learn.microsoft.com/en-us/azure/partner-solutions/nginx/) | 0.20 | NGINXaaS Azure Native ISV Service overview; description mentions create/manage/support but no specific expert configuration or limits. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/faq) | 0.20 | FAQ content about Everpure Cloud Azure Native developer resources is likely high-level guidance and common questions, without detailed limits, configuration tables, error-code mappings, or other product-specific expert details. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/faq) | 0.20 | FAQ for Everpure Cloud Azure Native likely covers general usage, resources, and tools. Without evidence of specific numeric limits, detailed configuration tables, error-code-based troubleshooting, or decision matrices, it doesn't clearly meet any expert-knowledge sub-skill criteria. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/qumulo/faq) | 0.20 | FAQ for Azure Native Qumulo is described as answering common questions about usage. The description doesn't indicate presence of detailed limits, configuration parameters, error codes, or decision matrices, so it can't be confidently classified into an expert-knowledge sub-skill type. |
 | [Frequently asked questions](https://learn.microsoft.com/en-us/azure/partner-solutions/faq) | 0.20 | FAQ summary only; likely conceptual and billing/usage questions without specific limits, configs, or error mappings in the provided description. |
 | [Get support](https://learn.microsoft.com/en-us/azure/partner-solutions/apache-kafka-confluent-cloud/get-support) | 0.20 | Support-contact article; typically procedural with no technical limits, configs, or troubleshooting mappings. |
 | [Informatica](https://learn.microsoft.com/en-us/azure/partner-solutions/informatica/) | 0.20 | Informatica Azure Native ISV Service overview; summary mentions create/manage/support but no specific configuration tables or limits. |
@@ -166,23 +168,18 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Migrate (use 
 | [Metrics and logs](https://learn.microsoft.com/en-us/azure/partner-solutions/metrics-logs) | 0.20 | Page is described as an overview of metrics and logs for Azure Native Integrations with key operational considerations, but no evidence of specific numeric limits, configuration parameter tables, error-code-based troubleshooting, or detailed decision matrices. It appears to be conceptual monitoring/observability guidance rather than expert, product-specific reference data. |
 | [MongoDB Atlas](https://learn.microsoft.com/en-us/azure/partner-solutions/mongo-db/) | 0.20 | MongoDB Atlas integration overview; description highlights capabilities (managed document DB, vector search) without expert numeric/config details. |
 | [New Relic](https://learn.microsoft.com/en-us/azure/partner-solutions/new-relic/) | 0.20 | Overview for Azure Native New Relic Service; description indicates a general integrated experience, not detailed limits/config/troubleshooting. |
-| [Qumulo](https://learn.microsoft.com/en-us/azure/partner-solutions/qumulo/) | 0.20 | Landing page for Azure Native Qumulo Scalable File Service; focuses on portal experience, not detailed limits/config/troubleshooting. |
 | [Start a free trial](https://learn.microsoft.com/en-us/azure/partner-solutions/dynatrace/free-trial) | 0.20 | Free trial page primarily describes how to start a 30-day trial and upgrade paths; it appears marketing/onboarding oriented without detailed limits tables, configuration parameters, or troubleshooting/error mappings, so it lacks the required expert-level technical specifics. |
 | [What is Datadog?](https://learn.microsoft.com/en-us/azure/partner-solutions/datadog/overview) | 0.20 | High-level overview of Datadog and its Azure Native Integration; no specific limits, configuration tables, error codes, or decision matrices. |
 | [What is Elastic on Azure?](https://learn.microsoft.com/en-us/azure/partner-solutions/elastic/overview) | 0.20 | Elastic integrations overview; marketing/positioning content without numeric limits, decision matrices, or config details. |
 | [What is Informatica Intelligent Data Management Cloud (IDMC)](https://learn.microsoft.com/en-us/azure/partner-solutions/informatica/overview) | 0.15 | Informatica IDMC overview is descriptive; no clear indication of detailed configuration, limits, or troubleshooting content. |
 | [What is MongoDB Atlas?](https://learn.microsoft.com/en-us/azure/partner-solutions/mongo-db/overview) | 0.15 | MongoDB Atlas overview is conceptual; no explicit expert-level configuration, limits, or troubleshooting content indicated. |
-| [Arize AI](https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/) | 0.10 | Marketing-style integration overview for Arize AI; no indication of numeric limits, configuration tables, or troubleshooting details. |
 | [Commvault](https://learn.microsoft.com/en-us/azure/partner-solutions/commvault/) | 0.10 | Conceptual overview of Azure Native Commvault Cloud; lacks specific technical limits, configuration tables, troubleshooting mappings, or decision matrices. |
 | [Create a resource](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/create) | 0.10 | Quickstart for creating an Everpure Cloud Azure Native resource via the Azure portal is primarily a step-by-step tutorial, not a reference of limits, configuration matrices, or troubleshooting mappings. |
 | [Elastic](https://learn.microsoft.com/en-us/azure/partner-solutions/elastic/) | 0.10 | Describes Elastic’s capabilities on Azure at a conceptual level; lacks concrete configuration parameters, limits, error codes, or product-specific best practices. |
-| [Everpure Cloud](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/) | 0.10 | Appears to be a high-level overview/marketing-style description of Everpure Cloud Azure Native integrations with Azure, without specific limits, configuration parameters, error codes, or decision matrices. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/napster/faq) | 0.10 | FAQ focused on subscription, billing, and general usage; summary does not indicate presence of specific error codes, limits, or configuration details. |
-| [LambdaTest - HyperExecute](https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/) | 0.10 | Marketing/overview description of LambdaTest HyperExecute integration; lacks evidence of expert-level configuration or limits. |
 | [Napster API](https://learn.microsoft.com/en-us/azure/partner-solutions/napster/) | 0.10 | Marketing-style description of Napster API Azure Native integration; no detailed configuration options, quotas, error codes, or decision guidance. |
 | [Overview](https://learn.microsoft.com/en-us/azure/partner-solutions/overview) | 0.10 | High-level overview of Azure Native Integrations; no concrete limits, configs, or error details. |
 | [Palo Alto Network](https://learn.microsoft.com/en-us/azure/partner-solutions/palo-alto/) | 0.10 | Cloud NGFW by Palo Alto Networks overview; summary is marketplace/benefits oriented without detailed technical guidance. |
-| [Partner services](https://learn.microsoft.com/en-us/azure/partner-solutions/partners) | 0.10 | High-level overview of Azure Native Integrations partner solutions and marketplace access; no specific limits, configurations, error codes, or detailed technical guidance. |
 | [Resources and developer tools](https://learn.microsoft.com/en-us/azure/partner-solutions/napster/tools) | 0.10 | Describes available developer tools (dashboard, portal, playground) conceptually; lacks detailed configuration tables, limits, or troubleshooting mappings. |
 | [What is Azure Native Dynatrace Service?](https://learn.microsoft.com/en-us/azure/partner-solutions/dynatrace/overview) | 0.10 | Dynatrace overview is high-level description of the service; no explicit expert-level configuration, limits, or troubleshooting content indicated. |
 | [What is Azure Native New Relic Service?](https://learn.microsoft.com/en-us/azure/partner-solutions/new-relic/overview) | 0.10 | High-level overview of Azure Native New Relic Service; description and positioning without detailed configuration, limits, or decision matrices. |
@@ -190,7 +187,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Migrate (use 
 | [What is Cloud NGFW by Palo Alto Networks?](https://learn.microsoft.com/en-us/azure/partner-solutions/palo-alto/overview) | 0.10 | Overview of Cloud NGFW by Palo Alto Networks; descriptive content about the service and its capabilities without detailed technical configuration or limits indicated. |
 | [What is Dell PowerScale?](https://learn.microsoft.com/en-us/azure/partner-solutions/dell/overview) | 0.10 | Page is an overview/marketing-style description of Dell PowerScale Azure Native Integration without detailed limits, configuration parameters, error codes, or decision matrices; no product-specific numeric limits, settings tables, or troubleshooting content are evident. |
 | [What is Everpure Cloud Azure Native?](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/overview) | 0.10 | Overview of Everpure Cloud Azure Native block storage; marketing/positioning content without specific limits, quotas, or configuration matrices. |
-| [What is LambdaTest - HyperExecute?](https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/overview) | 0.10 | LambdaTest - HyperExecute overview is marketing/feature description; no explicit expert-level configuration, limits, or troubleshooting content indicated. |
 | [What is NGINXaaS – An Azure Native ISV Service?](https://learn.microsoft.com/en-us/azure/partner-solutions/nginx/overview) | 0.10 | Overview of NGINXaaS integration; primarily descriptive and marketing-style capabilities summary without detailed configuration or limits. |
 | [What is Napster API?](https://learn.microsoft.com/en-us/azure/partner-solutions/napster/overview) | 0.10 | High-level overview of Napster API as an Azure Native Integration; no specific limits, configuration parameters, error codes, or decision matrices. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/qumulo/faq) | - | FAQ page appears to answer common conceptual and usage questions about Azure Native Qumulo without clear evidence of detailed numeric limits, configuration parameter tables, error-code-based troubleshooting, or other structured expert-only data as defined by the sub-skill types. |
+| [Everpure Cloud](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/) | - | Conceptual/marketing-style description of Everpure Cloud Azure Native; lacks detailed configuration options, quotas, or troubleshooting content. |
+| [Partner services](https://learn.microsoft.com/en-us/azure/partner-solutions/partners) | - | High-level overview of Azure Native Integrations partner solutions; no specific limits, configuration parameters, error codes, or decision matrices. |
+| [Qumulo](https://learn.microsoft.com/en-us/azure/partner-solutions/qumulo/) | - | Service overview for Azure Native Qumulo Scalable File Service; does not include product-specific limits, settings tables, or error-resolution guidance. |

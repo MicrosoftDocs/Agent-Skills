@@ -1,12 +1,12 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   security: 'Securing Event Grid: auth for publishers/handlers/MQTT, managed identities/RBAC,
     keys/SAS/JWT/webhooks, IP firewalls, private endpoints, TLS, network perimeters,
     and compliance policies.'
-  configuration: 'Configuring Event Grid and namespaces: topics, schemas, filters,
-    monitoring, TLS, autoscale, MQTT/HTTP clients, ACS/AKS/IoT/Graph sources, and
-    subscription/dead-letter settings.'
+  configuration: 'Configuring Event Grid and namespaces: domains, TLS, autoscale,
+    dead-lettering, filtering, monitoring, MQTT broker/clients, and detailed event
+    schemas for many Azure/Graph/ACS/AKS services.'
   integrations: Patterns and guides for integrating Event Grid with Auth0, Graph/M365
     apps, MQTT, webhooks, Functions, Service Bus, Event Hubs, and understanding event
     schemas and handler configuration.
@@ -28,16 +28,15 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Event Grid development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, and integrations & coding patterns. Use when building Event
-  Grid topics/namespaces, MQTT brokers, webhook handlers, Functions, or Service Bus
-  integrations, and other Azure Event Grid related development tasks. Not for Azure
-  Service Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs), Azure
-  Notification Hubs (use azure-notification-hubs), Azure Functions (use azure-functions).
-use_when: Use when building Event Grid topics/namespaces, MQTT brokers, webhook handlers,
-  Functions, or Service Bus integrations, and other Azure Event Grid related development
-  tasks.
-confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Event
-  Hubs (use azure-event-hubs), Azure Notification Hubs (use azure-notification-hubs),
-  Azure Functions (use azure-functions).
+  Grid topics/domains, MQTT broker flows, webhooks/Functions handlers, or autoscale
+  routing, and other Azure Event Grid related development tasks. Not for Azure Event
+  Hubs (use azure-event-hubs), Azure Service Bus (use azure-service-bus), Azure Notification
+  Hubs (use azure-notification-hubs), Azure Web PubSub (use azure-web-pubsub).
+use_when: Use when building Event Grid topics/domains, MQTT broker flows, webhooks/Functions
+  handlers, or autoscale routing, and other Azure Event Grid related development tasks.
+confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Service
+  Bus (use azure-service-bus), Azure Notification Hubs (use azure-notification-hubs),
+  Azure Web PubSub (use azure-web-pubsub).
 ---
 # Azure Event Grid Crawl Report
 
@@ -51,8 +50,8 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 266
+- **Updated Pages**: 2
+- **Unchanged**: 264
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-event-grid/azure-event-grid.csv`
 
@@ -71,6 +70,13 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | *(Unclassified)* | 88 | 33.1% |
 
 ## Changes
+
+### Updated Pages
+
+- [Event Grid on Kubernetes documentation](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/)
+  - Updated: 2026-06-11T22:20:00Z → 2026-11-24T18:15:00Z
+- [Voice and video calling Events](https://learn.microsoft.com/en-us/azure/event-grid/communication-services-voice-video-events)
+  - Updated: 2025-06-04T05:14:00.000Z → 2026-11-17T20:56:00.000Z
 
 ## Classified Pages
 
@@ -91,7 +97,6 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | [Chat Events](https://learn.microsoft.com/en-us/azure/event-grid/communication-services-chat-events) | configuration | 0.88 | Provides detailed properties and schema for chat events, including field names and structures, which are precise product-specific configuration details. |
 | [Presence Events](https://learn.microsoft.com/en-us/azure/event-grid/communication-services-presence-events) | configuration | 0.88 | Provides the exact schema and properties for presence events, which are configuration-level details for consuming these events. |
 | [Telephony and SMS Events](https://learn.microsoft.com/en-us/azure/event-grid/communication-services-telephony-sms-events) | configuration | 0.88 | Lists SMS event types and their payload schema, which are specific event contract details needed for correct integration. |
-| [Voice and video calling Events](https://learn.microsoft.com/en-us/azure/event-grid/communication-services-voice-video-events) | configuration | 0.88 | Defines event properties and schema for voice/video calling events, which are detailed, product-specific event contracts. |
 | [Azure Cache for Redis](https://learn.microsoft.com/en-us/azure/event-grid/event-schema-azure-cache) | configuration | 0.86 | Event schema pages list exact event type names and property names/structures for Azure Cache for Redis events, which are product-specific configuration/contract details not inferable from general training. |
 | [Azure Data Box](https://learn.microsoft.com/en-us/azure/event-grid/event-schema-data-box) | configuration | 0.86 | Provides properties and schema for Data Box events, which are specific event contracts needed for automation and integration. |
 | [Azure Health Data Services](https://learn.microsoft.com/en-us/azure/event-grid/event-schema-azure-health-data-services) | configuration | 0.86 | Provides properties and schema for Health Data Services events, which are specific event payload definitions. |
@@ -146,6 +151,7 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | [Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/event-grid/microsoft-entra-events) | integrations | 0.78 | Page documents Microsoft Entra event types published via Microsoft Graph to Azure Event Grid, including detailed event schemas and sample payloads (property names, structures, and values). These are product-specific integration details for consuming Entra events through Event Grid, which qualify as expert knowledge and align best with the integrations & coding patterns sub-skill. |
 | [Overview](https://learn.microsoft.com/en-us/azure/event-grid/event-schema-communication-services) | configuration | 0.78 | Describes supported event types and schema details for Azure Communication Services with Event Grid, which are concrete contract/configuration details. |
 | [Transport Layer Security (TLS)](https://learn.microsoft.com/en-us/azure/event-grid/transport-layer-security-configure-minimum-version) | configuration | 0.78 | Page describes product-specific TLS configuration for Event Grid topics/domains, including supported resource types, API version-specific behavior, and how minimum TLS versions (including TLS 1.3 opt-in) are enforced. This is concrete configuration guidance with service-specific behavior rather than a generic TLS overview. |
+| [Voice and video calling Events](https://learn.microsoft.com/en-us/azure/event-grid/communication-services-voice-video-events) | configuration | 0.78 | The page documents the exact Azure Event Grid event schema for Azure Communication Services voice and video calling, including property names, types, and structures. These product-specific schema details (fields, nesting, required vs optional properties) are not generally known from training and are essential for correctly configuring event handling, so they fit best under configuration. |
 | [AKS resources](https://learn.microsoft.com/en-us/azure/event-grid/event-schema-aks-resources) | configuration | 0.76 | Describes AKS resources events via Fleet Manager and Gate resources, with schema links; these are specific event and resource contract details. |
 | [Allow access via private endpoints](https://learn.microsoft.com/en-us/azure/event-grid/configure-private-endpoints-pull) | security | 0.76 | Page describes product-specific constraints and configuration for private endpoints (e.g., incompatibility with dual-stack preview, requirement to keep protocol preference at IPv4), which are detailed security/networking settings unique to this service. |
 | [Authenticate event delivery to event handlers](https://learn.microsoft.com/en-us/azure/event-grid/security-authentication) | security | 0.75 | Details product-specific authentication methods (keys, managed identities, secure webhooks) and how they apply to event delivery, including configuration nuances. |
@@ -318,7 +324,6 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | [Email when IoT Hub device disconnects](https://learn.microsoft.com/en-us/azure/event-grid/publish-iot-hub-events-to-logic-apps) | 0.20 | IoT Hub to Logic Apps via Event Grid tutorial; primarily a scenario configuration, not a reference of limits, security roles, or troubleshooting codes. |
 | [Email when VM changes](https://learn.microsoft.com/en-us/azure/event-grid/monitor-virtual-machine-changes-logic-app) | 0.20 | Tutorial for monitoring VM changes with Logic Apps and Event Grid; scenario-focused, not a deep configuration or troubleshooting guide. |
 | [Event Domains](https://learn.microsoft.com/en-us/azure/event-grid/event-domains) | 0.20 | Primarily a conceptual overview of Event Grid event domains (what they are, how they work conceptually). The summary does not indicate specific limits, configuration tables, error codes, or decision matrices with quantified trade-offs. Lacks the concrete numeric limits, configuration parameters, or troubleshooting mappings required for any sub-skill type. |
-| [Event Grid on Kubernetes documentation](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/) | 0.20 | The page appears to be a high-level documentation hub/overview for Event Grid on Kubernetes with Azure Arc, describing what it is and how to use it conceptually. There is no indication of detailed limits, configuration parameter tables, error-code-based troubleshooting, or other product-specific expert details as defined in the sub-skill types. |
 | [Overview](https://learn.microsoft.com/en-us/azure/event-grid/mqtt-overview) | 0.20 | MQTT broker overview for Event Grid appears to be conceptual and scenario-focused; no evidence of numeric limits, configuration tables, security role details, or other product-specific expert parameters in the provided summary. |
 | [Overview](https://learn.microsoft.com/en-us/azure/event-grid/push-delivery-overview) | 0.20 | Push delivery overview is conceptual (resource model, delivery modes, basic behavior). It doesn’t focus on numeric limits, detailed configuration tables, or error-code troubleshooting. |
 | [Overview of system topics](https://learn.microsoft.com/en-us/azure/event-grid/system-topics) | 0.20 | Page appears to be a conceptual explanation of Event Grid system topics (what they are, lifecycle, location, management). The summary does not indicate presence of numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. It describes behavior and concepts rather than product-specific expert details. |
@@ -347,3 +352,4 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | [Legal terms](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/legal-terms) | 0.10 | Legal terms and third-party notices; not technical expert knowledge relevant to the AI agent skills taxonomy. |
 | [Terminology](https://learn.microsoft.com/en-us/azure/event-grid/mqtt-event-grid-namespace-terminology) | 0.10 | Terminology reference for Event Grid namespace MQTT (definitions of topics, clients, etc.). This is conceptual vocabulary, not detailed limits, configuration parameters, or decision matrices. |
 | [What is Event Grid?](https://learn.microsoft.com/en-us/azure/event-grid/overview) | 0.10 | High-level introduction to Azure Event Grid capabilities and scenarios without specific limits, configuration tables, error codes, or decision matrices. Primarily conceptual overview and marketing-style description, not expert operational details. |
+| [Event Grid on Kubernetes documentation](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/) | - | Landing/overview page for Event Grid on Kubernetes with Azure Arc; based on the description it introduces the capability and how to use it conceptually, without exposing specific limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. |

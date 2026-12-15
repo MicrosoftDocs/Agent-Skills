@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   security: 'Securing Automation accounts: identities (system/user-assigned), Entra
     auth, RBAC, encryption, credentials/certs, private endpoints, policies, and security
@@ -16,9 +16,9 @@ category_descriptions:
   deployment: 'Guides for deploying Automation resources: setting up DSC continuous
     deployment with Chocolatey and installing/configuring Windows and Linux Hybrid
     Runbook Worker agents (agent- and extension-based).'
-  limits-quotas: 'Limits, quotas, and version details for Azure Automation: DSC extension
-    history, Automation account capacity, job/runbook limits, and Change Tracking/Inventory
-    support matrix with AMA.'
+  limits-quotas: Limits, quotas, and version/region constraints for Azure Automation,
+    including DSC extension versions, subscription limits, and Change Tracking scale
+    and regional support.
   decision-making: 'Guidance on choosing runbook types and planning migrations: Orchestrator
     to Automation, Log Analytics to AMA, agent to extension workers, and Run As accounts
     to managed identities.'
@@ -28,12 +28,13 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Automation development including troubleshooting,
   best practices, decision making, limits & quotas, security, configuration, integrations
   & coding patterns, and deployment. Use when automating runbooks, Hybrid Workers,
-  DSC/State Config, Change Tracking, or AMA-based monitoring, and other Azure Automation
-  related development tasks. Not for Azure Functions (use azure-functions), Azure
-  Logic Apps (use azure-logic-apps), Azure DevOps (use azure-devops), Azure Resource
-  Manager (use azure-resource-manager).
+  DSC/State Config, Change Tracking, or webhook/Monitor integrations, and other Azure
+  Automation related development tasks. Not for Azure Functions (use azure-functions),
+  Azure Logic Apps (use azure-logic-apps), Azure DevOps (use azure-devops), Azure
+  Resource Manager (use azure-resource-manager).
 use_when: Use when automating runbooks, Hybrid Workers, DSC/State Config, Change Tracking,
-  or AMA-based monitoring, and other Azure Automation related development tasks.
+  or webhook/Monitor integrations, and other Azure Automation related development
+  tasks.
 confusable_not_for: Not for Azure Functions (use azure-functions), Azure Logic Apps
   (use azure-logic-apps), Azure DevOps (use azure-devops), Azure Resource Manager
   (use azure-resource-manager).
@@ -73,8 +74,8 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure Logic A
 
 ### Updated Pages
 
-- [Run runbooks on Hybrid Runbook Worker](https://learn.microsoft.com/en-us/azure/automation/automation-hrw-run-runbooks)
-  - Updated: 2026-04-15T08:00:00.000Z → 2026-11-03T18:18:00.000Z
+- [Supported regions](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/change-tracking-inventory-support-matrix)
+  - Updated: 2026-01-10T06:10:00.000Z → 2026-12-07T12:40:00.000Z
 
 ## Classified Pages
 
@@ -98,8 +99,8 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure Logic A
 | [Handle errors in graphical runbooks](https://learn.microsoft.com/en-us/azure/automation/automation-runbook-graphical-error-handling) | best-practices | 0.80 | Provides concrete patterns for handling success, expected, and unexpected errors in graphical runbooks; product-specific error-handling design guidance. |
 | [Manage role permissions and security](https://learn.microsoft.com/en-us/azure/automation/automation-role-based-access-control) | security | 0.80 | Describes Automation-specific RBAC usage; likely lists roles, scopes, and permission mappings for Automation resources. |
 | [Security controls by Azure Policy](https://learn.microsoft.com/en-us/azure/automation/security-controls-policy) | security | 0.80 | Lists specific built-in policy definitions and controls for Automation, which are product-specific security/compliance configurations. |
-| [Supported regions](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/change-tracking-inventory-support-matrix) | limits-quotas | 0.80 | Explicitly a support matrix and limitations page; likely includes region support tables, OS/version support, and specific constraints that qualify as limits/quotas. |
 | [Using user-assigned managed identity](https://learn.microsoft.com/en-us/azure/automation/add-user-assigned-identity) | security | 0.80 | Describes setting up user-assigned managed identities and includes a specific constraint about Hybrid Runbook Worker usage; involves identity configuration and product-specific limitations, fitting security. |
+| [Supported regions](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/change-tracking-inventory-support-matrix) | limits-quotas | 0.78 | A 'support matrix' for Change Tracking and Inventory typically lists supported/unsupported scenarios, regions, and limitations per environment/agent, often with explicit constraints (for example, which OS versions, regions, and agent types are supported or not). These product-specific support and limitation details are not generally known from training and map best to limits-quotas, as they define what is allowed or restricted for this service across platforms and regions. |
 | [Connect privately to Automation account](https://learn.microsoft.com/en-us/azure/automation/how-to/private-link-security) | security | 0.75 | Details using Private Link/private endpoints for Automation, including network/security configuration specifics unique to this service. |
 | [Forward Azure Automation diagnostic logs to Azure Monitor](https://learn.microsoft.com/en-us/azure/automation/automation-manage-send-joblogs-log-analytics) | integrations | 0.75 | Describes configuration to send job status and streams to Log Analytics workspaces; includes workspace and diagnostic settings specific to Automation–Monitor integration. |
 | [Manage Python 3 packages](https://learn.microsoft.com/en-us/azure/automation/python-3-packages) | configuration | 0.75 | Details Python 3 package handling, including version support notes and requirements for Hybrid Runbook Workers; product-specific configuration nuances. |

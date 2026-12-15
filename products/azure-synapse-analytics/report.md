@@ -1,12 +1,12 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
-  security: 'Securing Synapse workspaces and SQL: identity/auth (Entra, MFA, managed
-    identities), RBAC, networking (VNets, private endpoints, firewalls), encryption/TDE,
-    auditing, Defender, and data protection.'
-  configuration: 'Configuring Synapse workspaces, Spark pools, and SQL pools: environment
-    setup, autoscale, libraries, monitoring/metrics, backups/restore, workload management,
-    auditing, and integrations (Purview, AML).'
+  security: 'Securing Synapse workspaces and SQL: auth (Entra, MFA, RBAC), networking
+    (VNet, private link, firewalls), data protection (TDE, keys, exfiltration), auditing,
+    Defender, and secure migrations/integrations.'
+  configuration: Configuring Synapse workspaces, Spark pools, SQL pools, monitoring/auditing,
+    backups/restore, workload management, libraries, and integrations with Purview,
+    Azure ML, and Synapse Link.
   deployment: Guides for deploying Synapse workspaces and dedicated SQL pools with
     CI/CD and ARM templates, plus operational readiness checks and configuring SQL
     pool maintenance windows.
@@ -22,26 +22,26 @@ category_descriptions:
   troubleshooting: Diagnosing and fixing Synapse workspace, SQL pool, Spark, Link,
     and Studio issues, including connectivity, performance, workload classification,
     tenant moves, and known limitations.
-  integrations: Integrating Synapse with Spark, SQL, ML, storage, Cosmos DB, and external
-    tools; patterns for data movement, querying files, logging/metrics, and managing
-    compute via APIs and automation.
-  limits-quotas: Spark runtime versions/support, SQL pool memory/concurrency limits,
-    capacity quotas, and feature/limit details for Delta Lake, Synapse Link for Cosmos
-    DB, and Synapse Link for SQL.
+  integrations: Patterns and how-tos for integrating Synapse Spark/SQL with storage,
+    ML, Cosmos DB, Kusto, Stream Analytics, DevOps tools, and managing logging, metrics,
+    packages, and compute via APIs/PowerShell.
+  limits-quotas: Spark runtime versions, SQL pool memory/concurrency limits, capacity
+    quotas, and feature/limit details for Delta Lake, Synapse Link for Cosmos DB,
+    and Synapse Link for SQL.
 skill_description: Expert knowledge for Azure Synapse Analytics development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when configuring Synapse workspaces, Spark/SQL pools, Synapse Link, Delta Lake
-  tables, or ELT with PolyBase, and other Azure Synapse Analytics related development
+  Use when designing Synapse workspaces, Spark/SQL pools, Delta Lake, Synapse Link,
+  or ELT/PolyBase pipelines, and other Azure Synapse Analytics related development
   tasks. Not for Azure Data Factory (use azure-data-factory), Azure Data Explorer
-  (use azure-data-explorer), Azure HDInsight (use azure-hdinsight), Azure Databricks
-  (use azure-databricks).
-use_when: Use when configuring Synapse workspaces, Spark/SQL pools, Synapse Link,
-  Delta Lake tables, or ELT with PolyBase, and other Azure Synapse Analytics related
-  development tasks.
+  (use azure-data-explorer), Azure Databricks (use azure-databricks), Azure HDInsight
+  (use azure-hdinsight).
+use_when: Use when designing Synapse workspaces, Spark/SQL pools, Delta Lake, Synapse
+  Link, or ELT/PolyBase pipelines, and other Azure Synapse Analytics related development
+  tasks.
 confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure Data
-  Explorer (use azure-data-explorer), Azure HDInsight (use azure-hdinsight), Azure
-  Databricks (use azure-databricks).
+  Explorer (use azure-data-explorer), Azure Databricks (use azure-databricks), Azure
+  HDInsight (use azure-hdinsight).
 ---
 # Azure Synapse Analytics Crawl Report
 
@@ -55,8 +55,8 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 482
+- **Updated Pages**: 5
+- **Unchanged**: 477
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-synapse-analytics/azure-synapse-analytics.csv`
 
@@ -66,16 +66,29 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 |------|-------|------------|
 | architecture-patterns | 16 | 3.3% |
 | best-practices | 59 | 12.2% |
-| configuration | 46 | 9.5% |
+| configuration | 47 | 9.8% |
 | decision-making | 19 | 3.9% |
 | deployment | 5 | 1.0% |
 | integrations | 46 | 9.5% |
-| limits-quotas | 9 | 1.9% |
+| limits-quotas | 8 | 1.7% |
 | security | 81 | 16.8% |
 | troubleshooting | 27 | 5.6% |
 | *(Unclassified)* | 174 | 36.1% |
 
 ## Changes
+
+### Updated Pages
+
+- [Runtime for Apache Spark overview](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-version-support)
+  - Updated: 2026-09-03T05:24:00.000Z → 2026-11-09T23:13:00.000Z
+- [Azure Synapse Apache Spark 3.5 runtime (GA)](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-35-runtime)
+  - Updated: 2026-09-03T05:24:00.000Z → 2026-11-09T23:13:00.000Z
+- [Configure Synapse Link with managed virtual network](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-link/connect-synapse-link-sql-database-vnet)
+  - Updated: 2025-11-03T22:11:00.000Z → 2026-11-25T12:40:00.000Z
+- [Synapse notebook activity](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-notebook-activity)
+  - Updated: 2026-02-21T06:13:00.000Z → 2026-11-23T12:43:00.000Z
+- [Microsoft Spark Utilities](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/microsoft-spark-utilities)
+  - Updated: 2024-01-25T18:05:00.000Z → 2026-11-24T06:03:00.000Z
 
 ## Classified Pages
 
@@ -117,7 +130,6 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 | [Audit to protected storage](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/audit-write-storage-account-behind-vnet-firewall) | security | 0.80 | Shows how to configure auditing to a Storage account behind VNet/firewall, including network/security settings and required configurations, which are product-specific secure connectivity patterns. |
 | [Azure Synapse Apache Spark 3.3 runtime (unsupported)](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-33-runtime) | configuration | 0.80 | Provides detailed component versions and deprecation status for the 3.3 runtime; configuration and lifecycle specifics. |
 | [Azure Synapse Apache Spark 3.4 runtime (unsupported)](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-34-runtime) | limits-quotas | 0.80 | The Spark 3.4 runtime page describes exact end-of-support dates, phased disablement behavior, and continued-run windows. These are concrete support limits and operational constraints unique to Synapse runtimes, which qualify as expert knowledge and align best with limits-quotas (support timelines and deprecation limits). |
-| [Azure Synapse Apache Spark 3.5 runtime (GA)](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-35-runtime) | limits-quotas | 0.80 | A runtime-specific page for Apache Spark 3.5 in Synapse typically includes exact component versions (Spark, Python, Delta Lake, connectors), support dates (LTS start/end), and possibly compatibility constraints. These are precise, product-specific limits and lifecycle details that change over time and are not generically known by LLMs, fitting the limits-quotas category. |
 | [Collect Apache Spark Application Logs and Metrics to Azure Event Hubs Using Certificate-Based Service Principal Authentication](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/how-to-use-certificate-with-service-principalp-emit-log-event-hubs) | security | 0.80 | Focuses on certificate-based service principal auth for Event Hubs and Key Vault; expected to list specific Azure AD app settings, certificate handling, and RBAC roles. |
 | [Column-level security](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/column-level-security) | security | 0.80 | Provides concrete syntax, role usage, and behavior for column-level security specific to Synapse dedicated SQL pool. |
 | [Columnstore compression](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/sql-data-warehouse-memory-optimizations-for-columnstore-compression) | best-practices | 0.80 | Provides concrete techniques to improve columnstore compression and performance by tuning memory and rowgroup sizes; highly product-specific performance best practices. |
@@ -143,7 +155,6 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 | [Performance tuning guidance](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/performance-tuning-result-set-caching) | best-practices | 0.80 | Covers result set caching behavior, when it applies, and how to use it for performance; includes product-specific configuration and edge cases beyond generic caching concepts. |
 | [REST APIs](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/sql-data-warehouse-manage-compute-rest-api) | integrations | 0.80 | Focused on pause, resume, and scale operations via REST; this requires specific API endpoints, parameters, and behaviors, which are product-specific integration patterns. |
 | [Remove a TDE protector](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/transparent-data-encryption-byok-remove-tde-protector) | security | 0.80 | Provides a procedure for responding to a compromised customer-managed TDE protector, including specific steps and security implications, which are product-specific security incident handling instructions. |
-| [Runtime for Apache Spark overview](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-version-support) | limits-quotas | 0.80 | A Spark version support matrix for Synapse runtimes is highly product-specific and time-sensitive. It typically lists exact supported versions of Spark, Scala, Python, and Delta Lake per runtime, plus support windows and deprecation timelines. These concrete version mappings and lifecycle dates are expert knowledge not reliably known from training and align best with limits-quotas (version/support limits). |
 | [Shared database access control](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/shared-databases-access-control) | security | 0.80 | Details Entra-based authorization, specific permissions, and access control patterns for synchronized Spark/Lake objects in serverless SQL pool. |
 | [Synapse workspace IP firewall rules](https://learn.microsoft.com/en-us/azure/synapse-analytics/security/synapse-workspace-ip-firewall) | security | 0.80 | Firewall configuration is a security/ connectivity control; article explains specific settings and how to configure them for Synapse. |
 | [System and user-assigned managed identity](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-service-identity) | security | 0.80 | Explains Synapse-specific behavior and configuration of managed identities, including how they interact with Synapse resources. |
@@ -155,6 +166,7 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 | [Known limitations and issues](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-link/synapse-link-for-sql-known-issues) | troubleshooting | 0.78 | A 'limitations and known issues' page for a specific Azure feature typically enumerates concrete product-specific problems, behaviors, and workarounds that aren't broadly known, often including specific error messages, edge cases, and guidance on how to avoid or mitigate them. This aligns best with troubleshooting, as it focuses on known issues and their implications rather than just conceptual limits. |
 | [Manage auditing using APIs](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/auditing-manage-using-api) | configuration | 0.78 | Describes managing auditing using PowerShell, Azure CLI, REST, and ARM; these pages usually list specific commands, parameters, and JSON schema fields, which are detailed configuration interfaces. |
 | [Managed identity authentication](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/authentication-azure-ad-user-assigned-managed-identity) | security | 0.78 | Describes product-specific steps and SQL statements (CREATE USER from managed identity, connection string option Authentication=Active Directory Managed Identity) required to configure Microsoft Entra managed identity authentication for Synapse SQL, which are concrete security configuration details. |
+| [Runtime for Apache Spark overview](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-version-support) | limits-quotas | 0.78 | A Spark version support matrix for Synapse Spark pools is highly version-specific expert knowledge that changes over time and isn't reliably known from training data. The page enumerates exactly which Apache Spark, Scala, and Python versions are supported per runtime, which is effectively a set of precise constraints/compatibility limits for the service. |
 | [Set up Managed private endpoints to data sources](https://learn.microsoft.com/en-us/azure/synapse-analytics/security/how-to-create-managed-private-endpoints) | security | 0.78 | Step-by-step configuration of managed private endpoints for secure data access; product-specific security connectivity details. |
 | [Set up access control](https://learn.microsoft.com/en-us/azure/synapse-analytics/security/how-to-set-up-access-control) | security | 0.78 | The page provides concrete, product-specific security configuration details for Azure Synapse workspaces, including how to use Azure roles, Synapse roles, SQL permissions, and Git permissions together. It describes specific role types and how to assign them to control access, which qualifies as expert security configuration knowledge rather than a generic overview. |
 | [Set up auditing](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/auditing-setup) | security | 0.78 | Step-by-step setup of auditing to Storage, Log Analytics, or Event Hubs with product-specific configuration options and parameters, which are concrete security configuration details. |
@@ -176,7 +188,6 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 | [Azure Data Explorer (Kusto)](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/data-sources/apache-spark-kusto-connector) | integrations | 0.75 | Describes Azure Data Explorer connector; likely includes connection properties, authentication parameters, and data movement options unique to this connector. |
 | [Azure SQL Dedicated](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/synapse-spark-sql-pool-import-export) | integrations | 0.75 | Dedicated SQL Pool connector article; likely includes connection options, batch sizes, and mapping behaviors specific to Synapse. |
 | [Azure SQL and SQL Server](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/data-sources/apache-spark-sql-connector) | integrations | 0.75 | Connector for SQL Server/Azure SQL/Fabric SQL; expected to document driver options, partitioning, and performance-related parameters unique to this library. |
-| [Configure Synapse Link with managed virtual network](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-link/connect-synapse-link-sql-database-vnet) | security | 0.75 | Focuses on network security configuration; expected to detail firewall rules, private endpoints, and possibly required roles/scopes for secure operation. |
 | [Continuous integration and delivery](https://learn.microsoft.com/en-us/azure/synapse-analytics/cicd/continuous-integration-delivery) | deployment | 0.75 | CI/CD article describes how to promote Synapse workspaces between environments; this is product-specific deployment guidance with environment-movement patterns. |
 | [Cost management for serverless SQL pool](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/data-processed) | decision-making | 0.75 | Explains how data processed is calculated for billing, how to estimate and manage costs, and likely includes concrete thresholds and examples for cost control, which are product-specific decision details. |
 | [Create Microsoft Entra server logins](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/authentication-azure-ad-logins-tutorial) | security | 0.75 | Tutorial for creating and using Entra-backed logins in the virtual master database will include concrete T-SQL commands, login types, and role assignments, which are detailed security configuration patterns. |
@@ -199,6 +210,7 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 | [Connect to Synapse workspace from restricted network](https://learn.microsoft.com/en-us/azure/synapse-analytics/security/how-to-connect-to-workspace-from-restricted-network) | security | 0.74 | Network/security configuration for enabling Synapse Studio access from locked-down environments; includes specific connectivity patterns. |
 | [Connect to a secured storage account](https://learn.microsoft.com/en-us/azure/synapse-analytics/security/connect-to-a-secure-storage-account) | security | 0.74 | How-to for linking secure storage with Synapse; likely includes specific access configuration and identity/permission settings. |
 | [Performance tuning guidance](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/performance-tuning-materialized-views) | best-practices | 0.74 | Article provides product-specific guidance on when and how to use materialized views in dedicated SQL pools, including concrete recommendations and gotchas unique to Synapse rather than generic SQL concepts. |
+| [Configure Synapse Link with managed virtual network](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-link/connect-synapse-link-sql-database-vnet) | security | 0.72 | The page focuses on configuring Azure Synapse Link for Azure SQL Database with network security, including product-specific steps and settings for private endpoints, VNet integration, and firewall/network rules. These are concrete, service-specific security configurations rather than generic networking concepts, matching the security sub-skill type. |
 | [Monitoring data reference](https://learn.microsoft.com/en-us/azure/synapse-analytics/monitor-synapse-analytics-reference) | configuration | 0.72 | A monitoring data reference for Synapse Analytics will list specific metrics, dimensions, and log categories, often in tables with exact names, units, and meanings. These product-specific monitoring fields and their configuration details (which metrics exist, how they’re emitted, and how to interpret them) are not generally known from training and match the configuration sub-skill focus on detailed settings and parameters. |
 | [Network access controls](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/network-access-controls-overview) | security | 0.72 | Describes public and private network access controls, including specific firewall, VNet, and access configuration options for dedicated and serverless pools, which are detailed security/network settings. |
 | [1 Design performance for Netezza migration](https://learn.microsoft.com/en-us/azure/synapse-analytics/migration-guides/netezza/1-design-performance-migration) | best-practices | 0.70 | Parallel to Teradata article but for Netezza; focuses on design and performance best practices specific to Synapse vs Netezza. |
@@ -223,6 +235,7 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 | [Azure Machine Learning](https://learn.microsoft.com/en-us/azure/synapse-analytics/machine-learning/quickstart-integrate-azure-machine-learning) | configuration | 0.70 | Workspace linking typically involves specific configuration steps, roles, and settings; summary mentions limitations and integration behaviors. |
 | [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/synapse-analytics/policy-reference) | security | 0.70 | Lists Synapse-specific built-in Azure Policy definitions; these include concrete policy names and enforcement scopes relevant to security and governance. |
 | [Azure Spark CDM Connector](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/data-sources/apache-spark-cdm-connector) | integrations | 0.70 | Connector-specific article; expected to list schema handling, folder structure requirements, and connector options for CDM in Synapse. |
+| [Azure Synapse Apache Spark 3.5 runtime (GA)](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-35-runtime) | configuration | 0.70 | The runtime page details the exact component and library versions (Spark 3.5, Python 3.10, Delta Lake 3.2, and other bundled packages) for the Synapse Spark 3.5 runtime. These are product-specific configuration/runtime details that change over time and are not reliably known from training. The content is focused on what is included in this runtime and how it is configured, rather than conceptual overview. |
 | [Browse an ADLS Gen2 folder with ACLs](https://learn.microsoft.com/en-us/azure/synapse-analytics/how-to-access-container-with-access-control-lists) | security | 0.70 | Focuses on using ACLs instead of account-level roles; likely includes specific RBAC roles, ACL entries, and security configuration details. |
 | [CETAS](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/develop-tables-cetas) | integrations | 0.70 | Covers Synapse-specific CETAS syntax and options for external tables, including product-specific behaviors and parameters that go beyond generic SQL knowledge. |
 | [Cheat sheet](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/cheat-sheet) | best-practices | 0.70 | Cheat sheet explicitly described as tips and best practices; such pages typically include product-specific DOs/DON’Ts (e.g., distribution choices, table design, resource class usage) that are concrete and tuned to this service. |
@@ -269,6 +282,7 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 | [Maintenance schedule](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/maintenance-scheduling) | deployment | 0.70 | Describes the maintenance scheduling feature for Synapse SQL pools, including constraints such as needing a primary and secondary maintenance window within a seven-day period and that each window must be on separate day ranges. These are product-specific deployment/operations constraints that affect when platform updates are applied, fitting the deployment category’s focus on platform-specific requirements and timing details. |
 | [Manage Notebook session packages](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-manage-session-packages) | configuration | 0.70 | Details session-level library behavior and limitations; product-specific configuration pattern for Spark sessions. |
 | [Microsoft Defender for SQL](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/azure-defender-for-sql) | security | 0.70 | Defender for SQL articles usually include specific security settings, plan enablement steps, and configuration options unique to Synapse dedicated SQL pools, which qualify as product-specific security configuration knowledge. |
+| [Microsoft Spark Utilities](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/microsoft-spark-utilities) | integrations | 0.70 | The page documents Microsoft Spark Utilities (MSSparkUtils) APIs specific to Azure Synapse notebooks, including product-specific methods and parameters for working with file systems, environment variables, secrets, and notebook chaining. These are concrete, service-specific coding patterns and APIs that go beyond generic Spark knowledge, fitting the integrations sub-skill type. |
 | [Migrate to a dedicated SQL pool](https://learn.microsoft.com/en-us/azure/synapse-analytics/migration-guides/migrate-to-synapse-analytics-guide) | decision-making | 0.70 | Migration guide content typically includes stepwise migration phases, option comparisons, and scenario-based recommendations for moving existing data warehouses to Azure Synapse dedicated SQL pools. This aligns with decision-making (migration considerations and upgrade paths) rather than just conceptual overview, even though the summary is truncated. |
 | [Monitor Apache Spark Applications metrics with Prometheus and Grafana](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/use-prometheus-grafana-to-monitor-apache-spark-application-level-metrics) | integrations | 0.70 | Covers deploying metrics solution to AKS and wiring Grafana dashboards; expected to include connector settings, scrape configs, and product-specific parameters. |
 | [Monitor Gen2 cache](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/sql-data-warehouse-how-to-monitor-cache) | troubleshooting | 0.70 | Article explicitly focuses on monitoring and troubleshooting slow query performance via Gen2 cache; such docs typically map cache-related symptoms to causes and resolutions using Synapse-specific metrics and views. |
@@ -349,7 +363,6 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 | [Labels](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/develop-label) | best-practices | 0.65 | Explains Synapse-specific query label syntax, behavior, and monitoring integration, including serverless limitations. |
 | [Loops](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/develop-loops) | best-practices | 0.65 | Provides Synapse-specific tips for loops and cursor replacement with performance-focused patterns unique to Synapse SQL execution model. |
 | [Manage Compute](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/manage-compute-with-azure-functions) | integrations | 0.65 | Tutorial on using Azure Functions to pause/resume or scale compute; likely includes function configuration, bindings, and API calls specific to Synapse management. |
-| [Microsoft Spark Utilities](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/microsoft-spark-utilities) | integrations | 0.65 | Introduces Microsoft Spark Utilities with product-specific APIs for files, env vars, notebook chaining, and secrets; includes method names and usage patterns unique to Synapse. |
 | [Monitor Apache Spark applications](https://learn.microsoft.com/en-us/azure/synapse-analytics/monitoring/how-to-monitor-spark-applications) | configuration | 0.65 | Monitoring article likely details specific UI views, metrics, and statuses for Spark apps in Synapse; these are product-specific monitoring configuration/usage details. |
 | [Monitor Synapse Link](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-link/how-to-monitor-synapse-link-sql-database) | configuration | 0.65 | Monitoring guide likely includes specific metrics, diagnostic settings, and Azure Monitor configuration parameters for Synapse Link connections. |
 | [Monitor your workload - portal](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/sql-data-warehouse-monitor-workload-portal) | configuration | 0.65 | Portal-based monitoring article likely details specific Azure Monitor Logs settings, diagnostic categories, and configuration options for Synapse SQL, which are product-specific configuration details. |
@@ -545,7 +558,7 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 | [Synapse SQL T-SQL statements](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql-data-warehouse/sql-data-warehouse-reference-tsql-statements) | 0.20 | Navigation/index page linking to T‑SQL statement docs; no direct expert content like limits, config tables, or troubleshooting mappings. |
 | [Synapse SQL architecture](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/overview-architecture) | 0.20 | Architecture overview of Synapse SQL; conceptual description of components and processing, not product-specific decision matrices or limits. |
 | [Synapse SQL pool stored procedure activity](https://learn.microsoft.com/en-us/azure/synapse-analytics/data-integration/sql-pool-stored-procedure-activity) | 0.20 | Appears to be a how-to/tutorial on using the SQL pool stored procedure activity in Synapse/Data Factory. From the summary, it focuses on invoking stored procedures as a transformation activity, without mention of numeric limits, detailed configuration parameter tables, error-code-based troubleshooting, or tier-specific constraints. Likely general usage guidance that an LLM would already know conceptually, not product-specific expert details. |
-| [Synapse notebook activity](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-notebook-activity) | 0.20 | Appears to be a how-to/tutorial on creating and using a Synapse notebook activity in a pipeline. Summary does not indicate presence of numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Likely procedural guidance rather than expert reference details. |
+| [Synapse notebook activity](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-notebook-activity) | 0.20 | Appears to be a how-to/tutorial on creating and using Synapse notebook activities in pipelines without detailed limits, configuration tables, error-code mappings, or product-specific decision matrices; mostly procedural guidance rather than expert-only reference data. |
 | [System views](https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/reference-tsql-system-views) | 0.20 | Navigation page that just links to system view docs; no detailed limits, configuration tables, or error mappings on this page itself. |
 | [Use a sample notebook from the gallery](https://learn.microsoft.com/en-us/azure/synapse-analytics/machine-learning/quickstart-gallery-sample-notebook) | 0.20 | Quickstart for using a sample notebook; mostly workflow guidance, not configuration or limits. |
 | [Use serverless SQL pool](https://learn.microsoft.com/en-us/azure/synapse-analytics/quickstart-serverless-sql-pool) | 0.20 | Quickstart tutorial for querying files; mostly step-by-step usage without detailed config matrices or best-practice specifics. |

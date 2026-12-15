@@ -1,21 +1,21 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
   architecture-patterns: 'Designing Service Fabric cluster architecture: cross-AZ
     replica rings, CRP/CRM internals, service affinity, movement cost, defragmentation,
     metrics balancing, networking, and API gateway patterns.'
-  configuration: 'Configuring Service Fabric clusters, apps, and networking: backups,
-    scaling, manifests, actors, containers, monitoring/telemetry, reverse proxy, ARM/managed
-    clusters, and Cluster Resource Manager settings.'
+  configuration: 'Configuring Service Fabric clusters, apps, and services: networking,
+    scaling, backups, manifests, actors, containers, monitoring/telemetry, and resource/placement
+    policies.'
   decision-making: 'Guidance on sizing and configuring Service Fabric clusters: capacity
     planning, disk and OS options, stateless node types, platform (Linux vs Windows),
     versions, and migration targets.'
   best-practices: Best practices for designing, deploying, upgrading, testing, monitoring,
     and operating Azure Service Fabric apps and clusters, including Reliable Collections/Actors,
     backup/restore, networking, capacity, and DR.
-  security: 'Securing Service Fabric clusters and apps: certificates, Microsoft Entra
-    auth, managed identities, secrets, disk encryption, policies, remoting/WCF/HTTPS
-    security, and production best practices.'
+  security: 'Securing Service Fabric clusters/apps: certs, Entra ID, managed identities,
+    secrets, disk/DDoS protection, policies, remoting/HTTP security, accounts, and
+    best‑practice configuration.'
   deployment: Deploying, upgrading, scaling, and migrating Service Fabric clusters
     and applications (managed, classic, standalone), including CI/CD, identities,
     networking, zones, and maintenance controls.
@@ -23,25 +23,25 @@ category_descriptions:
     health, logging/monitoring, container and Java logs, reverse proxy, Reliable Services/Actors,
     and local cluster setup.'
   integrations: Patterns and tools for integrating Service Fabric apps with Azure
-    services, APIs, containers, remoting stacks, and managing clusters/apps via sfctl,
-    PowerShell, and EventStore APIs
+    services, remoting/actors/ASP.NET Core, containers, API Management, and managing
+    clusters via CLI/PowerShell/sfctl.
   limits-quotas: 'Configuring Service Fabric app upgrade settings: health policies,
     rolling upgrade behavior, monitoring, and timeout parameters to control safe,
     reliable deployments.'
 skill_description: Expert knowledge for Azure Service Fabric development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when designing Service Fabric clusters, Reliable Services/Actors, CRP/CRM, reverse
-  proxy, or sfctl/EventStore APIs, and other Azure Service Fabric related development
-  tasks. Not for Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure
-  Container Apps (use azure-container-apps), Azure App Service (use azure-app-service),
-  Azure Functions (use azure-functions).
-use_when: Use when designing Service Fabric clusters, Reliable Services/Actors, CRP/CRM,
-  reverse proxy, or sfctl/EventStore APIs, and other Azure Service Fabric related
-  development tasks.
-confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
-  Azure Container Apps (use azure-container-apps), Azure App Service (use azure-app-service),
-  Azure Functions (use azure-functions).
+  Use when designing clusters, Reliable Services/Actors, reverse proxy/API gateway,
+  backups, or CI/CD deployments, and other Azure Service Fabric related development
+  tasks. Not for Azure Cloud Services (use azure-cloud-services), Azure Kubernetes
+  Service (AKS) (use azure-kubernetes-service), Azure Container Apps (use azure-container-apps),
+  Azure App Service (use azure-app-service).
+use_when: Use when designing clusters, Reliable Services/Actors, reverse proxy/API
+  gateway, backups, or CI/CD deployments, and other Azure Service Fabric related development
+  tasks.
+confusable_not_for: Not for Azure Cloud Services (use azure-cloud-services), Azure
+  Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Container Apps (use
+  azure-container-apps), Azure App Service (use azure-app-service).
 ---
 # Azure Service Fabric Crawl Report
 
@@ -50,13 +50,13 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 - **Total Pages**: 406
 - **Fetched**: 406
 - **Fetch Failed**: 0
-- **Classified**: 331
-- **Unclassified**: 75
+- **Classified**: 330
+- **Unclassified**: 76
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 406
+- **Updated Pages**: 7
+- **Unchanged**: 399
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-service-fabric/azure-service-fabric.csv`
 
@@ -65,17 +65,34 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 10 | 2.5% |
-| best-practices | 31 | 7.6% |
+| best-practices | 30 | 7.4% |
 | configuration | 118 | 29.1% |
 | decision-making | 8 | 2.0% |
-| deployment | 58 | 14.3% |
-| integrations | 33 | 8.1% |
+| deployment | 57 | 14.0% |
+| integrations | 34 | 8.4% |
 | limits-quotas | 1 | 0.2% |
 | security | 53 | 13.1% |
 | troubleshooting | 19 | 4.7% |
-| *(Unclassified)* | 75 | 18.5% |
+| *(Unclassified)* | 76 | 18.7% |
 
 ## Changes
+
+### Updated Pages
+
+- [Back up and restore actors](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-reliable-actors-backup-and-restore)
+  - Updated: 2026-03-22T08:00:00.000Z → 2026-12-01T23:03:00.000Z
+- [Use Patch Orchestration Application (POA)](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-patch-orchestration-application)
+  - Updated: 2026-03-22T08:00:00.000Z → 2026-11-05T08:00:00.000Z
+- [Set up Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-creation-setup-aad)
+  - Updated: 2026-03-22T08:00:00.000Z → 2026-12-01T08:00:00.000Z
+- [Manually scale out](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-scale-in-out)
+  - Updated: 2026-03-22T08:00:00.000Z → 2026-12-03T18:05:00.000Z
+- [Service Fabric managed clusters FAQ](https://learn.microsoft.com/en-us/azure/service-fabric/faq-managed-cluster)
+  - Updated: 2026-03-22T22:03:00.000Z → 2026-12-03T18:05:00.000Z
+- [Use a certificate in a container](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-securing-containers)
+  - Updated: 2026-03-22T08:00:00.000Z → 2026-12-01T23:03:00.000Z
+- [How to deploy application with a system-assigned managed identity](https://learn.microsoft.com/en-us/azure/service-fabric/how-to-deploy-service-fabric-application-system-assigned-managed-identity)
+  - Updated: 2026-03-22T08:00:00.000Z → 2026-12-01T23:03:00.000Z
 
 ## Classified Pages
 
@@ -88,7 +105,6 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Diagnose code package errors](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-diagnostics-code-package-errors) | troubleshooting | 0.90 | Explicitly maps code package termination symptoms and specific error codes to causes and troubleshooting steps; classic symptom→cause→solution troubleshooting content. |
 | [Environment variables](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-environment-variables-reference) | configuration | 0.90 | Full reference list of Service Fabric environment variables and their uses; includes exact variable names and semantics. |
 | [Replica set size configuration](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-best-practices-replica-set-size-configuration) | best-practices | 0.90 | Explains TargetReplicaSetSize and MinReplicaSetSize with concrete numeric examples and failure-tolerance behavior; highly product-specific configuration guidance. |
-| [Set up Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-creation-setup-aad) | security | 0.90 | Detailed steps for configuring Entra ID (Azure AD) for cluster client auth; includes app registrations, roles, and cluster security settings, which are product-specific security configurations. |
 | [Set up Microsoft Entra authentication in Azure portal](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-creation-setup-azure-ad-via-portal) | security | 0.90 | Portal-based Entra ID setup for cluster management endpoints; includes specific Entra app settings, permissions, and Service Fabric cluster configuration, clearly security-focused. |
 | [Troubleshoot your local cluster](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-troubleshoot-local-cluster-setup) | troubleshooting | 0.90 | Provides symptom-based guidance for local development cluster problems with specific causes and resolutions, including Service Fabric–specific commands and behaviors. |
 | [Troubleshoot application upgrades](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-application-upgrade-troubleshooting) | troubleshooting | 0.88 | Organized around common upgrade problems with causes and resolutions, including Service Fabric–specific error conditions and diagnostic steps. |
@@ -96,7 +112,6 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Configure existing cluster with managed identity](https://learn.microsoft.com/en-us/azure/service-fabric/configure-existing-cluster-enable-managed-identity-token-service) | security | 0.86 | Explains enabling Managed Identity Token Service, its system service name, and cluster configuration steps; highly product-specific security setup. |
 | [Configure new Azure Service Fabric cluster with managed identity](https://learn.microsoft.com/en-us/azure/service-fabric/configure-new-azure-service-fabric-enable-managed-identity) | security | 0.86 | Shows how to enable Managed Identity Token Service during new cluster creation, including ARM/cluster configuration details unique to Service Fabric. |
 | [Create using Resource Manager](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-creation-via-arm) | deployment | 0.86 | Focuses on deploying clusters via Resource Manager templates; includes Service Fabric-specific deployment requirements and options, beyond generic ARM usage. |
-| [How to deploy application with a system-assigned managed identity](https://learn.microsoft.com/en-us/azure/service-fabric/how-to-deploy-service-fabric-application-system-assigned-managed-identity) | security | 0.86 | Covers enabling system-assigned managed identity for apps, prerequisites, and limitations (e.g., not supported for apps deployed via Azure cmdlets); includes Service Fabric–specific identity configuration. |
 | [Securely store secrets with KeyVaultReference](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-keyvault-references) | security | 0.86 | Explains Service Fabric KeyVaultReference feature, including how to reference secrets by URL in application definitions and runtime behavior; highly product-specific security configuration. |
 | [Using Service Fabric Secrets Store](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-application-secret-store) | security | 0.86 | Describes Central Secret Service APIs, secret lifecycle, and cluster-specific behavior; includes product-specific secret management patterns and configuration details. |
 | [Attribute groups](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-service-model-schema-attribute-groups) | configuration | 0.85 | Describes attribute groups in the service model schema; part of the detailed configuration schema. |
@@ -128,7 +143,6 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Create using certificate common name](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-create-cluster-using-cert-cn) | security | 0.82 | Explains using certificate common names instead of thumbprints in cluster templates; includes specific security-related template properties and guidance unique to Service Fabric. |
 | [Set up and configure reverse proxy](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-reverseproxy-setup) | configuration | 0.82 | Details reverse proxy configuration in the cluster, including settings and manifest changes unique to Service Fabric. |
 | [Upgrade using Azure PowerShell](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-application-upgrade-tutorial-powershell) | deployment | 0.82 | Walks through monitored rolling upgrades, health policies, and PowerShell commands; includes Service Fabric–specific upgrade parameters and behavior. |
-| [Use a certificate in a container](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-securing-containers) | security | 0.82 | Explains certificate provisioning into containers, including Application Managed Identity recommendation and CertificateRef mechanism; Service Fabric–specific security configuration. |
 | [Application and service manifest examples](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-manifest-examples) | configuration | 0.80 | Provides concrete manifest examples showing available settings and how to use them; these are explicit configuration patterns and parameter usages unique to Service Fabric. |
 | [Autoscaling services](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-resource-manager-autoscaling) | configuration | 0.80 | Describes auto scaling based on load/resource usage; includes policy configuration, triggers, and behaviors specific to Service Fabric. |
 | [Certificate management in Service Fabric](https://learn.microsoft.com/en-us/azure/service-fabric/cluster-security-certificate-management) | security | 0.80 | Certificate lifecycle management for Service Fabric clusters; includes concrete procedures and configuration details for certificate rotation and management. |
@@ -147,7 +161,6 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Grant access to other Azure resources on a managed cluster](https://learn.microsoft.com/en-us/azure/service-fabric/how-to-managed-cluster-grant-access-other-resources) | security | 0.80 | Explains how to assign RBAC roles to managed-identity-enabled Service Fabric apps on target resources, including control-plane considerations—product-specific IAM patterns. |
 | [InBuild replicas per node throttling](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-resource-manager-inbuild-throttling) | configuration | 0.80 | Describes InBuild replica lifecycle and specific throttling constraint; includes configuration parameters and behaviors unique to Cluster Resource Manager. |
 | [Manage cluster certificates](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-security-update-certs-azure) | security | 0.80 | Explains how Service Fabric uses certificates, SDK default selection behavior (furthest expiry), and how to add/rollover/remove certificates; these are nuanced, product-specific security behaviors. |
-| [Manually scale out](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-scale-in-out) | deployment | 0.80 | Describes scaling node types/VMSS with autoscale rules; includes Service Fabric-specific guidance, constraints, and possibly recommended patterns for production scaling. |
 | [Migrate a cluster to TLS 1.3](https://learn.microsoft.com/en-us/azure/service-fabric/how-to-migrate-transport-layer-security) | security | 0.80 | How-to for enabling TLS 1.3, including exclusive authentication mode and interactions with token-based auth; product-specific security configuration steps and prerequisites. |
 | [Multi-container application and service manifest examples](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-manifest-example-container-app) | configuration | 0.80 | Shows application and service manifest examples for multi-container apps, including specific XML elements and attributes; clearly product-specific configuration patterns. |
 | [Node tagging](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-resource-manager-node-tagging) | configuration | 0.80 | Explains node tagging, how to add/remove tags, and how services specify tag requirements; includes concrete configuration semantics unique to Service Fabric. |
@@ -189,6 +202,7 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Configure certificates on Linux](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-configure-certificates-linux) | security | 0.78 | Linux-specific instructions for configuring application certificates with the Service Fabric runtime, including certificate handling details unique to the platform. |
 | [Create a Linux cluster](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-tutorial-create-vnet-and-linux-cluster) | deployment | 0.78 | Tutorial for deploying Linux clusters via CLI/template into a VNet; includes Service Fabric-specific template parameters and networking requirements. |
 | [Deploy an Azure Service Fabric cluster with stateless node types](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-stateless-node-types) | configuration | 0.78 | Explains stateless-only node types with implications (e.g., >100 nodes per VMSS, OS upgrades on Bronze durability) and sample templates; these are specific configuration capabilities and constraints. |
+| [How to deploy application with a system-assigned managed identity](https://learn.microsoft.com/en-us/azure/service-fabric/how-to-deploy-service-fabric-application-system-assigned-managed-identity) | security | 0.78 | The article contains product-specific, step-by-step configuration details for enabling and binding a system-assigned managed identity in Azure Service Fabric application templates and manifests. It includes specific schema elements, manifest attributes, and constraints (such as unsupported deployment paths) that are unique to Service Fabric’s managed identity integration, fitting the security sub-skill focused on identity and access configuration. |
 | [Manage application secrets](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-application-secret-management) | security | 0.78 | How-to guide for handling secrets in Service Fabric apps, with product-specific steps, manifest elements, and encryption flows that go beyond generic secret management concepts. |
 | [Networking](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-best-practices-networking) | best-practices | 0.78 | The article provides product-specific DO/DON'T guidance for configuring Service Fabric networking resources (VNETs, IP ranges, load balancers, NSGs) and references Service Fabric–specific networking patterns. This is actionable, service-specific advice rather than generic networking concepts, fitting the best-practices category. |
 | [Plan cluster capacity](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-capacity) | decision-making | 0.78 | Capacity planning considerations for node types, durability, and reliability; likely includes concrete thresholds (e.g., reliability levels vs node counts) and guidance on when to choose each, which is decision-making content. |
@@ -197,6 +211,7 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Run a service startup script as a local user or system account](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-run-script-at-service-startup) | configuration | 0.78 | Shows how to define setup entry points and RunAs policies in the service manifest, including specific manifest elements and behavior unique to Service Fabric. |
 | [Scale up non-primary node type](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-scale-up-non-primary-node-type) | deployment | 0.78 | Similar to primary node type scaling but for nonprimary; includes detailed Service Fabric-specific deployment steps and constraints for vertical scaling. |
 | [Scale up primary node type](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-scale-up-primary-node-type) | deployment | 0.78 | Explains safe vertical scaling by adding new node types and removing old ones; includes Service Fabric-specific steps and constraints (no in-place SKU upgrades). |
+| [Set up Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-creation-setup-aad) | security | 0.78 | The article contains product-specific security configuration details for Azure Service Fabric using Microsoft Entra ID, including concrete steps, required settings, and platform-specific incompatibility notes (mutual incompatibility with Managed Identity Token Service on Linux and timing of configuration before cluster creation). These are implementation-specific security behaviors and constraints that go beyond generic identity concepts. |
 | [Specify port numbers using parameters](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-how-to-specify-port-number-using-parameters) | configuration | 0.78 | Explains how to parameterize port numbers in Service Fabric application/service manifests via Visual Studio, with concrete manifest configuration. |
 | [Upgrade using Visual Studio](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-application-upgrade-tutorial) | deployment | 0.78 | Tutorial for rolling upgrades via Visual Studio, including Service Fabric–specific upgrade configuration and tooling behavior. |
 | [Use the Service Fabric Java client API](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-java-rest-api-usage) | integrations | 0.78 | Describes generating Java client APIs from Service Fabric REST API specs, including client configuration and usage patterns unique to this product. |
@@ -239,7 +254,10 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Monitoring and diagnostics](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-best-practices-monitoring) | best-practices | 0.74 | The page provides product-specific monitoring and diagnostics recommendations for Azure Service Fabric clusters and applications (for example, concrete guidance on what telemetry to collect, how to structure monitoring, and platform-specific considerations like deprecation of Application Insights for the Service Fabric SDK). These are actionable DO/DON'T style guidelines tailored to Service Fabric rather than generic monitoring theory, fitting the best-practices sub-skill. |
 | [Unit test stateful services](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-how-to-unit-test-stateful-services) | best-practices | 0.74 | Provides Service Fabric–specific testing considerations and patterns for stateful services that go beyond generic unit testing advice. |
 | [Using test scenarios](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-testability-scenarios) | configuration | 0.74 | Explains using Fault Analysis Service chaos and failover tests, with Service Fabric–specific scenario parameters and behaviors. |
+| [Back up and restore actors](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-reliable-actors-backup-and-restore) | integrations | 0.72 | The article shows product-specific code and patterns for exposing a backup method on a custom ActorService and invoking it via remoting, leveraging Service Fabric Reliable Actors APIs and configuration details that go beyond generic backup concepts. It focuses on how to wire backup/restore into the actor remoting listener, which is a concrete integration/coding pattern unique to Service Fabric actors rather than a conceptual overview. |
 | [Create in Azure portal](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-creation-via-portal) | deployment | 0.72 | Step-by-step secure cluster creation with Key Vault; includes Service Fabric-specific portal options and constraints for security and deployment. |
+| [Use Patch Orchestration Application (POA)](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-patch-orchestration-application) | configuration | 0.72 | The page describes detailed, product-specific configuration of the Patch Orchestration Application (POA) for non-Azure Service Fabric clusters, including version-specific support notes and how to schedule OS patching by update domain. While the summary doesn’t show tables, this topic typically includes POA settings, scheduling parameters, and cluster-specific configuration options that go beyond generic knowledge and are unique to Service Fabric’s POA behavior. |
+| [Use a certificate in a container](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-securing-containers) | security | 0.72 | The article contains product-specific, detailed guidance on how to make certificate files available to containers in Azure Service Fabric clusters (Windows and Linux), including configuration steps and usage for application authentication and secure communication. It focuses on secure handling of certificates and references Service Fabric Application Managed Identity for isolating secrets, which is specific security configuration knowledge rather than generic container or certificate concepts. |
 | [Using controlled chaos](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-controlled-chaos) | configuration | 0.72 | Explains configuring and using Service Fabric Fault Injection and Cluster Analysis Service APIs to run chaos tests; includes product-specific operations. |
 | [Using the node transition APIs](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-node-transition-apis) | configuration | 0.72 | Shows how to use node transition APIs to start/stop nodes as part of fault injection; includes Service Fabric–specific commands and behavior. |
 | [1- Deploy a .NET app using Docker Compose](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-host-app-in-a-container) | integrations | 0.70 | Shows containerizing an ASP.NET app, pushing to ACR, and using Azure SQL Database; includes Service Fabric-specific container configuration and connection settings. |
@@ -262,7 +280,6 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Application upgrade parameters](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-application-upgrade-parameters) | limits-quotas | 0.70 | Describes upgrade parameters controlling timeouts, health checks, and rollback policies; these include specific timeout values and ranges per upgrade mode, fitting limits/quotas criteria. |
 | [Architecture](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-resource-manager-architecture) | architecture-patterns | 0.70 | Provides architectural information about how Cluster Resource Manager manages desired state and resources; contains product-specific design patterns and behaviors. |
 | [Azure Resource Manager Deployment Guardrails](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-azure-resource-manager-guardrails) | best-practices | 0.70 | Page documents concrete guardrails and common misconfigurations when deploying Service Fabric clusters via ARM, with specific configuration fields and conditions that cause deployment failure and how to fix them. This is product-specific, actionable guidance (DOs/DON’Ts tied to particular settings), fitting best-practices more than generic troubleshooting. |
-| [Back up and restore actors](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-reliable-actors-backup-and-restore) | best-practices | 0.70 | Provides concrete code and patterns for exposing backup operations via actor remoting contracts and using Periodic backup/restore, which are Service Fabric–specific practices. |
 | [Balance a cluster](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-resource-manager-balancing) | configuration | 0.70 | Explains how balancing works, what triggers actions, and categories of work; likely includes tunable parameters and behaviors specific to Service Fabric. |
 | [Cluster defragmentation](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-resource-manager-defragmentation-metrics) | architecture-patterns | 0.70 | Describes defragmentation (packing) strategy vs default distribution; includes when to use each pattern and trade-offs for very large services. |
 | [Cluster monitoring overview](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-diagnostics-event-generation-infra) | configuration | 0.70 | Details platform-level events and logs for monitoring/diagnosis; includes event sources, log locations, and configuration specifics unique to Service Fabric. |
@@ -350,7 +367,6 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Use IP tags](https://learn.microsoft.com/en-us/azure/service-fabric/how-to-managed-cluster-ip-tags) | security | 0.70 | Describes using Azure IP tags with Service Fabric managed clusters to control network access; likely includes specific property names (IpTag, service tag usage) and NSG/Firewall configuration details unique to this product. |
 | [Use Managed Identity with Service Fabric application code](https://learn.microsoft.com/en-us/azure/service-fabric/how-to-managed-identity-service-fabric-app-code) | integrations | 0.70 | Shows how Service Fabric app code acquires and uses managed identity access tokens to call other Azure services; contains product-specific identity usage patterns and API/token handling details beyond generic concepts. |
 | [Use NAT gateways](https://learn.microsoft.com/en-us/azure/service-fabric/how-to-managed-cluster-nat-gateway) | configuration | 0.70 | Details how to route outbound traffic via NAT gateway while protecting private resources, including ARM template wiring—network configuration specific to this service. |
-| [Use Patch Orchestration Application (POA)](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-patch-orchestration-application) | configuration | 0.70 | Describes POA behavior and configuration-based OS patch scheduling for non-Azure clusters; likely includes specific configuration parameters and version support details unique to this product. |
 | [Use public IP prefix in a managed cluster](https://learn.microsoft.com/en-us/azure/service-fabric/how-to-managed-cluster-public-ip-prefix) | configuration | 0.70 | Describes configuring public IP prefixes, prefix size, and association with cluster endpoints—product-specific networking configuration. |
 | [Using AWS](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-tutorial-standalone-create-infrastructure) | deployment | 0.70 | Tutorial on provisioning AWS resources to host standalone Service Fabric; includes infrastructure requirements and configuration specific to Service Fabric on AWS. |
 | [Using Azure](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-tutorial-standalone-azure-create-infrastructure) | deployment | 0.70 | Shows how to set up Azure VM resources for standalone Service Fabric; includes VM, networking, and cluster infrastructure requirements. |
@@ -457,6 +473,7 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Infrastructure Service for Azure clusters](https://learn.microsoft.com/en-us/azure/service-fabric/infrastructure-service-faq) | 0.30 | FAQ-style introduction to Infrastructure Service; mostly conceptual coordination description without detailed configs, limits, or troubleshooting mappings. |
 | [Linux](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-get-started-linux) | 0.30 | Linux dev environment setup and basic CLI usage; primarily step-by-step installation, not deep configuration or limits. |
 | [Linux container application](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-get-started-containers-linux) | 0.30 | Linux container quickstart; mainly a tutorial without detailed configuration tables, limits, or troubleshooting mappings. |
+| [Manually scale out](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-scale-in-out) | 0.30 | From the summary, the page focuses on how to scale a Service Fabric cluster and configure autoscale rules conceptually, referencing capacity planning considerations and safe node removal. There’s no clear indication of specific numeric limits, tier matrices, or detailed configuration tables; it appears more like procedural guidance and conceptual scaling advice rather than expert-only limits, quotas, or configuration reference. |
 | [Reconfiguring stateful services](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-concepts-reconfiguration) | 0.30 | Explains reconfiguration process conceptually; not primarily a best-practices, limits, or troubleshooting guide with concrete parameters. |
 | [Release notes](https://learn.microsoft.com/en-us/azure/service-fabric/release-notes) | 0.30 | Release notes summarize features and changes but, as described, do not expose specific limits, configuration tables, error codes, or decision matrices; they are primarily update/announcement content rather than structured expert guidance per the defined sub-skill types. |
 | [Reliable Services lifecycle - C#](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-reliable-services-lifecycle) | 0.30 | Lifecycle overview for Reliable Services; mostly conceptual event ordering without detailed configuration tables or error mappings. |
@@ -485,10 +502,10 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Overview of Azure clusters](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-azure-clusters-overview) | 0.20 | Content is an overview of Service Fabric clusters (what they are, high-level scaling behavior). No specific limits, configuration tables, error codes, or decision matrices are evident, so it doesn't meet any expert-knowledge criteria. |
 | [Overview of standalone clusters](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-standalone-clusters-overview) | 0.20 | Standalone clusters overview; high-level description of what clusters are and where they can run, without deep configuration or decision matrices. |
 | [Reliable Actors overview](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-reliable-actors-introduction) | 0.20 | High-level introduction to Reliable Actors and the virtual actor pattern without product-specific limits, configuration tables, or error/diagnostic details. |
-| [Service Fabric managed clusters FAQ](https://learn.microsoft.com/en-us/azure/service-fabric/faq-managed-cluster) | 0.20 | FAQ content about Service Fabric managed clusters is primarily conceptual and scenario-focused; it does not center on numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices with quantified trade-offs. |
 | [Terminology](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-technical-overview) | 0.20 | Terminology and conceptual overview; definitions rather than actionable configuration, limits, or troubleshooting content. |
 | [What is Service Fabric?](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-overview) | 0.20 | General product overview of Azure Service Fabric; conceptual description of microservices platform without concrete expert-only details. |
 | [What's new for Service Fabric?](https://learn.microsoft.com/en-us/azure/service-fabric/whats-new) | 0.20 | A 'what's new' changelog page typically lists recent features and updates but not structured limits, configuration tables, troubleshooting mappings, or decision matrices as defined. It is more of a release/announcement overview than a deep reference for limits, configuration, or troubleshooting, so it doesn't meet the expert-knowledge criteria for any sub-skill type. |
 | [Windows](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-get-started) | 0.20 | Primarily a getting-started/setup guide for installing Service Fabric runtime, SDK, and tools and enabling PowerShell script execution. Does not appear to contain detailed configuration tables, limits, quotas, or product-specific expert patterns beyond standard installation steps. |
 | [Big picture](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-content-roadmap) | 0.10 | Content roadmap/overview; primarily navigational and conceptual, not detailed expert reference. |
 | [Understand microservices](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-overview-microservices) | 0.10 | Conceptual introduction to microservices and Service Fabric; high-level overview without detailed configuration, limits, or troubleshooting content. |
+| [Service Fabric managed clusters FAQ](https://learn.microsoft.com/en-us/azure/service-fabric/faq-managed-cluster) | - | FAQ page appears to focus on capabilities, use cases, and common scenarios for Service Fabric managed clusters without detailed limits, configuration tables, error codes, or other product-specific expert data. |

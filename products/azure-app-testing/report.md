@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-04'
+generated_at: '2026-12-15'
 category_descriptions:
   architecture-patterns: Designing Azure Load Testing setups with virtual networks
     and private endpoints, including VNet-injected tests, network isolation, and testing
@@ -7,12 +7,12 @@ category_descriptions:
   best-practices: Guidance on load testing App Service apps, tuning high-scale tests,
     finding performance bottlenecks, and optimizing Playwright Workspace tests for
     reliability and low latency.
-  configuration: 'Configuring and running Azure Load Testing and Playwright Workspaces:
-    test definitions, HTTP/JMeter settings, secrets, monitoring, baselines, reporting/export,
-    CI/CD YAML, scheduling, and multi-region load.'
-  troubleshooting: Diagnosing and fixing Azure Load Testing issues, including AI-driven
-    insights, debug mode, browser recorder, private endpoints, and Playwright Workspaces
-    (remote MCP, reporting, and test run errors).
+  configuration: 'Configuring and running load and browser tests: test definitions,
+    runs, HTTP/JMeter settings, secrets, monitoring, baselines, scheduling, CI/CD
+    YAML, and Playwright workspace options.'
+  troubleshooting: Diagnosing and fixing Azure Load Testing and Playwright Workspace
+    issues, including failing tests, debug runs, browser recorder problems, private
+    endpoints, MCP, reporting, and test run errors.
   security: 'Securing Azure Load Testing and Playwright Workspaces: RBAC, auth for
     endpoints, managed identities, Key Vault, CMK encryption, certificates, access
     tokens, and Azure Policy controls.'
@@ -31,12 +31,12 @@ category_descriptions:
 skill_description: Expert knowledge for Azure App Testing development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  running Azure Load Testing, Playwright Workspaces, JMeter/Locust tests, private
-  endpoint/VNet tests, or CI/CD runs, and other Azure App Testing related development
-  tasks. Not for Azure Test Plans (use azure-test-plans), Azure DevOps (use azure-devops),
+  configuring Azure Load Testing, Playwright Workspaces, VNet/private endpoint tests,
+  CI/CD runs, or JMeter scripts, and other Azure App Testing related development tasks.
+  Not for Azure Test Plans (use azure-test-plans), Azure DevOps (use azure-devops),
   Azure Pipelines (use azure-pipelines), Azure App Service (use azure-app-service).
-use_when: Use when running Azure Load Testing, Playwright Workspaces, JMeter/Locust
-  tests, private endpoint/VNet tests, or CI/CD runs, and other Azure App Testing related
+use_when: Use when configuring Azure Load Testing, Playwright Workspaces, VNet/private
+  endpoint tests, CI/CD runs, or JMeter scripts, and other Azure App Testing related
   development tasks.
 confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOps
   (use azure-devops), Azure Pipelines (use azure-pipelines), Azure App Service (use
@@ -46,35 +46,50 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 
 ## Summary
 
-- **Total Pages**: 78
-- **Fetched**: 78
+- **Total Pages**: 85
+- **Fetched**: 85
 - **Fetch Failed**: 0
-- **Classified**: 59
-- **Unclassified**: 19
+- **Classified**: 64
+- **Unclassified**: 21
 
 ### Incremental Update
-- **New Pages**: 0
+- **New Pages**: 8
 - **Updated Pages**: 0
-- **Unchanged**: 78
-- **Deleted Pages**: 0
+- **Unchanged**: 77
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-app-testing/azure-app-testing.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 2 | 2.6% |
-| best-practices | 5 | 6.4% |
-| configuration | 17 | 21.8% |
-| decision-making | 4 | 5.1% |
-| deployment | 2 | 2.6% |
-| integrations | 8 | 10.3% |
-| limits-quotas | 4 | 5.1% |
-| security | 9 | 11.5% |
-| troubleshooting | 8 | 10.3% |
-| *(Unclassified)* | 19 | 24.4% |
+| architecture-patterns | 2 | 2.4% |
+| best-practices | 5 | 5.9% |
+| configuration | 20 | 23.5% |
+| decision-making | 4 | 4.7% |
+| deployment | 2 | 2.4% |
+| integrations | 8 | 9.4% |
+| limits-quotas | 4 | 4.7% |
+| security | 9 | 10.6% |
+| troubleshooting | 10 | 11.8% |
+| *(Unclassified)* | 21 | 24.7% |
 
 ## Changes
+
+### New Pages
+
+- [CAPTCHA - Web bot auth (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/captcha-handling)
+- [Browser proxies (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/browser-proxies)
+- [Secret stores (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/secret-store)
+- [Troubleshoot session recordings](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/troubleshoot-browser-session-recordings)
+- [Perform advanced diagnostics with Playwright Workspaces observability](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-observability-with-playwright-workspaces)
+- [Troubleshoot private workspace](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/troubleshoot-private-websites)
+- [Session recordings](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/session-recording)
+- [Private website access (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/private-website-access)
+
+### Deleted Pages
+
+- ~~Perform advanced diagnostics with Playwright Workspaces reporting~~ (https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-advanced-diagnostic-with-playwright-workspaces-reporting)
 
 ## Classified Pages
 
@@ -83,6 +98,7 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 | [Service limits](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/resource-limits-quotas-capacity) | limits-quotas | 0.95 | Explicit service limits article used for capacity planning; will contain numeric limits, quotas, and possibly tier-specific caps—canonical limits-quotas expert knowledge. |
 | [Service limits](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/resource-limits-quotas-capacity) | limits-quotas | 0.90 | Described as a limits and configuration reference guide; such pages list numeric limits, quotas, and configuration settings, which are expert, product-specific values. |
 | [Test configuration YAML](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/reference-test-config-yaml) | configuration | 0.90 | Reference for load test configuration YAML; almost certainly contains parameter names, allowed values, defaults, and structure—classic configuration reference content. |
+| [Troubleshoot session recordings](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/troubleshoot-browser-session-recordings) | troubleshooting | 0.90 | The article explicitly focuses on resolving problems when saving and viewing browser session recordings, and mentions error codes for configuration, recording start, upload, and viewing. This matches the troubleshooting pattern: symptom → error code → cause → resolution, with product-specific error messages and diagnostic steps that an LLM wouldn’t know from training. |
 | [Use service package options](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/how-to-use-service-config-file) | configuration | 0.90 | Reference for playwright.service.config.ts / PlaywrightServiceSetup.cs options; will contain option names, allowed values, and defaults—core configuration reference content. |
 | [Troubleshoot issues with browser recording extension](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/troubleshoot-browser-extension) | troubleshooting | 0.86 | The page is explicitly a troubleshooting guide for the Azure App Testing/Azure Load Testing browser recording extension. It focuses on specific symptoms when recording user scenarios, maps them to likely causes, and provides concrete resolution steps unique to this product and extension. This matches the troubleshooting criteria of symptom → cause → solution for a product-specific tool. |
 | [JMeter property overrides](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/resource-jmeter-property-overrides) | configuration | 0.85 | Lists specific JMeter properties that Azure Load Testing overrides and ignores; this is a product-specific configuration reference with exact property names and behaviors. |
@@ -98,6 +114,7 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 | [Manage usage limits](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-manage-usage-limits) | limits-quotas | 0.80 | Article is specifically about managing usage limits and monthly Virtual User Hours (VUH); likely includes concrete numeric limits, thresholds, and possibly tier-specific behaviors that qualify as limits/quotas expert knowledge. |
 | [Manage users and roles](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-assign-roles) | security | 0.80 | Uses Azure RBAC with specific role-based access patterns for load testing resources; product-specific security configuration. |
 | [Test secure endpoints](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-test-secured-endpoints) | security | 0.80 | Lists supported authentication options (tokens, credentials, managed identity, certificates) and how to configure them for tests. |
+| [Troubleshoot private workspace](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/troubleshoot-private-websites) | troubleshooting | 0.80 | Explicitly a troubleshooting article for private workspace creation. Summary mentions subnet delegation, region, and permission errors, which implies specific error conditions and their fixes for Playwright Workspaces with private traffic mode. This matches symptom → cause → solution guidance unique to this product. |
 | [Troubleshoot the remote MCP server](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/troubleshoot-remote-mcp-server) | troubleshooting | 0.80 | Explicitly a troubleshooting article for the remote MCP server; likely includes concrete error conditions, causes, and resolutions for browser automation flows, which are product-specific diagnostic and remediation details. |
 | [Use a managed identity](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-use-a-managed-identity) | security | 0.80 | Explains enabling managed identity on the load testing resource and using it to access Key Vault and simulate auth flows. |
 | [Use multiple certificates in tests](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-use-multiple-certificates) | security | 0.80 | Product-specific instructions for using multiple certificates via JKS and Azure Key Vault integration for secure test communication. |
@@ -106,9 +123,11 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 | [Define test fail criteria](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-define-test-criteria) | configuration | 0.75 | Details supported metrics and threshold configuration for fail/auto-stop criteria, including product-specific behavior. |
 | [Parameterize load tests](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-parameterize-load-tests) | configuration | 0.75 | Product-specific parameterization patterns for JMeter/Locust scripts using Azure secrets and environment variables. |
 | [Supported Apache JMeter features](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/resource-jmeter-support) | integrations | 0.75 | Details which Apache JMeter features are supported; likely includes lists/tables of supported/unsupported elements and behaviors specific to this integration, which is product-specific integration knowledge. |
+| [Secret stores (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/secret-store) | configuration | 0.72 | The page describes using secret stores in Playwright Workspaces to manage credentials for browser automation. Secret store documentation typically includes specific configuration parameters, how to reference secrets from tests or agents, and constraints on usage. These are product-specific configuration options and patterns, not just conceptual security advice, so it qualifies as expert configuration knowledge. |
 | [Add HTTP requests to URL-based tests](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-add-requests-to-url-based-test) | configuration | 0.70 | Details specific request definition methods, variable usage, and cURL-based configuration for URL tests—product-specific config patterns. |
 | [Analyze test results using AI](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-analyze-test-results-using-actionable-insights) | troubleshooting | 0.70 | Product-specific AI analysis of test data with recommended next steps for resolving performance problems. |
 | [Analyze tests using the results dashboard](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-understand-test-run-results-dashboard) | configuration | 0.70 | Details dashboard sections, metrics, and AI insights specific to Azure Load Testing for interpreting test outcomes. |
+| [Browser proxies (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/browser-proxies) | configuration | 0.70 | The page explains routing outbound traffic from cloud browsers through user-managed proxy servers. Such capability docs for Playwright Workspaces typically include specific workspace settings, parameters, and constraints for configuring browser proxies (for example, how to specify proxy endpoints, authentication, and supported protocols). These are product-specific configuration details that go beyond generic proxy concepts, so it fits the configuration sub-skill. |
 | [Configure for high scale loads](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-high-scale-load) | best-practices | 0.70 | Provides product-specific recommendations on scaling engine instances and interpreting engine health metrics to optimize high-scale tests. |
 | [Customize tests with JMeter plugins](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-use-jmeter-plugins) | integrations | 0.70 | Covers how to upload and reference JMeter plugins on Azure test engines, including Azure-specific plugin deployment behavior. |
 | [Export test results](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-export-test-results) | configuration | 0.70 | Details export mechanisms (portal, CI artifacts, JMeter backend listener, Locust hooks, storage) specific to Azure Load Testing. |
@@ -123,6 +142,7 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 | [Secure Azure Load Testing with Azure Policy](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-use-azure-policy) | security | 0.70 | Shows how to apply Azure Policy definitions to enforce security and compliance on Load Testing resources. |
 | [Supported Azure resource types](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/resource-supported-azure-resource-types) | configuration | 0.70 | The page enumerates exactly which Azure resource types are supported for server-side monitoring in Azure Load Testing and how metrics can be selected per resource. This is product-specific configuration knowledge (what can be configured and monitored) that an LLM is unlikely to know from training. It is not about limits, troubleshooting, or architecture, but about supported resource-type configuration options. |
 | [Use JMeter user properties](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-configure-user-properties) | configuration | 0.70 | Describes how to upload and use JMeter user properties files and environment variables in Azure Load Testing, including supported behavior. |
+| [CAPTCHA - Web bot auth (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/captcha-handling) | configuration | 0.68 | Page is about configuring Web Bot Auth for Playwright Workspaces to reduce CAPTCHA and anti-bot defenses. While the summary is truncated, this type of capability page typically includes product-specific configuration options (headers, tokens, request patterns, or workspace settings) and concrete guidance on how to enable and tune Web Bot Auth for browser automation. This is configuration-focused rather than generic conceptual content, and the details are specific to Azure App Testing Playwright Workspaces. |
 | [Remote MCP server for AI agents](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/how-to-playwright-workspaces-remote-mcp) | integrations | 0.68 | How-to article for connecting AI agents to the Playwright Workspaces remote MCP server, including MCP-specific tools, capabilities, and interaction patterns that are product- and protocol-specific integration knowledge beyond generic browser automation. |
 | [Automate load tests with Azure Pipelines](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/quickstart-add-load-test-cicd) | deployment | 0.65 | Shows how to wire Azure Load Testing into Azure Pipelines directly from the portal; product-specific CI/CD integration and constraints. |
 | [Compare test runs](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-compare-multiple-test-runs) | configuration | 0.65 | Explains how to select runs, mark baselines, and interpret trends metrics—product-specific analysis workflow. |
@@ -145,7 +165,7 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 | TOC Title | Confidence | Reason |
 |-----------|------------|--------|
 | [Monitor Azure Load Testing](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/monitor-load-testing) | 0.40 | Monitoring overview/reference description but no clear indication of specific metric tables, config parameters, or error mappings; likely conceptual/use overview of Azure Monitor integration. |
-| [Perform advanced diagnostics with Playwright Workspaces reporting](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-advanced-diagnostic-with-playwright-workspaces-reporting) | 0.40 | Quickstart focused on using Playwright Workspaces reporting for diagnostics; described as a how-to/tutorial for saving and viewing reports. No indication of detailed limits, config tables, error-code mappings, or product-specific configuration references beyond generic tutorial steps. |
+| [Private website access (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/private-website-access) | 0.40 | Overview of accessing privately hosted websites with Playwright Workspaces MCP, including preview disclaimer. While it discusses scenarios and use cases, the summary does not show specific configuration tables, limits, or decision matrices; likely high-level configuration/overview rather than expert-level details. |
 | [Accelerate Playwright test run and troubleshoot efficiently](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/tutorial-run-end-to-end-tests) | 0.30 | Tutorial for integrating and running tests; primarily step-by-step without clear indication of detailed config matrices, limits, or troubleshooting mappings. |
 | [Access privately hosted applications](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/how-to-access-private-websites) | 0.30 | How-to for accessing private websites; summary doesn’t indicate detailed config tables, limits, or error-code-based troubleshooting. |
 | [Create a URL-based load test](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/quickstart-create-and-run-load-test) | 0.30 | Portal quickstart for URL-based tests; shows how to create a test but not detailed configuration matrices or quotas. |
@@ -153,11 +173,13 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 | [Enable notifications](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-create-notification-rules) | 0.30 | How-to for configuring notifications; description doesn’t indicate detailed parameter tables, limits, or error mappings beyond standard tutorial content. |
 | [Get started with the remote MCP server](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/quickstart-automate-browser-tasks-remote-mcp) | 0.30 | Quickstart focuses on a basic end-to-end example of connecting an AI agent to the remote MCP server and running a simple task; it’s primarily tutorial content without detailed configuration tables, error mappings, or other expert-only specifics. |
 | [Run end-to-end tests at scale](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-run-end-to-end-tests) | 0.30 | Quickstart for running tests at scale; mostly procedural without indication of detailed config matrices, limits, or troubleshooting mappings. |
+| [Session recordings](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/session-recording) | 0.30 | Describes how session recording works and how to save/replay browser sessions. The summary suggests conceptual and procedural content, not tables of configuration parameters, limits, or error-code-based troubleshooting. Lacks clear evidence of expert-only details. |
 | [Set up continuous end-to-end testing](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-automate-end-to-end-testing) | 0.30 | Quickstart for CI integration; likely step-by-step workflow setup rather than deep configuration reference or limits. |
 | [Test App Service web apps](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-create-load-test-app-service) | 0.30 | Tutorial-style guidance for creating a load test from App Service; no indication of numeric limits, config reference tables, or troubleshooting mappings. |
 | [Test Azure Functions](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-create-load-test-function-app) | 0.30 | Tutorial for creating a load test for Azure Functions; appears procedural without detailed configuration matrices or limits. |
 | [Key concepts](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/concept-load-testing-concepts) | 0.25 | Conceptual key concepts article; likely definitions and high-level behavior without numeric limits or detailed configs. |
 | [Manage workspaces](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/how-to-manage-playwright-workspace) | 0.25 | Portal-based management how-to (create/view/delete workspaces); mostly UI steps without detailed configuration parameter tables or limits. |
+| [Perform advanced diagnostics with Playwright Workspaces observability](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-observability-with-playwright-workspaces) | 0.20 | Quickstart-style observability guide; likely step-by-step instructions for saving recordings and reports to Azure Storage and viewing them in the portal. No indication of specific limits, error codes, config tables, or product-unique diagnostic mappings. |
 | [Responsible AI FAQs](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/responsible-ai-faq) | 0.20 | Responsible AI FAQ is likely policy/usage/ethics oriented; not focused on technical limits, configuration, or troubleshooting details. |
 | [Run Playwright tests at scale](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/overview-run-playwright-tests-at-scale) | 0.20 | Describes running tests at scale conceptually; no concrete limits, config tables, or troubleshooting mappings. |
 | [What is Azure App Testing?](https://learn.microsoft.com/en-us/azure/app-testing/overview-what-is-azure-app-testing) | 0.20 | High-level overview of Azure App Testing; no detailed limits, configs, or error mappings. |

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   integrations: Patterns and SDKs for integrating Logic Apps with AI agents, Azure/OpenAI,
     SAP, IBM, storage, messaging, B2B/EDI, and for building, testing, and coding workflows
@@ -7,15 +7,14 @@ category_descriptions:
   limits-quotas: 'Limits, quotas, and workarounds for Logic Apps: message size and
     chunking, pagination, SQL result size/timeouts, inline JavaScript limits, and
     full platform limit/config references.'
-  configuration: Configuring Logic Apps runtime, triggers, storage, monitoring, B2B
-    (EDI/AS2/X12), schemas/maps, branching/scopes, on-premises access, and local .NET/PowerShell
-    execution.
-  security: 'Securing Logic Apps: identities, OAuth/Easy Auth, private endpoints,
-    certificates, cross-tenant/connector blocking, Defender for Cloud, and Azure Policy-based
-    governance and compliance.'
+  configuration: 'Configuring Logic Apps behavior: schedules, connections, telemetry,
+    B2B/EDI settings, workflow JSON, branching/scopes, storage, redundancy, monitoring,
+    and local code/function execution.'
+  security: 'Securing Logic Apps: identities, auth (OAuth, Entra, Easy Auth), private
+    endpoints/storage, certificates, cross-tenant/connector blocking, Defender for
+    Cloud, and Azure Policy governance.'
   deployment: Deploying Logic Apps (Standard & Consumption) with DevOps, ARM/Bicep,
-    VS Code, migration tools, deployment slots, and hybrid setups across subscriptions,
-    regions, and environments
+    VS Code, migration tools, deployment slots, and hybrid infrastructure across regions/subscriptions.
   decision-making: Guidance on when and how to use Logic Apps vs other platforms,
     choose Standard vs Consumption, estimate and manage costs, and plan BizTalk/Power
     Automate migrations and B2B disaster recovery.
@@ -31,51 +30,65 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Logic Apps development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  building Logic Apps with Azure/OpenAI, SAP/B2B, private endpoints, DevOps deployments,
-  or DR/multi-region designs, and other Azure Logic Apps related development tasks.
-  Not for Azure Functions (use azure-functions), Azure App Service (use azure-app-service),
-  Azure Data Factory (use azure-data-factory), Azure Integration Environments (use
-  azure-integration-environments).
-use_when: Use when building Logic Apps with Azure/OpenAI, SAP/B2B, private endpoints,
-  DevOps deployments, or DR/multi-region designs, and other Azure Logic Apps related
-  development tasks.
+  building Logic Apps with SAP/B2B EDI, Azure/OpenAI, private endpoints, DevOps deployments,
+  or DR designs, and other Azure Logic Apps related development tasks. Not for Azure
+  Functions (use azure-functions), Azure App Service (use azure-app-service), Azure
+  Service Bus (use azure-service-bus), Azure Event Grid (use azure-event-grid).
+use_when: Use when building Logic Apps with SAP/B2B EDI, Azure/OpenAI, private endpoints,
+  DevOps deployments, or DR designs, and other Azure Logic Apps related development
+  tasks.
 confusable_not_for: Not for Azure Functions (use azure-functions), Azure App Service
-  (use azure-app-service), Azure Data Factory (use azure-data-factory), Azure Integration
-  Environments (use azure-integration-environments).
+  (use azure-app-service), Azure Service Bus (use azure-service-bus), Azure Event
+  Grid (use azure-event-grid).
 ---
 # Azure Logic Apps Crawl Report
 
 ## Summary
 
-- **Total Pages**: 269
-- **Fetched**: 269
+- **Total Pages**: 268
+- **Fetched**: 268
 - **Fetch Failed**: 0
-- **Classified**: 205
+- **Classified**: 204
 - **Unclassified**: 64
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 269
-- **Deleted Pages**: 0
+- **Updated Pages**: 4
+- **Unchanged**: 264
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-logic-apps/azure-logic-apps.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 9 | 3.3% |
+| architecture-patterns | 9 | 3.4% |
 | best-practices | 3 | 1.1% |
 | configuration | 33 | 12.3% |
-| decision-making | 9 | 3.3% |
+| decision-making | 8 | 3.0% |
 | deployment | 17 | 6.3% |
-| integrations | 104 | 38.7% |
+| integrations | 104 | 38.8% |
 | limits-quotas | 5 | 1.9% |
-| security | 13 | 4.8% |
+| security | 13 | 4.9% |
 | troubleshooting | 12 | 4.5% |
-| *(Unclassified)* | 64 | 23.8% |
+| *(Unclassified)* | 64 | 23.9% |
 
 ## Changes
+
+### Updated Pages
+
+- [Secure data and access](https://learn.microsoft.com/en-us/azure/logic-apps/set-up-security-permissions)
+  - Updated: 2026-10-19T08:00:00.000Z → 2026-11-30T08:00:00.000Z
+- [DevOps deployment](https://learn.microsoft.com/en-us/azure/logic-apps/devops-deployment-single-tenant-azure-logic-apps)
+  - Updated: 2026-05-12T08:00:00.000Z → 2026-12-08T06:14:00.000Z
+- [Set up SQL database storage](https://learn.microsoft.com/en-us/azure/logic-apps/set-up-sql-database-storage-standard)
+  - Updated: 2026-04-03T22:18:00.000Z → 2026-11-17T20:56:00.000Z
+- [Enable and view enhanced telemetry](https://learn.microsoft.com/en-us/azure/logic-apps/enable-enhanced-telemetry-standard-workflows)
+  - Updated: 2025-06-19T08:00:00.000Z → 2026-11-18T08:00:00.000Z
+
+### Deleted Pages
+
+- ~~Estimate storage costs~~ (https://learn.microsoft.com/en-us/azure/logic-apps/estimate-storage-costs)
 
 ## Classified Pages
 
@@ -150,7 +163,7 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure App Ser
 | [Parse XML](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-xml-parse) | integrations | 0.78 | Details the 'Parse XML with schema' action, XSD requirements, and how elements surface in the designer—connector-specific parameters and behavior qualify as integration patterns. |
 | [Plan and manage costs](https://learn.microsoft.com/en-us/azure/logic-apps/plan-manage-costs) | decision-making | 0.78 | Cost-planning article that likely includes pricing drivers, usage metrics, and guidance on cost trade-offs between tiers and usage patterns—supports decision-making. |
 | [Reference for expression functions](https://learn.microsoft.com/en-us/azure/logic-apps/expression-functions-reference) | integrations | 0.78 | The page is a detailed reference for Azure Logic Apps / Power Automate Workflow Definition Language expression functions, listing function names, signatures, parameter behaviors, return types, and product-specific nuances. This is expert, code-level knowledge for integrating and composing actions in workflows, matching the integrations & coding patterns category rather than generic concepts. |
-| [Secure data and access](https://learn.microsoft.com/en-us/azure/logic-apps/set-up-security-permissions) | security | 0.78 | The page focuses on securing access to Logic Apps triggers, inputs, outputs, run history, and workflows. It describes product-specific security mechanisms (for example, how Logic Apps stores and encrypts data at rest using Azure Storage, Microsoft-managed keys, and Logic Apps–specific access controls). It includes concrete, service-specific security configuration guidance rather than just conceptual security discussion, which qualifies as expert knowledge under the security sub-skill. |
+| [Secure data and access](https://learn.microsoft.com/en-us/azure/logic-apps/set-up-security-permissions) | security | 0.78 | The page goes beyond general security concepts and includes product-specific guidance for securing Logic Apps: how to restrict access to triggers, inputs, outputs, run history, and workflows; how data is stored and encrypted using Azure Storage with Microsoft-managed keys; and how to configure access and permissions for Logic Apps resources. These are concrete, service-specific security configurations rather than generic advice, fitting the security sub-skill. |
 | [Set up requirements for hybrid deployment](https://learn.microsoft.com/en-us/azure/logic-apps/set-up-standard-workflows-hybrid-deployment-requirements) | deployment | 0.78 | Page describes detailed requirements to host Logic Apps Standard in a hybrid model (on-premises/private/public), including product-specific infrastructure, networking, and hosting constraints that go beyond generic deployment knowledge. These are deployment-specific requirements for this service and model, fitting the deployment sub-skill. |
 | [Transform XML](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-transform) | integrations | 0.78 | Uses 'Transform XML' action and predefined maps; includes Logic Apps–specific action configuration and map usage, which are integration patterns. |
 | [Troubleshoot errors](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-diagnosing-failures) | troubleshooting | 0.78 | The page is explicitly focused on diagnosing and troubleshooting workflow problems in Azure Logic Apps, including how to inspect inputs/outputs per step and add runtime debugging steps. This is symptom-to-diagnosis guidance specific to Logic Apps, which fits the troubleshooting sub-skill. It goes beyond generic debugging by using product-specific diagnostics and portal views. |
@@ -163,7 +176,6 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure App Ser
 | [Add and run JavaScript snippets](https://learn.microsoft.com/en-us/azure/logic-apps/add-run-javascript) | limits-quotas | 0.75 | Describes Execute JavaScript Code inline action and explicitly notes different limits based on Consumption vs Standard; this typically includes timeout and size limits that are tier-specific and numeric. |
 | [Clone Consumption to Standard - Portal](https://learn.microsoft.com/en-us/azure/logic-apps/clone-consumption-logic-app-to-standard-workflow) | deployment | 0.75 | Covers cloning workflows from Consumption to Standard in the portal, including preview constraints and migration behavior, which is a specific deployment/migration path. |
 | [Deploy Standard logic apps to private storage accounts](https://learn.microsoft.com/en-us/azure/logic-apps/deploy-single-tenant-logic-apps-private-storage-account) | security | 0.75 | Describes deploying Standard Logic Apps to storage accounts with private endpoints and public access disabled; such docs typically include specific network/security settings, required configurations for private endpoints, and access restrictions, which are product-specific security configuration details. |
-| [Enable and view enhanced telemetry](https://learn.microsoft.com/en-us/azure/logic-apps/enable-enhanced-telemetry-standard-workflows) | configuration | 0.75 | Describes enabling enhanced telemetry and filtering in Application Insights for Standard workflows. Likely includes specific configuration flags, sampling options, and telemetry settings unique to Logic Apps. |
 | [Exchange AS2 messages](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-as2) | integrations | 0.75 | Uses AS2 (v2) connector; includes connector actions, configuration properties, and behavior differences vs original AS2 connector—detailed integration pattern. |
 | [Exchange RosettaNet messages](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-rosettanet) | integrations | 0.75 | Uses RosettaNet connector with PIP process configuration and agreements; product-specific integration details for RosettaNet standards. |
 | [Exchange X12 messages](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-x12) | integrations | 0.75 | Uses X12 connector with encode/decode actions; includes connector configuration and usage patterns unique to X12 in Logic Apps. |
@@ -210,9 +222,8 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure App Ser
 | [Create monitoring and tracking queries](https://learn.microsoft.com/en-us/azure/logic-apps/create-monitoring-tracking-queries) | configuration | 0.70 | Describes how to build Kusto queries against Logic Apps Consumption monitoring data, including schema details and field names specific to Logic Apps tracking. This is configuration-like expert knowledge of the log structure and query parameters rather than generic Kusto usage. |
 | [DataMapTestExecutor class](https://learn.microsoft.com/en-us/azure/logic-apps/testing-framework/data-map-test-executor-class-definition) | integrations | 0.70 | SDK class for compiling and executing data map tests. Product-specific integration for testing data transformations. |
 | [Deploy logic app templates for multitenant](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-deploy-azure-resource-manager-templates) | deployment | 0.70 | Covers concrete ways to deploy Logic Apps ARM templates, likely including deployment modes, required resource types, and Logic Apps–specific deployment behaviors. This is product-specific deployment guidance rather than generic ARM usage, so it qualifies as expert deployment knowledge. |
-| [DevOps deployment](https://learn.microsoft.com/en-us/azure/logic-apps/devops-deployment-single-tenant-azure-logic-apps) | deployment | 0.70 | DevOps-focused deployment guidance for single-tenant (Standard) Azure Logic Apps typically includes product-specific CI/CD patterns, required file structures, and environment setup details that go beyond generic deployment knowledge. While the summary is high level, this topic usually covers expert, service-specific deployment constraints and configurations, fitting the deployment sub-skill. |
+| [Enable and view enhanced telemetry](https://learn.microsoft.com/en-us/azure/logic-apps/enable-enhanced-telemetry-standard-workflows) | configuration | 0.70 | The page describes how to enable and control enhanced telemetry for Azure Logic Apps Standard workflows in Application Insights. This is product-specific configuration guidance, likely including concrete setting names, options, and how they affect data collection and storage costs. It is not just conceptual monitoring guidance, but detailed configuration of telemetry behavior, so it best fits the configuration sub-skill. |
 | [Enable zone redundancy](https://learn.microsoft.com/en-us/azure/logic-apps/set-up-zone-redundancy-availability-zones) | configuration | 0.70 | The page describes how to enable zone redundancy for Logic Apps workflows using availability zones. This typically involves product-specific settings (for example, region and zone-related configuration options) that are not generic Azure concepts. It is not just conceptual DR guidance but concrete configuration for this service, so it best fits configuration rather than architecture or best practices. |
-| [Estimate storage costs](https://learn.microsoft.com/en-us/azure/logic-apps/estimate-storage-costs) | decision-making | 0.70 | Describes using the Logic Apps Storage Calculator for Standard workflows, with guidance on cost estimation and storage usage in single-tenant vs multitenant. This is cost/capacity decision guidance specific to Logic Apps, fitting decision-making around storage and billing. |
 | [Exchange EDIFACT messages](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-edifact) | integrations | 0.70 | Describes using the EDIFACT connector with encoding/decoding actions. This typically includes connector operation names, required parameters, and behavior specific to EDIFACT integration in Logic Apps, fitting integration & coding patterns. |
 | [Extend migration agent with custom parsers](https://learn.microsoft.com/en-us/azure/logic-apps/migration/migration-agent-extend) | configuration | 0.70 | Describes registry-based parser architecture, supported platforms, and how to add custom parsers. This is product-specific configuration/extension behavior, likely including parser registration settings and version-specific support, fitting configuration. |
 | [Generate schemas for SAP artifacts](https://learn.microsoft.com/en-us/azure/logic-apps/connectors/sap-generate-schemas-for-artifacts) | integrations | 0.70 | Walkthrough for using the SAP connector action 'Generate schemas' and related actions; this involves specific connector operations and request patterns to SAP artifacts, which are detailed integration patterns unique to Logic Apps + SAP. |
@@ -228,7 +239,7 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure App Ser
 | [Run Python code in agent workflows](https://learn.microsoft.com/en-us/azure/logic-apps/connectors/code-interpreter-python-container-apps-session) | integrations | 0.70 | Connector-focused article for a preview feature; likely includes operation names, required parameters, and configuration details specific to the Code Interpreter (Python Container Apps session) connector, which are product-specific integration patterns beyond generic LLM knowledge. |
 | [Scheduled recurring workflows](https://learn.microsoft.com/en-us/azure/logic-apps/concepts-schedule-automated-recurring-tasks-workflows) | configuration | 0.70 | Scheduling article for Recurrence and Sliding Window triggers typically includes trigger properties (interval, frequency, time zone, start/end times) and allowed values/ranges, which are product-specific configuration parameters. |
 | [Scopes](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-control-flow-run-steps-group-scopes) | configuration | 0.70 | Explains configuring Scope actions, scope status values, and how to drive follow-up actions based on scope outcomes, which is specific to Logic Apps workflow semantics. |
-| [Set up SQL database storage](https://learn.microsoft.com/en-us/azure/logic-apps/set-up-sql-database-storage-standard) | configuration | 0.70 | How-to guide for setting SQL Database as storage provider for Logic Apps Standard; likely includes product-specific configuration parameters (connection settings, schema/artifact storage options, runtime behavior controls) that go beyond generic concepts. |
+| [Set up SQL database storage](https://learn.microsoft.com/en-us/azure/logic-apps/set-up-sql-database-storage-standard) | configuration | 0.70 | The page describes product-specific constraints and configuration for using SQL as a storage provider with Hybrid Logic Apps Standard, including which hosting options support or do not support this configuration. This is detailed, service-specific setup guidance that goes beyond generic knowledge and fits best under configuration. |
 | [Set up cross-region disaster recovery for integration accounts](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-b2b-business-continuity) | decision-making | 0.70 | The article describes how to build a business continuity and cross-region disaster recovery plan specifically for Azure Logic Apps integration accounts and B2B artifacts. These DR patterns and recommendations are product-specific and go beyond generic theory, guiding which approaches to use for different B2B scenarios and SLAs. While it may also touch on best practices, the core value is helping users decide and design an appropriate DR strategy for their Logic Apps B2B workloads. |
 | [Standard Automated Test SDK](https://learn.microsoft.com/en-us/azure/logic-apps/testing-framework/automated-test-sdk) | integrations | 0.70 | SDK reference for unit testing Standard workflows, including classes and enums. These are product-specific APIs and patterns for integrating tests with Logic Apps. |
 | [Switch statements](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-control-flow-switch-statement) | configuration | 0.70 | Explains the Switch control action, case evaluation, and path execution semantics in Logic Apps, which are specific workflow configuration details. |
@@ -246,6 +257,7 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure App Ser
 | [Create a rules engine project](https://learn.microsoft.com/en-us/azure/logic-apps/rules-engine/create-rules-engine-project) | integrations | 0.68 | The page describes creating and implementing an Azure Logic Apps Rules Engine project using Visual Studio Code and Microsoft Rules Composer, including how to invoke rules via a local custom function for .NET facts versus the built-in Execute Rules Engine action for XML facts. This implies product-specific integration patterns and configuration details for connecting workflows to the Rules Engine, which go beyond generic tutorial content and qualify as expert integration knowledge. |
 | [Create custom built-in connectors](https://learn.microsoft.com/en-us/azure/logic-apps/create-custom-built-in-connector-standard) | integrations | 0.68 | The article walks through creating a custom built-in connector (example: Azure Cosmos DB) using the Logic Apps/Functions extensibility model. This involves product-specific connector schema, action/trigger definitions, and configuration patterns that are unique to Logic Apps Standard and not just generic SDK usage. These are concrete integration patterns and configuration details for extending Logic Apps with custom connectors. |
 | [Create workflows with C# and Logic Apps Standard SDK](https://learn.microsoft.com/en-us/azure/logic-apps/standard-sdk/create-workflows-with-csharp) | integrations | 0.68 | The page describes using the Azure Logic Apps Standard SDK to define workflows entirely in C#/.NET, which implies product-specific SDK usage and coding patterns. This falls under integrations & coding patterns because it focuses on programmatic workflow creation with the SDK rather than just conceptual overview. It likely includes SDK types, methods, and configuration patterns unique to Logic Apps Standard SDK that aren't generic knowledge. |
+| [DevOps deployment](https://learn.microsoft.com/en-us/azure/logic-apps/devops-deployment-single-tenant-azure-logic-apps) | deployment | 0.68 | DevOps-focused page for single-tenant (Standard) Azure Logic Apps that describes product-specific deployment patterns and requirements across environments. It goes beyond generic CI/CD tutorials by covering how workflows and artifacts should be structured and deployed for this SKU, which is specialized deployment knowledge not generally known from training. |
 | [Parse or chunk content](https://learn.microsoft.com/en-us/azure/logic-apps/parse-document-chunk-text) | configuration | 0.68 | The page describes product-specific behavior and parameters of the 'Parse a document' and 'Chunk text' Data Operations actions in Azure Logic Apps, including how they transform content into tokenized strings for Azure AI Search and Azure OpenAI actions. It likely includes specific action settings/fields and their effects, which are configuration details unique to Logic Apps rather than generic concepts. While limits are mentioned conceptually (token limits for downstream actions), the core expert content is how to configure and use these actions within workflows. |
 | [Process flat files](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-flatfile) | integrations | 0.68 | The page provides product-specific, step-by-step usage of the Flat File built-in connector in Azure Logic Apps to encode/decode XML and generate BizTalk-compatible flat file schemas. It includes detailed configuration of connector actions and schema generation that are unique to Logic Apps/BizTalk flat file integration patterns, which qualifies as integrations & coding patterns rather than generic tutorial content. |
 | [TestLiquidTransformKind enum](https://learn.microsoft.com/en-us/azure/logic-apps/testing-framework/test-liquid-transform-kind-enum-definition) | integrations | 0.68 | Enum reference for TestLiquidTransformKind describing supported transformation type combinations; this is SDK-specific API surface not generally known. |

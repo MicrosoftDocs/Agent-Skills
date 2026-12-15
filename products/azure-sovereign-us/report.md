@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   decision-making: Guidance for choosing Azure Government vs global, meeting FedRAMP/NERC/DOD
     requirements, using Gov Marketplace and CSP resellers, and planning secure public
@@ -45,8 +45,8 @@ confusable_not_for: Not for Azure Local (use azure-local), Azure Extended Zones 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 38
+- **Updated Pages**: 2
+- **Unchanged**: 37
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sovereign-us/azure-sovereign-us.csv`
 
@@ -66,8 +66,10 @@ confusable_not_for: Not for Azure Local (use azure-local), Azure Extended Zones 
 
 ### Updated Pages
 
+- [What is Azure Government?](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-welcome)
+  - Updated: 2026-05-19T05:18:00.000Z → 2026-11-25T23:11:00.000Z
 - [Azure Government product General Availability](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-product-roadmap)
-  - Updated: 2026-10-13T22:18:00.000Z → 2026-11-05T08:00:00.000Z
+  - Updated: 2026-11-05T08:00:00.000Z → 2026-12-03T08:00:00.000Z
 
 ## Classified Pages
 
@@ -114,6 +116,6 @@ confusable_not_for: Not for Azure Local (use azure-local), Azure Extended Zones 
 | [Azure Government portal](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-get-started-connect-with-portal) | 0.30 | Quickstart for connecting via portal; mostly step-by-step UI usage without detailed configuration matrices or product-specific constraints. |
 | [PowerShell](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-get-started-connect-with-ps) | 0.30 | Quickstart for connecting with PowerShell; procedural steps rather than deep configuration options or expert-only details. |
 | [Visual Studio](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-connect-vs) | 0.30 | Quickstart for connecting with Visual Studio; focuses on basic connection steps, not advanced configuration or constraints. |
-| [What is Azure Government?](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-welcome) | 0.10 | High-level overview of Azure Government capabilities and compliance positioning; no specific limits, configurations, error codes, or detailed technical guidance that meets the expert-knowledge criteria. |
-| [Azure Government product General Availability](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-product-roadmap) | - | Roadmap/availability overview by authorization level; no specific limits, configuration parameters, error codes, or decision matrices with quantified criteria. |
+| [Azure Government product General Availability](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-product-roadmap) | 0.20 | Roadmap/availability overview by authorization level; focuses on which products are GA in which Azure Government environments, but lacks detailed limits, configuration settings, or decision criteria. |
+| [What is Azure Government?](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-welcome) | 0.10 | High-level overview of Azure Government capabilities and compliance posture without specific configuration parameters, limits, error codes, or decision matrices. |
 | [Export controls](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-overview-itar) | - | Content is primarily compliance and export-control overview and references a whitepaper and FAQ. It doesn’t expose product-specific configuration parameters, RBAC roles, or technical decision matrices; it’s high-level guidance about obligations and responsibilities. |

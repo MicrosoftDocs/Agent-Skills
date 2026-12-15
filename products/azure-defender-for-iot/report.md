@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-08-16'
+generated_at: '2026-12-15'
 category_descriptions:
   security: Security alerts, recommendations, roles, RBAC, SSO, certificates, and
     sensor auth for securing Defender for IoT hubs, OT sensors, and monitoring OT
@@ -7,9 +7,9 @@ category_descriptions:
   limits-quotas: Data residency, retention limits, networking/port requirements, supported
     OT/virtual appliances, and version/feature lifecycle details for Defender for
     IoT deployments.
-  configuration: Configuring Defender for IoT micro agents and OT sensors, including
-    installation, tuning, dependencies, alerting, monitoring, metadata import, networking,
-    proxies, firewalls, and integrations.
+  configuration: 'Configuring Defender for IoT micro agents and OT sensors: installation,
+    tuning, dependencies, network/alert settings, metadata import, monitoring, threat
+    intel, and integration with other systems.'
   troubleshooting: 'Diagnosing and resolving Defender for IoT issues: CIS benchmark
     findings, micro agent problems, OT sensor installation/health, and understanding
     alert types and sensor health messages.'
@@ -31,17 +31,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Defender For Iot development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when configuring OT sensors/micro agents, traffic mirroring, Zero Trust OT monitoring,
-  SIEM/SOAR integrations, or OT network design, and other Azure Defender For Iot related
+  Use when deploying OT sensors/micro agents, handling alerts, mirroring OT traffic,
+  using APIs/SIEM, or mapping Purdue layers, and other Azure Defender For Iot related
   development tasks. Not for Azure Defender For Cloud (use azure-defender-for-cloud),
-  Azure Security (use azure-security), Azure IoT (use azure-iot), Azure IoT Hub (use
-  azure-iot-hub).
-use_when: Use when configuring OT sensors/micro agents, traffic mirroring, Zero Trust
-  OT monitoring, SIEM/SOAR integrations, or OT network design, and other Azure Defender
-  For Iot related development tasks.
+  Azure Security (use azure-security), Azure External Attack Surface Management (use
+  azure-external-attack-surface-management), Azure Sentinel (use azure-sentinel).
+use_when: Use when deploying OT sensors/micro agents, handling alerts, mirroring OT
+  traffic, using APIs/SIEM, or mapping Purdue layers, and other Azure Defender For
+  Iot related development tasks.
 confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-cloud),
-  Azure Security (use azure-security), Azure IoT (use azure-iot), Azure IoT Hub (use
-  azure-iot-hub).
+  Azure Security (use azure-security), Azure External Attack Surface Management (use
+  azure-external-attack-surface-management), Azure Sentinel (use azure-sentinel).
 ---
 # Azure Defender For Iot Crawl Report
 
@@ -55,8 +55,8 @@ confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-clo
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 180
+- **Updated Pages**: 1
+- **Unchanged**: 179
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-defender-for-iot/azure-defender-for-iot.csv`
 
@@ -66,9 +66,9 @@ confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-clo
 |------|-------|------------|
 | architecture-patterns | 3 | 1.7% |
 | best-practices | 4 | 2.2% |
-| configuration | 25 | 13.9% |
+| configuration | 26 | 14.4% |
 | decision-making | 9 | 5.0% |
-| deployment | 24 | 13.3% |
+| deployment | 23 | 12.8% |
 | integrations | 27 | 15.0% |
 | limits-quotas | 7 | 3.9% |
 | security | 16 | 8.9% |
@@ -76,6 +76,11 @@ confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-clo
 | *(Unclassified)* | 59 | 32.8% |
 
 ## Changes
+
+### Updated Pages
+
+- [Overview](https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/appliance-catalog/)
+  - Updated: 2026-04-28T17:57:00Z → 2026-12-03T08:34:00Z
 
 ## Classified Pages
 
@@ -162,7 +167,7 @@ confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-clo
 | [OT monitoring software versions](https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/release-notes) | decision-making | 0.70 | The page lists specific Defender for IoT OT sensor and on-premises management software versions with exact release and support dates and feature highlights. These version/support matrices are expert, time-sensitive product data not inferable from training. They help users decide which versions to deploy or upgrade to based on support status and features, fitting decision-making better than other categories. |
 | [On-premises management console retirement](https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/ot-deploy/on-premises-management-console-retirement) | decision-making | 0.70 | Retirement notice with a specific end-of-support date (January 1, 2025); informs migration and upgrade decisions between legacy console and cloud management. |
 | [Onboard OT sensors to Azure](https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/onboard-sensors) | configuration | 0.70 | Describes onboarding sensors into Azure; likely includes specific portal settings, resource associations, and configuration parameters unique to Defender for IoT. |
-| [Overview](https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/appliance-catalog/) | deployment | 0.70 | Appliance reference for OT monitoring; likely includes supported models, deployment constraints, and any special procedures per appliance type. |
+| [Overview](https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/appliance-catalog/) | configuration | 0.70 | The appliance catalog for Defender for IoT OT sensors typically lists specific supported hardware models, form factors, and any extra procedures or configuration requirements per appliance type. These are product- and vendor-specific details (for example, model-specific setup steps, required network interfaces, or firmware considerations) that go beyond generic knowledge and are organized as reference information. This aligns best with the configuration sub-skill, as it guides which appliances are supported and how to configure or handle each type. |
 | [Overview](https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/best-practices/plan-corporate-monitoring) | best-practices | 0.70 | Planning an OT monitoring system article in a best-practices section is likely to include concrete recommendations on site structuring, user groups, monitoring scopes, and gotchas specific to Defender for IoT OT monitoring. These are actionable, product-specific planning guidelines rather than generic theory. |
 | [Overview](https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/best-practices/plan-prepare-deploy) | best-practices | 0.70 | Helps determine number and placement of OT sensors and management approach; contains deployment planning recommendations specific to Defender for IoT. |
 | [Overview](https://learn.microsoft.com/en-us/azure/defender-for-iot/organizations/manage-users-overview) | security | 0.70 | User management overview for Azure and on-prem; likely details specific role types, scopes, and where to manage them, which is product-specific IAM configuration knowledge. |

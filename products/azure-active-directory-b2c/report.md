@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   configuration: 'Configuring Azure AD B2C: custom policies, user flows, tokens, MFA,
     identity providers, claims/transformations, app/API registration, UI/localization,
@@ -53,8 +53,8 @@ confusable_not_for: Not for Azure Role-based access control (use azure-rbac), Az
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 289
+- **Updated Pages**: 6
+- **Unchanged**: 283
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-active-directory-b2c/azure-active-directory-b2c.csv`
 
@@ -74,6 +74,21 @@ confusable_not_for: Not for Azure Role-based access control (use azure-rbac), Az
 | *(Unclassified)* | 34 | 11.8% |
 
 ## Changes
+
+### Updated Pages
+
+- [Web API authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-web-api)
+  - Updated: 2026-06-11T06:13:00Z → 2026-11-26T06:13:00Z
+- [Mobile app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-mobile)
+  - Updated: 2026-06-11T06:13:00Z → 2026-11-26T06:13:00Z
+- [Desktop app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-desktop)
+  - Updated: 2026-06-11T06:13:00Z → 2026-11-26T06:13:00Z
+- [SPA authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-spa)
+  - Updated: 2026-06-11T06:13:00Z → 2026-11-26T06:13:00Z
+- [Web app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-web-app)
+  - Updated: 2026-06-11T06:13:00Z → 2026-11-26T06:13:00Z
+- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/active-directory-b2c/faq)
+  - Updated: 2026-06-11T06:13:00.000Z → 2026-11-20T23:21:00.000Z
 
 ## Classified Pages
 
@@ -355,21 +370,21 @@ confusable_not_for: Not for Azure Role-based access control (use azure-rbac), Az
 | [3 - Create user flows and custom policies](https://learn.microsoft.com/en-us/azure/active-directory-b2c/tutorial-create-user-flows) | 0.20 | Explains how to create user flows/custom policies via portal; procedural, not a structured best-practices or configuration reference. |
 | [5 - Clean up and delete tenant](https://learn.microsoft.com/en-us/azure/active-directory-b2c/tutorial-delete-tenant) | 0.20 | Cleanup and delete tenant tutorial; operational steps without detailed limits, security roles, or config matrices. |
 | [Customize the UI with HTML template](https://learn.microsoft.com/en-us/azure/active-directory-b2c/customize-ui-with-html) | 0.20 | Page is a how-to/tutorial for customizing Azure AD B2C UI with HTML templates. From the available summary, it does not show configuration parameter tables, limits, error-code-based troubleshooting, or product-specific decision matrices. It appears to be step-by-step guidance rather than reference-style expert knowledge with detailed configs or constraints. |
-| [Frequently asked questions](https://learn.microsoft.com/en-us/azure/active-directory-b2c/faq) | 0.20 | FAQ page likely mixes conceptual, licensing, and high-level usage questions without structured limits, configuration tables, error-code mappings, or other detailed expert-only data as defined by the sub-skill types. |
+| [Frequently asked questions](https://learn.microsoft.com/en-us/azure/active-directory-b2c/faq) | 0.20 | FAQ content is largely conceptual and announcement-focused (availability, licensing, general behavior). It doesn't provide detailed limits/quotas, configuration tables, error-code-based troubleshooting, or other product-specific numeric or parameter-level guidance that meets the expert knowledge criteria. |
 | [Identity verification and proofing partners](https://learn.microsoft.com/en-us/azure/active-directory-b2c/identity-verification-proofing) | 0.20 | Page describes partner-based identity proofing options and product retirement notices for Azure AD B2C, but from the summary it appears to be a conceptual/marketing-style overview of partner integrations rather than containing concrete configuration parameters, limits, error codes, or decision matrices with quantified trade-offs. |
 | [Support](https://learn.microsoft.com/en-us/azure/active-directory-b2c/find-help-open-support-ticket) | 0.20 | Describes how to obtain support (technical, billing, subscription) and open tickets. This is process/support information, not product configuration, limits, or troubleshooting content with error codes and resolutions. |
 | [Supported Microsoft Entra ID features](https://learn.microsoft.com/en-us/azure/active-directory-b2c/supported-azure-ad-features) | 0.20 | Appears to be a feature-support/retirement and high-level capability mapping page for Azure AD B2C vs Microsoft Entra ID, without clear evidence of numeric limits, configuration parameter tables, error-code troubleshooting, or detailed decision matrices. Based on the summary, it mainly announces retirement timelines and explains tenant relationships, which is conceptual/announcement content rather than the expert-knowledge patterns defined. |
 | [Technical overview](https://learn.microsoft.com/en-us/azure/active-directory-b2c/technical-overview) | 0.20 | Technical/feature overview but still conceptual; no detailed configuration tables, limits, or troubleshooting mappings. |
 | [Find tenant name and ID](https://learn.microsoft.com/en-us/azure/active-directory-b2c/tenant-management-read-tenant-name) | 0.15 | Simple how-to for finding tenant name and ID; no advanced configuration, limits, or security role details. |
 | [About Azure AD B2C](https://learn.microsoft.com/en-us/azure/active-directory-b2c/overview) | 0.10 | High-level product overview and positioning of Azure AD B2C without concrete limits, configs, or error details. |
-| [Desktop app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-desktop) | 0.10 | Index page for Azure AD B2C desktop app authentication docs; navigation/overview content without concrete limits, configuration matrices, or troubleshooting mappings. |
 | [Integrate Azure AD B2C with your applications](https://learn.microsoft.com/en-us/azure/active-directory-b2c/integrate-with-app-code-samples) | 0.10 | Index of sample apps; navigation to code samples rather than containing the configuration or integration details itself. |
-| [Mobile app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-mobile) | 0.10 | Index page for Azure AD B2C mobile app authentication docs; primarily a language/quickstart chooser, not detailed technical guidance with expert-only specifics. |
-| [SPA authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-spa) | 0.10 | Landing/navigation page that routes to language-specific SPA auth guides; no visible limits, configuration tables, error codes, or other expert-only details. |
+| [SPA authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-spa) | 0.10 | Landing/navigation page that routes to language-specific quickstarts; no visible limits, configuration tables, error codes, or detailed security/integration settings. |
 | [Solutions and training](https://learn.microsoft.com/en-us/azure/active-directory-b2c/solution-articles) | 0.10 | Acts as a navigation hub linking to solution guides and training. It does not itself contain technical details, configuration parameters, or decision matrices. |
 | [Use API connectors to modify your user flows](https://learn.microsoft.com/en-us/azure/active-directory-b2c/api-connector-samples) | 0.10 | Index of API connector samples; links out to code, but page itself is a catalog, not a detailed integration reference. |
 | [Videos](https://learn.microsoft.com/en-us/azure/active-directory-b2c/external-identities-videos) | 0.10 | Landing page for a video series about external identities. It is an overview/navigation resource, not a detailed technical reference with configuration parameters or decision matrices. |
-| [Web API authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-web-api) | 0.10 | Index page for Azure AD B2C web API docs; high-level navigation/overview without visible limits, configuration tables, error codes, or other expert-only details. |
-| [Web app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-web-app) | 0.10 | Landing/navigation page for Azure AD B2C web app auth quickstarts; contains no specific quotas, configuration parameters, or troubleshooting mappings. |
+| [Web app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-web-app) | 0.10 | Landing/navigation page for web app auth quickstarts; only high-level guidance to choose language, without expert-level configuration, limits, or troubleshooting content. |
 | [What's new in docs?](https://learn.microsoft.com/en-us/azure/active-directory-b2c/whats-new-docs) | 0.10 | Change-log style list of new/updated docs; navigation content, not deep technical guidance. |
+| [Desktop app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-desktop) | - | High-level index page for desktop app authentication docs; only descriptive text without expert-level technical specifics. |
+| [Mobile app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-mobile) | - | Navigation/overview page for mobile app auth quickstarts; does not itself contain detailed configuration, limits, or troubleshooting content. |
 | [Page layout versions](https://learn.microsoft.com/en-us/azure/active-directory-b2c/page-layout) | - | Appears to be a change log/history of Azure AD B2C page layout versions and UI customization updates, not focused on limits, configuration parameter tables, error codes, or decision matrices. Without detailed numeric constraints, config tables, or troubleshooting mappings, it doesn't match any expert-knowledge sub-skill type. |
+| [Web API authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-web-api) | - | Landing/index page that routes to how-to guides; no visible limits, configuration tables, error codes, or other product-specific expert details. |

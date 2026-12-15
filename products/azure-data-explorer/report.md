@@ -1,15 +1,15 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   security: 'Securing Azure Data Explorer: authn/z (RBAC, principals, Entra apps,
     Conditional Access), encryption, managed identities, network isolation, policies,
     data purging, and outbound/public access control.'
-  limits-quotas: 'Cluster limits and behaviors: free cluster quotas, auto-stop, safe
-    delete/recover, ingestion file size and invalid data handling, and supported data/compression
-    formats.'
-  deployment: Automating ADX cluster provisioning and schema deployment, plus guidance
-    for migrating clusters to availability zones and from VNet injection to private
-    endpoints.
+  limits-quotas: Cluster lifecycle rules, ingestion limits/behaviors (file size, invalid
+    data), supported formats/compression, and usage constraints for free and inactive
+    Azure Data Explorer clusters.
+  deployment: Provisioning and migrating Azure Data Explorer clusters, including DevOps-based
+    schema deployment, availability zones, VNet/private endpoint changes, and moving
+    from free to paid clusters.
   best-practices: Guidance on optimizing ADX clusters and schemas, handling duplicates
     and JSON ingestion, tuning for high concurrency, monitoring queued ingestion,
     using hot windows, and applying Power BI best practices.
@@ -19,8 +19,8 @@ category_descriptions:
   architecture-patterns: Designing ADX architectures for DR/BCP, cross-cluster access
     via follower DBs, and multitenant patterns (isolation, scaling, and resource sharing).
   decision-making: Guidance on ADX cluster sizing, SKUs, scaling, cost optimization,
-    reservations, confidential/isolated compute, streaming ingestion choices, and
-    migrating Elasticsearch workloads.
+    reservations, business continuity, confidential compute, streaming ingestion,
+    and migrating from Elasticsearch.
   troubleshooting: Diagnosing and fixing ADX cluster health, connection, creation,
     ingestion, dashboard, DB/table, private endpoint, and resource health issues,
     including error codes and common failure patterns.
@@ -30,16 +30,14 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Data Explorer development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when securing ADX with RBAC/managed identities, automating cluster/schema deployment,
-  tuning ingestion/queries, integrating via ODBC/JDBC or Event Hubs, or designing
-  follower DB/multitenant architectures, and other Azure Data Explorer related development
-  tasks. Not for Azure Synapse Analytics (use azure-synapse-analytics), Azure HDInsight
-  (use azure-hdinsight), Azure Databricks (use azure-databricks), Azure Stream Analytics
+  Use when designing ADX clusters, ingestion pipelines, follower DBs, streaming workloads,
+  or Power BI dashboards, and other Azure Data Explorer related development tasks.
+  Not for Azure Synapse Analytics (use azure-synapse-analytics), Azure HDInsight (use
+  azure-hdinsight), Azure Databricks (use azure-databricks), Azure Stream Analytics
   (use azure-stream-analytics).
-use_when: Use when securing ADX with RBAC/managed identities, automating cluster/schema
-  deployment, tuning ingestion/queries, integrating via ODBC/JDBC or Event Hubs, or
-  designing follower DB/multitenant architectures, and other Azure Data Explorer related
-  development tasks.
+use_when: Use when designing ADX clusters, ingestion pipelines, follower DBs, streaming
+  workloads, or Power BI dashboards, and other Azure Data Explorer related development
+  tasks.
 confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics),
   Azure HDInsight (use azure-hdinsight), Azure Databricks (use azure-databricks),
   Azure Stream Analytics (use azure-stream-analytics).
@@ -51,14 +49,14 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 - **Total Pages**: 199
 - **Fetched**: 199
 - **Fetch Failed**: 0
-- **Classified**: 107
-- **Unclassified**: 92
+- **Classified**: 108
+- **Unclassified**: 91
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 199
-- **Deleted Pages**: 0
+- **New Pages**: 2
+- **Updated Pages**: 2
+- **Unchanged**: 195
+- **Deleted Pages**: 2
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-data-explorer/azure-data-explorer.csv`
 
 ## Classification Statistics
@@ -69,14 +67,31 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 | best-practices | 8 | 4.0% |
 | configuration | 11 | 5.5% |
 | decision-making | 11 | 5.5% |
-| deployment | 4 | 2.0% |
+| deployment | 5 | 2.5% |
 | integrations | 31 | 15.6% |
 | limits-quotas | 6 | 3.0% |
 | security | 24 | 12.1% |
 | troubleshooting | 9 | 4.5% |
-| *(Unclassified)* | 92 | 46.2% |
+| *(Unclassified)* | 91 | 45.7% |
 
 ## Changes
+
+### New Pages
+
+- [Move to a paid cluster](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free-move-to-paid)
+- [Reserved instances](https://learn.microsoft.com/en-us/azure/data-explorer/pricing-reserved-capacity)
+
+### Updated Pages
+
+- [Manage free cluster](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free-web-ui)
+  - Updated: 2026-07-23T22:03:00.000Z → 2026-12-08T18:03:00.000Z
+- [Get started for free](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free)
+  - Updated: 2026-06-11T11:03:00.000Z → 2026-12-08T18:03:00.000Z
+
+### Deleted Pages
+
+- ~~Reserved capacity~~ (https://learn.microsoft.com/en-us/azure/data-explorer/pricing-reserved-capacity)
+- ~~Upgrade a free cluster~~ (https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free-upgrade)
 
 ## Classified Pages
 
@@ -126,6 +141,7 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 | [Cross-tenant queries and commands](https://learn.microsoft.com/en-us/azure/data-explorer/cross-tenant-query-and-commands) | security | 0.70 | Page describes how to grant Azure Data Explorer cluster access to principals from other tenants, which involves product-specific security configuration (cross-tenant permissions, identity/tenant setup). This is concrete security/IAM guidance rather than a conceptual overview, but it doesn't focus on limits, patterns, or deployment. |
 | [Debug Kusto Query Language inline Python](https://learn.microsoft.com/en-us/kusto/debug-inline-python?view=microsoft-fabric) | integrations | 0.70 | Explains debugging inline Python executed via the python() plugin, including environment setup and VS Code configuration specific to Kusto/Fabric integration. |
 | [Follower databases](https://learn.microsoft.com/en-us/azure/data-explorer/follower) | architecture-patterns | 0.70 | Follower database feature involves leader/follower synchronization, read-only semantics, and lag characteristics; this is an ADX-specific architectural pattern with concrete behavior details. |
+| [Get started for free](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free) | limits-quotas | 0.70 | Start-for-free page describes the free Azure Data Explorer cluster and typically includes specific constraints (for example, max data size, ingestion limits, retention period, and usage caps) that differ from paid tiers. These numeric, tier-specific limits qualify as expert knowledge under limits-quotas. |
 | [Grafana](https://learn.microsoft.com/en-us/azure/data-explorer/grafana) | integrations | 0.70 | Article is about configuring Azure Data Explorer as a Grafana data source and visualizing data. Integration docs typically include plugin-specific configuration fields, connection parameters, and constraints unique to this product. |
 | [Ingest data using managed identity authentication](https://learn.microsoft.com/en-us/azure/data-explorer/ingest-data-managed-identity) | security | 0.70 | Describes replacing SAS/shared keys with managed identities for ingestion, including required permissions; product-specific security pattern. |
 | [Ingestion FAQ](https://learn.microsoft.com/en-us/azure/data-explorer/ingestion-faq) | troubleshooting | 0.70 | An ingestion FAQ for a specific service usually contains concrete Q&A about ingestion failures, constraints, and behaviors, often including specific error messages, causes, and resolutions. That aligns with troubleshooting (symptom → cause → solution) and represents product-specific expert knowledge beyond generic ingestion concepts. |
@@ -147,7 +163,7 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 | [Purge data - Azure portal](https://learn.microsoft.com/en-us/azure/data-explorer/data-purge-portal) | security | 0.70 | Data purge/.purge command usage is tightly tied to GDPR-related deletion semantics and ADX-specific behavior; likely includes command syntax, constraints, and scenarios that are product-specific security/compliance knowledge. |
 | [Query cold data with hot windows](https://learn.microsoft.com/en-us/azure/data-explorer/hot-windows) | best-practices | 0.70 | Describes configuring cache policy and hot windows with product-specific guidance on when and how to use them for performance, representing concrete best practices. |
 | [Query data using Power Apps](https://learn.microsoft.com/en-us/azure/data-explorer/power-apps-connector) | integrations | 0.70 | Uses the Power Apps connector with Azure Data Explorer; includes connector-specific configuration and parameter usage beyond generic Power Apps knowledge. |
-| [Reserved capacity](https://learn.microsoft.com/en-us/azure/data-explorer/pricing-reserved-capacity) | decision-making | 0.70 | Page provides detailed, product-specific guidance on purchasing Azure Data Explorer reserved instances (terms, scope, how it applies across regions and deployments) to optimize cost. This is expert decision guidance about when and how to use reserved capacity vs pay-as-you-go, fitting decision-making. It goes beyond generic pricing concepts and includes concrete, service-specific purchase and application behavior details. |
+| [Reserved instances](https://learn.microsoft.com/en-us/azure/data-explorer/pricing-reserved-capacity) | decision-making | 0.70 | Pricing/reserved capacity pages typically include specific reservation terms, discount structures, and purchase conditions that guide cost-optimization decisions between pay-as-you-go and reserved capacity. This is concrete, product-specific decision guidance rather than conceptual marketing, and helps users decide when and how to commit to 1- or 3-year reservations. |
 | [Run KQL queries and stored functions](https://learn.microsoft.com/en-us/azure/data-explorer/sql-kql-queries-and-stored-functions) | integrations | 0.70 | Shows how to execute KQL and stored functions via parameterized RPC calls over TDS, including syntax and parameter mapping unique to Azure Data Explorer. |
 | [SQL Server emulation overview](https://learn.microsoft.com/en-us/azure/data-explorer/sql-server-emulation-overview) | integrations | 0.70 | Describes TDS-compliant endpoint, supported protocol versions, and how to connect via ODBC/JDBC and apps; these are detailed integration behaviors. |
 | [Serilog](https://learn.microsoft.com/en-us/azure/data-explorer/serilog-sink) | integrations | 0.70 | Describes Azure Data Explorer Serilog sink with concrete sink configuration options and parameters unique to this integration, not just conceptual logging info. |
@@ -174,6 +190,7 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 | [Microsoft Purview](https://learn.microsoft.com/en-us/azure/data-explorer/purview) | integrations | 0.65 | Purview integration involves registering ADX as a source, scan configuration, and lineage/catalog specifics; these are concrete integration and configuration details. |
 | [Migrate VNet injected cluster to private endpoints](https://learn.microsoft.com/en-us/azure/data-explorer/security-network-migrate-vnet-to-private-endpoint) | deployment | 0.65 | Describes a product-specific migration path from deprecated Virtual Network Injection to private endpoints, including retirement date, creation of new engine and data management clusters, and timing/behavior of the switchover—information that is time-bound and deployment-specific. |
 | [Monitor queued ingestion with metrics](https://learn.microsoft.com/en-us/azure/data-explorer/monitor-queued-ingestion) | best-practices | 0.65 | Monitoring queued ingestion with batching policy implies ADX-specific metrics, thresholds, and interpretations for ingestion health, which are concrete operational best practices. |
+| [Move to a paid cluster](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free-move-to-paid) | deployment | 0.65 | Describes a customer-managed migration path from a free cluster to a paid Azure Data Explorer cluster or Fabric Eventhouse, including the required steps (create new cluster, export/import schema and data, switch clients, delete free cluster). This is product-specific deployment/migration guidance rather than a generic tutorial, and includes concrete operational steps unique to this service. |
 | [Power Automate connector usage examples](https://learn.microsoft.com/en-us/azure/data-explorer/flow-usage) | integrations | 0.65 | Usage examples for the connector provide concrete flow patterns, parameter usage, and ADX-specific query/command integration scenarios, which are coding/integration patterns. |
 | [Query data using T-SQL](https://learn.microsoft.com/en-us/azure/data-explorer/t-sql) | configuration | 0.65 | Documents T-SQL support limitations (DQL only) and mapping to Azure Data Explorer; includes specific coverage details that are product-specific configuration/behavior. |
 | [Redash](https://learn.microsoft.com/en-us/azure/data-explorer/redash) | integrations | 0.65 | Covers setting Azure Data Explorer as a Redash data source. Native connector docs typically include configuration fields and constraints unique to this integration. |
@@ -188,7 +205,6 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 | [Automated provisioning](https://learn.microsoft.com/en-us/azure/data-explorer/automated-deploy-overview) | deployment | 0.60 | Overview of automated provisioning mechanisms tied to DevOps/DataOps; describes product-specific deployment options and constraints. |
 | [Confidential compute](https://learn.microsoft.com/en-us/azure/data-explorer/confidential-compute) | decision-making | 0.60 | Explains when to use confidential compute SKUs and how to configure them for sensitive workloads; SKU-specific guidance. |
 | [Isolated compute](https://learn.microsoft.com/en-us/azure/data-explorer/isolated-compute) | decision-making | 0.60 | Guides when and how to choose isolated compute SKUs for compliance workloads; SKU-specific decision and configuration details. |
-| [Upgrade a free cluster](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free-upgrade) | limits-quotas | 0.60 | Specifically mentions free cluster storage size limitation and its removal on upgrade. The full article likely details those limits, which are numeric and tier-specific. |
 
 ## Unclassified Pages
 
@@ -255,7 +271,6 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 | [Explore data in dashboard tiles](https://learn.microsoft.com/en-us/azure/data-explorer/dashboard-explore-data) | 0.30 | How-to UI feature usage for exploring dashboard tiles; no product-specific limits, configs, or error mappings. |
 | [Get data from Amazon S3](https://learn.microsoft.com/en-us/azure/data-explorer/get-data-amazon-s3) | 0.30 | Appears to be a step-by-step ingestion tutorial for pulling data from Amazon S3 into Azure Data Explorer. The summary suggests procedural guidance rather than detailed configuration tables, limits, or product-specific error mappings. No indication of numeric limits, config parameter matrices, or error-code-based troubleshooting. |
 | [Get data from local file](https://learn.microsoft.com/en-us/azure/data-explorer/get-data-file) | 0.30 | Wizard-style how-to for local file ingestion; no config tables, limits, or product-specific edge cases. |
-| [Manage free cluster](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free-web-ui) | 0.30 | Describes creating a free Azure Data Explorer cluster, ingesting data, and running queries. While there might be some free-tier constraints, the summary does not show explicit numeric limits or configuration tables; it appears to be a getting-started tutorial rather than expert configuration, limits, or troubleshooting content. |
 | [POC playbook: Big data analytics with Azure Data Explorer](https://learn.microsoft.com/en-us/azure/data-explorer/proof-of-concept-playbook) | 0.30 | High-level POC methodology; lacks product-specific numeric thresholds, configs, or error mappings. |
 | [Query data in Azure Monitor](https://learn.microsoft.com/en-us/azure/data-explorer/query-monitor-data) | 0.30 | Appears to be a how-to/tutorial on running cross-service queries from Azure Data Explorer against Azure Monitor, Application Insights, and Log Analytics. The summary suggests step-by-step usage and UI instructions rather than detailed configuration tables, limits, or error-code-based troubleshooting, so it likely does not contain the kind of expert-only configuration or diagnostic details required by the defined sub-skill types. |
 | [Security overview](https://learn.microsoft.com/en-us/azure/data-explorer/security) | 0.30 | High-level security overview for Azure Data Explorer clusters without specific RBAC role names, permission scopes, or concrete configuration parameters; mostly conceptual guidance. |
@@ -271,9 +286,9 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 | [Customize dashboard visuals](https://learn.microsoft.com/en-us/azure/data-explorer/dashboard-customize-visuals) | 0.20 | Page describes how to edit and customize dashboard visuals in Azure Data Explorer. From the summary, it appears to be a UI/tutorial-style customization guide without tables of configuration parameters, limits, or product-specific numeric thresholds. No evidence of expert-only configuration values, quotas, or decision matrices. |
 | [Explore the results grid](https://learn.microsoft.com/en-us/azure/data-explorer/web-results-grid) | 0.20 | Describes how to work with the results grid in the web UI; lacks numeric limits, configuration parameter tables, or troubleshooting mappings. General feature-usage instructions rather than expert reference. |
 | [Explore the sample gallery](https://learn.microsoft.com/en-us/azure/data-explorer/web-ui-samples-query) | 0.20 | Sample data exploration tutorial; mainly KQL examples and navigation, not configuration or limits. |
-| [Get started for free](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free) | 0.20 | Page is an introductory 'start for free' overview for Azure Data Explorer, focused on how to get a free cluster and begin exploring. The summary does not indicate specific numeric limits/quotas, configuration parameter tables, error codes, or decision matrices. It appears to be onboarding/marketing-style content rather than detailed expert configuration, limits, or troubleshooting guidance. |
 | [How Azure Data Explorer works](https://learn.microsoft.com/en-us/azure/data-explorer/how-it-works) | 0.20 | Explains how Azure Data Explorer works conceptually (storage formats, indexes, query execution) but does not include concrete limits, configuration tables, error codes, or product-specific troubleshooting/decision guidance. |
 | [Integrations overview](https://learn.microsoft.com/en-us/azure/data-explorer/integrate-overview) | 0.20 | Integrations overview is explicitly high-level, listing connectors and links; no deep configuration, limits, or patterns indicated. |
+| [Manage free cluster](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free-web-ui) | 0.20 | Primarily a getting-started tutorial for creating and using a free Azure Data Explorer cluster. It does not list specific limits/quotas, configuration tables, error codes, or product-specific best-practice details; it focuses on basic setup and exploration. |
 | [Query data in Azure Data Lake](https://learn.microsoft.com/en-us/azure/data-explorer/data-lake-query-data) | 0.20 | Integration overview of querying Azure Data Lake via Azure Data Explorer, but summary indicates high-level description of capabilities without detailed config parameters, limits, or error mappings. |
 | [Query data in the web UI overview](https://learn.microsoft.com/en-us/azure/data-explorer/web-ui-query-overview) | 0.20 | UI overview of query page; describes features but not deep configuration tables or limits. |
 | [Query integrations overview](https://learn.microsoft.com/en-us/azure/data-explorer/integrate-query-overview) | 0.20 | High-level overview of query integrations; mainly navigation and conceptual listing of tools. |

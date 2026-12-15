@@ -1,9 +1,9 @@
 ---
 name: azure-well-architected
-description: Expert guidance for designing, assessing, and optimizing Azure workloads using Azure Well Architected. Covers design review checklists, recommendations, design principles, tradeoffs, service guides, workload patterns, and assessment questions. Use when designing AI/HPC platforms, SaaS on Azure, AVD/AVS deployments, or core compute/storage/networking services, and other Azure Well Architected related development tasks.
+description: Expert guidance for designing, assessing, and optimizing Azure workloads using Azure Well Architected. Covers design review checklists, recommendations, design principles, tradeoffs, service guides, workload patterns, and assessment questions. Use when designing AI/HPC or mission-critical workloads, AVD/AVS setups, DR/CI/CD pipelines, or Azure compute/data services, and other Azure Well Architected related development tasks.
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Well Architected Skill
@@ -25,12 +25,12 @@ This skill requires **network access** to fetch documentation content:
 | Category | Lines | Description |
 |----------|-------|-------------|
 | Design Review Checklists | L35-L43 | Checklists to review Azure workloads for cost, operations, performance, reliability, and security best practices and identify gaps against Well-Architected guidance. |
-| Recommendations | L44-L116 | Prescriptive best practices for Azure cost, operations, performance, reliability, and security—how to design, implement, monitor, and continuously optimize workloads across all Well-Architected pillars. |
-| Design Principles | L117-L132 | High-level Azure design guidance: cost, performance, reliability, security/Zero Trust, sustainability, operational excellence, capacity resilience, and patterns for AI, HPC, and SaaS workloads. |
+| Recommendations | L44-L116 | Guidance on cost, operations, performance, reliability, and security best practices in Azure workloads, including optimization, monitoring, automation, DR, CI/CD, and sustainable cloud usage. |
+| Design Principles | L117-L132 | Design principles for Azure workloads: cost, reliability, performance, security/zero trust, ops excellence, sustainability, mission-critical, AI, SaaS, HPC, and capacity resilience. |
 | Tradeoffs | L133-L142 | Guidance on weighing cost, reliability, performance, security, and operations tradeoffs in Azure architectures, including regions/AZ choices and cross-pillar design decisions. |
-| Service Guides | L143-L179 | Service-specific Azure Well-Architected guidance: design, configure, secure, and optimize core services (compute, storage, networking, data, PaaS) using WAF best practices. |
-| Workload Patterns | L180-L224 | Design patterns, reference architectures, and end-to-end guidance for AI, HPC, mission-critical, SaaS, and sustainable workloads on Azure, including platforms, data, ops, security, and governance. |
-| Assessment Questions | L225-L236 | Guided assessments and maturity models to evaluate AI, SaaS, AVD, AVS, and other Azure workloads against WAF pillars: cost, reliability, security, performance, and operations. |
+| Service Guides | L143-L181 | Service-specific Azure Well-Architected guidance: how to design, configure, and optimize individual services (compute, data, networking, integration) for reliability, performance, and security. |
+| Workload Patterns | L182-L226 | Designing, operating, and governing AI, HPC, mission-critical, and SaaS workloads on Azure: architecture patterns, platforms, data, MLOps/DevOps, security, resilience, and responsible/sustainable AI. |
+| Assessment Questions | L227-L238 | Guided assessments and maturity models to evaluate AI, SaaS, AVD, AVS, and other Azure workloads against WAF pillars: cost, reliability, security, performance, and operations. |
 
 ### Design Review Checklists
 | Topic | URL |
@@ -98,7 +98,7 @@ This skill requires **network access** to fetch documentation content:
 | Implement simplicity and efficiency for reliable Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/reliability/simplify |
 | Securely manage and store application secrets in Azure | https://learn.microsoft.com/en-us/azure/well-architected/security/application-secrets |
 | Implement data classification for secure Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/security/data-classification |
-| Apply encryption and secret management for Azure data | https://learn.microsoft.com/en-us/azure/well-architected/security/encryption |
+| Implement encryption and secret management in Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/security/encryption |
 | Establish and apply a security baseline in Azure | https://learn.microsoft.com/en-us/azure/well-architected/security/establish-baseline |
 | Harden Azure resources to reduce attack surface | https://learn.microsoft.com/en-us/azure/well-architected/security/harden-resources |
 | Design identity and access management for workloads | https://learn.microsoft.com/en-us/azure/well-architected/security/identity-access |
@@ -122,7 +122,7 @@ This skill requires **network access** to fetch documentation content:
 | Apply Cost Optimization design principles in Azure | https://learn.microsoft.com/en-us/azure/well-architected/cost-optimization/principles |
 | Design for capacity resilience in Azure architectures | https://learn.microsoft.com/en-us/azure/well-architected/design-guides/capacity-resilience |
 | Use WAF design principles for Azure HPC architectures | https://learn.microsoft.com/en-us/azure/well-architected/hpc/hpc-design-principles |
-| Apply mission-critical design principles on Azure | https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/mission-critical-design-principles |
+| Apply mission-critical design principles in Azure | https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/mission-critical-design-principles |
 | Apply Operational Excellence design principles in Azure | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/principles |
 | Apply Performance Efficiency design principles in Azure | https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/principles |
 | Apply reliability design principles to Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/reliability/principles |
@@ -159,12 +159,14 @@ This skill requires **network access** to fetch documentation content:
 | Apply WAF best practices to Azure Firewall | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-firewall |
 | Design Azure Front Door for global reliability and performance | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-front-door |
 | Configure Azure Functions using WAF-aligned best practices | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-functions |
+| Apply WAF best practices to Azure HorizonDB clusters | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-horizondb |
 | Apply Well-Architected guidance to Azure Kubernetes Service | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-kubernetes-service |
 | Design Azure Load Balancer deployments with WAF guidance | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-load-balancer |
-| Apply WAF best practices to Azure Local deployments | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-local |
+| Design and configure Azure Local with WAF guidance | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-local |
 | Apply Well-Architected practices to Azure Log Analytics | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-log-analytics |
 | Apply WAF principles to Azure Machine Learning deployments | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-machine-learning |
 | Apply WAF best practices to Azure Managed Redis | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-managed-redis |
+| Implement Azure Monitor health models for resilient workloads | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-monitor-health-models |
 | Optimize Azure NetApp Files with WAF-aligned configurations | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-netapp-files |
 | Apply WAF best practices to Azure Service Bus | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-service-bus |
 | Design Azure Service Fabric clusters using WAF principles | https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-service-fabric |
@@ -197,7 +199,7 @@ This skill requires **network access** to fetch documentation content:
 | Design high-performance computing workloads on Azure | https://learn.microsoft.com/en-us/azure/well-architected/hpc/ |
 | Apply Well-Architected guidance to Azure HPC workloads | https://learn.microsoft.com/en-us/azure/well-architected/hpc/get-started-overview |
 | Adopt a reference architecture pattern for Azure HPC | https://learn.microsoft.com/en-us/azure/well-architected/hpc/hpc-architecture-pattern |
-| Design mission-critical workloads on Azure for high reliability | https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/ |
+| Design and operate mission-critical Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/ |
 | Design resilient mission-critical applications on Azure | https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/mission-critical-application-design |
 | Select Azure application platforms for mission-critical apps | https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/mission-critical-application-platform |
 | Adopt mission-critical architecture pattern on Azure | https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/mission-critical-architecture-pattern |

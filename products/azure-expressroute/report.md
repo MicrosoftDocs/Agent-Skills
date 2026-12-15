@@ -1,24 +1,23 @@
 ---
-generated_at: '2026-10-18'
+generated_at: '2026-12-15'
 category_descriptions:
-  limits-quotas: ExpressRoute bandwidth, route, and gateway limits; FastPath usage;
-    provider rate limiting; monitoring advertised routes; and FAQs on staying within
-    connectivity quotas.
+  limits-quotas: Limits, quotas, and rate caps for ExpressRoute circuits, FastPath,
+    gateways, and advertised routes, plus how to monitor, manage, and stay within
+    connectivity and bandwidth limits.
   best-practices: Best practices for ExpressRoute capacity planning, QoS, BGP communities,
     gateway hardware migration, and validating resiliency via gateway and circuit
     failover testing.
   deployment: Guides for deploying and migrating ExpressRoute circuits/gateways, including
     Direct SKUs, zone/AZ-enabled gateways, and ARM/Terraform-based provisioning and
     traffic migration.
+  troubleshooting: 'Troubleshooting ExpressRoute connectivity: diagnosing packet loss,
+    testing circuit resiliency/failover, and detecting/fixing asymmetric routing issues.'
   configuration: Configuring ExpressRoute circuits, gateways, routing/peering, BGP
     (incl. IPv6, communities, BFD), NAT, monitoring, resiliency, and coexistence with
     VPN using portal, CLI, and PowerShell
   architecture-patterns: Designing resilient, highly available ExpressRoute architectures,
     including DR patterns, multi-circuit routing/Global Reach, VPN coexistence and
     failover, and using Microsoft peering for PSTN.
-  troubleshooting: Troubleshooting ExpressRoute resiliency and asymmetric routing
-    issues, plus FAQs on connectivity models, supported services, bandwidth, and pricing
-    to resolve design or outage-related questions.
   security: 'Encryption and security for ExpressRoute: IPsec/MACsec setup, NAT requirements,
     RBAC roles/permissions, and applying network security controls to private circuits.'
   decision-making: Guidance on choosing and configuring ExpressRoute gateways, SKUs,
@@ -30,32 +29,30 @@ category_descriptions:
 skill_description: Expert knowledge for Azure ExpressRoute development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  planning ExpressRoute bandwidth/gateways, configuring BGP/NAT, deploying circuits
-  via ARM/Terraform, or automating CLI-based management, and other Azure ExpressRoute
-  related development tasks. Not for Azure Virtual Network (use azure-virtual-network),
-  Azure Virtual WAN (use azure-virtual-wan), Azure VPN Gateway (use azure-vpn-gateway),
-  Azure Internet Peering (use azure-internet-peering).
-use_when: Use when planning ExpressRoute bandwidth/gateways, configuring BGP/NAT,
-  deploying circuits via ARM/Terraform, or automating CLI-based management, and other
-  Azure ExpressRoute related development tasks.
-confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), Azure
-  Virtual WAN (use azure-virtual-wan), Azure VPN Gateway (use azure-vpn-gateway),
-  Azure Internet Peering (use azure-internet-peering).
+  designing ExpressRoute circuits, gateways, BGP routing, Global Reach, or VPN coexistence,
+  and other Azure ExpressRoute related development tasks. Not for Azure Internet Peering
+  (use azure-internet-peering), Azure Virtual Network (use azure-virtual-network),
+  Azure Virtual WAN (use azure-virtual-wan), Azure VPN Gateway (use azure-vpn-gateway).
+use_when: Use when designing ExpressRoute circuits, gateways, BGP routing, Global
+  Reach, or VPN coexistence, and other Azure ExpressRoute related development tasks.
+confusable_not_for: Not for Azure Internet Peering (use azure-internet-peering), Azure
+  Virtual Network (use azure-virtual-network), Azure Virtual WAN (use azure-virtual-wan),
+  Azure VPN Gateway (use azure-vpn-gateway).
 ---
 # Azure ExpressRoute Crawl Report
 
 ## Summary
 
-- **Total Pages**: 98
-- **Fetched**: 98
+- **Total Pages**: 101
+- **Fetched**: 101
 - **Fetch Failed**: 0
-- **Classified**: 67
-- **Unclassified**: 31
+- **Classified**: 68
+- **Unclassified**: 33
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 98
+- **New Pages**: 3
+- **Updated Pages**: 4
+- **Unchanged**: 94
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-expressroute/azure-expressroute.csv`
 
@@ -63,18 +60,35 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 8 | 8.2% |
-| best-practices | 7 | 7.1% |
-| configuration | 25 | 25.5% |
-| decision-making | 5 | 5.1% |
-| deployment | 5 | 5.1% |
-| integrations | 4 | 4.1% |
-| limits-quotas | 6 | 6.1% |
-| security | 5 | 5.1% |
-| troubleshooting | 2 | 2.0% |
-| *(Unclassified)* | 31 | 31.6% |
+| architecture-patterns | 8 | 7.9% |
+| best-practices | 7 | 6.9% |
+| configuration | 25 | 24.8% |
+| decision-making | 5 | 5.0% |
+| deployment | 5 | 5.0% |
+| integrations | 4 | 4.0% |
+| limits-quotas | 6 | 5.9% |
+| security | 5 | 5.0% |
+| troubleshooting | 3 | 3.0% |
+| *(Unclassified)* | 33 | 32.7% |
 
 ## Changes
+
+### New Pages
+
+- [Diagnose packet loss with Connection Analyzer (preview)](https://learn.microsoft.com/en-us/azure/expressroute/connection-analyzer)
+- [ExpressRoute Last Mile](https://learn.microsoft.com/en-us/azure/expressroute/last-mile)
+- [About ExpressRoute Direct link groups](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-direct-link-groups)
+
+### Updated Pages
+
+- [Providers by location](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-locations-providers)
+  - Updated: 2026-09-16T08:00:00.000Z → 2026-12-01T06:12:00.000Z
+- [Locations by provider](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-locations)
+  - Updated: 2026-09-16T08:00:00.000Z → 2026-12-01T12:44:00.000Z
+- [ExpressRoute Metro](https://learn.microsoft.com/en-us/azure/expressroute/metro)
+  - Updated: 2026-08-18T17:35:00.000Z → 2026-11-25T06:12:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/expressroute/scalable-gateway)
+  - Updated: 2025-11-18T17:01:00.000Z → 2026-11-24T23:14:00.000Z
 
 ## Classified Pages
 
@@ -91,6 +105,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Overview](https://learn.microsoft.com/en-us/azure/expressroute/about-fastpath) | limits-quotas | 0.78 | The page describes FastPath features plus explicit availability and IP limits/constraints for ExpressRoute FastPath, including where it can be used and its limitations, which are product-specific numeric limits and conditions that an LLM wouldn't reliably know from training. |
 | [Overview](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-about-virtual-network-gateways) | decision-making | 0.78 | The page describes ExpressRoute virtual network gateway SKUs, performance characteristics, and features such as FastPath, which are used to choose the appropriate gateway type and SKU. It provides product-specific guidance on configuration considerations and performance behavior that an LLM is unlikely to infer from general knowledge, and it helps users decide which gateway SKU and features to use for different scenarios. |
 | [Configure route filters for Microsoft peering](https://learn.microsoft.com/en-us/azure/expressroute/how-to-routefilter-portal) | configuration | 0.75 | Shows how to configure route filters and BGP community-based selection of Microsoft services; includes product-specific settings and behaviors. |
+| [Diagnose packet loss with Connection Analyzer (preview)](https://learn.microsoft.com/en-us/azure/expressroute/connection-analyzer) | troubleshooting | 0.72 | The page describes using Azure Network Watcher Connection Analyzer specifically to diagnose packet loss on ExpressRoute circuits. This is a product-specific troubleshooting workflow focused on connectivity issues, with synthetic traffic generation, packet capture at the Microsoft edge, and guidance on using the evidence to analyze or escalate issues. That aligns with symptom → diagnosis → solution troubleshooting patterns rather than generic concepts. |
 | [NAT for ExpressRoute](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-nat) | configuration | 0.72 | A NAT requirements page for ExpressRoute typically includes product-specific constraints such as required public IP address types and ranges, rules about source/destination NAT behavior, and configuration requirements for Microsoft peering. These are detailed, service-specific configuration rules that go beyond generic NAT concepts and are needed to correctly connect to Microsoft cloud services via ExpressRoute. |
 | [Add IPv6 support for private peering](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-howto-add-ipv6) | configuration | 0.70 | The article provides product-specific configuration steps and ordering requirements for enabling IPv6 on ExpressRoute private peering using Azure Portal, CLI, and PowerShell. It includes exact resource types (e.g., dual-stack VNets, gateway requirements), specific commands/parameters, and a strict sequence of operations that are unique to ExpressRoute IPv6 support, which qualifies as expert configuration knowledge rather than a generic tutorial. |
 | [Asymmetric routing](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-asymmetric-routing) | troubleshooting | 0.70 | Explains ExpressRoute-specific asymmetric routing issues in multi-link scenarios, including how stateful devices drop traffic when paths differ and how to adjust routing to correct it. Organized around a concrete networking symptom and ExpressRoute-specific causes/solutions, which qualifies as troubleshooting knowledge. |
@@ -121,7 +136,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Optimize routing](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-optimize-routing) | architecture-patterns | 0.70 | ExpressRoute-specific routing optimization patterns when multiple circuits exist; uses standard routing tech but applied to this service’s topology. |
 | [Overview](https://learn.microsoft.com/en-us/azure/expressroute/design-architecture-for-resiliency) | architecture-patterns | 0.70 | Provides product-specific resiliency architectures for ExpressRoute, including when to use specific topology patterns (dual circuits, diverse peering locations, failover designs) and trade-offs for high availability of hybrid connectivity. This goes beyond generic HA concepts and gives ExpressRoute-specific architectural guidance. |
 | [Overview](https://learn.microsoft.com/en-us/azure/expressroute/gateway-migration) | decision-making | 0.70 | The article provides product-specific guidance on migrating from legacy ExpressRoute gateway SKUs (Standard/HighPerf/UltraPerf, Basic IP) to newer AZ-enabled SKUs (ErGw1/2/3AZ) and Standard IP, including constraints such as only allowing upgrades (no downgrades) and mandatory migration away from retired Basic public IPs. This is migration and SKU-selection guidance with explicit constraints and upgrade paths, fitting the decision-making sub-skill. |
-| [Overview](https://learn.microsoft.com/en-us/azure/expressroute/scalable-gateway) | limits-quotas | 0.70 | Explains ErGwScale gateway with up to 40 Gbps bandwidth, configuration options, limitations, and performance details—likely with numeric limits per SKU. |
+| [Overview](https://learn.microsoft.com/en-us/azure/expressroute/scalable-gateway) | limits-quotas | 0.70 | Article explicitly mentions up to 40-Gbps bandwidth and describes limitations and performance details for the ErGwScale gateway SKU, indicating product-specific numeric limits and constraints. |
 | [Plan and manage costs](https://learn.microsoft.com/en-us/azure/expressroute/plan-manage-cost) | decision-making | 0.70 | Guidance on cost estimation, budgeting, and monitoring specific to ExpressRoute; supports financial decision-making and capacity planning. |
 | [Rate limit for ExpressRoute Direct circuit](https://learn.microsoft.com/en-us/azure/expressroute/rate-limit) | configuration | 0.70 | Guidance on enabling/disabling rate limiting for ExpressRoute Direct circuits will include specific configuration steps and parameter values (for example, rate limit settings per circuit/port). These are product-specific configuration details rather than generic concepts. |
 | [Rate limit for service provider ports](https://learn.microsoft.com/en-us/azure/expressroute/provider-rate-limit) | limits-quotas | 0.70 | Explains how rate limiting works over service provider ports and how to monitor throughput and drops. Such content typically includes specific bandwidth thresholds, drop behaviors, and possibly per-circuit limits, which are numeric constraints and limits. |
@@ -156,6 +171,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Cross-network connectivity](https://learn.microsoft.com/en-us/azure/expressroute/cross-network-connectivity) | 0.40 | Scenario/architecture narrative for cross-network connectivity; likely conceptual without quantified decision matrices or explicit product-specific thresholds. |
 | [Routing requirements](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-routing) | 0.40 | Routing requirements are mentioned but summary does not show concrete BGP settings, parameter tables, or error codes; likely procedural guidance rather than detailed expert configuration data. |
 | [Azure PowerShell](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-howto-add-gateway-resource-manager) | 0.35 | PowerShell-based how-to guide for adding, resizing, and removing a virtual network gateway. While it includes commands, it is a procedural tutorial rather than a reference of configuration parameters, limits, or troubleshooting mappings. It lacks structured expert knowledge such as parameter tables, limits, or decision matrices required by the defined sub-skill types. |
+| [About ExpressRoute Direct link groups](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-direct-link-groups) | 0.30 | Explains concept of ExpressRoute Direct link groups and their purpose; preview note and high-level description without specific quotas, config tables, or error mappings. |
 | [Azure PowerShell](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-howto-gateway-migration-powershell) | 0.30 | PowerShell-focused how-to for performing a specific migration operation. It lacks configuration parameter tables, limits, or decision matrices; it mainly shows commands and basic explanation of higher SKUs, which is standard tutorial content rather than expert-only configuration or decision guidance. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-howto-add-gateway-portal-resource-manager) | 0.30 | Primarily a step-by-step portal tutorial for creating and managing a virtual network gateway. It focuses on how to perform actions in the UI rather than listing detailed configuration parameter tables, limits, or decision matrices. It does not contain the kind of structured expert configuration or decision data targeted by the sub-skill types. |
 | [Create an ExpressRoute circuit - Bicep](https://learn.microsoft.com/en-us/azure/expressroute/quickstart-create-expressroute-vnet-bicep) | 0.30 | Quickstart Bicep deployment example; step-by-step tutorial without parameter tables, limits, or product-specific best-practice guidance. |
@@ -169,15 +185,16 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Create an ExpressRoute circuit - Portal](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-howto-circuit-portal-resource-manager) | 0.20 | Quickstart for creating ExpressRoute circuits in the portal is a step-by-step tutorial. It focuses on how to create, update, and delete circuits, not on detailed limits, configuration parameter tables, or decision matrices. It doesn’t match any expert-knowledge sub-skill type as defined. |
 | [Create an ExpressRoute circuit - PowerShell](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-howto-circuit-arm) | 0.20 | PowerShell quickstart for creating ExpressRoute circuits is procedural guidance. It shows commands and basic usage but not structured configuration option tables, limits, or troubleshooting mappings. It doesn’t meet the expert-knowledge criteria for any sub-skill type. |
 | [Establish a private connection to a virtual network](https://learn.microsoft.com/en-us/azure/expressroute/configure-expressroute-private-peering) | 0.20 | Step-by-step tutorial for setting up private peering; typical how-to content without configuration parameter tables, limits, or error-code-based troubleshooting. |
-| [ExpressRoute Metro](https://learn.microsoft.com/en-us/azure/expressroute/metro) | 0.20 | Described as an overview of ExpressRoute Metro and how it works; likely conceptual service description without detailed limits, configuration tables, or troubleshooting mappings. |
+| [ExpressRoute Last Mile](https://learn.microsoft.com/en-us/azure/expressroute/last-mile) | 0.20 | Introductory description of ExpressRoute Last Mile Preview; summary lacks numeric limits, config parameters, or troubleshooting details. |
+| [ExpressRoute Metro](https://learn.microsoft.com/en-us/azure/expressroute/metro) | 0.20 | Overview of ExpressRoute Metro and connection types; summary does not show specific limits, configuration tables, error codes, or decision matrices. |
 | [How to set up private peering for your circuit](https://learn.microsoft.com/en-us/azure/expressroute/configure-expressroute-private-peering) | 0.20 | Described as a step-by-step tutorial for setting up private peering with ExpressRoute. Tutorials of this kind usually focus on procedural guidance (creating circuits, linking VNets) rather than detailed limits, configuration parameter tables, or error-code-based troubleshooting. Based on the summary, it appears to be a how-to guide without the kind of expert, product-specific reference information required by the skill types. |
-| [Locations by provider](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-locations) | 0.20 | Similar to index 0, this page lists ExpressRoute peering locations and providers. It’s geographic/provider reference data without product-specific limits, configuration options, or troubleshooting mappings. |
+| [Locations by provider](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-locations) | 0.20 | Similar to index 0, this page lists ExpressRoute peering locations and connectivity providers. It’s a geographic and provider mapping reference without specific limits, configuration settings, error codes, or decision-making criteria, so it doesn’t meet the expert-knowledge thresholds for any sub-skill type. |
 | [Monitor ExpressRoute](https://learn.microsoft.com/en-us/azure/expressroute/monitor-expressroute) | 0.20 | Page is a general monitoring overview for Azure ExpressRoute using Azure Monitor, with links to other resources. The summary does not indicate presence of specific limits, configuration parameter tables, error-code-based troubleshooting, or other detailed expert-only data; it appears conceptual and introductory. |
 | [Network Insights](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-network-insights) | 0.20 | Describes viewing ExpressRoute metrics and topology via Network Insights but appears to be a conceptual/UX overview without detailed configuration parameters, limits, or troubleshooting mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-circuit-peerings) | 0.20 | Overview of circuits and peering concepts; no indication of specific numeric limits, configuration parameters, or troubleshooting mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/expressroute/traffic-collector) | 0.20 | Summary indicates a conceptual/feature overview of ExpressRoute Traffic Collector and its use cases and destinations, but does not show specific limits, configuration parameter tables, error codes, or other detailed expert-only data. |
 | [Prerequisites](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-prerequisites) | 0.20 | Prerequisites/checklist-style page for ordering ExpressRoute; from the description it lists requirements and recommendations but no indication of numeric limits, configuration parameter tables, error codes, or decision matrices with quantified trade-offs. |
-| [Providers by location](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-locations-providers) | 0.20 | Content is primarily coverage/location and provider tables for ExpressRoute; no limits, quotas, configuration parameters, or decision matrices. It’s reference for where providers operate, not expert-only technical behavior. |
+| [Providers by location](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-locations-providers) | 0.20 | Primarily a coverage and provider/location listing. While it has detailed tables of providers and locations, it lacks configuration parameters, limits/quotas, error codes, or decision matrices with quantified trade-offs. It’s more of a reference directory than expert configuration or troubleshooting guidance. |
 | [View and configure maintenance alerts](https://learn.microsoft.com/en-us/azure/expressroute/maintenance-alerts) | 0.20 | Explains how to view and configure maintenance alerts using Azure Service Health; likely a step-by-step portal tutorial without product-specific limits, config tables, or error-code-based troubleshooting. |
 | [Connect Azure to public cloud](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-connect-azure-to-public-cloud) | 0.10 | Conceptual discussion of multicloud connectivity challenges and options; lacks specific numeric thresholds, configuration tables, or error-resolution guidance. |
 | [Support and troubleshooting for ExpressRoute](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-support-help) | 0.10 | Lists support and help options for ExpressRoute; this is meta-support/navigation content without technical limits, configuration details, or troubleshooting mappings. |

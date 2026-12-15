@@ -35,8 +35,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 32
+- **Updated Pages**: 0
+- **Unchanged**: 33
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-test-plans/azure-test-plans.csv`
 
@@ -51,11 +51,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | *(Unclassified)* | 27 | 81.8% |
 
 ## Changes
-
-### Updated Pages
-
-- [Manual testing FAQs](https://learn.microsoft.com/en-us/azure/devops/test/reference-qa?view=azure-devops)
-  - Updated: 2026-08-17T22:06:00.000Z → 2026-11-03T19:17:00.000Z
 
 ## Classified Pages
 

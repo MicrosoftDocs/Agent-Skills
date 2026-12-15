@@ -1,9 +1,9 @@
 ---
 name: azure-quantum
-description: Expert knowledge for Azure Quantum development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when submitting Q#/OpenQASM jobs, configuring workspaces, using QDK/CLI, or running hybrid quantum workflows, and other Azure Quantum related development tasks.
+description: Expert knowledge for Azure Quantum development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when using Azure Quantum workspaces, QDK/Q#, OpenQASM/QIR jobs, IonQ/Quantinuum/Rigetti targets, or hybrid workflows, and other Azure Quantum related development tasks.
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Quantum Skill
@@ -25,13 +25,13 @@ This skill requires **network access** to fetch documentation content:
 | Category | Lines | Description |
 |----------|-------|-------------|
 | Troubleshooting | L36-L43 | Troubleshooting Azure Quantum provider issues: diagnosing job failures and support/escalation policies and limits for IonQ, Quantinuum, and Rigetti hardware on Azure Quantum. |
-| Best Practices | L44-L48 | Tools and techniques for testing, debugging, and validating quantum programs with the Azure Quantum Development Kit (QDK), including simulators, logging, and troubleshooting. |
-| Decision Making | L49-L57 | Guidance on choosing job submission methods, regions and data migration, provider pricing and availability, and supported quantum languages in the QDK. |
-| Architecture & Design Patterns | L58-L62 | Guidance on designing hybrid quantum-classical workflows in Azure Quantum, including architecture options, orchestration patterns, and when to offload tasks to quantum hardware. |
-| Limits & Quotas | L63-L70 | Managing Azure Quantum API lifecycles, usage quotas, session limits/timeouts, and Rigetti hardware target constraints and capacity. |
-| Security | L71-L83 | Managing secure access to Azure Quantum workspaces: RBAC roles, bulk assignment, authentication (managed identity/service principals), access keys, resource locks, and workspace/storage isolation. |
-| Configuration | L84-L101 | Configuring Azure Quantum workspaces, QDK tools, simulators, VS Code, hardware/architecture models, and resource estimator settings for running and analyzing quantum jobs. |
-| Integrations & Coding Patterns | L102-L117 | Using QDK/Python/CLI to submit, visualize, and run Q# and OpenQASM jobs, build noise and error-correction models, integrate Stim/qodec, and run hybrid/adaptive and resource-estimation workflows. |
+| Best Practices | L44-L49 | Debugging and testing Q# and OpenQASM programs in VS Code and QDK, including setting breakpoints, inspecting state, writing unit tests, and validating quantum algorithms. |
+| Decision Making | L50-L58 | Guidance on choosing job submission methods, regions and data migration, provider pricing and availability, and supported quantum languages in Azure Quantum. |
+| Architecture & Design Patterns | L59-L63 | Guidance on designing hybrid quantum-classical workflows in Azure Quantum, including architecture options, orchestration patterns, and when to offload tasks to quantum hardware. |
+| Limits & Quotas | L64-L71 | Managing Azure Quantum API lifecycles, usage quotas, session limits/timeouts, and Rigetti hardware target constraints and capacity. |
+| Security | L72-L84 | Managing secure access to Azure Quantum workspaces: RBAC roles, bulk assignment, authentication (managed identity/service principals), access keys, resource locks, and workspace/storage isolation. |
+| Configuration | L85-L104 | Configuring Azure Quantum workspaces, QDK tools (VS Code, Python, chemistry, error correction, simulators, visualizers), hardware/architecture models, resource estimation, and Q# syntax. |
+| Integrations & Coding Patterns | L105-L121 | Patterns for coding, integrating, and simulating quantum programs with QDK/Python/OpenQASM, including QIR jobs, noise/error models, QEC, Stim, and resource estimation. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -44,7 +44,8 @@ This skill requires **network access** to fetch documentation content:
 ### Best Practices
 | Topic | URL |
 |-------|-----|
-| Test and debug quantum programs with QDK tools | https://learn.microsoft.com/en-us/azure/quantum/testing-debugging |
+| Debug Q# and OpenQASM programs in VS Code | https://learn.microsoft.com/en-us/azure/quantum/debug-quantum-code |
+| Test Q# and OpenQASM programs with QDK | https://learn.microsoft.com/en-us/azure/quantum/test-quantum-code |
 
 ### Decision Making
 | Topic | URL |
@@ -53,7 +54,7 @@ This skill requires **network access** to fetch documentation content:
 | Migrate Azure Quantum workspace data between regions | https://learn.microsoft.com/en-us/azure/quantum/migration-guide |
 | Choose pricing plans for Azure Quantum providers | https://learn.microsoft.com/en-us/azure/quantum/pricing |
 | Check regional availability of Azure Quantum providers | https://learn.microsoft.com/en-us/azure/quantum/provider-global-availability |
-| Choose quantum language support in the QDK | https://learn.microsoft.com/en-us/azure/quantum/qdk-language-support-overview |
+| Choose quantum language support in QDK | https://learn.microsoft.com/en-us/azure/quantum/qdk-language-support-overview |
 
 ### Architecture & Design Patterns
 | Topic | URL |
@@ -87,25 +88,28 @@ This skill requires **network access** to fetch documentation content:
 | Define Azure Quantum workspaces using Bicep | https://learn.microsoft.com/en-us/azure/quantum/how-to-manage-quantum-workspaces-using-bicep |
 | Manage Azure Quantum workspaces with Azure CLI | https://learn.microsoft.com/en-us/azure/quantum/how-to-manage-quantum-workspaces-with-the-azure-cli |
 | Configure VS Code QDK extension for Azure Quantum jobs | https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-vscode |
+| Use and configure QDK molecule visualizer | https://learn.microsoft.com/en-us/azure/quantum/how-to-use-molecule-visualizer |
 | Use the QDK neutral atom device visualizer | https://learn.microsoft.com/en-us/azure/quantum/how-to-use-neutral-atom-visualizer |
-| Configure environments for the Quantum Development Kit | https://learn.microsoft.com/en-us/azure/quantum/install-overview-qdk |
-| Install and configure QDK chemistry Python library | https://learn.microsoft.com/en-us/azure/quantum/install-qdk-chemistry |
+| Install and configure QDK Chemistry library | https://learn.microsoft.com/en-us/azure/quantum/install-qdk-chemistry |
 | Install and configure QDK error correction tools | https://learn.microsoft.com/en-us/azure/quantum/install-qdk-error-correction |
 | Configure and run QDK quantum simulators in Python | https://learn.microsoft.com/en-us/azure/quantum/install-qdk-quantum-simulators |
 | Configure and use IonQ targets in Azure Quantum | https://learn.microsoft.com/en-us/azure/quantum/provider-ionq |
+| Configure QDK Python modules and extras | https://learn.microsoft.com/en-us/azure/quantum/qdk-python-package-reference |
 | Configure QDK VS Code extension local simulator | https://learn.microsoft.com/en-us/azure/quantum/qdk-simulator-vscode |
 | Configure hardware architecture models for the Quantum resource estimator | https://learn.microsoft.com/en-us/azure/quantum/qre-build-architecture-models |
 | Define error correction and magic state models for resource estimation | https://learn.microsoft.com/en-us/azure/quantum/qre-build-error-correction-models |
 | Build custom application models for the Quantum resource estimator | https://learn.microsoft.com/en-us/azure/quantum/qre-custom-applications |
 | Access and customize Quantum resource estimator output | https://learn.microsoft.com/en-us/azure/quantum/qre-estimation-results |
+| Reference Q# language syntax and type system | https://learn.microsoft.com/en-us/azure/quantum/qsharp-language-reference |
 
 ### Integrations & Coding Patterns
 | Topic | URL |
 |-------|-----|
 | Develop and validate QEC protocols with qodec and QDK | https://learn.microsoft.com/en-us/azure/quantum/develop-validate-qec-protocol |
 | Submit Azure Quantum QIR jobs via Azure CLI | https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-azure-cli |
-| Submit Azure Quantum jobs with QDK Python integrations | https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-python |
-| Visualize Q# and OpenQASM circuits with QDK | https://learn.microsoft.com/en-us/azure/quantum/how-to-visualize-circuits |
+| Submit multi-language quantum jobs via QDK Python | https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-python |
+| Use Q# callable objects from Python with QDK | https://learn.microsoft.com/en-us/azure/quantum/how-to-use-qsharp-callables-python |
+| Generate Q# and OpenQASM circuit diagrams with QDK | https://learn.microsoft.com/en-us/azure/quantum/how-to-visualize-circuits |
 | Create noise models for QDK neutral atom simulations | https://learn.microsoft.com/en-us/azure/quantum/neutral-atom-noise-models |
 | Use QDK Python tools for error correction | https://learn.microsoft.com/en-us/azure/quantum/qdk-error-correction-overview |
 | Implement multi-qubit noise models in QDK simulations | https://learn.microsoft.com/en-us/azure/quantum/qdk-multi-qubit-noise-models |
