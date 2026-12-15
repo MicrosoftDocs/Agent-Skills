@@ -3,13 +3,8 @@
 # This pipeline:
 # 1. Checks out GitHub repo (contains products/, skills/)
 # 2. Checks out ADO repo (contains src/, config/)
-# 3. Creates/reuses a fork and prepares a timestamped branch from upstream main
-# 4. Runs docs2skills, pushes to the fork, and creates/reuses an upstream PR
-#
-# The GitHub checkout credential must be a user token that can fork the repository,
-# push to the fork, and open upstream PRs (a read-only/App checkout token is insufficient).
-# Existing branches retain their commits and merge the latest target branch;
-# merge conflicts stop the run, and pushes never force-overwrite remote commits.
+# 3. Runs docs2skills to crawl and classify docs
+# 4. Pushes results back to GitHub repo
 
 trigger: none
 
@@ -72,7 +67,6 @@ stages:
             inputs:
               repository: self
               persistCredentials: true
-              fetchDepth: 0
  
           # 2. Checkout ADO repo (source code)
           - task: Checkout@1
@@ -80,78 +74,35 @@ stages:
             inputs:
               repository: git://Engineering/Learn.Docs2AgentSkills@refs/heads/${{ parameters.docs2SkillsADOBranch }}
 
-          # 3. Prepare the fork and PR branch before generating any changes
+          # 3. Check if current branch is behind target branch
           - task: Bash@3
-            displayName: 'Prepare GitHub fork and sync branch'
+            displayName: 'Check behind target branch'
             inputs:
               targetType: inline
               script: |
-                set -euo pipefail
-                GITHUB_REPO=$(basename "$REPO_URL" .git)
-                cd "$(Build.SourcesDirectory)/$GITHUB_REPO"
+                set -e
+                GITHUB_REPO=$(basename $(Build.Repository.Uri) .git)
+                cd $(Build.SourcesDirectory)/$GITHUB_REPO
 
-                git config user.email "docs2skills-pipeline@microsoft.com"
-                git config user.name "Docs2Skills Pipeline"
+                TARGET_BRANCH="${{ parameters.targetBranch }}"
+                echo "Fetching target branch: $TARGET_BRANCH"
+                git fetch origin $TARGET_BRANCH || true
 
-                if ! AUTH_HEADER=$(git config --get "http.$REPO_URL.extraheader"); then
-                  echo "ERROR: GitHub checkout credential is missing."
+                if ! git show-ref --verify --quiet refs/remotes/origin/$TARGET_BRANCH; then
+                  echo "Target branch origin/$TARGET_BRANCH does not exist yet. Skipping behind/ahead check."
+                  exit 0
+                fi
+
+                BEHIND_COUNT=$(git rev-list --count HEAD..origin/$TARGET_BRANCH)
+                AHEAD_COUNT=$(git rev-list --count origin/$TARGET_BRANCH..HEAD)
+
+                echo "Branch status vs origin/$TARGET_BRANCH: ahead=$AHEAD_COUNT, behind=$BEHIND_COUNT"
+
+                if [ "$BEHIND_COUNT" -gt 0 ]; then
+                  echo "ERROR: Current branch is behind origin/$TARGET_BRANCH by $BEHIND_COUNT commit(s)."
+                  echo "Please rebase/merge latest target branch before running sync."
                   exit 1
                 fi
-                AUTH_CREDENTIAL=$(printf '%s' "${AUTH_HEADER##* }" | base64 --decode)
-                export GH_TOKEN="${AUTH_CREDENTIAL#*:}"
-                [ -n "$GH_TOKEN" ] || { echo "ERROR: GH_TOKEN is empty"; exit 1; }
-                echo "##vso[task.setvariable variable=DocsSyncGitHubToken;issecret=true]$GH_TOKEN"
-
-                REPO_PATH="${REPO_URL#https://github.com/}"
-                REPO_PATH="${REPO_PATH%.git}"
-                FORK_REPO=$(gh api --method POST "repos/$REPO_PATH/forks" --jq '.full_name')
-                FORK_PARENT=$(gh api "repos/$FORK_REPO" --jq '.parent.full_name')
-                if [ "${FORK_PARENT,,}" != "${REPO_PATH,,}" ]; then
-                  echo "ERROR: $FORK_REPO is not a fork of $REPO_PATH."
-                  exit 1
-                fi
-
-                if git remote get-url fork > /dev/null 2>&1; then
-                  git remote set-url fork "https://github.com/$FORK_REPO.git"
-                else
-                  git remote add fork "https://github.com/$FORK_REPO.git"
-                fi
-                git config --local credential.https://github.com.helper ""
-                git config --local --add credential.https://github.com.helper '!gh auth git-credential'
-
-                # GitHub may return before a newly created fork is ready for Git access.
-                for ATTEMPT in {1..12}; do
-                  if git ls-remote fork HEAD > /dev/null; then
-                    break
-                  fi
-                  if [ "$ATTEMPT" -eq 12 ]; then
-                    echo "ERROR: Fork $FORK_REPO is not accessible after 12 attempts."
-                    exit 1
-                  fi
-                  sleep 5
-                done
-
-                PR_BRANCH="docs-sync-$(date -u +%Y%m%d-%H%M%S)-$(Build.BuildId)"
-                git check-ref-format --branch "$PR_BRANCH"
-                git fetch origin "+refs/heads/$TARGET_BRANCH:refs/remotes/origin/$TARGET_BRANCH"
-                FORK_REFS=$(git ls-remote --heads fork "refs/heads/$PR_BRANCH")
-                if [ -n "$FORK_REFS" ]; then
-                  git fetch fork "+refs/heads/$PR_BRANCH:refs/remotes/fork/$PR_BRANCH"
-                  git switch -c "$PR_BRANCH" --track "fork/$PR_BRANCH"
-                  if ! git merge --no-edit "origin/$TARGET_BRANCH"; then
-                    echo "ERROR: Could not merge $TARGET_BRANCH into $PR_BRANCH. Resolve conflicts before retrying."
-                    exit 1
-                  fi
-                else
-                  git switch -c "$PR_BRANCH" "origin/$TARGET_BRANCH"
-                fi
-
-                echo "##vso[task.setvariable variable=DocsSyncRepo]$REPO_PATH"
-                echo "##vso[task.setvariable variable=DocsSyncFork]$FORK_REPO"
-                echo "##vso[task.setvariable variable=DocsSyncBranch]$PR_BRANCH"
-            env:
-              REPO_URL: $(Build.Repository.Uri)
-              TARGET_BRANCH: ${{ parameters.targetBranch }}
 
           # 4. Setup Python
           - task: UsePythonVersion@0
@@ -269,15 +220,18 @@ stages:
           #       cd $(Build.SourcesDirectory)/$GITHUB_REPO
           #       echo "test-$(date +%s)" >> products/test-dummy.txt
 
-          # 7. Push the prepared branch to the fork and create/reuse an upstream PR
+          # 7. Push to GitHub repo and create PR
           - task: Bash@3
             displayName: 'Push to GitHub and create PR'
             inputs:
               targetType: inline
               script: |
-                set -euo pipefail
-                GITHUB_REPO=$(basename "$REPO_URL" .git)
-                cd "$(Build.SourcesDirectory)/$GITHUB_REPO"
+                set -e
+                GITHUB_REPO=$(basename $(Build.Repository.Uri) .git)
+                cd $(Build.SourcesDirectory)/$GITHUB_REPO
+
+                git config user.email "docs2skills-pipeline@microsoft.com"
+                git config user.name "Docs2Skills Pipeline"
 
                 CHANGED_FILES=$(git status --porcelain products/ skills/ | wc -l)
 
@@ -288,40 +242,34 @@ stages:
                   git add products/ skills/
                   TIMESTAMP=$(date +"%Y-%m-%d %H:%M")
                   git commit -m "$TIMESTAMP - Generate skills from docs (code: ADO/${{ parameters.docs2SkillsADOBranch }}, target: GitHub/${{ parameters.targetBranch }})"
-                else
-                  echo "No changes detected in products/ or skills/ directories"
-                fi
-
-                CHANGED_PATHS=$(git diff --name-only "origin/$TARGET_BRANCH...HEAD" --)
-                if [ -z "$CHANGED_PATHS" ]; then
-                  echo "No changes to propose against $TARGET_BRANCH."
-                  exit 0
-                fi
-
-                echo "Pushing changes to $FORK_REPO:$PR_BRANCH"
-                git push fork "HEAD:refs/heads/$PR_BRANCH"
-
-                PR_HEAD="${FORK_REPO%%/*}:$PR_BRANCH"
-                PR_URL=$(gh api --method GET "repos/$REPO_PATH/pulls" \
-                  -f state=open \
-                  -f base="$TARGET_BRANCH" \
-                  -f head="$PR_HEAD" \
-                  --jq '.[0].html_url // empty')
-                if [ -n "$PR_URL" ]; then
-                  echo "Reusing existing PR: $PR_URL"
-                else
-                  TIMESTAMP=$(date -u +"%Y-%m-%d %H:%M")
+                  
+                  TARGET_BRANCH="${{ parameters.targetBranch }}"
+                  TIMESTAMP_BRANCH=$(date +"%Y%m%d-%H%M%S")
+                  PR_BRANCH="docs-sync-$TIMESTAMP_BRANCH"
+                  
+                  # Push to PR branch
+                  echo "Pushing changes to PR branch: $PR_BRANCH"
+                  git push origin HEAD:refs/heads/$PR_BRANCH
+                  
+                  # Create PR targeting the target branch
+                  echo "Creating PR from $PR_BRANCH to $TARGET_BRANCH"
+                  REPO_URL=$(Build.Repository.Uri)
+                  # Extract owner/repo from URL
+                  REPO_PATH=$(echo $REPO_URL | sed 's|.*github.com/||' | sed 's|.git||')
+                  # Reuse the token already stored by persistCredentials: true
+                  EXTRAHEADER_KEY="http.$(Build.Repository.Uri).extraheader"
+                  
+                  export GH_TOKEN=$(git config --get "$EXTRAHEADER_KEY" | sed 's/.*: basic //' | base64 -d | sed 's/.*://')
+                  [ -n "$GH_TOKEN" ] || { echo "ERROR: GH_TOKEN is empty"; exit 1; }
+                  
                   gh pr create \
                     --title "Sync docs to agent skills - $TIMESTAMP" \
                     --body "Automated docs sync" \
                     --base "$TARGET_BRANCH" \
-                    --head "$PR_HEAD" \
+                    --head "$PR_BRANCH" \
                     --repo "$REPO_PATH"
+
+                  echo "PR created successfully"
+                else
+                  echo "No changes detected in products/ or skills/ directories"
                 fi
-            env:
-              GH_TOKEN: $(DocsSyncGitHubToken)
-              REPO_URL: $(Build.Repository.Uri)
-              REPO_PATH: $(DocsSyncRepo)
-              FORK_REPO: $(DocsSyncFork)
-              PR_BRANCH: $(DocsSyncBranch)
-              TARGET_BRANCH: ${{ parameters.targetBranch }}
