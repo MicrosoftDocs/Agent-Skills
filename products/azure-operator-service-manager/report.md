@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-18'
+generated_at: '2026-12-15'
 category_descriptions:
   best-practices: Best practices for onboarding/deploying AOSM, designing configuration
     groups, packaging CNFs with Helm, cleaning up publisher resources, and controlling
@@ -10,24 +10,22 @@ category_descriptions:
   configuration: 'Configuring AOSM deployment behavior: cluster registry for edge
     resiliency, pausing/resuming site services, Helm cleanup/tests, NFO extension
     settings, and artifact store geo-replication.'
-  security: Securing AOSM with Private Link, custom RBAC/roles, and User Assigned
-    Managed Identities for controlled, least-privilege access and secure SNS/service
-    operator deployments.
+  security: Securing AOSM with Private Link, custom RBAC and AOSM roles, and user-assigned
+    managed identities for controlled, least-privilege access and secure service backhaul.
   troubleshooting: Diagnosing and fixing AOSM onboarding issues with the Azure CLI
     extension and troubleshooting Helm chart installation failures in AOSM CNF deployments.
 skill_description: Expert knowledge for Azure Operator Service Manager development
   including troubleshooting, best practices, security, configuration, and integrations
-  & coding patterns. Use when onboarding CNFs/VNFs with Helm, managing ACR artifacts,
-  configuring cluster registry, Private Link, or RBAC, and other Azure Operator Service
-  Manager related development tasks. Not for Azure Operator Insights (use azure-operator-insights),
-  Azure Operator Nexus (use azure-operator-nexus), Azure Resource Manager (use azure-resource-manager),
-  Azure Networking (use azure-networking).
-use_when: Use when onboarding CNFs/VNFs with Helm, managing ACR artifacts, configuring
-  cluster registry, Private Link, or RBAC, and other Azure Operator Service Manager
-  related development tasks.
+  & coding patterns. Use when onboarding CNFs/VNFs with CLI/ARM/Helm, managing ACR
+  artifacts, configuring cluster registry, or securing via Private Link, and other
+  Azure Operator Service Manager related development tasks. Not for Azure Operator
+  Insights (use azure-operator-insights), Azure Operator Nexus (use azure-operator-nexus),
+  Azure Resource Manager (use azure-resource-manager).
+use_when: Use when onboarding CNFs/VNFs with CLI/ARM/Helm, managing ACR artifacts,
+  configuring cluster registry, or securing via Private Link, and other Azure Operator
+  Service Manager related development tasks.
 confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights),
-  Azure Operator Nexus (use azure-operator-nexus), Azure Resource Manager (use azure-resource-manager),
-  Azure Networking (use azure-networking).
+  Azure Operator Nexus (use azure-operator-nexus), Azure Resource Manager (use azure-resource-manager).
 ---
 # Azure Operator Service Manager Crawl Report
 
@@ -41,8 +39,8 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 47
+- **Updated Pages**: 2
+- **Unchanged**: 45
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-operator-service-manager/azure-operator-service-manager.csv`
 
@@ -59,13 +57,19 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 
 ## Changes
 
+### Updated Pages
+
+- [Azure Operator Service Manager Release Notes](https://learn.microsoft.com/en-us/azure/operator-service-manager/release-notes)
+  - Updated: 2026-06-16T08:00:00.000Z → 2026-12-02T06:11:00.000Z
+- [Create, assign and use a user assigned managed identity](https://learn.microsoft.com/en-us/azure/operator-service-manager/how-to-create-user-assigned-managed-identity)
+  - Updated: 2025-06-17T22:02:00.000Z → 2026-12-01T23:16:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
 | [CLI extension common issues](https://learn.microsoft.com/en-us/azure/operator-service-manager/troubleshoot-cli-common-issues) | troubleshooting | 0.85 | Explicit troubleshooting article for AOSM CLI extension; likely organized by specific errors and misconfigurations with corresponding resolutions, which are product-specific symptom→cause→solution mappings. |
 | [Helm install failures](https://learn.microsoft.com/en-us/azure/operator-service-manager/troubleshoot-helm-install-failures) | troubleshooting | 0.85 | Focused on diagnosing Helm install failures for AOSM CNF deployments; likely includes concrete error messages, common failure patterns, and stepwise debugging guidance specific to this product. |
-| [Create, assign and use a user assigned managed identity](https://learn.microsoft.com/en-us/azure/operator-service-manager/how-to-create-user-assigned-managed-identity) | security | 0.80 | Managed identity usage tied to long-running SNS operations; includes specific behavioral requirement (4+ hours) and identity configuration—product-specific security/identity guidance. |
 | [Use Helm option parameters to prevent containerized network function (CNF) deletion on install failure](https://learn.microsoft.com/en-us/azure/operator-service-manager/how-to-use-helm-option-parameters) | configuration | 0.80 | Explains editing NF ARM templates to set Helm install options; includes specific parameter (e.g., --atomic) and behavior unique to AOSM handling of failures. |
 | [Assign a custom role](https://learn.microsoft.com/en-us/azure/operator-service-manager/how-to-assign-custom-role) | security | 0.75 | Covers assigning custom roles with required permissions; includes RBAC scopes and role usage specific to AOSM. |
 | [Create a custom role](https://learn.microsoft.com/en-us/azure/operator-service-manager/how-to-create-custom-role) | security | 0.75 | Custom role creation for AOSM; likely includes specific role definitions, actions, and scopes—product-specific security configuration. |
@@ -73,6 +77,7 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [Push and pull artifacts for network functions on Azure Operator Nexus](https://learn.microsoft.com/en-us/azure/operator-service-manager/how-to-manage-artifacts-nexus) | integrations | 0.75 | Details pushing/pulling CNF/VNF images, ARM templates, and Helm packages with AOSM CLI; includes specific commands and behaviors for ACR-backed artifact stores. |
 | [Workload Configuration Management](https://learn.microsoft.com/en-us/azure/operator-service-manager/configuration-guide) | best-practices | 0.75 | The article is explicitly about best practices for configuration groups, schemas, and templates in AOSM. These are product-specific configuration design recommendations and patterns that go beyond generic advice, so they fit best-practices. |
 | [Container image onboarding using CLI](https://learn.microsoft.com/en-us/azure/operator-service-manager/concepts-cli-containerized-network-function-image-upload) | integrations | 0.70 | Explains how the CLI discovers images from Helm charts and uploads to artifact store; likely includes specific parameter handling and registry interaction details. |
+| [Create, assign and use a user assigned managed identity](https://learn.microsoft.com/en-us/azure/operator-service-manager/how-to-create-user-assigned-managed-identity) | security | 0.70 | How-to guide for creating and using UAMI in AOSM; includes a product-specific requirement that UAMI is mandatory for SNS operations expected to run ≥4 hours to avoid false failure status, which is expert, service-specific security/identity behavior. |
 | [Exposing parameters via CGS using CLI](https://learn.microsoft.com/en-us/azure/operator-service-manager/concepts-expose-parameters-configuration-group-schema) | integrations | 0.70 | Details how the CLI translates Helm values and ARM parameters into AOSM configuration models; product-specific parameter mapping logic. |
 | [Get Started with Private Link](https://learn.microsoft.com/en-us/azure/operator-service-manager/get-started-with-private-link) | security | 0.70 | Private Link setup is security-focused and product-specific; likely includes concrete network/security configuration parameters. |
 | [Helm Package Requirements](https://learn.microsoft.com/en-us/azure/operator-service-manager/helm-requirements) | best-practices | 0.70 | The page focuses on product-specific Helm chart recommendations for integrating with Azure Operator Service Manager. While the summary is high-level, the topic strongly implies detailed, prescriptive guidance (DOs/DON’Ts, chart structure, values, and patterns) tailored to this service rather than generic Helm usage, which qualifies as best-practices type expert knowledge. |
@@ -108,10 +113,10 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | [About the Azure Operator Service Manager CLI extension](https://learn.microsoft.com/en-us/azure/operator-service-manager/concepts-about-azure-operator-service-manager-cli) | 0.35 | Conceptual description of the CLI extension and workflows; summary does not show detailed parameter tables or error mappings. |
 | [Get Started with Safe Upgrade Practices](https://learn.microsoft.com/en-us/azure/operator-service-manager/safe-upgrade-practices) | 0.30 | Described as an introduction to safe upgrade practices and basic upgrade concepts, with advanced capabilities in other articles. This sounds more like conceptual guidance than detailed, product-specific procedures, limits, or error handling, so it doesn’t clearly meet any expert-knowledge sub-skill criteria from the summary alone. |
 | [Tenants, Subscriptions and Regions](https://learn.microsoft.com/en-us/azure/operator-service-manager/publisher-resource-preview-management) | 0.30 | Feature overview for preview management; summary does not show concrete parameters, limits, or error codes. |
-| [Azure Operator Service Manager Release Notes](https://learn.microsoft.com/en-us/azure/operator-service-manager/release-notes) | 0.20 | Release notes typically list version changes and regions but not the specific limits, configuration matrices, error codes, or decision criteria required by the defined sub-skill types. The summary does not indicate presence of numeric limits, configuration tables, or troubleshooting mappings. |
 | [Create a site](https://learn.microsoft.com/en-us/azure/operator-service-manager/how-to-create-site) | 0.20 | Basic how-to for creating a site; description suggests step-by-step UI/CLI usage without detailed configuration tables, limits, or product-specific diagnostic content. |
 | [Create site network service](https://learn.microsoft.com/en-us/azure/operator-service-manager/how-to-create-site-network-service) | 0.20 | How-to for creating a Site Network Service; summary indicates procedural guidance rather than detailed configuration parameters, limits, or troubleshooting mappings. |
 | [Delete operator resources](https://learn.microsoft.com/en-us/azure/operator-service-manager/how-to-delete-operator-resources) | 0.20 | Deletion order guidance is important but appears as high-level process steps, not detailed error mappings, configuration tables, or numeric constraints. |
 | [What is Azure Operator Service Manager?](https://learn.microsoft.com/en-us/azure/operator-service-manager/azure-operator-service-manager-overview) | 0.20 | High-level service overview without concrete limits, configs, or error mappings. |
 | [Role-Based Persona Model](https://learn.microsoft.com/en-us/azure/operator-service-manager/roles-interfaces) | 0.10 | Describes roles and interfaces conceptually; lacks concrete configuration or quotas. |
+| [Azure Operator Service Manager Release Notes](https://learn.microsoft.com/en-us/azure/operator-service-manager/release-notes) | - | Release notes summary; likely version/region info and changes but no indication of specific limits, configs, error codes, or decision matrices in the provided text. |
 | [Glossary](https://learn.microsoft.com/en-us/azure/operator-service-manager/glossary) | - | Glossary/terminology reference; definitional content rather than expert configuration, limits, troubleshooting, or decision-making guidance. |

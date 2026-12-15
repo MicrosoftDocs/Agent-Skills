@@ -1,9 +1,9 @@
 ---
 name: azure-anyscale-on-azure
-description: Expert knowledge for Azure Anyscale On Azure development including limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when registering AKS with Anyscale, wiring ACR images, Private Link/RBAC, ARM templates, or region availability, and other Azure Anyscale On Azure related development tasks. Not for Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Container Apps (use azure-container-apps), Azure Databricks (use azure-databricks), Azure Machine Learning (use azure-machine-learning).
+description: Expert knowledge for Azure Anyscale On Azure development including limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when registering AKS as Anyscale clouds, building via ACR, configuring VNET/Private Link, or ARM-based workloads, and other Azure Anyscale On Azure related development tasks. Not for Azure Machine Learning (use azure-machine-learning), Azure Databricks (use azure-databricks), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Container Apps (use azure-container-apps).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Anyscale On Azure Skill
@@ -26,9 +26,9 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Limits & Quotas | L33-L37 | Checking which Azure regions support Anyscale, regional constraints, and how to verify availability before deployment |
 | Security | L38-L43 | Setting up secure network access with Private Link and configuring identity, roles, and RBAC for Anyscale clusters and resources on Azure. |
-| Configuration | L44-L48 | Configuring Azure Container Registry (ACR) to build, store, and use container images for Anyscale clusters, including setup, permissions, and integration steps. |
-| Integrations & Coding Patterns | L49-L53 | Using Azure Resource Manager templates and patterns to define, deploy, and manage Anyscale workloads programmatically on Azure. |
-| Deployment | L54-L57 | How to register and configure AKS clusters as Anyscale cloud resources using Azure Resource Manager templates and required Azure settings |
+| Configuration | L44-L49 | Configuring Anyscale on Azure: setting up ACR-based container image builds, and networking/ingress (VNETs, load balancers, endpoints) for secure, reachable clusters. |
+| Integrations & Coding Patterns | L50-L54 | Using Azure Resource Manager templates and patterns to define, deploy, and manage Anyscale workloads programmatically on Azure. |
+| Deployment | L55-L58 | How to register and configure AKS clusters as Anyscale cloud resources using Azure Resource Manager templates and required Azure settings |
 
 ### Limits & Quotas
 | Topic | URL |
@@ -45,6 +45,7 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Enable container image builds with ACR for Anyscale | https://learn.microsoft.com/en-us/azure/anyscale-on-azure/configure-container-image-builds |
+| Configure networking and ingress for Anyscale on Azure | https://learn.microsoft.com/en-us/azure/anyscale-on-azure/networking |
 
 ### Integrations & Coding Patterns
 | Topic | URL |

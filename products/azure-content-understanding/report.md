@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   decision-making: Guidance on choosing Azure AI tools, model deployments, and Studio
     vs Foundry, plus migration from preview to GA and estimating/optimizing Content
@@ -9,9 +9,9 @@ category_descriptions:
   configuration: 'Configuring and customizing Content Understanding: analyzers, classifiers,
     splitting, workflows, routing, Markdown/audiovisual outputs, and managing/copying
     Foundry resources.'
-  best-practices: Improving Content Understanding accuracy using layout, labels, and
-    feedback, plus using confidence scores and grounding to validate and refine document
-    analysis results.
+  best-practices: Guidance on improving Content Understanding accuracy, using confidence
+    scores, and grounding document analysis results for more reliable extraction and
+    decisions.
   security: 'Configuring security for Content Understanding: setting guardrails on
     analyzer outputs, securing analyzers and data, access control, and safe handling
     of sensitive content.'
@@ -20,23 +20,23 @@ category_descriptions:
     issues.
   integrations: Patterns and code samples for integrating Content Understanding with
     agents, LangChain, REST/SDK calls, and building custom analyzers via the API.
-  limits-quotas: Guidance on safe use of synchronous Content Understanding calls and
-    detailed quotas/limits (throughput, payload sizes, concurrency) for planning and
-    troubleshooting usage.
+  limits-quotas: Guidance on safe use of synchronous Content Understanding calls,
+    plus detailed quotas, rate limits, and payload constraints for Azure Content Understanding
+    in Foundry Tools.
 skill_description: Expert knowledge for Azure Content Understanding in Foundry Tools
   development including troubleshooting, best practices, decision making, architecture
   & design patterns, limits & quotas, security, configuration, and integrations &
-  coding patterns. Use when building Content Understanding analyzers, RAG document
-  flows, agent integrations, RPA workflows, or REST/SDK apps, and other Azure Content
-  Understanding in Foundry Tools related development tasks. Not for Azure Speech in
-  Foundry Tools (use azure-speech), Azure AI Search (use azure-cognitive-search),
-  Azure AI Vision (use azure-ai-vision), Azure AI Document Intelligence (use azure-document-intelligence).
-use_when: Use when building Content Understanding analyzers, RAG document flows, agent
-  integrations, RPA workflows, or REST/SDK apps, and other Azure Content Understanding
-  in Foundry Tools related development tasks.
+  coding patterns. Use when designing Content Understanding analyzers, RAG document
+  flows, RPA workflows, REST API calls, or agent/LangChain integrations, and other
+  Azure Content Understanding in Foundry Tools related development tasks. Not for
+  Azure Speech in Foundry Tools (use azure-speech), Azure Translator (use azure-translator),
+  Azure AI Language (use azure-language-service), Azure AI Vision (use azure-ai-vision).
+use_when: Use when designing Content Understanding analyzers, RAG document flows,
+  RPA workflows, REST API calls, or agent/LangChain integrations, and other Azure
+  Content Understanding in Foundry Tools related development tasks.
 confusable_not_for: Not for Azure Speech in Foundry Tools (use azure-speech), Azure
-  AI Search (use azure-cognitive-search), Azure AI Vision (use azure-ai-vision), Azure
-  AI Document Intelligence (use azure-document-intelligence).
+  Translator (use azure-translator), Azure AI Language (use azure-language-service),
+  Azure AI Vision (use azure-ai-vision).
 ---
 # Azure Content Understanding in Foundry Tools Crawl Report
 
@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure Speech in Foundry Tools (use azure-speech), Az
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 45
+- **Updated Pages**: 5
+- **Unchanged**: 40
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-content-understanding/azure-content-understanding.csv`
 
@@ -71,12 +71,24 @@ confusable_not_for: Not for Azure Speech in Foundry Tools (use azure-speech), Az
 
 ## Changes
 
+### Updated Pages
+
+- [What's new](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/whats-new)
+  - Updated: 2026-10-29T08:00:00.000Z → 2026-12-03T08:00:00.000Z
+- [Service quotas and limits](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/service-limits)
+  - Updated: 2026-10-21T17:17:00.000Z → 2026-12-09T23:09:00.000Z
+- [Language and region support](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/language-region-support)
+  - Updated: 2026-09-19T06:04:00.000Z → 2026-12-03T08:00:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/faq)
+  - Updated: 2026-10-19T22:12:00.000Z → 2026-11-17T19:54:00.000Z
+- [Best practices](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/best-practices)
+  - Updated: 2026-08-10T22:02:00.000Z → 2026-11-17T19:54:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Service quotas and limits](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/service-limits) | limits-quotas | 0.95 | Explicitly described as listing quotas and limits for Azure Content Understanding; such pages typically contain exact numerical limits, size constraints, and tier-specific tables that qualify as expert knowledge not inferable from training. |
-| [Best practices](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/best-practices) | best-practices | 0.90 | Explicit best-practices article; expected to contain product-specific recommendations (file formats, sizes, schema design, sampling strategies) that go beyond generic advice. |
+| [Service quotas and limits](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/service-limits) | limits-quotas | 0.90 | Explicitly described as listing quotas and limits for Azure Content Understanding; such pages typically contain numeric limits, size constraints, and tier-specific tables that qualify as expert knowledge beyond general training data. |
 | [Elements](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/video/elements) | configuration | 0.85 | Explains the contents object with kind: "audioVisual" and capabilities for audio/video inputs; includes product-specific schema and configuration details. |
 | [LangChain](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/integrations/langchain) | integrations | 0.85 | Integration guide for LangChain; expected to document loader parameters, metadata fields, and usage patterns specific to this product integration. |
 | [Markdown](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/video/markdown) | configuration | 0.85 | Describes how audiovisual elements are represented in Markdown, including temporal relationships—product-specific output schema details. |
@@ -86,6 +98,7 @@ confusable_not_for: Not for Azure Speech in Foundry Tools (use azure-speech), Az
 | [Security features](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/secure-communications) | security | 0.80 | Covers customer-managed keys, managed identities, and other product-specific security configurations for Content Understanding. |
 | [Copy and back up analyzers](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/how-to/copy-analyzers) | configuration | 0.75 | Describes analyzer copy operation scenarios and constraints, including cross-resource support—product-specific behavior and configuration. |
 | [Analyzer Improvement](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/document/analyzer-improvement) | best-practices | 0.70 | Focuses on features to improve extraction quality and performance; such pages typically give concrete recommendations on using confidence scores, grounding, and labeled samples. |
+| [Best practices](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/best-practices) | best-practices | 0.70 | Explicitly a best-practices article for Azure Content Understanding; likely includes product-specific DOs/DON’Ts, configuration guidance, and edge-case handling to maximize accuracy and efficiency, which fits the best-practices sub-skill definition. |
 | [Build a retrieval-augmented generation solution](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/tutorial/build-rag-solution) | architecture-patterns | 0.70 | Tutorial for building a RAG solution with guidance on improving relevance and accuracy and connecting services—architecture and pattern-focused for this product. |
 | [Build a robotic process automation solution](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/tutorial/robotic-process-automation) | architecture-patterns | 0.70 | Shows how to combine RPA with Content Understanding for STP workflows; includes product-specific workflow and pattern guidance. |
 | [Choose the right tool for document processing](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool) | decision-making | 0.70 | Compares Content Understanding, Document Intelligence, and LLM solutions for document processing with scenario-based guidance; focused on helping users select the right tool rather than just listing features. |
@@ -114,14 +127,14 @@ confusable_not_for: Not for Azure Speech in Foundry Tools (use azure-speech), Az
 | [Video Overview](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/video/overview) | 0.40 | Video overview; summary suggests high-level description of capabilities rather than detailed configs or numeric limits. |
 | [Bring your own cross-resource capacity](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/how-to/bring-your-own-cross-resource-capacity) | 0.30 | Describes connecting external Azure OpenAI/Foundry capacity to Content Understanding; summary suggests a how-to/tutorial style without explicit configuration tables, limits, or product-specific error mappings. |
 | [CLI](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/quickstart/use-content-understanding-cli) | 0.30 | Quickstart tutorial for using the CLI; likely step-by-step usage, but summary shows no configuration parameter tables, limits, or error-code-based troubleshooting. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/faq) | 0.30 | FAQ pages often mix conceptual and general usage questions; summary does not indicate presence of specific error codes, limits, or configuration tables required for expert-knowledge classification. |
+| [Language and region support](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/language-region-support) | 0.30 | Region and language support pages usually list supported regions/locales but not configuration parameters, limits, or decision matrices; this is catalog-style capability info rather than expert configuration or troubleshooting knowledge. |
 | [Logic Apps](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/integrations/logic-apps) | 0.30 | Tutorial-style Logic Apps integration walkthrough; likely focuses on step-by-step workflow creation rather than detailed configuration tables, limits, or product-specific error/diagnostic references. Does not clearly match any expert-knowledge sub-skill types defined. |
 | [MarkItDown](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/integrations/markitdown) | 0.30 | Integration tutorial for configuring MarkItDown with Content Understanding; description suggests a how-to guide without explicit configuration parameter tables, limits, or error-code-based troubleshooting. Does not meet the thresholds for configuration, integrations, or other expert-knowledge categories. |
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/document/overview) | 0.30 | Document overview; primarily conceptual description of capabilities without detailed configs, limits, or patterns in the summary. |
 | [Analyze a document with agentic mode (preview)](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/quickstart/agentic-mode) | 0.20 | Quickstart focuses on how to create and run an agentic analyzer; this is tutorial content rather than limits, configuration tables, or troubleshooting mappings, so it doesn't meet the expert-knowledge criteria. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/faq) | 0.20 | FAQ pages often mix conceptual and practical info, but the summary indicates generic Q&A about the service without clear evidence of detailed limits, configs, or error-code-based troubleshooting. |
-| [Language and region support](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/language-region-support) | 0.20 | Region and language support pages typically list availability matrices but not configuration, limits, or decision matrices; summary suggests a descriptive list of supported regions/locales without deeper expert-only details. |
 | [Prebuilt analyzers](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/prebuilt-analyzers) | 0.20 | Conceptual explanation of prebuilt analyzers and their types; no indication of numeric thresholds, configuration tables, or detailed best-practice gotchas. |
 | [Studio and Foundry quickstart](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/quickstart/content-understanding-studio) | 0.20 | Quickstart tutorial for trying analyzers; focuses on getting started rather than detailed configuration matrices or limits. |
-| [What's new](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/whats-new) | 0.20 | Release notes/what's new summary without visible detailed limits, configuration parameters, or troubleshooting mappings in the provided summary. |
+| [What's new](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/whats-new) | 0.20 | Release notes/what's new page; summary only indicates version announcements and GA/preview status without exposing specific limits, configs, error codes, or decision matrices. |
 | [What is Azure Content Understanding in Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/overview) | 0.10 | High-level overview of Azure Content Understanding capabilities and use cases; no numeric limits, configuration tables, error codes, or product-specific decision matrices. |
 | [Glossary](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/glossary) | - | Glossary of terms and definitions; conceptual reference without configuration, limits, or troubleshooting mappings. |

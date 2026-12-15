@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   security: 'Securing Batch accounts and pools: identity/auth (Entra ID, managed identities,
-    RBAC), keys and encryption, private endpoints/network access, and Azure Policy-based
-    governance.'
+    RBAC), keys and encryption, private endpoints/network access, policies, and security
+    best practices.'
   deployment: Guides for moving Azure Batch accounts across regions with ARM templates
     and setting up CI/CD pipelines for Batch HPC workloads using Azure Pipelines.
   configuration: Configuring Azure Batch pools, tasks, networking, monitoring, autoscale,
@@ -15,45 +15,44 @@ category_descriptions:
   decision-making: Guidance on choosing VM sizes, images, disks, Spot/GPU usage, capacity
     and quotas, cost planning, and migration strategies for Azure Batch pools and
     large-scale simulations.
-  integrations: Patterns and code samples for integrating Azure Batch with CLI, SDKs,
-    containers, MPI, storage/file mounts, Key Vault, telemetry, and automating jobs/tasks
-    across languages.
-  best-practices: 'Guidance on optimizing Azure Batch workloads: efficient queries,
-    job/task setup, concurrency, rendering and financial workloads, security, and
-    scaling jobs with many tasks.'
+  integrations: 'Patterns for coding against Azure Batch: containers, MPI, JS/.NET/Python
+    clients, file systems, task output, managed identity, and telemetry integration.'
+  best-practices: Guidance on efficient job/task design, querying, concurrency, output
+    persistence, rendering workloads, large-scale jobs, containers, and product-specific
+    performance best practices in Azure Batch.
   troubleshooting: Diagnosing and resolving Azure Batch job, task, pool, and node
-    failures, including common error patterns, prevention strategies, and recovery/handling
-    techniques.
+    failures, including error patterns, mitigation steps, and using SRE Agent for
+    deeper failure investigation.
   architecture-patterns: Architectural guidance for burst rendering with Azure Batch,
     including choosing batch/topology patterns and designing storage, caching, and
     data movement for large render workloads.
 skill_description: Expert knowledge for Azure Batch development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  configuring Batch pools/jobs, autoscale, private networking, quotas, or HPC/rendering
+  configuring Batch pools/tasks, autoscale, containers, MPI jobs, or CI/CD for HPC/render
   workloads, and other Azure Batch related development tasks. Not for Azure Container
   Instances (use azure-container-instances), Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
-  Azure Functions (use azure-functions), Azure Virtual Machines (use azure-virtual-machines).
-use_when: Use when configuring Batch pools/jobs, autoscale, private networking, quotas,
-  or HPC/rendering workloads, and other Azure Batch related development tasks.
+  Azure Virtual Machines (use azure-virtual-machines), Azure HDInsight (use azure-hdinsight).
+use_when: Use when configuring Batch pools/tasks, autoscale, containers, MPI jobs,
+  or CI/CD for HPC/render workloads, and other Azure Batch related development tasks.
 confusable_not_for: Not for Azure Container Instances (use azure-container-instances),
-  Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Functions (use
-  azure-functions), Azure Virtual Machines (use azure-virtual-machines).
+  Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Virtual Machines
+  (use azure-virtual-machines), Azure HDInsight (use azure-hdinsight).
 ---
 # Azure Batch Crawl Report
 
 ## Summary
 
-- **Total Pages**: 124
-- **Fetched**: 124
+- **Total Pages**: 125
+- **Fetched**: 125
 - **Fetch Failed**: 0
-- **Classified**: 86
-- **Unclassified**: 38
+- **Classified**: 88
+- **Unclassified**: 37
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 122
+- **New Pages**: 1
+- **Updated Pages**: 4
+- **Unchanged**: 120
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-batch/azure-batch.csv`
 
@@ -62,24 +61,32 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 2 | 1.6% |
-| best-practices | 7 | 5.6% |
-| configuration | 33 | 26.6% |
-| decision-making | 10 | 8.1% |
+| best-practices | 8 | 6.4% |
+| configuration | 33 | 26.4% |
+| decision-making | 10 | 8.0% |
 | deployment | 2 | 1.6% |
-| integrations | 12 | 9.7% |
+| integrations | 12 | 9.6% |
 | limits-quotas | 3 | 2.4% |
-| security | 14 | 11.3% |
-| troubleshooting | 3 | 2.4% |
-| *(Unclassified)* | 38 | 30.6% |
+| security | 14 | 11.2% |
+| troubleshooting | 4 | 3.2% |
+| *(Unclassified)* | 37 | 29.6% |
 
 ## Changes
 
+### New Pages
+
+- [Investigate issues with Azure SRE Agent](https://learn.microsoft.com/en-us/azure/batch/batch-sre-agent)
+
 ### Updated Pages
 
-- [Use Azure PowerShell](https://learn.microsoft.com/en-us/azure/batch/batch-powershell-cmdlets-get-started)
-  - Updated: 2026-06-16T08:00:00.000Z → 2026-11-03T18:18:00.000Z
-- [Use Azure CLI](https://learn.microsoft.com/en-us/azure/batch/batch-cli-get-started)
-  - Updated: 2026-01-05T08:00:00.000Z → 2026-10-30T08:00:00.000Z
+- [Create a Batch account and run a job - Azure portal](https://learn.microsoft.com/en-us/azure/batch/quick-create-portal)
+  - Updated: 2026-06-16T08:00:00.000Z → 2026-12-04T23:11:00.000Z
+- [Role-based access control for Azure Batch service](https://learn.microsoft.com/en-us/azure/batch/batch-role-based-access-control)
+  - Updated: 2026-06-16T08:00:00.000Z → 2026-12-04T23:11:00.000Z
+- [Persist job and task output](https://learn.microsoft.com/en-us/azure/batch/batch-task-output)
+  - Updated: 2026-06-16T08:00:00.000Z → 2026-12-04T23:11:00.000Z
+- [Persist output with File Conventions library](https://learn.microsoft.com/en-us/azure/batch/batch-task-output-file-conventions)
+  - Updated: 2026-06-16T08:00:00.000Z → 2026-12-08T08:00:00.000Z
 
 ## Classified Pages
 
@@ -93,7 +100,6 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Configure public network access with Batch accounts](https://learn.microsoft.com/en-us/azure/batch/public-network-access) | security | 0.80 | Describes specific security-related configuration (public endpoints, IP network rules, max 200 rules per endpoint, Private Link behavior) with numeric constraints. |
 | [Monitoring data reference](https://learn.microsoft.com/en-us/azure/batch/monitor-batch-reference) | configuration | 0.80 | A monitoring data reference for a specific service almost always lists the exact metrics, dimensions, log categories, and schema fields exposed by that service. These are detailed, product-specific configuration/parameter references that an LLM wouldn't reliably know from training, matching the configuration sub-skill. |
 | [Pool autoscale event](https://learn.microsoft.com/en-us/azure/batch/batch-pool-autoscale-event) | configuration | 0.80 | A reference for a specific event type with an example body implies detailed schema (fields, meanings, possibly values) for the autoscale event. This is expert, product-specific event/log configuration information. |
-| [Role-based access control for Azure Batch service](https://learn.microsoft.com/en-us/azure/batch/batch-role-based-access-control) | security | 0.80 | Details built-in Azure roles for Batch, their permissions, and how to assign custom roles; includes specific RBAC role names and scope usage unique to Batch. |
 | [Special task event](https://learn.microsoft.com/en-us/azure/batch/batch-special-task-event) | configuration | 0.80 | Describes special task events (job prep, release, start) with example payload and notes about fields like retryCount and requeueCount. This is detailed, product-specific event/log configuration knowledge. |
 | [Task complete event](https://learn.microsoft.com/en-us/azure/batch/batch-task-complete-event) | configuration | 0.80 | Reference for task complete event with example body and explanation of how to derive duration, node, retries, etc. This is detailed event schema/field knowledge, fitting configuration of monitoring/diagnostics. |
 | [Task fail event](https://learn.microsoft.com/en-us/azure/batch/batch-task-fail-event) | configuration | 0.80 | Describes the task fail event, emitted alongside task complete, with semantics around nonzero exit codes and example payload. These are specific event/log schema and behavior details. |
@@ -102,13 +108,14 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Task start event](https://learn.microsoft.com/en-us/azure/batch/batch-task-start-event) | configuration | 0.80 | Provides reference for the task start event including payload example and fields like retry count and system task version. These event schema details are specific configuration/telemetry knowledge. |
 | [Disable hyper-threading on pool nodes](https://learn.microsoft.com/en-us/azure/batch/how-to-disable-hyper-threading-using-pool-tag) | configuration | 0.78 | The article describes a product-specific way to disable hyper-threading on Azure Batch pool nodes using a reserved pool tag that is propagated to the underlying VM scale set. This is a concrete configuration mechanism unique to Azure Batch, with specific tag usage and behavior that isn't generic knowledge. |
 | [Error handling and detection](https://learn.microsoft.com/en-us/azure/batch/error-handling) | troubleshooting | 0.78 | The page focuses on different Azure Batch error types and how to resolve common problems, likely including specific error messages/codes and symptom→cause→resolution guidance that is product-specific and not purely conceptual. |
+| [Role-based access control for Azure Batch service](https://learn.microsoft.com/en-us/azure/batch/batch-role-based-access-control) | security | 0.78 | The page describes Azure Batch–specific RBAC usage, including built-in roles and how to assign custom roles with fine-grained permissions for Batch accounts. This is product-specific security configuration (role names, permission scopes, and usage patterns) that goes beyond generic RBAC concepts. |
 | [Best practices](https://learn.microsoft.com/en-us/azure/batch/best-practices) | best-practices | 0.75 | Explicitly a best practices article for Azure Batch; such pages typically include concrete, product-specific recommendations and gotchas for performance and design that go beyond generic advice, matching the best-practices criteria. |
 | [Configure managed identities](https://learn.microsoft.com/en-us/azure/batch/managed-identity-pools) | security | 0.75 | Page contains product-specific security and identity configuration details for Azure Batch pools, including the need to set the Identity property correctly to link a user-assigned managed identity to the pool so nodes can access Azure resources. This is concrete Entra ID/RBAC-related configuration rather than conceptual identity theory. |
 | [Container workloads](https://learn.microsoft.com/en-us/azure/batch/batch-docker-container-workloads) | integrations | 0.75 | Explains how to configure Batch pools for container tasks with SDK-specific parameters and examples (e.g., container configuration on nodes, image references). These are detailed integration and configuration patterns for Docker-compatible containers on Azure Batch. |
 | [Create a pool with public IP addresses](https://learn.microsoft.com/en-us/azure/batch/create-pool-public-ip) | configuration | 0.75 | Explains how to configure Batch pools to use a specified list of public IPs, including constraints and behavior over pool lifetime. |
 | [Evaluate GPU acceleration](https://learn.microsoft.com/en-us/azure/batch/tutorials/financial-risk-simulations/evaluate-gpu-acceleration) | decision-making | 0.75 | Focuses on evaluating whether GPU-enabled pools improve performance and cost for financial models, including profiling guidance and trade-offs (parallel work vs. transfer/initialization costs). This is explicit technology selection guidance for GPU vs. CPU in Azure Batch, matching decision-making. |
-| [Persist output with File Conventions library](https://learn.microsoft.com/en-us/azure/batch/batch-task-output-file-conventions) | integrations | 0.75 | Describes the Batch File Conventions .NET library for persisting output to Azure Storage; likely includes library-specific types, method signatures, and configuration patterns unique to this integration. |
 | [Security best practices](https://learn.microsoft.com/en-us/azure/batch/security-best-practices) | security | 0.74 | Page focuses on Azure Batch security and compliance best practices with product-specific guidance (for example, handling public endpoints, virtual network subnets, and pool node access patterns) that go beyond generic security concepts and are specific to how Azure Batch is configured and secured. |
+| [Investigate issues with Azure SRE Agent](https://learn.microsoft.com/en-us/azure/batch/batch-sre-agent) | troubleshooting | 0.72 | The article explains how to use Azure SRE Agent with Azure Monitor alerts to automatically investigate Azure Batch pool, node, and task failures. It describes a product-specific troubleshooting workflow that maps alerts and failure symptoms to automated evidence gathering and root-cause analysis steps, which is unique operational knowledge for Azure Batch rather than generic debugging guidance. |
 | [Microsoft Entra ID with Batch Management](https://learn.microsoft.com/en-us/azure/batch/batch-aad-auth-management) | security | 0.72 | Describes how to authenticate applications that call the Azure Batch Management service using Microsoft Entra ID and Azure Identity, in combination with Azure.ResourceManager.Batch. This is product-specific identity and access configuration for management-plane APIs, which aligns with the security sub-skill. |
 | [Microsoft Entra ID with Batch service](https://learn.microsoft.com/en-us/azure/batch/batch-aad-auth) | security | 0.72 | Page is focused on configuring Microsoft Entra ID authentication for Azure Batch service applications using Azure Identity credentials (DefaultAzureCredential, ManagedIdentityCredential, ClientSecretCredential, etc.). This is product-specific security/auth configuration with concrete guidance on which auth flows/credentials to use and how, which fits the security sub-skill. |
 | [Mount a virtual file system](https://learn.microsoft.com/en-us/azure/batch/virtual-file-mount) | integrations | 0.72 | The page covers how to mount various virtual file systems on Azure Batch pool nodes using the Azure.ResourceManager.Batch client library, including product-specific mounting configuration and troubleshooting guidance. This is an integration pattern between Batch and external storage/file systems with concrete configuration details beyond generic SDK usage. |
@@ -134,6 +141,7 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Mount an Azure file share](https://learn.microsoft.com/en-us/azure/batch/pool-file-shares) | integrations | 0.70 | Explains how to mount Azure Files via SMB from Batch pool nodes on Windows and Linux, including configuration specifics for this integration. |
 | [Package models with containers](https://learn.microsoft.com/en-us/azure/batch/tutorials/financial-risk-simulations/package-models-with-containers) | best-practices | 0.70 | Provides practices for building container images for financial simulations on Azure Batch, including how to package runtimes and dependencies for repeatable execution. This is product- and scenario-specific best-practices content rather than a generic container overview. |
 | [Persist output with Batch API](https://learn.microsoft.com/en-us/azure/batch/batch-task-output-files) | integrations | 0.70 | Focuses on using the Batch service API with Azure Storage; such articles typically include API parameter names, request/response details, and configuration specifics for integrating Batch with Storage. |
+| [Persist output with File Conventions library](https://learn.microsoft.com/en-us/azure/batch/batch-task-output-file-conventions) | integrations | 0.70 | This page focuses on using the Azure Batch File Conventions library for .NET to persist task and job output to Azure Storage. It describes a product-specific integration pattern, including how Batch tasks write to node file systems that are ephemeral and how the conventions library structures and uploads output. These are concrete, service-specific coding and integration details beyond generic SDK usage. |
 | [Plan a simulation run](https://learn.microsoft.com/en-us/azure/batch/tutorials/financial-risk-simulations/plan-a-run) | decision-making | 0.70 | Covers how to partition workloads, move data, choose compute resources, and validate runs for financial simulations. This is scenario-specific guidance for selecting partitioning strategies and resource configurations, which fits decision-making rather than generic tutorial content. |
 | [Pool create event](https://learn.microsoft.com/en-us/azure/batch/batch-pool-create-event) | configuration | 0.70 | Reference for the pool create event with example body; exposes event fields and semantics used for monitoring, which are Batch-specific configuration/diagnostic details. |
 | [Pool delete complete event](https://learn.microsoft.com/en-us/azure/batch/batch-pool-delete-complete-event) | configuration | 0.70 | Reference for the pool delete complete event with example body, documenting Batch-specific monitoring event structure. |
@@ -153,6 +161,7 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Associate Batch accounts with network security perimeter (preview)](https://learn.microsoft.com/en-us/azure/batch/network-security-perimeter) | security | 0.68 | Page is about associating Azure Batch accounts with a network security perimeter, which is a product-specific security configuration. Such docs typically include exact configuration steps, scope definitions, and possibly required roles or permissions unique to this feature, qualifying as security-focused expert knowledge rather than a generic overview. |
 | [Classic compute node communication model](https://learn.microsoft.com/en-us/azure/batch/batch-pools-to-simplified-compute-node-communication-model-migration-guide) | decision-making | 0.68 | Migration guide for retiring the classic compute node communication model with a fixed end-of-support date, including product-specific guidance on how and when to move to the simplified model and how to plan the transition. This is concrete, time-bound, service-specific decision and migration guidance rather than a generic overview. |
 | [Concurrent node tasks](https://learn.microsoft.com/en-us/azure/batch/batch-parallel-node-tasks) | best-practices | 0.68 | Focuses on maximizing resource usage and lowering costs by running multiple tasks concurrently per node, with scenario-based guidance on when to share node resources vs dedicate them. This is concrete, product-specific guidance on tuning parallelism and node utilization, fitting best-practices. |
+| [Persist job and task output](https://learn.microsoft.com/en-us/azure/batch/batch-task-output) | best-practices | 0.68 | The page discusses the non-obvious behavior that all data on Batch compute nodes is ephemeral (lost on reimage or node removal) and that tasks can have file retention periods after which files are deleted. It provides product-specific guidance on persisting job and task output to durable stores (like Azure Storage) to avoid data loss, which is a gotcha unique to Azure Batch rather than generic programming advice. |
 | [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/batch/policy-reference) | security | 0.65 | Indexes Batch-specific Azure Policy built-in definitions, which are concrete governance/security controls and policy names unique to this service. |
 | [Batch analytics](https://learn.microsoft.com/en-us/azure/batch/batch-analytics) | configuration | 0.65 | Described as reference information for events and alerts for Batch resources. Such pages usually enumerate event types, fields, and alert schemas, which are product-specific telemetry configurations and not generic concepts. |
 | [Create a pool across Availability Zones](https://learn.microsoft.com/en-us/azure/batch/create-pool-availability-zones) | configuration | 0.65 | Shows how to set zonal policy for Batch pools using VM configuration; includes product-specific pool configuration options for availability zones. |
@@ -179,7 +188,6 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Copying applications and data to pool nodes](https://learn.microsoft.com/en-us/azure/batch/batch-applications-to-pool-nodes) | 0.50 | General guidance on ways to copy applications/data to nodes; likely procedural without detailed config tables or limits. |
 | [Use Batch CLI templates](https://learn.microsoft.com/en-us/azure/batch/batch-cli-templates) | 0.45 | Describes using CLI templates and notes extension retirement; primarily workflow/tutorial content without explicit limits, decision matrices, or detailed configuration parameter tables in the summary. |
 | [Manage Batch accounts in the Azure portal](https://learn.microsoft.com/en-us/azure/batch/batch-account-create-portal) | 0.40 | Portal how-to for creating a Batch account; mostly UI steps, likely without detailed parameter tables or constraints. |
-| [Persist job and task output](https://learn.microsoft.com/en-us/azure/batch/batch-task-output) | 0.40 | Covers why and how to persist task output; summary does not indicate specific configuration parameters, limits, or detailed integration tables. |
 | [Add an application to an Azure Batch account](https://learn.microsoft.com/en-us/azure/batch/scripts/batch-cli-sample-add-application) | 0.35 | CLI script to add an application; example usage without exhaustive configuration options or constraints. |
 | [Create a Batch account in Batch service mode](https://learn.microsoft.com/en-us/azure/batch/scripts/batch-cli-sample-create-account) | 0.35 | CLI script example for creating a Batch account; shows commands but not a full parameter reference or limits. |
 | [Create a Batch account in user subscription mode](https://learn.microsoft.com/en-us/azure/batch/scripts/batch-cli-sample-create-user-subscription-account) | 0.35 | CLI script for user subscription mode account; describes mode conceptually, no detailed quotas or config tables. |
@@ -208,9 +216,9 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Nodes and pools](https://learn.microsoft.com/en-us/azure/batch/nodes-and-pools) | 0.25 | Conceptual explanation of nodes and pools; lacks numeric limits or detailed configuration tables. |
 | [APIs and tools](https://learn.microsoft.com/en-us/azure/batch/batch-apis-tools) | 0.20 | Appears to be a high-level overview of available APIs and tools for Azure Batch without specific configuration parameters, limits, or detailed error mappings; more of a conceptual/navigation page than expert reference content. |
 | [Create a Batch account and run a job - Azure CLI](https://learn.microsoft.com/en-us/azure/batch/quick-create-cli) | 0.20 | Quickstart using Azure CLI with basic commands; no config tables, limits, or product-specific edge cases. |
-| [Create a Batch account and run a job - Azure portal](https://learn.microsoft.com/en-us/azure/batch/quick-create-portal) | 0.20 | Portal quickstart for creating a Batch account and job; primarily step-by-step UI guidance. |
 | [Parallel file processing - Python](https://learn.microsoft.com/en-us/azure/batch/tutorial-parallel-python) | 0.20 | Tutorial-style content showing how to run a parallel workload with Azure Batch and Python; focuses on example workflow and ffmpeg usage without detailed limits, quotas, configuration tables, error-code mappings, or product-specific settings beyond generic SDK usage. |
 | [Rendering using Azure](https://learn.microsoft.com/en-us/azure/batch/batch-rendering-service) | 0.20 | High-level rendering overview and use cases; marketing/introductory style content without specific configuration, limits, or troubleshooting details. |
 | [What is Azure Batch?](https://learn.microsoft.com/en-us/azure/batch/batch-technical-overview) | 0.20 | Technical overview of Azure Batch describing what the service does and general concepts; no evidence of specific limits, configuration tables, error codes, or other detailed product-specific parameters. |
 | [Use Azure CLI](https://learn.microsoft.com/en-us/azure/batch/batch-cli-get-started) | 0.10 | Getting-started article for managing Azure Batch via Azure CLI; describes basic commands and usage but lacks specific limits, configuration matrices, error-code-based troubleshooting, or detailed decision-making guidance. |
 | [Use Azure PowerShell](https://learn.microsoft.com/en-us/azure/batch/batch-powershell-cmdlets-get-started) | 0.10 | Introductory guidance on using Azure Batch PowerShell cmdlets; focuses on getting started and general usage, without detailed configuration tables, limits, error codes, or product-specific best practices. |
+| [Create a Batch account and run a job - Azure portal](https://learn.microsoft.com/en-us/azure/batch/quick-create-portal) | - | Quickstart/tutorial for creating a Batch account and running a simple job via the portal; does not include limits, quotas, detailed configuration tables, error codes, or product-specific best practices beyond generic getting-started steps. |

@@ -1,27 +1,27 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
-  integrations: Patterns and samples for integrating API Management with AI/LLM backends,
-    logging/monitoring, Event Hubs/Service Bus/Dapr, OAuth/Graph, and importing APIs
-    from OpenAPI, SAP, web apps, and tools.
-  configuration: 'Configuring Azure API Management services: networking, domains,
-    gateways, monitoring/logging, developer portal, policies (caching, CORS, auth,
-    LLM), backends, subscriptions, and deployment templates.'
+  integrations: Patterns and samples for integrating API Management with LLMs, Dapr,
+    Event Hubs, Service Bus, Graph, GitHub OAuth, OpenAPI/SAP sources, logging, and
+    external HTTP services.
+  configuration: 'Configuring Azure API Management and self-hosted gateways: networking/VNet,
+    domains, caching, policies, logging/monitoring, backends, subscriptions/users,
+    and deployment templates.'
   limits-quotas: 'Limits, quotas, and validation rules for API Management: rate/quotas
     per key, concurrent requests, LLM token limits, payload/header/parameter checks,
     and format/gateway/WebSocket service limits.'
-  security: 'Securing Azure API Management and AI Gateway: auth (OAuth2, Entra ID,
-    B2C, mTLS, JWT), RBAC, certs/TLS, content safety, DDoS/Defender, self-hosted gateway
-    auth, and security best practices.'
+  security: 'Securing APIs and gateways: authN/authZ (OAuth2, Entra ID, B2C, JWT,
+    certs, managed identity), TLS/ciphers, portal access, policies (content safety,
+    validation), DDoS/Defender, and best practices.'
   decision-making: Planning and migrating API Management deployments, including pricing
     tiers, scaling, networking, DevOps, analytics, portals, workspaces, monetization,
     and cross-platform/API gateway migrations.
   troubleshooting: 'Diagnosing and fixing API Management issues: request tracing,
     SNAT port exhaustion, custom domain/Key Vault cert errors, and developer portal
     problems using Diagnose and Solve tools.'
-  deployment: 'Deploying and scaling APIM: autoscale, multi-region, backup/restore,
-    region migration, vNet/external access, self-hosted gateways (K8s/AKS/Docker/Arc),
-    portal automation, and MCP rollout.'
+  deployment: 'Deploying and scaling API Management: autoscale, multi-region, backup/restore,
+    migrations, VNet/external hosting, self-hosted gateways/portals, APIOps automation,
+    and MCP server rollout.'
   best-practices: Best practices for caching, throttling, security (OWASP API Top
     10), SSE setup, and running the self-hosted gateway on Kubernetes in production
     for Azure API Management.
@@ -31,13 +31,13 @@ category_descriptions:
 skill_description: Expert knowledge for Azure API Management development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when configuring APIM gateways, policies, and portals; securing with OAuth/mTLS;
-  or integrating AI/LLM backends, and other Azure API Management related development
-  tasks. Not for Azure App Service (use azure-app-service), Azure Functions (use azure-functions),
+  Use when integrating APIM with LLMs/Dapr, securing with OAuth/JWT, configuring VNets/domains,
+  or scaling gateways, and other Azure API Management related development tasks. Not
+  for Azure App Service (use azure-app-service), Azure Functions (use azure-functions),
   Azure Logic Apps (use azure-logic-apps), Azure Service Bus (use azure-service-bus).
-use_when: Use when configuring APIM gateways, policies, and portals; securing with
-  OAuth/mTLS; or integrating AI/LLM backends, and other Azure API Management related
-  development tasks.
+use_when: Use when integrating APIM with LLMs/Dapr, securing with OAuth/JWT, configuring
+  VNets/domains, or scaling gateways, and other Azure API Management related development
+  tasks.
 confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Functions
   (use azure-functions), Azure Logic Apps (use azure-logic-apps), Azure Service Bus
   (use azure-service-bus).
@@ -46,17 +46,17 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 
 ## Summary
 
-- **Total Pages**: 280
-- **Fetched**: 280
+- **Total Pages**: 279
+- **Fetched**: 279
 - **Fetch Failed**: 0
 - **Classified**: 224
-- **Unclassified**: 56
+- **Unclassified**: 55
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 280
-- **Deleted Pages**: 0
+- **Updated Pages**: 11
+- **Unchanged**: 268
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-api-management/azure-api-management.csv`
 
 ## Classification Statistics
@@ -65,16 +65,45 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 |------|-------|------------|
 | architecture-patterns | 2 | 0.7% |
 | best-practices | 5 | 1.8% |
-| configuration | 95 | 33.9% |
+| configuration | 96 | 34.4% |
 | decision-making | 15 | 5.4% |
-| deployment | 18 | 6.4% |
+| deployment | 18 | 6.5% |
 | integrations | 28 | 10.0% |
-| limits-quotas | 17 | 6.1% |
-| security | 39 | 13.9% |
+| limits-quotas | 16 | 5.7% |
+| security | 39 | 14.0% |
 | troubleshooting | 5 | 1.8% |
-| *(Unclassified)* | 56 | 20.0% |
+| *(Unclassified)* | 55 | 19.7% |
 
 ## Changes
+
+### Updated Pages
+
+- [Configure a custom domain](https://learn.microsoft.com/en-us/azure/api-management/configure-custom-domain)
+  - Updated: 2026-06-03T08:00:00.000Z → 2026-12-02T06:11:00.000Z
+- [Virtual network integration (v2 tiers)](https://learn.microsoft.com/en-us/azure/api-management/integrate-vnet-outbound)
+  - Updated: 2026-10-29T05:12:00.000Z → 2026-12-01T08:00:00.000Z
+- [Protect product APIs with Microsoft Entra ID applications](https://learn.microsoft.com/en-us/azure/api-management/applications)
+  - Updated: 2025-07-14T22:09:00.000Z → 2026-11-17T08:00:00.000Z
+- [Configure Service Fabric backend](https://learn.microsoft.com/en-us/azure/api-management/how-to-configure-service-fabric-backend)
+  - Updated: 2026-06-26T05:22:00.000Z → 2026-11-24T06:03:00.000Z
+- [9 - Customize developer portal](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-developer-portal-customize)
+  - Updated: 2025-05-28T08:00:00.000Z → 2026-11-25T08:00:00.000Z
+- [Create a unified model API](https://learn.microsoft.com/en-us/azure/api-management/unified-model-api)
+  - Updated: 2026-06-02T20:30:00.000Z → 2026-11-17T08:00:00.000Z
+- [Regional availability](https://learn.microsoft.com/en-us/azure/api-management/api-management-region-availability)
+  - Updated: 2026-09-28T22:12:00.000Z → 2026-12-08T23:12:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/api-management/api-management-faq)
+  - Updated: 2026-06-26T05:22:00.000Z → 2026-11-24T06:03:00.000Z
+- [Managed certificates suspension (August 2025 - June 2026)](https://learn.microsoft.com/en-us/azure/api-management/breaking-changes/managed-certificates-suspension-august-2025)
+  - Updated: 2026-08-27T09:10:00.000Z → 2026-12-02T06:11:00.000Z
+- [Understand subscriptions](https://learn.microsoft.com/en-us/azure/api-management/api-management-subscriptions)
+  - Updated: 2025-12-11T23:16:00.000Z → 2026-11-11T23:11:00.000Z
+- [Understand the developer portal](https://learn.microsoft.com/en-us/azure/api-management/developer-portal-overview)
+  - Updated: 2025-06-04T08:00:00.000Z → 2026-11-25T08:00:00.000Z
+
+### Deleted Pages
+
+- ~~Reduce environmental impact~~ (https://learn.microsoft.com/en-us/azure/api-management/sustainability)
 
 ## Classified Pages
 
@@ -129,10 +158,9 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [validate-client-certificate](https://learn.microsoft.com/en-us/azure/api-management/validate-client-certificate-policy) | security | 0.80 | The validate-client-certificate policy reference explains how to enforce client certificate rules and claims (subject, issuer, identities) in Azure API Management. It describes product-specific security behavior—how certificates must match top-level validation rules and identity claims—constituting detailed security configuration guidance. |
 | [wait](https://learn.microsoft.com/en-us/azure/api-management/wait-policy) | configuration | 0.80 | Explains how wait executes child policies in parallel, allowed child policy types, and completion conditions, which are detailed APIM configuration and behavior. |
 | [Authenticate with an access token](https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-default-authentication) | security | 0.78 | Default token-based auth method; includes token format, endpoint URL usage, and gateway configuration fields unique to APIM. |
-| [Configure a custom domain](https://learn.microsoft.com/en-us/azure/api-management/configure-custom-domain) | configuration | 0.78 | The page provides product-specific configuration details for mapping custom DNS names to Azure API Management endpoints and configuring certificates. It includes concrete constraints such as the exact Host header values that API Management accepts and specific endpoint/domain configuration behaviors. This is configuration-focused expert knowledge rather than a generic overview or tutorial. |
+| [Configure a custom domain](https://learn.microsoft.com/en-us/azure/api-management/configure-custom-domain) | configuration | 0.78 | Custom domain and certificate setup for Azure API Management typically includes product-specific endpoint lists (gateway, portal, management, etc.), hostname binding rules, certificate type requirements (PFX, key vault integration), SNI/host header behavior, and tier-specific constraints. These are concrete configuration details and gotchas unique to API Management rather than generic DNS guidance, so this fits best under configuration. |
 | [Configure cloud metrics and logs for self-hosted gateway](https://learn.microsoft.com/en-us/azure/api-management/how-to-configure-cloud-metrics-logs) | configuration | 0.78 | Details telemetry configuration, required outbound connectivity (port 443), and APIM-specific logging/metrics settings. |
 | [Export API as custom connector](https://learn.microsoft.com/en-us/azure/api-management/export-api-power-platform) | integrations | 0.78 | Provides concrete steps and parameters to export APIs as custom connectors for Copilot Studio, Power Apps, and Power Automate; product-specific integration pattern. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/api-management/api-management-faq) | limits-quotas | 0.78 | The FAQ includes concrete, product-specific numeric details such as maximum sizes, timeouts, and other hard limits (for example, constraints on policy size, request/response size, and other quotas) that are not inferable from general knowledge. These are expressed as exact values and service-specific constraints, matching the limits-quotas criteria. |
 | [Implement advanced request throttling](https://learn.microsoft.com/en-us/azure/api-management/api-management-sample-flexible-throttling) | limits-quotas | 0.78 | The article describes how to create and apply quota and rate limiting policies, including concrete throttling behaviors (HTTP 429 Too Many Requests) and tier-specific throttling features. While the summary doesn’t show exact numeric limits, it focuses on product-specific throttling configuration and quota mechanics that go beyond generic concepts. |
 | [Integrate Application Gateway in internal virtual network](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-integrate-internal-vnet-appgateway) | configuration | 0.78 | This page describes setting up API Management in an internal VNet with Azure Application Gateway/WAF as a front end. It will include product-specific configuration such as listener settings, backend pool configuration, routing, and possibly port/protocol requirements, which are detailed configuration patterns. |
 | [Manage protocols and ciphers](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-manage-protocols-ciphers) | security | 0.78 | The page contains product-specific details about which TLS versions (up to TLS 1.3) and cipher suites are supported for client and backend connectivity in Azure API Management, along with guidance on managing these settings. These are concrete, service-specific security configuration details (protocol and cipher support matrix, transition requirements to TLS 1.2+) that go beyond generic TLS knowledge. |
@@ -161,6 +189,7 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Deploy a self-hosted gateway to Azure Container Apps](https://learn.microsoft.com/en-us/azure/api-management/how-to-deploy-self-hosted-gateway-container-apps) | deployment | 0.76 | Describes deploying gateway into Container Apps; includes environment configuration, ingress, and APIM-specific deployment settings. |
 | [Deploy an Azure API Management gateway to Arc-enabled Kubernetes cluster](https://learn.microsoft.com/en-us/azure/api-management/how-to-deploy-self-hosted-gateway-azure-arc) | deployment | 0.76 | Covers deploying gateway via Azure Arc extension; includes cluster extension parameters and constraints unique to this integration. |
 | [Mitigate Open Web Application Security Project (OWASP) API threats](https://learn.microsoft.com/en-us/azure/api-management/mitigate-owasp-api-threats) | best-practices | 0.76 | Maps OWASP API Security Top 10 to concrete APIM features/policies; contains product-specific mitigation patterns and gotchas rather than generic security advice. |
+| [Protect product APIs with Microsoft Entra ID applications](https://learn.microsoft.com/en-us/azure/api-management/applications) | security | 0.76 | The page describes built-in OAuth 2.0 application-based access using Microsoft Entra applications for API Management products. This typically includes product-specific security configuration: how to register Entra applications, required permissions/scopes, client credential flow details, and how to bind them to products/APIs. These are concrete identity and access configuration steps unique to this integration, fitting the security sub-skill. |
 | [find-and-replace](https://learn.microsoft.com/en-us/azure/api-management/find-and-replace-policy) | configuration | 0.76 | Describes concrete policy elements and parameters for find-and-replace, including how to specify request/response scopes and replacement settings, which are product-specific configuration options. |
 | [json-to-xml](https://learn.microsoft.com/en-us/azure/api-management/json-to-xml-policy) | configuration | 0.76 | Provides policy syntax and options for JSON-to-XML conversion in APIM, which are concrete configuration parameters not covered by generic knowledge. |
 | [limit-concurrency](https://learn.microsoft.com/en-us/azure/api-management/limit-concurrency-policy) | limits-quotas | 0.76 | Describes the limit-concurrency policy with a specific numeric concurrency cap and behavior (immediate 429). These are concrete throttling semantics and parameters that qualify as expert limits/quotas knowledge. |
@@ -189,6 +218,7 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Secure your API Management deployment](https://learn.microsoft.com/en-us/azure/api-management/secure-api-management) | security | 0.72 | The article focuses on securing Azure API Management with concrete, product-specific security recommendations (for gateway, APIs, secrets, and backends). It describes how to configure security for this service rather than just generic security concepts, matching the security sub-skill. While framed as best practices, the emphasis is on security configuration patterns unique to API Management. |
 | [Semantic caching for LLM API requests](https://learn.microsoft.com/en-us/azure/api-management/azure-openai-enable-semantic-caching) | configuration | 0.72 | Page focuses on prerequisites and concrete configuration steps to enable semantic caching for Azure OpenAI and other LLM APIs in Azure API Management, including product-specific settings and policy configuration details that go beyond generic knowledge. |
 | [Virtual network injection (v2 tiers)](https://learn.microsoft.com/en-us/azure/api-management/inject-vnet-v2) | configuration | 0.72 | Page describes detailed requirements and configuration for injecting an API Management Premium v2 instance into a virtual network, including product-specific settings (e.g., subnet requirements, DNS, IP addressing, network rules). These are concrete configuration parameters unique to API Management VNet injection rather than generic networking concepts. |
+| [Virtual network integration (v2 tiers)](https://learn.microsoft.com/en-us/azure/api-management/integrate-vnet-outbound) | configuration | 0.72 | VNet integration for API Management Standard v2/Premium v2 generally documents specific settings (network injection mode, required subnets, DNS requirements, IP ranges, and tier applicability). These are product-specific configuration parameters and constraints for outbound connectivity, matching the configuration sub-skill rather than generic networking concepts. |
 | [get-authorization-context](https://learn.microsoft.com/en-us/azure/api-management/get-authorization-context-policy) | security | 0.72 | The get-authorization-context policy reference describes how to retrieve and store authorization and refresh tokens from configured credential providers, with specific policy elements and configuration details unique to Azure API Management. This is product-specific auth configuration, aligning with the security sub-skill. |
 | [ADAL-based identity provider retirement (September 2025)](https://learn.microsoft.com/en-us/azure/api-management/breaking-changes/identity-provider-adal-retirement-sep-2025) | security | 0.70 | Explains retirement of ADAL-based auth in the developer portal, affected identity providers, and required configuration changes to MSAL, which are detailed security/auth configuration decisions. |
 | [API Management policies overview](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-policies) | configuration | 0.70 | The page describes concrete, product-specific policy configuration for Azure API Management (over 75 built-in policies, applied sequentially on request/response). Policy usage and configuration details (policy names, where they run in the pipeline, and how they alter behavior such as authentication, rate limiting, caching, and transformations) are specific to APIM and go beyond generic concepts, fitting the configuration category best. |
@@ -198,7 +228,7 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Automate portal deployments](https://learn.microsoft.com/en-us/azure/api-management/automate-portal-deployments) | deployment | 0.70 | Describes migrating portal content via content management REST API; includes deployment patterns and API details unique to APIM. |
 | [Call external services from policies](https://learn.microsoft.com/en-us/azure/api-management/api-management-sample-send-request) | integrations | 0.70 | Uses send-request and related policies with specific configuration to integrate external services; product-specific policy integration patterns. |
 | [Configure Front Door](https://learn.microsoft.com/en-us/azure/api-management/front-door-api-management) | architecture-patterns | 0.70 | Describes a concrete pattern using Front Door for global load balancing, TLS offload, caching, and WAF in front of API Management, with product-specific behavior. |
-| [Configure Service Fabric backend](https://learn.microsoft.com/en-us/azure/api-management/how-to-configure-service-fabric-backend) | integrations | 0.70 | The article describes product-specific configuration for wiring an Azure Service Fabric stateless ASP.NET Core Reliable Service as a custom backend in Azure API Management via the portal. This involves concrete backend configuration steps and settings unique to the integration between API Management and Service Fabric, which qualifies as an integrations & coding patterns sub-skill rather than a generic tutorial. |
+| [Configure Service Fabric backend](https://learn.microsoft.com/en-us/azure/api-management/how-to-configure-service-fabric-backend) | configuration | 0.70 | The article describes how to configure a Service Fabric service as a custom backend in Azure API Management, including product-specific settings and parameters in the Azure portal. This is configuration-focused rather than a generic tutorial, and includes expert, product-specific setup details that go beyond conceptual knowledge. |
 | [Configure a GraphQL resolver](https://learn.microsoft.com/en-us/azure/api-management/configure-graphql-resolver) | integrations | 0.70 | Details resolver configuration and supported data sources for GraphQL fields; product-specific integration and configuration pattern. |
 | [Configure backends](https://learn.microsoft.com/en-us/azure/api-management/backends) | configuration | 0.70 | Backend entities, policies, and settings for API Management backends are product-specific configuration details (e.g., how to define and reuse backend services, configure credentials, and reference Azure resources) that go beyond generic API gateway knowledge. |
 | [Configure common credential providers](https://learn.microsoft.com/en-us/azure/api-management/credentials-configure-common-providers) | security | 0.70 | Covers configuring identity/credential providers (Microsoft Entra, generic OAuth) in the API Management credential manager with provider-specific settings. This is product-specific security/identity configuration rather than a generic overview. |
@@ -206,6 +236,7 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Configure credential manager - user-delegated permissions](https://learn.microsoft.com/en-us/azure/api-management/credentials-how-to-user-delegated) | integrations | 0.70 | Guides configuring managed connections with user-delegated permissions to backend OAuth 2.0 APIs; likely details APIM credential manager settings and Entra/user delegation parameters not generally known. |
 | [Configure custom domain for self-hosted gateway](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-configure-custom-domain-gateway) | configuration | 0.70 | Custom DNS/hostname mapping for gateway; likely includes specific configuration steps, certificate requirements, and APIM settings. |
 | [Configure update settings](https://learn.microsoft.com/en-us/azure/api-management/configure-service-update-settings) | configuration | 0.70 | Describes product-specific settings for service updates (upgrade groups, maintenance windows) with concrete configuration options and constraints for different API Management tiers, which are not generic knowledge. |
+| [Create a unified model API](https://learn.microsoft.com/en-us/azure/api-management/unified-model-api) | integrations | 0.70 | Describes creating a unified model API that exposes multiple LLM backends through a single OpenAI Chat Completions-style endpoint and translates to OpenAI/Anthropic APIs. This is a product-specific integration pattern with concrete API formats and routing/translation behavior that goes beyond generic knowledge. |
 | [Create and manage MCP servers programmatically](https://learn.microsoft.com/en-us/azure/api-management/manage-mcp-servers-rest-api) | configuration | 0.70 | Describes product-specific management of MCP servers via REST API, ARM templates, Bicep, CLI, and Terraform, including the requirement to pin REST API version 2025-09-01-preview or later. This is concrete, configuration-oriented guidance with versioning details that go beyond generic knowledge. |
 | [Create self-hosted portal](https://learn.microsoft.com/en-us/azure/api-management/developer-portal-self-host) | deployment | 0.70 | Tutorial for self-hosting includes environment requirements and product-specific hosting/deployment steps for the portal, which are not generic deployment knowledge. |
 | [Delegate authentication](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-setup-delegation) | configuration | 0.70 | Explains how to configure delegation endpoints and settings so an external site handles sign-in/sign-up and product subscription; product-specific configuration details. |
@@ -230,18 +261,17 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Log requests with Azure Application Insights](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-app-insights) | configuration | 0.70 | How-to guide for integrating Azure API Management with Application Insights, likely including specific configuration steps, setting names, and options for enabling logging per APIs/workspaces, which are product-specific configuration details. |
 | [Manage groups](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-create-groups) | security | 0.70 | Describes built-in groups (Administrators, etc.) and their semantics; these are specific RBAC-like constructs and visibility rules unique to APIM. |
 | [Manage microservices deployed in Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/api-management/api-management-kubernetes) | architecture-patterns | 0.70 | Describes concrete options and patterns for exposing AKS-hosted microservices via Azure API Management, including when to use specific deployment/topology patterns and their trade-offs; this is product-specific architecture guidance rather than a generic microservices overview. |
-| [Managed certificates suspension (August 2025 - June 2026)](https://learn.microsoft.com/en-us/azure/api-management/breaking-changes/managed-certificates-suspension-august-2025) | deployment | 0.70 | The breaking change notice gives precise dates for suspension (Aug 15, 2025 to Oct 30, 2026), conditions for autorenewal (DigiCert IPs on port 80, DNS requirements), and differences between classic and v2 tiers. These are time-bound, product-specific operational and deployment constraints. |
+| [Managed certificates suspension (August 2025 - June 2026)](https://learn.microsoft.com/en-us/azure/api-management/breaking-changes/managed-certificates-suspension-august-2025) | deployment | 0.70 | Contains precise, date-bound behavioral changes for Azure-managed certificates in API Management tiers (suspension and resumption dates, renewal behavior), which are time-specific product details not inferable from general training and affect deployment and operations decisions. |
 | [Managed connections - process flows](https://learn.microsoft.com/en-us/azure/api-management/credentials-process-flow) | configuration | 0.70 | Details management and runtime process flows for OAuth 2.0 connections in credential manager, which are specific to API Management. |
 | [Migrate Amazon API Gateway to Azure API Management](https://learn.microsoft.com/en-us/azure/api-management/migrate-amazon-api-gateway-to-api-management) | decision-making | 0.70 | Provides feature mappings, migration steps, and best-practice guidance for moving from Amazon API Gateway to API Management, which is concrete decision and migration content. |
 | [Monitor MCP server traffic](https://learn.microsoft.com/en-us/azure/api-management/monitor-mcp-servers) | configuration | 0.70 | The article describes product-specific telemetry emitted for MCP server traffic, how to enable payload logging for tool arguments/results, and provides ready-to-use KQL queries against Azure Monitor. These are concrete, configuration-level details (what is logged by default, how to turn on additional logging, and how to query specific tables/fields) that go beyond generic monitoring knowledge and are unique to Azure API Management’s MCP integration. |
 | [Networking options](https://learn.microsoft.com/en-us/azure/api-management/virtual-network-concepts) | decision-making | 0.70 | Explains tier-dependent VNet options, scenarios, and requirements, helping select networking modes with product-specific constraints and guidance. |
 | [Plan and manage costs](https://learn.microsoft.com/en-us/azure/api-management/plan-manage-costs) | decision-making | 0.70 | Guides cost planning and monitoring with concrete use of pricing calculator and Cost Management; helps choose configurations based on cost trade-offs. |
-| [Protect product APIs with Microsoft Entra ID applications](https://learn.microsoft.com/en-us/azure/api-management/applications) | security | 0.70 | Covers configuring built-in OAuth 2.0 application-based access to product APIs with Entra apps, including product-specific security settings and flows. |
 | [Protect with Defender for APIs](https://learn.microsoft.com/en-us/azure/api-management/protect-with-defender-for-apis) | security | 0.70 | How-to for enabling Defender for APIs on APIM; likely includes specific configuration steps, plan applicability, and security settings unique to this integration. |
 | [Protect your API with Azure AD B2C](https://learn.microsoft.com/en-us/azure/api-management/howto-protect-backend-frontend-azure-ad-b2c) | security | 0.70 | Shows a specific security configuration using AD B2C, Easy Auth, and PKCE SPA flow to protect APIs, which is product- and flow-specific. |
 | [Protect your API with Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-protect-backend-with-aad) | security | 0.70 | Provides concrete configuration steps and parameters to secure APIs with OAuth 2.0 and Entra ID, beyond generic OAuth concepts. |
 | [Provision a self-hosted gateway](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-provision-self-hosted-gateway) | deployment | 0.70 | Provisioning gateway resource is a deployment prerequisite; article likely includes resource-level constraints, required settings, and tier applicability for self-hosted gateway. |
-| [Regional availability](https://learn.microsoft.com/en-us/azure/api-management/api-management-region-availability) | deployment | 0.70 | Page provides a region-by-region availability matrix for API Management v2 tiers and workspace gateways, which is product- and time-specific information not reliably known from training data. This directly affects where deployments are possible and is therefore best classified under deployment. |
+| [Regional availability](https://learn.microsoft.com/en-us/azure/api-management/api-management-region-availability) | deployment | 0.70 | Provides product- and tier-specific region availability details for API Management v2 tiers and workspace gateways, which are not generally known from training and are critical for planning deployments by region. |
 | [Retirement of TLS 1.0 and TLS 1.1 (October 2025)](https://learn.microsoft.com/en-us/azure/api-management/breaking-changes/tls-versions-retirement-oct-2025) | security | 0.70 | The page documents a product-specific security change with concrete dates and requirements (TLS 1.2 or later required for all connections by August 31, 2025, with noted exceptions). These retirement timelines and enforcement details are expert, time-bound operational knowledge that an LLM wouldn't reliably know from training. The content is focused on secure protocol configuration and compliance for Azure API Management, fitting the security sub-skill. |
 | [Retrieve IP addresses](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-ip-addresses) | configuration | 0.70 | Page contains product-specific details on how to obtain public/private IPs for Azure API Management, how/when they change by tier and networking configuration, and how to use them in firewall rules. These are concrete, service-specific configuration behaviors that an LLM is unlikely to know precisely from training. |
 | [Reuse policy configurations](https://learn.microsoft.com/en-us/azure/api-management/policy-fragments) | configuration | 0.70 | Describes how to define and apply reusable policy XML fragments, including limitations; product-specific configuration pattern. |
@@ -253,7 +283,6 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Use capacity for scaling decisions](https://learn.microsoft.com/en-us/azure/api-management/api-management-capacity) | decision-making | 0.70 | Describes specific Azure Monitor capacity metrics for API Management and how they behave, and uses them to decide when to scale or upgrade an instance. This is product-specific decision guidance using concrete metrics rather than generic concepts. |
 | [Virtual network changes (March 2023)](https://learn.microsoft.com/en-us/azure/api-management/breaking-changes/rp-source-ip-address-change-mar-2023) | configuration | 0.70 | Describes specific new source IP addresses per region and required network configuration updates, which are concrete, product-specific configuration details. |
 | [Virtual network changes (September 2023)](https://learn.microsoft.com/en-us/azure/api-management/breaking-changes/rp-source-ip-address-change-sep-2023) | configuration | 0.70 | Provides exact new source IP address for Switzerland North and steps to adjust network configuration, which are concrete configuration details. |
-| [Virtual network integration (v2 tiers)](https://learn.microsoft.com/en-us/azure/api-management/integrate-vnet-outbound) | configuration | 0.70 | Page covers how to configure virtual network integration for Standard v2/Premium v2 API Management instances to reach private backends, including specific network configuration details (subnets, routing, DNS, connectivity constraints). This is product-specific configuration guidance rather than a generic tutorial. |
 | [authentication-certificate](https://learn.microsoft.com/en-us/azure/api-management/authentication-certificate-policy) | configuration | 0.70 | This policy reference describes how to configure client certificate authentication in Azure API Management, including identifying certificates by thumbprint or resource name and policy attributes. It contains product-specific configuration details and parameters for the authentication-certificate policy, which qualify as expert configuration knowledge. |
 | [cache-remove-value](https://learn.microsoft.com/en-us/azure/api-management/cache-remove-value-policy) | configuration | 0.70 | Policy reference pages for Azure API Management include product-specific policy elements, attributes, and usage constraints that act as configuration parameters unique to this service. This goes beyond generic knowledge by detailing how to configure and use the cache-remove-value policy, including required/optional elements and ordering. |
 | [cross-domain](https://learn.microsoft.com/en-us/azure/api-management/cross-domain-policy) | configuration | 0.70 | Policy reference for enabling Flash/Silverlight cross-domain access with specific configuration elements; product-specific policy configuration. |
@@ -315,13 +344,10 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Import gRPC API](https://learn.microsoft.com/en-us/azure/api-management/grpc-api) | 0.45 | gRPC import how-to; describes supported method types but not in a limits table or decision matrix; mostly procedural. |
 | [7 - Add revisions](https://learn.microsoft.com/en-us/azure/api-management/api-management-get-started-revise-api) | 0.40 | Revisions tutorial is procedural; summary doesn’t show configuration tables or numeric thresholds, more about workflow for nonbreaking changes. |
 | [API authentication and authorization options](https://learn.microsoft.com/en-us/azure/api-management/authentication-authorization-overview) | 0.40 | An overview of authentication and authorization options; summary suggests conceptual coverage without detailed role names, parameters, or configuration tables. |
-| [Create a unified model API](https://learn.microsoft.com/en-us/azure/api-management/unified-model-api) | 0.40 | Explains how to create a unified model API and that it uses OpenAI/Anthropic schemas. From the snippet, it looks like a how-to/tutorial style feature description, without clear evidence of configuration parameter tables, limits, or troubleshooting mappings that would qualify as expert knowledge under the defined categories. |
 | [Import a passthrough GraphQL API](https://learn.microsoft.com/en-us/azure/api-management/graphql-api) | 0.40 | How-to add a GraphQL API; largely procedural without detailed configuration reference, limits, or troubleshooting mappings. |
-| [Reduce environmental impact](https://learn.microsoft.com/en-us/azure/api-management/sustainability) | 0.40 | Appears to be an introductory overview of sustainability-related features without clear evidence of detailed configuration tables or numeric thresholds. |
 | [Test self-hosted portal](https://learn.microsoft.com/en-us/azure/api-management/developer-portal-testing) | 0.40 | Focuses on setting up unit and end-to-end tests for the self-hosted portal; likely a procedural tutorial without configuration matrices, limits, or product-specific troubleshooting mappings. |
 | [1 - Import your first API](https://learn.microsoft.com/en-us/azure/api-management/import-and-publish) | 0.35 | Tutorial on importing and testing an API; mostly procedural without detailed config tables or limits. |
 | [2 - Create and publish a product](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-add-products) | 0.35 | Tutorial for creating and publishing a product; summary doesn’t show numeric quotas or detailed configuration tables, just conceptual usage quota mention. |
-| [9 - Customize developer portal](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-developer-portal-customize) | 0.35 | Developer portal customization tutorial; mostly UI-driven steps without deep configuration tables or security/limits details. |
 | [AI Gateway capabilities](https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities) | 0.35 | Describes AI gateway capabilities and supported endpoint types at a conceptual level. The snippet does not indicate numeric limits, configuration tables, error codes, or SKU comparison matrices; it appears to be a capabilities overview rather than detailed expert configuration or decision content. |
 | [Alternative approaches to self-hosting](https://learn.microsoft.com/en-us/azure/api-management/developer-portal-alternative-processes-self-host) | 0.30 | Appears to describe alternative approaches for self-hosting the API Management developer portal, likely more of a conceptual/approach overview without detailed configuration tables, limits, or error-code-based troubleshooting. No clear evidence of numeric limits, config parameter matrices, or decision matrices from the summary. |
 | [Create a workspace](https://learn.microsoft.com/en-us/azure/api-management/how-to-create-workspace) | 0.30 | Step-by-step how-to for creating a workspace; lacks configuration parameter tables, limits, troubleshooting error codes, or other expert-only details. |
@@ -339,13 +365,13 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Manage API revisions](https://learn.microsoft.com/en-us/azure/api-management/api-management-revisions) | 0.30 | Conceptual explanation of revisions; no detailed configuration parameters or limits. |
 | [Monetization overview](https://learn.microsoft.com/en-us/azure/api-management/monetization-overview) | 0.30 | High-level monetization overview and strategy stages; primarily conceptual/business content without detailed technical limits, configs, or decision matrices. |
 | [Self-hosted gateway overview](https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-overview) | 0.30 | Self-hosted gateway overview; mostly conceptual explanation of scenarios and benefits without detailed config matrices. |
-| [Understand subscriptions](https://learn.microsoft.com/en-us/azure/api-management/api-management-subscriptions) | 0.30 | Conceptual overview of subscriptions; explains what they are but not detailed configuration tables or numeric limits. |
+| [Understand the developer portal](https://learn.microsoft.com/en-us/azure/api-management/developer-portal-overview) | 0.30 | Page is an overview of the developer portal in Azure API Management. Aside from noting that the portal is disabled by default and must be enabled, the content is descriptive and high-level. It lacks detailed configuration parameters, limits, error codes, or decision matrices, so it doesn't qualify for any expert-knowledge sub-skill type. |
 | [Create an instance - Visual Studio Code](https://learn.microsoft.com/en-us/azure/api-management/vscode-create-service-instance) | 0.25 | VS Code extension quickstart; primarily a tooling tutorial without deep configuration or product-specific patterns. |
 | [Edit an API](https://learn.microsoft.com/en-us/azure/api-management/edit-api) | 0.25 | Basic editing tutorial for APIs/Swagger in the portal; no deep config reference, limits, or troubleshooting mappings. |
-| [Understand the developer portal](https://learn.microsoft.com/en-us/azure/api-management/developer-portal-overview) | 0.25 | Developer portal overview; mostly conceptual description of features and capabilities, not detailed config or limits. |
 | [10 - Manage APIs in Visual Studio Code](https://learn.microsoft.com/en-us/azure/api-management/visual-studio-code-tutorial) | 0.20 | Tutorial for using the API Management VS Code extension; mainly operational walkthrough without detailed configuration parameter tables, limits, or decision matrices. |
 | [3 - Mock API responses](https://learn.microsoft.com/en-us/azure/api-management/mock-api-responses) | 0.20 | Tutorial on mocking API responses using policies; focuses on how-to steps rather than product-specific configuration matrices, limits, or error-code-based troubleshooting. |
 | [8 - Add multiple versions](https://learn.microsoft.com/en-us/azure/api-management/api-management-get-started-publish-versions) | 0.20 | Tutorial on publishing multiple API versions; based on the summary it appears to be procedural guidance without specific limits, configuration tables, error codes, or decision matrices. No clear product-specific numeric limits, configuration parameter tables, or troubleshooting mappings are indicated. |
+| [9 - Customize developer portal](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-developer-portal-customize) | 0.20 | Tutorial-style guidance on customizing the API Management developer portal; likely focuses on UI steps and general customization, without detailed configuration tables, limits, or product-specific best-practice gotchas. |
 | [API Management gateways](https://learn.microsoft.com/en-us/azure/api-management/api-management-gateways-overview) | 0.20 | Gateway overview and comparison of Azure-managed vs self-hosted gateways appears conceptual and feature-focused without specific limits, configuration tables, error codes, or decision matrices with quantified criteria. |
 | [Add an API manually](https://learn.microsoft.com/en-us/azure/api-management/add-api-manually) | 0.20 | Task-focused portal tutorial for manually adding an API and using httpbin.org as a backend; does not present configuration parameter tables, limits, error-code-based troubleshooting, or other product-specific expert reference details. |
 | [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/api-management/policy-reference) | 0.20 | Page is an index of built-in Azure Policy definitions for API Management with links out to actual definitions; the summary does not indicate presence of specific limits, configuration parameter tables, error codes, or detailed decision matrices on this page itself. It primarily serves as navigation/lookup content rather than containing embedded expert-level technical details. |
@@ -360,8 +386,10 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Model Context Protocol (MCP) server capabilities](https://learn.microsoft.com/en-us/azure/api-management/mcp-server-overview) | 0.20 | Page is an overview of MCP server support in Azure API Management; summary indicates conceptual/architectural introduction without specific limits, configs, or error mappings that meet any sub-skill detection criteria. |
 | [Observability overview](https://learn.microsoft.com/en-us/azure/api-management/observability) | 0.20 | Page is an overview of observability options in Azure API Management without specific limits, configuration tables, or detailed error/diagnostic mappings; primarily conceptual guidance. |
 | [Policy reference index](https://learn.microsoft.com/en-us/azure/api-management/api-management-policies) | 0.20 | This is an index/reference listing all API Management policies with brief descriptions and links. It doesn’t itself contain detailed configuration tables, limits, or error mappings; the expert knowledge is in the linked articles, not this overview. |
+| [Understand subscriptions](https://learn.microsoft.com/en-us/azure/api-management/api-management-subscriptions) | 0.20 | Page is a conceptual overview of subscriptions in Azure API Management. The summary indicates it explains what subscriptions are and clarifies they differ from Azure subscriptions, but there's no indication of specific limits, configuration tables, error codes, or product-specific settings with values. It doesn't match any expert-knowledge sub-skill type. |
 | [Workspaces overview](https://learn.microsoft.com/en-us/azure/api-management/workspaces-overview) | 0.20 | Page is an overview of Azure API Management workspaces for Premium tiers; description indicates conceptual explanation of what workspaces are and their purpose, without evidence of numeric limits, configuration tables, error codes, or other detailed expert-only data. |
 | [About API Management](https://learn.microsoft.com/en-us/azure/api-management/api-management-key-concepts) | 0.10 | High-level overview of Azure API Management concepts and scenarios without numeric limits, configuration tables, or product-specific troubleshooting or security details. |
 | [Create an instance - Portal](https://learn.microsoft.com/en-us/azure/api-management/get-started-create-service-instance) | 0.10 | Quickstart for creating an API Management instance via the portal; primarily step-by-step UI guidance without detailed configuration parameter tables, limits, or troubleshooting mappings. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/api-management/api-management-faq) | - | FAQ page description is generic and does not indicate presence of specific limits, error codes, configuration tables, or other expert-only technical details. |
 | [Understand terminology](https://learn.microsoft.com/en-us/azure/api-management/api-management-terminology) | - | Terminology/definitions only; no configuration, limits, or troubleshooting content. |
 | [v2 service tiers](https://learn.microsoft.com/en-us/azure/api-management/v2-service-tiers-overview) | - | Tier overview/marketing-style description of API Management v2 SKUs; no specific limits, configuration tables, decision matrices, or error/diagnostic details are present in the summary. |

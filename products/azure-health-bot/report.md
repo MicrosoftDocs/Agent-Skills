@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
   security: 'Security, compliance, and privacy for Health Bot: auth providers, end-user
     auth/consent, data access/deletion, encryption keys, secrets/keys, abuse monitoring,
@@ -7,39 +7,41 @@ category_descriptions:
   configuration: 'Configuring bot behavior and conversations: welcome/help messages,
     feedback, interruptions, human/Teams handoff, terms links, and managing scenarios,
     variables, cards, and versions.'
-  integrations: Integrating Azure Health Bot/Agent with channels (Teams, SMS, WhatsApp,
-    Facebook), embedding web chat, calling/triggering scenarios via APIs/JS, telemetry
-    with App Insights, and enabling voice and clinical safeguards.
+  integrations: Connecting Health Bot/Agent to channels (Teams, FB, Twilio SMS/WhatsApp,
+    Direct Line, web), using APIs (management, Clinical Safeguards), telemetry, voice,
+    and advanced integration patterns.
   best-practices: Guidance on designing robust error-handling flows in Azure Health
     Bot scenarios, including detecting failures, user-friendly recovery paths, and
     safe handling of clinical conversation errors.
 skill_description: Expert knowledge for Azure Health Bot development including best
   practices, security, configuration, and integrations & coding patterns. Use when
-  configuring Health Bot auth, Teams/web chat, channel integrations, App Insights
-  telemetry, or voice safeguards, and other Azure Health Bot related development tasks.
-  Not for Azure AI Bot Service (use azure-bot-service), Azure Communication Services
-  (use azure-communication-services).
-use_when: Use when configuring Health Bot auth, Teams/web chat, channel integrations,
-  App Insights telemetry, or voice safeguards, and other Azure Health Bot related
-  development tasks.
+  configuring Health Bot scenarios/cards, Teams handoff, auth/consent, Clinical Safeguards
+  API, or channel links, and other Azure Health Bot related development tasks. Not
+  for Azure AI Bot Service (use azure-bot-service), Azure Communication Services (use
+  azure-communication-services), Azure Machine Learning (use azure-machine-learning),
+  Azure Health Data Services (use azure-health-data-services).
+use_when: Use when configuring Health Bot scenarios/cards, Teams handoff, auth/consent,
+  Clinical Safeguards API, or channel links, and other Azure Health Bot related development
+  tasks.
 confusable_not_for: Not for Azure AI Bot Service (use azure-bot-service), Azure Communication
-  Services (use azure-communication-services).
+  Services (use azure-communication-services), Azure Machine Learning (use azure-machine-learning),
+  Azure Health Data Services (use azure-health-data-services).
 ---
 # Azure Health Bot Crawl Report
 
 ## Summary
 
-- **Total Pages**: 78
-- **Fetched**: 78
+- **Total Pages**: 77
+- **Fetched**: 77
 - **Fetch Failed**: 0
 - **Classified**: 43
-- **Unclassified**: 35
+- **Unclassified**: 34
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 78
-- **Deleted Pages**: 0
+- **New Pages**: 1
+- **Updated Pages**: 1
+- **Unchanged**: 75
+- **Deleted Pages**: 2
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-health-bot/azure-health-bot.csv`
 
 ## Classification Statistics
@@ -47,12 +49,26 @@ confusable_not_for: Not for Azure AI Bot Service (use azure-bot-service), Azure 
 | Type | Count | Percentage |
 |------|-------|------------|
 | best-practices | 1 | 1.3% |
-| configuration | 14 | 17.9% |
-| integrations | 18 | 23.1% |
-| security | 10 | 12.8% |
-| *(Unclassified)* | 35 | 44.9% |
+| configuration | 14 | 18.2% |
+| integrations | 18 | 23.4% |
+| security | 10 | 13.0% |
+| *(Unclassified)* | 34 | 44.2% |
 
 ## Changes
+
+### New Pages
+
+- [Generative Answers On Your Sources via WebIQ](https://learn.microsoft.com/en-us/azure/health-bot/quickstart-web-iq)
+
+### Updated Pages
+
+- [Data Connections](https://learn.microsoft.com/en-us/azure/health-bot/data_connection)
+  - Updated: 2026-10-19T07:30:00.000Z → 2026-12-07T07:51:00.000Z
+
+### Deleted Pages
+
+- ~~Generative Answers On Your Sources~~ (https://learn.microsoft.com/en-us/azure/health-bot/quickstart-generative-answers-on-your-data)
+- ~~Generative Answers On Your Public Sources~~ (https://learn.microsoft.com/en-us/azure/health-bot/quickstart-generative-answers-on-your-public-data)
 
 ## Classified Pages
 
@@ -63,7 +79,7 @@ confusable_not_for: Not for Azure AI Bot Service (use azure-bot-service), Azure 
 | [Scenario management API](https://learn.microsoft.com/en-us/azure/health-bot/integrations/managementapi) | integrations | 0.75 | Management API for programmatic import/export and other actions is a product-specific API surface with unique operations and parameters. |
 | [Configure Customer Managed Keys](https://learn.microsoft.com/en-us/azure/health-bot/cmk) | security | 0.70 | Describes CMK support, including creation date requirement and encryption behavior; CMK setup is a product-specific security configuration topic. |
 | [Custom Telemetry](https://learn.microsoft.com/en-us/azure/health-bot/custom_telemetry) | integrations | 0.70 | Describes custom telemetry integration with Application Insights and Power BI, including enabling it; this is a product-specific integration pattern. |
-| [Data Connections](https://learn.microsoft.com/en-us/azure/health-bot/data_connection) | integrations | 0.70 | Page describes the healthcare agent service 'data connection' object for making HTTPS calls to third-party or custom APIs, including how to define base URLs at the connection level and paths at the scenario step level. This is a product-specific integration pattern for connecting scenarios to external services, which qualifies as integrations-focused expert knowledge beyond generic HTTP call concepts. |
+| [Data Connections](https://learn.microsoft.com/en-us/azure/health-bot/data_connection) | integrations | 0.70 | Page describes a product-specific 'data connection' object for the healthcare agent service, used to call external HTTPS APIs. It likely includes configuration fields (base URL, paths, authentication settings) and how they are defined at connection vs scenario step level—these are concrete, product-unique integration and configuration details beyond generic HTTP usage. |
 | [Deleting your data](https://learn.microsoft.com/en-us/azure/health-bot/bot_docs/deleting_data) | security | 0.70 | Explains built-in commands to delete user variables and conversation history, a product-specific privacy/security feature. |
 | [Direct Line](https://learn.microsoft.com/en-us/azure/health-bot/channels/directline) | integrations | 0.70 | Explicitly a configuration page for Direct Line channel; Direct Line setup involves product-specific channel parameters and constraints. |
 | [End user authentication](https://learn.microsoft.com/en-us/azure/health-bot/end-user-authentication) | security | 0.70 | Page is about enabling end-user authentication for Healthcare agent service, likely detailing channel-specific auth flows, required settings, and possibly RBAC/identity configuration. This is product-specific security configuration rather than a generic overview. |
@@ -132,8 +148,7 @@ confusable_not_for: Not for Azure AI Bot Service (use azure-bot-service), Azure 
 | [Scenario Template Catalog](https://learn.microsoft.com/en-us/azure/health-bot/bot_docs/scenario-templates) | 0.30 | Scenario templates catalog; mainly describes using templates, not detailed config parameters or limits. |
 | [Overview](https://learn.microsoft.com/en-us/azure/health-bot/configuration) | 0.25 | Navigation/overview page for configuration section; no specific parameters or values in the summary. |
 | [Create your first scenario](https://learn.microsoft.com/en-us/azure/health-bot/quickstart-createyourfirstscenario) | 0.20 | Quickstart for first custom scenario; scenario authoring tutorial rather than reference-style expert knowledge. |
-| [Generative Answers On Your Public Sources](https://learn.microsoft.com/en-us/azure/health-bot/quickstart-generative-answers-on-your-public-data) | 0.20 | Quickstart for generative answers on public sources; content appears to be step-by-step setup and data residency information, not detailed limits, configuration matrices, or troubleshooting mappings. |
-| [Generative Answers On Your Sources](https://learn.microsoft.com/en-us/azure/health-bot/quickstart-generative-answers-on-your-data) | 0.20 | Quickstart for setting up generative answers on private data; summary indicates high-level setup and data residency note without specific limits, configuration tables, error codes, or product-unique best practices. |
+| [Generative Answers On Your Sources via WebIQ](https://learn.microsoft.com/en-us/azure/health-bot/quickstart-web-iq) | 0.20 | Quickstart for connecting WebIQ to the healthcare agent service; appears to be a basic integration/setup tutorial without detailed configuration tables, limits, quotas, error codes, or product-specific parameters beyond generic connection steps. |
 | [Healthcare agent service for Microsoft Copilot M365](https://learn.microsoft.com/en-us/azure/health-bot/quickstart-copilot-m365-integration) | 0.20 | Quickstart-style integration overview that primarily points to a GitHub repository and describes high-level setup for exposing a Healthcare Agent Service instance to Microsoft 365 Copilot. No detailed configuration parameter tables, limits, error codes, or product-specific decision matrices are evident in the summary. |
 | [Healthcare agent service for Microsoft Copilot Studio](https://learn.microsoft.com/en-us/azure/health-bot/quickstart-copilot-studio-integration) | 0.20 | Quickstart for Copilot Studio integration; integration steps but no indication of detailed parameter tables or limits. |
 | [Unrecognized Utterances](https://learn.microsoft.com/en-us/azure/health-bot/unrecognized-utterances) | 0.20 | Only title provided; likely conceptual explanation of unrecognized utterances handling, but no evidence of detailed config, limits, or error codes. |

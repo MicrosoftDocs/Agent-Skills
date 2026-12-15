@@ -1,9 +1,9 @@
 ---
 name: azure-sap
-description: Expert knowledge for SAP HANA on Azure Large Instances development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when deploying HANA LIs, Azure Monitor for SAP, HA/DR clusters, Terraform/SDAF automation, or Entra ID SSO, and other SAP HANA on Azure Large Instances related development tasks. Not for Azure Large Instances (use azure-large-instances), Azure Virtual Machines (use azure-virtual-machines), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
+description: Expert knowledge for SAP HANA on Azure Large Instances development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when automating SAP HANA LI deployments, HA/DR clusters, Azure Monitor/Insights, VM extensions, or RISE integrations, and other SAP HANA on Azure Large Instances related development tasks. Not for Azure Large Instances (use azure-large-instances), Azure Virtual Machines (use azure-virtual-machines), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Oracle (use azure-oracle).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-10-18"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # SAP HANA on Azure Large Instances Skill
@@ -24,15 +24,15 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L37-L51 | Diagnosing and fixing SAP on Azure issues: deployment automation, data extraction pipelines, SAP BPS/Joule, Azure Monitor/Insights, VM scale sets, and VM extensions. |
-| Best Practices | L52-L62 | Best practices for testing SAP on Azure (HA/DR, config validation, Quality Insights), and optimizing infrastructure (DFS-N SAPMNT, Azure Files NFS/SMB, VM scale sets) for reliable SAP HANA LI workloads. |
-| Decision Making | L63-L77 | Planning and design guidance for SAP on Azure: choosing VM/storage configs, supported SAP versions, network and DR options, data extraction/tiering, and overall SAP app architecture. |
-| Architecture & Design Patterns | L78-L113 | Architectural guidance and HA/DR patterns for SAP on Azure, including HANA/DBMS deployments, NetWeaver, RISE, networking, latency, and Copilot/SAP integration designs. |
-| Limits & Quotas | L114-L118 | SAP on Azure limits: supported platforms/features for SAP testing automation, Azure Monitor for SAP quotas/behavior, and sizing/HA deployment constraints using Azure Files SMB. |
-| Security | L119-L133 | Security, identity, and access design for SAP on Azure: RBAC, Entra ID/SSO, principal propagation, TLS/NFS encryption, private endpoints, and secure providers for AMS/Db2/SQL/RISE. |
-| Configuration | L134-L213 | Configuring and operating SAP on Azure: automation (Terraform, SDAF), networking, storage, HA/DR clusters, monitoring (Azure Monitor, BPS, Datasphere), and Azure Center for SAP setup. |
-| Integrations & Coding Patterns | L214-L227 | Patterns and scripts for integrating SAP HANA on Azure with Azure Monitor, VIS (CLI/PowerShell/REST), Ansible, Salesforce, Exchange, Power Query, RISE services, and Universal Print. |
-| Deployment | L228-L258 | End-to-end SAP on Azure deployment guidance: automation framework setup, control plane/workload zones, DevOps pipelines, HA/DR, and installing SAP products (S/4HANA, NetWeaver, BOBJ, B1, HANA) on VMs. |
+| Troubleshooting | L37-L51 | Diagnosing and fixing SAP on Azure issues: deployment automation, data extraction pipelines, Joule/Copilot, Insights/AMS, VM scale sets, VM extensions, and Business Process Solutions. |
+| Best Practices | L52-L66 | Best practices for validating, testing, and remediating SAP on Azure configurations, HA/DR, scale sets, storage/SMB/NFS, and using Quality Insights, Advisor, and Run SAP agent. |
+| Decision Making | L67-L81 | Planning and design guidance for SAP on Azure: choosing VM/storage configs, supported SAP versions, network and DR options, data extraction/tiering, and overall SAP app architecture. |
+| Architecture & Design Patterns | L82-L117 | Architectural guidance and HA/DR patterns for SAP on Azure, including HANA/DBMS deployments, NetWeaver, RISE, networking, latency, and Copilot/SAP integration designs. |
+| Limits & Quotas | L118-L122 | SAP on Azure limits: supported platforms/features for SAP testing automation, Azure Monitor for SAP quotas/behavior, and sizing/HA deployment constraints using Azure Files SMB. |
+| Security | L123-L138 | Security, identity, and access control for SAP on Azure: RBAC, SSO/principal propagation, TLS/NFS encryption, private endpoints, secure providers, and compliance/RISE integration. |
+| Configuration | L139-L222 | Configuring SAP on Azure: automation framework, networking, storage, HA/DR clusters, monitoring, backup, workload health, and integrations (Datasphere, BPS, LaMa, Azure Center, VM extensions). |
+| Integrations & Coding Patterns | L223-L235 | Patterns and scripts for integrating SAP HANA on Azure with Azure Monitor, VIS (CLI/PowerShell/REST), Ansible, Salesforce, Exchange, Power Query, RISE services, and Universal Print. |
+| Deployment | L236-L265 | Deploying and automating SAP HANA/SAP systems on Azure: control plane setup, workload zones, DevOps pipelines, HA/DR, and VM-based SAP app/infrastructure deployments. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -42,7 +42,7 @@ This skill requires **network access** to fetch documentation content:
 | Monitor and troubleshoot Fabric data extraction pipelines | https://learn.microsoft.com/en-us/azure/sap/business-process-solutions/monitor-fabric-data-extraction-processing |
 | Troubleshoot Azure SAP Business Process Solutions issues | https://learn.microsoft.com/en-us/azure/sap/business-process-solutions/troubleshooting |
 | Upgrade SAP Business Process Solutions artifacts safely | https://learn.microsoft.com/en-us/azure/sap/business-process-solutions/update-artifacts |
-| Resolve common Azure Center for SAP solutions issues | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/faq |
+| Analyze SAP workload impact using Run SAP agent | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/perform-impact-analysis-with-azure-copilot-run-sap |
 | Troubleshoot and configure SAP Joule–Copilot integration | https://learn.microsoft.com/en-us/azure/sap/microsoft-ai/joule/joule-copilot-overview |
 | Enable SAP Insights for workload troubleshooting in AMS | https://learn.microsoft.com/en-us/azure/sap/monitor/enable-sap-insights |
 | Resolve common issues in Azure Monitor for SAP | https://learn.microsoft.com/en-us/azure/sap/monitor/faq |
@@ -54,7 +54,11 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Validate SAP on Azure configuration with testing framework checks | https://learn.microsoft.com/en-us/azure/sap/automation/testing-framework-configuration-checks |
 | Run high availability tests with SAP Testing Automation Framework | https://learn.microsoft.com/en-us/azure/sap/automation/testing-framework-high-availability |
+| Apply configuration validation for SAP workloads | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/configuration-validation |
 | Use Quality Insights checks for SAP on Azure | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/get-quality-checks-insights |
+| Fix SAP configuration drift with Run SAP agent | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/retrieve-remediate-configuration-drift-with-run-sap |
+| Review and remediate SAP configuration findings | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/review-configuration-findings-recommendations |
+| Use Advisor recommendations for SAP workloads | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/view-advisor-recommendation |
 | Apply DR recommendations for each SAP workload layer | https://learn.microsoft.com/en-us/azure/sap/workloads/disaster-recovery-sap-guide |
 | Use Windows DFS-N for SAPMNT naming with SMB shares | https://learn.microsoft.com/en-us/azure/sap/workloads/high-availability-guide-windows-dfs |
 | Optimize Azure Files SSD NFS/SMB for SAP workloads | https://learn.microsoft.com/en-us/azure/sap/workloads/planning-guide-storage-azure-files |
@@ -120,7 +124,8 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Understand Business Process Solutions compliance attestation | https://learn.microsoft.com/en-us/azure/sap/business-process-solutions/attestation |
-| Configure Azure RBAC for Azure Center for SAP solutions | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/manage-with-azure-rbac |
+| Set permissions and prerequisites for SAP workloads | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/get-started-prerequisites-permissions |
+| Configure Azure RBAC for SAP workload resources | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/manage-with-azure-rbac |
 | Configure SSO and principal propagation from Copilot Studio to SAP | https://learn.microsoft.com/en-us/azure/sap/microsoft-ai/copilot-studio/sso-entra-id-sap-cloud-identity-services |
 | Configure TLS 1.2 security for Azure Monitor for SAP | https://learn.microsoft.com/en-us/azure/sap/monitor/enable-tls-azure-monitor-sap-solutions |
 | Enable Trusted Access and private endpoints for Azure Monitor for SAP solutions | https://learn.microsoft.com/en-us/azure/sap/monitor/enable-trusted-access |
@@ -141,7 +146,7 @@ This skill requires **network access** to fetch documentation content:
 | Prepare Bill of Materials for SAP automation framework | https://learn.microsoft.com/en-us/azure/sap/automation/bom-prepare |
 | Generate SAP application installation templates for SDAF BOM | https://learn.microsoft.com/en-us/azure/sap/automation/bom-templates-db |
 | Configure control plane parameters for SAP automation | https://learn.microsoft.com/en-us/azure/sap/automation/configure-control-plane |
-| Customize disk configurations for SAP Deployment Automation Framework | https://learn.microsoft.com/en-us/azure/sap/automation/configure-extra-disks |
+| Configure custom disk layouts for SAP automation | https://learn.microsoft.com/en-us/azure/sap/automation/configure-extra-disks |
 | Configure SAP installation parameters for SDAF Ansible playbooks | https://learn.microsoft.com/en-us/azure/sap/automation/configure-sap-parameters |
 | Define SAP system parameters using tfvars files | https://learn.microsoft.com/en-us/azure/sap/automation/configure-system |
 | Configure control plane web app for SAP automation | https://learn.microsoft.com/en-us/azure/sap/automation/configure-webapp |
@@ -155,13 +160,17 @@ This skill requires **network access** to fetch documentation content:
 | Configure SAP S/4HANA and ECC open mirroring sources | https://learn.microsoft.com/en-us/azure/sap/business-process-solutions/configure-source-system-with-open-mirroring |
 | Configure datasets and tables in Business Process Solutions | https://learn.microsoft.com/en-us/azure/sap/business-process-solutions/manage-datasets |
 | Configure performance settings for SAP BPS on Fabric | https://learn.microsoft.com/en-us/azure/sap/business-process-solutions/performance-optimization |
-| Prepare SAP installation media for Azure Center for SAP | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/get-sap-installation-media |
-| Monitor SAP systems with Azure Center for SAP | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/monitor-portal |
+| Configure Azure Backup for SAP VIS workloads | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/acss-backup-integration |
+| Use configuration validation in Azure Workload Center | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/get-started-configuration-validation |
+| Get started configuring Run SAP agent in Copilot | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/get-started-with-run-sap-agent |
+| Customize workload health signals and alerts | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/manage-customize-health |
+| Manage SAP workload components and mappings in WVI | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/manage-sap-workload |
+| Onboard SAP systems as Workload Virtual Instances | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/onboard-sap-system-as-workload-virtual-instance |
 | Configure virtual network for S/4HANA on Azure | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/prepare-network |
 | Register existing SAP systems in Azure Center using Azure CLI | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/quickstart-register-system-cli |
 | Register existing SAP systems in Azure Center using PowerShell | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/quickstart-register-system-powershell |
-| Register existing SAP systems in Azure Center | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/register-existing-system |
-| Control SAP system lifecycle via Azure VIS | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/start-stop-sap-systems |
+| Configure SAP workload deviation notifications | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/setting-up-configuration-deviation-notifications |
+| View workload virtual instance health in Azure Monitor | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/view-workload-virtual-instance-health |
 | Reference of logs and metrics for Azure Monitor for SAP solutions | https://learn.microsoft.com/en-us/azure/sap/monitor/data-reference |
 | Configure HA Pacemaker provider for Azure Monitor for SAP | https://learn.microsoft.com/en-us/azure/sap/monitor/provider-ha-pacemaker-cluster |
 | Configure SAP HANA provider in Azure Monitor for SAP | https://learn.microsoft.com/en-us/azure/sap/monitor/provider-hana |
@@ -217,7 +226,6 @@ This skill requires **network access** to fetch documentation content:
 | Configure Azure Monitor for SAP via automation framework | https://learn.microsoft.com/en-us/azure/sap/automation/integration-azure-monitor-sap |
 | Run Ansible playbooks to configure SAP systems | https://learn.microsoft.com/en-us/azure/sap/automation/run-ansible |
 | Set up Salesforce as a Business Process Solutions source | https://learn.microsoft.com/en-us/azure/sap/business-process-solutions/configure-salesforce-source-system |
-| Control SAP systems with Azure CLI VIS | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/quick-stop-start-sap-cli |
 | Control SAP systems with Azure PowerShell VIS | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/quick-stop-start-sap-powershell |
 | Control SAP and VM lifecycle via VIS REST APIs | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/stop-start-sap-and-underlying-vm |
 | Integrate SAP ABAP outbound email with Exchange Online | https://learn.microsoft.com/en-us/azure/sap/workloads/exchange-online-integration-sap-email-outbound |
@@ -242,10 +250,9 @@ This skill requires **network access** to fetch documentation content:
 | Deploy SAP infrastructure using Azure DevOps pipelines | https://learn.microsoft.com/en-us/azure/sap/automation/devops-tutorial |
 | Manually deploy SAP automation framework on Azure | https://learn.microsoft.com/en-us/azure/sap/automation/manual-deployment |
 | Configure framework for new vs existing SAP deployments | https://learn.microsoft.com/en-us/azure/sap/automation/new-vs-existing |
-| Check SAP Deployment Automation support matrix | https://learn.microsoft.com/en-us/azure/sap/automation/supportability |
+| Use supportability matrix for SAP deployment automation | https://learn.microsoft.com/en-us/azure/sap/automation/supportability |
 | Upgrade SAP Deployment Automation Framework components | https://learn.microsoft.com/en-us/azure/sap/automation/upgrading |
-| Deploy S/4HANA infrastructure with Azure Center | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/deploy-s4hana |
-| Install SAP software on ACSS-managed systems | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/install-software |
+| Deploy S/4HANA infrastructure with Azure Workload Center | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/deploy-s4hana |
 | Deploy distributed HA SAP infrastructure via Azure CLI | https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/quickstart-create-high-availability-namecustom |
 | Configure cross-region DR for Azure Monitor for SAP | https://learn.microsoft.com/en-us/azure/sap/monitor/customer-enabled-dr-reliability |
 | Deploy SAP Business One on Azure Virtual Machines | https://learn.microsoft.com/en-us/azure/sap/workloads/business-one-azure |

@@ -3,7 +3,7 @@ name: azure-traffic-manager
 description: Expert knowledge for Azure Traffic Manager development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, and integrations & coding patterns. Use when configuring Traffic Manager profiles, routing methods, IaC (ARM/Bicep/Terraform), Traffic View, or nested designs, and other Azure Traffic Manager related development tasks. Not for Azure Front Door (use azure-front-door), Azure Load Balancer (use azure-load-balancer), Azure Application Gateway (use azure-application-gateway), Azure Virtual WAN (use azure-virtual-wan).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-10-25"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Traffic Manager Skill
@@ -26,11 +26,11 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L35-L40 | Testing Traffic Manager routing behavior, verifying endpoint configuration, and diagnosing/fixing degraded or unhealthy Traffic Manager profiles and endpoints. |
 | Best Practices | L41-L45 | Guidance on optimizing Traffic Manager profiles, endpoint configuration, monitoring, and routing settings for high performance, reliability, and low-latency global traffic distribution |
-| Decision Making | L46-L51 | Guidance on choosing the right Traffic Manager routing method and using Traffic View analytics to optimize routing decisions and traffic distribution |
-| Architecture & Design Patterns | L52-L59 | Architectural patterns for combining Traffic Manager with other Azure load balancers, nested profiles, App Service integration, and Traffic Manager + Application Gateway designs. |
-| Security | L60-L64 | Securing Traffic Manager endpoints and routing, including access control, TLS/HTTPS, DNS security, and best practices for protecting traffic and configurations. |
-| Configuration | L65-L83 | Configuring Traffic Manager profiles, routing methods (weighted, geographic, subnet, MultiValue, nested), endpoints, monitoring/logs, and IaC setup via ARM, Bicep, Terraform, and PowerShell. |
-| Integrations & Coding Patterns | L84-L88 | Using App Center Real User Measurements with Traffic Manager, adding RUM scripts to web pages, and collecting client-side latency/endpoint data for routing and performance analysis. |
+| Decision Making | L46-L50 | Guidance on choosing the right Traffic Manager routing method and using Traffic View analytics to optimize routing decisions and traffic distribution |
+| Architecture & Design Patterns | L51-L58 | Architectural patterns for combining Traffic Manager with other Azure load balancers, nested profiles, App Service integration, and Traffic Manager + Application Gateway designs. |
+| Security | L59-L63 | Securing Traffic Manager endpoints and routing, including access control, TLS/HTTPS, DNS security, and best practices for protecting traffic and configurations. |
+| Configuration | L64-L82 | Configuring Traffic Manager profiles, routing methods (weighted, geographic, subnet, MultiValue, nested), endpoints, monitoring/logs, and IaC setup via ARM, Bicep, Terraform, and PowerShell. |
+| Integrations & Coding Patterns | L83-L87 | Using App Center Real User Measurements with Traffic Manager, adding RUM scripts to web pages, and collecting client-side latency/endpoint data for routing and performance analysis. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -47,7 +47,6 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Choose appropriate Azure Traffic Manager routing methods | https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-routing-methods |
-| Use Traffic View insights for Traffic Manager optimization | https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-traffic-view-overview |
 
 ### Architecture & Design Patterns
 | Topic | URL |

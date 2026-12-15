@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-08-02'
+generated_at: '2026-12-15'
 category_descriptions:
   configuration: 'Configuring Extended Zones access and governance: registering subscriptions,
     creating custom Azure Policy, and deploying Azure Firewall within Extended Zones.'
@@ -26,13 +26,13 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 - **Total Pages**: 18
 - **Fetched**: 18
 - **Fetch Failed**: 0
-- **Classified**: 5
-- **Unclassified**: 13
+- **Classified**: 4
+- **Unclassified**: 14
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 18
+- **Updated Pages**: 2
+- **Unchanged**: 16
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-extended-zones/azure-extended-zones.csv`
 
@@ -40,12 +40,19 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| configuration | 3 | 16.7% |
+| configuration | 2 | 11.1% |
 | limits-quotas | 1 | 5.6% |
 | security | 1 | 5.6% |
-| *(Unclassified)* | 13 | 72.2% |
+| *(Unclassified)* | 14 | 77.8% |
 
 ## Changes
+
+### Updated Pages
+
+- [What is Azure Extended Zones?](https://learn.microsoft.com/en-us/azure/extended-zones/overview)
+  - Updated: 2026-06-11T22:20:00.000Z → 2026-11-25T08:00:00.000Z
+- [Deploy Azure Firewall in an Extended Zone (Preview)](https://learn.microsoft.com/en-us/azure/extended-zones/deploy-azure-firewall)
+  - Updated: 2026-04-17T22:08:00.000Z → 2026-11-25T23:11:00.000Z
 
 ## Classified Pages
 
@@ -55,13 +62,13 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Encrypt disks with customer-managed keys in an Azure Extended Zone](https://learn.microsoft.com/en-us/azure/extended-zones/key-vault-encrypt-azure-extended-zone-disk) | security | 0.80 | Describes how to use Key Vault and Disk Encryption Sets specifically for Extended Zones, including the constraint that assigning a DES is currently supported only via CLI; this is product-specific security configuration behavior. |
 | [Request access to an Extended Zone](https://learn.microsoft.com/en-us/azure/extended-zones/request-access) | configuration | 0.70 | Describes explicit subscription registration requirements and likely includes specific PowerShell/CLI commands and parameter names (for extendedLocation registration), which are product-specific configuration details. |
 | [Request quota increase](https://learn.microsoft.com/en-us/azure/extended-zones/request-quota-increase) | limits-quotas | 0.70 | A quota-increase article for a specific Azure service is typically driven by concrete per-SKU or per-region numeric limits and quota values that aren't generally known; even if focused on the request flow, it necessarily references product-specific quota concepts, so it best fits the limits-quotas category. |
-| [Deploy Azure Firewall in an Extended Zone (Preview)](https://learn.microsoft.com/en-us/azure/extended-zones/deploy-azure-firewall) | configuration | 0.68 | The article includes ARM template snippets and specific routing and firewall rule configuration details for Azure Firewall in Azure Extended Zones. These are product-specific configuration patterns and parameters (template properties, routing setup, validation steps) that go beyond generic deployment guidance and represent expert knowledge about how this service must be configured in this specialized environment. |
 
 ## Unclassified Pages
 
 | TOC Title | Confidence | Reason |
 |-----------|------------|--------|
 | [Deploy a storage account in an Extended Zone](https://learn.microsoft.com/en-us/azure/extended-zones/create-storage-account) | 0.40 | Tutorial for creating a storage account in an extended zone; likely basic wizard steps without configuration matrices or quotas specific enough to qualify. |
+| [Deploy Azure Firewall in an Extended Zone (Preview)](https://learn.microsoft.com/en-us/azure/extended-zones/deploy-azure-firewall) | 0.30 | Tutorial-style deployment guidance for Azure Firewall in Extended Zones, but summary indicates generic behavior ('behaves the same as Azure Firewall in global Azure regions') and focuses on how-to steps. No mention of specific quotas, config tables, error codes, or Extended Zone–specific constraints or matrices in the summary. |
 | [Deploy an AKS cluster in an Extended Zone](https://learn.microsoft.com/en-us/azure/extended-zones/deploy-aks-cluster) | 0.30 | Appears to be a step-by-step tutorial for deploying AKS in Extended Zones via the portal; summary does not indicate presence of configuration parameter tables, limits, decision matrices, or error-code-based troubleshooting. Likely standard how-to content rather than expert reference details. |
 | [Extended Zones FAQ](https://learn.microsoft.com/en-us/azure/extended-zones/faq) | 0.30 | FAQ-style content but summary does not indicate specific error codes, limits, or configuration tables; likely conceptual and eligibility/usage Q&A. |
 | [Purchase reservations and savings plans](https://learn.microsoft.com/en-us/azure/extended-zones/purchase-reservations-savings-plans) | 0.30 | Describes how to purchase reservations and savings plans for Azure Extended Zones via the portal; content is primarily procedural with high-level notes about meter support timelines, but no detailed limits, configuration tables, or quantified decision criteria. |
@@ -73,4 +80,4 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Deploy a VM in an Extended Zone - Azure CLI](https://learn.microsoft.com/en-us/azure/extended-zones/deploy-vm-cli) | 0.20 | Quickstart for deploying a VM using CLI/ARM; primarily tutorial content, not a catalog of configuration options, limits, or decision criteria. |
 | [Deploy a VM in an Extended Zone - Portal](https://learn.microsoft.com/en-us/azure/extended-zones/deploy-vm-portal) | 0.20 | Quickstart for deploying a VM via portal; likely step-by-step UI instructions without detailed configuration parameter tables, limits, or product-specific troubleshooting mappings. |
 | [ManagedSQL](https://learn.microsoft.com/en-us/azure/extended-zones/arc-enabled-workloads-managed-sql) | 0.20 | How-to article for deploying Arc-enabled Managed SQL Instance in an Extended Zone; likely a guided workflow without explicit limits, configuration parameter tables, or error-code mappings, so it doesn’t clearly fall into any expert-knowledge sub-skill category. |
-| [What is Azure Extended Zones?](https://learn.microsoft.com/en-us/azure/extended-zones/overview) | 0.20 | High-level overview of Azure Extended Zones; summary indicates conceptual description of what the service is and its benefits, without specific limits, configuration parameters, decision matrices, or troubleshooting details. |
+| [What is Azure Extended Zones?](https://learn.microsoft.com/en-us/azure/extended-zones/overview) | 0.20 | High-level overview of Azure Extended Zones capabilities and scenarios without specific limits, configuration parameters, error codes, or decision matrices. Content is primarily conceptual and marketing-style, not detailed expert guidance. |

@@ -1,21 +1,24 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   limits-quotas: 'Limits and design guidance for Virtual WAN: P2S client pool sizing,
     hub routing/throughput caps, and using Private Link endpoints within scale and
     quota constraints.'
   architecture-patterns: Designing Virtual WAN hub-and-spoke routing, isolation, DR,
-    and global transit patterns, including routing intent, static/BGP routes, firewalls/NVAs,
-    SD-WAN, ExpressRoute, and Microsoft 365 connectivity.
-  configuration: Configuring Azure Virtual WAN hubs, routing, NVAs, BGP, IPsec, and
-    P2S/Always On VPN (cert- and Entra-based), including policies, route-maps, client
-    profiles, and monitoring/logging.
+    and global transit; using routing intent, static routes, BGP, firewalls/NVAs,
+    SD-WAN, and ExpressRoute for secure, complex network patterns.
+  configuration: Configuring Virtual WAN hubs, routing, BGP/NVA integration, P2S VPN
+    (certs, Entra ID, IPsec, client profiles), Azure Firewall/NGFW, and monitoring/maintenance
+    settings.
   decision-making: 'Guidance on planning Virtual WAN changes: migrating Linux/P2S
     VPN clients, switching to Microsoft Entra apps, upgrading Basic→Standard VWAN,
     and choosing partners/hub locations.'
   troubleshooting: Diagnosing and fixing Virtual WAN issues, including P2S VPN client
     prerequisite checks, connectivity problems, and using built-in tools and diagnostics
     for troubleshooting.
+  best-practices: Designing and optimizing traffic routing when using multiple network
+    virtual appliances (NVAs) in Azure Virtual WAN hubs, including patterns, constraints,
+    and best-practice architectures.
   integrations: Scripts and patterns for integrating Virtual WAN with ExpressRoute,
     Linux strongSwan P2S, RADIUS VSAs for user groups, and automating SD-WAN/VPN CPE
     connectivity.
@@ -24,51 +27,65 @@ category_descriptions:
   security: Configuring secure P2S VPN access in Virtual WAN using Microsoft Entra
     ID (MFA, OpenVPN, custom app IDs), Azure VPN Client setup/migration, and hub roles/permissions.
 skill_description: Expert knowledge for Azure Virtual WAN development including troubleshooting,
-  decision making, architecture & design patterns, limits & quotas, security, configuration,
-  integrations & coding patterns, and deployment. Use when designing Virtual WAN hubs,
-  P2S/Always On VPN, BGP/IPsec routing, ExpressRoute, or SD-WAN/NVA integrations,
-  and other Azure Virtual WAN related development tasks. Not for Azure Virtual Network
-  (use azure-virtual-network), Azure VPN Gateway (use azure-vpn-gateway), Azure ExpressRoute
-  (use azure-expressroute), Azure Application Network (use azure-application-network).
-use_when: Use when designing Virtual WAN hubs, P2S/Always On VPN, BGP/IPsec routing,
-  ExpressRoute, or SD-WAN/NVA integrations, and other Azure Virtual WAN related development
-  tasks.
+  best practices, decision making, architecture & design patterns, limits & quotas,
+  security, configuration, integrations & coding patterns, and deployment. Use when
+  designing VWAN hubs, P2S VPN/Entra auth, BGP/NVA routing, ExpressRoute/SD-WAN, or
+  secure hub transit, and other Azure Virtual WAN related development tasks. Not for
+  Azure Virtual Network (use azure-virtual-network), Azure VPN Gateway (use azure-vpn-gateway),
+  Azure ExpressRoute (use azure-expressroute), Azure Traffic Manager (use azure-traffic-manager).
+use_when: Use when designing VWAN hubs, P2S VPN/Entra auth, BGP/NVA routing, ExpressRoute/SD-WAN,
+  or secure hub transit, and other Azure Virtual WAN related development tasks.
 confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), Azure
   VPN Gateway (use azure-vpn-gateway), Azure ExpressRoute (use azure-expressroute),
-  Azure Application Network (use azure-application-network).
+  Azure Traffic Manager (use azure-traffic-manager).
 ---
 # Azure Virtual WAN Crawl Report
 
 ## Summary
 
-- **Total Pages**: 138
-- **Fetched**: 138
+- **Total Pages**: 139
+- **Fetched**: 139
 - **Fetch Failed**: 0
-- **Classified**: 93
-- **Unclassified**: 45
+- **Classified**: 95
+- **Unclassified**: 44
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 138
-- **Deleted Pages**: 0
+- **New Pages**: 2
+- **Updated Pages**: 1
+- **Unchanged**: 136
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-virtual-wan/azure-virtual-wan.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 24 | 17.4% |
-| configuration | 49 | 35.5% |
+| architecture-patterns | 24 | 17.3% |
+| best-practices | 1 | 0.7% |
+| configuration | 50 | 36.0% |
 | decision-making | 4 | 2.9% |
 | deployment | 1 | 0.7% |
 | integrations | 4 | 2.9% |
 | limits-quotas | 3 | 2.2% |
 | security | 6 | 4.3% |
 | troubleshooting | 2 | 1.4% |
-| *(Unclassified)* | 45 | 32.6% |
+| *(Unclassified)* | 44 | 31.7% |
 
 ## Changes
+
+### New Pages
+
+- [Configure customer-controlled maintenance](https://learn.microsoft.com/en-us/azure/virtual-wan/customer-controlled-maintenance)
+- [Deploy multiple third-party solutions in a Virtual WAN hub](https://learn.microsoft.com/en-us/azure/virtual-wan/deploy-multiple-network-virtual-appliance)
+
+### Updated Pages
+
+- [Virtual hub routing preference](https://learn.microsoft.com/en-us/azure/virtual-wan/about-virtual-hub-routing-preference)
+  - Updated: 2026-03-24T17:13:00.000Z → 2026-11-17T19:39:00.000Z
+
+### Deleted Pages
+
+- ~~Configure customer-controlled gateway maintenance~~ (https://learn.microsoft.com/en-us/azure/virtual-wan/customer-controlled-gateway-maintenance)
 
 ## Classified Pages
 
@@ -93,6 +110,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Selective Azure Firewall bypass](https://learn.microsoft.com/en-us/azure/virtual-wan/firewall-custom-bypass) | architecture-patterns | 0.75 | Covers specific design scenarios where selected traffic bypasses Azure Firewall inspection in a secure Virtual WAN hub, including constraints like incompatibility with routing intent and reliance on static routes. This is detailed, product-specific routing and inspection pattern guidance, matching architecture-patterns. |
 | [Spoke NVA inspection](https://learn.microsoft.com/en-us/azure/virtual-wan/spoke-inspection-north-south) | architecture-patterns | 0.75 | Describes advanced Virtual WAN designs using spoke NVAs to inspect private and internet-bound traffic, detailing routing flows and inspection paths. This is specific architecture and routing pattern guidance for Azure Virtual WAN, aligning with architecture-patterns. |
 | [Configure P2S - manually registered](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-point-to-site-azure-ad) | configuration | 0.72 | This page is a detailed, product-specific configuration guide for setting up Microsoft Entra ID authentication with Virtual WAN point-to-site VPN using a manually registered Azure VPN Client app ID. It includes precise settings (Audience values, app registration details, protocol requirements like OpenVPN-only), and step-by-step configuration parameters that are unique to this scenario, which qualify as expert configuration knowledge rather than generic tutorial content. |
+| [Deploy multiple third-party solutions in a Virtual WAN hub](https://learn.microsoft.com/en-us/azure/virtual-wan/deploy-multiple-network-virtual-appliance) | best-practices | 0.72 | The article provides product-specific guidance and considerations for deploying and routing traffic through multiple third-party network virtual appliances and SaaS solutions within a single Azure Virtual WAN hub. It focuses on how to structure routing, avoid conflicts, and correctly chain or separate appliances—knowledge that is specific to Azure Virtual WAN behavior and not just generic networking concepts. This aligns best with the best-practices category, as it offers concrete deployment and routing recommendations rather than just conceptual overview. |
 | [IKEv2 - strongSwan](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-vpn-client-certificate-ike-linux) | integrations | 0.72 | The article provides product-specific integration details between Azure Virtual WAN User VPN (P2S, certificate auth, IKEv2) and an Ubuntu Linux strongSwan client. It includes exact strongSwan configuration parameters, connection profiles, and Azure-specific values (e.g., IKE/ESP proposals, auth methods, key types, and required settings) that are unique to this integration and not just generic VPN setup guidance. |
 | [About gateway root certificate migration](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-about-gateway-certificate-migration) | configuration | 0.70 | Describes Azure Virtual WAN P2S VPN gateway root certificate rotation behavior and its impact on client VPN profiles, including product-specific migration behavior and required client configuration/profile updates that are not generic VPN knowledge. |
 | [About user groups and client address pools](https://learn.microsoft.com/en-us/azure/virtual-wan/user-groups-about) | configuration | 0.70 | The article describes how Virtual WAN P2S VPN gateway uses specific configuration parameters (user group definitions, IP address pools, matching rules based on identity/auth attributes) to assign addresses. These are concrete, product-specific settings and behaviors, fitting configuration with expert knowledge beyond generic VPN concepts. |
@@ -116,6 +134,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Configure Route-maps to summarize routes leaving your virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/route-maps-how-to-summarize-routes-leaving-your-virtual-wan) | configuration | 0.70 | Shows how to configure Route-maps for route summarization with concrete configuration steps and parameters. |
 | [Configure Route-maps to tag routes](https://learn.microsoft.com/en-us/azure/virtual-wan/route-maps-tag-routes) | configuration | 0.70 | Shows how to tag routes with Route-maps; uses specific tag-related settings unique to Virtual WAN. |
 | [Configure a tenant for multiple application registrations](https://learn.microsoft.com/en-us/azure/virtual-wan/openvpn-azure-ad-tenant-multi-app) | security | 0.70 | The article describes product-specific Microsoft Entra configuration for P2S OpenVPN authentication in Azure Virtual WAN, including how to register and link multiple Entra applications to different gateways for distinct user/group access. This is detailed, service-specific security and identity configuration rather than a generic overview. |
+| [Configure customer-controlled maintenance](https://learn.microsoft.com/en-us/azure/virtual-wan/customer-controlled-maintenance) | configuration | 0.70 | Customer-controlled maintenance for Virtual WAN hubs and gateways requires product-specific configuration steps and parameters (maintenance windows, resource types, portal and PowerShell options) that go beyond generic knowledge. The article focuses on how to configure these settings rather than conceptual maintenance guidance, fitting the configuration sub-skill. |
 | [Configure multifactor authentication (MFA)](https://learn.microsoft.com/en-us/azure/virtual-wan/openvpn-azure-ad-mfa) | security | 0.70 | Shows how to configure MFA and Conditional Access for VPN users via Entra ID; includes product-specific security configuration steps and policy settings. |
 | [Configure routing intent](https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-routing-policies) | configuration | 0.70 | Routing intent/policies for Virtual WAN hubs require specific policy objects, configuration fields, and routing behaviors to direct traffic to Azure Firewall, NVAs, or SaaS. These are concrete, product-specific routing configuration settings rather than just conceptual routing explanations. |
 | [Create or modify custom audience app ID](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-entra-register-custom-app) | configuration | 0.70 | Describes how to create/modify a custom audience App ID for the Microsoft-registered Azure VPN Client, including specific app IDs/audience values and how to upgrade existing custom IDs. These are concrete, product-specific configuration values and patterns that qualify as expert configuration knowledge. |
@@ -140,9 +159,9 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Upgrade from Basic virtual WAN to Standard](https://learn.microsoft.com/en-us/azure/virtual-wan/upgrade-virtual-wan) | decision-making | 0.70 | Explains implications of upgrading SKU (features enabled, hub behavior) and guides the upgrade decision and process. |
 | [User tunnel - Windows clients](https://learn.microsoft.com/en-us/azure/virtual-wan/howto-always-on-user-tunnel) | configuration | 0.70 | How-to guide for configuring an Always On VPN user tunnel on Windows/macOS for Azure Virtual WAN. These pages typically include product-specific VPN profile settings, XML/JSON configuration elements, and parameter names/values (e.g., tunnel type, triggers, server addresses, authentication options) that are not generic knowledge. The focus is on concrete client and Virtual WAN configuration rather than concepts, so it best fits the configuration sub-skill. |
 | [Virtual WAN gateway settings](https://learn.microsoft.com/en-us/azure/virtual-wan/gateway-settings) | configuration | 0.70 | Answers detailed questions about gateway settings; likely includes specific parameters, allowed values, and behavior unique to Virtual WAN gateways. |
+| [Virtual hub routing preference](https://learn.microsoft.com/en-us/azure/virtual-wan/about-virtual-hub-routing-preference) | architecture-patterns | 0.70 | The page describes the virtual hub router’s built-in route selection algorithm and how routing preference affects decisions between different connectivity gateways (S2S VPN, ExpressRoute, P2S, SD-WAN NVA). This is product-specific routing behavior and decision logic that goes beyond generic networking knowledge, fitting architecture-patterns. It’s not focused on numeric limits, security, or configuration tables. |
 | [Virtual hub settings](https://learn.microsoft.com/en-us/azure/virtual-wan/hub-settings) | configuration | 0.70 | Explains virtual hub settings and routing infrastructure units; product-specific configuration options and their effects. |
 | [Azure VPN Client - Linux](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-entra-vpn-client-linux) | configuration | 0.68 | The article provides specific, product-focused configuration steps for the Azure VPN Client on Linux (Ubuntu) to connect to Virtual WAN P2S with Microsoft Entra ID authentication. It covers client-side settings and parameters unique to this preview client and scenario, including retirement/migration context and Entra-based connection configuration, which constitute expert configuration knowledge beyond generic VPN usage. |
-| [Virtual hub routing preference](https://learn.microsoft.com/en-us/azure/virtual-wan/about-virtual-hub-routing-preference) | architecture-patterns | 0.68 | The page describes how the virtual hub router makes routing decisions using a built-in route selection algorithm and advanced routing constructs (route propagation, association, custom route tables). This is product-specific routing/architecture guidance for Azure Virtual WAN rather than generic networking theory, and helps decide how to structure routing in a virtual hub. It does not focus on numeric limits, security, or deployment. |
 | [About Route-maps](https://learn.microsoft.com/en-us/azure/virtual-wan/route-maps-about) | configuration | 0.65 | Describes Route-maps feature, how it controls route advertisements, and the configuration model; product-specific routing control mechanism. |
 | [About branch IPsec connectivity automation](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-locations-partners) | decision-making | 0.65 | Lists partners and available locations; used to decide which partner/region to use for connectivity into Virtual WAN hubs. |
 | [Azure PowerShell](https://learn.microsoft.com/en-us/azure/virtual-wan/create-bgp-peering-hub-powershell) | configuration | 0.65 | The article provides step-by-step PowerShell configuration for BGP peering between a Virtual WAN hub router and an NVA, including product-specific parameters and routing behavior (route learning and advertisement). This is detailed configuration guidance unique to Azure Virtual WAN rather than generic BGP theory. |
@@ -185,7 +204,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [About point-to-site concepts](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-concepts) | 0.40 | Concepts article describing P2S User VPN options; primarily conceptual and explanatory rather than tabular configuration or limits reference. |
 | [Azure PowerShell](https://learn.microsoft.com/en-us/azure/virtual-wan/site-to-site-powershell) | 0.40 | PowerShell tutorial for creating site-to-site connections; mostly procedural without configuration tables, limits, or specialized patterns beyond standard IPsec/IKE setup. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/virtual-wan/packet-capture-site-to-site-portal) | 0.40 | Tutorial-style article on configuring packet capture via the portal; summary does not indicate detailed parameter tables, limits, or error-code-based troubleshooting. |
-| [Configure customer-controlled gateway maintenance](https://learn.microsoft.com/en-us/azure/virtual-wan/customer-controlled-gateway-maintenance) | 0.40 | Describes configuring customer-controlled maintenance windows for Virtual WAN gateways; summary suggests procedural steps rather than detailed configuration parameter tables or numeric constraints. |
 | [Connect cross-tenant virtual networks to a Virtual WAN hub](https://learn.microsoft.com/en-us/azure/virtual-wan/cross-tenant-vnet) | 0.40 | Primarily a step-by-step PowerShell how-to for cross-tenant VNet-to-hub connection. No configuration parameter tables, limits, error-code mappings, or product-specific best-practice guidance beyond generic scripting steps. |
 | [Native VPN client](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-vpn-client-certificate-windows-native) | 0.40 | How-to configure Windows native VPN client for P2S; largely UI steps and basic settings, not a structured configuration or limits reference. |
 | [PowerShell](https://learn.microsoft.com/en-us/azure/virtual-wan/packet-capture-site-to-site-powershell) | 0.40 | PowerShell-based how-to for packet capture on Virtual WAN S2S gateways; likely command walkthrough rather than a reference of configuration options, limits, or troubleshooting mappings. |

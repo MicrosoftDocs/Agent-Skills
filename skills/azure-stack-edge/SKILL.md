@@ -1,9 +1,9 @@
 ---
 name: azure-stack-edge
-description: Expert knowledge for Azure Stack Edge development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when deploying IoT Edge modules, GPU/Kubernetes apps, DeepStream workloads, Arc GitOps, or local ARM integrations, and other Azure Stack Edge related development tasks. Not for Azure IoT Edge (use azure-iot-edge), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Kubernetes Service Edge Essentials (use azure-aks-edge-essentials), Azure Local (use azure-local).
+description: Expert knowledge for Azure Stack Edge development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when deploying IoT Edge modules, GPU/Kubernetes apps, DeepStream workloads, VPN/TLS security, or Azure Arc GitOps, and other Azure Stack Edge related development tasks. Not for Azure Data Box (use azure-data-box-family), Azure IoT Edge (use azure-iot-edge), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Kubernetes Service Edge Essentials (use azure-aks-edge-essentials).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Stack Edge Skill
@@ -25,10 +25,10 @@ This skill requires **network access** to fetch documentation content:
 | Category | Lines | Description |
 |----------|-------|-------------|
 | Troubleshooting | L36-L88 | Diagnosing and fixing Azure Stack Edge/Data Box Gateway issues: release-specific known problems, alerts, ordering, activation, certificates, ARM/blob/IoT/VM/GPU errors, and using diagnostics/logs. |
-| Best Practices | L89-L94 | Best practices for Azure Stack Edge Pro: device failure recovery, GPU sharing/partitioning guidance, and operational guidelines for deployment, monitoring, and maintenance. |
-| Decision Making | L95-L103 | Guidance on region and data-location choices, resiliency behavior, disconnected deployment planning, and processes for replacing Azure Stack Edge devices. |
-| Limits & Quotas | L104-L116 | Limits, capacities, performance, and system requirements for Azure Stack Edge and Data Box Gateway devices, including supported VM sizes, GPU limits, and cross-subscription resource moves. |
-| Security | L117-L143 | Securing Azure Stack Edge: user access, certificates/TLS, Key Vault secrets, VPN/BCDR, encryption, secure wipe, Kubernetes RBAC, and built-in security features/policies. |
+| Best Practices | L89-L95 | Recovering from device failures, configuring and using GPU sharing on Pro GPU models, and operational best practices for running and maintaining Azure Stack Edge. |
+| Decision Making | L96-L104 | Guidance on region and data-location choices, resiliency behavior, disconnected deployment planning, and processes for replacing Azure Stack Edge devices. |
+| Limits & Quotas | L105-L116 | Limits, capacities, performance, and system requirements for Azure Stack Edge and Data Box Gateway devices, including supported VM sizes, GPU limits, and cross-subscription resource moves. |
+| Security | L117-L143 | Securing Azure Stack Edge: user access, certificates/TLS, VPN and encryption setup, Key Vault secrets, RBAC, data erasure proofs, BCDR, and built-in Azure Policy security features. |
 | Configuration | L144-L196 | Configuring and managing Azure Stack Edge/Data Box Gateway devices: networking, power, storage, Kubernetes/VMs, GPUs, monitoring, automation, and hardware/system requirements. |
 | Integrations & Coding Patterns | L197-L208 | How to deploy and integrate workloads on Azure Stack Edge: IoT Edge modules, GPU-sharing/Kubernetes apps, DeepStream, Arc/Kubernetes GitOps, and connecting to local ARM. |
 | Deployment | L209-L212 | Predeployment requirements and planning for Azure Stack Edge Pro GPU, including hardware, networking, certificates, capacity, and environment checks before deployment. |
@@ -91,6 +91,7 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Recover from Azure Stack Edge Pro device failure | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-recover-device-failure |
 | Use GPU sharing options on Azure Stack Edge Pro GPU | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-sharing |
+| Follow operational guidelines for Azure Stack Edge | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-operational-guidelines-faq |
 
 ### Decision Making
 | Topic | URL |
@@ -110,7 +111,6 @@ This skill requires **network access** to fetch documentation content:
 | Supported VM sizes and capacities on Azure Stack Edge | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-virtual-machine-sizes |
 | Azure Stack Edge Pro GPU service and device limits | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-limits |
 | Capacity and system limits for Azure Stack Edge Mini R | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-mini-r-limits |
-| Operational limits and guidelines for Azure Stack Edge | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-operational-guidelines-faq |
 | Azure Stack Edge Pro 2 device and service limits | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-pro-2-limits |
 | Azure Stack Edge Pro R system limits and sizes | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-pro-r-limits |
 
@@ -122,7 +122,7 @@ This skill requires **network access** to fetch documentation content:
 | Use Azure Key Vault for Azure Stack Edge activation secrets | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-activation-key-vault |
 | Certificate requirements and error troubleshooting for Azure Stack Edge | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-certificate-requirements |
 | Understand certificate types for Azure Stack Edge devices | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-certificates-overview |
-| Configure TLS 1.2 on Windows clients for Azure Stack Edge | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-configure-tls-settings |
+| Configure TLS 1.2 for Azure Stack Edge Windows clients | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-configure-tls-settings |
 | Create certificates for Azure Stack Edge using Azure PowerShell | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-create-certificates-powershell |
 | Generate Azure Stack Edge certificates with Readiness Checker tool | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-create-certificates-tool |
 | Configure certificates on Azure Stack Edge Pro GPU | https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-deploy-configure-certificates |

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-08-31'
+generated_at: '2026-12-15'
 category_descriptions:
   security: Security guidance for Azure DMS migrations, including SQL best practices
     (network, auth, encryption) and configuring custom RBAC roles for MySQL migration
@@ -43,8 +43,8 @@ confusable_not_for: Not for Azure Migrate (use azure-migrate), Azure SQL Databas
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 31
+- **Updated Pages**: 1
+- **Unchanged**: 30
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-database-migration/azure-database-migration.csv`
 
@@ -62,6 +62,11 @@ confusable_not_for: Not for Azure Migrate (use azure-migrate), Azure SQL Databas
 
 ## Changes
 
+### Updated Pages
+
+- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/dms/faq)
+  - Updated: 2026-08-18T06:04:00.000Z → 2026-12-04T07:06:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
@@ -73,7 +78,7 @@ confusable_not_for: Not for Azure Migrate (use azure-migrate), Azure SQL Databas
 | [MySQL DB to Azure DB for MySQL](https://learn.microsoft.com/en-us/azure/dms/known-issues-azure-mysql-fs-online) | troubleshooting | 0.78 | A 'known issues' page for Azure Database for MySQL migrations typically lists specific error messages, migration failures, and product-specific behaviors with their causes and workarounds. This aligns with troubleshooting (symptom → cause → resolution) and contains expert knowledge about DMS and Azure MySQL migration quirks that are not generic or obvious from training data. |
 | [DMS security best practices](https://learn.microsoft.com/en-us/azure/dms/dms-security-best-practices) | security | 0.70 | Security best practices for SQL Server to Azure SQL via DMS likely include product-specific settings (network, storage, Azure SQL security options). |
 | [Database migration scenario status](https://learn.microsoft.com/en-us/azure/dms/resource-scenario-status) | decision-making | 0.70 | Scenario support matrix (source/target pairs, online vs offline, preview vs GA) is concrete decision guidance unique to the service. |
-| [Frequently asked questions](https://learn.microsoft.com/en-us/azure/dms/faq) | troubleshooting | 0.70 | FAQ pages for Azure Database Migration Service typically include product-specific error messages, behavioral quirks, and clarifications (for example, supported scenarios, limitations, and how to resolve common migration problems). These are organized as question → answer and often map symptoms or constraints to specific resolutions or workarounds, which qualifies as troubleshooting-focused expert knowledge beyond generic concepts. |
+| [Frequently asked questions](https://learn.microsoft.com/en-us/azure/dms/faq) | troubleshooting | 0.70 | FAQ pages for a specific migration service typically include product-specific error messages, behavioral quirks, and clarifications (for example, supported scenarios, limitations, and how to address common problems) that go beyond generic concepts. These symptom→answer mappings and service-specific constraints qualify as expert troubleshooting knowledge rather than just conceptual overview. |
 | [MongoDB to Azure Cosmos DB for MongoDB](https://learn.microsoft.com/en-us/azure/dms/known-issues-mongo-cosmos-db) | limits-quotas | 0.70 | Describes known issues and limitations for MongoDB to Cosmos DB migrations; these are concrete scenario constraints. |
 | [PostgreSQL to Azure DB for PostgreSQL](https://learn.microsoft.com/en-us/azure/dms/known-issues-azure-postgresql-online) | limits-quotas | 0.70 | Lists known issues and migration limitations for this specific scenario, which are product-specific constraints. |
 | [SQL Managed Instance](https://learn.microsoft.com/en-us/azure/dms/known-issues-azure-sql-db-managed-instance-online) | limits-quotas | 0.70 | Known issues and limitations for online migrations to SQL Managed Instance (e.g., unsupported data types) are concrete product constraints. |

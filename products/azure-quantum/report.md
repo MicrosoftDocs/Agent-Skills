@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   limits-quotas: Managing Azure Quantum API lifecycles, usage quotas, session limits/timeouts,
     and Rigetti hardware target constraints and capacity.
@@ -9,28 +9,27 @@ category_descriptions:
   security: 'Managing secure access to Azure Quantum workspaces: RBAC roles, bulk
     assignment, authentication (managed identity/service principals), access keys,
     resource locks, and workspace/storage isolation.'
-  integrations: Using QDK/Python/CLI to submit, visualize, and run Q# and OpenQASM
-    jobs, build noise and error-correction models, integrate Stim/qodec, and run hybrid/adaptive
-    and resource-estimation workflows.
-  configuration: Configuring Azure Quantum workspaces, QDK tools, simulators, VS Code,
-    hardware/architecture models, and resource estimator settings for running and
-    analyzing quantum jobs.
+  best-practices: Debugging and testing Q# and OpenQASM programs in VS Code and QDK,
+    including setting breakpoints, inspecting state, writing unit tests, and validating
+    quantum algorithms.
+  integrations: Patterns for coding, integrating, and simulating quantum programs
+    with QDK/Python/OpenQASM, including QIR jobs, noise/error models, QEC, Stim, and
+    resource estimation.
+  configuration: Configuring Azure Quantum workspaces, QDK tools (VS Code, Python,
+    chemistry, error correction, simulators, visualizers), hardware/architecture models,
+    resource estimation, and Q# syntax.
   decision-making: Guidance on choosing job submission methods, regions and data migration,
-    provider pricing and availability, and supported quantum languages in the QDK.
+    provider pricing and availability, and supported quantum languages in Azure Quantum.
   architecture-patterns: Guidance on designing hybrid quantum-classical workflows
     in Azure Quantum, including architecture options, orchestration patterns, and
     when to offload tasks to quantum hardware.
-  best-practices: Tools and techniques for testing, debugging, and validating quantum
-    programs with the Azure Quantum Development Kit (QDK), including simulators, logging,
-    and troubleshooting.
 skill_description: Expert knowledge for Azure Quantum development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
-  security, configuration, and integrations & coding patterns. Use when submitting
-  Q#/OpenQASM jobs, configuring workspaces, using QDK/CLI, or running hybrid quantum
-  workflows, and other Azure Quantum related development tasks.
-use_when: Use when submitting Q#/OpenQASM jobs, configuring workspaces, using QDK/CLI,
-  or running hybrid quantum workflows, and other Azure Quantum related development
-  tasks.
+  security, configuration, and integrations & coding patterns. Use when using Azure
+  Quantum workspaces, QDK/Q#, OpenQASM/QIR jobs, IonQ/Quantinuum/Rigetti targets,
+  or hybrid workflows, and other Azure Quantum related development tasks.
+use_when: Use when using Azure Quantum workspaces, QDK/Q#, OpenQASM/QIR jobs, IonQ/Quantinuum/Rigetti
+  targets, or hybrid workflows, and other Azure Quantum related development tasks.
 confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databricks
   (use azure-databricks), Azure Synapse Analytics (use azure-synapse-analytics), Azure
   Machine Learning (use azure-machine-learning).
@@ -39,17 +38,17 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 
 ## Summary
 
-- **Total Pages**: 147
-- **Fetched**: 147
+- **Total Pages**: 150
+- **Fetched**: 150
 - **Fetch Failed**: 0
-- **Classified**: 51
-- **Unclassified**: 96
+- **Classified**: 55
+- **Unclassified**: 95
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 5
-- **Unchanged**: 142
-- **Deleted Pages**: 0
+- **New Pages**: 6
+- **Updated Pages**: 11
+- **Unchanged**: 133
+- **Deleted Pages**: 3
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-quantum/azure-quantum.csv`
 
 ## Classification Statistics
@@ -57,29 +56,56 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 1 | 0.7% |
-| best-practices | 1 | 0.7% |
-| configuration | 14 | 9.5% |
-| decision-making | 5 | 3.4% |
-| integrations | 13 | 8.8% |
+| best-practices | 2 | 1.3% |
+| configuration | 16 | 10.7% |
+| decision-making | 5 | 3.3% |
+| integrations | 14 | 9.3% |
 | limits-quotas | 4 | 2.7% |
-| security | 9 | 6.1% |
+| security | 9 | 6.0% |
 | troubleshooting | 4 | 2.7% |
-| *(Unclassified)* | 96 | 65.3% |
+| *(Unclassified)* | 95 | 63.3% |
 
 ## Changes
 
+### New Pages
+
+- [Install and update the QDK](https://learn.microsoft.com/en-us/azure/quantum/install-overview-qdk)
+- [QDK Python modules and extras](https://learn.microsoft.com/en-us/azure/quantum/qdk-python-package-reference)
+- [Test quantum programs](https://learn.microsoft.com/en-us/azure/quantum/test-quantum-code)
+- [Debug quantum programs](https://learn.microsoft.com/en-us/azure/quantum/debug-quantum-code)
+- [How to use Q# callables in Python](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-qsharp-callables-python)
+- [Q# language reference overview](https://learn.microsoft.com/en-us/azure/quantum/qsharp-language-reference)
+
 ### Updated Pages
 
-- [VS Code reference for the QDK](https://learn.microsoft.com/en-us/azure/quantum/vscode-qdk-reference)
-  - Updated: 2026-09-29T20:02:00.000Z → 2026-11-06T01:04:00.000Z
-- [Run hybrid QC jobs](https://learn.microsoft.com/en-us/azure/quantum/hybrid-computing-integrated)
-  - Updated: 2025-11-11T23:35:00.000Z → 2026-11-06T01:04:00.000Z
-- [Create an Azure Quantum workspace](https://learn.microsoft.com/en-us/azure/quantum/how-to-create-workspace)
-  - Updated: 2026-09-25T16:02:00.000Z → 2026-11-06T01:04:00.000Z
-- [Connect to your Azure Quantum workspace](https://learn.microsoft.com/en-us/azure/quantum/how-to-connect-workspace)
-  - Updated: 2026-09-04T22:07:00.000Z → 2026-11-06T01:04:00.000Z
-- [Azure Quantum pricing](https://learn.microsoft.com/en-us/azure/quantum/pricing)
-  - Updated: 2025-12-23T18:14:00.000Z → 2026-11-02T23:06:00.000Z
+- [Azure Quantum release notes](https://learn.microsoft.com/en-us/azure/quantum/release-notes)
+  - Updated: 2026-01-29T17:24:00.000Z → 2026-12-09T21:03:00.000Z
+- [Visual Studio Code agent mode](https://learn.microsoft.com/en-us/azure/quantum/qdk-vscode-agent-setup)
+  - Updated: 2026-07-31T20:03:00.000Z → 2026-11-13T17:03:00.000Z
+- [QDK language support overview](https://learn.microsoft.com/en-us/azure/quantum/qdk-language-support-overview)
+  - Updated: 2026-10-21T22:03:00.000Z → 2026-12-02T01:03:00.000Z
+- [Welcome to QDK for chemistry](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chemistry)
+  - Updated: 2026-01-25T16:59:00.000Z → 2026-11-13T17:03:00.000Z
+- [Self-consistent field calculations and active space selection](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chem-scf-active-space)
+  - Updated: 2026-01-25T16:59:00.000Z → 2026-11-13T17:03:00.000Z
+- [Build state preparation circuits with sparse isometry](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chem-sparse-isometry)
+  - Updated: 2026-01-25T16:59:00.000Z → 2026-11-13T17:03:00.000Z
+- [Install QDK for chemistry](https://learn.microsoft.com/en-us/azure/quantum/install-qdk-chemistry)
+  - Updated: 2026-09-22T18:02:00.000Z → 2026-11-05T08:00:00.000Z
+- [How to use the molecule visualizer](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-molecule-visualizer)
+  - Updated: 2026-09-22T18:02:00.000Z → 2026-11-13T17:03:00.000Z
+- [Submit a job with the QDK Python package](https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-python)
+  - Updated: 2026-09-25T16:02:00.000Z → 2026-12-09T21:03:00.000Z
+- [QIR target profiles](https://learn.microsoft.com/en-us/azure/quantum/quantum-computing-target-profiles)
+  - Updated: 2026-07-02T16:03:00.000Z → 2026-12-08T17:04:00.000Z
+- [Visualize Q# circuit diagrams](https://learn.microsoft.com/en-us/azure/quantum/how-to-visualize-circuits)
+  - Updated: 2026-06-22T08:00:00.000Z → 2026-11-25T23:03:00.000Z
+
+### Deleted Pages
+
+- ~~Set up the QDK~~ (https://learn.microsoft.com/en-us/azure/quantum/install-overview-qdk)
+- ~~Update the QDK~~ (https://learn.microsoft.com/en-us/azure/quantum/install-update-qdk)
+- ~~Debug and test your Q# code~~ (https://learn.microsoft.com/en-us/azure/quantum/testing-debugging)
 
 ## Classified Pages
 
@@ -105,37 +131,41 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | [Build noise models for simulations](https://learn.microsoft.com/en-us/azure/quantum/qdk-simulator-noise-models) | integrations | 0.70 | Describes using the NoiseConfig API to build custom noise models; this implies API parameters, structures, and usage patterns that are product-specific coding/integration details. |
 | [Build supported application models](https://learn.microsoft.com/en-us/azure/quantum/qre-supported-applications) | integrations | 0.70 | Explains how to import programs from multiple quantum programming frameworks into the Microsoft Quantum resource estimator and create application models. This is a product-specific integration pattern (framework-to-estimator) likely including concrete API usage and parameters unique to the estimator. |
 | [Connect to your Azure Quantum workspace](https://learn.microsoft.com/en-us/azure/quantum/how-to-connect-workspace) | security | 0.70 | Contains product-specific RBAC role names (Quantum Workspace Data Reader, Quantum Workspace Data Contributor) and a dated requirement for viewing job results and submitting jobs. This is concrete, service-specific security configuration guidance that an LLM is unlikely to know from training. |
+| [Debug quantum programs](https://learn.microsoft.com/en-us/azure/quantum/debug-quantum-code) | best-practices | 0.70 | Describes how to debug quantum programs with the QDK in VS Code, including use of QDK dump functions and Python helpers. This is product-specific debugging guidance with concrete operations and patterns, fitting best-practices for troubleshooting quantum state and execution behavior. |
 | [Develop and validate a QEC protocol](https://learn.microsoft.com/en-us/azure/quantum/develop-validate-qec-protocol) | integrations | 0.70 | The article walks through defining codes, building qodecs, auditing declarations, and analyzing gadget faults using specific APIs and data structures. These are concrete coding and integration patterns with QDK’s error-correction stack, including specialized examples like the [[4,2,2]] C4 code. |
-| [Install QDK for chemistry](https://learn.microsoft.com/en-us/azure/quantum/install-qdk-chemistry) | configuration | 0.70 | Installation/how-to content for a specific SDK typically includes exact package names, version constraints, OS-specific commands, and environment configuration steps that are product-specific and not generally known from training. This aligns best with configuration, as it focuses on setting up the QDK/Chemistry library rather than generic concepts. |
+| [How to use Q# callables in Python](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-qsharp-callables-python) | integrations | 0.70 | The article explains how to pass Q# functions, operations, and closures between Q# and Python, and use them with QDK simulation, compilation, and circuit APIs. This is a product-specific integration pattern with concrete callable usage, argument passing, and API behavior that goes beyond generic language interop knowledge. |
+| [Install QDK for chemistry](https://learn.microsoft.com/en-us/azure/quantum/install-qdk-chemistry) | configuration | 0.70 | Installation article for QDK/Chemistry across operating systems likely includes concrete commands, environment requirements, and possibly version-specific details. These are product-specific configuration steps that go beyond generic Python package installation knowledge. |
 | [Install QDK for error correction](https://learn.microsoft.com/en-us/azure/quantum/install-qdk-error-correction) | configuration | 0.70 | Installation for qdk.ec, qodec, notebook tools, and optional decoders will include exact package names, version constraints, and configuration steps. These are product-specific configuration details that qualify as expert knowledge. |
 | [Install and run the QDK quantum simulators](https://learn.microsoft.com/en-us/azure/quantum/install-qdk-quantum-simulators) | configuration | 0.70 | Simulator install/run documentation usually includes specific simulator names, configuration options, command-line flags, and Python API parameters (for sparse, stabilizer, GPU, CPU simulators). These are detailed configuration and usage parameters that qualify as expert knowledge. |
 | [IonQ provider and targets](https://learn.microsoft.com/en-us/azure/quantum/provider-ionq) | configuration | 0.70 | Technical details of IonQ provider and targets; likely includes target IDs, supported operations, and constraints specific to IonQ integration. |
 | [Manage sessions](https://learn.microsoft.com/en-us/azure/quantum/how-to-work-with-sessions) | limits-quotas | 0.70 | Article focuses on managing sessions, job failure policies, and avoiding session timeouts; this typically includes concrete timeout durations, failure policy behaviors, and possibly maximum session lifetimes, which are numeric, product-specific limits not generally known from training. |
 | [Noise models for multi-qubit gates](https://learn.microsoft.com/en-us/azure/quantum/qdk-multi-qubit-noise-models) | integrations | 0.70 | Focuses on flexible noise models for multi-qubit gates; likely details API usage, parameterization, and patterns for modeling correlated errors, which are specific integration/coding patterns. |
 | [Protect Azure Quantum with resource locks](https://learn.microsoft.com/en-us/azure/quantum/how-to-set-resource-locks) | security | 0.70 | Shows how to apply ARM resource locks to workspaces and storage; product-specific security hardening guidance with concrete lock types and scenarios. |
+| [QDK Python modules and extras](https://learn.microsoft.com/en-us/azure/quantum/qdk-python-package-reference) | configuration | 0.70 | Reference-style page describing which QDK Python modules are included in the base package and which optional extras are required for specific features and Azure Quantum integrations. This is product-specific configuration knowledge (extras names, how they combine) that goes beyond generic Python packaging concepts. |
 | [Rigetti provider and targets](https://learn.microsoft.com/en-us/azure/quantum/provider-rigetti) | limits-quotas | 0.70 | Provider technical details pages for specific quantum hardware typically list device-specific characteristics such as qubit counts, connectivity, gate times, sampling rates, and other numeric constraints that function as practical limits/quotas for jobs and circuits. These are expert, provider-specific values not inferable from general training data. |
-| [Set up the QDK](https://learn.microsoft.com/en-us/azure/quantum/install-overview-qdk) | configuration | 0.70 | Install/overview pages for SDKs often include product-specific configuration steps, required package names, VS Code extension IDs, CLI commands, and environment setup parameters (for different languages and platforms). These concrete configuration details (exact commands, options, and environment requirements) are expert knowledge beyond generic installation concepts. |
 | [Submit a circuit in provider-specific format](https://learn.microsoft.com/en-us/azure/quantum/quickstart-microsoft-provider-format) | integrations | 0.70 | Explains using the qdk.azure Python module to submit circuits in QIR, OpenQASM, and Pulser formats. This is a product-specific integration pattern with concrete API usage and format handling, which fits the integrations sub-skill type. |
-| [Submit a job with the QDK Python package](https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-python) | integrations | 0.70 | This page covers submitting jobs from Python using multiple frameworks (Q#, OpenQASM, Qiskit, Cirq, PennyLane). Such content typically includes SDK/API usage, parameter names, and configuration patterns specific to the QDK Python package and Azure Quantum job submission, which matches the integrations & coding patterns sub-skill. |
+| [Submit a job with the QDK Python package](https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-python) | integrations | 0.70 | The page shows concrete, product-specific code patterns and parameters for submitting Q#, OpenQASM, Qiskit, Cirq, and PennyLane programs to Azure Quantum using the QDK Python package. It focuses on how to integrate different quantum frameworks with Azure Quantum, including job submission APIs and configuration details that go beyond generic SDK usage. |
+| [Test quantum programs](https://learn.microsoft.com/en-us/azure/quantum/test-quantum-code) | best-practices | 0.70 | Shows how to test Q# and OpenQASM programs using QDK-provided functions, unit test patterns, and Python assertions. Contains product-specific testing patterns and APIs that represent actionable best practices for validating quantum code in this environment. |
 | [Work with Azure Quantum using Bicep](https://learn.microsoft.com/en-us/azure/quantum/how-to-manage-quantum-workspaces-using-bicep) | configuration | 0.70 | Bicep management guidance for Quantum workspaces will include resource types, property names, allowed values, and example templates, which are concrete configuration parameters unique to this service. |
 | [Submit jobs with Azure CLI](https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-azure-cli) | integrations | 0.68 | Page describes product-specific Azure Quantum job submission via Azure CLI, including provider-specific parameters and required job input/output formats, which are detailed integration patterns beyond generic CLI usage. |
 | [Azure Quantum pricing](https://learn.microsoft.com/en-us/azure/quantum/pricing) | decision-making | 0.65 | Pricing plans for specific hardware/software providers (IonQ, Pasqal, Quantinuum, Rigetti) are provider-controlled and subject to change, implying detailed, provider-specific cost and plan information. Such up-to-date, SKU-level pricing guidance is expert knowledge used for decision-making between providers and plans. |
 | [Get started with QDK for error correction](https://learn.microsoft.com/en-us/azure/quantum/qdk-error-correction-overview) | integrations | 0.65 | The page describes using the qdk.ec module and qdk.simulation for QEC protocols. Such content typically includes concrete API calls, module functions, and usage patterns specific to QDK’s error-correction tooling, which are integration/coding patterns not generally known. |
+| [How to use the molecule visualizer](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-molecule-visualizer) | configuration | 0.65 | Explains how to use the molecule visualizer in Jupyter with QDK/Chemistry. Likely includes specific options, parameters, and usage patterns for visualizing molecular structures and orbitals, which are product-specific configuration/usage details. |
 | [Job submission overview](https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs) | decision-making | 0.65 | Described as comparing available options for submitting jobs (VS Code vs Python). This suggests guidance on when to use each submission method and trade-offs between interactive and programmatic workflows, which fits decision-making for technology/approach selection. |
 | [Migrate your Azure Quantum job data](https://learn.microsoft.com/en-us/azure/quantum/migration-guide) | decision-making | 0.65 | The migration guide explains how to move an Azure Quantum workspace to a new region and explicitly differentiates behavior based on managed vs unmanaged storage, including what data is preserved (job input/output) and what is lost (job history visibility). This is migration-focused decision guidance with product-specific consequences and constraints, which aligns with the decision-making sub-skill. |
 | [OpenQASM in the QDK](https://learn.microsoft.com/en-us/azure/quantum/qdk-openqasm-integration) | integrations | 0.65 | Page describes product-specific integration of OpenQASM with the Microsoft Quantum Development Kit and Azure Quantum, including environment-specific behavior (VS Code extension vs Python library), how Q# and OpenQASM callables are passed as Python objects, and QDK-specific compilation/execution details. These are concrete integration patterns and capabilities unique to this product rather than generic tutorial content. |
-| [QDK language support overview](https://learn.microsoft.com/en-us/azure/quantum/qdk-language-support-overview) | decision-making | 0.65 | A language support overview for a specific SDK typically includes detailed tables of which languages/frameworks/circuit formats are supported in which environments (VS Code extension vs Python package), including feature matrices and constraints. This is product-specific decision guidance (what to use where) that an LLM is unlikely to know precisely. |
+| [QDK language support overview](https://learn.microsoft.com/en-us/azure/quantum/qdk-language-support-overview) | decision-making | 0.65 | Explains which quantum programming languages, frameworks, and circuit formats are supported in VS Code and the QDK Python package. Likely includes product-specific support matrices and guidance on which combinations to use, which is specialized decision-making information for QDK workflows. |
 | [Stim support for quantum error correction](https://learn.microsoft.com/en-us/azure/quantum/qdk-stim-overview) | integrations | 0.65 | A page on Stim support in the QDK will typically describe how to compile and simulate Stim circuits, including specific configuration parameters, supported gate sets, options for loss/post-selection, and how to invoke these via QDK APIs. These are concrete integration patterns and API-level details unique to this product. |
 | [Submit a job with the QDK extension for VS Code](https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-vscode) | configuration | 0.65 | Submitting jobs via the VS Code QDK extension typically requires product-specific configuration: connecting to an Azure Quantum workspace, selecting provider targets, and possibly setting parameters unique to Azure Quantum. These are concrete configuration patterns (targets, workspace settings) rather than generic IDE usage, fitting the configuration sub-skill. |
+| [Visualize Q# circuit diagrams](https://learn.microsoft.com/en-us/azure/quantum/how-to-visualize-circuits) | integrations | 0.65 | The page describes how to create circuit diagrams for Q# and OpenQASM programs using QDK in VS Code and Jupyter. It likely includes specific commands, configuration steps, and API usage for visualization that are unique to the QDK tooling, fitting the integrations & coding patterns category. |
 | [Work with Azure Quantum using the Azure CLI](https://learn.microsoft.com/en-us/azure/quantum/how-to-manage-quantum-workspaces-with-the-azure-cli) | configuration | 0.65 | CLI-based management docs typically include specific command parameters, required/optional flags, and resource property names for Azure Quantum workspaces and associated resources, which are product-specific configuration details. |
-| [Debug and test your Q# code](https://learn.microsoft.com/en-us/azure/quantum/testing-debugging) | best-practices | 0.60 | Page focuses on how to test and debug quantum programs using QDK-specific constructs (unit tests, facts, assertions, dump functions) in VS Code and Jupyter. These are concrete, product-specific debugging and testing practices rather than generic debugging advice, mapping directly to how QDK tooling should be used effectively. |
 | [How to use the neutral atom device visualizer](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-neutral-atom-visualizer) | configuration | 0.60 | Explains how to access and use the neutral atom visualizer from the QDK Python library in Jupyter; this likely includes specific function calls, parameters, and usage patterns for configuring the visualizer, which are product-specific configuration/integration details. |
 | [Introduction to hybrid QC](https://learn.microsoft.com/en-us/azure/quantum/hybrid-computing-overview) | architecture-patterns | 0.60 | Explains different hybrid implementation types and how to choose the best approach; this is explicit decision/architecture guidance specific to Azure Quantum hybrid models. |
 | [IonQ support policy](https://learn.microsoft.com/en-us/azure/quantum/provider-support-ionq) | troubleshooting | 0.60 | Describes when Azure vs IonQ support handles issues; includes product-specific guidance on troubleshooting and escalation paths. |
+| [Q# language reference overview](https://learn.microsoft.com/en-us/azure/quantum/qsharp-language-reference) | configuration | 0.60 | A language reference typically contains precise syntax rules, type definitions, and allowed constructs for Q#, which are product-specific and detailed. These are configuration-like rules for how Q# code must be written and structured, representing expert knowledge not captured by generic programming concepts. |
 | [Quantinuum support policy](https://learn.microsoft.com/en-us/azure/quantum/provider-support-quantinuum) | troubleshooting | 0.60 | Describes support boundaries and escalation for Quantinuum targets; specific to Azure Quantum–Quantinuum integration. |
 | [Quantum simulations in the QDK extension for VS Code](https://learn.microsoft.com/en-us/azure/quantum/qdk-simulator-vscode) | configuration | 0.60 | Explains how to run Q# and OpenQASM on the local sparse simulator and add Pauli noise; likely includes specific VS Code/QDK extension settings or commands, which are configuration details unique to this product. |
 | [Rigetti support policy](https://learn.microsoft.com/en-us/azure/quantum/provider-support-rigetti) | troubleshooting | 0.60 | Defines how issues with Rigetti targets are handled between Azure and Rigetti support; unique troubleshooting and escalation guidance. |
-| [Visualize Q# circuit diagrams](https://learn.microsoft.com/en-us/azure/quantum/how-to-visualize-circuits) | integrations | 0.60 | Page explains how to generate circuit diagrams for Q# and OpenQASM using QDK in VS Code, Python, and Jupyter. It describes product-specific visualization capabilities and workflows (how QDK produces diagrams from code in different environments), which are concrete integration/usage patterns unique to this tooling. |
 
 ## Unclassified Pages
 
@@ -147,21 +177,19 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | [Neutral atom device simulation in the QDK](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-neutral-atom-simulator) | 0.40 | Described as an overview of neutral atom device simulation; likely high-level explanation of capabilities rather than detailed configs, limits, or error mappings. |
 | [Pasqal provider and targets](https://learn.microsoft.com/en-us/azure/quantum/provider-pasqal) | 0.40 | Described as technical details of Pasqal simulators and QPU, but the summary only shows high-level description and list of targets; no explicit evidence of numeric limits, configuration parameters, or error-code style troubleshooting in the provided text. |
 | [Add or remove a provider](https://learn.microsoft.com/en-us/azure/quantum/how-to-add-a-provider) | 0.30 | How-to for adding/removing providers in a workspace; likely step-by-step UI/API instructions without detailed configuration parameter tables, limits, or troubleshooting mappings. |
-| [Azure Quantum release notes](https://learn.microsoft.com/en-us/azure/quantum/release-notes) | 0.30 | Release notes; while detailed, they are temporal change logs rather than stable expert configuration or limits content for skills. |
 | [Billing and job costs in Azure Quantum](https://learn.microsoft.com/en-us/azure/quantum/azure-quantum-job-cost-billing) | 0.30 | Described as guidelines to understand costs and manage invoices; this is typically conceptual billing guidance without numeric service limits, configuration tables, or decision matrices with thresholds. |
+| [Build state preparation circuits with sparse isometry](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chem-sparse-isometry) | 0.30 | Describes sparse isometry and its role in state preparation circuits conceptually. While domain-specific, it appears to be algorithmic/theoretical explanation rather than QDK-specific configuration, limits, or troubleshooting guidance. |
 | [Conditional loops](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/expressions/conditionalloops) | 0.30 | Conditional loops and quantum hardware restrictions are described conceptually; no numeric hardware limits or configuration ranges. |
 | [Conjugations](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/expressions/conjugations) | 0.30 | Conjugations and quantum memory patterns are explained conceptually; no concrete limits, configs, or decision matrices. |
 | [Get started with sessions](https://learn.microsoft.com/en-us/azure/quantum/hybrid-computing-interactive) | 0.30 | Describes what sessions are and their role in hybrid quantum computing; summary shows conceptual/architectural explanation without specific limits, configuration parameters, or detailed error/diagnostic content. |
 | [Get started with the quantum resource estimator](https://learn.microsoft.com/en-us/azure/quantum/intro-to-resource-estimation) | 0.30 | Described as an introduction to the resource estimator; likely a conceptual overview of what it is and why it’s used, without detailed configuration tables, limits, or error-code-level troubleshooting. |
-| [How to use the molecule visualizer](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-molecule-visualizer) | 0.30 | The description suggests a usage tutorial for the molecule visualizer (install, open, and use in Jupyter) without clear indication of configuration tables, limits, or product-specific error mappings. It appears to be a step-by-step feature tutorial rather than expert configuration, troubleshooting, or limits content. |
 | [Namespaces](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/programstructure/namespaces) | 0.30 | Language reference for namespaces in Q#; mostly syntax and semantics, which are general language knowledge rather than product operational expertise. |
 | [Quantinuum provider and targets](https://learn.microsoft.com/en-us/azure/quantum/provider-quantinuum) | 0.30 | Describes Quantinuum as a provider and its general capabilities; summary does not indicate presence of numeric limits, configuration tables, or troubleshooting/error details. |
 | [Quantum Intermediate Representation](https://learn.microsoft.com/en-us/azure/quantum/concepts-qir) | 0.30 | Describes Quantum Intermediate Representation (QIR) and its role; appears as a conceptual/standards overview without concrete config tables, limits, or decision matrices. |
+| [Self-consistent field calculations and active space selection](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chem-scf-active-space) | 0.30 | Explains SCF calculations and active space selection conceptually in the context of QDK/Chemistry. The summary focuses on theory and methodology, not on product-specific configuration parameters, limits, or error-resolution mappings. |
 | [T gates & T factories](https://learn.microsoft.com/en-us/azure/quantum/concepts-tfactories) | 0.30 | Describes T gates and T factories and mentions the resource estimator, but summary suggests high-level explanation rather than concrete config tables, limits, or decision guidance. |
 | [Type declarations](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/programstructure/typedeclarations) | 0.30 | Language reference for struct type declarations in Q#; describes syntax and behavior, which is core language knowledge rather than operational product configuration. |
-| [Update the QDK](https://learn.microsoft.com/en-us/azure/quantum/install-update-qdk) | 0.30 | Update instructions for QDK; likely generic version update steps without detailed configuration matrices or limits. |
-| [Visual Studio Code agent mode](https://learn.microsoft.com/en-us/azure/quantum/qdk-vscode-agent-setup) | 0.30 | Describes how to enable and use GitHub Copilot agent mode with the QDK; appears to be usage guidance rather than detailed configuration references, limits, or troubleshooting with specific error codes. |
-| [Welcome to QDK for chemistry](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chemistry) | 0.30 | High-level overview of QDK for chemistry; focuses on features and benefits, not detailed configuration or troubleshooting. |
+| [Welcome to QDK for chemistry](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chemistry) | 0.30 | High-level overview of QDK/Chemistry capabilities and workflow stages. The summary suggests conceptual description of tools and workflow rather than detailed configuration, limits, or troubleshooting content. |
 | [Work with jobs](https://learn.microsoft.com/en-us/azure/quantum/how-to-work-with-jobs) | 0.30 | Described as an introduction to jobs, job lifecycle, and monitoring; sounds like conceptual and procedural guidance without clear evidence of numeric limits, specific error codes, or detailed configuration tables. |
 | [Closures](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/expressions/closures) | 0.25 | Closures, lambdas, and partial application in Q#; language semantics only. |
 | [Contextual expressions](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/expressions/contextualexpressions) | 0.25 | Contextual and omitted expressions; compiler behavior description without numeric thresholds or configs. |
@@ -178,6 +206,7 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | [Type parameterizations](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/typesystem/typeparameterizations) | 0.25 | Type-parameterized operations/functions; generic type system feature, no product-specific limits or configs. |
 | [Type system in Q#](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/typesystem/) | 0.25 | Overview of Q# data types and type system; conceptual, no configuration tables or limits. |
 | [Attributes](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/programstructure/attributes) | 0.20 | Page describes Q# language attributes and how they are written and applied. It is primarily language syntax/semantics and conceptual usage, without product-specific limits, configuration tables, error-code-based troubleshooting, or deployment/security details. It does not match any of the defined sub-skill categories that require numeric limits, configuration matrices, or decision/troubleshooting structures. |
+| [Azure Quantum release notes](https://learn.microsoft.com/en-us/azure/quantum/release-notes) | 0.20 | Release notes typically list changes, fixes, and new features but not the kind of stable, reusable expert knowledge defined here (limits, configuration matrices, error-code troubleshooting, etc.). Without evidence of detailed limits, config tables, or decision matrices, this is primarily update/marketing-style content. |
 | [Backend simulators](https://learn.microsoft.com/en-us/azure/quantum/backend-simulators) | 0.20 | Describes backend simulators from quantum providers at a conceptual level; no evidence of quotas, config tables, or detailed troubleshooting guidance in the summary. |
 | [Binding scopes](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/statements/bindingscopes) | 0.20 | Describes variable scope rules in Q#; standard language semantics without product-specific operational details. |
 | [Bitwise expressions](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/expressions/bitwiseexpressions) | 0.20 | Bitwise operators and shifts; language syntax, no product-specific constraints. |
@@ -209,6 +238,7 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | [The Bloch sphere visualizer](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-bloch-sphere-visualizer) | 0.20 | Page describes how to use the Bloch sphere visualizer in QDK/VS Code/Jupyter, focusing on conceptual visualization of single-qubit states and gate effects. It does not present product-specific limits, configuration parameter tables, error-code-based troubleshooting, security roles, deployment matrices, or quantified decision criteria. Content is more tutorial/usage guidance than expert reference data. |
 | [VS Code reference for the QDK](https://learn.microsoft.com/en-us/azure/quantum/vscode-qdk-reference) | 0.20 | Reference for QDK commands in VS Code; describes features and palette commands but does not include numeric limits, configuration tables with allowed values, error-code-based troubleshooting, or product-specific security/decision matrices. Primarily a feature/command overview rather than expert configuration or constraints. |
 | [Variable declaration and reassignment](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/statements/variabledeclarationsandreassignments) | 0.20 | Covers let/mutable and variable reassignment in Q#; no configuration tables or limits. |
+| [Visual Studio Code agent mode](https://learn.microsoft.com/en-us/azure/quantum/qdk-vscode-agent-setup) | 0.20 | Describes how to set up and use GitHub Copilot agent mode with the QDK extension, but appears to be a conceptual/usage guide without detailed product-specific configuration tables, limits, or error mappings. |
 | [Ways to run Q# programs](https://learn.microsoft.com/en-us/azure/quantum/qsharp-ways-to-work) | 0.20 | Describes development environment options for Q#; conceptual/overview content without specific numeric thresholds, configuration matrices, or troubleshooting mappings. |
 | [Work with Q# projects](https://learn.microsoft.com/en-us/azure/quantum/how-to-work-with-qsharp-projects) | 0.20 | Explains how to create and manage Q# projects and libraries; likely a structural/how-to guide without numeric limits, decision matrices, or product-specific configuration tables. |
 | [Arithmetic expressions](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/expressions/arithmeticexpressions) | 0.15 | Arithmetic operators and types; generic language semantics. |
@@ -217,17 +247,16 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | [Logical expressions](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/expressions/logicalexpressions) | 0.15 | Logical operators and/or/not; generic programming knowledge. |
 | [Precedence and associativity](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/expressions/precedenceandassociativity) | 0.15 | Operator precedence rules; generic language semantics without product-specific thresholds. |
 | [Value literals and default values](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/expressions/valueliterals) | 0.15 | Literals in Q#; basic language reference. |
-| [Build state preparation circuits with sparse isometry](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chem-sparse-isometry) | 0.10 | Conceptual overview of sparse isometry technique; no indication of product configuration, limits, or troubleshooting. |
 | [Comments](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/programstructure/comments) | 0.10 | Basic syntax for comments in Q#; generic language knowledge. |
 | [Comparative expressions](https://learn.microsoft.com/en-us/azure/quantum/user-guide/language/expressions/comparativeexpressions) | 0.10 | Equality comparison expressions; basic language reference content. |
 | [Develop your skills with QDK Learning](https://learn.microsoft.com/en-us/azure/quantum/qdk-learning-overview) | 0.10 | Overview of QDK Learning courses and usage in VS Code; no product-specific limits, configs, error codes, or detailed patterns that qualify as expert knowledge. |
 | [Dirac notation](https://learn.microsoft.com/en-us/azure/quantum/concepts-dirac-notation) | 0.10 | Explains Dirac notation and its use in quantum computing; purely mathematical/conceptual, not product-configuration or troubleshooting focused. |
+| [Install and update the QDK](https://learn.microsoft.com/en-us/azure/quantum/install-overview-qdk) | 0.10 | An installation and update overview is generally a step-by-step setup guide without detailed limits, configuration parameter tables, or product-specific troubleshooting mappings. Based on the summary, it describes how to install and use the QDK tools, not expert-level constraints or decision guidance. |
 | [Learn about quantum computing and Q# with the Quantum Katas](https://learn.microsoft.com/en-us/azure/quantum/qdk-learning-katas) | 0.10 | Describes Quantum Katas as a self-paced course and how to use them; focuses on learning flow rather than detailed configuration, limits, or troubleshooting content. |
 | [Microsoft's quantum machine](https://learn.microsoft.com/en-us/azure/quantum/overview-microsoft-quantum-machine) | 0.10 | High-level overview of Microsoft's quantum machine journey and research; no concrete configuration values, limits, error codes, or product-specific technical guidance. |
 | [Multiple qubits](https://learn.microsoft.com/en-us/azure/quantum/concepts-multiple-qubits) | 0.10 | Conceptual treatment of multi-qubit states and gates; no Azure- or QDK-specific parameters, limits, or decision guidance. |
 | [Q#](https://learn.microsoft.com/en-us/azure/quantum/qsharp-overview) | 0.10 | High-level introduction to Q# and program structure; conceptual overview without detailed configuration, limits, or troubleshooting content. |
 | [Quantum entanglement](https://learn.microsoft.com/en-us/azure/quantum/concepts-entanglement) | 0.10 | Conceptual overview of entanglement and correlations; does not provide product-specific settings, limits, or troubleshooting flows. |
-| [Self-consistent field calculations and active space selection](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chem-scf-active-space) | 0.10 | Explains self-consistent field theory conceptually; not product-specific configuration or operational guidance. |
 | [The circuit editor](https://learn.microsoft.com/en-us/azure/quantum/qdk-circuit-editor) | 0.10 | Introduces the circuit editor feature and how to build/visualize circuits; appears to be a conceptual/usage overview without detailed configuration parameters, limits, or troubleshooting mappings. |
 | [The circuit visualizer](https://learn.microsoft.com/en-us/azure/quantum/circuit-diagrams-qdk-overview) | 0.10 | High-level overview of QDK circuit diagrams and interaction in VS Code; no numeric limits, configuration tables, error codes, or product-specific decision matrices. |
 | [The qubit](https://learn.microsoft.com/en-us/azure/quantum/concepts-the-qubit) | 0.10 | Conceptual explanation of qubits and single-qubit behavior; lacks product-specific configuration, limits, or troubleshooting content. |
@@ -236,4 +265,4 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | [What is quantum computing?](https://learn.microsoft.com/en-us/azure/quantum/overview-understanding-quantum-computing) | 0.10 | Conceptual explanation of quantum computing principles; no product-specific expert configuration or limits. |
 | [Contributing to the Microsoft Quantum Development Kit](https://learn.microsoft.com/en-us/azure/quantum/contributing-overview) | 0.05 | Community contribution overview for the Quantum Development Kit; process/participation guidance, not technical expert knowledge per defined categories. |
 | [Further reading](https://learn.microsoft.com/en-us/azure/quantum/further-reading-qdk) | 0.05 | Curated list of external learning resources; navigation/reference content without product-specific limits, configuration, or troubleshooting details. |
-| [QIR target profiles](https://learn.microsoft.com/en-us/azure/quantum/quantum-computing-target-profiles) | - | Appears to be an overview of QIR target profiles and hardware capabilities without detailed numeric limits, configuration tables, error codes, or decision matrices; no clear product-specific expert configuration, limits, or troubleshooting content is evident from the summary. |
+| [QIR target profiles](https://learn.microsoft.com/en-us/azure/quantum/quantum-computing-target-profiles) | - | Described as an overview of QIR target profiles and hardware capabilities. From the summary, it appears conceptual and does not clearly indicate specific numeric thresholds, configuration tables, or detailed decision matrices that would qualify as expert knowledge under the defined categories. |

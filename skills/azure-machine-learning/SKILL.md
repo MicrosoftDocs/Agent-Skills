@@ -1,9 +1,9 @@
 ---
 name: azure-machine-learning
-description: Expert knowledge for Azure Machine Learning development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using AutoML, Prompt Flow, online/batch endpoints, vector stores/RAG, or Model Catalog in Azure ML, and other Azure Machine Learning related development tasks. Not for Azure Databricks (use azure-databricks), Azure Synapse Analytics (use azure-synapse-analytics), Azure Data Science Virtual Machines (use azure-data-science-vm), Azure HDInsight (use azure-hdinsight).
+description: Expert knowledge for Azure Machine Learning development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using AutoML, online endpoints, Prompt Flow, vector stores, or Model Catalog workloads, and other Azure Machine Learning related development tasks. Not for Azure Databricks (use azure-databricks), Azure Synapse Analytics (use azure-synapse-analytics), Azure HDInsight (use azure-hdinsight), Azure Data Science Virtual Machines (use azure-data-science-vm).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Machine Learning Skill
@@ -27,12 +27,12 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshooting | L37-L65 | Diagnosing and fixing Azure ML failures and errors across pipelines, endpoints, AutoML, networking, Kubernetes, environments, data access, prompt flow, and known platform issues. |
 | Best Practices | L66-L80 | Guidance on optimizing AutoML and training, handling imbalance/overfitting, preparing data, batch/inference performance, monitoring models, and reducing Azure ML compute and cost. |
 | Decision Making | L81-L108 | Guides for planning and making migration, upgrade, networking, DR, data, compute, deployment, and monitoring decisions across Azure ML v1/v2, Fabric, Prompt Flow, and Agent Framework. |
-| Architecture & Design Patterns | L109-L114 | Designing real-time inference architectures with online endpoints and building RAG solutions using Azure ML vector stores, including deployment, scaling, and integration patterns. |
-| Limits & Quotas | L115-L124 | Limits, quotas, and availability for Azure ML: regional/sovereign support, VM SKUs, workspace soft delete, and capacity planning for managed online endpoints. |
-| Security | L125-L174 | Securing Azure ML: encryption, keys, identity/RBAC, secrets, network isolation/VNets, private endpoints, policy/compliance, and secure access to compute, storage, endpoints, and Model Catalog. |
-| Configuration | L175-L408 | Configuring Azure ML components, compute, networking, AutoML, YAML schemas, monitoring, and Prompt Flow so you can build, train, deploy, and manage ML workflows and infrastructure. |
-| Integrations & Coding Patterns | L409-L451 | Integrating Azure ML with data platforms, REST/MLflow APIs, Spark, Databricks/Synapse/Fabric, and building/debugging prompt flow/RAG tools and deployments. |
-| Deployment | L452-L481 | Deploying and operationalizing models and pipelines on Azure ML (online/batch endpoints, CI/CD, MLOps, prompt flow, RAG, HF/MLflow/ONNX), including rollout strategies and cross-workspace/registry use. |
+| Architecture & Design Patterns | L109-L113 | Designing real-time inference architectures with online endpoints and building RAG solutions using Azure ML vector stores, including deployment, scaling, and integration patterns. |
+| Limits & Quotas | L114-L123 | Regional and sovereign cloud availability, workspace retention, deployment VM SKUs, and quotas/limits to plan and scale Azure ML capacity. |
+| Security | L124-L173 | Securing Azure ML: encryption, keys, identity/RBAC, secrets, network isolation/VNets, private endpoints, policy/compliance, and secure access to compute, storage, endpoints, and Model Catalog. |
+| Configuration | L174-L407 | How to configure Azure ML components, AutoML jobs, compute, networking, datastores, deployments, monitoring, feature stores, and CLI/YAML schemas for end‑to‑end ML workflows. |
+| Integrations & Coding Patterns | L408-L450 | Integrating Azure ML with data platforms, REST/MLflow APIs, Spark, Databricks/Synapse/Fabric, and building/debugging prompt flow/RAG tools and deployments. |
+| Deployment | L451-L480 | Deploying and operationalizing models, pipelines, and prompt flow (online/batch, serverless, custom containers, CI/CD, MLOps, blue‑green, RAG, Hugging Face, ONNX, MLflow) on Azure ML |
 
 ### Troubleshooting
 | Topic | URL |
@@ -110,7 +110,6 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Plan real-time inference with Azure ML online endpoints | https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online?view=azureml-api-2 |
-| Use Azure ML vector stores for RAG architectures | https://learn.microsoft.com/en-us/azure/machine-learning/concept-vector-stores?view=azureml-api-2 |
 
 ### Limits & Quotas
 | Topic | URL |
@@ -119,7 +118,7 @@ This skill requires **network access** to fetch documentation content:
 | Understand soft delete retention for ML workspaces | https://learn.microsoft.com/en-us/azure/machine-learning/concept-soft-delete?view=azureml-api-2 |
 | Manage Azure ML resource quotas and limits | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-quotas?view=azureml-api-2 |
 | Check Azure ML feature availability by sovereign cloud | https://learn.microsoft.com/en-us/azure/machine-learning/reference-machine-learning-cloud-parity?view=azureml-api-2 |
-| Supported VM SKUs for Azure ML managed online endpoints | https://learn.microsoft.com/en-us/azure/machine-learning/reference-managed-online-endpoints-vm-sku-list?view=azureml-api-2 |
+| Supported VM SKUs for Azure ML managed endpoints | https://learn.microsoft.com/en-us/azure/machine-learning/reference-managed-online-endpoints-vm-sku-list?view=azureml-api-2 |
 | Plan capacity with Azure Machine Learning service limits | https://learn.microsoft.com/en-us/azure/machine-learning/resource-limits-capacity?view=azureml-api-2 |
 
 ### Security
@@ -287,7 +286,6 @@ This skill requires **network access** to fetch documentation content:
 | Create and manage Azure ML compute clusters | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-attach-compute-cluster?view=azureml-api-2 |
 | Configure and manage Azure ML compute in studio | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-attach-compute-studio?view=azureml-api-2 |
 | Create Azure ML compute instances for development | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-compute-instance?view=azureml-api-2 |
-| Configure and use vector indexes in Azure ML prompt flow | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-vector-index?view=azureml-api-2 |
 | Create Azure ML workspaces with ARM templates | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-workspace-template?view=azureml-api-2 |
 | Customize Azure ML compute instances with startup scripts | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-customize-compute-instance?view=azureml-api-2 |
 | Configure and use Azure ML datastores for storage access | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-datastore?view=azureml-api-2 |
@@ -311,6 +309,7 @@ This skill requires **network access** to fetch documentation content:
 | Collect and monitor Kubernetes endpoint inference logs | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-monitor-kubernetes-online-enpoint-inference-server-log?view=azureml-api-2 |
 | Configure Azure ML model performance monitoring in production | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-monitor-model-performance?view=azureml-api-2 |
 | Configure monitoring and logging for Azure ML online endpoints | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-monitor-online-endpoints?view=azureml-api-2 |
+| Configure zero-copy OneLake access in Azure ML | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-onelake-zero-copy-aml?view=azureml-api-2 |
 | Use R and RStudio on Azure ML compute instances | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-r-interactive-development?view=azureml-api-2 |
 | Configure network isolation for Azure ML registries | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-registry-network-isolation?view=azureml-api-2 |
 | Use Responsible AI dashboard tools in Azure ML | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-responsible-ai-dashboard?view=azureml-api-2 |
@@ -359,7 +358,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure attached Kubernetes clusters in Azure ML YAML | https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-compute-kubernetes?view=azureml-api-2 |
 | Attach and configure VMs via Azure ML YAML schema | https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-compute-vm?view=azureml-api-2 |
 | Configure AI Content Safety connections in AML YAML | https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-connection-ai-content-safety?view=azureml-api-2 |
-| Author AI Search connection YAML for AML | https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-connection-ai-search?view=azureml-api-2 |
+| Define AI Search connection YAML for Azure ML CLI v2 | https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-connection-ai-search?view=azureml-api-2 |
 | Configure Foundry Tools connections with Azure ML YAML | https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-connection-ai-services?view=azureml-api-2 |
 | Define API key connections via AML YAML schema | https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-connection-api-key?view=azureml-api-2 |
 | Define Azure OpenAI connections via AML YAML | https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-connection-azure-openai?view=azureml-api-2 |

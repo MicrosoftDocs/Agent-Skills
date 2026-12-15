@@ -1,41 +1,41 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
-  security: 'Securing IoT Hub, DPS, and Device Update: auth (Entra, RBAC, SAS, X.509),
-    certificates/keys, TLS/ciphers, IP/VNet/private endpoints, outbound/DLP, and security
-    best practices/policies.'
-  best-practices: Best practices for large-scale DPS provisioning, OEM device security,
-    resilient device reconnection patterns, and automatic device configuration in
-    Azure IoT Hub.
+  security: 'Securing IoT Hub, DPS, and Device Update: auth (Entra ID/RBAC, SAS, X.509),
+    certificates/keys, TLS, IP/network controls, private endpoints, and security best
+    practices/compliance.'
+  best-practices: Best practices for DPS at scale, OEM security and TLS setup, plus
+    resilient IoT Hub reconnection, connectivity health metrics, and automatic device
+    configuration.
   architecture-patterns: Design patterns for DPS lifecycle/HA/DR, VNet connectivity,
     secure device streams, and reliably persisting ordered IoT Hub events with Cosmos
     DB.
-  limits-quotas: Limits, quotas, and throttling for IoT Hub, Device Provisioning Service,
-    and Device Update, including per‑service caps, scaling behavior, and what happens
-    when limits are exceeded.
-  configuration: 'Configuring IoT Hub and DPS behavior: device/module twins, jobs,
-    messaging, routing, enrichments, protocols, IPs/endpoints, Device Update manifests,
-    file upload, and monitoring settings.'
-  integrations: 'Device-to-cloud integration patterns: DPS provisioning (HTTPS/MQTT,
-    symmetric/X.509/TPM), IoT Hub messaging, twins, direct methods, file upload, modules,
-    bulk ops, and protocol usage.'
-  troubleshooting: 'Diagnosing and fixing IoT Hub, DPS, and Device Update issues:
-    connectivity, routing, provisioning errors, error codes, and collecting/using
-    device and service diagnostic logs.'
+  limits-quotas: 'IoT Hub and related services limits: quotas, throttling, DPS constraints,
+    Device Update caps, supported protocols, and required network ports for connectivity.'
+  integrations: Patterns and code samples for provisioning devices with DPS and connecting
+    to IoT Hub over MQTT/HTTPS/AMQP, plus using SDKs for twins, direct methods, C2D
+    messages, file upload, jobs, and device update.
+  troubleshooting: 'Diagnosing and fixing IoT Hub, DPS, and Device Update errors:
+    connectivity, routing, proxy/storage issues, error codes, and collecting/using
+    logs and diagnostics.'
+  configuration: Configuring IoT Hub, DPS, MQTT v5, device/module twins, jobs, messaging,
+    routing, enrichments, file upload, Device Update manifests, IPs, endpoints, and
+    monitoring settings.
   deployment: 'Deploying and updating IoT devices and IoT Hub: Device Update setup/agents,
     delta/image/package updates, failover, platform support, migrations, and job scheduling.'
-  decision-making: Guidance for choosing IoT Hub vs alternatives, DR usage, routing
-    options, C2D/D2C patterns, pricing and tiers, and methods for monitoring device
-    connections.
+  decision-making: Guidance for choosing IoT Hub vs alternatives, DR usage, routing/Event
+    Grid, C2D/D2C patterns, tiers/sizing, pricing, connection monitoring, and classic
+    vs MQTT v5 limits.
 skill_description: Expert knowledge for Azure IoT Hub development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  using IoT Hub/DPS provisioning, device twins, routing, direct methods, or Device
-  Update workloads, and other Azure IoT Hub related development tasks. Not for Azure
-  IoT (use azure-iot), Azure IoT Central (use azure-iot-central), Azure IoT Edge (use
-  azure-iot-edge), Azure IoT Operations (use azure-iot-operations).
-use_when: Use when using IoT Hub/DPS provisioning, device twins, routing, direct methods,
-  or Device Update workloads, and other Azure IoT Hub related development tasks.
+  using DPS provisioning, MQTT/AMQP device connections, twins/methods/C2D, routing
+  to Cosmos DB, or Device Update, and other Azure IoT Hub related development tasks.
+  Not for Azure IoT (use azure-iot), Azure IoT Central (use azure-iot-central), Azure
+  IoT Edge (use azure-iot-edge), Azure IoT Operations (use azure-iot-operations).
+use_when: Use when using DPS provisioning, MQTT/AMQP device connections, twins/methods/C2D,
+  routing to Cosmos DB, or Device Update, and other Azure IoT Hub related development
+  tasks.
 confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use azure-iot-central),
   Azure IoT Edge (use azure-iot-edge), Azure IoT Operations (use azure-iot-operations).
 ---
@@ -43,35 +43,97 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 
 ## Summary
 
-- **Total Pages**: 193
-- **Fetched**: 193
+- **Total Pages**: 203
+- **Fetched**: 203
 - **Fetch Failed**: 0
-- **Classified**: 127
-- **Unclassified**: 66
+- **Classified**: 134
+- **Unclassified**: 69
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 193
-- **Deleted Pages**: 0
+- **New Pages**: 11
+- **Updated Pages**: 24
+- **Unchanged**: 168
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-iot-hub/azure-iot-hub.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 3 | 1.6% |
-| best-practices | 4 | 2.1% |
-| configuration | 28 | 14.5% |
-| decision-making | 9 | 4.7% |
-| deployment | 11 | 5.7% |
-| integrations | 21 | 10.9% |
-| limits-quotas | 3 | 1.6% |
-| security | 35 | 18.1% |
-| troubleshooting | 13 | 6.7% |
-| *(Unclassified)* | 66 | 34.2% |
+| architecture-patterns | 3 | 1.5% |
+| best-practices | 6 | 3.0% |
+| configuration | 29 | 14.3% |
+| decision-making | 10 | 4.9% |
+| deployment | 11 | 5.4% |
+| integrations | 22 | 10.8% |
+| limits-quotas | 4 | 2.0% |
+| security | 34 | 16.7% |
+| troubleshooting | 15 | 7.4% |
+| *(Unclassified)* | 69 | 34.0% |
 
 ## Changes
+
+### New Pages
+
+- [Overview](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-overview)
+- [Get started](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-get-started)
+- [Configure an MQTT v5 hub](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-cloud-setup)
+- [Configure custom topics](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-custom-topics)
+- [MQTT v3.1.1 support (classic)](https://learn.microsoft.com/en-us/azure/iot-hub/iot-mqtt-connect-to-iot-hub)
+- [MQTT v5 support (preview)](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-capabilities)
+- [Connect a device using MQTT v5 (preview)](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-device-setup)
+- [Monitor device connectivity health](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-monitor-device-connectivity-health)
+- [Update root certificate in national clouds](https://learn.microsoft.com/en-us/azure/iot-hub/update-root-certificate-national-clouds)
+- [Investigate with Azure MCP Server](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-troubleshoot-mcp)
+- [Prepare telemetry for agents and analytics](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-agent-ready-data)
+
+### Updated Pages
+
+- [DPS terminology](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-service)
+  - Updated: 2025-08-07T08:00:00.000Z → 2026-11-17T20:56:00.000Z
+- [TLS support](https://learn.microsoft.com/en-us/azure/iot-dps/tls-support)
+  - Updated: 2025-02-12T18:03:00.000Z → 2026-12-04T23:11:00.000Z
+- [Manage enrollments](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-manage-enrollments)
+  - Updated: 2025-08-11T08:00:00.000Z → 2026-11-17T20:56:00.000Z
+- [Manage linked IoT hubs](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-manage-linked-iot-hubs)
+  - Updated: 2026-07-29T22:37:00.000Z → 2026-11-10T06:18:00.000Z
+- [DPS FAQ](https://learn.microsoft.com/en-us/azure/iot-dps/dps-faq)
+  - Updated: 2026-05-21T19:52:00.000Z → 2026-11-24T18:15:00.000Z
+- [What's new?](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-what-is-new)
+  - Updated: 2026-10-06T17:12:00.000Z → 2026-11-17T20:56:00.000Z
+- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-faq)
+  - Updated: 2026-10-05T17:12:00.000Z → 2026-11-17T20:56:00.000Z
+- [Choose the right IoT Hub tier](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-scaling)
+  - Updated: 2025-03-20T08:00:00.000Z → 2026-11-17T20:56:00.000Z
+- [Quotas and throttling](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-quotas-throttling)
+  - Updated: 2025-05-27T22:04:00.000Z → 2026-11-17T20:56:00.000Z
+- [Understand IoT Hub endpoints](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-endpoints)
+  - Updated: 2026-08-06T22:11:00.000Z → 2026-11-17T20:56:00.000Z
+- [Transport Layer Security (TLS) support](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-tls-support)
+  - Updated: 2026-07-29T22:37:00.000Z → 2026-11-10T06:18:00.000Z
+- [Perform manual failover](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-manual-failover)
+  - Updated: 2026-05-06T06:11:00.000Z → 2026-12-08T23:12:00.000Z
+- [Resource Manager template](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-sdks)
+  - Updated: 2026-09-22T08:00:00.000Z → 2026-11-11T06:19:00.000Z
+- [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/iot-hub/policy-reference)
+  - Updated: 2024-02-06T18:05:00.000Z → 2026-05-06T06:11:00.000Z
+- [Self-sign script for external CSR](https://learn.microsoft.com/en-us/azure/iot-hub/reference-self-sign-script)
+  - Updated: 2026-10-05T17:12:00.000Z → 2026-11-17T20:56:00.000Z
+- [Monitoring data reference](https://learn.microsoft.com/en-us/azure/iot-hub/monitor-iot-hub-reference)
+  - Updated: 2026-04-06T22:10:00.000Z → 2026-11-17T20:56:00.000Z
+- [IoT Service SDKs](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-sdks)
+  - Updated: 2026-09-22T08:00:00.000Z → 2026-11-11T06:19:00.000Z
+- [Route device-to-cloud messages to Azure services](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-messages-d2c)
+  - Updated: 2025-08-26T17:10:00.000Z → 2026-11-17T20:56:00.000Z
+- [Add queries to message routes](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-routing-query-syntax)
+  - Updated: 2025-05-27T22:04:00.000Z → 2026-11-17T20:56:00.000Z
+- [Create and read IoT Hub messages](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-messages-construct)
+  - Updated: 2026-08-06T22:11:00.000Z → 2026-11-17T20:56:00.000Z
+- *...and 4 more*
+
+### Deleted Pages
+
+- ~~MQTT support~~ (https://learn.microsoft.com/en-us/azure/iot-hub/iot-mqtt-connect-to-iot-hub)
 
 ## Classified Pages
 
@@ -79,18 +141,19 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 |-----------|------|------------|--------|
 | [Device Update limits](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-limits) | limits-quotas | 0.95 | Explicitly about limits for Device Update operations and SKU adjustability; contains numeric limits and whether they’re support-adjustable. |
 | [Error messages](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-error-codes) | troubleshooting | 0.95 | The page is a catalog of Device Update error codes from multiple components (agent, Delivery Optimization, content service). It provides specific error codes and their meanings, which is core troubleshooting knowledge unique to this product. |
-| [Quotas and throttling](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-quotas-throttling) | limits-quotas | 0.95 | Explicitly about limits and throttling; this dev guide contains numeric quotas, per-SKU limits, and throttling rules that are not generally known without the doc. |
+| [Quotas and throttling](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-quotas-throttling) | limits-quotas | 0.95 | This article explicitly describes IoT Hub limits and throttling. Such pages contain exact numeric quotas (daily messages, operations per second, message size limits) and behavior under throttling, which are classic limits-quotas expert knowledge. |
 | [Troubleshoot proxy updates](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-proxy-update-troubleshooting) | troubleshooting | 0.95 | The article focuses on troubleshooting errors when importing proxy updates, and the summary states it includes a table of error messages with troubleshooting steps. This matches the troubleshooting pattern of error message → cause → resolution with product-specific details. |
 | [Import manifest](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/import-schema) | configuration | 0.90 | Describes the JSON schema for import manifests; will include field names, types, and constraints—classic configuration reference. |
+| [Investigate with Azure MCP Server](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-troubleshoot-mcp) | troubleshooting | 0.90 | The page describes IoT Hub-specific MCP tools and how to use them to investigate missing telemetry, throttling, routing latency, and identity problems. It is organized around symptoms and uses product-specific diagnostic tooling and observations, fitting the troubleshooting category. |
+| [MQTT v5 support (preview)](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-capabilities) | decision-making | 0.90 | This article compares connection profiles and lists MQTT v5 capabilities, preview limitations, and availability. Such comparison content typically includes capability matrices, limits, and guidance on when to choose each profile, which is expert decision-making knowledge. |
 | [Troubleshoot device updates](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/troubleshoot-device-update) | troubleshooting | 0.90 | The page is explicitly a troubleshooting guide for Device Update for Azure IoT Hub, organized around common issues and their resolutions. It likely maps specific symptoms and product-specific behaviors to causes and fixes, which are not generally known from training data. |
 | [Troubleshoot error codes](https://learn.microsoft.com/en-us/azure/iot-hub/troubleshoot-error-codes) | troubleshooting | 0.90 | Maps specific IoT Hub error codes to causes and fixes, which is classic symptom→cause→solution troubleshooting content. |
 | [Troubleshoot storage-related errors when importing updates](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/troubleshoot-storage) | troubleshooting | 0.90 | Centered on a specific error message and step-by-step resolution using Storage Blob Data Contributor role; clear symptom → cause → solution mapping. |
-| [Choose the right IoT Hub tier](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-scaling) | decision-making | 0.85 | Scaling article for choosing tier and size; typically includes throughput limits, message quotas, and feature availability per SKU, guiding capacity and tier selection decisions. |
+| [Choose the right IoT Hub tier](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-scaling) | decision-making | 0.85 | The scaling article explicitly helps choose tier and size, and typically includes comparison tables, daily message allowances, partition guidance, and tier/unit scaling procedures. These quantified trade-offs and recommendations are expert decision-making guidance. |
 | [Configuration file](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-configuration-file) | configuration | 0.85 | Configuration-file article for adu-config.json will list specific setting names, allowed values, and possibly defaults that the agent reads and reports; this is product-specific configuration detail not generally known from training. |
 | [Network security](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/network-security) | security | 0.85 | Explains service tags and private endpoints usage; includes product-specific network security settings and constraints (like public access requirement). |
 | [Troubleshooting DPS](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-troubleshoot-dps) | troubleshooting | 0.85 | Explicit troubleshooting article for DPS provisioning; such pages list specific error codes/messages (attestation, registration failures) and map them to causes and resolutions, which is product-specific troubleshooting knowledge. |
 | [Update manifest](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/update-manifest) | configuration | 0.85 | Describes update manifest data structure sent to devices; includes JSON fields and semantics specific to Device Update. |
-| [Add queries to message routes](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-routing-query-syntax) | configuration | 0.80 | Defines IoT Hub-specific query syntax and patterns for routing; includes operators, fields, and examples that are product-specific configuration knowledge. |
 | [Apt manifest](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-apt-manifest) | configuration | 0.80 | Describes apt manifest JSON for the apt update handler; includes required fields and structure unique to this handler. |
 | [Best practices for large-scale IoT device deployments](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-deploy-at-scale) | best-practices | 0.80 | Explicitly a best-practices article with DPS- and IoT Hub–specific patterns and sample code for scaling to millions of devices, tied to service and subscription limits. |
 | [Compare IoT Hub and Event Hubs](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-compare-event-hubs) | decision-making | 0.80 | Comparison article explicitly focuses on when to use IoT Hub vs Event Hubs, including functional differences, supported protocols, and use cases; such guidance helps choose between services and typically includes decision criteria beyond generic concepts. |
@@ -98,24 +161,32 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 | [Configure IP filtering](https://learn.microsoft.com/en-us/azure/iot-dps/iot-dps-ip-filtering) | security | 0.80 | IP filter feature is a security control; such pages typically list rule formats, priority behavior, allow/deny semantics, and configuration parameters unique to DPS, matching product-specific security settings. |
 | [Configure IP filtering](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-ip-filtering) | security | 0.80 | Covers IP filter rule semantics and behavior for allowing/denying IPv4 ranges, which are concrete security configuration details. |
 | [Configure access control roles for Device Update resources](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/configure-access-control-device-update) | security | 0.80 | Shows how to grant access to Device Update account/instance and IoT hub using RBAC; includes specific roles and scopes. |
+| [Configure custom topics](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-custom-topics) | configuration | 0.80 | Configuring custom topic groups and templates requires specific parameter names, allowed patterns, and validation behavior. This is detailed, product-specific configuration information, matching the configuration sub-skill. |
 | [Configure file upload](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-configure-file-upload) | configuration | 0.80 | Details associating storage accounts/containers and enabling file upload; includes specific settings and behaviors (SAS URIs, containers) unique to IoT Hub. |
 | [Configure private endpoints](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/configure-private-endpoints) | security | 0.80 | How-to configure private endpoints for Device Update; includes specific network/security configuration steps and parameters. |
+| [Connect a device using MQTT v5 (preview)](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-device-setup) | integrations | 0.80 | The device setup article shows how to use the unified .NET or C SDK with DPS and MQTT v5, including specific connection parameters, topic usage, and telemetry publishing patterns. These are product-specific integration and coding patterns, fitting the integrations category. |
+| [DPS FAQ](https://learn.microsoft.com/en-us/azure/iot-dps/dps-faq) | limits-quotas | 0.80 | FAQ pages for Azure services typically include concrete, product-specific limits (for example, maximum enrollments per DPS instance, rate limits, supported key sizes, or certificate constraints). These are expert details not generally known from training and fit the limits-quotas category. |
 | [Data encryption for Device Update for IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-data-encryption) | security | 0.80 | Details encryption at rest/in transit and customer-managed keys; includes product-specific key usage and configuration behavior. |
 | [Diagnostic features](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-diagnostics) | troubleshooting | 0.80 | Covers deployment error codes, remote log collection, and Agent Check; includes error code meanings and diagnostic flows. |
+| [MQTT v3.1.1 support (classic)](https://learn.microsoft.com/en-us/azure/iot-hub/iot-mqtt-connect-to-iot-hub) | integrations | 0.80 | Guidance on using MQTT with IoT Hub’s classic profile includes specific topics, authentication parameters, message-size constraints, and SDK usage patterns unique to IoT Hub. These are concrete integration and protocol configuration details, matching the integrations sub-skill. |
 | [Manage device identities](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-identity-registry) | security | 0.80 | Dev guide for identity registry; includes device/module identity properties, authentication credential handling, and bulk import/export operations—core IAM configuration for IoT Hub. |
+| [Monitoring data reference](https://learn.microsoft.com/en-us/azure/iot-hub/monitor-iot-hub-reference) | configuration | 0.80 | A monitoring data reference typically lists specific IoT Hub metrics, dimensions, and log categories with names and meanings. These are detailed configuration/telemetry parameters unique to IoT Hub monitoring, which an LLM wouldn’t know from general training. |
 | [Pricing examples](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-pricing) | decision-making | 0.80 | Explains how features are metered as messages with worked examples; supports SKU and usage planning decisions with quantified trade-offs. |
 | [Shared access signatures](https://learn.microsoft.com/en-us/azure/iot-hub/authenticate-authorize-sas) | security | 0.80 | Covers SAS token formats, scopes, and key usage specific to IoT Hub devices and services, which are detailed security/auth configuration mechanics. |
+| [Transport Layer Security (TLS) support](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-tls-support) | security | 0.80 | The page contains product-specific TLS guidance, including retirement dates for TLS 1.0/1.1, supported/unsupported cipher suites, and requirements for device validation. These are concrete security configuration details unique to Azure IoT Hub, not generic TLS concepts. |
 | [Troubleshoot device connectivity](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-troubleshoot-connectivity) | troubleshooting | 0.80 | Focused on monitoring and troubleshooting device connectivity issues. Such pages typically map specific connectivity symptoms to causes and resolutions, and reference IoT Hub–specific diagnostics (Azure Monitor, metrics, logs). This aligns with the troubleshooting sub-skill: symptom → diagnosis → solution with product-specific tools and guidance. |
 | [Troubleshoot message routing](https://learn.microsoft.com/en-us/azure/iot-hub/troubleshoot-message-routing) | troubleshooting | 0.80 | Focused on diagnosing routing failures with specific checks and resolutions, which are product-specific troubleshooting flows. |
 | [Understand cloud-to-device guidance](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-c2d-guidance) | decision-making | 0.80 | Guidance on when to use direct methods, desired properties, or C2D messages; product-specific decision criteria for different C2D scenarios. |
 | [Understand device twins](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-device-twins) | configuration | 0.80 | Dev guide for device twins with behaviors, fields, and constraints; product-specific twin structure and usage patterns. |
 | [Understand device-to-cloud guidance](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-d2c-guidance) | decision-making | 0.80 | Explicit guidance on when to use messages, reported properties, or file upload; product-specific decision criteria for different scenarios. |
+| [Update root certificate in national clouds](https://learn.microsoft.com/en-us/azure/iot-hub/update-root-certificate-national-clouds) | security | 0.80 | The article provides detailed, product-specific certificate migration steps for national clouds, including which DigiCert roots to trust, endpoint behavior, and how to move without downtime. These are concrete security and certificate configuration instructions unique to IoT Hub/DPS. |
 | [Upgrade an IoT hub](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-upgrade) | decision-making | 0.80 | Explains basic vs standard tiers, sizes, and ways to scale with message limits per day; provides concrete tier selection and upgrade guidance with quantitative trade-offs. |
 | [Use HTTPS protocol with X.509 certificates](https://learn.microsoft.com/en-us/azure/iot-dps/iot-dps-https-x509-support) | integrations | 0.80 | Demonstrates DPS X.509 provisioning over HTTPS with cURL, including DPS-specific REST API parameters and certificate handling. |
 | [Use HTTPS protocol with symmetric keys](https://learn.microsoft.com/en-us/azure/iot-dps/iot-dps-https-sym-key-support) | integrations | 0.80 | Shows raw HTTPS calls (via cURL) to DPS using symmetric keys, including exact REST endpoints, headers, and body fields unique to DPS. |
 | [Control access to DPS with Microsoft Entra ID (preview)](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-control-access-dps-azure-ad) | security | 0.78 | Page focuses on securing Azure IoT Hub Device Provisioning Service using Microsoft Entra ID and Azure RBAC, likely listing specific roles, permissions, and scope configurations that are product-specific and not purely conceptual. |
 | [MQTT support](https://learn.microsoft.com/en-us/azure/iot-dps/iot-mqtt-connect-to-iot-dps) | integrations | 0.78 | The page gives product-specific MQTT connection details for Azure IoT DPS, including supported endpoints, TLS-only ports (no insecure 1883), protocol behaviors that differ from the MQTT 3.1.1 standard, and DPS-specific topic/connection requirements. These are concrete integration and protocol-usage details unique to this service, not just conceptual MQTT guidance. |
 | [Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/iot-hub/authenticate-authorize-azure-ad) | security | 0.78 | Page is focused on how Azure IoT Hub uses Microsoft Entra ID and Azure RBAC to authenticate and authorize access. Such docs typically include specific RBAC role names, scope guidance, and product-specific authorization patterns (for example, which roles or permissions are required to create device identities or invoke direct methods). These are security-configuration details that go beyond generic concepts and qualify as expert knowledge for the 'security' sub-skill. |
+| [Configure an MQTT v5 hub](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-cloud-setup) | configuration | 0.75 | A hub configuration article that links IoT Hub to ADR and DPS will contain specific settings, resource names, and configuration options (for example, namespace bindings, identity mapping settings). These are product-specific configuration details that fit the configuration category. |
 | [Configure verified CA certificates](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-verify-certificates) | security | 0.75 | Describes DPS-specific process for uploading and verifying CA certificates, including proof-of-possession steps and security behavior. |
 | [Device configuration best practices](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-configuration-best-practices) | best-practices | 0.75 | Explicit best-practices article with product-specific guidance for roles and lifecycle operations; likely includes concrete patterns and gotchas for IoT Hub automatic configurations. |
 | [Get started with device twins](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-device-twins) | integrations | 0.75 | Shows how to implement device and backend code for twins; includes SDK APIs and patterns unique to IoT Hub device twin integration. |
@@ -126,50 +197,47 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 | [Roll device certificates](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-roll-certificates) | security | 0.75 | Explains DPS-specific procedures and considerations for rolling X.509 certificates as a security practice. |
 | [Third-party X.509 certificates](https://learn.microsoft.com/en-us/azure/iot-hub/authenticate-authorize-x509) | security | 0.75 | Describes IoT Hub-specific use of CA-signed X.509 certs for device auth, including certificate handling patterns unique to the service. |
 | [Understand module twins](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-module-twins) | configuration | 0.75 | Explains module twin limits (up to 50 per device) and structure; product-specific configuration and behavior for module-level state management. |
-| [Monitoring data reference](https://learn.microsoft.com/en-us/azure/iot-hub/monitor-iot-hub-reference) | configuration | 0.74 | The monitoring reference page for Azure IoT Hub typically enumerates all available metrics, dimensions, and diagnostic log categories with their exact names, units, and sometimes value ranges. These are product-specific configuration and telemetry surface details (for example, metric names, dimensions, and log categories used when configuring alerts, dashboards, and diagnostics) that an LLM is unlikely to know reliably from training. This fits the configuration category best because it is essentially a catalog of monitoring-related configuration surfaces rather than general best practices or conceptual guidance. |
 | [AMQP support](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-amqp-support) | integrations | 0.70 | AMQP support article typically details connection strings, endpoint URIs, SAS token usage, and AMQP-specific settings for IoT Hub, which are product-specific integration patterns. |
+| [Add queries to message routes](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-routing-query-syntax) | configuration | 0.70 | A routing query language is a product-specific configuration surface. Such pages typically define exact query operators, property names, functions, and syntax rules unique to IoT Hub routing, which are not generic SQL knowledge. This fits configuration because it describes how to configure routing filters via a specific query language. |
 | [Agent status API](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-agent-status) | integrations | 0.70 | Describes a device-side status API with specific states, likely function signatures and parameters for on-device coordination; this is a product-specific API/integration pattern rather than generic concepts. |
 | [Automatically migrate an IoT hub using CLI](https://learn.microsoft.com/en-us/azure/iot-hub/migrate-hub-state-cli) | deployment | 0.70 | Describes product-specific migration flow (regions, tiers, configurations) using IoT Hub state CLI; includes constraints and steps unique to IoT Hub deployment/migration. |
 | [Azure IoT Hub extension for Visual Studio Code](https://learn.microsoft.com/en-us/azure/iot-hub/reference-iot-hub-extension) | configuration | 0.70 | Reference for extension commands, settings, and capabilities, which are concrete configuration/integration details for development tooling. |
-| [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/iot-hub/policy-reference) | security | 0.70 | Lists specific policy definitions, names, and versions for IoT Hub, which are detailed security/compliance configuration references. |
 | [Bulk import and export IoT devices](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-bulk-identity-mgmt) | integrations | 0.70 | Uses .NET service SDK sample for bulk identity operations; likely includes specific API calls, parameters, and file formats unique to IoT Hub identity registry. |
 | [Capture trace logs](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-collect-device-logs) | troubleshooting | 0.70 | Shows how to enable and capture low-level logs in IoT device SDKs with product-specific logging options, used for troubleshooting. |
-| [Choose a device communication protocol](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-protocols) | configuration | 0.70 | Lists supported protocols and required port numbers per protocol and feature, which are concrete configuration requirements unique to IoT Hub. |
 | [Components enumerator](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/components-enumerator) | integrations | 0.70 | Example implementation of a component enumerator for proxy updates; likely includes concrete code patterns and handler parameters unique to Device Update. |
 | [Configure managed identities](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-managed-identity) | security | 0.70 | Explains how to configure system- and user-assigned managed identities for routing, file upload, and bulk operations, including product-specific wiring to other services. |
 | [Control access to DPS with SAS](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-control-access) | security | 0.70 | Describes DPS authentication with SAS/security tokens, including specific permissions for Service and Device REST APIs; this is product-specific security configuration. |
 | [Create a TPM individual enrollment with DPS service SDK](https://learn.microsoft.com/en-us/azure/iot-dps/quick-enroll-device-tpm) | integrations | 0.70 | Uses DPS service SDK to create TPM individual enrollments; contains DPS-specific API calls and parameter usage. |
 | [Create a log collection operation](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-log-collection) | troubleshooting | 0.70 | Explains initiating log operations and accessing logs in Blob storage; product-specific diagnostic workflow and configuration. |
 | [Create an X.509 enrollment group with DPS service SDK](https://learn.microsoft.com/en-us/azure/iot-dps/quick-enroll-device-x509) | integrations | 0.70 | Shows using Azure IoT service SDK to create X.509 enrollment groups; includes DPS-specific API/SDK parameters and configuration. |
-| [Create and read IoT Hub messages](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-messages-construct) | configuration | 0.70 | The page describes the exact structure and required/optional fields of IoT Hub device-to-cloud and cloud-to-device messages across protocols. This includes product-specific message properties, system vs application properties, and how they must be constructed for interoperability, which are configuration-level details unique to Azure IoT Hub rather than generic messaging concepts. |
+| [Create and read IoT Hub messages](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-messages-construct) | configuration | 0.70 | Message format docs for IoT Hub usually specify required headers, system properties, payload structure, and protocol-specific constraints. These are product-specific configuration details (which properties must be set, allowed values, how cloud-to-device and device-to-cloud messages are structured) that go beyond generic messaging concepts. |
 | [Create and upload certificates for testing](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs) | security | 0.70 | Step-by-step creation of root/subordinate/client certs and upload to IoT Hub, with concrete commands and formats that are product-specific security configuration. |
-| [DPS FAQ](https://learn.microsoft.com/en-us/azure/iot-dps/dps-faq) | limits-quotas | 0.70 | FAQ pages for Azure services typically include concrete service behaviors and numeric constraints (for example, enrollment limits, throttling rates, regional constraints) that are not obvious from general training data; DPS FAQs are known to document such limits and edge-case behaviors. |
 | [Deploy an update](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/deploy-update) | deployment | 0.70 | The page describes how to deploy updates via Azure Device Update for IoT Hub using portal and CLI, and includes product-specific deployment behavior such as the new 2026-06-01 data plane API version, scheduled retirement dates for older versions, and the download security option (HTTPS default vs HTTP) per deployment. These are concrete, product-specific deployment details and constraints that go beyond generic knowledge. |
 | [Deploy delta updates](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/deploy-delta-updates) | deployment | 0.70 | Covers generating delta files with DiffGen or Yocto, importing, and deploying via Device Update; includes product-specific deployment workflow and tooling details that qualify as deployment expertise. |
 | [Device Update Supported Platforms](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/support) | deployment | 0.70 | Supported platforms article typically includes matrices of operating systems, versions, and support states (GA/preview), which are product-specific deployment/support constraints not inferable from general knowledge. |
 | [Find missing devices with Agent Check](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-agent-check) | troubleshooting | 0.70 | The page is explicitly about using the Device Update agent check feature to find, diagnose, and fix devices missing from a Device Update for IoT Hub instance. This strongly suggests a symptom → diagnosis → resolution flow, likely including specific error messages or diagnostic steps unique to this product. That aligns with the troubleshooting sub-skill definition and constitutes expert knowledge beyond generic debugging advice. |
+| [Frequently asked questions](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-faq) | troubleshooting | 0.70 | This FAQ focuses on how new IoT Hub updates apply to deployments, including scale and troubleshooting. Such FAQs commonly list specific error messages, migration caveats, and operational gotchas tied to new features, which are product-specific troubleshooting knowledge. |
 | [Get started with device management](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-device-management) | integrations | 0.70 | Shows backend and device app working together with direct methods; includes method names, payload schemas, and call patterns specific to IoT Hub device management. |
 | [Invoke direct methods on a device](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-direct-methods) | configuration | 0.70 | Dev guide for direct methods including request/response semantics and constraints; contains IoT Hub-specific behavior and configuration details. |
-| [MQTT support](https://learn.microsoft.com/en-us/azure/iot-hub/iot-mqtt-connect-to-iot-hub) | integrations | 0.70 | Protocol-specific guidance for MQTT with IoT Hub typically includes exact connection endpoints, topic formats, username/password patterns, and feature constraints unique to IoT Hub, which are integration details not generally known. |
 | [Manage allocation policies](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-use-allocation-policies) | configuration | 0.70 | Details how to use and manage built-in and custom allocation policies in DPS; includes configuration options specific to DPS. |
 | [Manage disenrollment](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-revoke-device-access-portal) | security | 0.70 | Focuses on revoking device access when SAS tokens or X.509 certs are compromised; such docs typically include specific DPS enrollment states, disable/delete behaviors, and portal/API options that are product-specific security configurations. |
-| [Manage enrollments](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-manage-enrollments) | configuration | 0.70 | Portal how-to for managing individual and group enrollments; includes DPS enrollment configuration options and fields. |
 | [Manually migrate an IoT hub using ARM](https://learn.microsoft.com/en-us/azure/iot-hub/migrate-hub-arm) | deployment | 0.70 | Covers manual migration using portal, ARM templates, and SDKs with IoT Hub-specific constraints (naming, subscriptions, regions); deployment/migration-focused expert guidance. |
 | [Monitor device connection status](https://learn.microsoft.com/en-us/azure/iot-hub/monitor-device-connection-state) | decision-making | 0.70 | Compares Event Grid, heartbeat, and other options with concrete pros/cons and limitations to help select an approach; product-specific decision guidance rather than generic concepts. |
+| [Monitor device connectivity health](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-monitor-device-connectivity-health) | best-practices | 0.70 | The article goes beyond concepts and provides product-specific guidance on interpreting IoT Hub and DPS metrics, distinguishing normal reconnection patterns from real outages, and using Azure Monitor workbooks and alerts. These are actionable, IoT Hub–specific monitoring and operational recommendations rather than generic theory. |
 | [Monitoring data reference](https://learn.microsoft.com/en-us/azure/iot-dps/monitor-iot-dps-reference) | troubleshooting | 0.70 | A monitoring data reference for Azure IoT Hub Device Provisioning Service typically lists specific metrics, log categories, and diagnostic signals used to detect and troubleshoot issues. These product-specific monitoring fields and their meanings are expert knowledge not generally known from training and are used in symptom→diagnosis workflows, fitting the troubleshooting sub-skill best among the available categories. |
 | [Multi-step updates](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-multi-step-updates) | configuration | 0.70 | Explains inline and reference steps in manifest schema v4; implies specific manifest fields and step configuration details. |
 | [Prepare for root key rotation](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-rootkey) | security | 0.70 | Root key rotation guidance is security-specific and likely includes product-specific procedures, timing, and configuration requirements for Device Update keys, which are not generic security concepts. |
+| [Prepare telemetry for agents and analytics](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-agent-ready-data) | configuration | 0.70 | Describes configuring device type references, route schema references, and standardized payload formats. These are specific configuration mechanisms and parameters for IoT Hub telemetry, likely including field names and formats that downstream services expect, which qualify as expert configuration knowledge. |
 | [Read device-to-cloud messages from the built-in endpoint](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-messages-read-builtin) | integrations | 0.70 | Explains using the Event Hubs-compatible messages/events endpoint with specific behaviors and routing interactions, which are product-specific integration patterns. |
 | [Region mapping for scan and failover](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-region-mapping) | deployment | 0.70 | Region mapping for BCDR; will contain specific region-to-region mappings and processing behavior for imports, which are deployment-specific constraints. |
 | [Regulatory compliance controls by Azure Policy](https://learn.microsoft.com/en-us/azure/iot-hub/security-controls-policy) | security | 0.70 | Lists built-in Azure Policy definitions and control mappings for IoT Hub, which are detailed compliance/security configuration references. |
-| [Route device-to-cloud messages to Azure services](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-messages-d2c) | configuration | 0.70 | Dev guide for message routing including endpoint types and routing behavior; likely includes product-specific settings and constraints for routing configuration. |
 | [Secure your Azure IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/secure-azure-iot-hub) | security | 0.70 | The page focuses on securing Azure IoT Hub deployments and likely includes product-specific security recommendations (for example, use of particular authentication methods, key/identity management patterns, and IoT Hub–specific configuration guidance). These are concrete, service-specific security practices rather than generic security theory, fitting the security sub-skill. While the summary is high level, the article’s stated purpose is detailed best practices for protecting IoT Hub, which typically includes expert configuration and access control guidance. |
 | [Security](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-security) | security | 0.70 | Describes secure workflow, signing, and trust chain for updates; product-specific security model and mechanisms. |
 | [Security practices for device manufacturers](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-device-oem-security-practices) | best-practices | 0.70 | Summarizes recommended security practices for manufacturers preparing devices for DPS; product-specific security best-practices guidance. |
-| [Self-sign script for external CSR](https://learn.microsoft.com/en-us/azure/iot-hub/reference-self-sign-script) | security | 0.70 | Provides a concrete PowerShell script using OpenSSL to generate a root CA and private key for test CSR self-signing. This is product-specific security configuration guidance with exact commands and parameters, which qualifies as expert security knowledge. |
+| [Self-sign script for external CSR](https://learn.microsoft.com/en-us/azure/iot-hub/reference-self-sign-script) | security | 0.70 | The page provides a specific PowerShell script and OpenSSL usage to create a root CA and private key for test purposes in the Azure Device Registry context. This is concrete, product-related certificate handling guidance, fitting security-focused configuration rather than generic scripting. |
 | [Send cloud-to-device messages](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-cloud-to-device-messaging) | integrations | 0.70 | Shows device and backend apps using IoT SDKs for C2D messaging; includes API usage and parameters specific to IoT Hub messaging queues. |
-| [TLS support](https://learn.microsoft.com/en-us/azure/iot-dps/tls-support) | security | 0.70 | Documents TLS protocol versions supported by DPS and best practices for secure connections; product-specific security configuration. |
-| [Transport Layer Security (TLS) support](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-tls-support) | security | 0.70 | The page is about TLS support for IoT Hub and includes specific information such as retirement dates for TLS 1.0/1.1, which cipher suites are no longer supported, and which strong cipher suites are allowed. These are product-specific security configuration details that change over time and are unlikely to be fully known from training data. This fits the security sub-skill type, as it provides concrete, service-specific TLS configuration and compliance requirements. |
+| [TLS support](https://learn.microsoft.com/en-us/azure/iot-dps/tls-support) | best-practices | 0.70 | TLS support page focuses on secure usage of TLS with DPS, including protocol versions supported and product-specific guidance for using TLS 1.3 with DPS and IoT Hub. This is concrete, DPS-specific security and configuration advice rather than generic TLS theory, fitting best-practices more than pure security because it emphasizes recommended usage patterns. |
+| [Understand IoT Hub endpoints](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-endpoints) | configuration | 0.70 | An endpoints article for IoT Hub will list specific endpoint URIs, paths, and which features are available per tier. These are product-specific configuration details about how to connect devices and services, fitting the configuration category. |
 | [Understand file upload](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-file-upload) | configuration | 0.70 | Dev guide for file upload feature; includes behavior, endpoints, and constraints specific to IoT Hub file upload configuration and usage. |
 | [Understand job scheduling](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-jobs) | configuration | 0.70 | Dev guide for jobs; typically details job properties, scheduling parameters, and constraints for bulk operations—product-specific configuration semantics. |
 | [Understand non-telemetry event schemas](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-non-telemetry-event-schema) | configuration | 0.70 | Provides detailed schemas and property lists for IoT Hub non-telemetry events, which are concrete contract/config reference details not derivable from general training. |
@@ -178,6 +246,7 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 | [Use related files](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/related-files) | configuration | 0.70 | Describes how to express relationships between multiple update files in import manifests; involves specific manifest fields and structures. |
 | [User roles and access](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-control-access) | security | 0.70 | Describes how Device Update uses Azure RBAC and Entra ID, including specific roles and access requirements for the Device Update resource and linked IoT hub. |
 | [Manage device reconnections](https://learn.microsoft.com/en-us/azure/iot-hub/concepts-manage-device-reconnections) | best-practices | 0.68 | The page provides product-specific guidance on how to design and implement reconnection strategies using Azure IoT Hub device SDKs, including concrete recommendations and patterns for handling disconnects and reconnections that are unique to IoT Hub behavior. It goes beyond generic networking advice and focuses on actionable, service-specific best practices for resilient device connections. |
+| [Choose a device communication protocol](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-protocols) | limits-quotas | 0.65 | Protocol and port documentation typically includes exact port numbers and protocol support per connection profile. These are specific numeric constraints (ports, supported protocols, feature limitations per profile) that an LLM would not reliably know from training, fitting the limits-quotas category. |
 | [Control a device connected to an IoT hub](https://learn.microsoft.com/en-us/azure/iot-hub/quickstart-control-device) | integrations | 0.65 | Quickstart with concrete .NET service and device apps invoking direct methods; includes SDK calls and patterns specific to IoT Hub direct methods. |
 | [Create back-end app to schedule jobs](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-schedule-broadcast-jobs) | integrations | 0.65 | Shows backend code using the service SDK to schedule jobs; includes SDK method names, parameters, and patterns specific to IoT Hub job scheduling. |
 | [Disable disaster recovery](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-disable-dr) | decision-making | 0.65 | Explains disabling DR and its regional replication implications, guiding decisions about data residency vs. failover for specific regions. |
@@ -223,7 +292,8 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 | [How Device Update uses Plug and Play](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-plug-and-play) | 0.40 | Explains how Device Update uses IoT Plug and Play interfaces conceptually; summary doesn’t show detailed schemas or parameter tables. |
 | [Monitor Device Provisioning Service](https://learn.microsoft.com/en-us/azure/iot-dps/monitor-iot-dps) | 0.40 | High-level monitoring how-to; summary doesn’t show detailed metric/diagnostic tables, thresholds, or product-specific troubleshooting mappings. |
 | [Monitor Device Update for IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/monitor-device-update-iot-hub) | 0.40 | Monitoring overview; likely lists metrics and logs but summary doesn’t indicate detailed config tables or product-specific thresholds. |
-| [Monitor IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/monitor-iot-hub) | 0.40 | General monitoring overview for IoT Hub with Azure Monitor; mostly conceptual description of data types and analysis paths, not detailed limits or configs. |
+| [Monitor IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/monitor-iot-hub) | 0.40 | Monitoring overview for IoT Hub using Azure Monitor. Summary suggests conceptual guidance on data types and analysis approaches, not specific metric names with thresholds, alert rules, or diagnostic commands in detail. |
+| [Perform manual failover](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-manual-failover) | 0.40 | Based on the summary, this is primarily a step-by-step tutorial on performing manual failover. It doesn’t clearly indicate tier-specific constraints, matrices, or quantified limits/requirements; it appears to be procedural guidance that an LLM could already approximate from general Azure failover knowledge. |
 | [Query language overview](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-query-language) | 0.40 | Page explains the Azure IoT Hub SQL-like query language for twins and jobs. While it may contain syntax examples, it is primarily conceptual/usage documentation rather than configuration tables, limits, or troubleshooting mappings. The mention of tier availability is high-level and not a detailed limits matrix, so it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Reprovision devices](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-reprovision) | 0.40 | How-to for configuring reprovisioning policies but likely procedural without detailed config tables, limits, or product-specific gotchas; summary doesn't indicate concrete parameters or edge-case mappings. |
 | [Use metrics and logs to monitor IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-use-metrics-and-diags) | 0.40 | Tutorial-style setup of metrics and logs; mostly step-by-step UI usage without deep config matrices or error-code mappings. |
@@ -233,22 +303,25 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 | [Overview](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-control-access-dps) | 0.35 | High-level overview of access control options; detailed token or RBAC specifics are in linked articles, not here. |
 | [Automate provisioning with GitHub Actions](https://learn.microsoft.com/en-us/azure/iot-dps/tutorial-automation-github-actions) | 0.30 | GitHub Actions GitOps tutorial; CI/CD example but no tier support matrix or deployment constraints by SKU. |
 | [Automatic device management at scale](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-automatic-device-management) | 0.30 | High-level description of automatic device management; no detailed limits, configs, or decision matrices beyond what an LLM likely knows. |
+| [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/iot-hub/policy-reference) | 0.30 | This page is an index of built-in Azure Policy definitions for IoT Hub, linking out to the portal. The summary doesn’t show specific role names, parameter tables, or configuration values; it’s primarily navigational/reference without detailed expert configuration content. |
+| [Choose an IoT Hub SDK](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-sdks) | 0.30 | Appears to be a link hub listing available SDKs and their purposes. The summary does not suggest detailed API parameter tables, config defaults, or error mappings; more of a navigation/overview page. |
 | [Custom allocation policies](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-custom-allocation) | 0.30 | Explains custom allocation policies conceptually; lacks decision matrices with thresholds or detailed integration parameter tables. |
 | [Delta updates](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/delta-updates) | 0.30 | Delta updates overview focuses on conceptual explanation of differential updates and benefits; no clear indication of numeric thresholds, configuration tables, or detailed patterns. |
+| [Get started](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-get-started) | 0.30 | This is a quickstart journey-style tutorial (cloud setup, routing, device setup). Tutorials typically show example steps rather than exhaustive configuration tables or limits, so it doesn’t clearly meet any expert-knowledge category. |
 | [Manage device groups](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/create-update-group) | 0.30 | Appears to be a how-to for defining and managing device groups using tags in Azure Device Update for IoT Hub. From the summary, it focuses on conceptual and procedural guidance (using tags, default groups, automatic group creation) without clear evidence of numeric limits, configuration parameter tables, or product-specific error codes. Lacking strong signals for limits, configuration, or troubleshooting, it likely does not contain the kind of expert-only details required. |
 | [Manage device twins](https://learn.microsoft.com/en-us/azure/iot-hub/manage-device-twins) | 0.30 | Page describes how to manage device and module twins using Azure portal and CLI; appears to be a procedural/tutorial-style guide without detailed configuration tables, limits, or product-specific best-practice/diagnostic matrices. Likely general usage instructions that an LLM can infer from standard SDK/CLI patterns rather than unique expert-only data. |
-| [Manage linked IoT hubs](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-manage-linked-iot-hubs) | 0.30 | Page appears to be a how-to guide for linking and managing IoT hubs in DPS, focused on procedural steps and allocation policy usage. From the summary, it does not clearly indicate specific numeric limits, configuration parameter tables, error-code-based troubleshooting, or detailed security/decision matrices. Without evidence of such expert-only details, it is treated as general product usage guidance rather than expert knowledge in the defined sub-skill categories. |
-| [Perform manual failover](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-manual-failover) | 0.30 | Tutorial-style walkthrough of manually failing over an Azure IoT hub; based on the summary it focuses on how to perform the operation and high-level notes (geo-paired region, no additional cost, disaster recovery use) rather than detailed limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Lacks the specific numeric limits, config tables, or error mappings required for any sub-skill type. |
+| [Overview](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-overview) | 0.30 | An overview of the MQTT v5 connection profile is largely conceptual (what it is, supported features). The summary doesn’t indicate detailed limits, configuration tables, or decision matrices, so it doesn’t qualify as expert knowledge. |
 | [Provision devices with X.509](https://learn.microsoft.com/en-us/azure/iot-dps/tutorial-custom-hsm-enrollment-group-x509) | 0.30 | Tutorial for X.509 enrollment groups; likely includes some DPS-specific steps but primarily procedural, not configuration or security reference. |
 | [Provision devices with symmetric keys](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-legacy-device-symm-key) | 0.30 | Tutorial for symmetric key enrollment groups; mostly how-to steps without detailed security role mappings or config tables. |
 | [Provision for geolatency](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-provision-multitenant) | 0.30 | Tutorial for geo-latency provisioning; scenario-focused guidance without quantified thresholds or configuration matrices. |
 | [Release notes and version history](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-changelog) | 0.30 | Release notes and version history typically list changes and features but not the structured limits, configs, or troubleshooting mappings required by the defined sub-skill types. The summary does not indicate presence of numeric limits, configuration tables, error-code mappings, or decision matrices. |
 | [Roles and operations](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-roles-operations) | 0.30 | Describes roles and operations conceptually; no detailed security roles, limits, or configuration parameters. |
+| [Route device-to-cloud messages to Azure services](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-messages-d2c) | 0.30 | Appears to be a conceptual/dev guide for IoT Hub message routing (what it is, what can be routed, general behavior). Summary does not indicate specific limits, config tables, error codes, or product-specific gotchas with numeric or parameter details. |
 | [Use custom allocation policies](https://learn.microsoft.com/en-us/azure/iot-dps/tutorial-custom-allocation-policies) | 0.30 | Tutorial on custom allocation policies; describes using Azure Functions webhook but not as a decision matrix or best-practices reference. |
 | [What is Device Update for IoT Hub?](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/understand-device-update) | 0.30 | Introduction/overview to Device Update and the new Azure Device Registry software updates preview; describes concepts and scope but does not include detailed limits, configuration tables, or troubleshooting mappings. |
 | [ARM template](https://learn.microsoft.com/en-us/azure/iot-dps/quick-setup-auto-provision-rm) | 0.20 | ARM template quickstart; shows a sample template but not a full configuration reference or constraints. |
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/iot-dps/quick-setup-auto-provision-cli) | 0.20 | CLI quickstart for creating resources; mostly step-by-step commands without configuration tables or expert-only details. |
-| [Azure Device Registry integration (preview)](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-device-registry-overview) | 0.20 | Preview conceptual overview of Azure Device Registry integration; no specific limits, configs, error codes, or detailed patterns that meet expert-knowledge criteria. |
+| [Azure Device Registry integration (preview)](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-device-registry-overview) | 0.20 | Summary indicates a conceptual overview of Azure Device Registry linking and eligibility, without mention of detailed configuration parameters, limits, or error codes. Likely high-level integration background rather than expert-level specifics. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/iot-dps/quick-setup-auto-provision) | 0.20 | Quickstart focused on basic portal setup for IoT Hub Device Provisioning Service; no evidence of detailed limits, configuration parameter tables, error codes, or decision matrices. Primarily a step-by-step tutorial rather than expert reference content. |
 | [Bicep](https://learn.microsoft.com/en-us/azure/iot-dps/quick-setup-auto-provision-bicep) | 0.20 | Bicep deployment quickstart; shows one deployment pattern but not a constraints matrix or tier-specific deployment rules. |
 | [Create an IoT hub (no ADR integration)](https://learn.microsoft.com/en-us/azure/iot-hub/create-hub) | 0.20 | This article explains how to create, manage, and delete IoT hubs via portal/CLI/PowerShell and retrieve a connection string. That is standard procedural content without mention of specific limits, configuration parameter tables, or decision matrices. It does not appear to contain expert-only reference information. |
@@ -256,22 +329,21 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 | [Create message routes and endpoints](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-routing-portal) | 0.20 | Step-by-step portal tutorial for creating and deleting IoT Hub routes and endpoints; no indication of configuration tables, limits, error codes, or product-specific best-practice guidance beyond generic how-to instructions. |
 | [Device Update account and instance](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-resources) | 0.20 | Page is a conceptual/resources overview for Device Update for Azure IoT Hub (accounts, instances, basic resource relationships). It does not list numeric limits, configuration parameter tables, error codes, or decision matrices with quantified trade-offs, so it does not meet any sub-skill expert-knowledge criteria. |
 | [Device Update agent](https://learn.microsoft.com/en-us/azure/iot-hub-device-update/device-update-agent-overview) | 0.20 | Agent overview is primarily conceptual (structure, capabilities, actions) without detailed configuration parameters, limits, or product-specific troubleshooting mappings. |
-| [Frequently asked questions](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-faq) | 0.20 | An FAQ about new IoT Hub capabilities is likely high-level Q&A explaining features and benefits, not detailed configuration parameters, limits, or troubleshooting mappings. It doesn’t clearly align with any expert sub-skill type from the summary. |
 | [IoT Device SDKs](https://learn.microsoft.com/en-us/azure/iot-hub/iot-sdks) | 0.20 | Reference list of Azure IoT SDKs and APIs; focuses on what SDKs exist and links out, not on detailed configuration parameters, limits, or error-resolution content. |
-| [IoT Service SDKs](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-sdks) | 0.20 | Duplicate of index 0: SDK listing/overview without detailed configuration, limits, or troubleshooting mappings; mainly navigational and conceptual. |
-| [Resource Manager template](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-sdks) | 0.20 | Page primarily lists and links to Azure IoT Hub SDKs and high-level capabilities without detailed configuration parameters, limits, or product-specific troubleshooting content. |
+| [IoT Service SDKs](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-sdks) | 0.20 | Duplicate of index 5: an SDK overview page listing device and service SDKs without detailed configuration tables or product-specific limits. It’s largely conceptual and navigational. |
+| [Manage enrollments](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-manage-enrollments) | 0.20 | Portal how-to for managing enrollments; likely step-by-step UI instructions without detailed configuration tables, limits, or error-code-based troubleshooting. Primarily operational guidance rather than expert-only technical reference. |
+| [Manage linked IoT hubs](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-manage-linked-iot-hubs) | 0.20 | How-to article for linking IoT hubs to DPS; focuses on process and portal usage, not on quotas, configuration parameter tables, error codes, or decision matrices with quantified trade-offs. |
+| [Resource Manager template](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-sdks) | 0.20 | This is an SDK index/overview listing device and service SDKs and their general capabilities. It doesn’t expose detailed configuration parameters, limits, or product-specific patterns beyond what is broadly known about Azure IoT Hub SDKs. |
 | [Symmetric key sample](https://learn.microsoft.com/en-us/azure/iot-dps/quick-create-simulated-device-symm-key) | 0.20 | Tutorial for provisioning a simulated symmetric key device; mostly procedural without detailed config tables or limits. |
 | [TPM device sample](https://learn.microsoft.com/en-us/azure/iot-dps/quick-create-simulated-device-tpm) | 0.20 | Tutorial for provisioning a TPM simulated device; focused on example flow, not on limits, config matrices, or error mappings. |
 | [Terraform](https://learn.microsoft.com/en-us/azure/iot-dps/quick-setup-auto-provision-terraform) | 0.20 | Terraform quickstart; focuses on example configuration, not exhaustive configuration options or limits. |
 | [Tutorial - Route device messages to storage](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-routing) | 0.20 | Tutorial for configuring IoT Hub message routing using CLI and portal; appears to be a walkthrough without detailed limits, configuration matrices, or troubleshooting/error-code mappings. |
-| [Understand IoT Hub endpoints](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-endpoints) | 0.20 | Page is an overview of IoT Hub endpoints (device-facing and service-facing) and tier availability; based on the summary it lacks detailed configuration tables, limits, or error mappings, so it does not meet the expert-knowledge criteria for any sub-skill type. |
-| [What's new?](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-what-is-new) | 0.20 | A 'What’s new' article for IoT Hub preview features is primarily an overview of new capabilities and how to get started, without detailed limits, configuration matrices, or error-code-level troubleshooting. It reads as conceptual/announcement content rather than deep expert guidance. |
+| [What's new?](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-what-is-new) | 0.20 | A 'What’s New' page is primarily release notes and conceptual feature summaries. It usually lacks detailed limits, configuration tables, or troubleshooting mappings, so it doesn’t meet any expert-knowledge criteria. |
 | [X.509 certificate sample](https://learn.microsoft.com/en-us/azure/iot-dps/quick-create-simulated-device-x509) | 0.20 | Tutorial for provisioning an X.509 simulated device; step-by-step example rather than reference-style expert details. |
-| [Choose an IoT Hub SDK](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-sdks) | 0.10 | Primarily a link/index page for SDKs without detailed configuration tables, error mappings, or product-specific patterns; does not meet any sub-skill detection thresholds. |
+| [DPS terminology](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-service) | 0.10 | Terminology/glossary article describing DPS concepts and provisioning flow without product-specific limits, configuration parameters, error codes, or decision matrices. |
 | [Send telemetry using CLI](https://learn.microsoft.com/en-us/azure/iot-hub/quickstart-send-telemetry-cli) | 0.10 | This is a quickstart tutorial for sending telemetry using the Azure CLI. Quickstarts focus on basic usage and sample flows, not on detailed limits, configuration matrices, or troubleshooting mappings with error codes. It is unlikely to contain the kind of expert reference knowledge described in the sub-skill types. |
 | [What is IoT Hub Device Provisioning Service?](https://learn.microsoft.com/en-us/azure/iot-dps/about-iot-dps) | 0.10 | High-level overview of Azure IoT Hub Device Provisioning Service describing purpose and benefits without specific limits, configuration parameters, error codes, or decision matrices. |
 | [What is IoT Hub?](https://learn.microsoft.com/en-us/azure/iot-hub/iot-concepts-and-iot-hub) | 0.10 | High-level conceptual overview of Azure IoT Hub and its role; describes what the service is and basic concepts without detailed limits, configuration tables, or product-specific troubleshooting. |
-| [DPS terminology](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-service) | 0.05 | Terminology and glossary; conceptual definitions only. |
 | [Symmetric key attestation](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-symmetric-key-attestation) | 0.05 | Conceptual overview of symmetric key attestation; no numeric limits, config tables, or security role details. |
 | [TPM attestation](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-tpm-attestation) | 0.05 | Conceptual TPM attestation overview; no expert-only numeric or configuration reference content. |
 | [X.509 certificate attestation](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-x509-attestation) | 0.05 | Conceptual X.509 attestation article; high-level guidance without detailed configuration parameters or limits. |

@@ -36,33 +36,37 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Funct
 
 ## Summary
 
-- **Total Pages**: 66
-- **Fetched**: 66
+- **Total Pages**: 65
+- **Fetched**: 65
 - **Fetch Failed**: 0
 - **Classified**: 49
-- **Unclassified**: 17
+- **Unclassified**: 16
 
 ### Incremental Update
 - **New Pages**: 0
 - **Updated Pages**: 0
-- **Unchanged**: 66
-- **Deleted Pages**: 0
+- **Unchanged**: 65
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-bot-service/azure-bot-service.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| configuration | 13 | 19.7% |
-| decision-making | 2 | 3.0% |
-| deployment | 2 | 3.0% |
-| integrations | 18 | 27.3% |
+| configuration | 13 | 20.0% |
+| decision-making | 2 | 3.1% |
+| deployment | 2 | 3.1% |
+| integrations | 18 | 27.7% |
 | limits-quotas | 1 | 1.5% |
-| security | 8 | 12.1% |
-| troubleshooting | 5 | 7.6% |
-| *(Unclassified)* | 17 | 25.8% |
+| security | 8 | 12.3% |
+| troubleshooting | 5 | 7.7% |
+| *(Unclassified)* | 16 | 24.6% |
 
 ## Changes
+
+### Deleted Pages
+
+- ~~Reliability guidance~~ (https://learn.microsoft.com/en-us/azure/bot-service/bot-service-reliability-guidance?view=azure-bot-service-4.0)
 
 ## Classified Pages
 
@@ -137,5 +141,4 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Funct
 | [Manage a bot](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-manage-overview?view=azure-bot-service-4.0) | 0.20 | High-level management overview via Azure portal; summary suggests navigation, not detailed settings tables or expert-only data. |
 | [Microsoft 365 (preview)](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-channel-connect-m365?view=azure-bot-service-4.0) | 0.20 | Describes how to connect a bot to the M365 Extensions Channel and test it in Outlook. From the summary, it looks like a connection tutorial rather than a reference with limits, quotas, or detailed configuration matrices. |
 | [Omnichannel](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-channel-omnichannel?view=azure-bot-service-4.0) | 0.20 | The page is about connecting a bot to Omnichannel capabilities in Dynamics 365 Customer Service. The summary suggests a conceptual/step-by-step integration guide, not detailed limits, configuration parameter tables, or troubleshooting mappings. |
-| [Reliability guidance](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-reliability-guidance?view=azure-bot-service-4.0) | 0.20 | Summary points to another conceptual reliability article; no indication of numeric SLOs, thresholds, or concrete configuration guidance. |
 | [Get support](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-resources-links-help?view=azure-bot-service-4.0) | 0.10 | Support resources and links (samples, Stack Overflow, etc.); no product-specific configuration, limits, or troubleshooting mappings. |

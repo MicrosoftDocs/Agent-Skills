@@ -1,21 +1,21 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
-  limits-quotas: Limits, quotas, and behaviors for Key Vault and Managed HSM (certificates,
-    secrets, throttling, logging latency, IP firewall/network rules, soft-delete/recovery,
-    and capacity constraints).
-  integrations: Patterns and code samples for integrating Key Vault with apps and
-    services (Event Grid, Logic Apps, Databricks, Private Link) and using keys/secrets
-    from .NET, Node.js, Python, and JavaScript.
+  limits-quotas: Limits, quotas, and throttling for Key Vault and Managed HSM (certificates,
+    secrets, service capacity), plus IP firewall/network rules and soft-delete/recovery
+    behavior.
+  integrations: 'Patterns for integrating apps and services with Key Vault: event
+    handling via Event Grid/Logic Apps, private link, DigiCert, and language-specific
+    (JS/.NET/Python/Node/Databricks) key/secret operations.'
   security: 'Securing Azure Key Vault and Managed HSM: auth (Entra ID, RBAC/ABAC,
     access policies), networking/firewalls/private endpoints, Zero Trust, BYOK/HSM
     key transfer, backup/restore, and best practices.'
-  decision-making: Guidance on choosing access control and API versions, planning
-    and executing migrations (access policies→RBAC, external→Managed HSM keys), and
-    sizing/scaling Managed HSM capacity.
-  configuration: Configuring Key Vault and Managed HSM for monitoring, logging, alerts,
-    policies, key/secret types and rotation, secure key release, BYOK imports, and
-    soft-delete/purge protection.
+  decision-making: Guidance on choosing Key Vault/RBAC models and API versions, and
+    planning migrations, capacity, scaling, SLAs, and external vs Managed HSM key
+    strategies.
+  configuration: Configuring Key Vault and Managed HSM monitoring, logging, alerts,
+    policies, key/secret types, secure key release, BYOK, private endpoints, soft
+    delete, and automated key/secret rotation.
   troubleshooting: 'Diagnosing and fixing Key Vault errors: REST/API codes, Private
     Link misconfig, access policy/Policy enforcement issues, and Managed HSM external
     key management failures.'
@@ -26,16 +26,17 @@ category_descriptions:
     key management.
 skill_description: Expert knowledge for Azure Key Vault development including troubleshooting,
   best practices, decision making, limits & quotas, security, configuration, integrations
-  & coding patterns, and deployment. Use when using Key Vault/Managed HSM with Private
-  Link, Entra ID RBAC, BYOK/HSM keys, Event Grid, or Terraform, and other Azure Key
-  Vault related development tasks. Not for Azure Cloud Hsm (use azure-cloud-hsm),
-  Azure Dedicated HSM (use azure-dedicated-hsm), Azure Attestation (use azure-attestation),
-  Azure Information Protection (use azure-information-protection).
-use_when: Use when using Key Vault/Managed HSM with Private Link, Entra ID RBAC, BYOK/HSM
-  keys, Event Grid, or Terraform, and other Azure Key Vault related development tasks.
+  & coding patterns, and deployment. Use when using Key Vault/Managed HSM with BYOK,
+  private endpoints, Event Grid, soft delete, or automated rotation, and other Azure
+  Key Vault related development tasks. Not for Azure Cloud Hsm (use azure-cloud-hsm),
+  Azure Dedicated HSM (use azure-dedicated-hsm), Azure Payment Hsm (use azure-payment-hsm),
+  Azure Attestation (use azure-attestation).
+use_when: Use when using Key Vault/Managed HSM with BYOK, private endpoints, Event
+  Grid, soft delete, or automated rotation, and other Azure Key Vault related development
+  tasks.
 confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicated
-  HSM (use azure-dedicated-hsm), Azure Attestation (use azure-attestation), Azure
-  Information Protection (use azure-information-protection).
+  HSM (use azure-dedicated-hsm), Azure Payment Hsm (use azure-payment-hsm), Azure
+  Attestation (use azure-attestation).
 ---
 # Azure Key Vault Crawl Report
 
@@ -44,13 +45,13 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 - **Total Pages**: 184
 - **Fetched**: 184
 - **Fetch Failed**: 0
-- **Classified**: 97
-- **Unclassified**: 87
+- **Classified**: 96
+- **Unclassified**: 88
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 183
+- **Updated Pages**: 12
+- **Unchanged**: 172
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-key-vault/azure-key-vault.csv`
 
@@ -62,27 +63,49 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 | configuration | 20 | 10.9% |
 | decision-making | 7 | 3.8% |
 | deployment | 1 | 0.5% |
-| integrations | 25 | 13.6% |
-| limits-quotas | 8 | 4.3% |
-| security | 27 | 14.7% |
+| integrations | 26 | 14.1% |
+| limits-quotas | 7 | 3.8% |
+| security | 26 | 14.1% |
 | troubleshooting | 6 | 3.3% |
-| *(Unclassified)* | 87 | 47.3% |
+| *(Unclassified)* | 88 | 47.8% |
 
 ## Changes
 
 ### Updated Pages
 
+- [About Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)
+  - Updated: 2026-09-22T08:00:00.000Z → 2026-11-06T08:00:00.000Z
+- [Azure Key Vault logging](https://learn.microsoft.com/en-us/azure/key-vault/general/logging)
+  - Updated: 2026-04-10T08:00:00.000Z → 2026-11-13T08:00:00.000Z
+- [Authentication, requests and responses](https://learn.microsoft.com/en-us/azure/key-vault/general/authentication-requests-and-responses)
+  - Updated: 2026-04-10T08:00:00.000Z → 2026-11-13T08:00:00.000Z
 - [Update the API version you use](https://learn.microsoft.com/en-us/azure/key-vault/general/migrate-api-version)
-  - Updated: 2026-09-18T17:40:00.000Z → 2026-11-06T08:00:00.000Z
+  - Updated: 2026-11-06T08:00:00.000Z → 2026-11-14T00:40:00.000Z
+- [What's new](https://learn.microsoft.com/en-us/azure/key-vault/general/whats-new)
+  - Updated: 2026-09-08T08:00:00.000Z → 2026-11-06T08:00:00.000Z
+- [Service limits](https://learn.microsoft.com/en-us/azure/key-vault/general/service-limits)
+  - Updated: 2026-06-12T22:35:00.000Z → 2026-11-17T10:33:00.000Z
+- [Use private endpoints](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/private-link)
+  - Updated: 2026-01-30T08:00:00.000Z → 2026-11-12T15:34:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/external-key-management-overview)
+  - Updated: 2026-10-16T17:34:00.000Z → 2026-11-11T08:00:00.000Z
+- [EKM Proxy API reference](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/external-key-management-proxy-api-reference)
+  - Updated: 2026-10-14T12:37:00.000Z → 2026-11-11T08:00:00.000Z
+- [About Key Vault keys](https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys)
+  - Updated: 2026-07-30T17:40:00.000Z → 2026-11-17T00:41:00.000Z
+- [Key types, algorithms, and operations](https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys-details)
+  - Updated: 2026-07-30T17:40:00.000Z → 2026-11-17T08:00:00.000Z
+- [About Managed HSM](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/overview)
+  - Updated: 2026-10-14T12:37:00.000Z → 2026-11-11T08:00:00.000Z
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
 | [Service limits](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/service-limits) | limits-quotas | 0.98 | Explicitly a service limits article; contains numeric limits, quotas, and capacity constraints that are not generally known. |
-| [Service limits](https://learn.microsoft.com/en-us/azure/key-vault/general/service-limits) | limits-quotas | 0.95 | The service limits page lists exact numeric limits for transaction throughput, API requests, and Managed HSM capacity per resource type; these are precise quotas and constraints that match the limits-quotas criteria. |
+| [Service limits](https://learn.microsoft.com/en-us/azure/key-vault/general/service-limits) | limits-quotas | 0.95 | The page explicitly documents service limits for vaults and Managed HSMs, including transaction throughput, API request limits, and capacity. These are numeric constraints and quotas that are product- and tier-specific, matching the limits-quotas category. |
 | [Common error codes](https://learn.microsoft.com/en-us/azure/key-vault/general/common-error-codes) | troubleshooting | 0.90 | Common error codes table maps specific Key Vault error identifiers to explanations and possibly remediation steps, which is product-specific troubleshooting content. |
-| [EKM Proxy API reference](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/external-key-management-proxy-api-reference) | integrations | 0.90 | API reference for the EKM Proxy interface between Managed HSM and customer-operated proxy. Will contain operation names, parameters, types, and constraints specific to this integration, which fits the integrations & coding patterns category. |
+| [EKM Proxy API reference](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/external-key-management-proxy-api-reference) | integrations | 0.90 | An API reference for the EKM Proxy interface between Managed HSM and a customer-operated proxy is inherently integration-focused. It will list request/response schemas, parameter names, types, and constraints for a product-specific API (version 0.1-preview), which matches the integrations & coding patterns criteria and clearly constitutes expert knowledge. |
 | [Local RBAC built-in roles](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/built-in-roles) | security | 0.90 | Reference for built-in roles and permitted operations is product-specific security knowledge, including exact role names and scopes. |
 | [REST API error codes](https://learn.microsoft.com/en-us/azure/key-vault/general/rest-error-codes) | troubleshooting | 0.90 | REST error codes article lists specific HTTP status codes and Key Vault error codes with meanings and likely causes, which is core troubleshooting knowledge. |
 | [Troubleshoot](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/external-key-management-troubleshooting) | troubleshooting | 0.90 | Explicitly described as a symptom-driven troubleshooting guide across Managed HSM, EKM Proxy, and external HSM. Likely includes specific error patterns (for example external key identifier errors), causes, and resolution steps unique to this feature. |
@@ -106,10 +129,8 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 | [Secure key release policy grammar](https://learn.microsoft.com/en-us/azure/key-vault/keys/policy-grammar) | configuration | 0.80 | Documents an EBNF grammar for secure key release policy, including specific fields and operators, which is detailed configuration syntax. |
 | [Secure your Key Vault keys](https://learn.microsoft.com/en-us/azure/key-vault/keys/secure-keys) | best-practices | 0.80 | The article explicitly provides security recommendations specific to Key Vault keys and cryptographic key management. These are product-specific DO/DON'T style practices rather than generic crypto theory, so it fits best under best-practices. |
 | [Secure your Key Vault secrets](https://learn.microsoft.com/en-us/azure/key-vault/secrets/secure-secrets) | security | 0.80 | Explicitly described as security recommendations specific to Key Vault secrets. Such pages typically include concrete RBAC role names, access policy patterns, recommended settings (like soft-delete, purge protection, firewall/network rules), and secret usage patterns that are product-specific. This matches the security sub-skill with expert, actionable guidance rather than generic security theory. |
-| [Use private endpoints](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/private-link) | security | 0.80 | Provides specific steps and parameters to integrate Managed HSM with Private Link, which are product-specific network security configurations. |
 | [Access Key Vault behind a firewall](https://learn.microsoft.com/en-us/azure/key-vault/general/access-behind-firewall) | security | 0.78 | Article specifies ports, hosts, and IP ranges required for Key Vault access from restricted networks, which are concrete, product-specific security/network configuration values. |
 | [Azure Key Vault throttling guidance](https://learn.microsoft.com/en-us/azure/key-vault/general/overview-throttling) | limits-quotas | 0.78 | Throttling guidance for Azure Key Vault necessarily includes concrete per-second/per-10-second call limits and scenario-specific thresholds that are not generally known from training data; these are numeric constraints and timeouts that qualify as limits-quotas. |
-| [Key types, algorithms, and operations](https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys-details) | configuration | 0.78 | The page enumerates supported key types, algorithms, attributes, and operations specific to Azure Key Vault, effectively acting as a product-specific capability/configuration reference (which key types and algorithms you can configure and use). It contains detailed tables of supported combinations that an LLM is unlikely to fully know from training. While not classic 'settings parameters', it is closest to configuration because it defines the exact supported cryptographic options and operations for this service. |
 | [Prepare for Azure RBAC as default](https://learn.microsoft.com/en-us/azure/key-vault/general/access-control-default) | decision-making | 0.78 | Contains product- and date-specific guidance on how API version 2026-02-01 changes the default access control model for new Key Vaults, including which environments it applies to and how to decide between Azure RBAC and access policies. This is concrete, time-bound decision guidance that an LLM wouldn't reliably infer from training data. |
 | [Secure your Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault) | security | 0.78 | The page focuses on concrete security recommendations for Azure Key Vault (for example, specific use of private endpoints, firewall rules, managed identities, and RBAC/Access Policy guidance). These are product-specific security configurations and patterns rather than generic security theory, matching the security sub-skill. It goes beyond conceptual overview by giving actionable, Key Vault–specific guidance. |
 | [Configure automated key rotation](https://learn.microsoft.com/en-us/azure/key-vault/keys/how-to-configure-key-rotation) | configuration | 0.75 | Key rotation policy configuration generally includes specific policy parameters (lifetime actions, time intervals, triggers) and allowed ranges; these are concrete configuration options unique to Key Vault key rotation. |
@@ -117,7 +138,6 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 | [Enable logging](https://learn.microsoft.com/en-us/azure/key-vault/general/howto-logging) | configuration | 0.75 | Logging article will specify diagnostic settings categories, log types, and configuration parameters (e.g., storage account, retention), which are product-specific configuration options. |
 | [Key Vault authentication](https://learn.microsoft.com/en-us/azure/key-vault/general/authentication) | security | 0.75 | Details how Key Vault uses Microsoft Entra ID, including security principal types and object IDs; likely includes specific auth flows and configuration parameters. |
 | [Network security](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/network-security) | security | 0.75 | Covers Managed HSM firewall configurations and networking options, which are concrete security configuration details specific to the service. |
-| [Update the API version you use](https://learn.microsoft.com/en-us/azure/key-vault/general/migrate-api-version) | decision-making | 0.72 | Contains product-specific retirement dates for specific Key Vault control plane API versions (all versions before 2026-02-01 retire on February 27, 2027) and guidance on determining current usage and moving to supported versions. This is expert, time-bound migration and version-selection information that an LLM wouldn't know from training, and it directly supports decisions about which API version to use and when to migrate. |
 | [Access Azure Blob Storage using Azure Databricks and Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/integrate-databricks-blob-storage) | integrations | 0.70 | Describes a specific integration pattern: Databricks to Blob Storage using a storage key stored in Key Vault; includes product-specific configuration and likely parameter details for Databricks, storage, and Key Vault interaction. |
 | [Access control](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/access-control) | security | 0.70 | Access control article for Managed HSM, covering authentication and authorization models and how to secure HSMs. Likely includes specific RBAC roles, permission scopes, and security configuration patterns unique to this service. |
 | [Assign an access policy (legacy)](https://learn.microsoft.com/en-us/azure/key-vault/general/assign-access-policy) | security | 0.70 | CLI-focused how-to for assigning Key Vault access policies to principals. Contains product-specific security configuration details (access policy model vs RBAC, role implications, and exact CLI commands/parameters) that go beyond generic security concepts. |
@@ -137,6 +157,7 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 | [Import HSM-protected keys (overview)](https://learn.microsoft.com/en-us/azure/key-vault/keys/hsm-protected-keys) | security | 0.70 | BYOK/HSM import for Key Vault is highly product-specific and includes detailed, prescriptive steps and parameters for generating and transferring HSM-protected keys that go beyond generic cryptography knowledge. The focus is on secure key handling and HSM usage, fitting best under security. |
 | [Import HSM-protected keys to Managed HSM](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/hsm-protected-keys-byok) | best-practices | 0.70 | BYOK for Managed HSM includes detailed steps, supported HSM models, key formats, and constraints; these are concrete, product-specific procedures and edge cases, fitting best-practices. |
 | [Integrate Key Vault with DigiCert CA](https://learn.microsoft.com/en-us/azure/key-vault/certificates/how-to-integrate-certificate-authority) | integrations | 0.70 | Describes integrating Key Vault with DigiCert/GlobalSign as certificate authorities; such integration docs typically include CA-specific configuration steps, endpoint/issuer parameters, and product-specific behaviors that qualify as expert integration knowledge. |
+| [Key types, algorithms, and operations](https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys-details) | configuration | 0.70 | Describes supported key types, algorithms, attributes, and operations for Azure Key Vault vaults. This kind of page typically includes detailed tables of key types (RSA, EC, oct-HSM, etc.), algorithm names, allowed operations, and attribute constraints that are product-specific configuration details. These are concrete, enumerated capabilities and parameters rather than conceptual explanations, fitting the configuration sub-skill. |
 | [Managed HSM logging](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/logging) | configuration | 0.70 | Logging article describes specific log categories, storage container names, and routing options (e.g., insights-logs-auditevent, Log Analytics), which are concrete configuration details for this product. |
 | [Migrate key workloads](https://learn.microsoft.com/en-us/azure/key-vault/general/migrate-key-workloads) | decision-making | 0.70 | Key workload migration article discusses non-exportability, exceptions via key release policy, and when to create/import keys in external HSMs, which are product-specific migration and decision considerations. |
 | [Migrate workloads off external keys](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/external-key-management-migration) | decision-making | 0.70 | Describes how to migrate workloads from external keys to Managed HSM keys, including rewrapping DEKs. This is migration and transition guidance that informs operational decisions and likely includes concrete steps and considerations for choosing and executing migration paths. |
@@ -150,7 +171,9 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 | [Secrets rotation for resources that use two sets of credentials](https://learn.microsoft.com/en-us/azure/key-vault/secrets/tutorial-rotation-dual) | configuration | 0.70 | Similar to [0] but focused on resources with two credential sets (like Azure Storage account keys). It likely contains detailed, product-specific configuration steps and patterns (how to store and rotate both keys, app configuration, identity and trigger setup) that go beyond generic knowledge, aligning with configuration for this specific rotation scenario. |
 | [Secure your Key Vault certificates](https://learn.microsoft.com/en-us/azure/key-vault/certificates/secure-certificates) | security | 0.70 | Explicitly described as security recommendations specific to Key Vault certificates; likely includes product-specific guidance (for example, RBAC roles, rotation practices, and configuration details) beyond generic security concepts. |
 | [Sign and verify with key](https://learn.microsoft.com/en-us/azure/key-vault/keys/javascript-developer-guide-sign-verify-key) | integrations | 0.70 | Provides concrete signing/verifying method usage and parameters in the JS client library, which are specific integration patterns. |
+| [Update the API version you use](https://learn.microsoft.com/en-us/azure/key-vault/general/migrate-api-version) | decision-making | 0.70 | The article gives concrete retirement dates for specific API versions and guidance on moving to supported control-plane and data-plane versions. It helps decide which API version to use and when to migrate, including version-specific considerations, which aligns with decision-making. |
 | [Use Azure Key Vault with a Web App in .NET](https://learn.microsoft.com/en-us/azure/key-vault/general/tutorial-net-create-vault-azure-web-app) | integrations | 0.70 | Shows how to wire an Azure web app with managed identity to Key Vault; expected to include concrete configuration steps, identity settings, and SDK usage specific to this integration scenario. |
+| [Use private endpoints](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/private-link) | configuration | 0.70 | Private Link/endpoint setup docs for a specific Azure service typically include product-specific network configuration details (DNS zones, endpoint properties, required subresources, and setting names/values). These are configuration parameters unique to Managed HSM + Private Link, which qualify as expert configuration knowledge rather than just conceptual networking guidance. |
 | [Vault access policies to Azure RBAC migration guide](https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-migration) | decision-making | 0.70 | Migration guidance between access policies and RBAC for Key Vault includes product-specific steps, caveats, and decision points about when/how to switch models that go beyond conceptual overview. |
 | [Virtual network service endpoints for Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview-vnet-service-endpoints) | security | 0.70 | The page describes product-specific security behavior for Key Vault when using virtual network service endpoints, including how access is restricted to specific VNets and IPv4 ranges and the exception for trusted Microsoft services. These are concrete, service-specific security configuration details rather than generic networking concepts. |
 | [Enable and disable key](https://learn.microsoft.com/en-us/azure/key-vault/keys/javascript-developer-guide-enable-disable-key) | integrations | 0.68 | Uses updateKeyProperties and related SDK calls, which are concrete API patterns unique to the Key Vault JavaScript client. |
@@ -159,8 +182,7 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 | [Integrate Managed HSM with Azure Policy](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/azure-policy) | security | 0.68 | Page is about integrating Azure Key Vault Managed HSM with Azure Policy, which is a security/governance configuration topic. It likely includes specific policy definitions, resource types, and effect configurations unique to Managed HSM (e.g., policy aliases, allowed/denied settings), which constitute product-specific security configuration details rather than generic concepts. |
 | [Integrate with Azure Private Link Service](https://learn.microsoft.com/en-us/azure/key-vault/general/private-link-service) | integrations | 0.68 | The article describes integrating Azure Key Vault with Azure Private Link via private endpoints. Such integration guidance typically includes service-specific configuration parameters (for example, resource IDs, endpoint configuration options, DNS settings) and patterns for connecting Key Vault from VNets using Private Link. This fits the 'integrations & coding patterns' sub-skill, as it is focused on a concrete integration between services with product-specific configuration details rather than just conceptual networking information. |
 | [List keys](https://learn.microsoft.com/en-us/azure/key-vault/keys/javascript-developer-guide-list-key-version) | integrations | 0.68 | Shows specific listing methods and pagination patterns for the JavaScript KeyClient, which are product-specific integration details. |
-| [Authentication, requests and responses](https://learn.microsoft.com/en-us/azure/key-vault/general/authentication-requests-and-responses) | configuration | 0.65 | Details URL suffixes for different object types and JSON request/response specifics for Key Vault. These are product-specific request formats and endpoint patterns, aligning with configuration of how to call the service. |
-| [Azure Key Vault logging](https://learn.microsoft.com/en-us/azure/key-vault/general/logging) | limits-quotas | 0.65 | Mentions a specific timing constraint: logs are available '10 minutes (at most)' after operations. This is a concrete service behavior/latency limit that is product-specific and time-bounded, fitting the limits-quotas category. |
+| [Authentication, requests and responses](https://learn.microsoft.com/en-us/azure/key-vault/general/authentication-requests-and-responses) | integrations | 0.65 | The page describes exact URL suffixes for different Key Vault object types and the precise JSON request/response formats and parameters required by the service. These are product-specific API details and patterns for interacting with Key Vault over HTTPS, which fit integrations & coding patterns more than general concepts. |
 | [Configure alerts for Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/alert) | configuration | 0.65 | Alerts article will define specific metrics, signal names, and recommended alert rules for Key Vault, which are concrete configuration details rather than generic monitoring concepts. |
 | [Disaster recovery](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/disaster-recovery-guide) | best-practices | 0.65 | Provides a concrete disaster recovery procedure with ordered steps to recreate and replicate HSM instances across regions; this is actionable, product-specific operational guidance. |
 | [Integrate Azure Key Vault with Azure Policy](https://learn.microsoft.com/en-us/azure/key-vault/general/azure-policy) | configuration | 0.65 | Integration with Azure Policy will list specific policy definitions, aliases, and parameters for Key Vault (e.g., enforcing soft delete), which are product-specific configuration details. |
@@ -198,6 +220,7 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 | [ARM template](https://learn.microsoft.com/en-us/azure/key-vault/certificates/quick-create-template) | 0.30 | ARM template quickstart to create a key vault and self-signed certificate; focuses on a single example template, not a comprehensive configuration reference or limits guide. |
 | [ARM template](https://learn.microsoft.com/en-us/azure/key-vault/general/quick-create-template) | 0.30 | ARM template quickstart to create a key vault; shows a single template example rather than a comprehensive configuration parameter reference or limits/quotas information. |
 | [ARM template](https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-template) | 0.30 | ARM template quickstart to deploy a Key Vault and secret; provides a basic template example without detailed configuration options, quotas, or troubleshooting mappings. |
+| [About Key Vault keys](https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys) | 0.30 | Primarily an overview of key concepts (key types, protection levels, general capabilities of vaults vs Managed HSM). The summary does not indicate specific numeric limits, configuration tables, error codes, or product-specific best-practice details; it’s conceptual reference that a well-trained LLM is likely to already know. |
 | [Apps, API keys, and Key Vault secrets](https://learn.microsoft.com/en-us/azure/key-vault/general/apps-api-keys-secrets) | 0.30 | Article is an overview/tutorial on using Key Vault for API keys; description suggests step-by-step usage rather than detailed configuration matrices or error/limit specifics. |
 | [Bicep](https://learn.microsoft.com/en-us/azure/key-vault/certificates/quick-create-bicep) | 0.30 | Bicep quickstart for creating a key vault and certificate; demonstrates one deployment pattern rather than detailed configuration options, limits, or decision matrices. |
 | [Bicep](https://learn.microsoft.com/en-us/azure/key-vault/general/quick-create-bicep) | 0.30 | Bicep quickstart for creating a key vault; demonstrates basic deployment, not detailed configuration options, limits, or troubleshooting mappings. |
@@ -230,8 +253,7 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 | [Python](https://learn.microsoft.com/en-us/azure/key-vault/keys/quick-create-python) | 0.25 | Quickstart for Python Key Vault client library; introductory usage without detailed configuration parameters, limits, or structured troubleshooting guidance. |
 | [.NET](https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-net) | 0.20 | Quickstart for .NET secrets client library. Focused on basic CRUD examples; summary does not indicate advanced configuration parameters or constraints. |
 | [ARM template](https://learn.microsoft.com/en-us/azure/key-vault/keys/quick-create-template) | 0.20 | Quickstart for creating a Key Vault and key using an ARM template; focuses on basic deployment steps rather than limits, configuration matrices, security roles, or troubleshooting mappings. |
-| [About Key Vault keys](https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys) | 0.20 | High-level overview of Key Vault keys (types, protection modes, supported objects). No detailed configuration tables, limits, error codes, or product-specific numeric thresholds; primarily conceptual information. |
-| [About Managed HSM](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/overview) | 0.20 | High-level service overview of Azure Key Vault Managed HSM; no detailed limits, configuration tables, error codes, or concrete security configuration parameters beyond generic statements about FIPS 140-3 validation. |
+| [About Managed HSM](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/overview) | 0.20 | High-level service overview and compliance statement (FIPS 140-3 Level 3, single-tenant, standards-compliant). The summary does not show specific configuration parameters, limits, error codes, or decision matrices; it’s mainly descriptive/marketing-style content rather than detailed expert guidance. |
 | [About certificate renewal](https://learn.microsoft.com/en-us/azure/key-vault/certificates/overview-renew-certificate) | 0.20 | Conceptual discussion of certificate renewal and rotation; summary shows no concrete configuration parameters, limits, or troubleshooting mappings. |
 | [About certificates](https://learn.microsoft.com/en-us/azure/key-vault/certificates/about-certificates) | 0.20 | High-level overview of Key Vault certificate capabilities and behaviors; no specific limits, configuration tables, error codes, or product-specific decision matrices. |
 | [About keys](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/about-keys) | 0.20 | Described as an overview of cryptographic keys in Managed HSM, focusing on concepts like protection level, isolation, and compliance. No indication of detailed parameter tables, limits, or configuration values; more of a conceptual/marketing-style overview. |
@@ -252,7 +274,7 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 | [Java](https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-java) | 0.20 | Java secrets client quickstart. Getting-started content; summary does not suggest detailed configuration parameters or constraints. |
 | [JavaScript](https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-node) | 0.20 | Quickstart for JavaScript secrets client library. Standard sample code and setup; no mention of detailed settings tables or product-specific constraints. |
 | [Monitor Azure Key Vault Managed HSM](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/logging-azure-monitor) | 0.20 | High-level guidance on using Azure Monitor with Managed HSM; summary does not indicate specific configuration parameter tables, limits, or product-unique diagnostic mappings. |
-| [Overview](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/external-key-management-overview) | 0.20 | High-level overview of external key management; no indication of config parameters, limits, or troubleshooting details. |
+| [Overview](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/external-key-management-overview) | 0.20 | Described as an overview of external key management for Managed HSM. Overviews usually explain concepts and scenarios (what EKM is, why to use it) without detailed configuration tables, limits, or API/parameter references. Lacks clear evidence of the concrete, product-specific details required for any sub-skill type. |
 | [Portal](https://learn.microsoft.com/en-us/azure/key-vault/certificates/quick-create-portal) | 0.20 | Portal-based quickstart for creating a vault and storing a certificate; focuses on UI steps, not on detailed configuration options, limits, or decision criteria. |
 | [Portal](https://learn.microsoft.com/en-us/azure/key-vault/general/quick-create-portal) | 0.20 | Portal quickstart for creating a key vault; focuses on UI steps and basic setup, not on expert-level configuration or decision-making guidance. |
 | [Portal](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/quick-create-portal) | 0.20 | Quickstart for provisioning and activating Managed HSM via portal; primarily step-by-step tutorial without indication of detailed configuration tables, limits, or specialized patterns. |
@@ -263,8 +285,9 @@ confusable_not_for: Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicat
 | [PowerShell](https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-powershell) | 0.20 | Quickstart using Azure PowerShell to create a Key Vault and manage a secret; primarily step-by-step tutorial without detailed configuration matrices, limits, or troubleshooting content. |
 | [Python](https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-python) | 0.20 | Python secrets client quickstart. Basic usage examples; not focused on expert configuration, limits, or troubleshooting. |
 | [Setting up Sentinel for Azure Key Vault Managed HSM](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/sentinel) | 0.20 | Describes using Microsoft Sentinel with Managed HSM but summary shows no specific error codes, rule IDs, configuration parameter tables, or product-specific thresholds. |
-| [What's new](https://learn.microsoft.com/en-us/azure/key-vault/general/whats-new) | 0.20 | A 'what's new' changelog/updates page; the summary indicates high-level feature announcements without exposing detailed limits, configuration tables, error codes, or decision matrices. Based on the description, it reads as a news/updates feed rather than a deep technical reference with expert-only details. |
-| [About Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview) | 0.10 | Page is an overview of Azure Key Vault, describing what the service is, its use cases, and high-level concepts like Zero Trust and tiers, without specific limits, configuration parameters, error codes, or detailed decision matrices. |
 | [Client libraries](https://learn.microsoft.com/en-us/azure/key-vault/general/client-libraries) | 0.10 | The page is a high-level overview of Azure Key Vault client libraries across languages and references Azure Identity for authentication. It does not appear to contain detailed configuration tables, parameter defaults, limits, or troubleshooting mappings; it mainly describes what the libraries are and where to find them, so it lacks the required expert knowledge. |
 | [Import a certificate](https://learn.microsoft.com/en-us/azure/key-vault/certificates/tutorial-import-certificate) | 0.10 | Step-by-step portal tutorial for importing a certificate; summary suggests generic how-to without detailed configuration tables, limits, or product-specific edge cases. |
 | [Third party solutions](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/third-party-solutions) | 0.10 | Page is a listing of third-party solutions integrated with Azure Key Vault Managed HSM, with brief vendor descriptions and links. It doesn't include product-specific limits, configuration parameters, error codes, or decision matrices; it's primarily integration/marketplace overview content without detailed expert technical guidance. |
+| [What's new](https://learn.microsoft.com/en-us/azure/key-vault/general/whats-new) | 0.10 | A 'what's new' changelog is primarily update/announcement content. The summary does not indicate detailed limits, configuration tables, or decision matrices; it’s more of a high-level feature update feed than a deep technical reference. |
+| [About Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/general/overview) | - | Parse error: Expecting value: line 12 column 13 (char 364) |
+| [Azure Key Vault logging](https://learn.microsoft.com/en-us/azure/key-vault/general/logging) | - | Parse error: Expecting value: line 12 column 13 (char 364) |

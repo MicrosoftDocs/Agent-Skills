@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
   security: 'Securing Document Intelligence resources: creating SAS tokens, configuring
     data-at-rest encryption with customer-managed keys, and using managed identities
@@ -7,9 +7,9 @@ category_descriptions:
   best-practices: Guidance on designing, training, labeling, composing, and maintaining
     custom/classification/template models to maximize Document Intelligence accuracy
     and confidence
-  limits-quotas: Docs on capacity limits, quotas, supported languages/locales, scaling
-    with batch analysis and add-ons, and container image tags for deploying Azure
-    Document Intelligence at different tiers.
+  limits-quotas: Capacity add-ons, container image tags, OCR and prebuilt model language
+    support, batch processing at scale, and quotas/limits for Document Intelligence
+    in Azure and Foundry.
   integrations: Using Document Intelligence APIs/SDKs, interpreting AnalyzeDocument/Markdown
     outputs, and integrating with Azure Functions or Logic Apps for end-to-end document
     processing workflows
@@ -26,15 +26,15 @@ category_descriptions:
 skill_description: Expert knowledge for Azure AI Document Intelligence development
   including troubleshooting, best practices, decision making, limits & quotas, security,
   configuration, integrations & coding patterns, and deployment. Use when using AnalyzeDocument
-  APIs, custom/classification/template models, batch analysis, containers, or v4.0
-  migration, and other Azure AI Document Intelligence related development tasks. Not
-  for Azure AI Vision (use azure-ai-vision), Azure AI Custom Vision (use azure-custom-vision),
-  Azure AI Search (use azure-cognitive-search), Azure AI Video Indexer (use azure-video-indexer).
-use_when: Use when using AnalyzeDocument APIs, custom/classification/template models,
-  batch analysis, containers, or v4.0 migration, and other Azure AI Document Intelligence
-  related development tasks.
-confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Custom
-  Vision (use azure-custom-vision), Azure AI Search (use azure-cognitive-search),
+  APIs, custom models, containers, SAS/CMK security, or v4.0 migrations, and other
+  Azure AI Document Intelligence related development tasks. Not for Azure AI Search
+  (use azure-cognitive-search), Azure AI Custom Vision (use azure-custom-vision),
+  Azure AI Language (use azure-language-service), Azure AI Video Indexer (use azure-video-indexer).
+use_when: Use when using AnalyzeDocument APIs, custom models, containers, SAS/CMK
+  security, or v4.0 migrations, and other Azure AI Document Intelligence related development
+  tasks.
+confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure AI
+  Custom Vision (use azure-custom-vision), Azure AI Language (use azure-language-service),
   Azure AI Video Indexer (use azure-video-indexer).
 ---
 # Azure AI Document Intelligence Crawl Report
@@ -44,13 +44,13 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Cust
 - **Total Pages**: 77
 - **Fetched**: 77
 - **Fetch Failed**: 0
-- **Classified**: 36
-- **Unclassified**: 41
+- **Classified**: 35
+- **Unclassified**: 42
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 77
+- **Updated Pages**: 6
+- **Unchanged**: 71
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-document-intelligence/azure-document-intelligence.csv`
 
@@ -63,18 +63,33 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Cust
 | decision-making | 3 | 3.9% |
 | deployment | 4 | 5.2% |
 | integrations | 6 | 7.8% |
-| limits-quotas | 7 | 9.1% |
+| limits-quotas | 6 | 7.8% |
 | security | 4 | 5.2% |
 | troubleshooting | 3 | 3.9% |
-| *(Unclassified)* | 41 | 53.2% |
+| *(Unclassified)* | 42 | 54.5% |
 
 ## Changes
+
+### Updated Pages
+
+- [Get started with Document Intelligence Studio](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-studio?view=doc-intel-4.0.0)
+  - Updated: 2026-04-29T08:00:00.000Z → 2026-12-03T08:00:00.000Z
+- [What is Azure Document Intelligence in Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview?view=doc-intel-4.0.0)
+  - Updated: 2026-09-08T08:00:00.000Z → 2026-12-10T08:00:00.000Z
+- [What's new](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/whats-new?view=doc-intel-4.0.0)
+  - Updated: 2026-06-11T08:00:00.000Z → 2026-12-11T23:13:00.000Z
+- [Document Intelligence Studio](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/studio-overview?view=doc-intel-4.0.0)
+  - Updated: 2026-04-09T08:00:00.000Z → 2026-12-03T08:00:00.000Z
+- [Service limits and billing](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/service-limits?view=doc-intel-4.0.0)
+  - Updated: 2026-09-09T06:10:00.000Z → 2026-12-09T23:09:00.000Z
+- [Frequently asked questions (FAQ)](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/faq?view=doc-intel-4.0.0)
+  - Updated: 2026-10-19T22:12:00.000Z → 2026-11-17T19:54:00.000Z
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Service limits and billing](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/service-limits?view=doc-intel-4.0.0) | limits-quotas | 0.95 | Explicitly described as a quotas and limits article for Azure Document Intelligence with pricing-tier-specific limits and best practices to avoid throttling; this is product-specific numerical data that LLMs are unlikely to know from training. |
+| [Service limits and billing](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/service-limits?view=doc-intel-4.0.0) | limits-quotas | 0.95 | Explicitly described as quotas and limits for all pricing tiers, with quick reference and detailed descriptions plus throttling guidance; this is product-specific numerical constraints that qualify as expert knowledge. |
 | [Error codes v4.0, v3.1, and v3.0](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/how-to-guides/resolve-errors?view=doc-intel-4.0.0) | troubleshooting | 0.90 | Explicit error reference with unified error design, error codes, and details; maps errors to causes and likely resolutions, fitting troubleshooting. |
 | [Configure containers](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/containers/configuration?view=doc-intel-4.0.0) | configuration | 0.85 | Explicitly about configuring containers; such pages include configuration parameter names, allowed values, and defaults for container behavior, which are detailed configuration options. |
 | [Accuracy and confidence scores](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence?view=doc-intel-4.0.0) | best-practices | 0.80 | Explicitly described as best practices for interpreting and improving accuracy/confidence; likely includes product-specific guidance and patterns beyond generic ML concepts. |
@@ -86,7 +101,6 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Cust
 | [Disconnected containers](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/containers/disconnected?view=doc-intel-4.0.0) | deployment | 0.80 | Disconnected-environment guidance for containers typically includes licensing, billing, and connectivity requirements, plus specific steps and constraints for offline deployment, which are product-specific deployment details. |
 | [Known issues and troubleshooting](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/reference/known-issues?view=doc-intel-4.0.0) | troubleshooting | 0.80 | Tracks known issues, their impact, and mitigation guidance; product-specific symptom → mitigation information. |
 | [Troubleshoot latency issues](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/troubleshoot-latency?view=doc-intel-4.0.0) | troubleshooting | 0.80 | Explicitly a troubleshooting article with remedial solutions and best practices for latency; likely includes product-specific diagnostics and mitigation steps. |
-| [Frequently asked questions (FAQ)](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/faq?view=doc-intel-4.0.0) | limits-quotas | 0.78 | FAQ pages for Azure cognitive services typically include concrete, product-specific limits such as pages per document, file size caps, requests per second, and regional availability, often broken down by API version or SKU. These numeric constraints and version-specific behaviors qualify as expert knowledge that an LLM is unlikely to infer from training data and align best with the limits-quotas sub-skill. |
 | [Create SAS tokens for storage containers](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/authentication/create-sas-tokens?view=doc-intel-4.0.0) | security | 0.75 | How-to for creating user delegation and SAS tokens with Azure Storage; includes security configuration details and token parameters relevant to secure access. |
 | [Install and run containers](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/containers/install-run?view=doc-intel-4.0.0) | deployment | 0.75 | Container installation and execution guidance for on-premises use typically includes image names, required environment variables, and runtime constraints specific to Document Intelligence containers. |
 | [Use customer-managed keys](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/authentication/encrypt-data-at-rest?view=doc-intel-4.0.0) | security | 0.75 | Describes Microsoft-managed vs customer-managed keys and how to enable CMK; product-specific encryption configuration and compliance details. |
@@ -141,18 +155,19 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Cust
 | [Contract](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/contract?view=doc-intel-4.0.0) | 0.30 | Prebuilt contract model page appears to describe capabilities, supported document types, and general usage. From the summary, it doesn't indicate specific numeric limits, configuration tables, error codes, or detailed troubleshooting/decision matrices. Likely a feature overview and basic usage, not expert-level configuration or limits. |
 | [Credit card](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/credit-card?view=doc-intel-4.0.0) | 0.30 | Credit/debit card model page focuses on what the model extracts (card number, issuing bank, expiration date) and supported input formats. The summary suggests an overview of capabilities and returned JSON, without product-specific limits, configuration parameter tables, or troubleshooting mappings. |
 | [Custom models](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/language-support/custom?view=doc-intel-4.0.0) | 0.30 | Language support overview for custom models; summary suggests general multilingual capabilities, not detailed per-locale limits or config parameters. |
-| [Document Intelligence Studio](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/studio-overview?view=doc-intel-4.0.0) | 0.30 | Studio overview and setup; mainly conceptual and UI usage, not detailed configuration or quotas. |
+| [Frequently asked questions (FAQ)](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/faq?view=doc-intel-4.0.0) | 0.30 | FAQ page likely mixes general Q&A and conceptual info; summary does not indicate presence of specific error codes, limits tables, or configuration parameters. |
 | [Invoice](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice?view=doc-intel-4.0.0) | 0.30 | Invoice model page describes OCR-based extraction of key invoice fields and versions supported. The summary indicates a capability/feature overview rather than detailed limits, quotas, configuration options, or error-resolution guidance that would qualify as expert knowledge. |
 | [Model overview](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/model-overview?view=doc-intel-4.0.0) | 0.30 | Model overview; describes available models and capabilities at a high level, not detailed configuration or limits. |
 | [Retrieval-Augmented Generation (RAG)](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/retrieval-augmented-generation?view=doc-intel-4.0.0) | 0.30 | Described as an introduction to RAG and semantic chunking with the Layout model; likely conceptual without numeric thresholds, configuration tables, or product-specific error/limit details. |
 | [Create a Document Intelligence resource](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/how-to-guides/create-document-intelligence-resource?view=doc-intel-4.0.0) | 0.20 | Portal-based resource creation tutorial; likely step-by-step UI instructions without detailed configuration tables or limits. |
+| [Document Intelligence Studio](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/studio-overview?view=doc-intel-4.0.0) | 0.20 | Studio overview and how to experiment with models; appears to be a usage/tutorial-style page without detailed configuration tables or quotas. |
 | [SDK targets: REST API 2022-08-31 (GA)](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/versioning/sdk-overview-v3-0?view=doc-intel-3.0.0) | 0.20 | SDK overview for REST API 2022-08-31; primarily descriptive, without detailed settings or error mappings. |
 | [SDK targets: REST API 2023-7-31 (GA)](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/versioning/sdk-overview-v3-1?view=doc-intel-3.1.0) | 0.20 | SDK overview for REST API v3.1; similar to v4.0 overview, lacks specific expert-level configuration or limits. |
 | [SDK targets: REST API v2.1 (GA)](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/v21/sdk-overview-v2-1?view=doc-intel-2.1.0) | 0.20 | SDK overview for REST API v2.1; general description of SDKs and capabilities, not configuration or troubleshooting specifics. |
 | [SDK targets: REST API v4.0 2024-11-30 latest (GA)](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/versioning/sdk-overview-v4-0?view=doc-intel-4.0.0) | 0.20 | SDK overview for REST API v4.0; describes languages and general capabilities, not detailed configuration or troubleshooting content. |
-| [What's new](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/whats-new?view=doc-intel-4.0.0) | 0.20 | Release notes/what's new overview; likely feature descriptions and dates but not focused on limits, configs, or troubleshooting details. |
-| [What is Azure Document Intelligence in Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview?view=doc-intel-4.0.0) | 0.10 | Overview page describing what Azure Document Intelligence in Foundry Tools is and high-level capabilities; no detailed limits, configuration tables, error codes, or product-specific decision matrices. |
+| [Get started with Document Intelligence Studio](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-studio?view=doc-intel-4.0.0) | 0.10 | Quickstart for using Document Intelligence Studio in Foundry Tools; primarily a getting-started/tutorial page without detailed limits, configuration tables, error codes, or product-specific decision matrices. |
+| [What is Azure Document Intelligence in Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview?view=doc-intel-4.0.0) | 0.10 | High-level product overview of Azure Document Intelligence in Foundry; no specific limits, configs, error codes, or decision matrices. |
+| [What's new](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/whats-new?view=doc-intel-4.0.0) | 0.10 | Release notes/what's new summary; likely feature descriptions and dates but not focused on limits, configs, or troubleshooting mappings. |
 | [Document Intelligence Studio custom projects](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/studio-custom-project?view=doc-intel-4.0.0) | - | Quickstart for setting up a custom project in Studio; primarily step-by-step usage without detailed configs, limits, or error mappings. |
 | [Document Intelligence release history](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/reference/release-history?view=doc-intel-4.0.0) | - | Release history overview; likely high-level notes without detailed configuration, limits, or troubleshooting mappings in the summary. |
-| [Get started with Document Intelligence Studio](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-studio?view=doc-intel-4.0.0) | - | Getting-started quickstart for Studio; tutorial-style content without deep configuration tables or quotas. |
 | [Query field extraction](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/query-fields?view=doc-intel-4.0.0) | - | Conceptual description of query fields and availability; summary doesn’t indicate detailed configs, limits, or error mappings. |

@@ -1,21 +1,21 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
-  decision-making: Guidance on version support, HA and business continuity, sizing
-    and purchasing Flexible Server, and planning/executing MySQL migrations and upgrades
-    to Azure.
+  decision-making: Guidance on sizing, HA/BCDR, storage choices, version policy, and
+    planning/executing low-downtime migrations and upgrades for Azure Database for
+    MySQL.
   deployment: Automating MySQL Flexible Server deployments and changes (Azure Pipelines,
     GitHub Actions, Automation), handling backups, geo-restore, version upgrades,
     and scheduled maintenance.
-  best-practices: Best practices for monitoring, performance tuning, maintenance,
-    replicas, BCDR, troubleshooting, safe restarts, and migration/ post-migration
-    optimization for Azure Database for MySQL.
+  best-practices: Monitoring, performance tuning, configuration, maintenance, troubleshooting,
+    BCDR, read replicas, safe operations, and migration/post‑migration optimization
+    for Azure Database for MySQL.
   architecture-patterns: Patterns for connecting AKS to MySQL Flexible Server, designing
     backup/restore, data-in/out replication, high availability (zone-redundant), and
     read-replica-based scaling.
-  configuration: 'Configuring Azure Database for MySQL Flexible Server: parameters,
-    HA, networking, logging, monitoring, alerts, maintenance windows, replication,
-    scaling, backups, and read replicas.'
+  configuration: 'Configuring MySQL Flexible Server: HA, networking (VNet/firewall),
+    parameters, monitoring/metrics/alerts, logs, maintenance, scaling, replication,
+    backups, and restore.'
   troubleshooting: 'Diagnosing and fixing MySQL Flexible Server issues: connection
     and CLI errors, performance (CPU/memory/queries), capacity, corruption, replicas,
     and using logs/self-heal tools.'
@@ -25,38 +25,38 @@ category_descriptions:
   security: 'Network, auth, and encryption security for Azure MySQL: private/public
     access, firewalls, TLS, cert rotation, audit logging, CMK/data-at-rest encryption,
     Entra auth, and secure user/migration setup'
-  integrations: Connecting apps and tools to MySQL Flexible Server (CLI, JDBC, Power
-    BI), managing connection strings, and migrating MySQL data from RDS, on-prem/VM,
-    or large databases using various tools.
+  integrations: Connecting apps/tools to MySQL Flexible Server (CLI, Java/JDBC, Power
+    BI), managing connection strings, and migrating/replicating data from RDS, on-prem,
+    and large MySQL via various tools.
 skill_description: Expert knowledge for Azure Database for MySQL development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when using MySQL Flexible Server HA/replicas, backups/geo-restore, AKS connectivity,
-  Entra auth, or migration tools, and other Azure Database for MySQL related development
-  tasks. Not for Azure Database for PostgreSQL (use azure-database-postgresql), Azure
-  SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance),
-  SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
-use_when: Use when using MySQL Flexible Server HA/replicas, backups/geo-restore, AKS
-  connectivity, Entra auth, or migration tools, and other Azure Database for MySQL
-  related development tasks.
-confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-postgresql),
-  Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance),
-  SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
+  Use when using MySQL Flexible Server HA/replicas, VNet/firewalls, backups/geo-restore,
+  Entra auth/TLS, or app integrations, and other Azure Database for MySQL related
+  development tasks. Not for Azure SQL Database (use azure-sql-database), Azure SQL
+  Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines
+  (use azure-sql-virtual-machines), Azure Database for PostgreSQL (use azure-database-postgresql).
+use_when: Use when using MySQL Flexible Server HA/replicas, VNet/firewalls, backups/geo-restore,
+  Entra auth/TLS, or app integrations, and other Azure Database for MySQL related
+  development tasks.
+confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure SQL
+  Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines
+  (use azure-sql-virtual-machines), Azure Database for PostgreSQL (use azure-database-postgresql).
 ---
 # Azure Database for MySQL Crawl Report
 
 ## Summary
 
-- **Total Pages**: 168
-- **Fetched**: 168
+- **Total Pages**: 171
+- **Fetched**: 171
 - **Fetch Failed**: 0
-- **Classified**: 113
-- **Unclassified**: 55
+- **Classified**: 118
+- **Unclassified**: 53
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 4
-- **Unchanged**: 164
+- **New Pages**: 3
+- **Updated Pages**: 7
+- **Unchanged**: 161
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-database-mysql/azure-database-mysql.csv`
 
@@ -65,28 +65,40 @@ confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-po
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 3 | 1.8% |
-| best-practices | 16 | 9.5% |
-| configuration | 27 | 16.1% |
-| decision-making | 13 | 7.7% |
-| deployment | 6 | 3.6% |
-| integrations | 8 | 4.8% |
-| limits-quotas | 5 | 3.0% |
-| security | 22 | 13.1% |
-| troubleshooting | 13 | 7.7% |
-| *(Unclassified)* | 55 | 32.7% |
+| best-practices | 17 | 9.9% |
+| configuration | 27 | 15.8% |
+| decision-making | 16 | 9.4% |
+| deployment | 6 | 3.5% |
+| integrations | 9 | 5.3% |
+| limits-quotas | 5 | 2.9% |
+| security | 22 | 12.9% |
+| troubleshooting | 13 | 7.6% |
+| *(Unclassified)* | 53 | 31.0% |
 
 ## Changes
 
+### New Pages
+
+- [Overview](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage)
+- [Premium file share](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage-premium-file-share)
+- [Premium SSD v2](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage-premium-ssd-v2)
+
 ### Updated Pages
 
-- [2026](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026)
-  - Updated: 2026-07-16T06:04:00.000Z → 2026-11-03T12:03:00.000Z
 - [FAQ](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026)
-  - Updated: 2026-07-16T06:04:00.000Z → 2026-11-03T12:03:00.000Z
+  - Updated: 2026-11-03T12:03:00.000Z → 2026-11-18T07:10:00.000Z
 - [Application development best practices](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026)
-  - Updated: 2026-07-16T06:04:00.000Z → 2026-11-03T12:03:00.000Z
-- [Major version upgrade](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-upgrade)
-  - Updated: 2026-05-21T22:09:00.000Z → 2026-11-05T18:09:00.000Z
+  - Updated: 2026-11-03T12:03:00.000Z → 2026-11-18T07:10:00.000Z
+- [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-manage-server-portal)
+  - Updated: 2025-05-20T22:01:00.000Z → 2026-11-18T07:10:00.000Z
+- [Configure data-in replication](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-data-in-replication)
+  - Updated: 2026-01-08T06:04:00.000Z → 2026-12-04T12:05:00.000Z
+- [2026](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026)
+  - Updated: 2026-11-03T12:03:00.000Z → 2026-11-18T07:10:00.000Z
+- [2026](https://learn.microsoft.com/en-us/azure/mysql/release-notes/release-notes-2026)
+  - Updated: 2026-09-15T17:06:00.000Z → 2026-11-19T07:05:00.000Z
+- [Servers](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concept-servers)
+  - Updated: 2024-12-02T23:02:00.000Z → 2026-11-18T07:10:00.000Z
 
 ## Classified Pages
 
@@ -117,6 +129,7 @@ confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-po
 | [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/security/security-how-to-manage-firewall-portal) | security | 0.76 | Firewall management article for a specific service includes exact setting names, rule properties (start/end IP, priority), and portal configuration options for 'Public access (allowed IP addresses)'. These are product-specific security configuration details. |
 | [Data encryption with Azure CLI](https://learn.microsoft.com/en-us/azure/mysql/security/security-how-to-data-encryption-cli) | security | 0.76 | CLI tutorial for data encryption includes exact command names, parameters, and required values for associating a Key Vault key with a MySQL flexible server. These are product-specific security configuration parameters and behaviors. |
 | [How to prevent and recover from an accidental deletion](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-prevent-recover-accidental-delete) | best-practices | 0.76 | Provides concrete steps using Resource Locks, Policy, and CLI to prevent and recover deletions—product-specific operational best practices. |
+| [Premium file share](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage-premium-file-share) | decision-making | 0.75 | Focuses on Premium File Share capabilities including storage scaling, IOPS provisioning, autoscale IOPS, and pricing. Such content typically contains numeric IOPS ranges, scaling behaviors, and cost/performance trade-offs used to choose configurations for different workloads. |
 | [Troubleshoot connectivity issues](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-troubleshoot-connectivity-issues) | troubleshooting | 0.75 | Explains connection handling model and associated issues (e.g., many idle connections) and how to resolve them in Azure Database for MySQL Flexible Server. |
 | [Troubleshoot low memory issues](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-troubleshoot-low-memory-issues) | troubleshooting | 0.75 | Explains how to detect and resolve low memory conditions using Azure metrics and MySQL-specific behaviors, mapping symptoms to causes and fixes. |
 | [Troubleshoot query performance](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-troubleshoot-query-performance-new) | troubleshooting | 0.75 | Organized around symptoms of slow queries and provides diagnostic steps and resolutions specific to Azure Database for MySQL Flexible Server. |
@@ -127,12 +140,14 @@ confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-po
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-networking-private-link-azure-cli) | security | 0.70 | CLI-based setup of private endpoints for secure access; involves product-specific security and networking parameters. |
 | [Azure Key Vault](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/tutorial-add-mysql-connection-in-key-vault) | integrations | 0.70 | Tutorial for integrating MySQL Flexible Server with Key Vault; includes connection string formats and Key Vault secret usage specific to this service. |
 | [Azure Pipelines](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/azure-pipelines-deploy-database-task) | deployment | 0.70 | Describes a specific Azure Pipelines task using Azure CLI to deploy MySQL updates, including task parameters and supported agents—this is CI/CD deployment configuration specific to the product. |
+| [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-manage-server-portal) | configuration | 0.70 | A manage-server article for a specific Azure database service typically includes product-specific configuration options (compute tiers, storage sizing, backup/maintenance settings, connection/security options) with named settings and allowed values or ranges. These are concrete configuration parameters unique to Azure Database for MySQL – Flexible Server rather than generic concepts. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-manage-virtual-network-portal) | configuration | 0.70 | Focuses on creating MySQL with private access and VNet integration; includes specific networking configuration choices and options unique to this service. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-networking-private-link-portal) | security | 0.70 | Configures Private Link endpoints and related networking for secure connectivity; this is a product-specific security and network isolation configuration. |
 | [Azure portal - deny access](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-networking-private-link-deny-public-access) | security | 0.70 | Tutorial for disabling public access and enforcing private connectivity; clearly a security configuration scenario. |
 | [Built-in Store Procedure](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-built-in-store-procedure) | configuration | 0.70 | Describes Azure-specific built-in stored procedures for MySQL Flexible Server, including their names and usage patterns, which are not part of generic MySQL knowledge. |
 | [Business continuity overview](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-business-continuity) | decision-making | 0.70 | Discusses RTO/RPO and different HA/backup options; likely includes guidance on choosing options based on recovery objectives. |
 | [Configure audit logs](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/scripts/sample-cli-audit-logs) | security | 0.70 | CLI script for enabling audit logs uses product-specific logging configuration parameters, which are security-related settings. |
+| [Configure data-in replication](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-data-in-replication) | integrations | 0.70 | A data-in replication setup guide for Azure Database for MySQL – Flexible Server generally contains product-specific replication configuration details: required server parameters, replication user privileges, CHANGE MASTER/replication settings, and Azure-specific constraints. These are concrete integration and configuration patterns for connecting an external MySQL source to Azure MySQL, beyond generic replication concepts. |
 | [Configure same-zone HA](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/scripts/sample-cli-same-zone-ha) | configuration | 0.70 | CLI-based configuration of same-zone HA with tier-specific support details, representing concrete product configuration behavior. |
 | [Configure slow-query logs](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/scripts/sample-cli-slow-query-logs) | configuration | 0.70 | Script configures slow query logs using service-specific parameters and defaults, representing concrete configuration knowledge. |
 | [Configure zone-redundant HA](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/scripts/sample-cli-zone-redundant-ha) | configuration | 0.70 | Shows CLI configuration for zone-redundant HA and states it can only be enabled at creation and is limited to specific pricing tiers, which are product-specific settings and constraints. |
@@ -147,8 +162,10 @@ confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-po
 | [Monitoring best practices](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concept-monitor-best-practices) | best-practices | 0.70 | Describes concrete monitoring practices and likely specific metrics/thresholds for Azure Database for MySQL Flexible Server. |
 | [Operational best practices](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concept-operation-excellence-best-practices) | best-practices | 0.70 | Explicitly described as operational best practices for Azure Database for MySQL Flexible Server; likely includes product-specific recommendations, configuration guidance, and gotchas beyond generic MySQL advice. |
 | [Optimization](https://learn.microsoft.com/en-us/azure/mysql/migrate/mysql-on-premises-azure-db/11-optimization) | best-practices | 0.70 | Optimization article mentions Azure Metrics and performance monitoring; likely includes concrete tuning steps, metric usage, and configuration patterns specific to Azure Database for MySQL. |
+| [Overview](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage) | decision-making | 0.70 | Describes two storage options with workload-based selection guidance (performance, scale, cost). Storage-option articles for a specific service usually include concrete thresholds, capacity behaviors, and pricing-related trade-offs that help decide between options. |
 | [Performance benchmark best practices](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concept-perf-benchmark-best-practices) | best-practices | 0.70 | Gives concrete considerations and best practices for benchmarking this specific service, including how to set up and interpret tests. |
 | [Performance best practices](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concept-performance-best-practices) | best-practices | 0.70 | Provides detailed, product-specific recommendations for tuning performance, beyond generic MySQL advice. |
+| [Premium SSD v2](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage-premium-ssd-v2) | decision-making | 0.70 | Describes a specific high-performance storage option (Premium SSD v2) for the service. These option-specific articles generally include performance characteristics, limits, and cost/performance trade-offs that guide when to choose this tier versus alternatives. |
 | [Prepay for reserved capacity](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concept-reserved-pricing) | decision-making | 0.70 | Reserved pricing guidance for Azure Database for MySQL Flexible Server includes concrete decision criteria such as required inputs (region, deployment type, performance tier, term length), how reservations apply to servers, and selection guidance for prepaying compute; this is product-specific cost/plan selection content that helps decide when and how to use reserved capacity. |
 | [Profile query performance](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-troubleshoot-query-performance) | best-practices | 0.70 | Shows concrete use of EXPLAIN with example output and specific indexing changes to improve performance, representing actionable product-specific tuning guidance. |
 | [Restore a deleted server](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-restore-dropped-server) | limits-quotas | 0.70 | Describes that backups for deleted servers are retained for up to five days and can only be restored from the original subscription, which is a concrete time-bound service limit. |
@@ -170,7 +187,6 @@ confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-po
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-configure-high-availability-cli) | configuration | 0.65 | CLI-based configuration of HA with constraints (only at creation, disable later); product-specific configuration behavior. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-configure-high-availability) | configuration | 0.65 | Describes enabling/disabling zone redundant HA at creation and constraints; these are specific HA configuration options for the service. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-server-logs-portal) | configuration | 0.65 | Explains enabling logging, selecting log types, and retrieval; these are concrete logging configuration options. |
-| [Configure data-in replication](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-data-in-replication) | configuration | 0.65 | Details setup of replication, including source/replica configuration and requirements; product-specific replication configuration. |
 | [Configure data-out replication](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-data-out-replication) | configuration | 0.65 | Describes configuring Azure MySQL as replication source to external MySQL servers, including limitations and requirements; replication configuration details. |
 | [Create read replicas](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/scripts/sample-cli-read-replicas) | configuration | 0.65 | Shows replica management commands and notes that creating the first replica restarts the source server, a product-specific behavior important for operations. |
 | [Create server with public access](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/scripts/sample-cli-create-connect-public-access) | configuration | 0.65 | CLI script configures server-level firewall rules and connectivity; includes product-specific parameters and notes that connectivity method cannot be changed after creation, which is a configuration constraint. |
@@ -184,6 +200,7 @@ confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-po
 | [Power BI](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/connect-with-powerbi-desktop) | integrations | 0.65 | Power BI Desktop connectivity to Azure MySQL typically involves product-specific connection parameters (drivers, ports, SSL options, query modes). This is an integration pattern with concrete connection settings rather than a generic tutorial. |
 | [Security](https://learn.microsoft.com/en-us/azure/mysql/migrate/mysql-on-premises-azure-db/13-security) | security | 0.65 | Security-focused article for this migration scenario likely details Azure-specific security features (encryption, access controls, possibly RBAC roles or firewall/VNet settings), fitting the security category. |
 | [Server maintenance](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-maintenance-portal) | configuration | 0.65 | Describes maintenance schedule and notification settings per server; these are product-specific configuration options for maintenance behavior. |
+| [Servers](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concept-servers) | best-practices | 0.65 | Labeled as considerations and guidelines for working with the service. Such server-concepts content typically includes product-specific DOs/DON’Ts, configuration recommendations, and edge-case behaviors unique to Azure Database for MySQL flexible server. |
 | [Service maintenance](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-maintenance) | best-practices | 0.65 | Page describes product-specific maintenance behavior and concrete DO/DON'T guidance (for example, explicitly avoiding configuration changes, start/stop operations during maintenance) tied to this service’s maintenance process, which are nuanced operational best practices beyond generic knowledge. |
 | [Azure Advisor and Azure Monitor](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-business-continuity-advisor-monitor) | best-practices | 0.64 | Shows how to apply Monitor and Advisor specifically to MySQL Flexible Server for resilience; likely includes concrete recommendations and checks. |
 | [Azure Kubernetes Service](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-aks) | architecture-patterns | 0.64 | Covers patterns for using AKS with MySQL Flexible Server, including connectivity and possibly secret/config patterns unique to this integration. |
@@ -211,7 +228,6 @@ confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-po
 | TOC Title | Confidence | Reason |
 |-----------|------------|--------|
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-manage-server-cli) | 0.50 | CLI-based management (scale, reset password, view details); largely command examples, not a structured configuration or troubleshooting reference. |
-| [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-manage-server-portal) | 0.50 | Portal-based management (scale, reset password, delete); mostly operational steps without detailed configuration parameter tables or limits. |
 | [.NET](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/connect-csharp) | 0.45 | C# connection quickstart; likely standard connection string and CRUD without detailed Azure-specific configuration tables. |
 | [Connect with a private web app](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/tutorial-webapp-server-vnet) | 0.45 | Tutorial connecting an App Service web app in a VNet to MySQL; likely step-by-step portal operations without detailed networking parameter tables. |
 | [Connect with simple app using public access](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/tutorial-simple-php-mysql-app) | 0.45 | Tutorial for building a PHP app and deploying to App Service with MySQL; primarily a guided example, not a configuration or troubleshooting reference. |
@@ -235,7 +251,7 @@ confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-po
 | [Terraform](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/quickstart-create-terraform) | 0.35 | Terraform quickstart; shows how to deploy one instance, but not a full deployment matrix or constraints by tier. |
 | [2024](https://learn.microsoft.com/en-us/azure/mysql/release-notes/release-notes-2024) | 0.30 | The 2024 release notes are a change log for Azure Database for MySQL flexible server; they lack the structured expert patterns (limits, config tables, decision matrices, or error-code troubleshooting) required. |
 | [2025](https://learn.microsoft.com/en-us/azure/mysql/release-notes/release-notes-2025) | 0.30 | The 2025 release notes consolidate monthly changes; while detailed, they are not structured as limits, configuration references, or troubleshooting mappings, so they do not fit the defined sub-skill types. |
-| [2026](https://learn.microsoft.com/en-us/azure/mysql/release-notes/release-notes-2026) | 0.30 | Release notes summary page; description indicates high-level monthly capability and update rollup without exposing specific limits, configuration tables, or detailed error mappings. Likely mostly change log text rather than structured expert data as defined by the sub-skill types. |
+| [2026](https://learn.microsoft.com/en-us/azure/mysql/release-notes/release-notes-2026) | 0.30 | Release notes typically list fixes and features but the summary suggests general capability updates, not detailed limits, configs, or error-resolution mappings. |
 | [Accelerated logs](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-accelerated-logs) | 0.30 | From the available summary, the page is a conceptual/performance feature description of Accelerated Logs for Azure Database for MySQL Flexible Server. It does not clearly indicate specific numeric limits, configuration tables, error codes, or detailed configuration parameters that would qualify as expert knowledge under the defined sub-skill types. Without evidence of concrete limits, config matrices, or troubleshooting mappings, it is best treated as a high-level feature explanation rather than expert-knowledge content. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/quickstart-create-server-portal) | 0.30 | Same quickstart as index 0; step-by-step portal creation instructions without detailed limits, configuration matrices, or specialized troubleshooting or best-practice content. |
 | [Connection libraries](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-connection-libraries) | 0.30 | Lists supported connection libraries/drivers; catalog-style without configuration parameters or decision matrices. |
@@ -252,16 +268,15 @@ confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-po
 | [2023](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2023) | 0.20 | This 'What's new - 2023' archive is primarily release/feature summaries; it does not present numeric limits, config tables, or decision matrices, so it does not qualify as expert knowledge under the defined sub-skills. |
 | [2024](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2024) | 0.20 | A yearly 'What's new' archive summarizes features chronologically and is not organized as troubleshooting, configuration, limits, or decision guidance; it lacks the specific structured expert content required. |
 | [2025](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2025) | 0.20 | Similar to other 'What's new' pages, this is a feature announcement archive without structured limits, configuration parameters, or decision guidance; it does not match the expert-knowledge criteria. |
-| [Application development best practices](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026) | 0.20 | Duplicate of index 0; a release notes page summarizing new features, likely marketing/overview content rather than detailed expert configuration, limits, or troubleshooting guidance. |
+| [2026](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026) | 0.20 | Annual 'what's new' feature summary; likely high-level announcements without detailed limits, configs, or troubleshooting matrices. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-stop-start-server-portal) | 0.20 | Primarily a step-by-step portal how-to for stopping and starting Azure Database for MySQL Flexible Server. It does not focus on numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Any product-specific details are procedural rather than structured expert knowledge as defined by the sub-skill types. |
 | [Backup & restore concepts](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-backup-restore) | 0.20 | Characterized as concepts of backup and restore for Azure Database for MySQL Flexible Server. Summary discusses automatic backups, storage redundancy, and point-in-time restore at a high level, but does not show specific retention numbers, configuration parameters, or troubleshooting details. No qualifying limits, configuration tables, or decision guidance are evident. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026) | 0.20 | A 'what's new' feature announcement page; description suggests high-level release notes without detailed limits, configuration tables, error codes, or decision matrices. |
 | [Fabric mirroring](https://learn.microsoft.com/en-us/azure/mysql/integration/fabric-mirroring-mysql) | 0.20 | From the summary, this page is a conceptual overview of mirroring Azure Database for MySQL into Microsoft Fabric/OneLake and its benefits (BI, AI, data engineering). It does not indicate the presence of specific limits, configuration tables, error codes, or decision matrices. Without evidence of concrete parameters, quotas, or troubleshooting mappings, it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [High availability](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-high-availability) | 0.20 | Content is a conceptual overview of high availability and zone-redundant architecture for Azure Database for MySQL Flexible Server. The summary indicates no specific numeric limits, configuration parameter tables, error codes, or decision matrices; it mainly explains what HA is and that a standby replica is provisioned and billed. This does not meet the criteria for any expert-knowledge sub-skill type. |
 | [Samples overview](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/sample-scripts-azure-cli) | 0.20 | Index of CLI sample scripts; navigation content without detailed parameters or limits in this page itself. |
-| [Servers](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concept-servers) | 0.20 | High-level server concepts and guidelines; summary suggests conceptual overview without detailed limits, configs, or error mappings. |
 | [Summary](https://learn.microsoft.com/en-us/azure/mysql/migrate/mysql-on-premises-azure-db/14-summary) | 0.20 | Summary article recaps previous migration content; unlikely to introduce new detailed limits, configs, or troubleshooting information. |
-| [2026](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026) | 0.10 | A 'what's new' feature announcement page is primarily release/marketing-style content and high-level summaries of new capabilities. It typically doesn't focus on detailed limits, configuration tables, error codes, or decision matrices required for the defined sub-skill types. |
+| [Application development best practices](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026) | 0.10 | Duplicate of index 0: a 2026 'what's new' summary page for Azure Database for MySQL flexible server. Description suggests feature announcements, not detailed limits, configuration parameters, troubleshooting mappings, or decision criteria, so it does not meet the expert-knowledge thresholds. |
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/quickstart-create-server-cli) | 0.10 | Quickstart tutorial for creating a MySQL flexible server via Azure CLI; primarily step-by-step commands and basic setup, not configuration tables, limits, troubleshooting mappings, or other expert-only details. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026) | 0.10 | A 'what's new' feature announcement page; based on the description it summarizes new capabilities but does not indicate detailed limits, configuration tables, error codes, or decision matrices. Likely high-level release notes rather than expert-level technical specifics required by any sub-skill type. |
 | [Partners](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/partners-migration-mysql) | 0.10 | Partner listing for migration tools; mainly catalog/marketing content without detailed technical guidance, limits, or configs. |
 | [What is Azure Database for MySQL?](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/overview) | 0.10 | Page is a high-level product overview for Azure Database for MySQL flexible server without specific limits, configuration tables, error codes, or decision matrices. It describes capabilities and features conceptually rather than providing detailed expert configuration, quotas, or troubleshooting guidance. |

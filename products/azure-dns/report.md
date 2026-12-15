@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
   integrations: Automating Azure DNS zone/record management and subdomain delegation
-    with PowerShell/CLI, plus importing/exporting DNS zone files and mapping Azure
-    services to DNS record types.
+    using PowerShell/CLI, plus deploying Traffic Manager–linked DNS records with ARM/Bicep
+    templates.
   limits-quotas: DNS record, zone, and query limits for Azure DNS and Private DNS,
     including quotas, scaling behaviors, usage constraints, and how many zones/records
     you can create and manage.
@@ -24,31 +24,31 @@ category_descriptions:
 skill_description: Expert knowledge for Azure DNS development including troubleshooting,
   decision making, architecture & design patterns, limits & quotas, security, configuration,
   and integrations & coding patterns. Use when automating DNS zones/records, configuring
-  Private DNS/Resolvers, planning DNS migrations, or enabling DNSSEC, and other Azure
-  DNS related development tasks. Not for Azure Traffic Manager (use azure-traffic-manager),
-  Azure Load Balancer (use azure-load-balancer), Azure Application Gateway (use azure-application-gateway),
-  Azure Front Door (use azure-front-door).
-use_when: Use when automating DNS zones/records, configuring Private DNS/Resolvers,
-  planning DNS migrations, or enabling DNSSEC, and other Azure DNS related development
-  tasks.
+  Private Resolver, enabling DNSSEC, migrating Private DNS, or fixing name resolution,
+  and other Azure DNS related development tasks. Not for Azure Traffic Manager (use
+  azure-traffic-manager), Azure Virtual Network (use azure-virtual-network), Azure
+  Application Gateway (use azure-application-gateway), Azure Front Door (use azure-front-door).
+use_when: Use when automating DNS zones/records, configuring Private Resolver, enabling
+  DNSSEC, migrating Private DNS, or fixing name resolution, and other Azure DNS related
+  development tasks.
 confusable_not_for: Not for Azure Traffic Manager (use azure-traffic-manager), Azure
-  Load Balancer (use azure-load-balancer), Azure Application Gateway (use azure-application-gateway),
+  Virtual Network (use azure-virtual-network), Azure Application Gateway (use azure-application-gateway),
   Azure Front Door (use azure-front-door).
 ---
 # Azure DNS Crawl Report
 
 ## Summary
 
-- **Total Pages**: 78
-- **Fetched**: 78
+- **Total Pages**: 80
+- **Fetched**: 80
 - **Fetch Failed**: 0
-- **Classified**: 28
+- **Classified**: 30
 - **Unclassified**: 50
 
 ### Incremental Update
-- **New Pages**: 1
+- **New Pages**: 2
 - **Updated Pages**: 0
-- **Unchanged**: 77
+- **Unchanged**: 78
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-dns/azure-dns.csv`
 
@@ -57,19 +57,20 @@ confusable_not_for: Not for Azure Traffic Manager (use azure-traffic-manager), A
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 3 | 3.8% |
-| configuration | 9 | 11.5% |
-| decision-making | 1 | 1.3% |
-| integrations | 6 | 7.7% |
-| limits-quotas | 1 | 1.3% |
-| security | 7 | 9.0% |
-| troubleshooting | 1 | 1.3% |
-| *(Unclassified)* | 50 | 64.1% |
+| configuration | 9 | 11.2% |
+| decision-making | 1 | 1.2% |
+| integrations | 8 | 10.0% |
+| limits-quotas | 1 | 1.2% |
+| security | 7 | 8.8% |
+| troubleshooting | 1 | 1.2% |
+| *(Unclassified)* | 50 | 62.5% |
 
 ## Changes
 
 ### New Pages
 
-- [Scale QPS in a hub-and-spoke network](https://learn.microsoft.com/en-us/azure/dns/dns-private-resolver-scale-qps)
+- [Create Traffic Manager linked records - Bicep](https://learn.microsoft.com/en-us/azure/dns/quickstart-traffic-manager-linked-records-bicep)
+- [Create Traffic Manager linked records - ARM Template](https://learn.microsoft.com/en-us/azure/dns/quickstart-traffic-manager-linked-records-template)
 
 ## Classified Pages
 
@@ -95,6 +96,8 @@ confusable_not_for: Not for Azure Traffic Manager (use azure-traffic-manager), A
 | [Use Azure Resource Graph Explorer](https://learn.microsoft.com/en-us/azure/dns/private-dns-arg) | configuration | 0.70 | Provides example ARG queries and resource schema details for Private DNS; includes field names and query patterns that are product-specific configuration/usage details. |
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/dns/dns-operations-recordsets-cli) | integrations | 0.65 | CLI article for record management; includes Azure DNS–specific CLI commands and parameters, which are product-specific integration details. |
 | [Azure PowerShell](https://learn.microsoft.com/en-us/azure/dns/dns-operations-recordsets) | integrations | 0.65 | PowerShell article listing commands for record operations; includes Azure DNS–specific cmdlets and parameters, which are integration patterns. |
+| [Create Traffic Manager linked records - ARM Template](https://learn.microsoft.com/en-us/azure/dns/quickstart-traffic-manager-linked-records-template) | integrations | 0.65 | This page provides an ARM template showing the exact resource types, properties, and configuration needed to connect Azure DNS record sets directly to Traffic Manager profiles, returning endpoint IPs without a trafficmanager.net CNAME hop. The template structure and parameters are product-specific integration details, not generic ARM concepts, so integrations is the best fit. It doesn’t emphasize limits, security, or troubleshooting. |
+| [Create Traffic Manager linked records - Bicep](https://learn.microsoft.com/en-us/azure/dns/quickstart-traffic-manager-linked-records-bicep) | integrations | 0.65 | The quickstart includes concrete Bicep resource definitions and parameters specific to Azure DNS and Traffic Manager linked records (resource types, properties, and how to wire a DNS record set directly to a Traffic Manager profile without a CNAME hop). These are product-specific integration and configuration patterns rather than generic ARM/Bicep usage, so they fit best under integrations. It’s not focused on limits, architecture, or troubleshooting. |
 | [DNSSEC overview](https://learn.microsoft.com/en-us/azure/dns/dnssec) | security | 0.65 | DNSSEC configuration overview for Azure Public DNS; typically includes DNSSEC-specific record types and Azure-specific signing behavior and requirements, which are product-specific security details. |
 | [How-to secure and view DNS traffic](https://learn.microsoft.com/en-us/azure/dns/dns-traffic-log-how-to) | security | 0.65 | How-to guide for securing and viewing DNS traffic using DNS resolver policy and Threat intelligence feed in Azure DNS; likely includes specific policy settings, configuration parameters, and security-focused options unique to Azure DNS. |
 | [Unsign a DNS zone](https://learn.microsoft.com/en-us/azure/dns/dnssec-unsign) | security | 0.65 | Companion to DNSSEC signing article; contains product-specific steps and parameters to unsign zones, which are security configuration details. |

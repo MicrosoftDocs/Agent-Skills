@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
-  security: 'Securing Azure Data Manager for Energy: identities, entitlements, ACLs,
-    legal tags, encryption, tokens, API protection, private endpoints, and exporting
-    security data.'
+  security: 'Securing Azure Energy Data Services: auth tokens, identities, entitlements,
+    legal tags, encryption, API protection, Private Link, and access control for ADME
+    and Analytics zones.'
   configuration: 'Configuring ADME operations: monitoring metrics, data partitioning,
     CORS, audit logging, and milestone upgrade settings for secure, scalable data
     management.'
@@ -24,17 +24,18 @@ category_descriptions:
     error patterns.
 skill_description: Expert knowledge for Azure Energy Data Services development including
   troubleshooting, decision making, architecture & design patterns, security, configuration,
-  integrations & coding patterns, and deployment. Use when securing ADME identities/ACLs,
-  configuring CORS/audit logs, calling DDMS APIs, or deploying Geospatial CZ, and
+  integrations & coding patterns, and deployment. Use when securing ADME zones, configuring
+  tokens/legal tags, calling DDMS APIs, or integrating with Databricks/Fabric, and
   other Azure Energy Data Services related development tasks. Not for Azure Health
-  Data Services (use azure-health-data-services), Azure Data Explorer (use azure-data-explorer),
-  Azure Synapse Analytics (use azure-synapse-analytics), Azure Data Factory (use azure-data-factory).
-use_when: Use when securing ADME identities/ACLs, configuring CORS/audit logs, calling
-  DDMS APIs, or deploying Geospatial CZ, and other Azure Energy Data Services related
-  development tasks.
+  Data Services (use azure-health-data-services), Azure Data Manager for Agriculture
+  (use azure-data-manager-for-agri), Azure Data Explorer (use azure-data-explorer),
+  Azure Synapse Analytics (use azure-synapse-analytics).
+use_when: Use when securing ADME zones, configuring tokens/legal tags, calling DDMS
+  APIs, or integrating with Databricks/Fabric, and other Azure Energy Data Services
+  related development tasks.
 confusable_not_for: Not for Azure Health Data Services (use azure-health-data-services),
-  Azure Data Explorer (use azure-data-explorer), Azure Synapse Analytics (use azure-synapse-analytics),
-  Azure Data Factory (use azure-data-factory).
+  Azure Data Manager for Agriculture (use azure-data-manager-for-agri), Azure Data
+  Explorer (use azure-data-explorer), Azure Synapse Analytics (use azure-synapse-analytics).
 ---
 # Azure Energy Data Services Crawl Report
 
@@ -47,9 +48,9 @@ confusable_not_for: Not for Azure Health Data Services (use azure-health-data-se
 - **Unclassified**: 22
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 4
-- **Unchanged**: 59
+- **New Pages**: 0
+- **Updated Pages**: 2
+- **Unchanged**: 62
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-energy-data-services/azure-energy-data-services.csv`
 
@@ -68,20 +69,12 @@ confusable_not_for: Not for Azure Health Data Services (use azure-health-data-se
 
 ## Changes
 
-### New Pages
-
-- [Manage permissions with Microsoft Entra ID groups](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-manage-microsoft-entra-id-groups)
-
 ### Updated Pages
 
-- [Connect Analytics Consumption Zone (ACZ) to Snowflake](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-connect-analytics-consumption-zone-to-snowflake)
-  - Updated: 2026-10-29T17:12:00.000Z → 2026-11-03T23:15:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/energy-data-services/faq-energy-data-services)
-  - Updated: 2026-10-30T22:14:00.000Z → 2026-11-02T12:43:00.000Z
-- [Use Well Delivery DDMS APIs](https://learn.microsoft.com/en-us/azure/energy-data-services/tutorial-well-delivery-ddms)
-  - Updated: 2025-07-31T11:10:00.000Z → 2026-11-07T06:11:00.000Z
-- [Use Reservoir DDMS APIs](https://learn.microsoft.com/en-us/azure/energy-data-services/tutorial-reservoir-ddms-apis)
-  - Updated: 2025-08-08T11:10:00.000Z → 2026-11-07T06:11:00.000Z
+- [Set up Private Links](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-set-up-private-links)
+  - Updated: 2024-09-27T11:13:00.000Z → 2026-11-10T06:18:00.000Z
+- [Release notes](https://learn.microsoft.com/en-us/azure/energy-data-services/release-notes)
+  - Updated: 2026-10-30T16:23:00.000Z → 2026-11-14T08:00:00.000Z
 
 ## Classified Pages
 
@@ -93,7 +86,6 @@ confusable_not_for: Not for Azure Health Data Services (use azure-health-data-se
 | [Elastic logs integration with Azure Monitor](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-integrate-elastic-logs-with-azure-monitor) | integrations | 0.75 | Describes configuring Elasticsearch log export; likely includes specific diagnostic categories and settings unique to ADME. |
 | [Integrate OSDU Service Logs with Azure Monitor](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-integrate-osdu-service-logs-with-azure-monitor) | integrations | 0.75 | Integration of OSDU service logs with Azure Monitor via diagnostic settings; includes product-specific log categories and configuration parameters. |
 | [Publish Microsoft Azure Data Manager for Energy APIs to a secured API gateway](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-secure-apis) | security | 0.75 | Describes publishing APIs through Azure API Management with Private Link and removing public access. Likely includes specific security configuration steps, policies, and network/security settings unique to this integration. |
-| [Set up Private Links](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-set-up-private-links) | security | 0.75 | Private endpoint setup for ADME; includes specific resource types, endpoint configuration, and network security settings. |
 | [Connect Analytics Consumption Zone (ACZ) to Snowflake](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-connect-analytics-consumption-zone-to-snowflake) | integrations | 0.72 | The page describes a product-specific integration pattern between Azure Data Manager for Energy’s Analytics Consumption Zone data in Delta Lake on ADLS Gen2 and Snowflake using Delta Direct and Apache Iceberg. This is a concrete, service-specific integration scenario with configuration and usage details that go beyond generic knowledge, fitting the integrations sub-skill. |
 | [Connect Analytics Consumption Zone (ACZ) to Azure Databricks](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-connect-analytics-consumption-zone-to-databricks) | integrations | 0.70 | Shows how to configure ACZ with Azure Databricks using external tables and Delta Lake. This is a concrete integration pattern with product-specific configuration and usage details. |
 | [Connect Analytics Consumption Zone (ACZ) to Microsoft Fabric](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-connect-analytics-consumption-zone-to-fabric) | integrations | 0.70 | Step-by-step integration of ACZ (Delta data in ADLS Gen2) with Microsoft Fabric using OneLake shortcuts. Contains product-specific integration patterns and configuration details for connecting these services. |
@@ -112,6 +104,7 @@ confusable_not_for: Not for Azure Health Data Services (use azure-health-data-se
 | [Set up Customer managed encryption keys (CMEK)](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-manage-data-security-and-encryption) | security | 0.70 | Page focuses on concrete security configuration for Azure Data Manager for Energy, including how to set up customer-managed keys and specific encryption options (encryption at rest, in transit, TLS/HTTPS, Microsoft-managed vs customer-managed keys). This is product-specific security guidance rather than a generic overview. |
 | [Set up Lockbox](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-create-lockbox) | security | 0.70 | Explains how Lockbox requests are initiated and tracked for ADME; includes product-specific access control flows and settings. |
 | [Set up Managed Identity](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-use-managed-identity) | security | 0.70 | How-to for using managed identities to access Azure Data Manager for Energy data/control planes from other Azure services. Likely includes product-specific scopes, endpoint URLs, and role/permission details that are configuration-level security knowledge, not just conceptual identity overview. |
+| [Set up Private Links](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-set-up-private-links) | security | 0.70 | The page is a how-to guide for setting up Azure Private Link private endpoints specifically for Azure Data Manager for Energy. It likely includes product-specific steps, required resource types, endpoint configuration details, and access control implications unique to this service. These are concrete, security-related configuration instructions (network isolation, private IP usage, endpoint setup) that go beyond generic conceptual knowledge, but it does not focus on limits/quotas, deployment matrices, or troubleshooting error codes. |
 | [Tier details](https://learn.microsoft.com/en-us/azure/energy-data-services/concepts-tier-details) | decision-making | 0.70 | Tier concepts for Developer vs Standard SKU; typically includes comparison of capabilities and constraints to guide tier selection. |
 | [Upload large files using file service](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-upload-large-files-using-file-service) | integrations | 0.70 | Describes using a signed URL from the File API to upload ~5GB files to Blob Storage. This is an integration pattern with product-specific API usage, parameters, and possibly size-related constraints, fitting integrations & coding patterns. |
 | [Use Analytics Consumption Zone (ACZ) APIs](https://learn.microsoft.com/en-us/azure/energy-data-services/tutorial-analytics-consumption-zone-apis) | integrations | 0.70 | A tutorial on using ACZ management APIs with cURL is likely to include concrete API endpoints, request/response schemas, required headers, and parameter names/values specific to Azure Data Manager for Energy, which fits the integrations & coding patterns criteria. |
@@ -152,7 +145,7 @@ confusable_not_for: Not for Azure Health Data Services (use azure-health-data-se
 | [About Microsoft Azure Data Manager for Energy](https://learn.microsoft.com/en-us/azure/energy-data-services/overview-microsoft-energy-data-services) | 0.20 | High-level product overview without concrete limits, configs, or error details. |
 | [Change tier for seismic workloads](https://learn.microsoft.com/en-us/azure/energy-data-services/tutorial-seismic-change-tier) | 0.20 | Tutorial-style guidance on changing storage tiers (Hot/Cool/Cold) for seismic datasets; no evidence of numeric limits, configuration parameter tables, error codes, or decision matrices with quantified trade-offs. Content appears conceptual/operational rather than detailed expert reference. |
 | [Deploy OSDU Admin UI](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-deploy-osdu-admin-ui) | 0.20 | Appears to be a how-to deployment guide for the OSDU Admin UI on Azure Data Manager for Energy. Based on the summary, it likely focuses on step-by-step deployment instructions without detailed tier matrices, limits, configuration parameter tables, or error-code-based troubleshooting. Without evidence of specific numeric limits, config tables, or decision matrices, it doesn't meet the expert-knowledge criteria for any sub-skill type. |
-| [Release notes](https://learn.microsoft.com/en-us/azure/energy-data-services/release-notes) | 0.20 | Release notes typically list features, fixes, and known issues but the summary does not indicate presence of specific limits, configuration tables, error-code mappings, or other structured expert details required by the sub-skill types. |
+| [Release notes](https://learn.microsoft.com/en-us/azure/energy-data-services/release-notes) | 0.20 | Release notes pages can contain expert details, but the provided summary only indicates general information about updates and timing, without specific limits, configuration parameters, error codes, or decision matrices. Based on the available description, it appears to be high-level release information rather than structured expert knowledge matching any sub-skill type. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/energy-data-services/faq-energy-data-services) | 0.10 | FAQ pages are typically high-level Q&A and conceptual clarifications. Based on the description, it likely covers general questions about Azure Data Manager for Energy rather than detailed limits, configuration parameters, error codes, or decision matrices, so it doesn’t meet the expert-knowledge criteria for any sub-skill type. |
 | [Partners](https://learn.microsoft.com/en-us/azure/energy-data-services/resources-partner-solutions) | 0.10 | Partner solutions listing is marketing/ecosystem content, not technical configuration, limits, or troubleshooting guidance. |
 | [Syncing reference data values](https://learn.microsoft.com/en-us/azure/energy-data-services/concepts-reference-data-values) | 0.10 | Described as an overview of reference data values and synchronization; no indication of detailed configuration tables, limits, or error mappings. |

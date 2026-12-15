@@ -1,14 +1,14 @@
 ---
 name: azure-iot
-description: Expert knowledge for Azure IoT development including best practices, security, configuration, integrations & coding patterns, and deployment. Use when managing Device Registry namespaces, IoT Hub DPS, cert-based auth, SDK device connectivity, or software updates, and other Azure IoT related development tasks. Not for Azure IoT Hub (use azure-iot-hub), Azure IoT Edge (use azure-iot-edge), Azure IoT Central (use azure-iot-central), Azure Defender For Iot (use azure-defender-for-iot).
+description: Expert knowledge for Azure IoT development including best practices, decision making, limits & quotas, security, and configuration. Use when managing ADR device certs, namespaces, billing metrics, unified IoT SDK choices, or ADR–IoT Hub/DPS config, and other Azure IoT related development tasks. Not for Azure IoT Hub (use azure-iot-hub), Azure IoT Central (use azure-iot-central), Azure IoT Edge (use azure-iot-edge), Azure Defender For Iot (use azure-defender-for-iot).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure IoT Skill
 
-This skill provides expert guidance for Azure IoT. Covers best practices, security, configuration, integrations & coding patterns, and deployment. It combines local quick-reference content with remote documentation fetching capabilities.
+This skill provides expert guidance for Azure IoT. Covers best practices, decision making, limits & quotas, security, and configuration. It combines local quick-reference content with remote documentation fetching capabilities.
 
 ## How to Use This Skill
 
@@ -24,48 +24,48 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Best Practices | L33-L38 | Designing Azure Device Registry namespaces and schema registries, including structure, naming, isolation, versioning, and governance best practices for large-scale IoT solutions |
-| Security | L39-L51 | Managing IoT device certificates and CAs in Azure: issuance, renewal, revocation, CA hierarchy, namespaces/security boundaries, and configuring Microsoft or external CAs via Device Registry. |
-| Configuration | L52-L61 | Configuring Azure Device Registry and IoT Hub DPS: namespaces, groups, software update import/targeting, device enable/disable, and certificate policy setup. |
-| Integrations & Coding Patterns | L62-L66 | Using unified Azure IoT SDKs to connect devices to Azure Device Registry and IoT Hub, including setup, authentication, and coding patterns for device connectivity. |
-| Deployment | L67-L71 | Deploying and managing software updates to IoT devices via Device Registry, including onboarding updates and targeting specific device groups and namespaces. |
+| Best Practices | L33-L38 | Designing scalable Azure Device Registry namespaces and schema registries, including governance, partitioning, and data modeling for large IoT Operations deployments |
+| Decision Making | L39-L43 | Guidance on selecting and using unified Azure IoT SDKs and features for Azure Device Registry (ADR) and IoT Hub, including capability mapping and integration choices. |
+| Limits & Quotas | L44-L48 | Explains ADR billing metrics for IoT devices and certificates, how usage is measured, and how those metrics affect costs and quota management. |
+| Security | L49-L61 | Managing IoT device certificates with Azure Device Registry and ADR: issuance flows, renewal, trust hierarchy, revocation, policy configuration, and using Microsoft or external CAs. |
+| Configuration | L62-L71 | Configuring Azure Device Registry with IoT Hub/DPS, managing ADR jobs, software updates, device access, imports, and syncing device twins with ADR resources. |
 
 ### Best Practices
 | Topic | URL |
 |-------|-----|
-| Design Azure Device Registry namespaces effectively | https://learn.microsoft.com/en-us/azure/iot/device-registry/best-practices-namespaces |
-| Design Azure Device Registry schema registries | https://learn.microsoft.com/en-us/azure/iot/device-registry/best-practices-schema-registries |
+| Design Azure Device Registry namespaces for scale and governance | https://learn.microsoft.com/en-us/azure/iot/device-registry/best-practices-namespaces |
+| Plan Azure Device Registry schema registries for IoT Operations | https://learn.microsoft.com/en-us/azure/iot/device-registry/best-practices-schema-registries |
+
+### Decision Making
+| Topic | URL |
+|-------|-----|
+| Choose unified Azure IoT SDKs and capabilities for ADR and IoT Hub | https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-unified-iot-sdks |
+
+### Limits & Quotas
+| Topic | URL |
+|-------|-----|
+| Understand ADR billing metrics for devices and certificates | https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-billing |
 
 ### Security
 | Topic | URL |
 |-------|-----|
-| Understand device certificate issuance in Azure IoT | https://learn.microsoft.com/en-us/azure/iot/concept-certificate-issuance |
-| Manage IoT device certificate renewal in Azure IoT | https://learn.microsoft.com/en-us/azure/iot/concept-certificate-renewal |
-| Understand Azure Device Registry CA hierarchy | https://learn.microsoft.com/en-us/azure/iot/concept-managed-ca-hierarchy |
-| Revoke IoT certificates and manage policies in Device Registry | https://learn.microsoft.com/en-us/azure/iot/concepts-certificate-policy-management |
-| Understand Azure Device Registry namespaces and security boundaries | https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-namespaces |
-| Set up Microsoft-managed root and intermediate CAs | https://learn.microsoft.com/en-us/azure/iot/how-to-create-policy |
-| Configure external certificate authorities for Device Registry | https://learn.microsoft.com/en-us/azure/iot/how-to-create-policy-external-certificate |
+| Understand ADR certificate issuance flow for IoT Hub devices | https://learn.microsoft.com/en-us/azure/iot/concept-certificate-issuance |
+| Manage certificate renewal for IoT Hub devices with ADR | https://learn.microsoft.com/en-us/azure/iot/concept-certificate-renewal |
+| Understand ADR managed CA hierarchy for device certificate trust | https://learn.microsoft.com/en-us/azure/iot/concept-managed-ca-hierarchy |
+| Revoke ADR certificates and manage revocation policies | https://learn.microsoft.com/en-us/azure/iot/concepts-certificate-policy-management |
+| Create and manage ADR certificate policies for IoT devices | https://learn.microsoft.com/en-us/azure/iot/how-to-create-edit-certificate-policy |
+| Provision Microsoft-managed root and intermediate CAs in ADR | https://learn.microsoft.com/en-us/azure/iot/how-to-create-policy |
+| Configure external CA policies for ADR device certificates | https://learn.microsoft.com/en-us/azure/iot/how-to-create-policy-external-certificate |
 | Key concepts for Azure IoT certificate management | https://learn.microsoft.com/en-us/azure/iot/iot-certificate-management-concepts |
 | Manage IoT device certificates with Azure Device Registry | https://learn.microsoft.com/en-us/azure/iot/iot-certificate-management-overview |
 
 ### Configuration
 | Topic | URL |
 |-------|-----|
-| Use Azure Device Registry groups for fleet targeting | https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-groups |
-| Manage software updates with Azure Device Registry | https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-software-updates |
-| Set up Azure Device Registry namespaces and dependencies | https://learn.microsoft.com/en-us/azure/iot/device-registry/get-started-azure-device-registry |
-| Disable or enable IoT devices in Azure Device Registry | https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-disable-enable-device |
-| Import software updates into an Azure Device Registry namespace | https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-import-software-update |
-| Configure certificate policies for Azure IoT Hub DPS | https://learn.microsoft.com/en-us/azure/iot/how-to-create-edit-certificate-policy |
-
-### Integrations & Coding Patterns
-| Topic | URL |
-|-------|-----|
-| Use unified Azure IoT SDKs with Device Registry and IoT Hub | https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-unified-iot-sdks |
-
-### Deployment
-| Topic | URL |
-|-------|-----|
-| Deploy onboarding software updates to Device Registry namespaces | https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-deploy-onboarding-update-namespace |
-| Deploy software updates to IoT device groups via Device Registry | https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-deploy-software-update-group |
+| Configure Azure Device Registry namespace with IoT Hub and DPS | https://learn.microsoft.com/en-us/azure/iot/device-registry/get-started-azure-device-registry |
+| Define, run, and monitor ADR jobs for IoT device fleets | https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-define-run-monitor-jobs |
+| Configure ADR onboarding update jobs for new devices | https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-deploy-onboarding-update-namespace |
+| Deploy ADR software updates to IoT Hub device groups | https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-deploy-software-update-group |
+| Disable or enable ADR devices to control IoT Hub access | https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-disable-enable-device |
+| Import ADR software updates and manifests for IoT devices | https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-import-software-update |
+| Reconcile IoT Hub device twin metadata with ADR device resources | https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-reconcile-iot-hub-twins |

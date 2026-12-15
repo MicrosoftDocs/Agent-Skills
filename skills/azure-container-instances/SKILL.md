@@ -1,14 +1,14 @@
 ---
 name: azure-container-instances
-description: Expert knowledge for Azure Container Instances development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when configuring ACI networking/IPs, standby pools, Spot containers, GitHub Actions deploys, or secure ACR pulls, and other Azure Container Instances related development tasks. Not for Azure Container Apps (use azure-container-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Virtual Machines (use azure-virtual-machines), Azure Batch (use azure-batch).
+description: Expert knowledge for Azure Container Instances development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring ACI container groups, VNET networking, sandbox APIs, GitHub Actions deploy, or Spot containers, and other Azure Container Instances related development tasks. Not for Azure Container Apps (use azure-container-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Virtual Machines (use azure-virtual-machines), Azure Batch (use azure-batch).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Container Instances Skill
 
-This skill provides expert guidance for Azure Container Instances. Covers troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. It combines local quick-reference content with remote documentation fetching capabilities.
+This skill provides expert guidance for Azure Container Instances. Covers troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. It combines local quick-reference content with remote documentation fetching capabilities.
 
 ## How to Use This Skill
 
@@ -24,19 +24,21 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L36-L42 | Diagnosing ACI issues using logs/events, understanding provisioning/runtime states, and troubleshooting deployment failures and container startup problems. |
-| Best Practices | L43-L47 | Guidance on designing and running ACI workloads reliably: resource sizing, networking, storage, security, scaling, image management, and operational best practices. |
-| Decision Making | L48-L53 | Guidance on cost-optimizing ACI with Spot containers and using prediction-based sizing to configure and right-size Azure Container Instances standby pools. |
-| Architecture & Design Patterns | L54-L60 | Design patterns for giving ACI containers static inbound/outbound IPs using Application Gateway, firewalls, and NAT Gateway for controlled, predictable network egress/ingress. |
-| Limits & Quotas | L61-L69 | ACI CPU/memory limits, quotas, standby pool caps, VNet constraints, and FAQs on scaling, resource behavior, and how to check or stay within these limits. |
-| Security | L70-L84 | Securing Azure Container Instances: TLS/HTTPS setup, secrets and CMK encryption, managed identities/RBAC, secure ACR pulls, DNS reuse protection, and Azure Policy for compliance. |
-| Configuration | L85-L116 | Configuring ACI behavior: DNS, env vars, commands/entrypoints, probes, restart policies, volumes, GPUs, standby pools, logging, and monitoring/log analytics setup. |
-| Deployment | L117-L120 | Using GitHub Actions to build, push, and automatically deploy container images to Azure Container Instances, including workflow YAML setup and authentication configuration. |
+| Troubleshooting | L37-L44 | Diagnosing ACI issues via logs/events, understanding standby pool health, and interpreting provisioning/runtime states to troubleshoot deployment and container failures. |
+| Best Practices | L45-L49 | Guidance on designing and running ACI workloads reliably: resource sizing, networking, storage, security, scaling, image management, and operational best practices. |
+| Decision Making | L50-L55 | Guidance on cost-optimizing ACI with Spot containers and using prediction-based sizing to configure and right-size Azure Container Instances standby pools. |
+| Architecture & Design Patterns | L56-L61 | Design patterns for giving ACI containers static inbound/outbound IPs using Application Gateway, firewalls, and NAT Gateway for controlled, predictable network egress/ingress. |
+| Limits & Quotas | L62-L70 | ACI CPU/memory sizing, service behavior limits, subscription quotas, standby pool constraints, and virtual network scenarios/capacity for container instances. |
+| Security | L71-L88 | Securing ACI: sandbox traffic control, TLS/HTTPS, encryption, secrets/images, identities/RBAC, registry access, secure mounts, DNS protection, and Azure Policy. |
+| Configuration | L89-L123 | Configuring ACI container groups and serverless sandboxes: networking, DNS, env vars, probes, GPUs, volumes, logging/monitoring, restart/standby pools, and runtime command/entrypoint control. |
+| Integrations & Coding Patterns | L124-L130 | Using sandbox REST, gateway, and gRPC APIs to run commands in serverless sandboxes, generate clients from protobuf, and integrate ACI sandboxes into your applications. |
+| Deployment | L131-L134 | Using GitHub Actions to build, push, and automatically deploy container images to Azure Container Instances, including workflow YAML setup and authentication configuration. |
 
 ### Troubleshooting
 | Topic | URL |
 |-------|-----|
 | Retrieve Azure Container Instances logs and events for troubleshooting | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-get-logs |
+| Monitor and interpret ACI standby pool health state | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-health-state |
 | Troubleshoot Azure Container Instances deployment issues | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-troubleshooting |
 | Interpret Azure Container Instances provisioning and runtime states | https://learn.microsoft.com/en-us/azure/container-instances/container-state |
 
@@ -56,20 +58,21 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Expose Azure Container Instances via Application Gateway static IP | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-application-gateway |
 | Configure static outbound IP for Azure Container Instances with firewall | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-egress-ip-address |
-| Configure Azure Container Instances egress via NAT Gateway | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-nat-gateway |
 
 ### Limits & Quotas
 | Topic | URL |
 |-------|-----|
 | Use Big Containers with ACI vCPU and memory limits | https://learn.microsoft.com/en-us/azure/container-instances/big-containers |
-| Azure Container Instances FAQs on limits and behavior | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-faq |
+| Review Azure Container Instances service limits and behavior | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-faq |
 | Check Azure Container Instances resource and quota limits | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-resource-and-quota-limits |
-| FAQ and limits for Azure Container Instances standby pools | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-faq |
+| Understand standby pool limits for Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-faq |
 | Understand ACI virtual network scenarios and limits | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-virtual-network-concepts |
 
 ### Security
 | Topic | URL |
 |-------|-----|
+| Control sandbox outbound traffic with Azure Agent Grid | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-tutorial-agent-grid |
+| Configure Microsoft Entra Agent ID for sandbox access | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-tutorial-agent-identity |
 | Configure automatic HTTPS for Azure Container Instances using Caddy | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-container-group-automatic-ssl |
 | Enable TLS for Azure Container Instances with Nginx sidecar | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-container-group-ssl |
 | Encrypt Azure Container Instances deployment data with customer-managed keys | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-encrypt-data |
@@ -77,30 +80,34 @@ This skill requires **network access** to fetch documentation content:
 | Configure managed identities for Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-managed-identity |
 | Configure RBAC permissions for Azure Container Instances standby pools | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-configure-permissions |
 | Secure ACI pulls from Azure Container Registry with service principals | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-using-azure-container-registry |
+| Mount Azure Files in ACI using managed identity | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-volume-azure-files-managed-identity |
 | Mount secret volumes in Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-volume-secret |
 | Set ACI DNS name reuse policy to prevent subdomain takeover | https://learn.microsoft.com/en-us/azure/container-instances/how-to-reuse-dns-names |
-| Use built-in Azure Policy definitions for Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/policy-reference |
+| Apply built-in Azure Policy definitions to Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/policy-reference |
 | Use managed identities for ACI access to Azure Container Registry | https://learn.microsoft.com/en-us/azure/container-instances/using-azure-container-registry-mi |
 
 ### Configuration
 | Topic | URL |
 |-------|-----|
+| Configure serverless sandboxes and AI agents groups in ACI | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes |
+| Run enclave micro VMs inside serverless sandboxes | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-tutorial-enclave |
+| Configure snapshot save and restore for serverless sandboxes | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-tutorial-save-restore |
+| Connect serverless sandboxes to Azure virtual networks | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-tutorial-virtual-network |
 | Use config maps to manage settings in Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-config-map |
 | Configure custom DNS for Azure Container Instances container groups | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-custom-dns |
 | Configure environment variables for Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-environment-variables |
 | Execute commands in running Azure Container Instances containers | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-exec |
-| Deploy GPU-enabled workloads on Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-gpu |
+| Configure GPU-enabled Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-gpu |
 | Configure init containers in Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-init-container |
 | Configure liveness probes for Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-liveness-probe |
 | Configure Azure Container Instances log collection | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-log-analytics |
+| Configure NAT gateway egress for ACI workloads | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-nat-gateway |
 | Configure readiness probes for Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-readiness-probe |
 | Configure Azure Container Instances with YAML reference | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-reference-yaml |
 | Configure restart policies for run-once tasks in ACI | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-restart-policy |
-| Create standby pools for Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-create |
-| Retrieve details of Azure Container Instances standby pools | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-get-details |
-| Understand and query health state of Azure Container Instances standby pools | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-health-state |
-| Use standby pools to reduce Azure Container Instances scale-out latency | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-overview |
-| Request container groups from Azure Container Instances standby pools | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-request-container |
+| Create and configure ACI standby pools | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-create |
+| Retrieve details of ACI standby pools and groups | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-get-details |
+| Request container groups from ACI standby pools | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-request-container |
 | Update or delete Azure Container Instances standby pools | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-update-delete |
 | Configure Log Analytics monitoring for ACI standby pools | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pools-monitor-pool-events |
 | Override container entrypoint command in Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-start-command |
@@ -113,6 +120,13 @@ This skill requires **network access** to fetch documentation content:
 | Configure monitoring and alerts for Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/monitor-azure-container-instances |
 | Monitoring data reference for Azure Container Instances | https://learn.microsoft.com/en-us/azure/container-instances/monitor-azure-container-instances-reference |
 | View Azure Container Instances logs in Log Analytics via portal | https://learn.microsoft.com/en-us/azure/container-instances/viewing-logs-in-portal |
+
+### Integrations & Coding Patterns
+| Topic | URL |
+|-------|-----|
+| Use serverless sandboxes REST and gateway APIs (2026-08-01-preview) | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-api-reference |
+| Implement sandbox gateway gRPC clients from protobuf | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-gateway-proto |
+| Use sandbox REST and gateway APIs to run commands | https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-quickstart |
 
 ### Deployment
 | Topic | URL |

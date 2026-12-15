@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-18'
+generated_at: '2026-12-15'
 category_descriptions:
   integrations: Implementing and migrating push notification integrations (FCM v1,
     APNS, WNS), device/user targeting, templates, localization, and using REST/SDKs
@@ -17,26 +17,26 @@ category_descriptions:
   architecture-patterns: Guidance on designing large-scale, multi-tenant, and geo-distributed
     push notification architectures with Azure Notification Hubs, including patterns,
     best practices, and integration approaches.
-  best-practices: Designing Notification Hubs solutions, choosing registration patterns,
-    using tags/routing, and creating templates for efficient, targeted push notifications.
+  limits-quotas: Notification Hubs limits, quotas, throttling behavior, and how to
+    configure, send, and manage scheduled push notifications.
   troubleshooting: Diagnosing and fixing common Notification Hubs issues, including
     delivery failures, dropped notifications, platform-specific errors, and steps
     to trace, test, and resolve send problems.
-  limits-quotas: Notification Hubs limits, quotas, and throttling behaviors, plus
-    how to create, manage, and understand constraints of scheduled push notifications.
+  best-practices: Designing Notification Hubs solutions, choosing registration patterns,
+    using tags/routing, and creating templates for efficient, targeted push notifications.
 skill_description: Expert knowledge for Azure Notification Hubs development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when sending FCM/APNS/WNS pushes, using tags/templates, managing tiers, IaC
-  configs, or Private Link access, and other Azure Notification Hubs related development
+  Use when integrating FCM/APNS/WNS, targeting devices via tags/templates, or designing
+  large-scale push workloads, and other Azure Notification Hubs related development
   tasks. Not for Azure Event Hubs (use azure-event-hubs), Azure Service Bus (use azure-service-bus),
-  Azure SignalR Service (use azure-signalr-service), Azure Web PubSub (use azure-web-pubsub).
-use_when: Use when sending FCM/APNS/WNS pushes, using tags/templates, managing tiers,
-  IaC configs, or Private Link access, and other Azure Notification Hubs related development
-  tasks.
+  Azure Web PubSub (use azure-web-pubsub), Azure AI Bot Service (use azure-bot-service).
+use_when: Use when integrating FCM/APNS/WNS, targeting devices via tags/templates,
+  or designing large-scale push workloads, and other Azure Notification Hubs related
+  development tasks.
 confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Service
-  Bus (use azure-service-bus), Azure SignalR Service (use azure-signalr-service),
-  Azure Web PubSub (use azure-web-pubsub).
+  Bus (use azure-service-bus), Azure Web PubSub (use azure-web-pubsub), Azure AI Bot
+  Service (use azure-bot-service).
 ---
 # Azure Notification Hubs Crawl Report
 
@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Servi
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 68
+- **Updated Pages**: 1
+- **Unchanged**: 67
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-notification-hubs/azure-notification-hubs.csv`
 
@@ -60,23 +60,29 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Servi
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 1 | 1.5% |
-| best-practices | 4 | 5.9% |
+| best-practices | 3 | 4.4% |
 | configuration | 17 | 25.0% |
 | decision-making | 1 | 1.5% |
 | deployment | 1 | 1.5% |
 | integrations | 23 | 33.8% |
-| limits-quotas | 1 | 1.5% |
+| limits-quotas | 2 | 2.9% |
 | security | 5 | 7.4% |
 | troubleshooting | 1 | 1.5% |
 | *(Unclassified)* | 14 | 20.6% |
 
 ## Changes
 
+### Updated Pages
+
+- [FAQ](https://learn.microsoft.com/en-us/azure/notification-hubs/notification-hubs-push-notification-faq)
+  - Updated: 2026-08-26T11:42:00.000Z → 2026-11-29T06:11:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
 | [Troubleshoot dropped notifications](https://learn.microsoft.com/en-us/azure/notification-hubs/notification-hubs-push-notification-fixer) | troubleshooting | 0.85 | Explicit troubleshooting article mapping symptoms (dropped/not received) to causes and resolutions, likely with platform-specific diagnostics. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/notification-hubs/notification-hubs-push-notification-faq) | limits-quotas | 0.78 | The FAQ includes product-specific expert details such as maximum payload sizes, registration limits, throttling behavior, and other numeric constraints and behaviors unique to Azure Notification Hubs that aren't generally known from training data. These are expressed as concrete limits and quotas rather than just conceptual guidance, fitting the limits-quotas sub-skill type. |
 | [FCM migration using Azure SDKs](https://learn.microsoft.com/en-us/azure/notification-hubs/firebase-migration-sdk) | integrations | 0.75 | SDK-based migration steps with concrete API changes and configuration for FCM v1, specific to Notification Hubs. |
 | [FCM migration using REST API and Azure portal](https://learn.microsoft.com/en-us/azure/notification-hubs/firebase-migration-rest) | integrations | 0.75 | REST + portal migration guide with specific request formats and configuration changes for FCM v1 integration. |
 | [Firebase v1 migration guide](https://learn.microsoft.com/en-us/azure/notification-hubs/notification-hubs-gcm-to-fcm) | integrations | 0.75 | Contains FCM v1 payload formats, endpoint changes, and Notification Hubs REST/SDK adjustments that are highly product- and version-specific. |
@@ -108,7 +114,6 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Servi
 | [Create notification hub - Bicep](https://learn.microsoft.com/en-us/azure/notification-hubs/create-notification-hub-bicep) | configuration | 0.65 | Bicep-based resource definition typically includes specific resource types, properties, and allowed values for Notification Hubs that are product-specific configuration knowledge. |
 | [Create notification hub - Template](https://learn.microsoft.com/en-us/azure/notification-hubs/create-notification-hub-template) | configuration | 0.65 | ARM template article defines JSON schema, resource types, and property names/values for Notification Hubs, which are detailed configuration parameters. |
 | [Data encryption at rest](https://learn.microsoft.com/en-us/azure/notification-hubs/encrypt-at-rest) | security | 0.65 | Explains how TDE is applied to Notification Hubs data and keys, including product-specific encryption behavior. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/notification-hubs/notification-hubs-push-notification-faq) | best-practices | 0.65 | A product-specific FAQ for Notification Hubs usually contains concrete recommendations, gotchas, and edge cases (for example, platform-specific behaviors, scaling considerations, and registration patterns) that are not generic and qualify as expert best-practice guidance rather than simple conceptual or marketing content. |
 | [Monitor Notification Hubs](https://learn.microsoft.com/en-us/azure/notification-hubs/monitor-notification-hubs) | configuration | 0.65 | Monitoring article for a specific service typically lists metrics, log categories, and alert configuration options unique to Notification Hubs. |
 | [Send push location-based notifications](https://learn.microsoft.com/en-us/azure/notification-hubs/notification-hubs-push-bing-spatial-data-geofencing-notification) | integrations | 0.65 | Combines Bing Spatial Data APIs with Notification Hubs, including query parameters and integration code unique to this scenario. |
 | [Send push notifications to specific devices](https://learn.microsoft.com/en-us/azure/notification-hubs/notification-hubs-ios-xplat-segmented-apns-push-notification) | integrations | 0.65 | Shows how to use tags/registrations and APNS payloads to send to specific iOS devices, including Notification Hubs-specific API usage. |

@@ -1,9 +1,9 @@
 ---
 name: azure-container-storage
-description: Expert knowledge for Azure Container Storage development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring DACS pools, Elastic SAN CMK encryption, AKS deployment, BlobFuse2, or Run:ai + vLLM, and other Azure Container Storage related development tasks. Not for Azure Blob Storage (use azure-blob-storage), Azure Files (use azure-files), Azure Elastic SAN (use azure-elastic-san), Azure Managed Lustre (use azure-managed-lustre).
+description: Expert knowledge for Azure Container Storage development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring DACS cache, Elastic SAN pools, BlobFuse2, AKS/Arc deployments, or Run:ai+vLLM workloads, and other Azure Container Storage related development tasks. Not for Azure Blob Storage (use azure-blob-storage), Azure Files (use azure-files), Azure Elastic SAN (use azure-elastic-san), Azure NetApp Files (use azure-netapp-files).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Container Storage Skill
@@ -29,8 +29,8 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L47-L54 | Pricing and billing models (v1 and current), cost implications, and guidance on choosing LRS vs ZRS and configuring multi-zone redundancy for Azure Container Storage. |
 | Limits & Quotas | L55-L60 | Guidance on resizing Azure Container Storage volumes (v2 and v1), including capacity/pool limits, constraints, and steps to safely expand volumes within those limits. |
 | Security | L61-L65 | Configuring customer-managed key (CMK) encryption for Azure Container Storage using Elastic SAN volumes, including setup steps and security considerations. |
-| Configuration | L66-L77 | Configuring Azure Container Storage pools, DACS, node placement, and setting up Prometheus/Grafana monitoring and Elastic SAN integration. |
-| Integrations & Coding Patterns | L78-L84 | Patterns and examples for integrating DACS with BlobFuse2, Run:ai Model Streamer + vLLM, and using the native Python client for efficient Blob read access. |
+| Configuration | L66-L78 | Configuring Azure Container Storage and DACS: storage pool parameters, AKS/Elastic SAN setup, node affinity, BlobFuse2 tuning, and Prometheus/Grafana monitoring dashboards. |
+| Integrations & Coding Patterns | L79-L84 | Patterns and examples for integrating DACS with BlobFuse2, Run:ai Model Streamer + vLLM, and using the native Python client for efficient Blob read access. |
 | Deployment | L85-L90 | Installing and uninstalling Azure Container Storage on AKS or Arc-enabled clusters, including setup steps, CLI commands, and safe removal procedures. |
 
 ### Troubleshooting
@@ -73,12 +73,12 @@ This skill requires **network access** to fetch documentation content:
 | Configure node affinity for local CSI driver placement | https://learn.microsoft.com/en-us/azure/storage/container-storage/manage-local-container-storage-interface-driver-placement |
 | Configure Prometheus monitoring for DACS cache servers | https://learn.microsoft.com/en-us/azure/storage/container-storage/monitor-distributed-accelerator-for-cloud-storage |
 | Configure Azure Container Storage with Elastic SAN | https://learn.microsoft.com/en-us/azure/storage/container-storage/use-container-storage-with-elastic-san |
+| Configure BlobFuse2 DACS for AKS performance | https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-blobfuse2 |
 | Use Azure Managed Grafana dashboards for container storage | https://learn.microsoft.com/en-us/azure/storage/container-storage/use-grafana-dashboard |
 
 ### Integrations & Coding Patterns
 | Topic | URL |
 |-------|-----|
-| Integrate DACS with BlobFuse2 for cached Blob access | https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-blobfuse2 |
 | Configure Run:ai Model Streamer with DACS and vLLM | https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-model-streamer |
 | Use the DACS native Python client for Blob reads | https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-python |
 

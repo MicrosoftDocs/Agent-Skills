@@ -3,7 +3,7 @@ name: azure-partner-solutions
 description: Expert knowledge for Azure Partner Solutions development including troubleshooting, architecture & design patterns, security, configuration, and integrations & coding patterns. Use when integrating Confluent/MongoDB via Service Connector, managing Datadog/Dynatrace/Elastic configs, or designing Palo Alto NGFW with App Gateway, and other Azure Partner Solutions related development tasks. Not for Azure DevOps (use azure-devops), Azure Migrate (use azure-migrate), Azure Security (use azure-security), Azure Sentinel (use azure-sentinel).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Partner Solutions Skill
@@ -27,8 +27,8 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshooting | L33-L44 | Diagnosing and resolving integration and service issues for Azure-native monitoring/observability partners (Confluent, Datadog, Dynatrace, Elastic, New Relic), including log forwarding and configuration problems. |
 | Architecture & Design Patterns | L45-L49 | Architectural guidance for integrating Palo Alto Cloud NGFW with Azure Application Gateway, including network design, routing, security, and deployment patterns. |
 | Security | L50-L55 | Managing security for Azure partner services, including Confluent Cloud RBAC in Azure portal and configuring SSO/access control for Informatica IDMC Azure resources. |
-| Configuration | L56-L69 | Configuring and managing Azure-integrated partner resources (Datadog, Dynatrace, Elastic, MongoDB Atlas, New Relic, NGINXaaS, etc.), including prerequisites, settings, and integrations. |
-| Integrations & Coding Patterns | L70-L74 | Patterns and steps for wiring Azure compute and Foundry agents to external services like Confluent Cloud and MongoDB Atlas using Service Connector and integration best practices. |
+| Configuration | L56-L68 | Configuring and managing Azure-integrated partner resources (Datadog, Dynatrace, Elastic, MongoDB Atlas, New Relic, NGINXaaS, etc.), including prerequisites, settings, and integrations. |
+| Integrations & Coding Patterns | L69-L73 | Patterns and steps for wiring Azure compute and Foundry agents to external services like Confluent Cloud and MongoDB Atlas using Service Connector and integration best practices. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -60,7 +60,6 @@ This skill requires **network access** to fetch documentation content:
 | Configure Azure and Entra prerequisites for Dynatrace | https://learn.microsoft.com/en-us/azure/partner-solutions/dynatrace/configure-prerequisites |
 | Manage Dynatrace Azure resource settings and integrations | https://learn.microsoft.com/en-us/azure/partner-solutions/dynatrace/manage |
 | Manage Informatica serverless runtime environments in Azure | https://learn.microsoft.com/en-us/azure/partner-solutions/informatica/manage-serverless |
-| Manage LambdaTest HyperExecute resource settings in Azure | https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/manage |
 | Manage MongoDB Atlas Azure resource configuration | https://learn.microsoft.com/en-us/azure/partner-solutions/mongo-db/manage |
 | Manage configuration for Azure Native New Relic Service | https://learn.microsoft.com/en-us/azure/partner-solutions/new-relic/manage |
 | Configure and manage NGINXaaS resources in Azure | https://learn.microsoft.com/en-us/azure/partner-solutions/nginx/manage |

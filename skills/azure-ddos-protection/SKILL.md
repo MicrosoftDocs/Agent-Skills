@@ -1,14 +1,14 @@
 ---
 name: azure-ddos-protection
-description: Expert knowledge for Azure DDoS Protection development including troubleshooting, best practices, decision making, architecture & design patterns, security, and configuration. Use when enabling DDoS IP/Network Protection, tuning thresholds, analyzing logs, running simulations, or using Rapid Response, and other Azure DDoS Protection related development tasks. Not for Azure Firewall (use azure-firewall), Azure Firewall Manager (use azure-firewall-manager), Azure Web Application Firewall (use azure-web-application-firewall), Azure Virtual Network (use azure-virtual-network).
+description: Expert knowledge for Azure DDoS Protection development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, and deployment. Use when configuring DDoS policies, NAT Gateway StdV2 protection, alerts/logs, Rapid Response, or Log Analytics, and other Azure DDoS Protection related development tasks. Not for Azure Firewall (use azure-firewall), Azure Firewall Manager (use azure-firewall-manager), Azure Web Application Firewall (use azure-web-application-firewall), Azure Virtual Network (use azure-virtual-network).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-01"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure DDoS Protection Skill
 
-This skill provides expert guidance for Azure DDoS Protection. Covers troubleshooting, best practices, decision making, architecture & design patterns, security, and configuration. It combines local quick-reference content with remote documentation fetching capabilities.
+This skill provides expert guidance for Azure DDoS Protection. Covers troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, and deployment. It combines local quick-reference content with remote documentation fetching capabilities.
 
 ## How to Use This Skill
 
@@ -24,12 +24,13 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L34-L39 | Handling and investigating DDoS attacks: engaging Rapid Response, reading Defender for Cloud DDoS alerts, and analyzing DDoS Protection logs in Log Analytics for root cause and mitigation. |
-| Best Practices | L40-L47 | Guidance on DDoS Protection design, cost optimization, incident response planning, and running/evaluating attack simulations to validate and improve your protection strategy. |
-| Decision Making | L48-L53 | Guidance on when to enable Azure DDoS Protection, comparing Standard tiers and pricing, and choosing the best tier for your app’s scale, risk, and cost requirements. |
-| Architecture & Design Patterns | L54-L60 | Designing and tuning Azure DDoS Protection architectures, including custom detection thresholds, reference deployment patterns, and integrating inline L7 protection with NVAs. |
-| Security | L61-L71 | Configuring and securing Azure DDoS IP/Network Protection using portal, CLI, and PowerShell, including permissions setup and hardening best practices. |
-| Configuration | L72-L82 | Configuring and deploying Azure DDoS IP/Network Protection (portal, ARM, Bicep, PowerShell), plus monitoring, metrics/logs, and Azure Policy for governance. |
+| Troubleshooting | L35-L40 | Handling and investigating DDoS attacks: engaging Rapid Response, reading Defender for Cloud DDoS alerts, and analyzing DDoS Protection logs in Log Analytics for root cause and mitigation. |
+| Best Practices | L41-L48 | Guidance on safe cost optimization, incident response planning, core configuration best practices, and how to run controlled DDoS simulation tests with Azure DDoS Protection. |
+| Decision Making | L49-L55 | Guidance on when to use custom DDoS policies, and how to compare Azure DDoS Protection tiers, features, and pricing to choose the right plan and settings. |
+| Architecture & Design Patterns | L56-L61 | Reference architectures and design patterns for deploying Azure DDoS Protection, including inline L7 protection using NVAs and integrating DDoS with network topologies. |
+| Security | L62-L72 | Configuring and securing Azure DDoS IP/Network Protection using portal, CLI, and PowerShell, including permissions setup and hardening best practices. |
+| Configuration | L73-L89 | Configuring Azure DDoS Protection policies, deployments, alerts, logging, monitoring schemas, and Azure Policy via portal, CLI, PowerShell, ARM, and Bicep. |
+| Deployment | L90-L93 | How to enable and configure Azure DDoS Protection for NAT Gateway StandardV2, including setup steps, prerequisites, and integration details for protected outbound traffic. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -43,18 +44,18 @@ This skill requires **network access** to fetch documentation content:
 | Optimize Azure DDoS Protection costs safely | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-optimization-guide |
 | Design an Azure DDoS incident response strategy | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-response-strategy |
 | Apply Azure DDoS Protection fundamental best practices | https://learn.microsoft.com/en-us/azure/ddos-protection/fundamental-best-practices |
-| Run and evaluate Azure DDoS protection simulations | https://learn.microsoft.com/en-us/azure/ddos-protection/test-through-simulations |
+| Run Azure DDoS Protection simulation tests safely | https://learn.microsoft.com/en-us/azure/ddos-protection/test-through-simulations |
 
 ### Decision Making
 | Topic | URL |
 |-------|-----|
+| Decide when to use Azure DDoS custom policies | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-custom-policy-overview |
 | Compare pricing and choose Azure DDoS tiers | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-pricing-guide |
-| Choose the right Azure DDoS Protection tier | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-sku-comparison |
+| Compare Azure DDoS Protection tiers and settings | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-sku-comparison |
 
 ### Architecture & Design Patterns
 | Topic | URL |
 |-------|-----|
-| Tune Azure DDoS custom policy detection thresholds | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-custom-policy-overview |
 | Use Azure DDoS Protection reference architectures | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-reference-architectures |
 | Implement inline L7 DDoS protection with NVAs | https://learn.microsoft.com/en-us/azure/ddos-protection/inline-protection-glb |
 
@@ -72,11 +73,21 @@ This skill requires **network access** to fetch documentation content:
 ### Configuration
 | Topic | URL |
 |-------|-----|
-| Deploy Azure DDoS custom policy via ARM template | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-custom-policy-template |
+| Configure metric alerts for Azure DDoS Protection | https://learn.microsoft.com/en-us/azure/ddos-protection/alerts |
+| Configure diagnostic logging alerts for DDoS Protection | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-diagnostic-alert-templates |
+| Create DDoS custom policy via Azure CLI | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-custom-policy-cli |
+| Configure Azure DDoS custom policy in portal | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-custom-policy-portal |
+| Create DDoS custom policy via PowerShell | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-custom-policy-powershell |
+| Define DDoS custom policy with ARM template | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-custom-policy-template |
 | Deploy Azure DDoS IP Protection with ARM template | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-ip-protection-template |
 | Deploy Azure DDoS Network Protection with Bicep | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-protection-bicep |
 | Configure Azure DDoS IP Protection with PowerShell | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-protection-powershell-ip |
 | Configure Azure DDoS Network Protection via ARM template | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-protection-template |
-| Configure monitoring for Azure DDoS Protection | https://learn.microsoft.com/en-us/azure/ddos-protection/monitor-ddos-protection |
-| Reference Azure DDoS Protection monitoring metrics and logs | https://learn.microsoft.com/en-us/azure/ddos-protection/monitor-ddos-protection-reference |
+| Set up monitoring for Azure DDoS Protection | https://learn.microsoft.com/en-us/azure/ddos-protection/monitor-ddos-protection |
+| Reference monitoring schema for Azure DDoS Protection | https://learn.microsoft.com/en-us/azure/ddos-protection/monitor-ddos-protection-reference |
 | Use Azure Policy definitions for DDoS Protection | https://learn.microsoft.com/en-us/azure/ddos-protection/policy-reference |
+
+### Deployment
+| Topic | URL |
+|-------|-----|
+| Apply DDoS Protection to NAT Gateway StandardV2 | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-nat-gateway-standardv2 |

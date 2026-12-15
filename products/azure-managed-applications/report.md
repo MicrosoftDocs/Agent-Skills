@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-06-14'
+generated_at: '2026-12-15'
 category_descriptions:
-  security: 'Security and access control for managed apps: JIT access, Azure Policy
-    associations, managed identities (incl. cross-tenant), Key Vault/CMK use, and
-    avoiding hardcoded credentials.'
+  security: 'Security and access control for managed apps: JIT access, managed identities,
+    Key Vault/CMK setup, Azure Policy associations, and handling credentials across
+    tenants.'
   configuration: 'Designing and configuring managed app deployments: createUiDefinition
     UI schema, functions, built-in controls, networking/VNet use, policies, webhooks,
     and ARM template/view references.'
@@ -13,17 +13,17 @@ category_descriptions:
   deployment: Creating and publishing Azure Managed Application definitions using
     Bicep and deploying them into an internal service catalog for reuse.
 skill_description: Expert knowledge for Azure Managed Applications development including
-  limits & quotas, security, configuration, and deployment. Use when designing createUiDefinition
-  UIs, JIT access, managed identities, StorageAccountSelector, or Bicep-based catalog
-  publishing, and other Azure Managed Applications related development tasks. Not
-  for Azure Blueprints (use azure-blueprints), Azure Resource Manager (use azure-resource-manager),
-  Azure Lighthouse (use azure-lighthouse), Azure Partner Solutions (use azure-partner-solutions).
-use_when: Use when designing createUiDefinition UIs, JIT access, managed identities,
-  StorageAccountSelector, or Bicep-based catalog publishing, and other Azure Managed
-  Applications related development tasks.
-confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resource
-  Manager (use azure-resource-manager), Azure Lighthouse (use azure-lighthouse), Azure
-  Partner Solutions (use azure-partner-solutions).
+  limits & quotas, security, configuration, and deployment. Use when using createUiDefinition,
+  StorageAccountSelector, Key Vault/CMK, managed identities, or Bicep-based catalogs,
+  and other Azure Managed Applications related development tasks. Not for Azure Lighthouse
+  (use azure-lighthouse), Azure Partner Solutions (use azure-partner-solutions), Azure
+  Resource Manager (use azure-resource-manager), Azure Portal (use azure-portal).
+use_when: Use when using createUiDefinition, StorageAccountSelector, Key Vault/CMK,
+  managed identities, or Bicep-based catalogs, and other Azure Managed Applications
+  related development tasks.
+confusable_not_for: Not for Azure Lighthouse (use azure-lighthouse), Azure Partner
+  Solutions (use azure-partner-solutions), Azure Resource Manager (use azure-resource-manager),
+  Azure Portal (use azure-portal).
 ---
 # Azure Managed Applications Crawl Report
 
@@ -37,8 +37,8 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 62
+- **Updated Pages**: 1
+- **Unchanged**: 61
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-managed-applications/azure-managed-applications.csv`
 
@@ -46,13 +46,18 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| configuration | 41 | 66.1% |
+| configuration | 40 | 64.5% |
 | deployment | 2 | 3.2% |
 | limits-quotas | 2 | 3.2% |
-| security | 8 | 12.9% |
+| security | 9 | 14.5% |
 | *(Unclassified)* | 9 | 14.5% |
 
 ## Changes
+
+### Updated Pages
+
+- [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/azure-resource-manager/managed-applications/policy-reference)
+  - Updated: 2024-06-24T08:00:00.000Z → 2025-08-06T05:10:00.000Z
 
 ## Classified Pages
 
@@ -102,7 +107,7 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resou
 | [String functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/managed-applications/create-ui-definition-string-functions) | configuration | 0.75 | Documents string functions for createUiDefinition.json; function names and usage are detailed configuration knowledge. |
 | [TextBlock](https://learn.microsoft.com/en-us/azure/azure-resource-manager/managed-applications/microsoft-common-textblock) | configuration | 0.74 | Defines the TextBlock control and its JSON properties for adding text in the portal, which are concrete configuration options. |
 | [Approve just-in-time access](https://learn.microsoft.com/en-us/azure/azure-resource-manager/managed-applications/approve-just-in-time-access) | security | 0.70 | Covers consumer-side approval of JIT access, including duration and scope of access; product-specific access control workflow. |
-| [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/azure-resource-manager/managed-applications/policy-reference) | configuration | 0.70 | Acts as an index into specific built-in policy definitions for Azure Managed Applications, which are concrete configuration/compliance artifacts, even though the page itself is primarily a reference list. |
+| [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/azure-resource-manager/managed-applications/policy-reference) | security | 0.70 | Lists specific built-in Azure Policy definitions for Azure Managed Applications, including policy names and references that are product-specific security and governance configurations not generally known from training. |
 | [Create portal interface](https://learn.microsoft.com/en-us/azure/azure-resource-manager/managed-applications/create-uidefinition-overview) | configuration | 0.70 | Reference-style overview of the createUiDefinition.json schema and its usage in the Azure portal. While partially conceptual, it contains product-specific JSON schema details and structure (handler, version, parameters, view wrapper) that function as configuration contract knowledge not generally known, fitting configuration more than other categories. |
 | [Delegated managed identity resource ID](https://learn.microsoft.com/en-us/azure/azure-resource-manager/managed-applications/concepts-delegated-managed-identity-resource-id) | security | 0.70 | Covers delegatedManagedIdentityResourceId property semantics for cross-tenant managed identities; this is product-specific identity configuration detail. |
 | [Deploy with notifications](https://learn.microsoft.com/en-us/azure/azure-resource-manager/managed-applications/publish-notifications) | configuration | 0.70 | Describes configuring notification webhook endpoints for lifecycle events; includes product-specific event types and endpoint configuration. |

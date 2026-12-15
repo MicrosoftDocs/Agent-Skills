@@ -1,8 +1,8 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
-  security: 'Securing Container Apps: auth (Entra, social, OIDC, mTLS, certs), secrets
-    & identities, network controls (VNet, firewall, WAF, egress), DNS/domains, RBAC,
+  security: 'Securing Container Apps: auth (Entra, social, OIDC, mTLS), secrets/managed
+    identity, domains/TLS, network egress/ingress, sandboxes, Azure Firewall/WAF,
     and security best practices.'
   decision-making: 'Guidance for planning and cost-optimizing Azure Container Apps:
     capacity, plans, workload profiles, GPUs, hosting options, and migrations from
@@ -14,30 +14,30 @@ category_descriptions:
     Pipelines, Docker Compose deployments, Arc-enabled Kubernetes, logging migration,
     and self-hosted runners/jobs.'
   configuration: Configuring Container Apps environments, networking, ingress, revisions,
-    scaling (KEDA/Dapr/Functions), workload profiles, Java features, storage, and
-    maintenance via ARM, YAML, CLI, and Bicep.
+    scaling (KEDA/Dapr/Functions), workload profiles, Java features, storage mounts,
+    and ARM/YAML/Bicep settings.
   best-practices: 'Deployment, cold-start, and runtime tuning guidance: blue-green
     rollouts, reducing scale-out latency, and optimizing Java memory usage in Azure
     Container Apps.'
   integrations: Patterns for connecting Container Apps to each other and external
     services (Dapr, Spring, Front Door, Private Link) plus OpenTelemetry exports and
     code-interpreter/dynamic session integrations.
-  limits-quotas: Limits, quotas, and capacity rules for Container Apps, plus how to
-    view current limits, request quota increases, and understand scaling/behavioral
-    constraints.
   architecture-patterns: Architectures and patterns for Java microservices on Azure
     Container Apps, including Eureka HA clusters, AI-enabled PetClinic, and end-to-end
     microservice design best practices.
+  limits-quotas: Limits, quotas, and capacity rules for Container Apps, plus how to
+    view current limits, request quota increases, and understand scaling/behavioral
+    constraints.
 skill_description: Expert knowledge for Azure Container Apps development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when using Entra/OIDC auth, VNet ingress, KEDA/Dapr scaling, GitHub Actions
-  CI/CD, or Java microservices, and other Azure Container Apps related development
-  tasks. Not for Azure Container Instances (use azure-container-instances), Azure
-  Kubernetes Service (AKS) (use azure-kubernetes-service), Azure App Service (use
-  azure-app-service), Azure Functions (use azure-functions).
-use_when: Use when using Entra/OIDC auth, VNet ingress, KEDA/Dapr scaling, GitHub
-  Actions CI/CD, or Java microservices, and other Azure Container Apps related development
+  Use when running Java microservices, Dapr apps, GPU workloads, Arc-hosted containers,
+  or Entra/OIDC auth, and other Azure Container Apps related development tasks. Not
+  for Azure Container Instances (use azure-container-instances), Azure Kubernetes
+  Service (AKS) (use azure-kubernetes-service), Azure App Service (use azure-app-service),
+  Azure Functions (use azure-functions).
+use_when: Use when running Java microservices, Dapr apps, GPU workloads, Arc-hosted
+  containers, or Entra/OIDC auth, and other Azure Container Apps related development
   tasks.
 confusable_not_for: Not for Azure Container Instances (use azure-container-instances),
   Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure App Service
@@ -47,16 +47,16 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 
 ## Summary
 
-- **Total Pages**: 235
-- **Fetched**: 235
+- **Total Pages**: 237
+- **Fetched**: 237
 - **Fetch Failed**: 0
 - **Classified**: 133
-- **Unclassified**: 102
+- **Unclassified**: 104
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 234
+- **New Pages**: 2
+- **Updated Pages**: 10
+- **Unchanged**: 225
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-container-apps/azure-container-apps.csv`
 
@@ -64,23 +64,46 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 2 | 0.9% |
+| architecture-patterns | 2 | 0.8% |
 | best-practices | 3 | 1.3% |
-| configuration | 33 | 14.0% |
+| configuration | 34 | 14.3% |
 | decision-making | 17 | 7.2% |
 | deployment | 5 | 2.1% |
-| integrations | 20 | 8.5% |
-| limits-quotas | 3 | 1.3% |
-| security | 36 | 15.3% |
-| troubleshooting | 14 | 6.0% |
-| *(Unclassified)* | 102 | 43.4% |
+| integrations | 20 | 8.4% |
+| limits-quotas | 2 | 0.8% |
+| security | 36 | 15.2% |
+| troubleshooting | 14 | 5.9% |
+| *(Unclassified)* | 104 | 43.9% |
 
 ## Changes
 
+### New Pages
+
+- [Overview](https://learn.microsoft.com/en-us/azure/container-apps/migrate-overview)
+- [Migrate to Azure Container Apps with Azure Catalyst](https://learn.microsoft.com/en-us/azure/container-apps/migrate-azure-migrate)
+
 ### Updated Pages
 
+- [Functions](https://learn.microsoft.com/en-us/azure/container-apps/functions-overview)
+  - Updated: 2026-09-04T08:00:00.000Z → 2026-11-30T08:00:00.000Z
+- [Workflow](https://learn.microsoft.com/en-us/azure/container-apps/workflows-overview)
+  - Updated: 2026-07-29T08:00:00.000Z → 2026-11-25T23:11:00.000Z
 - [Overview](https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-overview)
-  - Updated: 2026-10-16T22:20:00.000Z → 2026-11-06T08:00:00.000Z
+  - Updated: 2026-11-06T08:00:00.000Z → 2026-11-10T06:18:00.000Z
+- [Authentication](https://learn.microsoft.com/en-us/azure/container-apps/mcp-authentication)
+  - Updated: 2026-04-13T22:10:00.000Z → 2026-11-17T20:56:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/container-apps/authentication)
+  - Updated: 2025-12-04T08:00:00.000Z → 2026-12-01T18:19:00.000Z
+- [Manage secrets](https://learn.microsoft.com/en-us/azure/container-apps/manage-secrets)
+  - Updated: 2026-09-11T17:13:00.000Z → 2026-11-11T08:00:00.000Z
+- [Azure Container Apps extension release notes](https://learn.microsoft.com/en-us/azure/container-apps/container-apps-extension-release-notes)
+  - Updated: 2026-01-05T23:10:00.000Z → 2026-11-09T17:22:00.000Z
+- [Container Apps frequently asked questions](https://learn.microsoft.com/en-us/azure/container-apps/faq)
+  - Updated: 2026-06-30T22:12:00.000Z → 2026-11-20T23:21:00.000Z
+- [Express frequently asked questions](https://learn.microsoft.com/en-us/azure/container-apps/express-faq)
+  - Updated: 2026-09-23T05:11:00.000Z → 2026-11-20T23:21:00.000Z
+- [Application-level configuration](https://learn.microsoft.com/en-us/azure/container-apps/ingress-how-to)
+  - Updated: 2026-08-31T22:26:00.000Z → 2026-12-01T18:19:00.000Z
 
 ## Classified Pages
 
@@ -97,13 +120,13 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Troubleshoot](https://learn.microsoft.com/en-us/azure/container-apps/azure-arc-troubleshoot) | troubleshooting | 0.88 | Explicitly a troubleshooting article; such content typically maps specific symptoms and resource states (connected cluster, extension, custom location, ingress, scaling, jobs, logging, provider registration, upgrades) to causes and resolutions, often with commands and log locations, which is product-specific expert knowledge. |
 | [Image pull](https://learn.microsoft.com/en-us/azure/container-apps/troubleshoot-image-pull-failures) | troubleshooting | 0.86 | Troubleshooting guide focused on image pull failures with product-specific diagnostics, likely including concrete error messages, causes (registry auth, networking, image names), and step-by-step resolutions unique to Azure Container Apps. |
 | [Facebook](https://learn.microsoft.com/en-us/azure/container-apps/authentication-facebook) | security | 0.85 | Shows how to configure Facebook as an auth provider with Container Apps–specific settings and callback configuration. |
-| [Overview](https://learn.microsoft.com/en-us/azure/container-apps/authentication) | security | 0.85 | Describes Container Apps Easy Auth features and provider-specific configuration, which are product-specific security settings. |
 | [Reduce cold-start times](https://learn.microsoft.com/en-us/azure/container-apps/cold-start) | best-practices | 0.85 | Provides concrete, product-specific recommendations to reduce cold-start time (image size, init patterns, scaling behavior) beyond generic theory. |
 | [Target port](https://learn.microsoft.com/en-us/azure/container-apps/troubleshoot-target-port-settings) | troubleshooting | 0.85 | Describes how incorrect target port settings break traffic routing and scaling, and provides concrete diagnosis and fixes for Azure Container Apps port configuration. This is structured troubleshooting guidance for a specific misconfiguration scenario. |
 | [Add client certificates](https://learn.microsoft.com/en-us/azure/container-apps/client-certificate-authorization) | security | 0.84 | Explains how to configure mutual TLS for Container Apps, including certificate handling and two-way auth behavior, which is detailed security configuration. |
 | [Enable User Defined Routes (UDR)](https://learn.microsoft.com/en-us/azure/container-apps/user-defined-routes) | security | 0.82 | Details using UDRs with Azure Firewall for outbound traffic control, including environment-type support constraints and route table behavior, which is specific security/networking configuration. |
 | [Enable token authentication for Dapr requests](https://learn.microsoft.com/en-us/azure/container-apps/dapr-authentication-token) | security | 0.82 | Page documents the APP_API_TOKEN environment variable injected by Dapr in Azure Container Apps, how the token is generated, and how to use it to authenticate incoming Dapr requests. This is a product-specific authentication mechanism with concrete variable names and behavior, fitting the security category. |
 | [ARM & YAML specifications](https://learn.microsoft.com/en-us/azure/container-apps/azure-resource-manager-api-spec) | configuration | 0.80 | Lists ARM and YAML properties for Container Apps resources with example configurations—direct configuration reference with parameter names and allowed structures. |
+| [Authentication](https://learn.microsoft.com/en-us/azure/container-apps/mcp-authentication) | security | 0.80 | Describes concrete authentication and authorization approaches for MCP servers on Azure Container Apps, including product-specific security configuration patterns using Microsoft Entra ID or API keys, which go beyond generic security concepts. |
 | [Azure policy definitions](https://learn.microsoft.com/en-us/azure/container-apps/policy-reference) | security | 0.80 | Policy reference lists specific policy names, effects, and conditions that enforce security/compliance configurations for Container Apps—security-focused configuration controls. |
 | [Build environment variables (preview)](https://learn.microsoft.com/en-us/azure/container-apps/java-build-environment-variables) | configuration | 0.80 | Explicitly about environment variables controlling buildpacks (JDK, Maven, Tomcat) with names and allowed values—clear configuration reference content. |
 | [Certificates from Key Vault](https://learn.microsoft.com/en-us/azure/container-apps/key-vault-certificates-manage) | security | 0.80 | Shows how to integrate Azure Key Vault certificates with Container Apps, including product-specific import and renewal behavior. |
@@ -116,9 +139,9 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Environment-level configuration](https://learn.microsoft.com/en-us/azure/container-apps/ingress-environment-configuration) | configuration | 0.80 | Provides environment-wide ingress configuration options, routing control, and performance/deployment strategy implications, which are detailed configuration settings. |
 | [Heroku migration overview](https://learn.microsoft.com/en-us/azure/container-apps/migrate-heroku-overview) | decision-making | 0.80 | Provides concept mapping, service equivalents, cost comparison, and pitfalls to guide migration decisions between Heroku and Container Apps. |
 | [KEDA scaling mappings reference](https://learn.microsoft.com/en-us/azure/container-apps/functions-keda-mappings) | configuration | 0.80 | Explains how Azure Functions trigger parameters map to KEDA scaling parameters when running on Azure Container Apps. This is a product-specific mapping of configuration parameters (Functions trigger settings to KEDA scaler settings), which is expert configuration knowledge not obvious from general training data. Fits configuration because it defines how specific parameters translate and should be set for autoscaling. |
-| [Manage secrets](https://learn.microsoft.com/en-us/azure/container-apps/manage-secrets) | security | 0.80 | Secrets management is a security configuration topic. Such a page typically includes specific secret-related settings, how secrets are scoped to apps and revisions, and product-specific behaviors (for example, how updates affect revisions and scale rules). These are detailed, product-specific security behaviors that qualify as expert knowledge. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/troubleshooting) | troubleshooting | 0.80 | A dedicated troubleshooting guide for Azure Container Apps that goes beyond conceptual advice. It likely includes product-specific log locations, diagnostic steps, and configuration checks unique to Container Apps, matching the symptom → diagnosis → solution pattern required for the troubleshooting sub-skill. |
 | [Troubleshoot environment capacity](https://learn.microsoft.com/en-us/azure/container-apps/troubleshoot-environment-capacity) | troubleshooting | 0.80 | A troubleshooting article for environment capacity errors will include specific error messages or codes, explanations of causes (regional capacity constraints, provisioning failures), and concrete mitigation steps and planning guidance. This is symptom → cause → resolution content specific to Azure Container Apps, fitting the troubleshooting category. |
+| [Application-level configuration](https://learn.microsoft.com/en-us/azure/container-apps/ingress-how-to) | configuration | 0.78 | Ingress configuration for Azure Container Apps is product-specific and includes concrete settings (external vs internal, target port, transport protocol, revision visibility, custom domains, TLS/cert options, IP restrictions). These are configuration parameters unique to this service rather than generic networking concepts, matching the configuration sub-skill definition. |
 | [Choose a hosting option](https://learn.microsoft.com/en-us/azure/container-apps/mcp-choosing-azure-service) | decision-making | 0.78 | The page compares Azure Container Apps, App Service, Functions, and AKS specifically for hosting MCP servers and guides which to choose based on workload and operational needs. This is product- and scenario-specific decision guidance that helps select between services, fitting the decision-making sub-skill. It goes beyond generic concepts by mapping MCP server requirements to concrete Azure service choices. |
 | [Custom OpenID Connect](https://learn.microsoft.com/en-us/azure/container-apps/authentication-openid) | security | 0.78 | Page describes concrete configuration of Azure Container Apps built-in auth with a custom OpenID Connect provider, including provider naming rules and app configuration details. This is product-specific authentication configuration rather than generic OIDC theory, fitting the security category. |
 | [Export to Datadog](https://learn.microsoft.com/en-us/azure/container-apps/opentelemetry-export-datadog) | integrations | 0.78 | Step-by-step configuration for forwarding logs, traces, and metrics to Datadog using the managed OpenTelemetry agent; this is a concrete integration pattern with product-specific settings and parameters for Datadog export. |
@@ -140,7 +163,6 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Use health probes](https://learn.microsoft.com/en-us/azure/container-apps/health-probes) | configuration | 0.75 | Health probes require specific configuration fields (HTTP/TCP, intervals, thresholds); article references full probe specifications, fitting configuration. |
 | [Configure traffic-splitting](https://learn.microsoft.com/en-us/azure/container-apps/traffic-splitting) | configuration | 0.74 | Describes revision-based traffic weights, constraints (weights sum to 100%), and behavior in multiple revision mode, which is specific routing configuration. |
 | [Token store](https://learn.microsoft.com/en-us/azure/container-apps/token-store) | security | 0.72 | Describes product-specific token store behavior and configuration using Azure Blob Storage, including how tokens are stored and accessed independently of app code, which is detailed implementation guidance rather than generic auth theory. |
-| [Authentication](https://learn.microsoft.com/en-us/azure/container-apps/mcp-authentication) | security | 0.70 | Article is specifically about authenticating and authorizing MCP servers using Microsoft Entra ID or API keys; likely includes concrete auth flows, scopes, and role/permission details unique to Container Apps MCP scenarios. |
 | [Automatic memory fitting (preview)](https://learn.microsoft.com/en-us/azure/container-apps/java-memory-fit) | best-practices | 0.70 | Discusses Java automatic memory fitting with quantified performance impact (10–20%) and platform-specific JVM/container memory tuning guidance—product-specific performance best practices. |
 | [Bicep](https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-quickstart-bicep) | configuration | 0.70 | Bicep-based IaC quickstart that likely includes specific resource properties (sandbox group settings, defaults, managed identity attachment, VNet connection, data-plane access). These are concrete configuration parameters and patterns unique to this product, fitting the configuration sub-skill. |
 | [CLI](https://learn.microsoft.com/en-us/azure/container-apps/workload-profiles-manage-cli) | configuration | 0.70 | CLI-focused management of workload profiles is configuration-centric and likely includes specific parameter names, allowed values, and examples unique to Azure Container Apps. This goes beyond generic deployment steps and into product-specific configuration details. |
@@ -154,7 +176,6 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Connect to Config Server for Spring](https://learn.microsoft.com/en-us/azure/container-apps/java-config-server) | integrations | 0.70 | The article describes binding a Container App to a Config Server for Spring component, using GitHub as a backing store and exposing configuration via bindings. This requires product-specific connection and binding parameters, making it an integrations-focused page. |
 | [Connect to Gateway for Spring](https://learn.microsoft.com/en-us/azure/container-apps/java-gateway-for-spring) | integrations | 0.70 | Creating and wiring a Gateway for Spring to route requests to Container Apps is an integration scenario with product-specific configuration (gateway definitions, routing to apps, bindings). This is a concrete integration and coding pattern between Container Apps and Gateway for Spring, so it fits integrations. |
 | [Consumption-only environment type](https://learn.microsoft.com/en-us/azure/container-apps/environment-type-consumption-only) | decision-making | 0.70 | Describes features and billing considerations for a specific legacy environment type and when to use it versus newer options, which is environment/tier selection guidance. |
-| [Container Apps frequently asked questions](https://learn.microsoft.com/en-us/azure/container-apps/faq) | limits-quotas | 0.70 | The FAQ includes concrete, product-specific limits and behaviors such as maximum container app revisions, scale limits, port and protocol constraints, and other numeric or tightly specified operational limits that aren't generally known from training data. These are presented as exact values and conditions, matching the limits-quotas criteria more than other categories. |
 | [Container debug console](https://learn.microsoft.com/en-us/azure/container-apps/container-debug-console) | troubleshooting | 0.70 | Debug console is a troubleshooting tool; article explains when and how to use it, including platform-specific behavior like one debug container per app. |
 | [Create a highly available Eureka server component cluster](https://learn.microsoft.com/en-us/azure/container-apps/java-eureka-server-highly-available) | architecture-patterns | 0.70 | Focuses on HA design for Eureka using multiple instances and clustering; product-specific pattern for resilience and scaling of the service registry. |
 | [Dapr component resiliency](https://learn.microsoft.com/en-us/azure/container-apps/dapr-component-resiliency) | configuration | 0.70 | Page explains how to configure resiliency policies (retries, timeouts, circuit breakers) for Dapr components in Azure Container Apps. It focuses on product-specific configuration of resiliency settings rather than generic resiliency concepts, matching the configuration category. |
@@ -174,9 +195,10 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Migrate Tomcat applications](https://learn.microsoft.com/en-us/azure/container-apps/migrate-tomcat) | decision-making | 0.70 | Walks through assessing, containerizing, and deploying Tomcat apps to Azure Container Apps. Contains migration-specific guidance and likely Tomcat/Azure-specific considerations and patterns, which are expert migration/decision knowledge rather than generic containerization advice. |
 | [Migrate from Functions on Azure Container Apps V1 to Functions on Azure Container Apps V2](https://learn.microsoft.com/en-us/azure/container-apps/migrate-functions) | decision-making | 0.70 | The page provides product-specific migration guidance between Functions on Azure Container Apps v1 and v2 hosting models, including why to migrate, what changes between models, and how to execute the transition with minimal risk. This is expert decision guidance about when and how to move between hosting models (a migration/upgrade path), which fits the decision-making sub-skill. It goes beyond conceptual overview by giving concrete migration considerations unique to this product. |
 | [Override auto-generated KEDA scale rules](https://learn.microsoft.com/en-us/azure/container-apps/functions-scale-rule-override) | configuration | 0.70 | Page describes the specific configuration property template.scale.allowScalingRuleOverride and how to replace platform-generated KEDA triggers with custom rules in template.scale.rules. This is product-specific configuration detail (exact setting names and behavior) that an LLM is unlikely to infer from general knowledge. |
+| [Overview](https://learn.microsoft.com/en-us/azure/container-apps/authentication) | security | 0.70 | Authentication docs for Container Apps typically include provider-specific configuration (identity providers, callback URLs, allowed audiences), and product-specific parameters for enabling Easy Auth on external ingress. These concrete settings and patterns for securing apps are not just conceptual and qualify as security expert knowledge. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/functions-secrets-tutorial) | security | 0.70 | Page is focused on how to handle two categories of secrets (app-level secrets and access keys) specifically for Azure Functions running on Azure Container Apps, including how they differ and how to choose storage approaches. This is product-specific security/secret-management guidance rather than generic concepts. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/opentelemetry-agents) | integrations | 0.70 | Describes using a managed OpenTelemetry data agent with Azure Container Apps and routing data to various endpoints; likely includes product-specific configuration options, endpoint parameters, and integration patterns for OTLP-compatible backends. |
-| [Overview](https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-overview) | security | 0.70 | Page is mostly conceptual, but it includes a product-specific RBAC role name (Container Apps SandboxGroup Data Owner) required to create and manage sandboxes. This is concrete security configuration knowledge unique to the service, though other sub-skill criteria (limits, config tables, etc.) aren't present. |
+| [Overview](https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-overview) | security | 0.70 | Contains product-specific RBAC role name (Container Apps SandboxGroup Data Owner) required to manage sandboxes, which is detailed security configuration knowledge not generally known from training. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/structure) | decision-making | 0.70 | Explains relationship between plans and workload profiles and when to select each; this is SKU/plan selection guidance with scenario-based recommendations, fitting decision-making. |
 | [Planned maintenance](https://learn.microsoft.com/en-us/azure/container-apps/planned-maintenance) | configuration | 0.70 | Covers defining maintenance windows and how updates are applied; likely includes specific settings/parameters for maintenance configuration, fitting configuration. |
 | [Plans](https://learn.microsoft.com/en-us/azure/container-apps/plans) | decision-making | 0.70 | Explicitly compares available plan types; such plan/SKU comparison content is decision-making guidance. |
@@ -209,6 +231,7 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Create an Azure Files storage mount](https://learn.microsoft.com/en-us/azure/container-apps/storage-mounts-azure-files) | security | 0.65 | Tutorial focuses on using managed identity authentication (preview) for Azure Files SMB mounts in Container Apps, which is a product-specific security and auth configuration pattern. It includes guidance about using the environment’s managed identity instead of storage keys, which is specific security configuration knowledge rather than generic tutorial content. |
 | [Environment](https://learn.microsoft.com/en-us/azure/container-apps/environment) | decision-making | 0.65 | Includes criteria for when to use single vs multiple environments, which is environment topology decision guidance. |
 | [Get started](https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-get-started) | security | 0.65 | Contains a product-specific RBAC role name (Container Apps SandboxGroup Data Owner) that must be assigned to manage sandboxes. This is concrete, configuration-level security information unique to the service, not generic guidance. |
+| [Manage secrets](https://learn.microsoft.com/en-us/azure/container-apps/manage-secrets) | security | 0.65 | Secret management guidance for Container Apps usually includes product-specific behaviors (how secrets are scoped to revisions, how updates affect running revisions, how to reference secrets in scale rules, and interaction with Dapr). These are concrete, service-specific patterns and edge cases for handling sensitive configuration, fitting the security sub-skill. |
 | [Managing outbound connections with Azure Firewall](https://learn.microsoft.com/en-us/azure/container-apps/use-azure-firewall) | security | 0.65 | Guidance on integrating Container Apps with Azure Firewall using UDRs generally includes product-specific route table entries, required next-hop types, specific outbound endpoints/FQDNs that must be allowed, and firewall rule patterns unique to Container Apps. These are concrete security configuration details (UDR settings, firewall rules) that constitute expert knowledge rather than generic firewall concepts. |
 | [Microservices](https://learn.microsoft.com/en-us/azure/container-apps/microservices) | architecture-patterns | 0.65 | Describes how to map microservices to Container Apps constructs (environment, app, containers, Functions, Spring Apps), which is a product-specific architecture pattern. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/networking) | configuration | 0.65 | Covers environment types, virtual network types, and accessibility levels with product-specific networking configuration options and constraints that go beyond generic concepts. |
@@ -281,7 +304,6 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Deploy using ARM or Bicep](https://learn.microsoft.com/en-us/azure/container-apps/microservices-dapr-azure-resource-manager) | 0.30 | Quickstart using ARM/Bicep; focused on example deployment rather than comprehensive configuration reference or limits. |
 | [Deploy using Azure CLI](https://learn.microsoft.com/en-us/azure/container-apps/microservices-dapr) | 0.30 | Quickstart deployment tutorial; mainly step-by-step usage of CLI without emphasis on reusable configuration matrices or expert-only details. |
 | [Dockerfile](https://learn.microsoft.com/en-us/azure/container-apps/java-get-started-dockerfile) | 0.30 | Step-by-step tutorial deploying a sample via Dockerfile; likely uses generic commands without deep config matrices or limits. |
-| [Functions](https://learn.microsoft.com/en-us/azure/container-apps/functions-overview) | 0.30 | Overview of Azure Functions on Container Apps describing capabilities (autoscaling, Dapr, GPU, VNet, etc.) without detailed limits, configuration tables, error codes, or product-specific decision matrices. Primarily conceptual/marketing-style overview, not expert configuration or troubleshooting content. |
 | [Github repository](https://learn.microsoft.com/en-us/azure/container-apps/java-get-started-github-repository) | 0.30 | Tutorial deploying via GitHub repo; mostly workflow steps rather than configuration reference or quotas. |
 | [Java Quarkus app with Postgres DB](https://learn.microsoft.com/en-us/azure/container-apps/tutorial-java-quarkus-connect-managed-identity-postgresql-database) | 0.30 | Step-by-step tutorial for using managed identity from a Java Quarkus app to access Azure Database for PostgreSQL; appears to be a guided example rather than a reference of specific RBAC roles, config parameter tables, or troubleshooting mappings. |
 | [Jobs](https://learn.microsoft.com/en-us/azure/container-apps/jobs) | 0.30 | Summary indicates a conceptual overview of Azure Container Apps jobs (what they are and general scenarios). No evidence of numeric limits, configuration tables, error codes, or detailed patterns that meet the expert-knowledge criteria for any sub-skill type. |
@@ -300,22 +322,26 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Code repository](https://learn.microsoft.com/en-us/azure/container-apps/quickstart-repo-to-cloud) | 0.25 | Quickstart for repo-to-cloud deployment; tutorial-style without detailed settings tables or tier comparisons. |
 | [Command line](https://learn.microsoft.com/en-us/azure/container-apps/deploy-artifact) | 0.25 | Quickstart deploying from a JAR artifact; example-focused, not a comprehensive configuration or limits reference. |
 | [Command line](https://learn.microsoft.com/en-us/azure/container-apps/jobs-get-started-cli) | 0.25 | CLI quickstart for jobs; focuses on creating and running jobs, not on exhaustive settings or numeric constraints. |
-| [Express frequently asked questions](https://learn.microsoft.com/en-us/azure/container-apps/express-faq) | 0.25 | FAQ pages often mix conceptual and high-level answers; without evidence of detailed error codes, numeric limits, or configuration tables, it is more likely general Q&A rather than structured expert troubleshooting or configuration guidance. |
 | [Local filesystem](https://learn.microsoft.com/en-us/azure/container-apps/quickstart-code-to-cloud) | 0.25 | Quickstart for building and deploying from local source; likely includes example commands but not full configuration matrices or limits. |
 | [Visual Studio Code](https://learn.microsoft.com/en-us/azure/container-apps/deploy-visual-studio-code) | 0.25 | VS Code deployment tutorial; step-by-step guidance without product-specific config matrices or numeric constraints. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/container-apps/quickstart-portal) | 0.20 | Quickstart walkthrough for first deployment via portal; mostly step-by-step UI actions without detailed config tables or limits. |
 | [Command line](https://learn.microsoft.com/en-us/azure/container-apps/get-started) | 0.20 | Quickstart tutorial focused on first deployment using az containerapp up; likely step-by-step commands without detailed config tables, limits, or troubleshooting mappings. |
+| [Container Apps frequently asked questions](https://learn.microsoft.com/en-us/azure/container-apps/faq) | 0.20 | FAQ pages often mix conceptual and practical info, but the summary only indicates general Q&A about Azure Container Apps without exposing specific limits, configuration tables, error codes, or decision matrices required for expert-knowledge classification. |
 | [Create a function app deployed from code](https://learn.microsoft.com/en-us/azure/container-apps/functions-container-apps) | 0.20 | Quickstart-style deployment of a Functions app to Container Apps; likely step-by-step tutorial without detailed configuration matrices, limits, or product-specific troubleshooting. |
+| [Express frequently asked questions](https://learn.microsoft.com/en-us/azure/container-apps/express-faq) | 0.20 | Similar to the main FAQ, this express FAQ summary does not show any concrete limits, quotas, configuration parameters, or troubleshooting mappings; it appears to be general Q&A rather than detailed expert guidance. |
 | [Launch Java microservice apps](https://learn.microsoft.com/en-us/azure/container-apps/java-microservice-get-started) | 0.20 | Tutorial-style deployment of a Java microservice (PetClinic) on Container Apps. From the summary, it appears to be architectural and tutorial guidance without detailed configuration tables, limits, or product-specific diagnostic/security settings. |
+| [Migrate to Azure Container Apps with Azure Catalyst](https://learn.microsoft.com/en-us/azure/container-apps/migrate-azure-migrate) | 0.20 | Introductory description of using Azure Catalyst to discover and assess workloads for migration; lacks product-specific limits, configuration tables, troubleshooting mappings, or detailed decision matrices. |
 | [Modernize .NET & Java apps](https://learn.microsoft.com/en-us/azure/container-apps/modernize-ai) | 0.20 | High-level modernization and Copilot tooling overview; no indication of concrete limits, configs, or error mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/ai-integration) | 0.20 | High-level overview of AI workloads on Azure Container Apps; summary suggests examples and scenarios but no indication of numeric limits, config tables, error codes, or decision matrices. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/azure-arc-overview) | 0.20 | An overview of Container Apps on Azure Arc (benefits, architecture, supported features, prerequisites, limitations) is primarily conceptual and marketing/overview content without detailed numeric limits, config tables, or error mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/dotnet-overview) | 0.20 | Described as an overview of running .NET/ASP.NET Core on Azure Container Apps, covering key concepts and high-level deployment considerations. No indication of specific limits, configuration tables, error codes, or detailed security/decision matrices; it appears to be conceptual guidance rather than expert, product-specific reference content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/javascript-overview) | 0.20 | High-level JavaScript overview; mostly conceptual and marketing-style description of capabilities. |
+| [Overview](https://learn.microsoft.com/en-us/azure/container-apps/migrate-overview) | 0.20 | Conceptual migration overview describing what migrating to Azure Container Apps means and general scenarios, but no detailed quotas, config parameters, error codes, or quantified decision criteria. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/scale-app) | 0.20 | Appears to be a general overview of scaling behavior in Azure Container Apps and KEDA, without mention of specific numeric limits, configuration parameter tables, or detailed error/diagnostic information. |
 | [Visual Studio](https://learn.microsoft.com/en-us/azure/container-apps/deploy-visual-studio) | 0.20 | Tutorial-style deployment walkthrough from Visual Studio without matrices, tier constraints, or detailed configuration tables; focuses on step-by-step actions rather than expert-only limits, settings, or decision criteria. |
-| [Workflow](https://learn.microsoft.com/en-us/azure/container-apps/workflows-overview) | 0.20 | Overview of workflow options (Durable Functions, Logic Apps) for Azure Container Apps without concrete limits, configs, or error mappings; primarily conceptual guidance. |
+| [Workflow](https://learn.microsoft.com/en-us/azure/container-apps/workflows-overview) | 0.20 | High-level overview of workflow options (Durable Task SDKs, Durable Functions, Logic Apps) on Azure Container Apps without specific limits, configuration tables, error codes, or decision matrices. |
 | [Azure Developer CLI (azd) templates](https://learn.microsoft.com/en-us/azure/container-apps/container-apps-cli-templates) | 0.10 | Template catalog/listing for Azure Developer CLI and Container Apps; no numeric limits, configuration parameter tables, error codes, or decision matrices. Primarily navigation/overview of available templates rather than detailed expert configuration, troubleshooting, or best-practice content. |
+| [Functions](https://learn.microsoft.com/en-us/azure/container-apps/functions-overview) | 0.10 | Page is an overview of Azure Functions on Azure Container Apps, describing capabilities (autoscaling, Dapr, GPU support, VNet connectivity, etc.) without specific limits, configuration tables, error codes, or decision matrices. Content is conceptual and marketing-style rather than detailed expert guidance. |
 | [Introduction to containers](https://learn.microsoft.com/en-us/azure/container-apps/java-containers-intro) | 0.10 | Intro to containers for Java is conceptual and generic; not specific to Container Apps configuration or limits. |
 | [Introduction to containers](https://learn.microsoft.com/en-us/azure/container-apps/start-containers) | 0.10 | Introductory explanation of containers and motivations; no product-specific limits, configs, or troubleshooting content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/java-overview) | 0.10 | High-level overview of running Java on Azure Container Apps with benefits and general capabilities; no specific limits, configuration tables, error codes, or decision matrices that meet the expert-knowledge criteria. |
@@ -323,6 +349,5 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Use serverless containers](https://learn.microsoft.com/en-us/azure/container-apps/start-serverless-containers) | 0.10 | Conceptual overview of serverless containers and scaling; lacks specific configuration parameters or numeric thresholds. |
 | [What's new](https://learn.microsoft.com/en-us/azure/container-apps/whats-new) | 0.10 | What's new page listing feature updates; this is release/marketing-style content rather than detailed limits, configuration references, or troubleshooting guidance. |
 | [About Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/overview) | - | High-level conceptual overview of Azure Container Apps scenarios and benefits without specific limits, configuration parameters, error codes, or decision matrices. |
-| [Application-level configuration](https://learn.microsoft.com/en-us/azure/container-apps/ingress-how-to) | - | How-to guide for enabling ingress; summary suggests step-by-step configuration, but no indication of detailed config tables, limits, or product-specific troubleshooting content. |
-| [Azure Container Apps extension release notes](https://learn.microsoft.com/en-us/azure/container-apps/container-apps-extension-release-notes) | - | Extension release notes behind authorization; even if detailed, they are versioned change logs, not core skill reference content. |
+| [Azure Container Apps extension release notes](https://learn.microsoft.com/en-us/azure/container-apps/container-apps-extension-release-notes) | - | Release notes pages can contain expert, version-specific changes, but this one is access-restricted and the provided summary has no technical details, limits, configuration parameters, or error codes to classify against any sub-skill type. |
 | [Logging options](https://learn.microsoft.com/en-us/azure/container-apps/log-options) | - | Summary only describes available logging destinations and levels conceptually without exposing specific configuration tables, parameter values, limits, or diagnostic mappings. No clear expert-level, product-specific details are evident from the provided text. |

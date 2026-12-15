@@ -46,8 +46,8 @@ confusable_not_for: Not for Azure Policy (use azure-policy), Azure Security (use
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 3
-- **Unchanged**: 101
+- **Updated Pages**: 0
+- **Unchanged**: 104
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-rbac/azure-rbac.csv`
 
@@ -65,15 +65,6 @@ confusable_not_for: Not for Azure Policy (use azure-policy), Azure Security (use
 | *(Unclassified)* | 11 | 10.6% |
 
 ## Changes
-
-### Updated Pages
-
-- [Authorization actions and attributes](https://learn.microsoft.com/en-us/azure/role-based-access-control/conditions-authorization-actions-attributes)
-  - Updated: 2026-03-30T22:11:00.000Z → 2026-11-05T23:10:00.000Z
-- [PowerShell](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-assignments-powershell)
-  - Updated: 2025-03-30T08:00:00.000Z → 2026-11-05T23:10:00.000Z
-- [CLI](https://learn.microsoft.com/en-us/azure/role-based-access-control/role-assignments-cli)
-  - Updated: 2025-03-30T08:00:00.000Z → 2026-11-05T23:10:00.000Z
 
 ## Classified Pages
 

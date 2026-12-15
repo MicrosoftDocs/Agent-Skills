@@ -1,9 +1,9 @@
 ---
 name: azure-data-box-family
-description: Expert knowledge for Azure Data Box development including troubleshooting, best practices, limits & quotas, security, configuration, and integrations & coding patterns. Use when using Data Box/Disk/Heavy for offline data copy, SMB/NFS uploads, REST APIs, CMKs/Key Vault, or NTFS ACL preservation, and other Azure Data Box related development tasks. Not for Azure Import Export (use azure-import-export), Azure Stack Edge (use azure-stack-edge), Azure Virtual Machines (use azure-virtual-machines).
+description: Expert knowledge for Azure Data Box development including troubleshooting, best practices, limits & quotas, security, configuration, and integrations & coding patterns. Use when using Data Box/Heavy/Disk for SMB/NFS copies, REST APIs, Key Vault CMKs, Customer Lockbox, or blob tiering, and other Azure Data Box related development tasks. Not for Azure Import Export (use azure-import-export), Azure Stack Edge (use azure-stack-edge), Azure Virtual Machines (use azure-virtual-machines), Azure Blob Storage (use azure-blob-storage).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-08-09"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Data Box Skill
@@ -26,7 +26,7 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L34-L50 | Diagnosing and fixing Azure Data Box and Data Box Disk issues: audit/order logs, validation and unlock errors, SMB/REST/upload copy failures, and time sync or connection problems. |
 | Best Practices | L51-L56 | Guidance on preserving NTFS ACLs, file permissions, and metadata when copying data to Azure Data Box and Data Box Disk using supported tools and settings |
-| Limits & Quotas | L57-L66 | Limits on capacity, files, connections, and usage for Data Box, Data Box Disk, and Data Box Heavy devices, including quotas, supported configurations, and operational constraints. |
+| Limits & Quotas | L57-L66 | Limits on capacity, files, connections, and usage for Data Box, Data Box Disk, and Data Box Heavy devices, including operational constraints and supported configurations. |
 | Security | L67-L77 | Securing Azure Data Box: certificates, CMKs in Key Vault, Customer Lockbox, built‑in protections, and applying Azure Policy (including regulatory controls) to Data Box and Data Box Disk. |
 | Configuration | L78-L97 | Configuring and operating Data Box/Heavy/Disk: cabling, system/network requirements, local UI/portal admin, SMB/NFS/NAS copy workflows, and setting blob access tiers (Hot/Cool/Archive). |
 | Integrations & Coding Patterns | L98-L107 | Patterns and tools for integrating Data Box with apps and backup products (REST APIs, VHD to managed disks, file share to SharePoint, Commvault, OpenText, Veeam migrations). |
@@ -57,9 +57,9 @@ This skill requires **network access** to fetch documentation content:
 ### Limits & Quotas
 | Topic | URL |
 |-------|-----|
-| Azure Data Box Disk capacity and usage limits FAQ | https://learn.microsoft.com/en-us/azure/databox/data-box-disk-faq |
+| Operational limits and constraints for Azure Data Box Disk | https://learn.microsoft.com/en-us/azure/databox/data-box-disk-faq |
 | Review Azure Data Box Disk capacity and file limits | https://learn.microsoft.com/en-us/azure/databox/data-box-disk-limits |
-| Operational limits and usage details for Azure Data Box | https://learn.microsoft.com/en-us/azure/databox/data-box-faq |
+| Understand Azure Data Box device limits and usage | https://learn.microsoft.com/en-us/azure/databox/data-box-faq |
 | Capacity and connection limits for Azure Data Box Heavy | https://learn.microsoft.com/en-us/azure/databox/data-box-heavy-limits |
 | Azure Data Box device and connection limits | https://learn.microsoft.com/en-us/azure/databox/data-box-limits |
 | Understand Azure Data Box device capacities and usage | https://learn.microsoft.com/en-us/azure/databox/data-box-overview |

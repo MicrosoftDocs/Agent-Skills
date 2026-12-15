@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   architecture-patterns: 'Designing Azure VPN Gateway architectures: choosing topologies,
     active-active setups, cross-region peering, and high-availability connectivity
@@ -7,12 +7,12 @@ category_descriptions:
   decision-making: 'Guidance on choosing VPN Gateway SKUs and planning migrations:
     Linux VPN client, P2S protocols (SSTP to IKEv2/OpenVPN), client types, and Classic-to-Resource
     Manager gateways.'
-  security: 'Securing Azure VPN Gateway: IPsec/IKE crypto, forced tunneling, P2S auth
-    (Entra ID, RADIUS, MFA, Device SSO), access control, cert migration, roles/permissions,
+  security: 'Securing Azure VPN Gateway: IPsec/IKE crypto settings, forced tunneling,
+    P2S auth (Entra ID, RADIUS, MFA, device SSO), access control, session management,
     and security best practices.'
-  configuration: 'Configuring Azure VPN Gateway and clients for P2S/S2S: auth methods,
-    certificates, IPsec/BGP/NAT policies, routing, monitoring, Always-On, VNet-to-VNet,
-    and device/Entra/Intune setup.'
+  configuration: 'Configuring Azure VPN Gateway and clients: P2S/S2S setup, auth (cert,
+    Entra, RADIUS), routing/BGP/NAT/IPsec, monitoring, maintenance, and VNet/ExpressRoute
+    connectivity.'
   deployment: Deploying and upgrading VPN gateways (Basic/Standard SKUs, zone-redundant,
     ExpressRoute), and creating/migrating S2S and P2S VPNs via PowerShell or Azure
     CLI.
@@ -30,32 +30,31 @@ category_descriptions:
 skill_description: Expert knowledge for Azure VPN Gateway development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  configuring P2S/S2S tunnels, IPsec/IKE crypto, BGP/NAT routing, ExpressRoute VPN,
-  or Cisco/ASA integrations, and other Azure VPN Gateway related development tasks.
-  Not for Azure Virtual Network (use azure-virtual-network), Azure Virtual WAN (use
-  azure-virtual-wan), Azure ExpressRoute (use azure-expressroute), Azure Application
-  Gateway (use azure-application-gateway).
-use_when: Use when configuring P2S/S2S tunnels, IPsec/IKE crypto, BGP/NAT routing,
-  ExpressRoute VPN, or Cisco/ASA integrations, and other Azure VPN Gateway related
-  development tasks.
+  configuring P2S/S2S tunnels, BGP/NAT routing, IPsec/IKE crypto, ExpressRoute VPN,
+  or Cisco ASA/AWS BGP, and other Azure VPN Gateway related development tasks. Not
+  for Azure Virtual Network (use azure-virtual-network), Azure Virtual WAN (use azure-virtual-wan),
+  Azure ExpressRoute (use azure-expressroute), Azure NAT Gateway (use azure-nat-gateway).
+use_when: Use when configuring P2S/S2S tunnels, BGP/NAT routing, IPsec/IKE crypto,
+  ExpressRoute VPN, or Cisco ASA/AWS BGP, and other Azure VPN Gateway related development
+  tasks.
 confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), Azure
   Virtual WAN (use azure-virtual-wan), Azure ExpressRoute (use azure-expressroute),
-  Azure Application Gateway (use azure-application-gateway).
+  Azure NAT Gateway (use azure-nat-gateway).
 ---
 # Azure VPN Gateway Crawl Report
 
 ## Summary
 
-- **Total Pages**: 113
-- **Fetched**: 113
+- **Total Pages**: 114
+- **Fetched**: 114
 - **Fetch Failed**: 0
-- **Classified**: 85
+- **Classified**: 86
 - **Unclassified**: 28
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 113
+- **New Pages**: 1
+- **Updated Pages**: 1
+- **Unchanged**: 112
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-vpn-gateway/azure-vpn-gateway.csv`
 
@@ -63,18 +62,27 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 3 | 2.7% |
+| architecture-patterns | 3 | 2.6% |
 | best-practices | 1 | 0.9% |
-| configuration | 46 | 40.7% |
+| configuration | 46 | 40.4% |
 | decision-making | 6 | 5.3% |
-| deployment | 8 | 7.1% |
+| deployment | 8 | 7.0% |
 | integrations | 4 | 3.5% |
 | limits-quotas | 1 | 0.9% |
-| security | 13 | 11.5% |
-| troubleshooting | 3 | 2.7% |
-| *(Unclassified)* | 28 | 24.8% |
+| security | 14 | 12.3% |
+| troubleshooting | 3 | 2.6% |
+| *(Unclassified)* | 28 | 24.6% |
 
 ## Changes
+
+### New Pages
+
+- [Modern Authentication for Azure VPN Client](https://learn.microsoft.com/en-us/azure/vpn-gateway/modern-authentication-methods-for-azure-vpn-client)
+
+### Updated Pages
+
+- [Custom traffic selectors](https://learn.microsoft.com/en-us/azure/vpn-gateway/custom-traffic-selectors)
+  - Updated: 2025-06-25T17:56:00.000Z → 2026-12-02T06:11:00.000Z
 
 ## Classified Pages
 
@@ -91,6 +99,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Sample: Cisco ASA device (IKEv2/no BGP)](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-3rdparty-device-config-cisco-asa) | integrations | 0.80 | Provides vendor-specific configuration snippets and parameter values (tunnel groups, proposals, lifetimes) for integrating Cisco ASA with Azure VPN Gateway. |
 | [Azure PowerShell](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-certificates-point-to-site) | configuration | 0.78 | Includes specific PowerShell cmdlets and parameters to create root and client certificates (.pfx, .cer) for Azure P2S, which are concrete configuration steps. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/vpn-gateway/ipsec-ike-policy-howto) | security | 0.78 | Portal how-to for IPsec/IKE policies typically lists exact cryptographic parameter names and allowed values (encryption/auth algorithms, DH groups, SA lifetimes), which are product-specific security configuration details. |
+| [Modern Authentication for Azure VPN Client](https://learn.microsoft.com/en-us/azure/vpn-gateway/modern-authentication-methods-for-azure-vpn-client) | security | 0.78 | The page describes product-specific authentication requirements for Azure VPN Client with Microsoft Entra ID, including OS-specific support and prerequisites for passkey/security key (e.g., YubiKey) sign-in. These are concrete, configuration-level security details unique to this product rather than generic auth concepts. |
 | [Monitoring data reference](https://learn.microsoft.com/en-us/azure/vpn-gateway/monitor-vpn-gateway-reference) | configuration | 0.78 | The page is a monitoring data reference for Azure VPN Gateway, listing product-specific metrics, dimensions, and log categories used by Azure Monitor. These are detailed configuration/telemetry parameters (metric names, categories, dimensions) that an LLM is unlikely to fully know from training and are needed to correctly configure monitoring and alerts, fitting the configuration sub-skill. |
 | [PowerShell](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-ipsecikepolicy-rm-powershell) | configuration | 0.78 | PowerShell how-to for Azure VPN Gateway IPsec/IKE custom policies typically includes concrete parameter names (encryption, integrity, DH groups, SA lifetimes) and required/allowed values specific to Azure VPN, which are product-specific configuration details rather than generic VPN concepts. |
 | [Secure VPN gateway](https://learn.microsoft.com/en-us/azure/vpn-gateway/secure-vpn-gateway) | security | 0.78 | The article is explicitly about securing Azure VPN Gateway and provides product-specific security recommendations (for network security, identity, data protection, and threat detection). These are concrete, VPN Gateway–specific best practices and configurations that go beyond generic security concepts, fitting the security sub-skill type. |
@@ -126,7 +135,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Configure packet captures](https://learn.microsoft.com/en-us/azure/vpn-gateway/packet-capture) | troubleshooting | 0.70 | Describes how to start/stop packet capture, filters, and common capture patterns to isolate issues—product-specific diagnostic commands and workflows. |
 | [Connect to multiple policy-based VPN devices](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-connect-multiple-policybased-rm-ps) | configuration | 0.70 | Step-by-step PowerShell configuration for connecting a route-based Azure VPN gateway to multiple policy-based devices using custom IPsec/IKE policies; this implies specific connection and policy parameters unique to Azure VPN Gateway, fitting configuration. |
 | [Create or modify custom audience app ID](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-entra-register-custom-app) | security | 0.70 | Provides detailed instructions for creating and updating a Microsoft Entra custom App ID (audience) for the Microsoft-registered Azure VPN Client, including specific app values and how to switch from previous app IDs. These are product-specific authentication and app registration settings, qualifying as expert security configuration knowledge. |
-| [Custom traffic selectors](https://learn.microsoft.com/en-us/azure/vpn-gateway/custom-traffic-selectors) | configuration | 0.70 | Details how to specify custom traffic selectors, including address space parameters and behavior for policy/route-based gateways. |
+| [Custom traffic selectors](https://learn.microsoft.com/en-us/azure/vpn-gateway/custom-traffic-selectors) | configuration | 0.70 | The page describes product-specific behavior of custom traffic selectors in Azure VPN Gateway, including how selectors are proposed only when the VPN gateway initiates the connection and that the gateway accepts any traffic selectors from the on-premises device. These are detailed, implementation-specific configuration semantics that go beyond generic VPN knowledge and are important for correctly configuring connections, fitting best under configuration. |
 | [Design highly available gateway connections](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-highlyavailable) | architecture-patterns | 0.70 | Explains HA configurations, active-active vs active-standby, and design trade-offs specific to VPN Gateway. |
 | [Forced tunneling](https://learn.microsoft.com/en-us/azure/vpn-gateway/site-to-site-tunneling) | configuration | 0.70 | Details how to configure forced tunneling and Default Site for S2S IPsec connections, including routing of Internet-bound traffic and PowerShell-based configuration—product-specific routing and VPN configuration. |
 | [Install VPN client certificates](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-how-to-vpn-client-install-azure-cert) | configuration | 0.70 | Provides OS-specific steps and requirements for installing client certificates for P2S certificate authentication, including how certificates must be present locally and possibly Intune-based deployment. This is detailed configuration guidance specific to Azure VPN Gateway. |

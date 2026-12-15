@@ -1,9 +1,9 @@
 ---
 name: azure-energy-data-services
-description: Expert knowledge for Azure Energy Data Services development including troubleshooting, decision making, architecture & design patterns, security, configuration, integrations & coding patterns, and deployment. Use when securing ADME identities/ACLs, configuring CORS/audit logs, calling DDMS APIs, or deploying Geospatial CZ, and other Azure Energy Data Services related development tasks. Not for Azure Health Data Services (use azure-health-data-services), Azure Data Explorer (use azure-data-explorer), Azure Synapse Analytics (use azure-synapse-analytics), Azure Data Factory (use azure-data-factory).
+description: Expert knowledge for Azure Energy Data Services development including troubleshooting, decision making, architecture & design patterns, security, configuration, integrations & coding patterns, and deployment. Use when securing ADME zones, configuring tokens/legal tags, calling DDMS APIs, or integrating with Databricks/Fabric, and other Azure Energy Data Services related development tasks. Not for Azure Health Data Services (use azure-health-data-services), Azure Data Manager for Agriculture (use azure-data-manager-for-agri), Azure Data Explorer (use azure-data-explorer), Azure Synapse Analytics (use azure-synapse-analytics).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Energy Data Services Skill
@@ -27,7 +27,7 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshooting | L35-L39 | Diagnosing and fixing manifest ingestion failures in Azure Data Manager for Energy using Airflow logs, including log analysis steps and common error patterns. |
 | Decision Making | L40-L45 | Guidance on choosing ADME deployment tiers (Developer vs Standard) and checking which OSDU data/compute services and capabilities are available in each tier. |
 | Architecture & Design Patterns | L46-L50 | Guidance on architecting resilient ADME deployments in Azure Energy Data Services, including zone redundancy, disaster recovery strategies, and high-availability design patterns. |
-| Security | L51-L67 | Securing Azure Data Manager for Energy: identities, entitlements, ACLs, legal tags, encryption, tokens, API protection, private endpoints, and exporting security data. |
+| Security | L51-L67 | Securing Azure Energy Data Services: auth tokens, identities, entitlements, legal tags, encryption, API protection, Private Link, and access control for ADME and Analytics zones. |
 | Configuration | L68-L76 | Configuring ADME operations: monitoring metrics, data partitioning, CORS, audit logging, and milestone upgrade settings for secure, scalable data management. |
 | Integrations & Coding Patterns | L77-L99 | Integrating ACZ/ADME data with Databricks, Fabric, Snowflake, external services, and Azure Monitor, plus calling DDMS APIs (Reservoir, Seismic, Well, Petrel) via cURL/CLI and file upload patterns |
 | Deployment | L100-L103 | Guides for deploying Azure Energy Data Services components, including Geospatial Consumption Zone on AKS and the OSDU Admin UI for Azure Data Manager for Energy administration |
@@ -62,7 +62,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure Entra groups for OSDU entitlements | https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-manage-microsoft-entra-id-groups |
 | Manage users and OSDU group entitlements in ADME | https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-manage-users |
 | Secure Azure Data Manager for Energy APIs with API Management | https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-secure-apis |
-| Create private endpoints for ADME with Azure Private Link | https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-set-up-private-links |
+| Configure Private Link endpoints for Energy Data Manager | https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-set-up-private-links |
 | Configure managed identities for Azure Data Manager for Energy | https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-use-managed-identity |
 
 ### Configuration

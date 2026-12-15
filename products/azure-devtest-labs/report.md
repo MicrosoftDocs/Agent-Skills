@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
   configuration: 'Configuring DevTest Labs environments and VMs: images, networks,
     policies, costs, tags, ARM templates, artifacts, activity logs, alerts, IPs, and
@@ -49,13 +49,13 @@ confusable_not_for: Not for Azure Lab Services (use azure-lab-services), Azure D
 - **Total Pages**: 97
 - **Fetched**: 97
 - **Fetch Failed**: 0
-- **Classified**: 63
-- **Unclassified**: 34
+- **Classified**: 62
+- **Unclassified**: 35
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 97
+- **Updated Pages**: 1
+- **Unchanged**: 96
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-devtest-labs/azure-devtest-labs.csv`
 
@@ -65,16 +65,21 @@ confusable_not_for: Not for Azure Lab Services (use azure-lab-services), Azure D
 |------|-------|------------|
 | architecture-patterns | 1 | 1.0% |
 | best-practices | 1 | 1.0% |
-| configuration | 17 | 17.5% |
+| configuration | 16 | 16.5% |
 | decision-making | 5 | 5.2% |
 | deployment | 4 | 4.1% |
 | integrations | 16 | 16.5% |
 | limits-quotas | 1 | 1.0% |
 | security | 14 | 14.4% |
 | troubleshooting | 4 | 4.1% |
-| *(Unclassified)* | 34 | 35.1% |
+| *(Unclassified)* | 35 | 36.1% |
 
 ## Changes
+
+### Updated Pages
+
+- [Set auto startup for lab VMs](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-auto-startup-vm)
+  - Updated: 2025-09-18T11:11:00.000Z → 2026-11-24T06:03:00.000Z
 
 ## Classified Pages
 
@@ -109,7 +114,6 @@ confusable_not_for: Not for Azure Lab Services (use azure-lab-services), Azure D
 | [Publish an app for testing](https://learn.microsoft.com/en-us/azure/devtest-labs/test-app-azure) | integrations | 0.70 | Shows how to publish from Visual Studio to Azure file shares for DevTest Labs VMs; involves specific configuration steps and parameters for this integration path. |
 | [Reference architecture](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-reference-architecture) | architecture-patterns | 0.70 | Reference architecture article for enterprise deployment; likely includes concrete topology patterns, network/resource layout, and DevTest Labs–specific architectural decisions. |
 | [Scale up your DevTest Labs deployment](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-guidance-scale) | decision-making | 0.70 | Describes key decision points and recommended approach for scaling DevTest Labs; this is explicit decision-making guidance about deployment models and scaling strategies. |
-| [Set auto startup for lab VMs](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-auto-startup-vm) | configuration | 0.70 | Shows how to configure and apply autostart policies with specific schedule settings and per-VM enablement. |
 | [Set lab policies and schedules](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-set-lab-policy) | configuration | 0.70 | Describes lab policies such as VM sizes, max VMs per user, and shutdown automation; involves specific settings and allowed values. |
 | [Trusted Launch for Generation 2 VMs](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-trusted-launch) | security | 0.70 | Trusted Launch is a security feature; article likely details specific security settings and configuration options for Gen2 VMs in DevTest Labs. |
 | [Upload VHD file using AzCopy](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-upload-vhd-using-azcopy) | integrations | 0.70 | Shows AzCopy command usage and storage account details specific to DevTest Labs lab storage; includes concrete command-line parameters. |
@@ -180,5 +184,6 @@ confusable_not_for: Not for Azure Lab Services (use azure-lab-services), Azure D
 | [Use Platform-as-a-Service (PaaS) services](https://learn.microsoft.com/en-us/azure/devtest-labs/use-paas-services) | 0.30 | Describes what PaaS environments are in DevTest Labs and a conceptual example (SharePoint farm). No concrete configuration tables, limits, security roles, or troubleshooting mappings. |
 | [Key concepts](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-concepts) | 0.20 | Concepts/definitions article; primarily terminology and high-level behavior, not detailed configuration or limits. |
 | [Manage formulas](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-manage-formulas) | 0.20 | Page appears to be a how-to guide for creating and managing formulas (VM templates) in Azure DevTest Labs, focused on UI steps and conceptual explanation of formulas. The summary does not indicate presence of numeric limits, configuration parameter tables, RBAC role lists, error-code-based troubleshooting, or decision matrices. It looks like a procedural tutorial rather than detailed configuration, limits, or best-practices content with product-specific parameters. |
+| [Set auto startup for lab VMs](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-auto-startup-vm) | 0.20 | Primarily a how-to guide for configuring VM autostart in Azure DevTest Labs. Based on the summary, it describes enabling and applying policies, but does not indicate presence of numeric limits, detailed configuration parameter tables, error codes, or product-specific constraints beyond standard scheduling behavior. Lacks the kind of expert-only details required for any sub-skill type. |
 | [What is DevTest Labs?](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-lab-overview) | 0.20 | High-level overview of DevTest Labs features and scenarios without detailed limits, configs, or product-specific patterns. |
 | [Roadmap for Azure DevTest Labs](https://learn.microsoft.com/en-us/azure/devtest-labs/devtest-labs-roadmap) | 0.10 | Roadmap/marketing-style future-features description, not technical guidance with concrete parameters or limits. |

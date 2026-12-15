@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
   integrations: Patterns and code samples for integrating Azure Maps via Web/REST
     SDKs, migrating from Bing/Google, rendering and styling data (layers, drawing,
@@ -40,17 +40,17 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 
 ## Summary
 
-- **Total Pages**: 148
-- **Fetched**: 148
+- **Total Pages**: 147
+- **Fetched**: 147
 - **Fetch Failed**: 0
-- **Classified**: 113
+- **Classified**: 112
 - **Unclassified**: 35
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 148
-- **Deleted Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 146
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-maps/azure-maps.csv`
 
 ## Classification Statistics
@@ -59,14 +59,23 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 |------|-------|------------|
 | architecture-patterns | 2 | 1.4% |
 | best-practices | 6 | 4.1% |
-| configuration | 24 | 16.2% |
-| decision-making | 11 | 7.4% |
-| integrations | 55 | 37.2% |
+| configuration | 24 | 16.3% |
+| decision-making | 11 | 7.5% |
+| integrations | 54 | 36.7% |
 | limits-quotas | 4 | 2.7% |
-| security | 11 | 7.4% |
-| *(Unclassified)* | 35 | 23.6% |
+| security | 11 | 7.5% |
+| *(Unclassified)* | 35 | 23.8% |
 
 ## Changes
+
+### Updated Pages
+
+- [Weather service FAQ](https://learn.microsoft.com/en-us/azure/azure-maps/weather-services-faq)
+  - Updated: 2026-09-30T17:21:00.000Z → 2026-11-29T06:11:00.000Z
+
+### Deleted Pages
+
+- ~~Azure Maps Event Grid integration~~ (https://learn.microsoft.com/en-us/azure/azure-maps/azure-maps-event-grid-integration)
 
 ## Classified Pages
 
@@ -151,7 +160,6 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Add a line layer](https://learn.microsoft.com/en-us/azure/azure-maps/map-add-line-layer) | integrations | 0.65 | Contains product-specific layer properties, filter expression patterns, and configuration details for rendering LineString and Polygon geometries that go beyond generic mapping concepts. |
 | [Add a polygon extrusion layer](https://learn.microsoft.com/en-us/azure/azure-maps/map-extruded-polygon) | integrations | 0.65 | Describes Azure Maps–specific polygon extrusion layer behavior and how Circle geometries are transformed, including SDK class usage patterns not generally known. |
 | [Add a polygon layer](https://learn.microsoft.com/en-us/azure/azure-maps/map-add-shape) | integrations | 0.65 | Provides concrete Azure Maps Web SDK usage patterns, including Polygon/MultiPolygon handling and circle-to-polygon rendering behavior, which are product-specific coding details. |
-| [Azure Maps Event Grid integration](https://learn.microsoft.com/en-us/azure/azure-maps/azure-maps-event-grid-integration) | integrations | 0.65 | Covers configuring Azure Maps events with Event Grid and routing to handlers; integration-specific configuration and event wiring details qualify as integration patterns. |
 | [Azure Maps account pricing](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-manage-pricing-tier) | decision-making | 0.65 | Explains Gen2 pricing tier, Gen1 retirement date, and automatic conversion behavior; provides concrete retirement timelines and migration implications, which are version- and SKU-specific decision inputs. |
 | [C# REST SDK Developers Guide](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-dev-guide-csharp-sdk) | integrations | 0.65 | Developer guide for Azure Maps C# SDK with examples; includes SDK-specific APIs, supported .NET versions, and usage patterns that are product-specific integration details. |
 | [Convert Map and Filled map visuals](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-conversion) | decision-making | 0.65 | Guides when and how to migrate from Bing Maps/Map/Filled map to Azure Maps, including constraints and scenarios, supporting migration decisions. |
@@ -205,7 +213,7 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Analyze trip data using Snap to Roads](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-snap-to-road) | 0.30 | Snap to Roads tutorial; example of using the API with Fabric notebooks, not a reference of parameters, limits, or troubleshooting. |
 | [Analyze weather data using Jupyter Notebooks](https://learn.microsoft.com/en-us/azure/azure-maps/weather-service-tutorial) | 0.30 | Tutorial joining sensor and weather data; focused on ML scenario and example API usage, not expert configuration or limits. |
 | [EV routing using Jupyter Notebooks](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-ev-routing) | 0.30 | EV routing tutorial in Jupyter; primarily example code and workflow, not structured configuration references or limits. |
-| [Weather service FAQ](https://learn.microsoft.com/en-us/azure/azure-maps/weather-services-faq) | 0.30 | Only described as a general FAQ about Azure Maps Weather service data and features; no clear indication of numeric limits, configuration tables, error codes, or decision matrices. Without evidence of such specifics, it’s treated as conceptual/support content rather than expert configuration or troubleshooting knowledge. |
+| [Weather service FAQ](https://learn.microsoft.com/en-us/azure/azure-maps/weather-services-faq) | 0.30 | FAQ-style page about Azure Maps Weather service; based on the description it likely covers general questions about data and features rather than detailed limits, configuration tables, error-code mappings, or other product-specific expert details required by the sub-skill types. |
 | [Weather service concepts](https://learn.microsoft.com/en-us/azure/azure-maps/weather-services-concepts) | 0.30 | Conceptual introduction to weather service; likely high-level concepts rather than detailed configuration or limits. |
 | [Provide data feedback](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-feedback-tool) | 0.25 | Feedback tool article is about reporting map data issues; process-oriented, not about configuration, limits, or troubleshooting of the platform itself. |
 | [Add a reference layer](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-add-reference-layer) | 0.20 | Page describes how to add and use a reference layer in the Azure Maps Power BI visual, but based on the summary it appears to be a feature-usage/how-to article without numeric limits, configuration parameter tables, error-code troubleshooting, or decision matrices. It does not match any expert-knowledge sub-skill criteria. |

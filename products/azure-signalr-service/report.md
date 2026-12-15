@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-15'
 category_descriptions:
-  configuration: 'Configuring SignalR apps: connection strings, upstream endpoints,
-    custom domains, monitoring/metrics, negotiation endpoints, Functions bindings,
-    and using the local emulator.'
+  configuration: 'Configuring SignalR apps: connection strings, upstream and negotiation
+    endpoints, custom domains, monitoring/metrics, Functions bindings, and using the
+    local emulator for serverless development.'
   decision-making: Guidance on choosing the right SignalR Service mode (Default/Serverless/Classic)
     and configuring availability zones/zone redundancy for high availability and resilience.
   security: 'Securing Azure SignalR: auth (keys, Entra ID, managed identities, custom
@@ -17,43 +17,41 @@ category_descriptions:
   architecture-patterns: Patterns for scaling and sharding SignalR, designing resilient
     multi-region topologies, and architecting high-availability, high-throughput ASP.NET
     Core SignalR apps with Azure SignalR.
-  integrations: 'Patterns and APIs for integrating SignalR with servers and gateways:
-    SDK usage, client management, REST data-plane versions, and wiring events through
-    Event Grid, API Management, and Application Gateway.'
+  integrations: Patterns for connecting servers/clients, using management SDK, API
+    Management/App Gateway, and calling SignalR data-plane REST APIs and Event Grid
+    integrations.
   limits-quotas: Message/connection billing rules, capacity planning, throughput limits,
     and how to scale Azure SignalR instances within quota and performance constraints.
-  troubleshooting: Diagnosing and fixing SignalR issues using Azure Monitor logs and
-    live trace, including connectivity, message delivery, and common Azure SignalR
-    Service errors.
+  troubleshooting: 'Diagnosing and fixing SignalR Service issues: connectivity, message
+    delivery, common errors, and using Azure Monitor logs and live trace for detailed
+    troubleshooting.'
 skill_description: Expert knowledge for Azure SignalR Service development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when configuring SignalR modes, auth/network setup, scaling multi-region hubs,
-  Event Grid/API Mgmt integration, or live tracing, and other Azure SignalR Service
-  related development tasks. Not for Azure Web PubSub (use azure-web-pubsub), Azure
-  Service Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs), Azure
-  Relay (use azure-relay).
-use_when: Use when configuring SignalR modes, auth/network setup, scaling multi-region
-  hubs, Event Grid/API Mgmt integration, or live tracing, and other Azure SignalR
-  Service related development tasks.
+  Use when configuring SignalR modes, auth/network access, scaling multi-region hubs,
+  autoscale, or REST/Event Grid APIs, and other Azure SignalR Service related development
+  tasks. Not for Azure Web PubSub (use azure-web-pubsub), Azure Service Bus (use azure-service-bus),
+  Azure Event Hubs (use azure-event-hubs).
+use_when: Use when configuring SignalR modes, auth/network access, scaling multi-region
+  hubs, autoscale, or REST/Event Grid APIs, and other Azure SignalR Service related
+  development tasks.
 confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Service
-  Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs), Azure Relay
-  (use azure-relay).
+  Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs).
 ---
 # Azure SignalR Service Crawl Report
 
 ## Summary
 
-- **Total Pages**: 73
-- **Fetched**: 73
+- **Total Pages**: 74
+- **Fetched**: 74
 - **Fetch Failed**: 0
-- **Classified**: 60
+- **Classified**: 61
 - **Unclassified**: 13
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 72
+- **New Pages**: 1
+- **Updated Pages**: 4
+- **Unchanged**: 69
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-signalr-service/azure-signalr-service.csv`
 
@@ -63,21 +61,31 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 |------|-------|------------|
 | architecture-patterns | 3 | 4.1% |
 | best-practices | 2 | 2.7% |
-| configuration | 8 | 11.0% |
+| configuration | 8 | 10.8% |
 | decision-making | 1 | 1.4% |
-| deployment | 8 | 11.0% |
-| integrations | 12 | 16.4% |
+| deployment | 8 | 10.8% |
+| integrations | 13 | 17.6% |
 | limits-quotas | 3 | 4.1% |
-| security | 18 | 24.7% |
+| security | 18 | 24.3% |
 | troubleshooting | 5 | 6.8% |
-| *(Unclassified)* | 13 | 17.8% |
+| *(Unclassified)* | 13 | 17.6% |
 
 ## Changes
 
+### New Pages
+
+- [v20260701](https://learn.microsoft.com/en-us/azure/azure-signalr/swagger/signalr-data-plane-rest-v20260701)
+
 ### Updated Pages
 
-- [Manage network access control](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-network-access-control)
-  - Updated: 2024-12-27T12:22:00.000Z → 2026-11-03T06:10:00.000Z
+- [Troubleshooting guides](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-troubleshoot-guide)
+  - Updated: 2024-09-02T11:11:00.000Z → 2026-12-07T08:00:00.000Z
+- [Data plane](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-reference-data-plane-rest-api)
+  - Updated: 2026-06-05T11:44:00.000Z → 2026-10-29T08:00:00.000Z
+- [Client negotiation](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-concept-client-negotiation)
+  - Updated: 2024-12-11T23:02:00.000Z → 2026-12-07T06:11:00.000Z
+- [Use the Azure SignalR SDK](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-use)
+  - Updated: 2024-12-11T23:02:00.000Z → 2026-12-08T06:14:00.000Z
 
 ## Classified Pages
 
@@ -86,9 +94,9 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 | [v1](https://learn.microsoft.com/en-us/azure/azure-signalr/swagger/signalr-data-plane-rest-v1) | integrations | 0.90 | Data-plane REST API v1 reference containing specific routes, query/body parameters, and response formats, representing detailed integration and coding patterns. |
 | [v20220601](https://learn.microsoft.com/en-us/azure/azure-signalr/swagger/signalr-data-plane-rest-v20220601) | integrations | 0.90 | Versioned Swagger REST reference with concrete endpoint definitions, parameters, and schemas for Azure SignalR data plane, which is expert-level integration configuration detail. |
 | [v20241201](https://learn.microsoft.com/en-us/azure/azure-signalr/swagger/signalr-data-plane-rest-v20241201) | integrations | 0.90 | Swagger-based REST API reference for a specific API version, including endpoints, parameter names, types, and request/response contracts. This is detailed, product-specific integration knowledge. |
+| [v20260701](https://learn.microsoft.com/en-us/azure/azure-signalr/swagger/signalr-data-plane-rest-v20260701) | integrations | 0.90 | This is a versioned REST API reference for the Azure SignalR data plane. It will contain detailed endpoint definitions, parameter names and types, required query/body fields, and possibly constraints or defaults for this specific API version. Those concrete API details are expert integration knowledge that an LLM wouldn’t know from training and align with the integrations & coding patterns sub-skill. |
 | [v1-preview](https://learn.microsoft.com/en-us/azure/azure-signalr/swagger/signalr-data-plane-rest-v1-preview) | integrations | 0.88 | Obsoleted but still detailed v1-preview REST API reference with concrete endpoint and parameter definitions, which are product-specific integration details beyond generic knowledge. |
-| [Data plane](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-reference-data-plane-rest-api) | integrations | 0.86 | REST API reference for Azure SignalR data plane with operation-specific paths, parameters, and request/response schemas. Contains product-specific API shapes and constraints that qualify as integration-focused expert knowledge. |
-| [Troubleshooting guides](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-troubleshoot-guide) | troubleshooting | 0.85 | Explicit troubleshooting guide; full article is expected to map common symptoms to causes and resolutions, possibly with error codes and diagnostic steps unique to SignalR. |
+| [Troubleshooting guides](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-troubleshoot-guide) | troubleshooting | 0.86 | A dedicated troubleshooting guide for Azure SignalR Service typically includes specific error messages/codes, common failure scenarios (for example, negotiation failures, connection drops, auth issues), and product-specific resolution steps. These symptom→cause→solution mappings and references to Azure SignalR diagnostics are not generic debugging advice and qualify as expert troubleshooting knowledge. |
 | [Troubleshooting methods](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-troubleshoot-method) | troubleshooting | 0.85 | Describes self-diagnosis methods by service mode (Default, Serverless, Classic); this is structured troubleshooting guidance specific to SignalR modes and behaviors. |
 | [Authorize from Azure application](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-authorize-application) | security | 0.80 | Details how to configure Entra applications and code to authorize requests to SignalR; includes specific scopes, roles, and auth parameters unique to this product. |
 | [Authorize from managed identity](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-authorize-managed-identity) | security | 0.80 | Provides product-specific instructions for using Entra managed identities with SignalR, including resource configuration and code patterns for authorization. |
@@ -96,6 +104,7 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 | [Disable local authentication](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-disable-local-auth) | security | 0.80 | Explains how to disable local key authentication and rely solely on Entra ID, including implications and configuration steps; this is a product-specific security configuration. |
 | [Overview of Microsoft Entra ID for Azure SignalR Service](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-concept-authorize-azure-active-directory) | security | 0.80 | Describes using Entra ID and RBAC roles to authorize SignalR requests; includes role names and scope usage specific to this service. |
 | [Use managed identity](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-use-managed-identity) | security | 0.80 | Explains managed identity support (only one identity, system vs user-assigned) and how to configure it in SignalR serverless scenarios; includes product-specific identity configuration behavior. |
+| [Data plane](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-reference-data-plane-rest-api) | integrations | 0.78 | A data-plane REST API reference for Azure SignalR will list concrete endpoints, required headers, request/response schemas, and constraints specific to managing connections and sending messages. These are product-specific API parameters and patterns for integrating SignalR with serverless or other services, which fits the integrations & coding patterns category rather than a conceptual overview. |
 | [FAQs](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-resource-faq) | troubleshooting | 0.78 | FAQ includes product-specific error behaviors and resolutions (e.g., connection limits, sticky sessions, server disconnect scenarios) organized as questions with targeted answers, which function as symptom→cause→solution guidance unique to Azure SignalR Service. |
 | [Manage network access control](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-network-access-control) | security | 0.78 | The page describes product-specific network access control behavior for Azure SignalR Service, including how rules apply to different request types and network subsets and the interaction with authorization. This is concrete, service-specific security configuration guidance rather than generic concepts, fitting the security sub-skill. |
 | [Access Key Vault in private network through Shared Private Endpoints](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-shared-private-endpoints-key-vault) | security | 0.75 | Covers shared private endpoints from SignalR to Key Vault, including how shared private link resources are created and scoped; these are product-specific secure connectivity settings. |
@@ -115,6 +124,7 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 | [Application firewall](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-configure-application-firewall) | security | 0.70 | Application Firewall for SignalR is a product-specific security feature; full article is expected to define rule types, scopes, and configuration parameters that go beyond generic firewall concepts. |
 | [Audit compliance using Azure Policy](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-azure-policy) | security | 0.70 | Introduces built-in policies for SignalR; these are product-specific security/compliance configurations with defined policy names and effects. |
 | [Authentication](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-concept-authenticate-oauth) | security | 0.70 | End-to-end guide for integrating custom auth with SignalR; includes product-specific auth flows and configuration beyond generic security advice. |
+| [Client negotiation](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-concept-client-negotiation) | configuration | 0.70 | The article goes beyond concepts and describes how to customize the negotiation endpoint for Azure SignalR Service, including product-specific configuration patterns and connection string usage. These are concrete, service-specific configuration details that are not generic SignalR knowledge. |
 | [Connection string](https://learn.microsoft.com/en-us/azure/azure-signalr/concept-connection-string) | configuration | 0.70 | Details structure, generation, and app configuration of SignalR connection strings; includes specific setting names and usage patterns. |
 | [Create SignalR Service](https://learn.microsoft.com/en-us/azure/azure-signalr/scripts/signalr-cli-create-service) | deployment | 0.70 | Scripted creation of a SignalR resource and resource group with specific CLI commands is product-specific deployment knowledge. |
 | [Event Grid integration](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-event-grid-integration) | integrations | 0.70 | Shows how to enable Event Grid events for SignalR and subscribe to connection events; likely includes event types, schema, and CLI parameters that are product-specific integration details. |
@@ -131,13 +141,12 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 | [Use SignalR Service with API Management](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-work-with-apim) | integrations | 0.70 | Shows how to add real-time capability via APIM and SignalR; includes product-specific configuration for connection strings, routes, and possibly policies. |
 | [Use SignalR Service with Application Gateway](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-work-with-app-gateway) | integrations | 0.70 | Covers using SignalR behind Application Gateway; full article typically includes listener, routing, and header configuration specific to SignalR’s real-time connections. |
 | [Use resource logs to monitor SignalR Service](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-diagnostic-logs) | troubleshooting | 0.70 | Focuses on analyzing and troubleshooting using SignalR resource logs; likely maps log categories and fields to issues, which is product-specific troubleshooting knowledge. |
-| [Use the Azure SignalR SDK](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-use) | integrations | 0.70 | Shows how to connect server-side code to SignalR Service using the SDK; includes product-specific API usage and configuration patterns. |
+| [Use the Azure SignalR SDK](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-use) | integrations | 0.70 | The page shows how to use the Azure SignalR Service SDK from the app server, including connection string handling and service-specific integration patterns. This is product-specific integration guidance rather than generic SignalR usage. |
 | [Disaster recovery](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-concept-disaster-recovery) | architecture-patterns | 0.68 | The page describes concrete approaches for achieving resiliency and disaster recovery with Azure SignalR Service by using multiple instances across regions. It focuses on product-specific architectural patterns (for example, how to arrange instances and clients for failover) rather than generic DR concepts. While it may not include many numeric thresholds, it provides Azure SignalR–specific guidance on when and how to use particular multi-instance patterns, which qualifies as expert architectural knowledge. |
 | [Autoscale](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-scale-autoscale) | deployment | 0.65 | Autoscale is Premium-only and implemented via Azure Monitor autoscale; the full article (not in summary) typically includes SignalR-specific autoscale metrics, thresholds, and configuration details that are product-specific deployment behavior rather than generic scaling concepts. |
 | [Azure SignalR Service deployment - ARM template](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-quickstart-azure-signalr-service-arm-template) | deployment | 0.65 | ARM template-based deployment of SignalR Service with resource definitions and parameters is concrete, product-specific deployment guidance. |
 | [Azure SignalR Service deployment - Bicep](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-quickstart-azure-signalr-service-bicep) | deployment | 0.65 | Shows how to deploy SignalR via Bicep with Azure CLI/PowerShell; Bicep resource definitions and deployment specifics are product- and platform-specific deployment knowledge. |
 | [Build a serverless real-time app with authentication](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-tutorial-authenticate-azure-functions) | security | 0.65 | Focuses on authenticating SignalR clients via Functions bindings; contains product-specific auth configuration patterns beyond generic security concepts. |
-| [Client negotiation](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-concept-client-negotiation) | configuration | 0.65 | Describes negotiation protocols and ways to customize negotiation endpoints; these are product-specific configuration behaviors. |
 | [Custom domain](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-custom-domain) | configuration | 0.65 | Custom domain setup for SignalR involves specific resource settings (hostnames, certificates, bindings) that are product-specific configuration details. |
 | [Monitor SignalR Service](https://learn.microsoft.com/en-us/azure/azure-signalr/monitor-signalr) | configuration | 0.65 | Monitoring article for a specific service usually lists SignalR-specific metrics, log categories, and configuration options in Azure Monitor, which are product-specific settings. |
 | [Performance considerations](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-concept-performance) | limits-quotas | 0.65 | Performance guide and benchmarks typically include concrete throughput, connection, and latency numbers used for capacity planning. |

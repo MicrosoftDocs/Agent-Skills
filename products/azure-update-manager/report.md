@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
   deployment: 'Deploying and managing Automanage/Update Manager at scale: onboarding
     VMs/Arc, moving configs/VMs across regions, upgrading/repairing setups, enabling
@@ -18,23 +18,24 @@ category_descriptions:
   configuration: 'Configuring Azure Update Manager: profiles, scopes, schedules, alerts,
     ESU, client settings, data collection, Resource Graph, policy-based assessments,
     and pre/post maintenance events.'
-  limits-quotas: OS, region, image, and workload support limits for Update Manager,
-    including supported update sources/types, change tracking matrix, and unsupported
-    scenarios.
+  limits-quotas: 'Limits, regions, and constraints for Update Manager: supported/unsupported
+    workloads, Change Tracking limits, regional availability, and handling customized
+    VM images.'
   decision-making: Planning patch strategies across subscriptions and guidance for
     migrating patch management from Configuration Manager to Azure Update Manager
 skill_description: Expert knowledge for Azure Update Manager development including
   troubleshooting, best practices, decision making, limits & quotas, security, configuration,
-  integrations & coding patterns, and deployment. Use when onboarding VMs/Arc, configuring
-  update schedules/ESU, automating via SDK/REST, or migrating from ConfigMgr, and
+  integrations & coding patterns, and deployment. Use when configuring VM/Arc patch
+  schedules, Automanage profiles, ESU, RBAC access, or SDK/REST integrations, and
   other Azure Update Manager related development tasks. Not for Azure Automation (use
-  azure-automation), Azure Monitor (use azure-monitor), Azure Policy (use azure-policy),
-  Azure Site Recovery (use azure-site-recovery).
-use_when: Use when onboarding VMs/Arc, configuring update schedules/ESU, automating
-  via SDK/REST, or migrating from ConfigMgr, and other Azure Update Manager related
-  development tasks.
-confusable_not_for: Not for Azure Automation (use azure-automation), Azure Monitor
-  (use azure-monitor), Azure Policy (use azure-policy), Azure Site Recovery (use azure-site-recovery).
+  azure-automation), Azure Policy (use azure-policy), Azure Monitor (use azure-monitor),
+  Azure Resource Manager (use azure-resource-manager).
+use_when: Use when configuring VM/Arc patch schedules, Automanage profiles, ESU, RBAC
+  access, or SDK/REST integrations, and other Azure Update Manager related development
+  tasks.
+confusable_not_for: Not for Azure Automation (use azure-automation), Azure Policy
+  (use azure-policy), Azure Monitor (use azure-monitor), Azure Resource Manager (use
+  azure-resource-manager).
 ---
 # Azure Update Manager Crawl Report
 
@@ -48,8 +49,8 @@ confusable_not_for: Not for Azure Automation (use azure-automation), Azure Monit
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 85
+- **Updated Pages**: 1
+- **Unchanged**: 84
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-update-manager/azure-update-manager.csv`
 
@@ -69,6 +70,11 @@ confusable_not_for: Not for Azure Automation (use azure-automation), Azure Monit
 
 ## Changes
 
+### Updated Pages
+
+- [Support matrix for Azure Change Tracking and Inventory](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/change-tracking-inventory-support-matrix)
+  - Updated: 2026-01-10T06:10:00.000Z → 2026-12-07T12:40:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
@@ -76,8 +82,8 @@ confusable_not_for: Not for Azure Automation (use azure-automation), Azure Monit
 | [Troubleshoot issues](https://learn.microsoft.com/en-us/azure/update-manager/troubleshoot) | troubleshooting | 0.90 | The page is a troubleshooting guide for Azure Update Manager, describing specific errors that can occur during deployment or use, along with how to resolve them and known issues/limitations. This matches the troubleshooting category, which is defined by symptom → cause → solution mappings and product-specific error details. |
 | [Troubleshoot onboarding errors](https://learn.microsoft.com/en-us/azure/automanage/common-errors) | troubleshooting | 0.85 | Explicit troubleshooting article for onboarding; will map specific errors and causes to mitigation steps, matching troubleshooting criteria. |
 | [Roles and Permissions](https://learn.microsoft.com/en-us/azure/update-manager/roles-permissions) | security | 0.80 | Roles and permissions article will list specific Azure RBAC role names and required actions/scopes for Update Manager, which is product-specific security configuration. |
-| [Support matrix for Azure Change Tracking and Inventory](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/change-tracking-inventory-support-matrix) | limits-quotas | 0.80 | Support matrix and limitations article will list supported regions, OS versions, and specific constraints, matching limits-quotas criteria. |
 | [Azure Change Tracking and Inventory release notes](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/extension-version-details) | troubleshooting | 0.78 | The page is a release-notes/known-issues document for the Azure Change Tracking and Inventory extensions. Such pages typically list specific extension versions, known issues, and their workarounds or fixes, which map symptoms to causes and resolutions. This is product- and version-specific expert knowledge that an LLM would not know from training and fits the troubleshooting category best. |
+| [Support matrix for Azure Change Tracking and Inventory](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/change-tracking-inventory-support-matrix) | limits-quotas | 0.78 | A 'support matrix' for Change Tracking and Inventory typically lists supported/unsupported scenarios, regions, and limitations per environment/agent, often with explicit constraints (for example, which OS versions, regions, and agent types are supported or not). These product-specific support and limitation details are not generally known from training and map best to limits-quotas, as they define what is allowed or restricted for this service across platforms and regions. |
 | [Create Data Collection Rule](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/create-data-collection-rule) | configuration | 0.75 | Creating DCRs includes parameter names, formats, and allowed values for Change Tracking, which are detailed configuration options. |
 | [Manage updates for Arc-enabled servers using REST API](https://learn.microsoft.com/en-us/azure/update-manager/manage-arc-enabled-servers-programmatically) | integrations | 0.75 | Covers REST API usage for Arc-enabled servers with Update Manager, including product-specific endpoints and parameters. |
 | [Manage updates for Azure VMs using REST API](https://learn.microsoft.com/en-us/azure/update-manager/manage-vms-programmatically) | integrations | 0.75 | Shows how to call Update Manager via REST for Azure VMs, including specific API endpoints, parameters, and request/response schemas unique to this service. |

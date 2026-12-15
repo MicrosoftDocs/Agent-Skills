@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-18'
+generated_at: '2026-12-15'
 category_descriptions:
   configuration: 'Configuring Stream Analytics jobs: inputs, outputs (Cosmos DB, SQL,
     Event Hubs, Kafka, Power BI, Delta Lake, etc.), autoscale, ordering, error handling,
@@ -50,13 +50,13 @@ confusable_not_for: Not for Azure Data Explorer (use azure-data-explorer), Azure
 - **Total Pages**: 164
 - **Fetched**: 164
 - **Fetch Failed**: 0
-- **Classified**: 109
-- **Unclassified**: 55
+- **Classified**: 108
+- **Unclassified**: 56
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 164
+- **Updated Pages**: 1
+- **Unchanged**: 163
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-stream-analytics/azure-stream-analytics.csv`
 
@@ -71,11 +71,16 @@ confusable_not_for: Not for Azure Data Explorer (use azure-data-explorer), Azure
 | deployment | 11 | 6.7% |
 | integrations | 13 | 7.9% |
 | limits-quotas | 4 | 2.4% |
-| security | 17 | 10.4% |
+| security | 16 | 9.8% |
 | troubleshooting | 18 | 11.0% |
-| *(Unclassified)* | 55 | 33.5% |
+| *(Unclassified)* | 56 | 34.1% |
 
 ## Changes
+
+### Updated Pages
+
+- [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/stream-analytics/policy-reference)
+  - Updated: 2024-02-06T18:05:00.000Z → 2025-08-06T05:10:00.000Z
 
 ## Classified Pages
 
@@ -122,7 +127,6 @@ confusable_not_for: Not for Azure Data Explorer (use azure-data-explorer), Azure
 | [Autoscale jobs](https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-autoscale) | decision-making | 0.70 | Explains different scaling methods for Stream Analytics streaming units and how to use them to match job load. This is service-specific guidance for selecting scaling approaches and SU levels (a capacity/tier decision), aligning with decision-making. The focus is on choosing between scaling types rather than just listing limits or generic configuration. |
 | [Azure Blob Storage & Azure Data Lake Gen2](https://learn.microsoft.com/en-us/azure/stream-analytics/blob-output-managed-identity) | security | 0.70 | Covers using managed identities for Blob output, which typically includes specific role assignments (for example, Storage Blob Data Contributor), scope details, and portal/ARM configuration steps unique to Stream Analytics-to-Blob authentication. |
 | [Azure Cosmos DB output overview](https://learn.microsoft.com/en-us/azure/stream-analytics/azure-cosmos-db-output) | configuration | 0.70 | Output adapter page typically includes sink-specific property tables (e.g., account, key, collection, partition key, batching options) and constraints unique to Cosmos DB output, which are not generic knowledge. |
-| [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/stream-analytics/policy-reference) | security | 0.70 | Lists Azure Policy built-in definitions for Stream Analytics; these include specific policy names, effects, and scopes that are product-specific security/compliance configuration details. |
 | [Choose a job development tool](https://learn.microsoft.com/en-us/azure/stream-analytics/feature-comparison) | decision-making | 0.70 | Feature comparison between Azure portal and VS Code tools to help select a development environment; likely includes a comparison table of capabilities and scenarios, which is product-specific decision guidance. |
 | [Choose a streaming analytics technology](https://learn.microsoft.com/en-us/azure/stream-analytics/streaming-technologies) | decision-making | 0.70 | Explicitly helps decide between multiple Azure streaming technologies; such pages typically include comparison tables and scenario-based recommendations (e.g., when to use Stream Analytics vs. other services), which is product-specific decision guidance beyond generic concepts. |
 | [Common query patterns](https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-stream-analytics-query-patterns) | best-practices | 0.70 | The page describes concrete, product-specific query patterns (for example, how to structure Stream Analytics SQL for typical streaming scenarios) that go beyond generic SQL knowledge. These are actionable design and implementation patterns tailored to Azure Stream Analytics/Fabric Eventstream, fitting best under best-practices rather than generic architecture guidance. |
@@ -223,6 +227,7 @@ confusable_not_for: Not for Azure Data Explorer (use azure-data-explorer), Azure
 | [Write output data to delta table in ADLS Gen2](https://learn.microsoft.com/en-us/azure/stream-analytics/write-to-delta-table-adls-gen2) | 0.30 | Tutorial-style integration of Stream Analytics with Delta tables in ADLS Gen2; likely step-by-step job creation without detailed config parameter tables, limits, or product-specific troubleshooting mappings. |
 | [ARM template](https://learn.microsoft.com/en-us/azure/stream-analytics/quick-create-azure-resource-manager) | 0.20 | Quickstart ARM template for creating a Stream Analytics job; primarily a step-by-step tutorial without detailed configuration tables, limits, or product-specific best practices beyond generic ARM usage. |
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/stream-analytics/quick-create-azure-cli) | 0.20 | CLI quickstart for creating a job; mostly procedural commands without detailed option matrices or limits. |
+| [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/stream-analytics/policy-reference) | 0.20 | Index of built-in Azure Policy definitions for Stream Analytics without in-page policy details, limits, configuration parameters, or error mappings; links out to actual definitions in portal/GitHub. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/stream-analytics/stream-analytics-quick-create-portal) | 0.20 | Quickstart walkthrough for creating a job in the portal; mainly step-by-step instructions without detailed configuration tables or product-specific edge cases. |
 | [Bicep](https://learn.microsoft.com/en-us/azure/stream-analytics/quick-create-bicep) | 0.20 | Bicep quickstart for deploying a job; focuses on basic deployment example, not exhaustive configuration or constraints. |
 | [Build an End-to-End streaming application](https://learn.microsoft.com/en-us/azure/stream-analytics/quick-start-build-application) | 0.20 | Quickstart/tutorial for deploying a sample clickstream analyzer using scripts and GitHub. It’s primarily step-by-step deployment and usage guidance without detailed configuration tables, limits, error codes, or product-specific best-practice guidance. |

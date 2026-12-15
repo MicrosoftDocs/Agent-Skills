@@ -9,11 +9,11 @@ category_descriptions:
     and reliability issues.
   best-practices: 'Monitoring, securing, and tuning Azure Queue Storage: metrics/logging,
     alerts, encryption, access control, and performance/scalability patterns and checklists.'
-  limits-quotas: Scalability and size limits for Azure Queue Storage, including max
-    queues/messages, throughput, message size, and total storage constraints.
   integrations: Client library how-tos for using Azure Queue Storage with .NET, Java,
     JavaScript, Python, and PowerShell, including setup, auth, CRUD operations, and
     common coding patterns.
+  limits-quotas: Scalability and size limits for Azure Queue Storage, including max
+    queues/messages, throughput, message size, and total storage constraints.
 skill_description: Expert knowledge for Azure Queue Storage development including
   best practices, limits & quotas, security, configuration, and integrations & coding
   patterns. Use when configuring queue auth/encryption, monitoring metrics/logs, handling
@@ -30,43 +30,46 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 
 ## Summary
 
-- **Total Pages**: 25
-- **Fetched**: 25
+- **Total Pages**: 23
+- **Fetched**: 23
 - **Fetch Failed**: 0
-- **Classified**: 24
+- **Classified**: 22
 - **Unclassified**: 1
 
 ### Incremental Update
 - **New Pages**: 0
 - **Updated Pages**: 0
-- **Unchanged**: 25
-- **Deleted Pages**: 0
+- **Unchanged**: 23
+- **Deleted Pages**: 2
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-queue-storage/azure-queue-storage.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| best-practices | 3 | 12.0% |
-| configuration | 2 | 8.0% |
-| integrations | 6 | 24.0% |
-| limits-quotas | 2 | 8.0% |
-| security | 11 | 44.0% |
-| *(Unclassified)* | 1 | 4.0% |
+| best-practices | 2 | 8.7% |
+| configuration | 2 | 8.7% |
+| integrations | 6 | 26.1% |
+| limits-quotas | 1 | 4.3% |
+| security | 11 | 47.8% |
+| *(Unclassified)* | 1 | 4.3% |
 
 ## Changes
+
+### Deleted Pages
+
+- ~~Queue storage~~ (https://learn.microsoft.com/en-us/azure/storage/queues/scalability-targets)
+- ~~Performance and scalability checklist~~ (https://learn.microsoft.com/en-us/azure/storage/queues/storage-performance-checklist)
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Queue storage](https://learn.microsoft.com/en-us/azure/storage/queues/scalability-targets) | limits-quotas | 0.95 | This page documents precise scalability and performance targets for Azure Queue Storage (for example, maximum requests per second, bandwidth per storage account, and other numeric throughput constraints). These are product-specific limits and quotas that depend on tiers and are unlikely to be fully known from training data, matching the limits-quotas sub-skill definition. |
 | [Actions and attributes for conditions](https://learn.microsoft.com/en-us/azure/storage/queues/queues-auth-abac-attributes) | security | 0.90 | Reference for supported DataActions and attribute dictionaries for Queue Storage role assignment conditions; includes specific action names and attribute keys. |
 | [Example conditions](https://learn.microsoft.com/en-us/azure/storage/queues/queues-auth-abac-examples) | security | 0.90 | Provides concrete example expressions for role assignment conditions using request/resource/principal attributes, which are product-specific security patterns. |
 | [Manage access rights with Azure RBAC](https://learn.microsoft.com/en-us/azure/storage/queues/assign-azure-role-data-access) | security | 0.90 | Covers assigning built-in/custom Azure roles for Queue Storage, including specific role names and their permissions over queue data. |
 | [Authorize with Azure roles](https://learn.microsoft.com/en-us/azure/storage/queues/authorize-access-azure-active-directory) | security | 0.85 | Covers Microsoft Entra ID authorization for queues, including Azure RBAC usage and likely specific built-in roles and scopes for queue data access. |
 | [Authorize with conditions](https://learn.microsoft.com/en-us/azure/storage/queues/queues-auth-abac) | security | 0.85 | Describes Azure ABAC for Queue Storage with role assignment conditions and storage-specific attributes, which are detailed security configuration concepts. |
-| [Performance and scalability checklist](https://learn.microsoft.com/en-us/azure/storage/queues/storage-performance-checklist) | best-practices | 0.85 | Checklist of proven practices for Queue Storage performance, likely including concrete configuration patterns and usage recommendations tied to scalability targets. |
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/storage/queues/authorize-data-operations-cli) | security | 0.80 | Describes CLI extensions and flags for choosing Entra ID, account keys, or SAS for queue data operations, including product-specific auth options. |
 | [Configure client-side encryption](https://learn.microsoft.com/en-us/azure/storage/queues/client-side-encryption) | security | 0.80 | Explains client-side encryption behavior in .NET/Python Queue Storage libraries and integration with Key Vault, including product-specific encryption settings. |
 | [PowerShell](https://learn.microsoft.com/en-us/azure/storage/queues/authorize-data-operations-powershell) | security | 0.80 | Details PowerShell extensions for Queue Storage, including how Entra tokens are used and which roles/permissions are required for data operations. |

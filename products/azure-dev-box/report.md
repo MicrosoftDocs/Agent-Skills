@@ -1,21 +1,23 @@
 ---
-generated_at: '2026-09-20'
+generated_at: '2026-12-15'
 category_descriptions:
   best-practices: Guidance on building efficient Dev Box images, including structuring
     image definitions and pre-warming Visual Studio caches to speed up developer environments.
-  decision-making: Planning Dev Box deployments (architecture, sizing, governance)
-    and strategies for decommissioning/retiring Dev Box environments safely and efficiently.
+  decision-making: Guidance on planning Dev Box deployments, sizing and architecture,
+    and how to evaluate and transition workloads from Microsoft Dev Box to Windows
+    365.
   configuration: 'Configuring Dev Box infrastructure: networking, images, catalogs,
     policies, schedules (stop/hibernate/autodelete), pools/projects/dev centers, and
     monitoring/log schemas.'
   security: 'Securing Dev Box access and sessions: RBAC roles, guest access, SSO,
     API auth, Key Vault/service principals, Intune Conditional Access and Endpoint
     Privilege Management.'
+  limits-quotas: Managing Dev Box usage limits, quotas, and core caps, requesting
+    quota increases, and setting per-user Dev Box limits to control resource use and
+    costs.
   deployment: Planning and rolling out Dev Box environments, including architecture
     and configuration, plus guidance for moving Dev Box pools and individual boxes
     between Azure regions.
-  limits-quotas: 'Managing Dev Box capacity: requesting quota/core limit increases
-    and configuring per-user Dev Box limits to control usage and costs.'
   troubleshooting: Diagnosing and fixing Dev Box connectivity issues, image validation
     errors, stale/inaccessible boxes, using Troubleshoot & Repair, and monitoring
     via Azure Monitor logs.
@@ -23,16 +25,17 @@ category_descriptions:
     setup, authentication, and remote development workflow configuration.
 skill_description: Expert knowledge for Azure Dev Box development including troubleshooting,
   best practices, decision making, limits & quotas, security, configuration, integrations
-  & coding patterns, and deployment. Use when designing Dev Box images, configuring
-  pools/catalogs, securing access (RBAC/SSO), managing quotas, or fixing connectivity,
-  and other Azure Dev Box related development tasks. Not for Azure DevTest Labs (use
-  azure-devtest-labs), Azure Virtual Machines (use azure-virtual-machines), Azure
-  Virtual Desktop (use azure-virtual-desktop).
-use_when: Use when designing Dev Box images, configuring pools/catalogs, securing
-  access (RBAC/SSO), managing quotas, or fixing connectivity, and other Azure Dev
-  Box related development tasks.
-confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure Virtual
-  Machines (use azure-virtual-machines), Azure Virtual Desktop (use azure-virtual-desktop).
+  & coding patterns, and deployment. Use when configuring Dev Box images/catalogs,
+  RBAC/SSO access, usage quotas, region moves, or VS Code dev tunnels, and other Azure
+  Dev Box related development tasks. Not for Azure Virtual Machines (use azure-virtual-machines),
+  Azure DevTest Labs (use azure-devtest-labs), Azure Lab Services (use azure-lab-services),
+  Azure Virtual Desktop (use azure-virtual-desktop).
+use_when: Use when configuring Dev Box images/catalogs, RBAC/SSO access, usage quotas,
+  region moves, or VS Code dev tunnels, and other Azure Dev Box related development
+  tasks.
+confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines), Azure
+  DevTest Labs (use azure-devtest-labs), Azure Lab Services (use azure-lab-services),
+  Azure Virtual Desktop (use azure-virtual-desktop).
 ---
 # Azure Dev Box Crawl Report
 
@@ -41,13 +44,13 @@ confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure V
 - **Total Pages**: 65
 - **Fetched**: 65
 - **Fetch Failed**: 0
-- **Classified**: 44
-- **Unclassified**: 21
+- **Classified**: 45
+- **Unclassified**: 20
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 65
+- **Updated Pages**: 2
+- **Unchanged**: 63
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-dev-box/azure-dev-box.csv`
 
@@ -60,12 +63,19 @@ confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure V
 | decision-making | 2 | 3.1% |
 | deployment | 1 | 1.5% |
 | integrations | 1 | 1.5% |
-| limits-quotas | 2 | 3.1% |
+| limits-quotas | 3 | 4.6% |
 | security | 8 | 12.3% |
 | troubleshooting | 6 | 9.2% |
-| *(Unclassified)* | 21 | 32.3% |
+| *(Unclassified)* | 20 | 30.8% |
 
 ## Changes
+
+### Updated Pages
+
+- [FAQ](https://learn.microsoft.com/en-us/azure/dev-box/dev-box-faq)
+  - Updated: 2026-09-14T17:12:00.000Z → 2026-11-26T06:13:00.000Z
+- [Microsoft Dev Box retirement guide](https://learn.microsoft.com/en-us/azure/dev-box/dev-box-retirement-guide)
+  - Updated: 2026-09-14T17:12:00.000Z → 2026-11-30T23:13:00.000Z
 
 ## Classified Pages
 
@@ -97,6 +107,7 @@ confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure V
 | [Configure user customizations](https://learn.microsoft.com/en-us/azure/dev-box/how-to-configure-user-customizations) | configuration | 0.75 | Covers schema/structure and validation of user customization files, including VS Code integration; product-specific configuration details. |
 | [Manage network connections](https://learn.microsoft.com/en-us/azure/dev-box/how-to-configure-network-connections) | configuration | 0.75 | Explains configuring network connections, region selection, and on-premises connectivity; includes specific Dev Box network settings. |
 | [Resolve dev box connectivity issues](https://learn.microsoft.com/en-us/azure/dev-box/how-to-resolve-dev-box-connectivity-issues) | troubleshooting | 0.75 | Step-by-step troubleshooting guide for Dev Box connection failures, sign-in issues, disconnections, and latency; likely organized by symptom→cause→solution with product-specific diagnostics and remedies. |
+| [Microsoft Dev Box retirement guide](https://learn.microsoft.com/en-us/azure/dev-box/dev-box-retirement-guide) | decision-making | 0.72 | The page provides product-specific retirement timelines with exact UTC dates and times, clarifies which related services are or aren't retiring, and offers guidance on evaluating Windows 365 and planning migration. This is specialized decision guidance about when and how to move workloads, rather than generic concepts, fitting the decision-making sub-skill. |
 | [Automatically repair connectivity issues](https://learn.microsoft.com/en-us/azure/dev-box/how-to-troubleshoot-repair-dev-box) | troubleshooting | 0.70 | Focused on diagnosing and resolving Dev Box connectivity issues using a specific Troubleshoot & Repair tool tied to Azure infrastructure; likely includes product-specific steps, checks, and resolutions not generally known. |
 | [Configure Dev Box Hibernation](https://learn.microsoft.com/en-us/azure/dev-box/how-to-configure-dev-box-hibernation) | configuration | 0.70 | Explains configuring hibernation at image/definition levels and automation; likely includes specific settings and allowed values for hibernation behavior. |
 | [Configure Visual Studio caches](https://learn.microsoft.com/en-us/azure/dev-box/how-to-generate-visual-studio-caches) | best-practices | 0.70 | Describes using VS 17.8 precaching with Dev Box images, including concrete steps and product-specific optimization patterns. |
@@ -104,10 +115,10 @@ confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure V
 | [Configure virtual switch](https://learn.microsoft.com/en-us/azure/dev-box/how-to-connect-dev-box-virtual-switch) | configuration | 0.70 | Explains using nested virtualization and virtual switches, including the default switch and creating additional switches; product-specific networking configuration details. |
 | [Connect to a dev box with a dev tunnel](https://learn.microsoft.com/en-us/azure/dev-box/how-to-set-up-dev-tunnels) | integrations | 0.70 | Integration article between Dev Box and VS Code, including enabling tunnels and extension configuration—contains product-specific integration parameters and steps. |
 | [Delete unused dev boxes](https://learn.microsoft.com/en-us/azure/dev-box/how-to-auto-delete-dev-box) | configuration | 0.70 | Describes enabling and configuring auto-delete with specific settings and behavior for unused Dev Boxes; product-specific lifecycle configuration. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/dev-box/dev-box-faq) | limits-quotas | 0.70 | FAQ pages for managed services like Dev Box typically include concrete service constraints (for example, maximum number of dev boxes per user, region availability limits, storage or network caps, and policy-related limits). These are product-specific numeric limits and behavioral constraints that go beyond generic conceptual knowledge and match the limits-quotas criteria. |
 | [Manage a dev box pool](https://learn.microsoft.com/en-us/azure/dev-box/how-to-manage-dev-box-pools) | configuration | 0.70 | Pool management article with settings for images, networks, and hosting; includes Dev Box–specific configuration parameters. |
 | [Manage a dev box project](https://learn.microsoft.com/en-us/azure/dev-box/how-to-manage-dev-box-projects) | configuration | 0.70 | Project management article with pool configuration and cost control; includes Dev Box–specific project and pool settings. |
 | [Manage a dev center](https://learn.microsoft.com/en-us/azure/dev-box/how-to-manage-dev-center) | configuration | 0.70 | How-to for managing dev centers, including settings and user assignments; contains product-specific configuration options. |
-| [Microsoft Dev Box retirement guide](https://learn.microsoft.com/en-us/azure/dev-box/dev-box-retirement-guide) | decision-making | 0.70 | Retirement guide includes specific retirement dates/times, guidance to evaluate Windows 365, identify affected resources, and plan transition paths. This is product-specific decision guidance for migration/retirement, fitting decision-making. |
 | [Move dev box pools between regions](https://learn.microsoft.com/en-us/azure/dev-box/how-to-move-dev-box-pool-region) | deployment | 0.70 | Covers region move operations, alignment with pool regions, and network connection changes; includes Dev Box–specific deployment/migration behavior. |
 | [Network requirements](https://learn.microsoft.com/en-us/azure/dev-box/concept-dev-box-network-requirements) | configuration | 0.70 | Networking requirements article typically includes specific ports, protocols, DNS/endpoints, and region constraints—product-specific configuration details. |
 | [Provision a Custom Image with Azure Image Builder](https://learn.microsoft.com/en-us/azure/dev-box/how-to-customize-devbox-azure-image-builder) | configuration | 0.70 | Shows how to author an Image Builder template and publish to Compute Gallery for Dev Box; includes template parameters and Dev Box–specific image usage. |
@@ -131,7 +142,6 @@ confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure V
 | [Hibernate your Dev Box](https://learn.microsoft.com/en-us/azure/dev-box/how-to-hibernate-your-dev-box) | 0.40 | Procedural how-to for hibernating Dev Boxes via portal/CLI; no specific limits, quotas, config tables, or product-unique edge cases beyond generic behavior. |
 | [Connect physical devices to a dev box](https://learn.microsoft.com/en-us/azure/dev-box/how-to-connect-devices-to-dev-box) | 0.35 | Step-by-step tutorial for connecting Android devices; likely generic device connection steps rather than product-specific configuration tables or limits. |
 | [Architecture and key concepts](https://learn.microsoft.com/en-us/azure/dev-box/concept-dev-box-architecture) | 0.30 | Conceptual architecture overview; describes components and relationships but not detailed decision matrices or numeric thresholds. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/dev-box/dev-box-faq) | 0.30 | FAQ page likely mixes conceptual and high-level operational Q&A without structured limits, configuration tables, or detailed error-to-solution mappings; not clearly focused on any single expert sub-skill type as defined. |
 | [Get support for Microsoft Dev Box](https://learn.microsoft.com/en-us/azure/dev-box/how-to-get-help) | 0.30 | Support-channel guidance and escalation paths; process/contacts rather than technical configuration, limits, or troubleshooting details. |
 | [Set up Dev Box service (ARM template)](https://learn.microsoft.com/en-us/azure/dev-box/quickstart-configure-dev-box-arm-template) | 0.30 | Quickstart using an ARM template is primarily step-by-step setup; summary does not indicate detailed configuration tables, parameter ranges, or other expert-only configuration references. |
 | [Tutorial: Get started with the Dev Box MCP Server](https://learn.microsoft.com/en-us/azure/dev-box/tutorial-get-started-dev-box-mcp-server) | 0.30 | Tutorial-style usage of Dev Box MCP Server with natural language operations; likely step-by-step but not focused on configuration tables, limits, or error-code-based troubleshooting. |

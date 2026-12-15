@@ -1,6 +1,6 @@
 ---
 name: azure-table-storage
-description: Expert knowledge for Azure Table Storage development including best practices, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when configuring Entra/RBAC access, enabling metrics/logs, planning partition throughput, designing schemas, or scripting PowerShell ops, and other Azure Table Storage related development tasks. Not for Azure Cosmos DB (use azure-cosmos-db), Azure Blob Storage (use azure-blob-storage), Azure Queue Storage (use azure-queue-storage), Azure Files (use azure-files).
+description: Expert knowledge for Azure Table Storage development including architecture & design patterns, security, configuration, and integrations & coding patterns. Use when securing Table Storage with Entra ID/RBAC, enabling metrics/logs, designing keys, or scripting via PowerShell, and other Azure Table Storage related development tasks. Not for Azure Cosmos DB (use azure-cosmos-db), Azure Blob Storage (use azure-blob-storage), Azure Queue Storage (use azure-queue-storage), Azure Files (use azure-files).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
   generated_at: "2026-11-01"
@@ -8,7 +8,7 @@ metadata:
 ---
 # Azure Table Storage Skill
 
-This skill provides expert guidance for Azure Table Storage. Covers best practices, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. It combines local quick-reference content with remote documentation fetching capabilities.
+This skill provides expert guidance for Azure Table Storage. Covers architecture & design patterns, security, configuration, and integrations & coding patterns. It combines local quick-reference content with remote documentation fetching capabilities.
 
 ## How to Use This Skill
 
@@ -24,17 +24,10 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Best Practices | L34-L38 | Guidance on designing scalable table schemas, partition/row key strategies, throughput optimization, and performance tuning patterns for Azure Table storage. |
-| Architecture & Design Patterns | L39-L48 | Designing Azure Table Storage schemas: partition/row key strategies, query-optimized models, handling relationships, efficient updates, and common design patterns/anti-patterns. |
-| Limits & Quotas | L49-L53 | Scalability limits, throughput targets, and performance constraints for Azure Table Storage, including partition key design, request rates, and capacity planning. |
-| Security | L54-L60 | Configuring Azure Table Storage security: using Microsoft Entra ID, assigning RBAC roles, and applying best practices for access control and data protection. |
-| Configuration | L61-L65 | Metrics and logging for Azure Table Storage: available metrics, diagnostic logs, how to enable/interpret them, and using monitoring tools to track performance and issues. |
-| Integrations & Coding Patterns | L66-L69 | Using Azure PowerShell to manage Table storage: create/delete tables, insert/query/update/delete entities, and script common data operations. |
-
-### Best Practices
-| Topic | URL |
-|-------|-----|
-| Apply performance and scalability best practices for Azure Table storage | https://learn.microsoft.com/en-us/azure/storage/tables/storage-performance-checklist |
+| Architecture & Design Patterns | L32-L41 | Designing Azure Table Storage schemas: partition/row key strategies, query-optimized models, handling relationships, efficient updates, and common design patterns/anti-patterns. |
+| Security | L42-L48 | Configuring Azure Table Storage security: using Microsoft Entra ID, assigning RBAC roles, and applying best practices for access control and data protection. |
+| Configuration | L49-L53 | Metrics and logging for Azure Table Storage: available metrics, diagnostic logs, how to enable/interpret them, and using monitoring tools to track performance and issues. |
+| Integrations & Coding Patterns | L54-L57 | Using Azure PowerShell to manage Table storage: create/delete tables, insert/query/update/delete entities, and script common data operations. |
 
 ### Architecture & Design Patterns
 | Topic | URL |
@@ -45,11 +38,6 @@ This skill requires **network access** to fetch documentation content:
 | Apply Azure Table storage design guidelines for efficient access | https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-design-guidelines |
 | Model relationships in Azure Table storage designs | https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-design-modeling |
 | Use Azure Table storage design and anti-patterns effectively | https://learn.microsoft.com/en-us/azure/storage/tables/table-storage-design-patterns |
-
-### Limits & Quotas
-| Topic | URL |
-|-------|-----|
-| Azure Table storage scalability and performance limits | https://learn.microsoft.com/en-us/azure/storage/tables/scalability-targets |
 
 ### Security
 | Topic | URL |

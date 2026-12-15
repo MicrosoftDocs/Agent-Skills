@@ -1,82 +1,98 @@
 ---
-generated_at: '2026-10-25'
+generated_at: '2026-12-15'
 category_descriptions:
-  decision-making: Guidance for choosing Azure SQL options and pricing, comparing
-    SQL VMs vs Managed Instance, planning migrations (including Db2), HADR choices,
-    regional feature support, and SQL VM licensing/AHB.
-  troubleshooting: 'Diagnosing and fixing Azure SQL and SQL Server on Azure VM issues:
-    connectivity, performance, capacity, memory, transaction log full, geo-replication
-    lag, I/O throttling, and IaaS agent problems.'
-  architecture-patterns: 'High-level designs and patterns for SQL Server on Azure
-    VMs: connectivity, Always On availability groups, failover cluster instances,
-    and Windows Server Failover Clustering setup.'
+  troubleshooting: 'Diagnosing and fixing Azure SQL and SQL Server VM issues: capacity,
+    performance, connectivity, geo‑replication, memory, transaction logs, I/O throttling,
+    and IaaS Agent extension problems.'
   limits-quotas: Info on Azure SQL capacity limits, DTU benchmark behavior, regional
     feature availability, and how to request quota increases for databases and managed
     instances
-  configuration: 'Configuring SQL Server/Managed Instance on Azure VMs: HA/DR (AGs,
-    FCIs, listeners, load balancers), storage and backup layout, IaaS Agent, performance/monitoring,
-    and deployment options.'
+  configuration: 'Configuring SQL Server/SQL MI/SQL DB on Azure VMs: deployment, storage,
+    clustering (AG/FCI), load balancers/listeners, backups, monitoring, and SQL IaaS
+    Agent settings.'
   best-practices: 'Best practices for SQL Server on Azure VMs: sizing, storage, tempdb,
     performance tuning, baselines, HADR/FCI with DNN, backups/restores, and planned
     maintenance preparation.'
   security: 'Securing SQL Server on Azure VMs: policies, TLS cert rotation, Key Vault/EKM,
     managed identities, Entra auth, Extended Security Updates, hardening guidance,
     and confidential VM deployment.'
-  deployment: Deploying and migrating SQL Server on Azure VMs, including Always On/FCI
-    availability groups (single/multi-subnet, cross-region), regional moves, Ultra
-    Disk, and Confidential VM setups.
+  deployment: Deploying and migrating SQL Server VMs and Always On availability groups
+    across subnets/regions, including prerequisites, cross-region configs, and disk/FCI
+    migration.
+  decision-making: Guidance for choosing Azure SQL options and pricing, comparing
+    SQL VMs vs Managed Instance, planning migrations (including Db2), HADR choices,
+    regional feature support, and SQL VM licensing/AHB.
+  architecture-patterns: 'High-level designs and patterns for SQL Server on Azure
+    VMs: connectivity, Always On availability groups, failover cluster instances,
+    and Windows Server Failover Clustering setup.'
   integrations: Querying SQL performance telemetry with KQL and configuring backups
     from SQL Server on Azure VMs to Blob Storage, including setups that use managed
     identities.
 skill_description: Expert knowledge for SQL Server on Azure Virtual Machines development
   including troubleshooting, best practices, decision making, architecture & design
   patterns, limits & quotas, security, configuration, integrations & coding patterns,
-  and deployment. Use when planning SQL VM vs Managed Instance, Always On/FCI HADR,
-  Azure storage/backup, Key Vault/MI auth, or KQL telemetry, and other SQL Server
-  on Azure Virtual Machines related development tasks. Not for Azure SQL Database
-  (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance),
-  Azure Virtual Machines (use azure-virtual-machines), SAP HANA on Azure Large Instances
-  (use azure-sap).
-use_when: Use when planning SQL VM vs Managed Instance, Always On/FCI HADR, Azure
-  storage/backup, Key Vault/MI auth, or KQL telemetry, and other SQL Server on Azure
-  Virtual Machines related development tasks.
+  and deployment. Use when configuring SQL Server VMs, Always On AG/FCI, SQL IaaS
+  Agent, Key Vault/MI auth, or Blob backup setups, and other SQL Server on Azure Virtual
+  Machines related development tasks. Not for Azure SQL Database (use azure-sql-database),
+  Azure SQL Managed Instance (use azure-sql-managed-instance), Azure Virtual Machines
+  (use azure-virtual-machines), Azure Virtual Machine Scale Sets (use azure-vm-scalesets).
+use_when: Use when configuring SQL Server VMs, Always On AG/FCI, SQL IaaS Agent, Key
+  Vault/MI auth, or Blob backup setups, and other SQL Server on Azure Virtual Machines
+  related development tasks.
 confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure SQL
   Managed Instance (use azure-sql-managed-instance), Azure Virtual Machines (use azure-virtual-machines),
-  SAP HANA on Azure Large Instances (use azure-sap).
+  Azure Virtual Machine Scale Sets (use azure-vm-scalesets).
 ---
 # SQL Server on Azure Virtual Machines Crawl Report
 
 ## Summary
 
-- **Total Pages**: 130
-- **Fetched**: 130
+- **Total Pages**: 129
+- **Fetched**: 129
 - **Fetch Failed**: 0
-- **Classified**: 102
-- **Unclassified**: 28
+- **Classified**: 100
+- **Unclassified**: 29
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 130
-- **Deleted Pages**: 0
+- **Updated Pages**: 5
+- **Unchanged**: 124
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sql-virtual-machines/azure-sql-virtual-machines.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 5 | 3.8% |
+| architecture-patterns | 4 | 3.1% |
 | best-practices | 11 | 8.5% |
-| configuration | 43 | 33.1% |
-| decision-making | 7 | 5.4% |
-| deployment | 14 | 10.8% |
-| integrations | 2 | 1.5% |
+| configuration | 43 | 33.3% |
+| decision-making | 6 | 4.7% |
+| deployment | 14 | 10.9% |
+| integrations | 2 | 1.6% |
 | limits-quotas | 1 | 0.8% |
-| security | 6 | 4.6% |
-| troubleshooting | 13 | 10.0% |
-| *(Unclassified)* | 28 | 21.5% |
+| security | 6 | 4.7% |
+| troubleshooting | 13 | 10.1% |
+| *(Unclassified)* | 29 | 22.5% |
 
 ## Changes
+
+### Updated Pages
+
+- [Gateway IP address updates](https://learn.microsoft.com/en-us/azure/azure-sql/database/connectivity-architecture?view=azuresql)
+  - Updated: 2026-02-26T23:41:00.000Z → 2026-11-24T18:40:00.000Z
+- [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql)
+  - Updated: 2026-09-29T05:53:00.000Z → 2026-11-02T08:00:00.000Z
+- [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/modifiable-configuration-reference?view=azuresql)
+  - Updated: 2026-08-10T08:00:00.000Z → 2026-12-07T08:00:00.000Z
+- [Known issues with Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/doc-changes-updates-known-issues?view=azuresql)
+  - Updated: 2026-10-12T08:00:00.000Z → 2026-12-11T08:00:00.000Z
+- [What is Azure SQL?](https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview?view=azuresql)
+  - Updated: 2026-03-11T08:00:00.000Z → 2026-11-16T08:00:00.000Z
+
+### Deleted Pages
+
+- ~~Azure SQL decision tree~~ (https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-decision-tree?view=azuresql)
 
 ## Classified Pages
 
@@ -89,15 +105,15 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Transaction log errors in Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/troubleshoot-transaction-log-errors-issues?view=azuresql-db) | troubleshooting | 0.86 | The page is organized around specific errors (9002, 40552) indicating a full transaction log in Azure SQL Database and provides product-specific causes and resolution steps. It maps symptoms (log full, specific error codes) to diagnosis and remediation actions unique to Azure SQL Database behavior, which qualifies as troubleshooting-focused expert knowledge. |
 | [Transaction log errors in Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/troubleshoot-transaction-log-errors-issues?view=azuresql-mi) | troubleshooting | 0.86 | The page targets Azure SQL Managed Instance and addresses specific transaction log full errors (9002, 40552), explaining their causes and how to resolve them in this particular platform. It follows a symptom → cause → solution structure with platform-specific guidance, which fits the troubleshooting sub-skill and contains expert operational knowledge. |
 | [Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/modifiable-configuration-reference?view=azuresql) | configuration | 0.85 | Explicit reference of which configuration settings are modifiable vs immutable, likely with setting names and constraints; this is detailed configuration knowledge unique to the product. |
-| [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/modifiable-configuration-reference?view=azuresql) | configuration | 0.85 | A modifiable configuration reference is a detailed list of configuration parameters, explicitly stating which are mutable vs immutable after creation. This is product-specific configuration knowledge, including setting names and allowed change behavior, which aligns with the configuration sub-skill and is not generally known from training. |
+| [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/modifiable-configuration-reference?view=azuresql) | configuration | 0.85 | The page explicitly lists which Azure SQL Managed Instance configuration settings are mutable vs immutable after creation. This is detailed, product-specific configuration knowledge (setting names, whether they can be changed, and implications) that LLMs won’t reliably know. It aligns with the configuration category, which covers specific settings and their allowed modification behavior. |
 | [Capacity errors during deployment](https://learn.microsoft.com/en-us/azure/azure-sql/capacity-errors-troubleshoot?view=azuresql) | troubleshooting | 0.80 | Guides diagnosis and resolution of capacity errors with specific error messages and recommended actions for SQL Database and Managed Instance. |
 | [Common connection issues](https://learn.microsoft.com/en-us/azure/azure-sql/database/troubleshoot-common-connectivity-issues?view=azuresql) | troubleshooting | 0.80 | The article explicitly focuses on preventing, diagnosing, and mitigating connection and transient errors, and will include specific error patterns, connection string options, retry logic settings, and symptom→cause→solution guidance unique to Azure SQL, which fits the troubleshooting category. |
 | [HADR configuration](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/hadr-cluster-best-practices?view=azuresql) | best-practices | 0.80 | Provides supported cluster configurations and best practices for AGs and FCIs on Azure VMs, including Azure-specific settings. |
+| [Known issues with Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/doc-changes-updates-known-issues?view=azuresql) | troubleshooting | 0.80 | The article enumerates current known issues for Azure SQL Managed Instance along with resolution dates or workarounds. This is symptom → workaround/resolution guidance that is time-sensitive and product-specific, fitting the troubleshooting category’s focus on known issues and their solutions. |
 | [Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/configure-azure-ad-authentication-for-sql-vm?view=azuresql) | security | 0.80 | Configuring Entra ID auth for SQL VMs requires specific roles, connection strings, and configuration steps that are product-specific security settings. |
 | [Troubleshoot out of memory errors](https://learn.microsoft.com/en-us/azure/azure-sql/database/troubleshoot-memory-errors-issues?view=azuresql) | troubleshooting | 0.80 | Focuses on out-of-memory errors with causes and remediation steps, including references to service objective limits. |
 | [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/monitoring-sql-managed-instance-azure-monitor-reference?view=azuresql) | configuration | 0.78 | A monitoring data reference page for Azure SQL Managed Instance typically enumerates all Azure Monitor metrics, diagnostic log categories, dimensions, and sometimes their units, aggregation types, and default collection behavior. This is product-specific reference information that an LLM is unlikely to fully memorize from training and is used to configure monitoring and alerting. It best fits the configuration sub-skill because it describes concrete monitoring configuration options and schema rather than general concepts. |
 | [Distributed network name (DNN)](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/failover-cluster-instance-distributed-network-name-dnn-configure?view=azuresql) | configuration | 0.78 | DNN setup for FCI requires specific cluster resource names and Azure networking parameters that are product-specific configuration details. |
-| [Known issues with Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/doc-changes-updates-known-issues?view=azuresql) | troubleshooting | 0.78 | Page lists current known issues for Azure SQL Managed Instance with specific symptoms and corresponding workarounds or resolutions, which are product-specific troubleshooting details not generally known from training. |
 | [Place tempdb on ephemeral storage](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/tempdb-ephemeral-storage?view=azuresql) | best-practices | 0.78 | The article provides product-specific, actionable guidance on configuring SQL Server tempdb and buffer pool extension to use Azure VM local SSD ephemeral storage, including concrete configuration steps and patterns unique to SQL Server on Azure VMs. This is implementation-focused best-practices content rather than generic concepts, but it does not primarily focus on limits, deployment matrices, or security settings. |
 | [SSL root certificate expiring](https://learn.microsoft.com/en-us/azure/azure-sql/updates/ssl-root-certificate-expiring?view=azuresql) | security | 0.78 | Details certificate authority changes and required client configuration updates to maintain secure connections, which are product-specific security settings. |
 | [Storage](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/performance-guidelines-best-practices-storage?view=azuresql) | best-practices | 0.78 | The page provides product-specific performance best practices for SQL Server on Azure VMs, including concrete recommendations on disk types, storage pool configurations, and caching strategies tailored to Azure infrastructure. These are actionable, implementation-focused guidelines rather than generic concepts, and include configuration details unique to SQL Server on Azure Virtual Machines. |
@@ -118,8 +134,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Azure Quickstart templates](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/availability-group-quickstart-template-configure?view=azuresql) | configuration | 0.70 | The page describes detailed, product-specific configuration steps for SQL Server Always On availability groups on Azure VMs using an Azure quickstart template, including cluster setup, listener configuration, and internal load balancer settings. These are concrete Azure/SQL VM configuration patterns that go beyond generic knowledge, but the summary doesn't indicate specific numeric limits or decision matrices, so configuration is the best fit. |
 | [Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-sql-database-azure-monitor-reference?view=azuresql) | configuration | 0.70 | Monitoring reference enumerates specific metric names, dimensions, and log categories used for Azure Monitor integration. |
 | [Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/region-availability?view=azuresql) | deployment | 0.70 | Centralized list of which Azure SQL Database features are available in which regions; effectively a region-support matrix, which is deployment-related expert knowledge not inferable from training alone. |
-| [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql) | deployment | 0.70 | Provides a region-by-feature availability matrix for Azure SQL Managed Instance, a deployment constraint reference that is highly specific and changes over time. |
-| [Azure SQL decision tree](https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-decision-tree?view=azuresql) | decision-making | 0.70 | Describes a decision tree in the Azure SQL hub specifically for selecting between Azure SQL Database, Managed Instance, and SQL Server on VM. This is explicit technology selection guidance and decision support, fitting the decision-making category even though the full tree content is hosted in the portal. |
+| [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql) | deployment | 0.70 | A centralized matrix of which Azure SQL Managed Instance features are available in each Azure region is highly product-specific and not generally known to LLMs. This is used for deployment and planning decisions (where you can deploy certain capabilities), matching the deployment category’s focus on platform/tier support matrices and region-specific constraints. |
 | [Azure Storage for backup](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/azure-storage-sql-server-backup-restore-use?view=azuresql) | integrations | 0.70 | Covers using Azure Storage with SQL Server BACKUP/RESTORE, including T-SQL/SMO usage and storage-specific parameters. |
 | [Azure shared disks](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/failover-cluster-instance-azure-shared-disks-manually-configure?view=azuresql) | configuration | 0.70 | Step-by-step manual configuration of a SQL Server failover cluster instance on Azure VMs with Azure Shared Disks will include product-specific settings (cluster, storage, networking, SQL configuration) and exact parameter names/values unique to this scenario, which an LLM is unlikely to know from training. |
 | [Backup and restore](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/backup-restore?view=azuresql) | best-practices | 0.70 | Provides product-specific guidance on backup/restore options and considerations unique to SQL Server on Azure VMs. |
@@ -137,7 +152,6 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [FAQ](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/linux/frequently-asked-questions-faq?view=azuresql) | troubleshooting | 0.70 | FAQ for SQL Server on Linux VMs on Azure generally documents specific platform behaviors, error conditions, support matrices (e.g., supported distros/versions), and configuration caveats for this scenario. These are framed as concrete questions and answers about problems and behaviors unique to SQL Server on Linux in Azure VMs, aligning with troubleshooting (symptom → explanation/solution) more than other categories. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/frequently-asked-questions-faq?view=azuresql) | troubleshooting | 0.70 | FAQ for SQL Server on Azure VMs typically includes concrete, product-specific Q&A such as exact error messages, supportability constraints, backup/HA behaviors, licensing nuances, and configuration gotchas unique to this offering. These are organized as symptom/issue questions with specific resolutions or clarifications that go beyond generic knowledge, fitting the troubleshooting pattern best among the available categories. |
 | [Failover cluster instance (FCI)](https://learn.microsoft.com/en-us/data-migration/sql-server/virtual-machines/failover-cluster-instance-migrate) | deployment | 0.70 | Lift-and-shift FCI migration describes Azure Migrate agent-based constraints, ordering, and cluster-specific deployment requirements. |
-| [Gateway IP address updates](https://learn.microsoft.com/en-us/azure/azure-sql/database/connectivity-architecture?view=azuresql) | architecture-patterns | 0.70 | Connectivity architecture for Azure SQL Database and SQL database in Fabric typically includes product-specific connection policies (default/proxy/redirect), behavior differences for clients inside vs. outside Azure, and how traffic is routed through gateways and load balancers. These are concrete, service-specific architectural patterns and decision points (for example, when to use each connection policy) that go beyond generic networking concepts and are unique to this product. |
 | [License model](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/licensing-model-azure-hybrid-benefit-ahb-change?view=azuresql) | decision-making | 0.70 | Describes how and when to change license model (PAYG vs BYOL), impacting cost and licensing strategy. |
 | [Load balancer - Azure PowerShell](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/availability-group-listener-powershell-configure?view=azuresql) | configuration | 0.70 | Uses PowerShell to configure LB and listeners with specific parameter names and values; detailed configuration knowledge. |
 | [Load balancer - Azure portal](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/availability-group-load-balancer-portal-configure?view=azuresql) | configuration | 0.70 | Listener and load balancer setup involves specific Azure LB settings (probes, rules, IPs) and AG configuration parameters. |
@@ -206,6 +220,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Unified inventory (preview)](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/unified-inventory-sql-vm?view=azuresql-vm) | 0.30 | Describes the unified inventory concept for SQL Server instances on Azure VMs and Arc-enabled machines; the summary indicates a conceptual/feature overview rather than detailed configuration parameters, limits, or troubleshooting mappings. |
 | [About Linux SQL Server VMs](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/linux/sql-server-on-linux-vm-what-is-iaas-overview?view=azuresql) | 0.20 | High-level overview of SQL Server on Azure Linux VMs and licensing/regions; no detailed limits, configuration tables, or product-specific patterns beyond what an LLM likely knows. |
 | [Connect to the Query editor (Classic)](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-portal-classic?view=azuresql) | 0.20 | Quickstart for using the Azure portal query editor (Classic) is primarily a step-by-step tutorial for connecting and running T-SQL. It does not focus on detailed configuration tables, limits, error-code mappings, or other expert-only data; it mainly covers basic usage that an LLM can infer from general product knowledge. |
+| [Gateway IP address updates](https://learn.microsoft.com/en-us/azure/azure-sql/database/connectivity-architecture?view=azuresql) | 0.20 | The page is a broad conceptual overview of connectivity architecture for Azure SQL Database and SQL database in Fabric. It explains components and how connections are routed but, based on the summary, does not emphasize specific numeric limits, configuration parameter tables, error codes, or decision matrices. It reads as architecture explanation rather than product-specific patterns with thresholds or detailed configuration values. |
 | [Portal](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-vm-create-portal-quickstart?view=azuresql) | 0.20 | Quickstart tutorial for creating a SQL Server VM in the Azure portal. These typically show step-by-step UI usage without detailed configuration matrices, limits, or error-code-based troubleshooting. |
 | [Request quota increases](https://learn.microsoft.com/en-us/azure/azure-sql/database/quota-increase-request?view=azuresql) | 0.20 | Page focuses on the process for submitting a support request to increase quotas, not on listing specific numeric limits, tier-specific quotas, or timeout values. It lacks detailed configuration parameters, decision matrices, or error-code-based troubleshooting, so none of the expert-knowledge sub-skill types apply. |
 | [What's new?](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/doc-changes-updates-release-notes-whats-new?view=azuresql) | 0.20 | Release notes / what's new summary for SQL Server on Azure VMs; based on the description it aggregates documentation changes and feature announcements without exposing concrete limits, configuration tables, error mappings, or other detailed expert-only data. |
@@ -215,5 +230,5 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Documentation](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/?view=azuresql) | 0.10 | High-level documentation hub for SQL Server on Azure VMs; primarily a navigation/overview page without specific limits, configs, or troubleshooting details. |
 | [Migrate to Azure SQL](https://learn.microsoft.com/en-us/azure/azure-sql/migration-guides/?view=azuresql) | 0.10 | Landing/navigation page that links to various migration guides; does not itself contain detailed migration decision matrices, limits, or configuration specifics. |
 | [SQL Server on Azure VMs](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/doc-changes-updates-release-notes-whats-new-archive?view=azuresql) | 0.10 | Archive of 'what's new' documentation changes for SQL Server on Azure VMs; primarily historical and navigational, not focused on limits, configuration tables, or troubleshooting mappings. |
-| [What is Azure SQL?](https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview?view=azuresql) | 0.10 | High-level overview of Azure SQL family (Database, Managed Instance, SQL Server on VM) without specific limits, configuration parameters, error codes, or decision matrices. |
+| [What is Azure SQL?](https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview?view=azuresql) | 0.10 | High-level overview of Azure SQL service family (Database, Managed Instance, SQL Server on VM) without specific limits, configuration parameters, error codes, or decision matrices. Primarily conceptual and marketing-style description, so it doesn't meet any sub-skill expert knowledge criteria. |
 | [What is a SQL Server VM?](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview?view=azuresql) | 0.10 | High-level overview of SQL Server on Azure VMs without specific limits, configuration tables, error codes, or decision matrices; primarily conceptual/introductory content. |

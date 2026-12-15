@@ -1,14 +1,14 @@
 ---
 name: azure-functions
-description: Expert knowledge for Azure Functions development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building trigger/binding workflows, VNet/managed identity access, CI/CD deployments, monitoring, or scaling, and other Azure Functions related development tasks. Not for Azure App Service (use azure-app-service), Azure Container Apps (use azure-container-apps), Azure Logic Apps (use azure-logic-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
+description: Expert knowledge for Azure Functions development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when wiring triggers/bindings, securing with managed identity/VNet, choosing plans, CI/CD deploying, or scaling limits, and other Azure Functions related development tasks. Not for Azure App Service (use azure-app-service), Azure Logic Apps (use azure-logic-apps), Azure Container Apps (use azure-container-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Functions Skill
 
-This skill provides expert guidance for Azure Functions. Covers troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. It combines local quick-reference content with remote documentation fetching capabilities.
+This skill provides expert guidance for Azure Functions. Covers troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. It combines local quick-reference content with remote documentation fetching capabilities.
 
 ## How to Use This Skill
 
@@ -24,14 +24,15 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L36-L73 | Diagnosing and fixing Azure Functions errors and warnings (AZFD/AZFW codes), including storage/config issues, runtime/version problems, networking, Core Tools, and language-specific (Node.js/Python) troubleshooting. |
-| Best Practices | L74-L91 | Best practices for performance, reliability, idempotency, DI, HttpClient, event processing, and memory/throughput optimization in .NET, Node.js, and Python Azure Functions |
-| Decision Making | L92-L115 | Guidance on choosing Functions hosting/scale/networking options, cost planning, AI integration, and step-by-step migrations (plans, runtimes, languages, extensions, AWS Lambda). |
-| Limits & Quotas | L116-L122 | Scaling limits, concurrency settings, target-based trigger scaling, and language/runtime support lifecycles for Azure Functions. |
-| Security | L123-L135 | Guides for securing Functions: encryption at rest, secure storage and keys, private access (VNet/private endpoints), managed identity for SQL, and App Service security features. |
-| Configuration | L136-L182 | Configuring Azure Functions behavior, bindings, triggers, networking, runtime versions, monitoring (App Insights/OpenTelemetry), local dev tools, and specialized hosted skills/workflows. |
-| Integrations & Coding Patterns | L183-L287 | Patterns and examples for wiring Functions to external systems (bindings, triggers, outputs), including Azure services, Dapr, MCP, OpenAI, messaging, storage, and language-specific integration code. |
-| Deployment | L288-L316 | Deploying and hosting Azure Functions: provisioning plans, CI/CD (GitHub/Azure Pipelines), slots, containers/Kubernetes, Flex migrations, language-specific deploy guides, and rollback/recovery. |
+| Troubleshooting | L37-L76 | Diagnosing and fixing Azure Functions errors (AZFD/AZFW codes), storage/config/runtime issues, extension/package problems, networking, and language-specific (Node.js/Python) troubleshooting. |
+| Best Practices | L77-L95 | Guidance on performance, reliability, error handling, retries, DI, idempotency, event processing, and language-specific (Node.js/Python/.NET) optimization patterns for Azure Functions |
+| Decision Making | L96-L122 | Guidance on choosing Functions hosting, scale, runtime, language, networking, AI/integration options, and detailed migration paths between plans, versions, and platforms like AWS Lambda. |
+| Architecture & Design Patterns | L123-L127 | Guidance on building event-driven workflows using Azure Functions “skills,” including orchestration patterns, integration with other services, and best practices for modular, scalable designs. |
+| Limits & Quotas | L128-L135 | Scaling limits, concurrency settings, target-based trigger scaling, and supported languages/versions for Azure Functions runtime and hosting. |
+| Security | L136-L148 | Securing Functions apps: encryption at rest, storage and access keys, secrets handling, private endpoints/VNets, App Service security, managed identity for SQL, and hosting secure remote MCP servers. |
+| Configuration | L149-L207 | Configuring Azure Functions apps: triggers/bindings, app/host settings, plans and networking, local/dev tooling, monitoring/telemetry, and hosted skills/MCP integration. |
+| Integrations & Coding Patterns | L208-L323 | Patterns and examples for wiring Functions to external systems: configuring triggers/bindings for data stores, messaging, AI/agents, MCP/Dapr, HTTP/APIs, and language-specific integration code. |
+| Deployment | L324-L351 | Deploying and updating Azure Functions: provisioning hosts, CI/CD (GitHub/Azure Pipelines), containers/Kubernetes, Flex/zone redundancy, migrations, and language-specific build/deploy guides. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -63,11 +64,13 @@ This skill requires **network access** to fetch documentation content:
 | Fix AZFW0111 missing Azure Functions worker package | https://learn.microsoft.com/en-us/azure/azure-functions/errors-diagnostics/msbuild-sdk-rules/azfw0111 |
 | Fix AZFW0001 invalid binding attributes in Functions | https://learn.microsoft.com/en-us/azure/azure-functions/errors-diagnostics/net-worker-rules/azfw0001 |
 | Handle errors and retries in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-error-pages |
-| Handle errors and retries in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-error-pages |
 | Monitor and troubleshoot Azure Functions hosted skills | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-monitor-troubleshoot |
 | Resolve common Azure Functions networking issues | https://learn.microsoft.com/en-us/azure/azure-functions/functions-networking-faq |
 | Troubleshoot Node.js Azure Functions runtime issues | https://learn.microsoft.com/en-us/azure/azure-functions/functions-node-troubleshoot |
 | Fix 'Azure Functions Runtime is unreachable' storage errors | https://learn.microsoft.com/en-us/azure/azure-functions/functions-recover-storage-account |
+| Validate connectors and MCP contracts for skills | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-connector-validate |
+| Diagnose Azure Functions runtime and deployment issues | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-diagnostics |
+| Run local Azure Functions project health checks | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-doctor |
 | Diagnose and fix Python Azure Functions errors | https://learn.microsoft.com/en-us/azure/azure-functions/recover-python-functions |
 | Diagnose and fix Start/Stop VMs for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/start-stop-v2/troubleshoot |
 
@@ -76,14 +79,15 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Avoid async void in Azure Functions (AZF0001) | https://learn.microsoft.com/en-us/azure/azure-functions/errors-diagnostics/sdk-rules/azf0001 |
 | Optimize HttpClient usage in Functions (AZF0002) | https://learn.microsoft.com/en-us/azure/azure-functions/errors-diagnostics/sdk-rules/azf0002 |
-| Apply Azure Functions performance best practices | https://learn.microsoft.com/en-us/azure/azure-functions/functions-best-practices |
+| Apply Azure Functions performance and reliability best practices | https://learn.microsoft.com/en-us/azure/azure-functions/functions-best-practices |
+| Configure error handling and retry policies in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-error-pages |
 | Implement dependency injection in .NET Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-dotnet-dependency-injection |
+| Use Event Grid-based blob triggers for low-latency Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-event-grid-blob-trigger |
 | Evaluate Azure Functions hosted skills with Vally | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-evaluation |
 | Design idempotent Azure Functions for duplicate events | https://learn.microsoft.com/en-us/azure/azure-functions/functions-idempotent |
-| Implement Node.js Azure Functions with v3/v4 models | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
-| Implement Azure Functions with Node.js programming model | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
-| Implement Azure Functions with Node.js programming model | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
+| Develop Azure Functions with Node.js and TypeScript | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
 | Implement reliable event processing with Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reliable-event-processing |
+| Use Azure Functions best-practices review skill | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-best-practices |
 | Optimize Node.js Azure Functions performance and scaling | https://learn.microsoft.com/en-us/azure/azure-functions/node-scale-performance |
 | Optimize Azure Functions performance and reliability | https://learn.microsoft.com/en-us/azure/azure-functions/performance-reliability |
 | Profile and reduce memory usage in Python Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/python-memory-profiler-reference |
@@ -92,33 +96,42 @@ This skill requires **network access** to fetch documentation content:
 ### Decision Making
 | Topic | URL |
 |-------|-----|
-| Plan migration from legacy Azure Functions Consumption plan | https://learn.microsoft.com/en-us/azure/azure-functions/consumption-plan |
+| Plan migration from legacy Consumption to Flex | https://learn.microsoft.com/en-us/azure/azure-functions/consumption-plan |
+| Understand Linux container options for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/container-concepts |
 | Choose and use Azure Functions Dedicated hosting | https://learn.microsoft.com/en-us/azure/azure-functions/dedicated-plan |
-| Decide between in-process and isolated .NET Functions | https://learn.microsoft.com/en-us/azure/azure-functions/dotnet-isolated-in-process-differences |
-| Decide when to use Flex Consumption for Functions | https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan |
+| Compare .NET in-process vs isolated Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/dotnet-isolated-in-process-differences |
+| Select Azure Functions Flex Consumption hosting | https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan |
 | Select Azure integration and automation platforms | https://learn.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs |
 | Estimate and compare Azure Functions consumption plan costs | https://learn.microsoft.com/en-us/azure/azure-functions/functions-consumption-costs |
 | Choose Azure Container Apps hosting for Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting |
 | Choose AI integration options for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-ai-enabled-apps |
 | Choose Azure Functions networking options | https://learn.microsoft.com/en-us/azure/azure-functions/functions-networking-options |
-| Choose Azure Functions scale and hosting plans | https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale |
 | Choose Azure Functions hosting and scale options | https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale |
-| Choose and migrate Azure Functions runtime versions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-versions |
+| Choose Azure Functions hosting and scaling options | https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale |
+| Migrate local automation to Functions hosted skills | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-hosted-skills-migrate |
+| Choose the correct Azure Functions runtime version | https://learn.microsoft.com/en-us/azure/azure-functions/functions-versions |
 | Understand Azure Functions language support lifecycle | https://learn.microsoft.com/en-us/azure/azure-functions/language-support-policy |
 | Upgrade Azure Cosmos DB Functions extension from v3 to v4 | https://learn.microsoft.com/en-us/azure/azure-functions/migrate-cosmos-db-version-3-version-4 |
+| Migrate Go custom handlers to Functions Go worker | https://learn.microsoft.com/en-us/azure/azure-functions/migrate-custom-handlers-to-go |
 | Migrate C# Azure Functions from in-process to isolated | https://learn.microsoft.com/en-us/azure/azure-functions/migrate-dotnet-to-isolated-model |
 | Migrate Azure Functions Service Bus extension to v5 | https://learn.microsoft.com/en-us/azure/azure-functions/migrate-service-bus-version-4-version-5 |
-| Upgrade Azure Functions v1 apps to v4 runtime | https://learn.microsoft.com/en-us/azure/azure-functions/migrate-version-1-version-4 |
-| Plan migration from Azure Functions v3 to v4 runtime | https://learn.microsoft.com/en-us/azure/azure-functions/migrate-version-3-version-4 |
-| Plan and execute AWS Lambda to Azure Functions migration | https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-aws-lambda-to-azure-functions |
-| Plan Azure Functions storage usage by hosting plan | https://learn.microsoft.com/en-us/azure/azure-functions/storage-considerations |
+| Migrate Azure Functions apps from v1 to v4 | https://learn.microsoft.com/en-us/azure/azure-functions/migrate-version-1-version-4 |
+| Migrate Azure Functions apps from v3 to v4 | https://learn.microsoft.com/en-us/azure/azure-functions/migrate-version-3-version-4 |
+| Plan migration from AWS Lambda to Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-aws-lambda-to-azure-functions |
+| Plan and configure Azure Functions storage usage | https://learn.microsoft.com/en-us/azure/azure-functions/storage-considerations |
+
+### Architecture & Design Patterns
+| Topic | URL |
+|-------|-----|
+| Design event-driven workflows with Azure Functions hosted skills | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-scenarios |
 
 ### Limits & Quotas
 | Topic | URL |
 |-------|-----|
-| Understand event-driven scaling limits in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/event-driven-scaling |
+| Understand event-driven scaling limits for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/event-driven-scaling |
 | Configure concurrency behavior in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-concurrency |
 | Use target-based scaling for Azure Functions triggers | https://learn.microsoft.com/en-us/azure/azure-functions/functions-target-based-scaling |
+| Check language and version support for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/supported-languages |
 
 ### Security
 | Topic | URL |
@@ -127,10 +140,10 @@ This skill requires **network access** to fetch documentation content:
 | Use secured storage accounts with Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/configure-networking-how-to |
 | Handle AZFD0012 non-highly identifiable secret warnings | https://learn.microsoft.com/en-us/azure/azure-functions/errors-diagnostics/diagnostic-events/azfd0012 |
 | Manage Azure Functions access keys securely | https://learn.microsoft.com/en-us/azure/azure-functions/function-keys-how-to |
-| Restrict Azure Functions access using private site access | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-private-site-access |
-| Secure Azure Functions with VNet private endpoints | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-vnet |
-| Secure Azure Functions SQL access with managed identity | https://learn.microsoft.com/en-us/azure/azure-functions/functions-identity-access-azure-sql-with-managed-identity |
-| Securely host MCP servers on Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-tutorial |
+| Restrict Azure Functions access with private site | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-private-site-access |
+| Secure Azure Functions with private endpoints and VNets | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-vnet |
+| Secure Azure SQL bindings with managed identity | https://learn.microsoft.com/en-us/azure/azure-functions/functions-identity-access-azure-sql-with-managed-identity |
+| Host and secure remote MCP servers on Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-tutorial |
 | Secure Azure Functions with App Service features | https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts |
 
 ### Configuration
@@ -139,11 +152,11 @@ This skill requires **network access** to fetch documentation content:
 | Configure Application Insights monitoring for Functions | https://learn.microsoft.com/en-us/azure/azure-functions/configure-monitoring |
 | Disable and enable individual Azure Functions via settings | https://learn.microsoft.com/en-us/azure/azure-functions/disable-function |
 | Configure Azure Functions extension bundles for non-.NET apps | https://learn.microsoft.com/en-us/azure/azure-functions/extension-bundles |
-| Configure and manage Azure Functions Flex Consumption apps | https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-how-to |
+| Configure function apps on Flex Consumption plan | https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-how-to |
+| Use custom containers for Flex Consumption OS dependencies | https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-os-level-dependencies |
 | Configure agent bindings for Python Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings |
 | Configure Azure Functions app settings and environment variables | https://learn.microsoft.com/en-us/azure/azure-functions/functions-app-settings |
 | Configure Azure SQL trigger for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-azure-sql-trigger |
-| Configure Connector extension for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-connector |
 | Use Azure Cosmos DB output binding in Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cosmosdb-v2-output |
 | Configure Azure Cosmos DB trigger binding for Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cosmosdb-v2-trigger |
 | Configure Azure Event Hubs trigger bindings in Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-event-hubs-trigger |
@@ -154,30 +167,42 @@ This skill requires **network access** to fetch documentation content:
 | Configure and register Azure Functions binding extensions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-register |
 | Configure timer trigger schedules in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer |
 | Configure and use Azure Functions warmup trigger | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-warmup |
-| Use Azure Functions CLI and Core Tools locally | https://learn.microsoft.com/en-us/azure/azure-functions/functions-core-tools-reference |
-| Configure Azure Functions custom handlers | https://learn.microsoft.com/en-us/azure/azure-functions/functions-custom-handlers |
+| Use Azure Functions Core Tools and CLI locally | https://learn.microsoft.com/en-us/azure/azure-functions/functions-core-tools-reference |
+| Provision Azure Functions resources with Bicep | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-bicep |
+| Define Azure Functions resources with ARM templates | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-resource-manager |
+| Create Azure Functions infrastructure using Terraform | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-terraform |
 | Configure and run Azure Functions locally | https://learn.microsoft.com/en-us/azure/azure-functions/functions-develop-local |
-| Configure host.json settings for Azure Functions v2+ | https://learn.microsoft.com/en-us/azure/azure-functions/functions-host-json |
+| Configure host.json settings for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-host-json |
 | Configure host.json settings for Azure Functions 1.x | https://learn.microsoft.com/en-us/azure/azure-functions/functions-host-json-v1 |
+| Create Azure Functions hosted skills with an AI coding assistant | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-ai-coding-assistant |
+| Build and test hosted skills using the Azure Functions canvas | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-canvas |
 | Configure and develop Azure Functions hosted skills | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-developer-guide |
-| Configure dynamic workflows for Azure Functions hosted skills | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-dynamic-workflows |
-| Enable and run dynamic workflows in Azure Functions hosted skills | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-dynamic-workflows-how-to |
 | Configure Azure Functions hosted skills runtime | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-reference |
 | Configure Azure Functions app settings and behavior | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-azure-function-app-settings |
-| Configure NAT gateway for Azure Functions outbound IP | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-nat-gateway |
+| Configure NAT gateway outbound IP for Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-nat-gateway |
 | Configure Azure Functions Elastic Premium plan options | https://learn.microsoft.com/en-us/azure/azure-functions/functions-premium-plan |
+| Develop Azure Functions with Node.js triggers and bindings | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
+| Develop Azure Functions with Node.js triggers and bindings | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
 | Configure and code Azure Functions using PowerShell | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-powershell |
 | Configure and code Python-based Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python |
+| Use Azure Functions skills to assist coding agents | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills |
+| Reference shared Azure Functions runtime context | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-common |
+| Create and authorize Functions connector namespaces | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-connector-create |
+| Create Azure Functions projects and triggers via skill | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-create |
+| Collect Azure Functions app health and telemetry | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-health-status |
+| Inventory Azure Functions app configuration and hosting | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-inventory |
 | Manage inbound and outbound IPs for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/ip-addresses |
 | Configure remote service connections in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/manage-connections |
-| Configure OpenTelemetry distributed tracing for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/monitor-functions-opentelemetry-distributed-tracing |
+| Configure monitoring and diagnostics for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/monitor-functions |
 | Reference Azure Functions monitoring data schema | https://learn.microsoft.com/en-us/azure/azure-functions/monitor-functions-reference |
 | Configure OpenTelemetry export for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/opentelemetry-howto |
 | Register Azure Functions MCP servers in API Center | https://learn.microsoft.com/en-us/azure/azure-functions/register-mcp-server-api-center |
-| Configure self-hosted MCP servers on Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/self-hosted-mcp-servers |
+| Configure Azure Functions hosted skills and MCP tools | https://learn.microsoft.com/en-us/azure/azure-functions/scenario-hosted-skills |
+| Configure self-hosted remote MCP servers on Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/self-hosted-mcp-servers |
 | Configure Azure Functions runtime version pinning | https://learn.microsoft.com/en-us/azure/azure-functions/set-runtime-version |
 | Manage and monitor VMs with Start/Stop VMs v2 | https://learn.microsoft.com/en-us/azure/azure-functions/start-stop-v2/manage |
 | Configure and use streaming logs for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/streaming-logs |
+| Process images with FFmpeg on Azure Files in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/tutorial-ffmpeg-processing-azure-files |
 | Update language runtime versions for Azure Functions apps | https://learn.microsoft.com/en-us/azure/azure-functions/update-language-versions |
 
 ### Integrations & Coding Patterns
@@ -187,10 +212,14 @@ This skill requires **network access** to fetch documentation content:
 | Integrate Azure Functions into Aspire distributed apps | https://learn.microsoft.com/en-us/azure/azure-functions/aspire-integration |
 | Create Python worker extensions for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/develop-python-worker-extensions |
 | Configure Event Grid triggers and bindings in Functions | https://learn.microsoft.com/en-us/azure/azure-functions/event-grid-how-tos |
-| Use Azure SQL output bindings in Azure Functions (VS Code) | https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-azure-sql-vs-code |
-| Use Cosmos DB output bindings in Azure Functions (VS Code) | https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-cosmos-db-vs-code |
-| Add Azure Storage queue output binding in Visual Studio | https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs |
-| Configure Storage queue output binding in VS Code | https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code |
+| Configure Azure SQL Database output bindings in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-azure-sql-vs-code |
+| Configure Azure Cosmos DB output bindings in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-cosmos-db-vs-code |
+| Integrate Azure Functions with Azure Storage queues via CLI | https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-cli |
+| Connect C# functions to Azure Storage queues in Visual Studio | https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs |
+| Add Azure Storage queue output bindings in VS Code | https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code |
+| Invoke Microsoft Agent Framework from Python Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-agent-framework |
+| Use Microsoft Agent Framework in Durable Functions orchestrations | https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-agent-framework-durable |
+| Invoke GitHub Copilot SDK agents from Python Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-copilot-sdk |
 | Use Azure Data Explorer bindings with Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-azure-data-explorer |
 | Configure Azure Data Explorer input binding for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-azure-data-explorer-input |
 | Configure Azure Data Explorer output binding for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-azure-data-explorer-output |
@@ -204,12 +233,13 @@ This skill requires **network access** to fetch documentation content:
 | Configure Azure Cache for Redis input binding in Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cache-input |
 | Configure Azure Cache for Redis output binding in Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cache-output |
 | Use RedisListTrigger binding in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cache-trigger-redislist |
-| Use RedisPubSubTrigger binding in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cache-trigger-redispubsub |
+| Trigger Azure Functions from Redis publish/subscribe | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cache-trigger-redispubsub |
 | Use RedisStreamTrigger binding in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cache-trigger-redisstream |
+| Implement Connector Trigger integrations in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-connector-trigger |
 | Use Azure Cosmos DB bindings with Azure Functions 1.x | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cosmosdb |
 | Use Azure Cosmos DB bindings with Azure Functions (v4) | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cosmosdb-v2 |
 | Configure Azure Cosmos DB input binding for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cosmosdb-v2-input |
-| Integrate Dapr triggers and bindings with Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-dapr |
+| Use Dapr triggers and bindings in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-dapr |
 | Access Dapr secrets with Azure Functions input binding | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-dapr-input-secret |
 | Read Dapr state via input binding in Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-dapr-input-state |
 | Use generic Dapr binding output in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-dapr-output |
@@ -274,15 +304,21 @@ This skill requires **network access** to fetch documentation content:
 | Use Web PubSub input bindings in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-web-pubsub-input |
 | Send messages with Web PubSub output binding | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-web-pubsub-output |
 | Handle Azure Web PubSub triggers in Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-web-pubsub-trigger |
-| Integrate Python functions with hosted skills bindings | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-bindings |
+| Use Azure Functions custom handlers for non-native runtimes | https://learn.microsoft.com/en-us/azure/azure-functions/functions-custom-handlers |
+| Trigger Azure Functions from Blob Storage using Event Grid | https://learn.microsoft.com/en-us/azure/azure-functions/functions-event-grid-blob-trigger |
+| Use Java Azure Functions with Event Hubs and Cosmos DB | https://learn.microsoft.com/en-us/azure/azure-functions/functions-event-hub-cosmos-db |
 | Connect PowerShell Azure Functions to on-premises via Hybrid Connections | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hybrid-powershell |
-| Integrate Azure Functions with Azure Cosmos DB for unstructured data | https://learn.microsoft.com/en-us/azure/azure-functions/functions-integrate-store-unstructured-data-cosmosdb |
+| Integrate Azure Functions with Azure Cosmos DB bindings | https://learn.microsoft.com/en-us/azure/azure-functions/functions-integrate-store-unstructured-data-cosmosdb |
 | Integrate Azure Functions MCP servers with Foundry | https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-foundry-tools |
 | Expose Azure Functions as APIs via API Management | https://learn.microsoft.com/en-us/azure/azure-functions/functions-openapi-definition |
-| Develop Go-based Azure Functions with worker SDK | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-go |
+| Develop Azure Functions using the Go worker SDK | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-go |
 | Use Java-specific patterns in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-java |
-| Integrate Azure Functions with Logic Apps and AI | https://learn.microsoft.com/en-us/azure/azure-functions/functions-twitter-email |
+| Publish connector MCP tools for hosted skills | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-connector-mcp |
+| Integrate Azure Functions with Logic Apps workflows | https://learn.microsoft.com/en-us/azure/azure-functions/functions-twitter-email |
 | Stream HTTP requests and responses in Node.js Functions | https://learn.microsoft.com/en-us/azure/azure-functions/node-http-stream |
+| Expose Azure Functions as OpenAPI APIs via API Management | https://learn.microsoft.com/en-us/azure/azure-functions/openapi-apim-integrate-visual-studio |
+| Integrate custom MCP servers with Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/scenario-custom-remote-mcp-server |
+| Host interactive MCP Apps on Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/scenario-mcp-apps |
 | Add Logic Apps preactions to Start/Stop VMs v2 schedules | https://learn.microsoft.com/en-us/azure/azure-functions/start-stop-v2/actions |
 
 ### Deployment
@@ -291,26 +327,25 @@ This skill requires **network access** to fetch documentation content:
 | Provision Azure Functions hosting resources with PowerShell | https://learn.microsoft.com/en-us/azure/azure-functions/create-resources-azure-powershell |
 | Use package-based deployment for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/deployment-zip-push |
 | Configure site update strategies for Flex Consumption | https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-site-updates |
-| Configure continuous deployment for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-continuous-deployment |
-| Provision Azure Functions resources using Bicep | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-bicep |
-| Deploy Azure Functions with ARM templates | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-resource-manager |
-| Provision Azure Functions Flex plan using Terraform | https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-terraform |
-| Deploy containerized Azure Functions to Container Apps | https://learn.microsoft.com/en-us/azure/azure-functions/functions-deploy-container-apps |
+| Configure CI/CD for Azure Functions by hosting plan | https://learn.microsoft.com/en-us/azure/azure-functions/functions-continuous-deployment |
+| Deploy containerized Azure Functions on Linux plans | https://learn.microsoft.com/en-us/azure/azure-functions/functions-deploy-container |
 | Use deployment slots for Azure Functions apps | https://learn.microsoft.com/en-us/azure/azure-functions/functions-deployment-slots |
-| Select deployment technologies for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-deployment-technologies |
+| Choose deployment technologies for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-deployment-technologies |
 | Develop and publish C# Azure Functions with Visual Studio | https://learn.microsoft.com/en-us/azure/azure-functions/functions-develop-vs |
-| Develop and deploy Azure Functions using Visual Studio Code | https://learn.microsoft.com/en-us/azure/azure-functions/functions-develop-vs-code |
-| Set up Azure Pipelines CI/CD for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-azure-devops |
-| Run Azure Functions in Azure Container Apps | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-custom-container |
-| Deploy Azure Functions with GitHub Actions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-github-actions |
+| Set up Azure Pipelines CI/CD for Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-azure-devops |
+| Run Azure Functions in containers on Container Apps | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-custom-container |
+| Deploy Azure Functions using GitHub Actions and OIDC | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-github-actions |
 | Automate Azure Functions deployment with Bicep or ARM | https://learn.microsoft.com/en-us/azure/azure-functions/functions-infrastructure-as-code |
 | Host Azure Functions on Kubernetes with KEDA | https://learn.microsoft.com/en-us/azure/azure-functions/functions-kubernetes-keda |
-| Recover bad deployments for Flex Consumption apps | https://learn.microsoft.com/en-us/azure/azure-functions/functions-rollback-deployments |
+| Recover bad deployments on Flex Consumption apps | https://learn.microsoft.com/en-us/azure/azure-functions/functions-rollback-deployments |
 | Develop and deploy Azure Functions with Core Tools | https://learn.microsoft.com/en-us/azure/azure-functions/functions-run-local |
+| Automate Azure Functions deployment with deploy skill | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-deploy |
+| Author and manage Azure Functions hosted skills apps | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-hosted-skills |
 | Deploy Azure Functions with zone redundancy | https://learn.microsoft.com/en-us/azure/azure-functions/functions-zone-redundancy |
 | Migrate Azure Functions from Consumption to Flex | https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-plan-consumption-to-flex |
-| Migrate Linux Consumption apps to Flex Consumption | https://learn.microsoft.com/en-us/azure/azure-functions/migration/scenario-migrate-linux-consumption-to-flex |
+| Migrate Linux Consumption function apps to Flex | https://learn.microsoft.com/en-us/azure/azure-functions/migration/scenario-migrate-linux-consumption-to-flex |
 | Build and deploy Python Azure Functions using supported methods | https://learn.microsoft.com/en-us/azure/azure-functions/python-build-options |
+| Deploy MCP SDK-based servers on Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/scenario-host-mcp-server-sdks |
 | Deploy Start/Stop VMs v2 to your Azure subscription | https://learn.microsoft.com/en-us/azure/azure-functions/start-stop-v2/deploy |
 | Remove the Start/Stop VMs v2 solution from Azure | https://learn.microsoft.com/en-us/azure/azure-functions/start-stop-v2/remove |
 | Build and deploy TypeScript Azure Functions apps | https://learn.microsoft.com/en-us/azure/azure-functions/typescript-build-options |

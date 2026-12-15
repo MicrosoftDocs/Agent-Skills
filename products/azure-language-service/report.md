@@ -1,21 +1,21 @@
 ---
-generated_at: '2026-11-01'
+generated_at: '2026-12-15'
 category_descriptions:
-  configuration: 'Configuring Azure AI Language features: CLU fine-tuning, containers,
-    custom/health NER, orchestration None intent, CQA scoring/telemetry, FHIR output,
-    and related project/skill settings.'
+  configuration: 'Configuring Azure AI Language and health features: CLU/custom QnA
+    fine-tuning, NER formats/skills, orchestration None intent, CQA telemetry/projects,
+    containers, and FHIR/health settings.'
   deployment: Guides for deploying and running custom language/NER/CQA/sentiment/health
     models across regions, on-prem via Docker containers, and moving projects between
     environments.
-  limits-quotas: Limits, quotas, languages, and model lifecycles for Azure Language
-    features (CLU, NER, text classification, CQA, health), including data size, rate,
-    throughput, and container constraints.
+  limits-quotas: Limits, quotas, and language support for Azure AI Language features
+    (CLU, NER, text classification, QnA, health), including data sizes, throughput,
+    lifecycles, and supported locales.
   integrations: How to call Azure Language/TA/health/CLU/CQA APIs and SDKs for NER,
     entity linking, key phrases, language detection, sentiment, PII redaction, relations,
     and orchestration workflows.
-  security: 'Securing Azure Language and CQA: encryption at rest (including CMK),
-    RBAC, managed identities, SAS tokens, network isolation/Private Link, and secure
-    deployment/data access configuration.'
+  security: 'Securing Azure Language: encryption at rest, RBAC, managed identities,
+    SAS tokens, network isolation/Private Link, and protecting custom QnA deployments
+    and data access.'
   decision-making: Guides for choosing regions and app types, planning CQA solutions,
     and deciding or executing migrations from LUIS, QnA Maker, Text Analytics, and
     Language Studio to Azure Language/Fountry.
@@ -25,21 +25,23 @@ category_descriptions:
   architecture-patterns: Designing and implementing regional failover and high-availability
     patterns for CLU, custom NER, custom text classification, and orchestration workflow
     models in Azure AI Language.
-  troubleshooting: Diagnosing and fixing common issues in Azure Language custom NER
-    and conversational question answering (CQA), including model errors, configuration
-    problems, and troubleshooting workflows.
+  troubleshooting: Diagnosing and fixing common training, deployment, and prediction
+    issues for custom NER and custom QnA projects in Azure AI Language, including
+    data, model, and configuration problems.
 skill_description: Expert knowledge for Azure AI Language development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  using CLU, custom/health NER, CQA, sentiment/PII APIs, or Language/TA/health containers,
-  and other Azure AI Language related development tasks. Not for Azure AI Search (use
-  azure-cognitive-search), Azure AI Document Intelligence (use azure-document-intelligence),
-  Azure Speech in Foundry Tools (use azure-speech), Azure Translator (use azure-translator).
-use_when: Use when using CLU, custom/health NER, CQA, sentiment/PII APIs, or Language/TA/health
-  containers, and other Azure AI Language related development tasks.
-confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure AI
-  Document Intelligence (use azure-document-intelligence), Azure Speech in Foundry
-  Tools (use azure-speech), Azure Translator (use azure-translator).
+  building CLU apps, custom NER, CQA/QnA, sentiment/PII pipelines, or health/FHIR
+  language solutions, and other Azure AI Language related development tasks. Not for
+  Azure AI Search (use azure-cognitive-search), Azure Speech in Foundry Tools (use
+  azure-speech), Azure Translator (use azure-translator), Azure AI Immersive Reader
+  (use azure-immersive-reader).
+use_when: Use when building CLU apps, custom NER, CQA/QnA, sentiment/PII pipelines,
+  or health/FHIR language solutions, and other Azure AI Language related development
+  tasks.
+confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure Speech
+  in Foundry Tools (use azure-speech), Azure Translator (use azure-translator), Azure
+  AI Immersive Reader (use azure-immersive-reader).
 ---
 # Azure AI Language Crawl Report
 
@@ -48,13 +50,13 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 - **Total Pages**: 180
 - **Fetched**: 180
 - **Fetch Failed**: 0
-- **Classified**: 84
-- **Unclassified**: 96
+- **Classified**: 82
+- **Unclassified**: 98
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 180
+- **Updated Pages**: 13
+- **Unchanged**: 167
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-language-service/azure-language-service.csv`
 
@@ -65,15 +67,44 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | architecture-patterns | 4 | 2.2% |
 | best-practices | 7 | 3.9% |
 | configuration | 13 | 7.2% |
-| decision-making | 6 | 3.3% |
+| decision-making | 5 | 2.8% |
 | deployment | 8 | 4.4% |
 | integrations | 16 | 8.9% |
 | limits-quotas | 20 | 11.1% |
-| security | 8 | 4.4% |
+| security | 7 | 3.9% |
 | troubleshooting | 2 | 1.1% |
-| *(Unclassified)* | 96 | 53.3% |
+| *(Unclassified)* | 98 | 54.4% |
 
 ## Changes
+
+### Updated Pages
+
+- [Encrypt data at rest](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/encrypt-data-at-rest)
+  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
+- [Configure your environment and Azure resources](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/configure-azure-resources)
+  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
+- [Network isolation and private endpoints](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/network-isolation)
+  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
+- [Troubleshooting](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/troubleshooting)
+  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
+- [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/language-support)
+  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
+- [Plan your app](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/plan)
+  - Updated: 2026-06-30T22:14:00.000Z → 2026-11-17T19:54:00.000Z
+- [Confidence score](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/confidence-score)
+  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
+- [Limits](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/limits)
+  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
+- [What's new](https://learn.microsoft.com/en-us/azure/ai-services/language-service/whats-new)
+  - Updated: 2026-07-21T08:00:00.000Z → 2026-12-07T08:00:00.000Z
+- [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/language-support)
+  - Updated: 2026-08-17T08:00:00.000Z → 2026-12-07T08:00:00.000Z
+- [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/language-support)
+  - Updated: 2026-08-17T08:00:00.000Z → 2026-12-07T08:00:00.000Z
+- [Extended format](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/concepts/entity-categories)
+  - Updated: 2026-06-02T08:00:00.000Z → 2026-12-10T08:00:00.000Z
+- [List format](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/concepts/entity-categories-list)
+  - Updated: 2026-08-15T08:00:00.000Z → 2026-12-10T08:00:00.000Z
 
 ## Classified Pages
 
@@ -82,26 +113,26 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Quotas and limits](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/data-limits) | limits-quotas | 0.95 | Explicitly described as data and service limitations; such pages list request sizes, payload limits, and rate constraints with exact numeric values and units. |
 | [Service limits](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-text-classification/service-limits) | limits-quotas | 0.95 | Explicitly a limits page; these list numeric data size, rate, and throughput limits that are not knowable from general training. |
 | [Service limits](https://learn.microsoft.com/en-us/azure/ai-services/language-service/orchestration-workflow/service-limits) | limits-quotas | 0.95 | Explicit limits page describing data, region, and throughput constraints with numeric values and possibly tier-specific tables. |
-| [Limits](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/limits) | limits-quotas | 0.90 | Documents meta-limits for knowledge bases and projects, combining Azure AI Search tier limits and CQA limits; contains numeric constraints and boundaries. |
 | [Service limits](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/service-limits) | limits-quotas | 0.90 | Explicitly documents data, region, and throughput limits for CLU; these numeric limits are expert knowledge and change over time. |
+| [Limits](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/limits) | limits-quotas | 0.86 | Explicitly a limits page combining Foundry IQ (Azure AI Search) tier limits and Custom Question Answering limits, affecting project counts and sizes. Such pages typically contain detailed numeric limits and quotas per tier, which are expert knowledge and match the limits-quotas sub-skill criteria. |
 | [Configure Docker containers](https://learn.microsoft.com/en-us/azure/ai-services/language-service/text-analytics-for-health/how-to/configure-containers) | configuration | 0.85 | Explicitly about container configuration framework (storage, logging, telemetry, security) and example docker run commands; contains detailed configuration parameters. |
-| [Encrypt data at rest](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/encrypt-data-at-rest) | security | 0.85 | Explains how to enable and manage customer-managed keys for CQA, including Azure AI subscription configurations; this is product-specific security configuration. |
 | [Install and run containers](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/how-to/use-containers) | limits-quotas | 0.85 | Explicitly states numeric limits for the PII container: 5,120 characters per document and up to 10 documents per synchronous API call, which are product-specific quotas not generally known to LLMs. |
-| [Network isolation and private endpoints](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/network-isolation) | security | 0.85 | Provides steps to restrict public access and configure Private Link and virtual networks for CQA resources; this is product-specific security configuration. |
 | [Use skill parameters](https://learn.microsoft.com/en-us/azure/ai-services/language-service/named-entity-recognition/how-to/skill-parameters) | configuration | 0.85 | Explicitly about API parameters (entity tags, overlapPolicy, inferenceOptions) and how they adjust input/output; this is detailed product-specific configuration. |
 | [Authoring API](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/authoring) | integrations | 0.80 | Authoring API reference-style article with cURL examples and parameters; includes product-specific API operations and fields. |
-| [Configure your environment and Azure resources](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/configure-azure-resources) | security | 0.80 | Details resource and permission configuration, including role assignments and integration with Azure AI Search; this is security and configuration specific to CQA fine-tune models. |
 | [Fast Healthcare Interoperability Resources structuring](https://learn.microsoft.com/en-us/azure/ai-services/language-service/text-analytics-for-health/concepts/fhir) | configuration | 0.80 | Describes enabling FHIR resource bundle output by passing FHIR version in options, differing by SDK vs REST; this is detailed configuration of output format. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/key-phrase-extraction/language-support) | limits-quotas | 0.80 | Language support matrix listing which languages are supported by cloud API and containers; service-specific capability limits. |
 | [Prebuilt API](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/prebuilt) | integrations | 0.80 | Describes the prebuilt API for answering questions from text, including request/response parameters and behavior unique to this service. |
+| [Troubleshooting](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/troubleshooting) | troubleshooting | 0.80 | Explicitly labeled as a troubleshooting/FAQ page for Custom Question Answering. Such pages typically contain specific error messages, causes, and resolutions unique to the service, matching the troubleshooting sub-skill criteria (symptom → cause → solution mappings). |
 | [Use Docker Containers](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/how-to/use-containers) | limits-quotas | 0.80 | Explicitly states data limits for CLU containers: 5,120 characters per document and up to 10 documents per synchronous API call, which are product-specific numeric constraints. |
 | [Configure containers](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/configure-containers) | configuration | 0.78 | The page describes a common configuration framework for Language service containers, including storage, logging, and security settings. Container configuration docs for Azure AI services typically include specific environment variable names, allowed values, and default behaviors that are product-specific and not generally known from training data. This aligns with the configuration sub-skill, as it focuses on how to configure and manage these containers rather than conceptual overviews. |
+| [Encrypt data at rest](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/encrypt-data-at-rest) | security | 0.78 | Page is about data-at-rest encryption and customer-managed keys (CMK) for Custom Question Answering. These are product-specific security and compliance settings (key management, enabling CMK on the Azure AI resource) that go beyond generic concepts and match the security sub-skill criteria. |
+| [Network isolation and private endpoints](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/network-isolation) | security | 0.76 | Focuses on restricting public access and enabling Private Link for Custom Question Answering resources, including virtual network configuration. These are product-specific network security settings and access controls, aligning with the security sub-skill (RBAC/network isolation patterns). |
 | [API version mapping](https://learn.microsoft.com/en-us/azure/ai-services/language-service/named-entity-recognition/concepts/ga-preview-mapping) | configuration | 0.75 | Explains mapping between API versions and fields (entity types/tags vs category/subcategory) and references parameter support per version; this is detailed versioned configuration. |
 | [Best practices](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/best-practices) | best-practices | 0.75 | Explicitly a best-practices article with CQA-specific recommendations to improve results. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/entity-linking/language-support) | limits-quotas | 0.75 | Language support list for entity linking; enumerates supported languages/locales, a capability matrix that is service-specific. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/orchestration-workflow/language-support) | limits-quotas | 0.75 | Language support page listing supported languages/locales for orchestration workflow; service-specific capability matrix. |
-| [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/language-support) | limits-quotas | 0.75 | Lists supported languages/cultures and rules about language selection per project; this is a support matrix not reliably known from training. |
 | [Project Best practices](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/best-practices) | best-practices | 0.75 | Uses QnA pairs to illustrate best practices specific to CQA authoring, including concrete patterns and gotchas. |
+| [Configure your environment and Azure resources](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/configure-azure-resources) | configuration | 0.72 | Described as detailing Azure AI resource configurations and permissions for Custom Question Answering fine-tune models. This implies specific resource settings, roles, and configuration steps unique to this product, fitting the configuration sub-skill (and partially security), with product-specific parameters and setup requirements. |
 | [Accepted data formats](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-named-entity-recognition/concepts/data-formats) | configuration | 0.70 | Explicitly about data formats accepted by custom NER; likely includes schema/format specifications that are product-specific configuration requirements. |
 | [Adapt PII to your domain](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/how-to/adapt-to-domain-pii) | best-practices | 0.70 | Describes product-specific entitySynonyms feature and how to align custom vocabulary with standard entities, which is a concrete, product-specific usage pattern. |
 | [Add chit-chat](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/chit-chat) | best-practices | 0.70 | Describes using prepopulated chitchat datasets with specific personas and scenarios; this is a product-specific pattern for improving bots. |
@@ -117,12 +148,12 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/language-support) | limits-quotas | 0.70 | Lists exactly which natural languages/locales are supported; this is a capability matrix that changes over time and is not reliably known from training. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-text-classification/language-support) | limits-quotas | 0.70 | Language support pages enumerate exactly which languages/locales are supported; this is a capability matrix that LLMs can’t infer reliably. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/named-entity-recognition/language-support) | limits-quotas | 0.70 | Language support pages typically list exact supported languages/locales and possibly versions; these are product-specific capability limits. |
+| [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/language-support) | limits-quotas | 0.70 | Described as a list of supported cultures and languages and guidance not to mix languages in a project. A detailed language support list is a product-specific capability matrix (which languages are allowed), akin to limits/quotas for language usage that an LLM would not know from training. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/text-analytics-for-health/language-support) | limits-quotas | 0.70 | Language support page defines exactly which languages/locales are supported by the service and its container, a product-specific capability limit. |
 | [Migrate from LUIS or QnA Maker to Language Service](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/migrate) | decision-making | 0.70 | The page helps determine whether and how to migrate from LUIS, QnA Maker, and Text Analytics to Azure Language, including service-specific migration guidance and scenarios. This is product-specific decision guidance about when to move between services and what to use instead, which fits the decision-making category. It goes beyond a conceptual overview by focusing on migration choices and applicability of the new unified service. |
 | [Migrate to Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-services/language-service/migration-studio-to-foundry) | decision-making | 0.70 | Migration guide with a specific deprecation date and concrete guidance on when and how to move projects; supports decision-making about migration timing and steps. |
 | [Model lifecycle](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/model-lifecycle) | limits-quotas | 0.70 | A model lifecycle policy article for a specific Azure service typically includes concrete, time-bound details such as how long model versions are supported, deprecation notice periods, and retirement timelines (for example, months of support after deprecation). These are service-specific numeric policies that an LLM is unlikely to know from training, aligning best with limits-quotas as they define explicit temporal limits on model availability. |
 | [None intent](https://learn.microsoft.com/en-us/azure/ai-services/language-service/orchestration-workflow/concepts/none-intent) | configuration | 0.70 | Explains None intent, including a score threshold parameter and how utterances are classified; this is a product-specific configuration behavior. |
-| [Plan your app](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/plan) | decision-making | 0.70 | Guides planning of a CQA app, including interactions with other services, pricing tiers, and keys; helps choose appropriate resources and tiers. |
 | [Quickstart](https://learn.microsoft.com/en-us/azure/ai-services/language-service/language-detection/quickstart) | integrations | 0.70 | Quickstart for client libraries and REST; includes concrete API usage patterns and parameters specific to Azure Language Detection. |
 | [Recognized entity categories](https://learn.microsoft.com/en-us/azure/ai-services/language-service/named-entity-recognition/concepts/named-entity-categories) | limits-quotas | 0.70 | Entity category/type lists are product-specific capability definitions (what the service can recognize), effectively limits of recognition; typically enumerated in detail. |
 | [Recognized entity categories](https://learn.microsoft.com/en-us/azure/ai-services/language-service/text-analytics-for-health/concepts/health-entity-categories) | limits-quotas | 0.70 | Lists medical concept categories detected by Text Analytics for health; these are product-specific capability definitions and limits of what entities are recognized. |
@@ -130,7 +161,6 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Role-based-access-control](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/role-based-access-control) | security | 0.70 | RBAC guidance for Azure Language service will typically list specific Azure roles, scopes, and how they apply to Language authoring and project resources. These product-specific permission mappings and role names are security configuration details that count as expert knowledge. |
 | [Secure deployment](https://learn.microsoft.com/en-us/azure/ai-services/language-service/secure-deployment) | security | 0.70 | Security-focused article for Azure Language; likely includes product-specific security configurations, RBAC roles, and deployment security patterns beyond generic concepts. |
 | [Train a model](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-named-entity-recognition/how-to/train-model) | limits-quotas | 0.70 | Explicitly states training jobs expire after seven days and that job details become unavailable after this time while models persist; this is a product-specific time limit. |
-| [Troubleshooting](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/troubleshooting) | troubleshooting | 0.70 | Curated troubleshooting FAQ; likely maps common symptoms and issues to resolutions specific to CQA. |
 | [Use Docker Containers](https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/how-to/use-containers) | deployment | 0.70 | Container deployment docs usually include image names, required environment variables, licensing/ billing configuration, and runtime constraints specific to this service. |
 | [Use Docker containers](https://learn.microsoft.com/en-us/azure/ai-services/language-service/key-phrase-extraction/how-to/use-containers) | deployment | 0.70 | Container usage docs usually include image names, required environment variables, and runtime constraints specific to this service’s deployment. |
 | [Use Docker containers](https://learn.microsoft.com/en-us/azure/ai-services/language-service/named-entity-recognition/how-to/use-containers) | deployment | 0.70 | On-premises container usage for NER is product-specific deployment guidance likely including image names, required environment variables, and constraints. |
@@ -139,7 +169,6 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Back up and recover your models](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-text-classification/fail-over) | architecture-patterns | 0.65 | Covers backup and recovery across regions; such pages usually describe concrete failover patterns and region usage guidance specific to the service. |
 | [Back up and recover your models](https://learn.microsoft.com/en-us/azure/ai-services/language-service/orchestration-workflow/concepts/fail-over) | architecture-patterns | 0.65 | Describes saving and recovering models across regions; typically includes concrete failover patterns and region usage guidance specific to this service. |
 | [Call key phrase extraction](https://learn.microsoft.com/en-us/azure/ai-services/language-service/key-phrase-extraction/how-to/call-api) | integrations | 0.65 | How-to for calling the API; these typically specify request structure, parameters, and options unique to the Key Phrase Extraction service. |
-| [Confidence score](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/confidence-score) | configuration | 0.65 | Defines confidence score range and how it is used; likely includes guidance on thresholds and configuration of score-based behavior. |
 | [Developer guide](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/developer-guide) | integrations | 0.65 | A developer guide for integrating Azure Language service SDK and REST API is likely to include product-specific API endpoints, request/response schemas, and configuration parameters (such as region, API version, and feature-specific options) that go beyond generic SDK usage. These details qualify as expert integration knowledge rather than just conceptual overview. |
 | [Encryption of data at rest](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/encryption-data-at-rest) | security | 0.65 | Explains how Azure Language service encrypts data at rest to meet security and compliance needs; likely includes product-specific encryption behavior or configuration details (such as key management or encryption scope) that qualify as security-focused expert knowledge. |
 | [Manage projects](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/manage-knowledge-base) | configuration | 0.65 | Covers project settings, lifecycle operations, export/import, and refresh; likely includes specific configuration options and parameters unique to CQA projects. |
@@ -184,8 +213,8 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Evaluation metrics and data formats](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-text-classification/concepts/evaluation-metrics) | 0.40 | Concepts for evaluation metrics and accepted data formats; likely generic metrics (precision, recall) and high-level format descriptions. |
 | [Evaluation metrics and data formats](https://learn.microsoft.com/en-us/azure/ai-services/language-service/orchestration-workflow/concepts/evaluation-metrics) | 0.40 | Concepts for evaluation metrics and data formats; largely generic metrics and high-level format info rather than detailed limits or configs. |
 | [Extended format](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/concepts/conversations-entity-categories) | 0.40 | Entity categories for conversational PII; mainly lists types of entities, which is taxonomy rather than expert configuration or troubleshooting knowledge. |
-| [Extended format](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/concepts/entity-categories) | 0.40 | Describes entity categories recognized by PII/PHI; primarily taxonomy/definitions rather than configuration, limits, or troubleshooting guidance. |
-| [List format](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/concepts/entity-categories-list) | 0.40 | Entity category lists are detailed but the summary provides no evidence of numeric limits, configuration parameters, or error mappings; access is restricted, and content nature is unclear from the snippet. |
+| [Extended format](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/concepts/entity-categories) | 0.40 | Describes entity categories recognized by PII/PHI detection. While detailed, it is essentially a taxonomy/list of entity types, not limits, quotas, configs, troubleshooting, or decision-making guidance as defined by the sub-skill types. |
+| [List format](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/concepts/entity-categories-list) | 0.40 | Entity categories list for PII detection is a detailed catalog of supported entity types. This is specialized reference, but it does not match any of the specified expert-knowledge sub-skill types (no numeric limits, configs, error mappings, or decision matrices). |
 | [Model performance (preview)](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-named-entity-recognition/how-to/view-model-evaluation) | 0.40 | Evaluation guidance mentions random test set selection and manual splits but no specific numeric thresholds, parameters, or product-specific error/diagnostic details. |
 | [Multi-turn conversations](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/concepts/multi-turn-conversations) | 0.40 | Describes CLU slot filling conceptually; lacks concrete configuration values, limits, or error mappings. |
 | [Multilingual projects](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/concepts/multiple-languages) | 0.40 | Explains multilingual projects conceptually; summary does not indicate specific numeric limits or configuration tables. |
@@ -209,6 +238,7 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Azure Language release history](https://learn.microsoft.com/en-us/azure/ai-services/language-service/reference/release-history) | 0.30 | Release history page; summary is high-level and doesn’t show structured limits, configs, or troubleshooting content, and detailed version notes aren’t visible here. |
 | [Build a multi-turn conversation model](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/how-to/build-multi-turn-model) | 0.30 | How-to for building multi-turn CLU models with slot filling; procedural content without expert-only limits, config tables, or decision matrices. |
 | [Build, train, and deploy a model](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/how-to/build-train-deploy-model) | 0.30 | End-to-end lifecycle guide (build, train, deploy) for CLU; focuses on process, not on numeric limits, detailed configs, or troubleshooting mappings. |
+| [Confidence score](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/confidence-score) | 0.30 | Explains the confidence score concept and that it ranges from 0 to 100, which is generic scoring behavior. No product-specific configuration parameters, thresholds for decisions, or advanced patterns beyond what an LLM would already know about confidence scoring. |
 | [Create a fine-tuning task project](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/how-to/create-project) | 0.30 | Instructions for creating a CLU fine-tuning task; describes schema and labeling but lacks detailed configuration parameters or numeric constraints. |
 | [Create project](https://learn.microsoft.com/en-us/azure/ai-services/language-service/orchestration-workflow/how-to/create-project) | 0.30 | Project creation and resource usage; mostly setup instructions, not detailed configuration matrices or limits. |
 | [Create projects](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-text-classification/how-to/create-project) | 0.30 | How-to for creating projects and setting up resources; typically portal steps and basic setup, not detailed configuration parameter tables. |
@@ -218,10 +248,10 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [FAQ](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/faq) | 0.30 | FAQ-style overview; summary does not show detailed error codes, configs, or limits. |
 | [Label data](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-named-entity-recognition/how-to/tag-data) | 0.30 | Data labeling guidance appears procedural and conceptual without product-specific parameters, limits, or edge-case troubleshooting. |
 | [Label data with Azure Machine Learning](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-text-classification/how-to/use-autolabeling) | 0.30 | How-to for using autolabeling with GPT models; no numeric limits, config tables, or product-specific constraints beyond general workflow steps. |
-| [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/language-support) | 0.30 | Language support lists are mostly static capability catalogs; summary doesn't indicate configuration values, limits, or decision matrices beyond what a general LLM is likely trained on. |
+| [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/language-support) | 0.30 | Language support pages usually list which natural languages are supported per feature, but this is more catalog/overview than configuration, limits, or decision matrices. No indication of numeric limits, error codes, or config parameters. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-named-entity-recognition/language-support) | 0.30 | Custom NER language/region support is a capability catalog; summary does not indicate limits, quotas, or configuration parameters beyond general language support. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/language-detection/language-support) | 0.30 | Language detection language support is a capability list; summary does not show limits, configuration tables, or decision matrices beyond general language-code standards. |
-| [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/language-support) | 0.30 | PII detection language support is a capability list; no indication of limits, quotas, configuration parameters, or decision matrices in the summary. |
+| [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/language-support) | 0.30 | PII detection language support is a capability matrix of supported languages per PII feature type. This is reference information but not in any of the targeted expert-knowledge sub-skill types (no limits, configs, error codes, or decision criteria). |
 | [Markdown format](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/reference/markdown-format) | 0.30 | Markdown reference for answer text; likely lists supported syntax but not product-specific limits, configs, or error mappings. |
 | [Multilingual and emoji support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/multilingual-emoji-support) | 0.30 | Conceptual explanation of multilingual and emoji Unicode/grapheme behavior and offsets; no product-specific limits, configs, error codes, or quantified patterns beyond general text-processing concepts. |
 | [Quickstart](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-text-classification/quickstart) | 0.30 | Quickstart tutorial for building a sample model; primarily step-by-step usage, not deep configuration tables, limits, or error mappings. |
@@ -247,9 +277,11 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview) | 0.20 | PII detection overview describing capability and use cases; no evidence of detailed configuration parameters, limits, or error handling in the summary. |
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/text-pii-overview) | 0.20 | Overview of text PII redaction behavior; description of scenarios and workflow style, but no indication of numeric limits, config tables, or error mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/overview) | 0.20 | Overview of Custom Question Answering/Foundry with retirement notice and conceptual description; no detailed limits, configuration tables, error codes, or product-specific decision matrices. |
+| [Plan your app](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/plan) | 0.20 | Planning overview for Custom Question Answering apps, describing interactions with other Azure services, concepts, pricing tiers, and keys. This is largely conceptual and high-level guidance without clear evidence of specific numeric limits, decision matrices, or configuration tables. |
 | [Previous service updates](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/previous-updates) | 0.20 | Archive of previous updates; essentially release notes/navigation content without structured limits, configs, or decision guidance suitable for a sub-skill type. |
 | [Quickstart](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/document-based-pii-playground) | 0.20 | Playground how-to in portal; primarily interactive UI usage, likely step-by-step tutorial without deep configuration tables or expert-only details. |
 | [Use Bot Framework](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/tutorials/bot-framework) | 0.20 | Tutorial-style integration of CLU with Bot Framework SDK; primarily step-by-step guidance without detailed configuration tables, limits, or product-specific error/diagnostic mappings. Does not meet thresholds for configuration, integrations, or other expert-knowledge categories. |
+| [What's new](https://learn.microsoft.com/en-us/azure/ai-services/language-service/whats-new) | 0.20 | Release notes and what's-new content typically describe new features and enhancements at a high level without detailed limits, configs, or troubleshooting mappings. Summary suggests marketing/overview rather than tables of constraints or settings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview) | 0.10 | High-level overview of Conversational Language Understanding and retirement notice; no detailed limits, configs, or decision matrices. |
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-text-classification/overview) | 0.10 | Overview of custom text classification capabilities and retirement notice; no detailed limits, configuration tables, error codes, or product-specific best practices. |
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/language-service/entity-linking/overview) | 0.10 | High-level overview of entity linking and retirement guidance; lacks numeric limits, configuration parameters, or troubleshooting mappings. |
@@ -257,7 +289,6 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/language-service/orchestration-workflow/overview) | 0.10 | Describes what orchestration workflows are and mentions retirement; does not include detailed configuration options, limits, or troubleshooting content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview) | 0.10 | Overview of sentiment analysis and opinion mining with retirement info; missing specific numeric limits, configuration tables, or error-resolution guidance. |
 | [What is Azure Language in Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview) | 0.10 | High-level overview of Azure Language capabilities in Foundry; no numeric limits, configuration tables, security roles, or troubleshooting details. |
-| [What's new](https://learn.microsoft.com/en-us/azure/ai-services/language-service/whats-new) | 0.10 | Release notes/what's new summary without detailed limits, configs, or error mappings in the provided summary. |
 | [Glossary](https://learn.microsoft.com/en-us/azure/ai-services/language-service/custom-named-entity-recognition/glossary) | - | Glossary defines terms conceptually; does not provide limits, configs, or troubleshooting details. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/language-support) | - | Language support list is likely just a catalog of supported languages without limits, quotas, or specialized configuration details; useful but not a configuration/limits matrix as defined. |
 | [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/summarization/language-support) | - | Language support list for summarization; similar to index 0, it is a catalog of supported languages rather than limits, quotas, or detailed configuration settings. |

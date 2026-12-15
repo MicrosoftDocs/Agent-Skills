@@ -1,14 +1,14 @@
 ---
 name: azure-confidential-ledger
-description: Expert knowledge for Azure Confidential Ledger development including troubleshooting, decision making, architecture & design patterns, limits & quotas, security, integrations & coding patterns, and deployment. Use when configuring Entra auth, MST payloads, Blob/Cosmos integrations, node attestation, or ARM/Terraform deploys, and other Azure Confidential Ledger related development tasks. Not for Azure Confidential Computing (use azure-confidential-computing), Azure Enclave (use azure-enclave), Azure Key Vault (use azure-key-vault), Azure Attestation (use azure-attestation).
+description: Expert knowledge for Azure Confidential Ledger development including troubleshooting, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when securing ACL with Entra ID, using MST auditing, verifying ledger entries, or deploying/configuring endpoints, and other Azure Confidential Ledger related development tasks. Not for Azure Confidential Computing (use azure-confidential-computing), Azure Enclave (use azure-enclave), Azure Key Vault (use azure-key-vault), Azure Database for PostgreSQL (use azure-database-postgresql).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-11-08"
+  generated_at: "2026-12-15"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Confidential Ledger Skill
 
-This skill provides expert guidance for Azure Confidential Ledger. Covers troubleshooting, decision making, architecture & design patterns, limits & quotas, security, integrations & coding patterns, and deployment. It combines local quick-reference content with remote documentation fetching capabilities.
+This skill provides expert guidance for Azure Confidential Ledger. Covers troubleshooting, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. It combines local quick-reference content with remote documentation fetching capabilities.
 
 ## How to Use This Skill
 
@@ -24,13 +24,14 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L35-L40 | Diagnosing and resolving Microsoft Signing Transparency (MST) ledger verification issues, plus steps to verify ledger integrity and inspect individual ledger entries. |
-| Decision Making | L41-L46 | Choosing between ACL Explorer tools for viewing/querying ledgers, and guidance on migrating applications and data from Managed CCF to Azure Confidential Ledger |
-| Architecture & Design Patterns | L47-L51 | End-to-end architectures and patterns for building confidential workflows with Azure Confidential Ledger, including data flows, trust boundaries, and integration with other confidential computing services. |
-| Limits & Quotas | L52-L56 | Service capacity limits for Azure Confidential Ledger, including max ledgers, throughput, storage, request quotas, and constraints that affect scaling and usage. |
-| Security | L57-L68 | Configuring secure access to Confidential Ledger: Entra ID auth, app registration, token/cert-based users and roles, client certs, node attestation/quote verification, and security best practices. |
-| Integrations & Coding Patterns | L69-L79 | Patterns for integrating ACL with Blob Storage, Power Automate, Cosmos DB, and for structuring data, MST payloads, auditing, server-side logic, user-defined endpoints, and UDFs. |
-| Deployment | L80-L84 | How to deploy and provision Azure Confidential Ledger instances using ARM templates or Terraform, including required parameters and configuration steps. |
+| Troubleshooting | L36-L41 | Diagnosing and resolving Microsoft Signing Transparency (MST) ledger verification issues, plus steps to verify ledger integrity and inspect individual ledger entries. |
+| Decision Making | L42-L47 | Choosing between ACL Explorer tools for viewing/querying ledgers, and guidance on migrating applications and data from Managed CCF to Azure Confidential Ledger |
+| Architecture & Design Patterns | L48-L52 | End-to-end architectures and patterns for building confidential workflows with Azure Confidential Ledger, including data flows, trust boundaries, and integration with other confidential computing services. |
+| Limits & Quotas | L53-L57 | Service limits for Azure Confidential Ledger, including throughput, storage, transaction, and scalability quotas, plus guidance on operating within these constraints. |
+| Security | L58-L69 | Securing Confidential Ledger: configuring Entra ID auth, app registration, token/cert-based users and roles, node certificate setup, AMD SEV-SNP attestation, and security best practices. |
+| Configuration | L70-L74 | Configuring user-defined endpoints for Azure Confidential Ledger, including setup steps, routing, and integration with external services or applications. |
+| Integrations & Coding Patterns | L75-L84 | Patterns and examples for integrating ACL with Blob Storage, Cosmos DB, Power Automate, MST payloads/auditing, statement verification, and server-side app logic. |
+| Deployment | L85-L89 | How to deploy and provision Azure Confidential Ledger instances using ARM templates or Terraform, including required parameters and configuration steps. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -52,19 +53,24 @@ This skill requires **network access** to fetch documentation content:
 ### Limits & Quotas
 | Topic | URL |
 |-------|-----|
-| Review Azure Confidential Ledger service limits | https://learn.microsoft.com/en-us/azure/confidential-ledger/limits |
+| Understand Azure confidential ledger service limits | https://learn.microsoft.com/en-us/azure/confidential-ledger/limits |
 
 ### Security
 | Topic | URL |
 |-------|-----|
-| Authenticate and attest Azure Confidential Ledger nodes securely | https://learn.microsoft.com/en-us/azure/confidential-ledger/authenticate-ledger-nodes |
+| Authenticate Azure confidential ledger nodes with certificates | https://learn.microsoft.com/en-us/azure/confidential-ledger/authenticate-ledger-nodes |
 | Configure Microsoft Entra authentication for Azure confidential ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/authentication-azure-ad |
 | Create and configure client certificates for Confidential Ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/create-client-certificate |
 | Manage Microsoft Entra token-based users in Azure confidential ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/manage-azure-ad-token-based-users |
 | Manage certificate-based users and roles in Confidential Ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/manage-certificate-based-users |
 | Register Azure confidential ledger apps with Microsoft Entra ID | https://learn.microsoft.com/en-us/azure/confidential-ledger/register-application |
 | Apply security best practices to Confidential Computing Ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/secure-confidential-ledger |
-| Verify node quotes and establish trust in Confidential Ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/verify-node-quotes |
+| Verify AMD SEV-SNP attestation for confidential ledger nodes | https://learn.microsoft.com/en-us/azure/confidential-ledger/verify-node-quotes |
+
+### Configuration
+| Topic | URL |
+|-------|-----|
+| Configure user defined endpoints in Azure confidential ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/user-defined-endpoints |
 
 ### Integrations & Coding Patterns
 | Topic | URL |
@@ -73,9 +79,8 @@ This skill requires **network access** to fetch documentation content:
 | Integrate Azure confidential ledger with Power Automate and Cosmos DB | https://learn.microsoft.com/en-us/azure/confidential-ledger/create-power-automate-workflow |
 | Organize and access data in Azure confidential ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/data-organization |
 | Design MST payloads, claims, and auditing workflows | https://learn.microsoft.com/en-us/azure/confidential-ledger/microsoft-signing-transparency-usage |
+| Verify statements in Microsoft’s Signing Transparency Ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/microsoft-signing-transparency-verify-transparent-statements |
 | Implement server-side logic in Azure confidential ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/server-side-programming |
-| Build user defined endpoints in Azure confidential ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/user-defined-endpoints |
-| Create and manage user defined functions in Azure confidential ledger | https://learn.microsoft.com/en-us/azure/confidential-ledger/user-defined-functions |
 
 ### Deployment
 | Topic | URL |

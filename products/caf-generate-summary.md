@@ -1,7 +1,7 @@
 # Generation Summary
 
-**Generated**: 2026-11-08 02:02:27
-**Total Duration**: 0m 8s
+**Generated**: 2026-12-15 05:08:47
+**Total Duration**: 0m 26s
 
 ## Product Crawl Summary
 
@@ -9,30 +9,30 @@ Quick overview for reviewers. See individual product reports for details.
 
 | # | Product | Pages | Classified | New | Updated | Deleted | Status |
 |---|---------|-------|------------|-----|---------|---------|--------|
-| 1 | Azure Cloud Adoption Framework | 206 | 198 | 0 | 0 | 0 | OK |
+| 1 | Azure Cloud Adoption Framework | 173 | 164 | 26 | 10 | 59 | OK |
 
 ### Totals
 
 - **Products Processed**: 1 success, 0 failed
-- **Total Pages**: 206
-- **Total Classified**: 198
-- **Total New Pages**: 0
-- **Total Updated Pages**: 0
-- **Total Deleted Pages**: 0
+- **Total Pages**: 173
+- **Total Classified**: 164
+- **Total New Pages**: 26
+- **Total Updated Pages**: 10
+- **Total Deleted Pages**: 59
 
 ### Classification by Type (All Products)
 
 | Type | Count |
 |------|-------|
-| adoption-patterns | 13 |
-| governance | 22 |
-| operations | 14 |
-| organization | 17 |
-| planning | 18 |
-| readiness | 83 |
+| adoption-patterns | 4 |
+| governance | 21 |
+| operations | 12 |
+| organization | 7 |
+| planning | 8 |
+| readiness | 85 |
 | scenarios | 2 |
-| security | 18 |
-| strategy | 11 |
+| security | 19 |
+| strategy | 6 |
 
 ---
 
