@@ -47,9 +47,9 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 46
-- **Deleted Pages**: 2
+- **Updated Pages**: 0
+- **Unchanged**: 48
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-content-safety/azure-content-safety.csv`
 
 ## Classification Statistics
@@ -67,18 +67,6 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | *(Unclassified)* | 28 | 58.3% |
 
 ## Changes
-
-### Updated Pages
-
-- [Azure AI Content Safety FAQ](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/faq)
-  - Updated: 2026-09-18T22:15:00.000Z → 2026-11-30T23:13:00.000Z
-- [Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-jailbreak)
-  - Updated: 2026-10-14T22:16:00.000Z → 2026-11-25T04:04:00.000Z
-
-### Deleted Pages
-
-- ~~Content Provenance Detection~~ (https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/provenance-detection)
-- ~~Use Content Provenance Detection API~~ (https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/how-to-provenance-detection)
 
 ## Classified Pages
 

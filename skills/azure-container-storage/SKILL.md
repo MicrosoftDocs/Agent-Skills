@@ -3,7 +3,7 @@ name: azure-container-storage
 description: Expert knowledge for Azure Container Storage development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring DACS cache, Elastic SAN pools, BlobFuse2, AKS/Arc deployments, or Run:ai+vLLM workloads, and other Azure Container Storage related development tasks. Not for Azure Blob Storage (use azure-blob-storage), Azure Files (use azure-files), Azure Elastic SAN (use azure-elastic-san), Azure NetApp Files (use azure-netapp-files).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Container Storage Skill

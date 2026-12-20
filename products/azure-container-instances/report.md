@@ -53,9 +53,9 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 - **Unclassified**: 31
 
 ### Incremental Update
-- **New Pages**: 10
-- **Updated Pages**: 14
-- **Unchanged**: 70
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 94
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-container-instances/azure-container-instances.csv`
 
@@ -75,50 +75,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | *(Unclassified)* | 31 | 33.0% |
 
 ## Changes
-
-### New Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes)
-- [Quickstart: Create your first serverless sandbox](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-quickstart)
-- [Save and restore a sandbox](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-tutorial-save-restore)
-- [Connect sandboxes to a virtual network](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-tutorial-virtual-network)
-- [Control outbound traffic with Agent Grid](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-tutorial-agent-grid)
-- [Access Azure resources with an agent identity](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-tutorial-agent-identity)
-- [Run workloads in an enclave](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-tutorial-enclave)
-- [REST and gateway API reference](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-api-reference)
-- [Sandbox gateway protobuf reference](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-ai-sandboxes-gateway-proto)
-- [Azure file share using managed identity](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-volume-azure-files-managed-identity)
-
-### Updated Pages
-
-- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-faq)
-  - Updated: 2025-11-17T08:00:00.000Z → 2026-11-12T08:00:00.000Z
-- [YAML](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-reference-yaml)
-  - Updated: 2026-07-25T08:00:00.000Z → 2026-12-01T23:03:00.000Z
-- [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/container-instances/policy-reference)
-  - Updated: 2025-11-17T08:00:00.000Z → 2026-11-20T23:05:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-faq)
-  - Updated: 2026-10-29T17:04:00.000Z → 2026-12-03T18:05:00.000Z
-- [About Azure Container Instances](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-overview)
-  - Updated: 2026-07-25T08:00:00.000Z → 2026-11-18T07:04:00.000Z
-- [Virtual nodes on Azure Container Instances](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-virtual-nodes)
-  - Updated: 2025-11-17T08:00:00.000Z → 2026-11-10T07:04:00.000Z
-- [Use GPU resources (preview)](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-gpu)
-  - Updated: 2025-11-21T05:55:00.000Z → 2026-11-17T08:00:00.000Z
-- [Configure container group egress with NAT gateway](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-nat-gateway)
-  - Updated: 2025-11-17T08:00:00.000Z → 2026-11-17T08:00:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-overview)
-  - Updated: 2025-11-17T08:00:00.000Z → 2026-11-12T08:00:00.000Z
-- [Create a standby pool](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-create)
-  - Updated: 2025-11-17T08:00:00.000Z → 2026-11-12T08:00:00.000Z
-- [Request a container from a standby pool](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-request-container)
-  - Updated: 2025-11-17T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Update or delete a standby pool](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-update-delete)
-  - Updated: 2025-11-17T08:00:00.000Z → 2026-11-06T08:00:00.000Z
-- [Get pool and container details](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-get-details)
-  - Updated: 2025-11-17T08:00:00.000Z → 2026-11-17T23:04:00.000Z
-- [Understand standby pool health](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-standby-pool-health-state)
-  - Updated: 2025-11-17T08:00:00.000Z → 2026-11-12T08:00:00.000Z
 
 ## Classified Pages
 

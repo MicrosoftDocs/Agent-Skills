@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   troubleshooting: 'Diagnosing and fixing Azure SQL and SQL Server VM issues: capacity,
     performance, connectivity, geo‑replication, memory, transaction logs, I/O throttling,
@@ -16,9 +16,8 @@ category_descriptions:
   security: 'Securing SQL Server on Azure VMs: policies, TLS cert rotation, Key Vault/EKM,
     managed identities, Entra auth, Extended Security Updates, hardening guidance,
     and confidential VM deployment.'
-  deployment: Deploying and migrating SQL Server VMs and Always On availability groups
-    across subnets/regions, including prerequisites, cross-region configs, and disk/FCI
-    migration.
+  deployment: 'Deploying and migrating SQL Server on Azure VMs: Always On AG (single/multi-subnet,
+    cross-region), FCI migration, region moves, Ultra Disk, and confidential VM deployment.'
   decision-making: Guidance for choosing Azure SQL options and pricing, comparing
     SQL VMs vs Managed Instance, planning migrations (including Db2), HADR choices,
     regional feature support, and SQL VM licensing/AHB.
@@ -31,17 +30,17 @@ category_descriptions:
 skill_description: Expert knowledge for SQL Server on Azure Virtual Machines development
   including troubleshooting, best practices, decision making, architecture & design
   patterns, limits & quotas, security, configuration, integrations & coding patterns,
-  and deployment. Use when configuring SQL Server VMs, Always On AG/FCI, SQL IaaS
-  Agent, Key Vault/MI auth, or Blob backup setups, and other SQL Server on Azure Virtual
+  and deployment. Use when configuring SQL Server VMs with AG/FCI, SQL IaaS Agent,
+  Ultra Disk, Key Vault/EKM, or Entra auth, and other SQL Server on Azure Virtual
   Machines related development tasks. Not for Azure SQL Database (use azure-sql-database),
   Azure SQL Managed Instance (use azure-sql-managed-instance), Azure Virtual Machines
-  (use azure-virtual-machines), Azure Virtual Machine Scale Sets (use azure-vm-scalesets).
-use_when: Use when configuring SQL Server VMs, Always On AG/FCI, SQL IaaS Agent, Key
-  Vault/MI auth, or Blob backup setups, and other SQL Server on Azure Virtual Machines
-  related development tasks.
+  (use azure-virtual-machines), Azure Data Science Virtual Machines (use azure-data-science-vm).
+use_when: Use when configuring SQL Server VMs with AG/FCI, SQL IaaS Agent, Ultra Disk,
+  Key Vault/EKM, or Entra auth, and other SQL Server on Azure Virtual Machines related
+  development tasks.
 confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure SQL
   Managed Instance (use azure-sql-managed-instance), Azure Virtual Machines (use azure-virtual-machines),
-  Azure Virtual Machine Scale Sets (use azure-vm-scalesets).
+  Azure Data Science Virtual Machines (use azure-data-science-vm).
 ---
 # SQL Server on Azure Virtual Machines Crawl Report
 
@@ -55,9 +54,9 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 5
-- **Unchanged**: 124
-- **Deleted Pages**: 1
+- **Updated Pages**: 1
+- **Unchanged**: 128
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sql-virtual-machines/azure-sql-virtual-machines.csv`
 
 ## Classification Statistics
@@ -79,20 +78,8 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 
 ### Updated Pages
 
-- [Gateway IP address updates](https://learn.microsoft.com/en-us/azure/azure-sql/database/connectivity-architecture?view=azuresql)
-  - Updated: 2026-02-26T23:41:00.000Z → 2026-11-24T18:40:00.000Z
 - [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql)
-  - Updated: 2026-09-29T05:53:00.000Z → 2026-11-02T08:00:00.000Z
-- [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/modifiable-configuration-reference?view=azuresql)
-  - Updated: 2026-08-10T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- [Known issues with Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/doc-changes-updates-known-issues?view=azuresql)
-  - Updated: 2026-10-12T08:00:00.000Z → 2026-12-11T08:00:00.000Z
-- [What is Azure SQL?](https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview?view=azuresql)
-  - Updated: 2026-03-11T08:00:00.000Z → 2026-11-16T08:00:00.000Z
-
-### Deleted Pages
-
-- ~~Azure SQL decision tree~~ (https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-decision-tree?view=azuresql)
+  - Updated: 2026-11-02T08:00:00.000Z → 2026-12-16T23:38:00.000Z
 
 ## Classified Pages
 
@@ -134,7 +121,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Azure Quickstart templates](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/availability-group-quickstart-template-configure?view=azuresql) | configuration | 0.70 | The page describes detailed, product-specific configuration steps for SQL Server Always On availability groups on Azure VMs using an Azure quickstart template, including cluster setup, listener configuration, and internal load balancer settings. These are concrete Azure/SQL VM configuration patterns that go beyond generic knowledge, but the summary doesn't indicate specific numeric limits or decision matrices, so configuration is the best fit. |
 | [Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/monitoring-sql-database-azure-monitor-reference?view=azuresql) | configuration | 0.70 | Monitoring reference enumerates specific metric names, dimensions, and log categories used for Azure Monitor integration. |
 | [Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/region-availability?view=azuresql) | deployment | 0.70 | Centralized list of which Azure SQL Database features are available in which regions; effectively a region-support matrix, which is deployment-related expert knowledge not inferable from training alone. |
-| [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql) | deployment | 0.70 | A centralized matrix of which Azure SQL Managed Instance features are available in each Azure region is highly product-specific and not generally known to LLMs. This is used for deployment and planning decisions (where you can deploy certain capabilities), matching the deployment category’s focus on platform/tier support matrices and region-specific constraints. |
+| [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql) | deployment | 0.70 | The page is a centralized matrix of which Azure SQL Managed Instance features are available in which Azure regions. This region-by-feature support information is product-specific, not generally known, and directly affects deployment and planning decisions (where you can deploy instances that rely on certain features). While it doesn’t list numeric limits, it provides expert, SKU/region-specific availability constraints that best align with deployment-focused guidance. |
 | [Azure Storage for backup](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/azure-storage-sql-server-backup-restore-use?view=azuresql) | integrations | 0.70 | Covers using Azure Storage with SQL Server BACKUP/RESTORE, including T-SQL/SMO usage and storage-specific parameters. |
 | [Azure shared disks](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/failover-cluster-instance-azure-shared-disks-manually-configure?view=azuresql) | configuration | 0.70 | Step-by-step manual configuration of a SQL Server failover cluster instance on Azure VMs with Azure Shared Disks will include product-specific settings (cluster, storage, networking, SQL configuration) and exact parameter names/values unique to this scenario, which an LLM is unlikely to know from training. |
 | [Backup and restore](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/backup-restore?view=azuresql) | best-practices | 0.70 | Provides product-specific guidance on backup/restore options and considerations unique to SQL Server on Azure VMs. |

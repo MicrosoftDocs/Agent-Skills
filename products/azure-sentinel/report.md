@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  configuration: Configuring Microsoft Sentinel data ingestion, normalization, analytics,
-    automation, health monitoring, multi-tenant setups, and solution content (ASIM,
-    SAP, UEBA, TI, data lake, connectors, rules, playbooks).
+  configuration: 'Configuring Microsoft Sentinel: data connectors, ASIM schemas, analytics/incident
+    rules, automation/playbooks, data lake, UEBA, SAP, health/auditing, and solution-specific
+    monitoring setups.'
   decision-making: Guidance on Sentinel cost planning/optimization, data tiers, connectors,
     XDR integration, and detailed migration paths from legacy SIEMs (Splunk, QRadar,
     ArcSight) and MMA to AMA.
@@ -31,17 +31,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Sentinel development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  configuring data connectors, KQL analytics, playbooks/Logic Apps, UEBA/TI solutions,
-  or Sentinel data lake, and other Azure Sentinel related development tasks. Not for
-  Azure Defender For Cloud (use azure-defender-for-cloud), Azure Security (use azure-security),
-  Azure External Attack Surface Management (use azure-external-attack-surface-management),
-  Azure DDoS Protection (use azure-ddos-protection).
-use_when: Use when configuring data connectors, KQL analytics, playbooks/Logic Apps,
-  UEBA/TI solutions, or Sentinel data lake, and other Azure Sentinel related development
+  configuring Sentinel data connectors, ASIM/KQL analytics, playbooks/Logic Apps,
+  UEBA/SAP, or data lake setups, and other Azure Sentinel related development tasks.
+  Not for Azure Defender For Cloud (use azure-defender-for-cloud), Azure Security
+  (use azure-security), Azure External Attack Surface Management (use azure-external-attack-surface-management),
+  Azure Network Watcher (use azure-network-watcher).
+use_when: Use when configuring Sentinel data connectors, ASIM/KQL analytics, playbooks/Logic
+  Apps, UEBA/SAP, or data lake setups, and other Azure Sentinel related development
   tasks.
 confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-cloud),
   Azure Security (use azure-security), Azure External Attack Surface Management (use
-  azure-external-attack-surface-management), Azure DDoS Protection (use azure-ddos-protection).
+  azure-external-attack-surface-management), Azure Network Watcher (use azure-network-watcher).
 ---
 # Azure Sentinel Crawl Report
 
@@ -54,10 +54,10 @@ confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-clo
 - **Unclassified**: 130
 
 ### Incremental Update
-- **New Pages**: 20
-- **Updated Pages**: 44
-- **Unchanged**: 363
-- **Deleted Pages**: 5
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 426
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sentinel/azure-sentinel.csv`
 
 ## Classification Statistics
@@ -77,80 +77,10 @@ confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-clo
 
 ## Changes
 
-### New Pages
-
-- [Transition an existing Microsoft Sentinel deployment to ISOC](https://learn.microsoft.com/en-us/azure/sentinel/transition-existing-sentinel-deployment)
-- [Update permissions and roles with Defender RBAC](https://learn.microsoft.com/en-us/azure/sentinel/transition-unified-rbac)
-- [Review SOC optimization recommendations](https://learn.microsoft.com/en-us/azure/sentinel/transition-soc-optimization-recommendations)
-- [Update content to use Advanced Hunting tables](https://learn.microsoft.com/en-us/azure/sentinel/transition-advanced-hunting-tables)
-- [Use the automatic migration tool](https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections-automatic)
-- [Resolve migration blockers](https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections-migration-blockers)
-- [Tune alerts from custom detections under evaluation](https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections-alert-tuning)
-- [Convert analytics rules manually](https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections)
-- [Update workbooks to use Advanced Hunting data](https://learn.microsoft.com/en-us/azure/sentinel/update-workbooks-advanced-hunting-data)
-- [Update Logic App playbooks to use Advanced Hunting](https://learn.microsoft.com/en-us/azure/sentinel/transition-logic-app-playbooks)
-- [Update UEBA to use Microsoft Defender XDR data](https://learn.microsoft.com/en-us/azure/sentinel/transition-ueba-to-xdr-data)
-- [Transition MSSP-managed deployments to Microsoft Defender](https://learn.microsoft.com/en-us/azure/sentinel/transition-mssp-deployments)
-- [Optimize Microsoft Defender XDR data ingestion](https://learn.microsoft.com/en-us/azure/sentinel/transition-optimize-xdr-ingestion)
-- [Ingest time normalization](https://learn.microsoft.com/en-us/azure/sentinel/normalization-ingest-time)
-- [Configure ingest time normalization and manage parsers](https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-ingest-time-parsers)
-- [Workspace deployed query time parsers](https://learn.microsoft.com/en-us/azure/sentinel/normalization-about-workspace-parsers)
-- [Manage ASIM query time parsers](https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-parsers)
-- [Develop ASIM query time parsers](https://learn.microsoft.com/en-us/azure/sentinel/isv/normalization-develop-parsers)
-- [Manage tables, tiers, and retention in Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/manage-table-tiers-retention)
-- [Manage tables, tiers, and retention in ISOC](https://learn.microsoft.com/en-us/azure/sentinel/manage-table-tiers-retention-isoc)
-
 ### Updated Pages
 
-- [Overview](https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-applications-overview)
-  - Updated: 2026-08-13T22:35:00.000Z → 2026-11-17T18:34:00.000Z
-- [Deployment prerequisites](https://learn.microsoft.com/en-us/azure/sentinel/sap/prerequisites-for-deploying-sap-continuous-threat-monitoring)
-  - Updated: 2026-09-11T12:39:00.000Z → 2026-11-09T13:39:00.000Z
-- [Connect your SAP system](https://learn.microsoft.com/en-us/azure/sentinel/sap/deploy-data-connector-agentless)
-  - Updated: 2026-08-05T17:42:00.000Z → 2026-11-09T13:39:00.000Z
-- [Troubleshoot SAP data connector](https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-deploy-troubleshoot)
-  - Updated: 2026-10-26T21:47:00.000Z → 2026-11-09T13:39:00.000Z
-- [Update SAP connector and DCR settings](https://learn.microsoft.com/en-us/azure/sentinel/sap/update-sap-connector-data-collection-rule)
-  - Updated: 2026-08-11T12:34:00.000Z → 2026-12-11T18:33:00.000Z
-- [SAP LogServ](https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-logserv-overview)
-  - Updated: 2026-08-04T07:34:00.000Z → 2026-12-02T18:48:00.000Z
-- [Manage watchlists](https://learn.microsoft.com/en-us/azure/sentinel/watchlists-manage)
-  - Updated: 2026-07-01T08:00:00.000Z → 2026-11-17T08:37:00.000Z
-- [Create custom query](https://learn.microsoft.com/en-us/azure/sentinel/hunts-custom-queries)
-  - Updated: 2026-08-08T07:35:00.000Z → 2026-11-17T08:37:00.000Z
-- [Get started with notebooks and MSTICPy](https://learn.microsoft.com/en-us/azure/sentinel/notebook-get-started)
-  - Updated: 2026-07-01T08:00:00.000Z → 2026-11-10T08:00:00.000Z
-- [Launch Jupyter notebook](https://learn.microsoft.com/en-us/azure/sentinel/notebooks-hunt)
-  - Updated: 2026-07-01T08:00:00.000Z → 2026-11-10T08:00:00.000Z
-- [Create automation rules](https://learn.microsoft.com/en-us/azure/sentinel/create-manage-use-automation-rules)
-  - Updated: 2026-08-07T17:41:00.000Z → 2026-09-10T08:00:00.000Z
-- [Create a scheduled rule from a template](https://learn.microsoft.com/en-us/azure/sentinel/create-analytics-rule-from-template)
-  - Updated: 2026-08-11T07:34:00.000Z → 2026-11-17T08:37:00.000Z
-- [Create a scheduled rule from scratch](https://learn.microsoft.com/en-us/azure/sentinel/create-analytics-rules)
-  - Updated: 2026-07-02T08:00:00.000Z → 2026-11-12T08:00:00.000Z
-- [Map data fields to entities](https://learn.microsoft.com/en-us/azure/sentinel/map-data-fields-to-entities)
-  - Updated: 2026-07-02T08:00:00.000Z → 2026-11-17T08:37:00.000Z
-- [Surface custom details in alerts](https://learn.microsoft.com/en-us/azure/sentinel/surface-custom-details-in-alerts)
-  - Updated: 2026-07-02T08:00:00.000Z → 2026-11-12T08:00:00.000Z
-- [Customize alert details](https://learn.microsoft.com/en-us/azure/sentinel/customize-alert-details)
-  - Updated: 2026-07-02T08:00:00.000Z → 2026-11-12T08:00:00.000Z
-- [Create NRT analytics rules](https://learn.microsoft.com/en-us/azure/sentinel/create-nrt-rules)
-  - Updated: 2026-08-11T07:34:00.000Z → 2026-11-12T08:00:00.000Z
-- [MITRE ATT&CK coverage](https://learn.microsoft.com/en-us/azure/sentinel/mitre-coverage)
-  - Updated: 2026-08-10T22:36:00.000Z → 2026-11-17T08:37:00.000Z
-- [Create watchlists](https://learn.microsoft.com/en-us/azure/sentinel/watchlists-create)
-  - Updated: 2026-07-02T08:00:00.000Z → 2026-11-17T08:37:00.000Z
-- [What's new](https://learn.microsoft.com/en-us/azure/sentinel/whats-new)
-  - Updated: 2026-10-21T08:00:00.000Z → 2026-11-16T08:00:00.000Z
-- *...and 24 more*
-
-### Deleted Pages
-
-- ~~Develop ASIM parsers~~ (https://learn.microsoft.com/en-us/azure/sentinel/isv/normalization-develop-parsers)
-- ~~Manage tables, tiers, and retention~~ (https://learn.microsoft.com/en-us/azure/sentinel/manage-table-tiers-retention)
-- ~~Workspace deployed parsers~~ (https://learn.microsoft.com/en-us/azure/sentinel/normalization-about-workspace-parsers)
-- ~~Ingest-time normalization~~ (https://learn.microsoft.com/en-us/azure/sentinel/normalization-ingest-time)
-- ~~Manage ASIM parsers~~ (https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-parsers)
+- [Configure ingest time normalization and manage parsers](https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-ingest-time-parsers)
+  - Updated: 2026-12-11T08:40:00.000Z → 2026-12-17T08:00:00.000Z
 
 ## Classified Pages
 
@@ -283,7 +213,7 @@ confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-clo
 | [Build logic apps with Microsoft Sentinel MCP](https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-logic-apps) | integrations | 0.70 | Shows how to call the Sentinel entity analyzer MCP tool from Azure Logic Apps; likely includes Logic Apps action configuration, parameter mappings, and integration-specific settings. |
 | [Cisco firewalls](https://learn.microsoft.com/en-us/azure/sentinel/cisco-ftd-firewall) | decision-making | 0.70 | The article focuses on when to use ASA vs FTD connectors for Cisco Secure Firewall, providing product-specific decision guidance and trade-offs between connector options, which fits decision-making for connector selection. |
 | [Configure RDP login detection](https://learn.microsoft.com/en-us/azure/sentinel/configure-connector-login-detection) | configuration | 0.70 | The article describes detailed, product-specific configuration steps for the Security Events/Windows Security Events connector to enable anomalous RDP login detection in Microsoft Sentinel. It focuses on how to set up the connector and related options rather than generic concepts, matching the configuration sub-skill. |
-| [Configure ingest time normalization and manage parsers](https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-ingest-time-parsers) | configuration | 0.70 | Describes using Parser management to choose storage options (normalized vs original), manage parser versions, and configure Microsoft-owned parsers—these are concrete Sentinel configuration options and behaviors. |
+| [Configure ingest time normalization and manage parsers](https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-ingest-time-parsers) | configuration | 0.70 | The page describes detailed, product-specific configuration of ingest-time normalization and parser management in Microsoft Sentinel, including options for storing normalized vs original data and managing parser versions. These are concrete configuration behaviors and choices unique to Sentinel’s ASIM parsers, not generic concepts. |
 | [Connect Microsoft Sentinel to AWS](https://learn.microsoft.com/en-us/azure/sentinel/connect-aws-configure-environment) | integrations | 0.70 | AWS connector setup for Sentinel generally includes AWS-specific configuration (IAM roles, policies, S3 bucket settings) and Sentinel connector parameters; these are concrete integration settings rather than conceptual guidance. |
 | [Connect via API-based connectors](https://learn.microsoft.com/en-us/azure/sentinel/connect-services-api-based) | configuration | 0.70 | Describes common setup concepts and requirements for API-based connectors, likely including specific permissions, configuration parameters, and connection methods unique to Sentinel. |
 | [Connect via Windows agent-based connectors](https://learn.microsoft.com/en-us/azure/sentinel/connect-services-windows-based) | configuration | 0.70 | Covers Azure Monitor Agent and data collection rules for Sentinel; these docs usually include specific DCR parameters, supported sources, and configuration details. |

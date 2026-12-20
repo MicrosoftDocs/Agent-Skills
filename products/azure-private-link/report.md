@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   limits-quotas: Limits, quotas, and behaviors for Private Link/Endpoints, including
     per‑resource availability checks, VNet endpoint scaling, and common limit-related
@@ -44,8 +44,8 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 57
+- **Updated Pages**: 1
+- **Unchanged**: 58
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-private-link/azure-private-link.csv`
 
@@ -65,10 +65,8 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ### Updated Pages
 
-- [What is a network security perimeter?](https://learn.microsoft.com/en-us/azure/private-link/network-security-perimeter-concepts)
-  - Updated: 2026-10-02T08:00:00.000Z → 2026-11-09T08:00:00.000Z
-- [Configure service tag access on inbound rules](https://learn.microsoft.com/en-us/azure/private-link/configure-network-security-perimeter-service-tag)
-  - Updated: 2026-10-02T08:00:00.000Z → 2026-11-11T17:56:00.000Z
+- [Configure an application security group](https://learn.microsoft.com/en-us/azure/private-link/configure-asg-private-endpoint)
+  - Updated: 2026-08-12T05:20:00.000Z → 2026-12-16T06:11:00.000Z
 
 ## Classified Pages
 
@@ -111,7 +109,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Connect to a SQL server - PowerShell](https://learn.microsoft.com/en-us/azure/private-link/tutorial-private-endpoint-sql-powershell) | 0.35 | PowerShell tutorial; step-by-step creation of SQL with private endpoint, not a detailed configuration or limits document. |
 | [Connect to a storage account](https://learn.microsoft.com/en-us/azure/private-link/tutorial-private-endpoint-storage-portal) | 0.35 | Storage + Private Endpoint tutorial; scenario-based, not a reference for limits, configuration matrices, or troubleshooting. |
 | [Approve private link connections across subscriptions](https://learn.microsoft.com/en-us/azure/private-link/how-to-approve-private-link-cross-subscription) | 0.30 | How-to for approving private endpoint connections across subscriptions; procedural guidance without detailed RBAC role tables, limits, or error-code mappings. |
-| [Configure an application security group](https://learn.microsoft.com/en-us/azure/private-link/configure-asg-private-endpoint) | 0.30 | Appears to be a how-to guide for associating application security groups with private endpoints. Likely focuses on step-by-step configuration rather than detailed limits, configuration parameter tables, security role definitions, or troubleshooting error codes. No evidence from the summary of numeric limits, RBAC role names, or specialized configuration matrices that would qualify as expert knowledge under the defined categories. |
 | [Configure service tag access on inbound rules](https://learn.microsoft.com/en-us/azure/private-link/configure-network-security-perimeter-service-tag) | 0.30 | Describes how to configure an inbound access rule using service tags at a high level, but the summary does not show concrete configuration parameter tables, specific values, or product-unique settings; appears more like a procedural tutorial than expert reference content. |
 | [Create a Private Link service - PowerShell](https://learn.microsoft.com/en-us/azure/private-link/create-private-link-service-powershell) | 0.30 | Quickstart tutorial for creating a Private Link service with PowerShell; step-by-step but not a configuration reference, limits table, or troubleshooting guide. |
 | [Create a private endpoint - ARM template](https://learn.microsoft.com/en-us/azure/private-link/create-private-endpoint-template) | 0.30 | ARM template quickstart; example template but not a parameter reference or decision/troubleshooting guide. |
@@ -125,6 +122,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [What are network security perimeter links?](https://learn.microsoft.com/en-us/azure/private-link/perimeter-links-overview) | 0.30 | Page is an overview of perimeter links (cross-perimeter connections) and supported regions/services during preview; summary indicates conceptual/feature overview without clear evidence of numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. |
 | [Connect to a SQL server - Azure CLI](https://learn.microsoft.com/en-us/azure/private-link/tutorial-private-endpoint-sql-cli) | 0.25 | Tutorial for connecting to Azure SQL via Private Endpoint using CLI; scenario walkthrough rather than reference limits, configuration matrices, or troubleshooting. |
 | [Create a network security perimeter - Azure CLI](https://learn.microsoft.com/en-us/azure/private-link/create-network-security-perimeter-cli) | 0.25 | CLI quickstart for network security perimeter; tutorial-style content without expert-level configuration matrices or limits. |
+| [Configure an application security group](https://learn.microsoft.com/en-us/azure/private-link/configure-asg-private-endpoint) | 0.20 | Appears to be a how-to/tutorial on associating Azure Private Link private endpoints with application security groups. Likely focuses on step-by-step configuration rather than detailed limits, quotas, security role definitions, or product-specific configuration tables. No indication of numeric limits, error codes, or decision matrices, so it doesn't meet the expert-knowledge criteria for any sub-skill type. |
 | [Connect to a SQL server - Azure portal](https://learn.microsoft.com/en-us/azure/private-link/tutorial-private-endpoint-sql-portal) | 0.20 | Tutorial for connecting Azure SQL via Private Endpoint using the portal; procedural walkthrough without detailed configuration option tables, limits, or troubleshooting mappings. |
 | [Create a Private Link service - ARM template](https://learn.microsoft.com/en-us/azure/private-link/create-private-link-service-template) | 0.20 | ARM template quickstart; example template usage rather than a full configuration reference or decision matrix. |
 | [Create a Private Link service - Azure CLI](https://learn.microsoft.com/en-us/azure/private-link/create-private-link-service-cli) | 0.20 | CLI quickstart for creating a Private Link service; shows commands but not organized configuration parameter reference or limits. |

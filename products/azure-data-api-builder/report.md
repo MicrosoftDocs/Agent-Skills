@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: 'Configuring Data API builder: CLI and JSON schema, entities and
     data sources (SQL/Cosmos), autoentities, caching, security/headers, telemetry/logging/health,
@@ -7,18 +7,17 @@ category_descriptions:
   integrations: 'GraphQL/REST query patterns in DAB: filtering, sorting, pagination,
     field projection, exporting schemas, multi-mutation flows, and using SQL MCP tools
     from AI agents.'
-  troubleshooting: 'Diagnosing and fixing DAB issues: config/CLI errors, REST/CORS
-    problems, GraphQL schema/auth, and database-specific troubles for Cosmos DB, SQL
-    (incl. MCP), MySQL, and PostgreSQL.'
+  troubleshooting: 'Diagnosing and fixing DAB runtime issues: config/CLI errors, REST/CORS
+    problems, GraphQL auth/schema, and database-specific (SQL, MySQL, PostgreSQL,
+    Cosmos DB, SQL MCP) failures.'
   best-practices: 'Guidance on secure, reliable Data API builder setups: config best
     practices, semantic SQL MCP metadata, safe local LLM use, and leveraging DB-specific
     features.'
   limits-quotas: Configuring SQL timeouts, setting and tuning REST/GraphQL page size
     limits, and understanding database-specific constraints and feature requirements
     in Data API builder.
-  security: 'Authentication and authorization for DAB: JWT/Entra/EasyAuth/simulator/unauth,
-    managed identity, SQL auth, row-level security, database policies, and security
-    best practices.'
+  security: Configuring auth for Data API builder (JWT, Entra ID, EasyAuth, OBO, simulator,
+    unauth), using managed identity, and enforcing security/database row-level policies.
   deployment: How to build and run Data API builder from source or Docker, and deploy
     it to Azure (App Service, Cosmos DB, air‑gapped/local SQL) with configuration
     and environment-specific guidance.
@@ -28,16 +27,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Data Api Builder development including
   troubleshooting, best practices, decision making, limits & quotas, security, configuration,
   integrations & coding patterns, and deployment. Use when exposing SQL/Cosmos via
-  DAB REST/GraphQL, tuning paging/timeouts, securing with JWT/Entra, or deploying
-  on Azure, and other Azure Data Api Builder related development tasks. Not for Azure
-  API Management (use azure-api-management), Azure App Service (use azure-app-service),
-  Azure Functions (use azure-functions), Azure Logic Apps (use azure-logic-apps).
+  DAB REST/GraphQL, tuning paging/timeouts, configuring auth, or deploying to Azure,
+  and other Azure Data Api Builder related development tasks. Not for Azure API Management
+  (use azure-api-management), Azure App Service (use azure-app-service), Azure Functions
+  (use azure-functions), Azure SQL Database (use azure-sql-database).
 use_when: Use when exposing SQL/Cosmos via DAB REST/GraphQL, tuning paging/timeouts,
-  securing with JWT/Entra, or deploying on Azure, and other Azure Data Api Builder
-  related development tasks.
+  configuring auth, or deploying to Azure, and other Azure Data Api Builder related
+  development tasks.
 confusable_not_for: Not for Azure API Management (use azure-api-management), Azure
   App Service (use azure-app-service), Azure Functions (use azure-functions), Azure
-  Logic Apps (use azure-logic-apps).
+  SQL Database (use azure-sql-database).
 ---
 # Azure Data Api Builder Crawl Report
 
@@ -50,9 +49,9 @@ confusable_not_for: Not for Azure API Management (use azure-api-management), Azu
 - **Unclassified**: 45
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 10
-- **Unchanged**: 125
+- **New Pages**: 0
+- **Updated Pages**: 3
+- **Unchanged**: 133
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-data-api-builder/azure-data-api-builder.csv`
 
@@ -72,32 +71,14 @@ confusable_not_for: Not for Azure API Management (use azure-api-management), Azu
 
 ## Changes
 
-### New Pages
-
-- [DAB 2.1 (GA)](https://learn.microsoft.com/en-us/azure/data-api-builder/whats-new/version-2-1)
-
 ### Updated Pages
 
-- [Pass-through (OBO)](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/authenticate-on-behalf-of)
-  - Updated: 2026-04-01T23:07:00.000Z → 2026-11-27T00:02:00.000Z
-- [Configuration](https://learn.microsoft.com/en-us/azure/data-api-builder/configuration/runtime)
-  - Updated: 2026-04-01T23:07:00.000Z → 2026-12-04T08:00:00.000Z
-- [Session Context](https://learn.microsoft.com/en-us/azure/data-api-builder/reference-database-specific-features)
-  - Updated: 2026-04-01T23:07:00.000Z → 2026-12-05T06:02:00.000Z
-- [Feature Availability](https://learn.microsoft.com/en-us/azure/data-api-builder/feature-availability)
-  - Updated: 2026-08-17T08:00:00.000Z → 2026-12-04T08:00:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/whats-new/)
-  - Updated: 2026-06-22T17:10:00Z → 2026-12-05T06:02:00Z
-- [DAB 2.0 (GA)](https://learn.microsoft.com/en-us/azure/data-api-builder/whats-new/version-2-0)
-  - Updated: 2026-06-19T08:00:00.000Z → 2026-11-25T08:00:00.000Z
-- [On-behalf-of to Azure SQL](https://learn.microsoft.com/en-us/azure/data-api-builder/quickstart/authentication-on-behalf-of)
-  - Updated: 2026-06-04T17:04:00.000Z → 2026-11-25T08:00:00.000Z
-- [Property: Data Source](https://learn.microsoft.com/en-us/azure/data-api-builder/configuration/data-source)
-  - Updated: 2026-06-04T17:04:00.000Z → 2026-11-27T00:02:00.000Z
-- [Property: Runtime](https://learn.microsoft.com/en-us/azure/data-api-builder/configuration/runtime)
-  - Updated: 2026-04-01T23:07:00.000Z → 2026-12-04T08:00:00.000Z
-- [Aggregate data](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/graphql/aggregate-data)
-  - Updated: 2026-06-23T17:09:00.000Z → 2026-12-04T08:00:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/data-api-builder/faq)
+  - Updated: 2026-04-01T23:07:00.000Z → 2026-12-16T06:02:00.000Z
+- [Security landing](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/)
+  - Updated: 2026-04-04T05:02:00Z → 2026-12-16T06:02:00Z
+- [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/)
+  - Updated: 2026-05-15T17:03:00Z → 2026-12-16T06:02:00Z
 
 ## Classified Pages
 
@@ -147,7 +128,7 @@ confusable_not_for: Not for Azure API Management (use azure-api-management), Azu
 | [Data Manipulation Tools](https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/data-manipulation-language-tools) | integrations | 0.70 | Reference for seven DML tools exposed by SQL MCP Server to AI agents, describing a typed CRUD surface and how tools map to database operations under role-based access control; this is a product-specific tool surface for AI integrations, likely including method names, parameters, and behaviors that constitute integration patterns rather than generic SQL knowledge. |
 | [Database RLS](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/row-level-security) | security | 0.70 | Covers a product-specific pattern for forwarding claims via session context to SQL Server row-level security, including how this differs from DAB database policies and mentions OBO support; this is detailed security configuration/behavior unique to DAB. |
 | [Environment-specific configs](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/config/environments) | configuration | 0.70 | Describes environment-specific config files (dab-config.Development.json, etc.); includes concrete file naming and resolution behavior. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/data-api-builder/faq) | troubleshooting | 0.70 | FAQ pages for specific Azure services typically include concrete error messages, behavioral quirks, and product-specific clarifications (for example, supported scenarios, limitations, and how to resolve common problems). This kind of symptom → explanation guidance is not generic knowledge and aligns best with the troubleshooting sub-skill, even if not structured as a formal troubleshooting guide. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/data-api-builder/faq) | troubleshooting | 0.70 | FAQ content for Data API builder typically includes product-specific error messages, behavioral quirks, and clarifications (for example, supported authentication flows, configuration edge cases, and limitations) that go beyond generic knowledge. These are organized as question → explanation → resolution patterns, fitting the troubleshooting category more than general overview. While not a formal error-code table, the page likely contains concrete, product-specific guidance that an LLM wouldn’t reliably know from training. |
 | [Feature Availability](https://learn.microsoft.com/en-us/azure/data-api-builder/feature-availability) | decision-making | 0.70 | A feature availability matrix across multiple databases and API platforms is a comparison table that helps decide which features can be used with which backend. This is product-specific decision guidance with quantified capabilities per platform, matching the decision-making sub-skill type. |
 | [If-Match header](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/rest/http-if-match) | configuration | 0.70 | Explains how the If-Match HTTP header changes PUT/PATCH behavior from upsert to update-only in DAB. This is a specific configuration/behavior mapping between HTTP headers and DAB’s data operations. |
 | [Keyword $after](https://learn.microsoft.com/en-us/azure/data-api-builder/keywords/after-rest) | integrations | 0.70 | Details DAB’s keyset pagination using $after, token generation, and continuation semantics. This is a product-specific pagination pattern and behavior beyond generic REST knowledge. |
@@ -165,6 +146,7 @@ confusable_not_for: Not for Azure API Management (use azure-api-management), Azu
 | [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/deployment/) | deployment | 0.70 | Comparison page for multiple deployment targets (App Service, Container Apps, AKS, ACI, local Docker, air-gapped, source-based). These pages typically include which deployment methods are supported on which platforms and environments, and constraints per option, which are product-specific deployment details not generally known from training. |
 | [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/quickstart/microsoft-sql-security) | decision-making | 0.70 | Compares multiple Microsoft SQL security quickstarts and helps choose between credentials, managed identity, Entra, policies, RLS, and OBO; this is explicit decision guidance across options with scenario-based recommendations. |
 | [Relationships](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/graphql/relationships) | configuration | 0.70 | Covers how to define relationships in the configuration file so GraphQL queries can traverse related entities. This is detailed, product-specific configuration of relationships. |
+| [Security landing](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/) | security | 0.70 | Security-focused page that goes beyond concepts and links directly to provider-specific configuration and CLI options for Data API builder authentication. While the summary is high-level, this doc typically includes concrete settings (auth models, provider names, required config fields) that are product-specific and not generic security theory, fitting the security sub-skill. |
 | [Semantic Descriptions](https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/how-to-add-descriptions) | best-practices | 0.70 | Explains how to add descriptions to entities, fields, and parameters with CLI examples and explicitly mentions best practices. This is product-specific guidance for improving AI agent accuracy, including concrete configuration patterns and recommendations unique to SQL MCP Server. |
 | [Simulated (Testing)](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/authenticate-simulator) | security | 0.70 | Describes DAB’s Simulator auth provider with concrete configuration fields and how to simulate roles/claims, which is a product-specific security/testing mechanism not derivable from generic knowledge. |
 | [Stdio Transport](https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/stdio-transport) | configuration | 0.70 | Explains the --mcp-stdio flag, process model, and configuration for stdio transport, which are specific operational settings for SQL MCP Server. |
@@ -184,7 +166,6 @@ confusable_not_for: Not for Azure API Management (use azure-api-management), Azu
 | [Keyword $select](https://learn.microsoft.com/en-us/azure/data-api-builder/keywords/select-rest) | integrations | 0.65 | Describes DAB-specific behavior of $select including how internal columns are handled and interactions with ordering, pagination, security, and configuration. This is product-specific query behavior and edge cases that go beyond generic REST knowledge. |
 | [Query Timeout](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/database/timeout) | limits-quotas | 0.65 | Explains how DAB handles query timeouts (no global runtime setting, use DB connection string or MCP-specific settings). While the summary doesn’t show exact numbers, it contains product-specific timeout behavior and configuration constraints, fitting limits/quotas around timeouts. |
 | [Role Inheritance](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/role-inheritance) | configuration | 0.65 | Describes DAB 2.0 role inheritance with concrete configuration patterns (role names, inheritance structure) that are specific to DAB’s authorization model, beyond generic RBAC concepts. |
-| [Security landing](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/) | security | 0.65 | Security and authentication hub that compares providers and links to configuration; likely includes provider names and mapping to configuration/CLI options. |
 | [dab export](https://learn.microsoft.com/en-us/azure/data-api-builder/command-line/dab-export) | integrations | 0.65 | A CLI reference page for exporting or generating GraphQL schemas typically includes command syntax, flags, and parameter names/values specific to Data API builder. Those product-specific CLI parameters and modes qualify as integration/coding patterns rather than generic knowledge. |
 | [Database views](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/graphql/views) | configuration | 0.64 | Explains how to configure database views as GraphQL types for queries and mutations in DAB. This is concrete configuration behavior for mapping views into the GraphQL schema. |
 | [Keyword $orderby](https://learn.microsoft.com/en-us/azure/data-api-builder/keywords/orderby-rest) | integrations | 0.64 | Describes DAB-specific ordering behavior, default sort by primary key, and composite key ordering. These are concrete query semantics unique to DAB’s REST implementation. |
@@ -224,7 +205,6 @@ confusable_not_for: Not for Azure API Management (use azure-api-management), Azu
 | [DAB Add](https://learn.microsoft.com/en-us/azure/data-api-builder/vscode-extension/add) | 0.30 | Covers adding entities via the extension; likely a how-to workflow without detailed configuration tables, limits, or error-code-based troubleshooting. |
 | [DAB Init](https://learn.microsoft.com/en-us/azure/data-api-builder/vscode-extension/init) | 0.30 | Describes scaffolding a new configuration file with defaults, but summary suggests a tutorial-style guide rather than a parameter reference or best-practices list. |
 | [Level 1 cache (in-memory)](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/cache/level-1) | 0.30 | Summary indicates a conceptual explanation of Level 1 cache benefits without exposing concrete configuration parameters, limits, or product-specific gotchas. Likely an overview of behavior rather than detailed config or best practices. |
-| [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/) | 0.30 | High-level page introducing SQL MCP Server, its purpose, and capabilities. Description indicates overview and getting started, not detailed configuration tables, limits, or troubleshooting content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/vscode-extension/) | 0.30 | High-level description of VS Code extensions and workflows; likely a navigational/overview page without detailed configuration tables, limits, or error mappings. |
 | [What Is the Extension?](https://learn.microsoft.com/en-us/azure/data-api-builder/vscode-extension/overview) | 0.30 | Overview of VS Code extensions and workflows. Summary does not indicate detailed configuration parameters, limits, or troubleshooting content; more of a tooling overview. |
 | [What is SQL MCP Server?](https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/overview) | 0.30 | An overview of SQL MCP Server, its version availability, and conceptual benefits. The summary does not indicate detailed configuration parameters, decision matrices, or error mappings; it is primarily conceptual and introductory. |
@@ -234,6 +214,7 @@ confusable_not_for: Not for Azure API Management (use azure-api-management), Azu
 | [DAB Start](https://learn.microsoft.com/en-us/azure/data-api-builder/vscode-extension/start) | 0.20 | Focuses on running `dab start` from VS Code; appears to be a basic usage guide rather than configuration reference or deployment constraints. |
 | [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/graphql/) | 0.20 | High-level description of GraphQL API capabilities (queries, mutations, relationships, aggregation). No indication of detailed config, limits, or troubleshooting content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/rest/) | 0.20 | Conceptual overview of REST API capabilities (CRUD, filtering, sorting, pagination, OpenAPI). No indication of detailed configuration tables, limits, or error mappings. |
+| [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/) | 0.20 | Appears to be a getting-started and conceptual overview of SQL MCP Server built on Data API builder, focused on explaining how it enables AI agents to interact with SQL databases. The description emphasizes setup and examples but does not indicate detailed configuration tables, limits, error codes, or security roles; likely tutorial/overview rather than expert reference content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/whats-new/) | 0.20 | Release notes landing page summarizing versions and features; likely high-level without detailed limits, configs, or error mappings. |
 | [What is Data API builder (DAB)?](https://learn.microsoft.com/en-us/azure/data-api-builder/overview) | 0.20 | High-level product overview of Data API builder; no detailed configuration tables, limits, or product-specific patterns. |
 | [What is REST Endpoint?](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/rest/overview) | 0.20 | “How to call REST endpoints” sounds like general usage/tutorial content without explicit mention of limits, config matrices, or troubleshooting details. |

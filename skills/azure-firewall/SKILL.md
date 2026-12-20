@@ -1,9 +1,9 @@
 ---
 name: azure-firewall
-description: Expert knowledge for Azure Firewall development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Azure Firewall rules, DNS proxy, hub-spoke routing, DNAT/SNAT, or AKS and SFTP traffic, and other Azure Firewall related development tasks. Not for Azure Firewall Manager (use azure-firewall-manager), Azure Web Application Firewall (use azure-web-application-firewall), Azure Virtual Network (use azure-virtual-network), Azure Networking (use azure-networking).
+description: Expert knowledge for Azure Firewall development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Azure Firewall SKUs, DNAT/SNAT rules, DNS proxy, hub-spoke routing, or AKS protection, and other Azure Firewall related development tasks. Not for Azure Firewall Manager (use azure-firewall-manager), Azure Virtual Network (use azure-virtual-network), Azure Virtual Network Manager (use azure-virtual-network-manager), Azure Web Application Firewall (use azure-web-application-firewall).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Firewall Skill
@@ -28,9 +28,9 @@ This skill requires **network access** to fetch documentation content:
 | Best Practices | L43-L48 | Guidance on Azure Firewall DNS proxy behavior/caching and techniques to tune rules, throughput, and configuration for better performance and lower latency. |
 | Decision Making | L49-L56 | Guidance on choosing the right Azure Firewall SKU, comparing Basic/Standard/Premium features and performance, and deploying Azure Firewall Basic via portal and policy. |
 | Architecture & Design Patterns | L57-L67 | Design patterns for Azure Firewall deployment: hub-spoke routing, forced tunneling, SLB integration, management NIC use, AVD/M365 protection, and DNAT for overlapping private networks. |
-| Limits & Quotas | L68-L79 | Configuring Azure Firewall scale limits: multiple public IPs, SNAT port scaling with NAT Gateway/V2, prescaling capacity ranges, and TCP session idle timeout settings. |
-| Security | L80-L97 | Configuring Azure Firewall security: threat protection (malware, prompts, apps), TLS/certificates, DLP, AKS protection, roles/permissions, best practices, and secure hybrid/inbound deployments. |
-| Configuration | L98-L123 | Configuring Azure Firewall behavior: rules, IP groups, DNS/FQDN/SQL/FTP/HTTP settings, geolocation/SNAT/DNAT, availability zones, maintenance windows, logging, and bulk management. |
+| Limits & Quotas | L68-L80 | Configuring Azure Firewall capacity, limits, SNAT scaling (NAT Gateway, prescaling), TCP idle timeouts, and deploying multiple public IPs via ARM/Bicep/Terraform. |
+| Security | L81-L98 | Configuring Azure Firewall security: threat protection (malware, prompts, apps), TLS/certificates, DLP, AKS protection, roles/permissions, best practices, and secure hybrid/inbound deployments. |
+| Configuration | L99-L123 | Configuring Azure Firewall behavior: rules, IP groups, DNS/FQDN/SQL/FTP/HTTP settings, geolocation/SNAT/DNAT, availability zones, maintenance windows, logging, and bulk management. |
 | Integrations & Coding Patterns | L124-L128 | Configuring Azure Firewall to securely access Azure Storage via SFTP, including required rules, network paths, and integration patterns for SFTP traffic. |
 | Deployment | L129-L139 | Guides for deploying Azure Firewall (Standard/Premium) with AKS/containers, IP Groups, DDoS, and using ARM, Bicep, Terraform, plus SKU change and premium config steps. |
 
@@ -69,6 +69,7 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Deploy Azure Firewall with multiple public IPs | https://learn.microsoft.com/en-us/azure/firewall/deploy-multi-public-ip-powershell |
+| Azure Firewall limits, behaviors, and constraints | https://learn.microsoft.com/en-us/azure/firewall/firewall-faq |
 | Scale Azure Firewall SNAT ports with NAT Gateway | https://learn.microsoft.com/en-us/azure/firewall/integrate-with-nat-gateway |
 | Integrate Azure Firewall with NAT Gateway V2 for SNAT scaling | https://learn.microsoft.com/en-us/azure/firewall/integrate-with-nat-gateway-v2 |
 | Configure Azure Firewall prescaling capacity ranges | https://learn.microsoft.com/en-us/azure/firewall/prescaling |
@@ -112,7 +113,6 @@ This skill requires **network access** to fetch documentation content:
 | Analyze Azure Firewall data using workbooks | https://learn.microsoft.com/en-us/azure/firewall/firewall-workbook |
 | Use Azure Firewall FQDN tags in application rules | https://learn.microsoft.com/en-us/azure/firewall/fqdn-tags |
 | Configure FTP modes and security on Azure Firewall | https://learn.microsoft.com/en-us/azure/firewall/ftp-support |
-| Set up geolocation filtering in Azure Firewall | https://learn.microsoft.com/en-us/azure/firewall/geo-ip-filtering |
 | Configure IP Groups for Azure Firewall rules | https://learn.microsoft.com/en-us/azure/firewall/ip-groups |
 | Configure and analyze Azure Firewall monitoring logs | https://learn.microsoft.com/en-us/azure/firewall/monitor-firewall |
 | Reference Azure Firewall monitoring logs and metrics | https://learn.microsoft.com/en-us/azure/firewall/monitor-firewall-reference |

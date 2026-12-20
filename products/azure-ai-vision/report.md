@@ -42,8 +42,8 @@ confusable_not_for: Not for Azure AI Custom Vision (use azure-custom-vision), Az
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 6
-- **Unchanged**: 39
+- **Updated Pages**: 0
+- **Unchanged**: 45
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-ai-vision/azure-ai-vision.csv`
 
@@ -59,21 +59,6 @@ confusable_not_for: Not for Azure AI Custom Vision (use azure-custom-vision), Az
 | *(Unclassified)* | 25 | 55.6% |
 
 ## Changes
-
-### Updated Pages
-
-- [What is Azure Vision?](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview)
-  - Updated: 2026-02-25T02:49:00.000Z → 2026-11-17T19:54:00.000Z
-- [Generate alt text for images](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/use-case-alt-text)
-  - Updated: 2026-04-01T06:05:00.000Z → 2026-10-19T22:12:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/sdk/overview-sdk)
-  - Updated: 2026-01-29T23:08:00.000Z → 2026-10-19T22:12:00.000Z
-- [Generate a smart-cropped thumbnail](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/generate-thumbnail)
-  - Updated: 2026-04-01T06:05:00.000Z → 2026-10-19T22:12:00.000Z
-- [Smart-cropped thumbnails](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-generate-thumbnails-40)
-  - Updated: 2026-04-01T06:05:00.000Z → 2026-10-19T22:12:00.000Z
-- [Multimodal embeddings](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-image-retrieval)
-  - Updated: 2025-09-16T08:00:00.000Z → 2026-11-17T19:54:00.000Z
 
 ## Classified Pages
 

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: How to configure Azure ML components, AutoML jobs, compute, networking,
     datastores, deployments, monitoring, feature stores, and CLI/YAML schemas for
@@ -24,21 +24,22 @@ category_descriptions:
   integrations: Integrating Azure ML with data platforms, REST/MLflow APIs, Spark,
     Databricks/Synapse/Fabric, and building/debugging prompt flow/RAG tools and deployments.
   deployment: Deploying and operationalizing models, pipelines, and prompt flow (online/batch,
-    serverless, custom containers, CI/CD, MLOps, blue‑green, RAG, Hugging Face, ONNX,
-    MLflow) on Azure ML
+    serverless, CI/CD, MLOps/GenAIOps) across Azure ML, including blue-green rollouts
+    and multi-workspace scenarios.
 skill_description: Expert knowledge for Azure Machine Learning development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when using AutoML, online endpoints, Prompt Flow, vector stores, or Model Catalog
-  workloads, and other Azure Machine Learning related development tasks. Not for Azure
-  Databricks (use azure-databricks), Azure Synapse Analytics (use azure-synapse-analytics),
-  Azure HDInsight (use azure-hdinsight), Azure Data Science Virtual Machines (use
-  azure-data-science-vm).
-use_when: Use when using AutoML, online endpoints, Prompt Flow, vector stores, or
-  Model Catalog workloads, and other Azure Machine Learning related development tasks.
-confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synapse
-  Analytics (use azure-synapse-analytics), Azure HDInsight (use azure-hdinsight),
-  Azure Data Science Virtual Machines (use azure-data-science-vm).
+  Use when running AutoML jobs, online endpoints, Prompt Flow/RAG tools, vector stores,
+  or CI/CD MLOps deployments, and other Azure Machine Learning related development
+  tasks. Not for Azure Databricks (use azure-databricks), Azure HDInsight (use azure-hdinsight),
+  Azure Data Science Virtual Machines (use azure-data-science-vm), Azure Synapse Analytics
+  (use azure-synapse-analytics).
+use_when: Use when running AutoML jobs, online endpoints, Prompt Flow/RAG tools, vector
+  stores, or CI/CD MLOps deployments, and other Azure Machine Learning related development
+  tasks.
+confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure HDInsight
+  (use azure-hdinsight), Azure Data Science Virtual Machines (use azure-data-science-vm),
+  Azure Synapse Analytics (use azure-synapse-analytics).
 ---
 # Azure Machine Learning Crawl Report
 
@@ -51,10 +52,10 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 - **Unclassified**: 145
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 6
-- **Unchanged**: 546
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 553
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-machine-learning/azure-machine-learning.csv`
 
 ## Classification Statistics
@@ -74,29 +75,10 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 
 ## Changes
 
-### New Pages
-
-- [Enable Zero-copy Access to OneLake Files in Azure Machine Learning](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-onelake-zero-copy-aml?view=azureml-api-2)
-- [Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-connection-ai-search?view=azureml-api-2)
-
 ### Updated Pages
 
-- [Compute targets](https://learn.microsoft.com/en-us/azure/machine-learning/concept-compute-target?view=azureml-api-2)
-  - Updated: 2026-03-31T22:17:00.000Z → 2026-12-08T18:10:00.000Z
 - [Deploy and cut over](https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-deploy-migrated-agent-framework-workflow?view=azureml-api-2)
-  - Updated: 2026-05-20T17:10:00.000Z → 2026-11-22T15:03:00.000Z
-- [What is a vector store](https://learn.microsoft.com/en-us/azure/machine-learning/concept-vector-stores?view=azureml-api-2)
-  - Updated: 2026-08-31T22:12:00.000Z → 2026-11-17T19:54:00.000Z
-- [How to create a vector index](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-vector-index?view=azureml-api-2)
-  - Updated: 2026-03-31T22:17:00.000Z → 2026-11-17T19:54:00.000Z
-- [Managed online endpoints VM SKU list](https://learn.microsoft.com/en-us/azure/machine-learning/reference-managed-online-endpoints-vm-sku-list?view=azureml-api-2)
-  - Updated: 2025-10-18T08:00:00.000Z → 2026-12-08T18:10:00.000Z
-- [Compute instance image release notes](https://learn.microsoft.com/en-us/azure/machine-learning/azure-machine-learning-ci-image-release-notes?view=azureml-api-2)
-  - Updated: 2026-10-01T08:00:00.000Z → 2026-12-08T18:10:00.000Z
-
-### Deleted Pages
-
-- ~~Azure AI Search~~ (https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-connection-ai-search?view=azureml-api-2)
+  - Updated: 2026-11-22T15:03:00.000Z → 2026-12-15T08:00:00.000Z
 
 ## Classified Pages
 
@@ -291,7 +273,6 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 | [Configure network isolation with v2](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-configure-network-isolation-with-v2?view=azureml-api-2) | configuration | 0.72 | Explains network isolation changes on the v2 API platform and how to adjust existing setups; likely includes specific resource providers, endpoint names, and configuration changes required, which are detailed, version-specific configuration instructions. |
 | [Convert Word to Vector](https://learn.microsoft.com/en-us/azure/machine-learning/component-reference/convert-word-to-vector?view=azureml-api-2) | configuration | 0.72 | Describes Azure ML’s Convert Word to Vector component, including selectable Word2Vec models, parameters, and outputs, which are detailed configuration options. |
 | [Decision Forest Regression](https://learn.microsoft.com/en-us/azure/machine-learning/component-reference/decision-forest-regression?view=azureml-api-2) | configuration | 0.72 | Component reference pages for Azure ML designer typically list all hyperparameters, their allowed ranges, defaults, and behavior specific to this service. Those parameter tables and option descriptions are product-specific configuration knowledge beyond generic ML theory. |
-| [Deploy and cut over](https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-deploy-migrated-agent-framework-workflow?view=azureml-api-2) | deployment | 0.72 | The page focuses on deploying and operating migrated Microsoft Agent Framework workflows to Azure Container Apps, including CI/CD quality gates and production traffic cutover from Prompt Flow. This is product- and scenario-specific deployment guidance with concrete steps and constraints around migration and retirement timelines, which go beyond generic deployment knowledge. |
 | [Enable Zero-copy Access to OneLake Files in Azure Machine Learning](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-onelake-zero-copy-aml?view=azureml-api-2) | configuration | 0.72 | The article describes how to configure Azure Machine Learning to access Microsoft Fabric OneLake data without copying, including product-specific datastore setup, connection details, and data asset configuration unique to this integration. It focuses on concrete configuration steps and parameters rather than just conceptual overview, matching the configuration sub-skill. |
 | [Fast Forest Quantile Regression](https://learn.microsoft.com/en-us/azure/machine-learning/component-reference/fast-forest-quantile-regression?view=azureml-api-2) | configuration | 0.72 | Describes a specific Azure ML designer module with its tunable options and parameters (quantiles, tree settings, etc.). These are concrete component configuration details, not just conceptual ML content. |
 | [Init Image Transformation](https://learn.microsoft.com/en-us/azure/machine-learning/component-reference/init-image-transformation?view=azureml-api-2) | configuration | 0.72 | Component reference pages for designer components typically list all input/output ports and parameter names, allowed values, and defaults (for example resize modes, interpolation options, normalization settings). These are product-specific configuration details that qualify as expert knowledge. |
@@ -345,6 +326,7 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 | [Debug online endpoints locally VS Code](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-debug-managed-online-endpoints-visual-studio-code?view=azureml-api-2) | troubleshooting | 0.70 | Focuses on debugging endpoints locally using VS Code and Azure ML local endpoints; provides product-specific debugging workflow and commands. |
 | [Deploy MLflow models to Batch Endpoints](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-mlflow-batch?view=azureml-api-2) | deployment | 0.70 | Covers deploying MLflow models for batch inference with Azure ML batch endpoints, including endpoint/job configuration, supported input formats, and execution details. These are product-specific deployment configurations and behaviors. |
 | [Deploy a flow to online endpoint for real-time inference with CLI](https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-deploy-to-code?view=azureml-api-2) | deployment | 0.70 | Deploying flows to managed or Kubernetes online endpoints typically includes endpoint-specific constraints, supported deployment methods, and product-specific requirements (for prompt flow and Azure ML). This aligns best with deployment, as it likely contains expert details about supported endpoint types and deployment behavior beyond generic CLI usage. |
+| [Deploy and cut over](https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-deploy-migrated-agent-framework-workflow?view=azureml-api-2) | deployment | 0.70 | The page focuses on deploying and operating migrated Agent Framework workflows from Prompt Flow, including CI/CD quality gates and production traffic cutover. This is product- and scenario-specific deployment guidance with concrete operational steps and constraints around migration timelines, making it expert deployment knowledge rather than a generic tutorial. |
 | [Deploy and run MLflow models in Spark jobs](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-deploy-mlflow-model-spark-jobs?view=azureml-api-2) | integrations | 0.70 | Explains how to integrate MLflow models into Spark jobs on Azure ML, with concrete configuration and code patterns for Spark + MLflow + Azure ML. This is a cross-service integration pattern with product-specific parameters. |
 | [Deploy pipelines with batch endpoints](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-use-batch-pipeline-deployments?view=azureml-api-2) | deployment | 0.70 | Describes deploying pipeline components as batch deployments, with Azure ML–specific endpoint/deployment configuration, component wiring, and invocation details that define how pipelines are operationalized on this platform. |
 | [Enable trace and collect feedback for a flow deployment](https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-enable-trace-feedback-for-deployment?view=azureml-api-2) | configuration | 0.70 | Enabling trace and feedback for a flow deployment suggests product-specific settings, parameters, and possibly configuration options for logging and feedback collection. This fits configuration, as it likely documents concrete options and values unique to prompt flow deployments. |

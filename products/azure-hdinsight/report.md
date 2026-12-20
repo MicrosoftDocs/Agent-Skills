@@ -53,8 +53,8 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 424
+- **Updated Pages**: 0
+- **Unchanged**: 426
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-hdinsight/azure-hdinsight.csv`
 
@@ -74,13 +74,6 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure Synap
 | *(Unclassified)* | 89 | 20.9% |
 
 ## Changes
-
-### Updated Pages
-
-- [Best practices - storage](https://learn.microsoft.com/en-us/azure/hdinsight/hadoop/apache-hadoop-on-premises-migration-best-practices-storage)
-  - Updated: 2024-07-24T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- [High availability of data](https://learn.microsoft.com/en-us/azure/hdinsight/kafka/apache-kafka-high-availability)
-  - Updated: 2024-06-15T08:00:00.000Z → 2026-12-03T23:27:00.000Z
 
 ## Classified Pages
 

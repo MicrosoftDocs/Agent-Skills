@@ -1,9 +1,9 @@
 ---
 name: azure-cost-management
-description: Expert knowledge for Cost Management development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Azure billing APIs, budgets/alerts, reservations & savings plans, exports, or EA/MCA/CSP accounts, and other Cost Management related development tasks. Not for Azure Advisor (use azure-advisor), Azure Monitor (use azure-monitor), Azure Policy (use azure-policy), Azure Impact Reporting (use azure-impact-reporting).
+description: Expert knowledge for Cost Management development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Azure billing APIs, budgets/alerts, reservations/savings plans, exports to storage, or EA/MCA/CSP accounts, and other Cost Management related development tasks. Not for Azure Advisor (use azure-advisor), Azure Monitor (use azure-monitor), Azure Impact Reporting (use azure-impact-reporting), Azure Quotas (use azure-quotas).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Cost Management Skill
@@ -26,12 +26,12 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L36-L65 | Diagnosing and fixing Azure billing, subscription, reservations, savings plans, payment, and portal access errors, including sign-up, student accounts, MCA/EA/CSP billing, and utilization issues. |
 | Best Practices | L66-L77 | Best practices for analyzing Azure costs, optimizing spend (reservations, Hybrid Benefit, Advisor), managing subscriptions, and planning organization-wide cost management. |
-| Decision Making | L78-L121 | Guidance for choosing and configuring Azure billing, cost allocation, reservations, savings plans, Hybrid Benefit, and EA/MCA/CSP migrations to optimize cloud costs and discounts. |
-| Limits & Quotas | L122-L134 | Limits, quotas, and timing for Cost Management data, free account credits, subscription spending, reservations, savings plans, multiple subscriptions, and dormant billing accounts. |
-| Security | L135-L157 | Managing secure access to Azure billing, cost data, reservations, and savings plans using RBAC and admin roles, plus policies for subscription transfers and compliant purchasing/tax documents. |
-| Configuration | L158-L185 | Configuring Cost Management: tags, alerts, budgets, exports, cost views/filtering, reservation scope/renewal/amortization, SQL license/HBI setup, and subscription/billing ownership policies. |
-| Integrations & Coding Patterns | L186-L205 | APIs, scripts, and PowerShell patterns to automate Azure cost management, billing analysis, and subscription lifecycle across EA, MCA, Partner, and multi-tenant/Entra scenarios. |
-| Deployment | L206-L209 | Configuring automated, large-scale exports of Azure cost and usage data to storage (like Azure Storage), including setup, scheduling, and management for ongoing cost analysis. |
+| Decision Making | L78-L123 | Guidance on choosing Azure billing models, reservations, savings plans, cost allocation, subscription/offer transfers, and EA/MCA/CSP migrations to optimize and understand costs. |
+| Limits & Quotas | L124-L136 | Limits, quotas, and timing for Cost Management data, free account credits, subscription spending, reservations, savings plans, multiple subscriptions, and dormant billing accounts. |
+| Security | L137-L160 | Managing secure access to Azure billing, cost data, subscriptions, reservations, savings plans, tax docs, and EA/MCA roles using RBAC, admin roles, policies, and cross-tenant configurations |
+| Configuration | L161-L185 | Configuring Cost Management: tags, alerts, budgets, exports, cost views/filtering, reservation scope/renewal/amortization, SQL license/HBI setup, and subscription/billing ownership policies. |
+| Integrations & Coding Patterns | L186-L204 | APIs, scripts, and PowerShell patterns to automate Azure cost management, billing analysis, and subscription lifecycle across EA, MCA, Partner, and multi-tenant/Entra scenarios. |
+| Deployment | L205-L208 | Configuring automated, large-scale exports of Azure cost and usage data to storage (like Azure Storage), including setup, scheduling, and management for ongoing cost analysis. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -86,8 +86,10 @@ This skill requires **network access** to fetch documentation content:
 | Understand Azure data transfer fees and scenarios | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/data-transfer-fees |
 | Decide on Azure EA VM reserved instances savings | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/ea-portal-vm-reservations |
 | Evaluate Azure EA pricing and usage calculations | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/ea-pricing-overview |
-| Transfer MCA-Online Azure subscriptions to Enterprise Agreement | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-online-ea-transfer |
-| Decide and understand supported Azure product transfers | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/subscription-transfer |
+| Move MCA-Online individual subscriptions into Enterprise Agreement | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-online-ea-transfer |
+| Transfer Azure product billing to Microsoft Customer Agreement | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-request-billing-ownership |
+| Transfer MOSP or MCA subscriptions to Enterprise Agreement | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mosp-ea-transfer |
+| Determine supported Azure subscription and product transfer paths | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/subscription-transfer |
 | Decide and execute Azure subscription offer changes | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/switch-azure-offer |
 | Choose and upgrade Azure free or student accounts | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/upgrade-azure-subscription |
 | Prepare subscriptions for Microsoft Customer Agreement billing migration | https://learn.microsoft.com/en-us/azure/cost-management-billing/microsoft-customer-agreement/checklist-microsoft-customer-agreement-billing-migration |
@@ -144,6 +146,7 @@ This skill requires **network access** to fetch documentation content:
 | Grant RBAC permissions to create Azure EA subscriptions | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/grant-access-to-create-subscription |
 | Configure Azure subscription transfer policies between directories | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/manage-azure-subscription-policy |
 | Assign Azure billing roles for account access | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/manage-billing-access |
+| Automate MCA billing role migration across tenants | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-role-migration |
 | Understand PSD2 SCA requirements for Azure purchases | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/open-banking-strong-customer-authentication |
 | Understand and assign Azure EA administrative roles | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/understand-ea-roles |
 | Manage billing roles for Microsoft Customer Agreements | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/understand-mca-roles |
@@ -168,12 +171,9 @@ This skill requires **network access** to fetch documentation content:
 | Create Cost Management budgets with ARM templates | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/quick-create-budget-template |
 | Set up Azure reservation utilization alerts | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/reservation-utilization-alerts |
 | Create and manage Azure Cost Management budgets | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets |
-| Transfer billing ownership of MOSP Azure subscriptions | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/billing-subscription-transfer |
 | Configure Azure Marketplace and private offer purchase policies | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/enable-marketplace-purchases |
 | Configure Partner Admin Link for Power Platform with Azure credentials | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/link-partner-id-power-apps-accounts |
 | Configure markup rules in Azure 21Vianet Cost Management | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/markup-china |
-| Configure billing ownership transfer to Microsoft Customer Agreement | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-request-billing-ownership |
-| Move MOSP or MCA Azure subscriptions to an Enterprise Agreement | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mosp-ea-transfer |
 | Access amortized Azure reservation costs for chargeback | https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/charge-back-usage |
 | Manage and configure Azure reservation scope and optimization | https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/manage-reserved-vm-instance |
 | Manage and configure Azure reservation scope and optimization | https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/manage-reserved-vm-instance |
@@ -190,7 +190,6 @@ This skill requires **network access** to fetch documentation content:
 | Analyze Azure costs using the Cost Management Power BI app | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/analyze-cost-data-azure-cost-management-power-bi-template-app |
 | Automate Azure cost management with APIs and scripts | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/manage-automation |
 | Map Azure billing scenarios to Cost Management APIs | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/cost-management-automation-scenarios |
-| Automate MCA billing role migration across tenants with PowerShell | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-role-migration |
 | Create MCA subscriptions across associated billing tenants | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/programmatically-create-customer-agreement-associated-billing-tenants |
 | Programmatically create Azure subscriptions via REST APIs | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/programmatically-create-subscription |
 | Programmatically create EA subscriptions using latest APIs | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/programmatically-create-subscription-enterprise-agreement |

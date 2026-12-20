@@ -52,9 +52,9 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 - **Unclassified**: 2
 
 ### Incremental Update
-- **New Pages**: 14
-- **Updated Pages**: 1
-- **Unchanged**: 24
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 39
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-elastic-san/azure-elastic-san.csv`
 
@@ -74,28 +74,6 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | *(Unclassified)* | 2 | 5.1% |
 
 ## Changes
-
-### New Pages
-
-- [What is Azure Elastic SAN Next Generation?](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-introduction)
-- [Create an Azure Elastic SAN Next Generation](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-create)
-- [Manage your Azure Elastic SAN Next Generation and its resources](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-manage)
-- [Attach and Detach experience](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-attach-volume-portal)
-- [Create and manage snapshots](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-manage-snapshots)
-- [Snapshots backup and recovery](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-backup-solutions)
-- [Troubleshoot Azure Elastic SAN Next Generation](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-troubleshoot)
-- [Plan for an Azure Elastic SAN Next Generation deployment](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-planning)
-- [Overview](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-networking)
-- [Scale targets](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-scale-targets)
-- [Performance](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-performance)
-- [Best practices](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-best-practices)
-- [Metrics](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-metrics)
-- [Snapshots overview](https://learn.microsoft.com/en-us/azure/storage/elastic-san/next-generation-snapshots-overview)
-
-### Updated Pages
-
-- [Best practices](https://learn.microsoft.com/en-us/azure/storage/elastic-san/elastic-san-best-practices)
-  - Updated: 2026-04-24T06:15:00.000Z → 2026-12-03T23:27:00.000Z
 
 ## Classified Pages
 

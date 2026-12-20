@@ -37,8 +37,8 @@ confusable_not_for: Not for Azure Lighthouse (use azure-lighthouse), Azure Partn
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 61
+- **Updated Pages**: 0
+- **Unchanged**: 62
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-managed-applications/azure-managed-applications.csv`
 
@@ -53,11 +53,6 @@ confusable_not_for: Not for Azure Lighthouse (use azure-lighthouse), Azure Partn
 | *(Unclassified)* | 9 | 14.5% |
 
 ## Changes
-
-### Updated Pages
-
-- [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/azure-resource-manager/managed-applications/policy-reference)
-  - Updated: 2024-06-24T08:00:00.000Z → 2025-08-06T05:10:00.000Z
 
 ## Classified Pages
 

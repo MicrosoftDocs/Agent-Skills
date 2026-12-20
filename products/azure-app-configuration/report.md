@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 10
-- **Unchanged**: 161
+- **Updated Pages**: 0
+- **Unchanged**: 171
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-app-configuration/azure-app-configuration.csv`
 
@@ -70,29 +70,6 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | *(Unclassified)* | 46 | 26.9% |
 
 ## Changes
-
-### Updated Pages
-
-- [Create and use snapshots](https://learn.microsoft.com/en-us/azure/azure-app-configuration/howto-create-snapshots)
-  - Updated: 2025-12-11T08:00:00.000Z → 2026-12-11T06:10:00.000Z
-- [Java Spring](https://learn.microsoft.com/en-us/azure/azure-app-configuration/enable-dynamic-configuration-java-spring-push-refresh)
-  - Updated: 2026-02-10T08:00:00.000Z → 2026-12-11T06:10:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-app-configuration/concept-ai-configuration)
-  - Updated: 2026-01-14T23:13:00.000Z → 2026-12-08T23:12:00.000Z
-- [Python](https://learn.microsoft.com/en-us/azure/azure-app-configuration/quickstart-chat-completion-python)
-  - Updated: 2026-06-25T11:43:00.000Z → 2026-12-11T06:10:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-app-configuration/howto-timewindow-filter)
-  - Updated: 2026-08-27T09:10:00.000Z → 2026-12-11T06:10:00.000Z
-- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/azure-app-configuration/faq)
-  - Updated: 2026-08-31T17:13:00.000Z → 2026-11-20T23:21:00.000Z
-- [Feature management](https://learn.microsoft.com/en-us/azure/azure-app-configuration/quickstart-feature-flag-go-gin)
-  - Updated: 2026-09-01T08:00:00.000Z → 2026-12-11T06:10:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-app-configuration/howto-telemetry)
-  - Updated: 2026-08-18T17:35:00.000Z → 2026-12-11T06:10:00.000Z
-- [Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/azure-app-configuration/concept-enable-rbac)
-  - Updated: 2026-08-20T05:11:00.000Z → 2026-11-09T23:13:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-app-configuration/concept-geo-replication)
-  - Updated: 2026-06-22T17:13:00.000Z → 2026-11-22T08:00:00.000Z
 
 ## Classified Pages
 

@@ -1,9 +1,9 @@
 ---
 name: azure-arc
-description: Expert knowledge for Azure Arc development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Arc-enabled Kubernetes, data controllers, SQL MI, resource bridge, or Foundry Local agents, and other Azure Arc related development tasks. Not for Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Stack Edge (use azure-stack-edge), Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Network (use azure-virtual-network).
+description: Expert knowledge for Azure Arc development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Arc-enabled Kubernetes, servers/VMs, data controllers, resource bridge, or Arc SQL Managed Instance, and other Azure Arc related development tasks. Not for Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Stack Edge (use azure-stack-edge), Azure Local (use azure-local), Azure Virtual Machines (use azure-virtual-machines).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Arc Skill
@@ -24,15 +24,15 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L37-L81 | Diagnosing and fixing Azure Arc deployment, connectivity, extension, agent, and workload issues across Kubernetes, servers, VMs, resource bridge, site manager, and Foundry Local APIs. |
-| Best Practices | L82-L92 | Best practices for Arc storage and volumes, document parsing for Foundry Local, Kubernetes upgrades, SCVMM admin, and namespace-scoped validation patterns. |
-| Decision Making | L93-L116 | Guides for choosing Arc services, tiers, licensing, connectivity, Kubernetes platforms, and sizing/planning large-scale Arc, SQL, and Windows Server deployments and migrations. |
-| Architecture & Design Patterns | L117-L125 | Patterns for Arc-enabled data and SQL: planning disconnected edge deployments, data flow control, DR with failover groups, and high availability for Arc SQL Managed Instance. |
-| Limits & Quotas | L126-L137 | Hardware, GPU, VM, and networking requirements, capacity limits, offline behavior, resource bridge constraints, and ESU billing rules for Azure Arc and Foundry Local agents. |
-| Security | L138-L206 | Securing Azure Arc: identity/auth (AD, Entra, RBAC, keytabs, Kerberos, S2S), storage and network protection, workload identity, policy/compliance, and credential/cert rotation for Arc resources. |
-| Configuration | L207-L317 | Configuring Azure Arc: agents, knowledge bases, data services, Kubernetes, networking, monitoring, VM extensions, and multicloud/Edge storage settings for connected environments. |
-| Integrations & Coding Patterns | L318-L348 | APIs, CLIs, and automation patterns to integrate Azure Arc (servers, VMs, Kubernetes) with agents/RAG tools, manage extensions, licensing, onboarding, monitoring, and event validation. |
-| Deployment | L349-L378 | Deploying and upgrading Azure Arc components (data controllers, Kubernetes agents, SCVMM/VMware, resource bridge), including prerequisites, disconnected setups, workloads, and monitoring agents. |
+| Troubleshooting | L37-L83 | Diagnosing and fixing Azure Arc issues across Kubernetes, servers, VMs, resource bridge, site manager, SQL, storage, agents, extensions, connectivity, and deprecated APIs. |
+| Best Practices | L84-L94 | Best practices for Arc storage and volumes, document parsing for Foundry Local, Kubernetes upgrades, SCVMM admin, and namespace-scoped validation patterns. |
+| Decision Making | L95-L118 | Guides for choosing Arc services, tiers, licensing, connectivity, Kubernetes platforms, and sizing/planning large-scale Arc, SQL, and Windows Server deployments and migrations. |
+| Architecture & Design Patterns | L119-L127 | Patterns for Arc-enabled data and SQL: planning disconnected edge deployments, data flow control, DR with failover groups, and high availability for Arc SQL Managed Instance. |
+| Limits & Quotas | L128-L139 | Hardware, GPU, VM, and networking requirements, capacity limits, offline behavior, resource bridge constraints, and ESU billing rules for Azure Arc and Foundry Local agents. |
+| Security | L140-L208 | Securing Azure Arc: identity/auth (AD, Entra, RBAC, keytabs, Kerberos, S2S), storage and network protection, workload identity, policy/compliance, and credential/cert rotation for Arc resources. |
+| Configuration | L209-L319 | Configuring Azure Arc components: agents, data services, Kubernetes, networking, storage, monitoring, VM extensions, and multicloud connectors, plus CLI-based setup and management. |
+| Integrations & Coding Patterns | L320-L350 | APIs, CLIs, and automation patterns to integrate Azure Arc (servers, VMs, Kubernetes) with agents/RAG tools, manage extensions, licensing, onboarding, monitoring, and event validation. |
+| Deployment | L351-L380 | Deploying and upgrading Azure Arc components (data controllers, Kubernetes agents, SCVMM/VMware, resource bridge), including prerequisites, disconnected setups, workloads, and monitoring agents. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -45,6 +45,7 @@ This skill requires **network access** to fetch documentation content:
 | Use and troubleshoot deprecated Inference API in Foundry Local | https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/reference/inference-api-reference |
 | Troubleshoot Agent Service errors and failures | https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/troubleshoot-agent-service |
 | Fix blob upload and mirroring issues with managed identity | https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/blobs-not-uploaded |
+| Resolve common issues for Azure Arc Container Storage | https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/faq |
 | Troubleshoot Azure Arc container storage deployments | https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/troubleshooting |
 | Troubleshoot failover group connection issues in Arc SQL | https://learn.microsoft.com/en-us/azure/azure-arc/data/troubleshoot-managed-instance |
 | Troubleshoot configuration files for Arc SQL Managed Instance | https://learn.microsoft.com/en-us/azure/azure-arc/data/troubleshoot-managed-instance-configuration |
@@ -54,7 +55,8 @@ This skill requires **network access** to fetch documentation content:
 | Diagnose and fix Azure Arc Kubernetes extension issues | https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/extensions-troubleshooting |
 | Resolve common issues for Arc-enabled Kubernetes and GitOps | https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/faq |
 | Troubleshoot Azure Key Vault Secret Store extension on Arc Kubernetes | https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/secret-store-extension-troubleshooting |
-| Troubleshoot Azure Arc-enabled Kubernetes platform and GitOps issues | https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting |
+| Resolve connectivity and agent issues in Arc Kubernetes | https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting |
+| Run pre-onboarding checks for Azure Arc Kubernetes | https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting-prerequisites |
 | Troubleshoot Azure Arc multicloud connector issues | https://learn.microsoft.com/en-us/azure/azure-arc/multicloud-connector/troubleshoot-multicloud-connector |
 | Troubleshoot deployment and connectivity issues for Arc resource bridge | https://learn.microsoft.com/en-us/azure/azure-arc/resource-bridge/troubleshoot-resource-bridge |
 | Diagnose and fix Essential Machine Management enrollment issues | https://learn.microsoft.com/en-us/azure/azure-arc/servers/essential-machine-management/troubleshoot |
@@ -291,7 +293,7 @@ This skill requires **network access** to fetch documentation content:
 | Deploy Azure Monitor Agent to Arc via Policy | https://learn.microsoft.com/en-us/azure/azure-arc/servers/deploy-ama-policy |
 | Deploy Azure management services to Arc at scale | https://learn.microsoft.com/en-us/azure/azure-arc/servers/deploy-management-services |
 | Configure WinRE and Quick Machine Recovery via Azure Arc | https://learn.microsoft.com/en-us/azure/azure-arc/servers/enable-windows-recovery |
-| Configure proxy settings for Azure Arc agent | https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-agent-proxy-settings |
+| Configure proxy settings for Azure Connected Machine agent | https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-agent-proxy-settings |
 | Enable automatic VM extension upgrades on Arc | https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-automatic-vm-extension-upgrade |
 | Manage VM extensions on Arc-enabled servers | https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-vm-extensions |
 | Manage Arc VM extensions via Azure portal | https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-vm-extensions-portal |

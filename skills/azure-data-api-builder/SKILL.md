@@ -1,9 +1,9 @@
 ---
 name: azure-data-api-builder
-description: Expert knowledge for Azure Data Api Builder development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when exposing SQL/Cosmos via DAB REST/GraphQL, tuning paging/timeouts, securing with JWT/Entra, or deploying on Azure, and other Azure Data Api Builder related development tasks. Not for Azure API Management (use azure-api-management), Azure App Service (use azure-app-service), Azure Functions (use azure-functions), Azure Logic Apps (use azure-logic-apps).
+description: Expert knowledge for Azure Data Api Builder development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when exposing SQL/Cosmos via DAB REST/GraphQL, tuning paging/timeouts, configuring auth, or deploying to Azure, and other Azure Data Api Builder related development tasks. Not for Azure API Management (use azure-api-management), Azure App Service (use azure-app-service), Azure Functions (use azure-functions), Azure SQL Database (use azure-sql-database).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Data Api Builder Skill
@@ -24,11 +24,11 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L36-L48 | Diagnosing and fixing DAB issues: config/CLI errors, REST/CORS problems, GraphQL schema/auth, and database-specific troubles for Cosmos DB, SQL (incl. MCP), MySQL, and PostgreSQL. |
+| Troubleshooting | L36-L48 | Diagnosing and fixing DAB runtime issues: config/CLI errors, REST/CORS problems, GraphQL auth/schema, and database-specific (SQL, MySQL, PostgreSQL, Cosmos DB, SQL MCP) failures. |
 | Best Practices | L49-L56 | Guidance on secure, reliable Data API builder setups: config best practices, semantic SQL MCP metadata, safe local LLM use, and leveraging DB-specific features. |
 | Decision Making | L57-L62 | Guidance on picking Data API builder features per database (SQL, Cosmos, etc.) and choosing secure access patterns for Microsoft SQL with Data API builder. |
 | Limits & Quotas | L63-L69 | Configuring SQL timeouts, setting and tuning REST/GraphQL page size limits, and understanding database-specific constraints and feature requirements in Data API builder. |
-| Security | L70-L89 | Authentication and authorization for DAB: JWT/Entra/EasyAuth/simulator/unauth, managed identity, SQL auth, row-level security, database policies, and security best practices. |
+| Security | L70-L89 | Configuring auth for Data API builder (JWT, Entra ID, EasyAuth, OBO, simulator, unauth), using managed identity, and enforcing security/database row-level policies. |
 | Configuration | L90-L132 | Configuring Data API builder: CLI and JSON schema, entities and data sources (SQL/Cosmos), autoentities, caching, security/headers, telemetry/logging/health, REST/GraphQL exposure, and SQL MCP tools. |
 | Integrations & Coding Patterns | L133-L148 | GraphQL/REST query patterns in DAB: filtering, sorting, pagination, field projection, exporting schemas, multi-mutation flows, and using SQL MCP tools from AI agents. |
 | Deployment | L149-L157 | How to build and run Data API builder from source or Docker, and deploy it to Azure (App Service, Cosmos DB, air‑gapped/local SQL) with configuration and environment-specific guidance. |
@@ -70,7 +70,7 @@ This skill requires **network access** to fetch documentation content:
 ### Security
 | Topic | URL |
 |-------|-----|
-| Select and configure authentication models in Data API builder | https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/ |
+| Configure authentication providers for Data API builder | https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/ |
 | Configure custom JWT authentication for Data API builder | https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/authenticate-custom |
 | Use Azure App Service EasyAuth with Data API builder | https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/authenticate-easy-auth |
 | Configure Microsoft Entra ID auth for Data API builder | https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/authenticate-entra |

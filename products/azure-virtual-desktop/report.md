@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  configuration: Configuring AVD host pools, images, autoscale, networking, licensing,
-    and RDP/Direct Stream features (App Attach, redirection, GPU, updates, connectivity,
-    and monitoring).
+  configuration: Configuring AVD session hosts, images, autoscale, networking, licensing,
+    app attach, RDP/Direct Stream settings, and client/peripheral redirection for
+    optimized deployments.
   troubleshooting: 'Diagnosing and fixing AVD issues: agent updates, autoscale, connectivity,
     session host health, graphics/Teams performance, MSIX App Attach, and using logs/Insights
     for troubleshooting.'
@@ -30,33 +30,31 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Virtual Desktop development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when managing host pools, FSLogix profiles, App Attach apps, Teams/Direct Stream,
-  or WebRTC/MMR clients, and other Azure Virtual Desktop related development tasks.
-  Not for Azure Virtual Machines (use azure-virtual-machines), Azure Dev Box (use
-  azure-dev-box), Azure Lab Services (use azure-lab-services), Azure VMware Solution
-  (use azure-vmware-solution).
-use_when: Use when managing host pools, FSLogix profiles, App Attach apps, Teams/Direct
-  Stream, or WebRTC/MMR clients, and other Azure Virtual Desktop related development
-  tasks.
+  Use when configuring AVD host pools, autoscale, FSLogix profiles, Teams optimization,
+  or Direct Stream/Multipath, and other Azure Virtual Desktop related development
+  tasks. Not for Azure Virtual Machines (use azure-virtual-machines), Azure Dev Box
+  (use azure-dev-box), Azure VMware Solution (use azure-vmware-solution).
+use_when: Use when configuring AVD host pools, autoscale, FSLogix profiles, Teams
+  optimization, or Direct Stream/Multipath, and other Azure Virtual Desktop related
+  development tasks.
 confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines), Azure
-  Dev Box (use azure-dev-box), Azure Lab Services (use azure-lab-services), Azure
-  VMware Solution (use azure-vmware-solution).
+  Dev Box (use azure-dev-box), Azure VMware Solution (use azure-vmware-solution).
 ---
 # Azure Virtual Desktop Crawl Report
 
 ## Summary
 
-- **Total Pages**: 158
-- **Fetched**: 158
+- **Total Pages**: 159
+- **Fetched**: 159
 - **Fetch Failed**: 0
 - **Classified**: 121
-- **Unclassified**: 37
+- **Unclassified**: 38
 
 ### Incremental Update
-- **New Pages**: 7
-- **Updated Pages**: 17
-- **Unchanged**: 134
-- **Deleted Pages**: 7
+- **New Pages**: 1
+- **Updated Pages**: 6
+- **Unchanged**: 152
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-virtual-desktop/azure-virtual-desktop.csv`
 
 ## Classification Statistics
@@ -65,73 +63,35 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 |------|-------|------------|
 | architecture-patterns | 4 | 2.5% |
 | best-practices | 10 | 6.3% |
-| configuration | 53 | 33.5% |
-| decision-making | 11 | 7.0% |
-| deployment | 5 | 3.2% |
+| configuration | 53 | 33.3% |
+| decision-making | 11 | 6.9% |
+| deployment | 5 | 3.1% |
 | integrations | 4 | 2.5% |
 | limits-quotas | 2 | 1.3% |
-| security | 19 | 12.0% |
+| security | 19 | 11.9% |
 | troubleshooting | 13 | 8.2% |
-| *(Unclassified)* | 37 | 23.4% |
+| *(Unclassified)* | 38 | 23.9% |
 
 ## Changes
 
 ### New Pages
 
-- [Set custom DS properties](https://learn.microsoft.com/en-us/azure/virtual-desktop/customize-rdp-properties)
-- [DS Multipath](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-multipath)
-- [DS Shortpath overview](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-shortpath)
-- [Configure DS Shortpath](https://learn.microsoft.com/en-us/azure/virtual-desktop/configure-rdp-shortpath)
-- [Implement Quality of Service for DS Shortpath](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-quality-of-service-qos)
-- [RemoteApp enhancements](https://learn.microsoft.com/en-us/azure/virtual-desktop/remoteapp-enhancements)
-- [Supported DS properties](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-properties)
+- [Connection Reliability](https://learn.microsoft.com/en-us/azure/virtual-desktop/connection-reliability-insights)
 
 ### Updated Pages
 
-- [Migrate manually](https://learn.microsoft.com/en-us/azure/virtual-desktop/manual-migration)
-  - Updated: 2025-06-20T03:01:00.000Z → 2026-11-17T18:25:00.000Z
-- [Azure Virtual Desktop](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new)
-  - Updated: 2026-10-21T08:00:00.000Z → 2026-12-01T08:00:00.000Z
-- [Browser Extension](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new-multimedia-redirection-extension)
-  - Updated: 2026-10-20T08:00:00.000Z → 2026-11-13T00:46:00.000Z
-- [Understanding network connectivity](https://learn.microsoft.com/en-us/azure/virtual-desktop/network-connectivity)
-  - Updated: 2026-05-07T12:06:00.000Z → 2026-11-17T18:25:00.000Z
-- [Bandwidth considerations](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-bandwidth)
-  - Updated: 2025-06-20T03:01:00.000Z → 2026-11-17T18:25:00.000Z
-- [Data locations](https://learn.microsoft.com/en-us/azure/virtual-desktop/data-locations)
-  - Updated: 2026-09-30T16:13:00.000Z → 2026-11-16T19:57:00.000Z
-- [Regional Host Pools](https://learn.microsoft.com/en-us/azure/virtual-desktop/regional-host-pools)
-  - Updated: 2026-09-29T08:00:00.000Z → 2026-11-16T19:57:00.000Z
-- [Use a KDC proxy](https://learn.microsoft.com/en-us/azure/virtual-desktop/key-distribution-center-proxy)
-  - Updated: 2025-06-20T03:01:00.000Z → 2026-11-17T18:25:00.000Z
-- [Redirect video playback and calls](https://learn.microsoft.com/en-us/azure/virtual-desktop/multimedia-redirection-video-playback-calls)
-  - Updated: 2026-10-20T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Peripheral and resource redirection overview](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-remote-desktop-protocol)
-  - Updated: 2026-09-17T08:00:00.000Z → 2026-11-17T18:25:00.000Z
-- [Cameras, webcams, and video capture](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-camera-webcam-video-capture)
-  - Updated: 2025-06-20T03:01:00.000Z → 2026-11-17T18:25:00.000Z
 - [Clipboard](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-clipboard)
-  - Updated: 2025-06-20T03:01:00.000Z → 2026-11-17T18:25:00.000Z
+  - Updated: 2026-11-17T18:25:00.000Z → 2026-12-18T06:45:00.000Z
 - [Drives and storage](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-drives-storage)
-  - Updated: 2025-09-06T20:35:00.000Z → 2026-11-17T18:25:00.000Z
-- [MTP and PTP](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-plug-play-mtp-ptp)
-  - Updated: 2025-06-20T03:01:00.000Z → 2026-11-17T18:25:00.000Z
-- [Scanners](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-scanners)
-  - Updated: 2026-09-17T02:41:00.000Z → 2026-11-17T18:25:00.000Z
-- [Smart cards](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-smart-cards)
-  - Updated: 2025-06-20T03:01:00.000Z → 2026-11-17T18:25:00.000Z
-- [WebAuthn](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-webauthn)
-  - Updated: 2025-06-20T03:01:00.000Z → 2026-11-17T18:25:00.000Z
-
-### Deleted Pages
-
-- ~~Configure RDP Shortpath~~ (https://learn.microsoft.com/en-us/azure/virtual-desktop/configure-rdp-shortpath)
-- ~~Set custom RDP properties~~ (https://learn.microsoft.com/en-us/azure/virtual-desktop/customize-rdp-properties)
-- ~~RDP Multipath~~ (https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-multipath)
-- ~~Supported RDP properties~~ (https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-properties)
-- ~~Implement Quality of Service for RDP Shortpath~~ (https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-quality-of-service-qos)
-- ~~RDP Shortpath overview~~ (https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-shortpath)
-- ~~RemoteApp enhancements (preview)~~ (https://learn.microsoft.com/en-us/azure/virtual-desktop/remoteapp-enhancements)
+  - Updated: 2026-11-17T18:25:00.000Z → 2026-12-18T06:45:00.000Z
+- [Printers](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-printers)
+  - Updated: 2026-08-11T08:00:00.000Z → 2026-12-18T06:45:00.000Z
+- [USB](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-usb)
+  - Updated: 2025-06-20T03:01:00.000Z → 2026-12-18T06:45:00.000Z
+- [Fast Reconnect](https://learn.microsoft.com/en-us/azure/virtual-desktop/fast-reconnect)
+  - Updated: 2026-08-13T17:50:00.000Z → 2026-12-18T21:29:00.000Z
+- [Browser Extension](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new-multimedia-redirection-extension)
+  - Updated: 2026-11-13T00:46:00.000Z → 2026-12-18T03:30:00.000Z
 
 ## Classified Pages
 
@@ -140,9 +100,7 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Supported DS properties](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-properties) | configuration | 0.95 | This is a property reference article listing each Direct Stream property with syntax, description, supported values, default value, and applicable services. That is exactly a configuration parameter table with defaults and allowed ranges, which matches the configuration sub-skill definition and contains detailed expert knowledge. |
 | [Azure Virtual Desktop Hybrid](https://learn.microsoft.com/en-us/azure/virtual-desktop/troubleshoot-azure-virtual-desktop-hybrid) | troubleshooting | 0.90 | The article is explicitly a troubleshooting guide for Azure Virtual Desktop Hybrid session host onboarding. It focuses on identifying which phase of the Enable command failed, interpreting what each failure means, and providing recovery actions. This matches the troubleshooting criteria: symptom → diagnosis → solution, with product-specific phases, log locations, and remediation steps that constitute expert knowledge beyond generic debugging advice. |
 | [Cameras, webcams, and video capture](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-camera-webcam-video-capture) | configuration | 0.90 | Camera/webcam redirection over Direct Stream requires setting specific DS/RDP properties and possibly Intune/Azure portal configuration values (for encoding, quality, bandwidth, etc.). The article is a how-to for configuring these options and will list property names, supported values, and defaults, which matches the configuration sub-skill criteria. |
-| [Clipboard](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-clipboard) | configuration | 0.90 | Clipboard redirection configuration involves DS/RDP property names and allowed values (enable/disable, text-only, etc.) and possibly policy settings in Intune/Azure Virtual Desktop. These are product-specific configuration parameters with defined values, fitting the configuration sub-skill. |
 | [Configure DS Shortpath](https://learn.microsoft.com/en-us/azure/virtual-desktop/configure-rdp-shortpath) | configuration | 0.90 | This is a how-to configuration article for DS Shortpath, containing product-specific settings, policy names, and configuration steps (for Intune, Azure portal, and possibly registry/group policy) to enable and control UDP vs TCP transport. These are detailed configuration parameters unique to Azure Virtual Desktop’s Direct Stream stack, fitting the configuration sub-skill. |
-| [Drives and storage](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-drives-storage) | configuration | 0.90 | Drive redirection (fixed, removable, network) over Direct Stream uses specific configuration properties and policy settings that control which drives are redirected and how. The article will enumerate these settings and their allowed values, which is expert configuration knowledge. |
 | [MTP and PTP](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-plug-play-mtp-ptp) | configuration | 0.90 | MTP/PTP device redirection requires setting particular DS/RDP properties and possibly group policy or Intune configuration. The page focuses on how to configure these options, listing property names and supported values, which aligns with the configuration sub-skill. |
 | [Microsoft Teams](https://learn.microsoft.com/en-us/azure/virtual-desktop/troubleshoot-teams) | troubleshooting | 0.90 | Lists known issues, limitations, and troubleshooting steps for Teams on AVD, likely including specific error messages, logs, and remediation actions. |
 | [Scanners](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-scanners) | configuration | 0.90 | Scanner redirection support and behavior (TWAIN, supported methods, configuration flags) are specific to Direct Stream and Azure Virtual Desktop. The article describes supported redirection methods and how to configure them via properties/policies, which is product-specific configuration detail. |
@@ -151,7 +109,6 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Uniform Resource Identifier schemes](https://learn.microsoft.com/en-us/azure/virtual-desktop/uri-scheme) | integrations | 0.90 | Details URI commands and parameters for the Remote Desktop client (parameter names, formats, and constraints), which are integration-focused API/URI configuration patterns. |
 | [Available RBAC roles for Azure Virtual Desktop](https://learn.microsoft.com/en-us/azure/virtual-desktop/rbac) | security | 0.85 | Lists Azure Virtual Desktop–specific RBAC roles and their permissions, which are product-specific security configuration details. |
 | [Diagnosing graphics performance issues](https://learn.microsoft.com/en-us/azure/virtual-desktop/remotefx-graphics-performance-counters) | troubleshooting | 0.85 | Explains how to use specific RemoteFX graphics performance counters in PerfMon to diagnose graphics bottlenecks—product-specific counters and interpretation steps. |
-| [Printers](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-printers) | configuration | 0.85 | The article explains how to configure printer redirection with RDP for Azure Virtual Desktop, Windows 365, and Dev Box, including specific options and behaviors for locally attached and network printers. These are product-specific configuration details beyond generic RDP knowledge, fitting the configuration sub-skill. |
 | [Smart cards](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-smart-cards) | security | 0.85 | Smart card redirection is tightly tied to authentication and security. The article will include specific DS/RDP properties and possibly RBAC or policy settings controlling smart card use in remote sessions. Because these settings directly affect authentication behavior, this fits the security sub-skill, with configuration aspects embedded. |
 | [WebAuthn](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-webauthn) | security | 0.85 | WebAuthn redirection from remote session to local device is a security/authentication feature. The page will document specific configuration parameters and behaviors for WebAuthn in Direct Stream, including how to enable/disable and scope it, which is product-specific security configuration knowledge. |
 | [Assign RBAC roles to the service principals](https://learn.microsoft.com/en-us/azure/virtual-desktop/service-principal-assign-roles) | security | 0.80 | Page is focused on assigning Azure RBAC and Microsoft Entra roles to Azure Virtual Desktop service principals. It references feature-specific role requirements and built-in AVD RBAC roles, which are product-specific security configuration details. |
@@ -161,7 +118,6 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Implement Quality of Service for DS Shortpath](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-quality-of-service-qos) | configuration | 0.80 | The QoS article describes how to set up Quality of Service for DS Shortpath, including DS-specific traffic classes and policy configuration. It likely includes concrete DS traffic identifiers/ports and QoS policy settings that are product-specific configuration details, not generic QoS theory. |
 | [Network connectivity for 169.254.169.254 and 168.63.129.16](https://learn.microsoft.com/en-us/azure/virtual-desktop/azurecommunicationips) | configuration | 0.80 | The page describes two specific Azure platform IP addresses required for Azure Virtual Desktop and Windows 365 Cloud PCs, and how traffic to them must be handled. These are concrete, product-specific network configuration values (IP addresses and handling rules) that qualify as expert configuration knowledge rather than general concepts. |
 | [Peripheral and resource redirection overview](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-remote-desktop-protocol) | configuration | 0.80 | Page describes how to configure various peripheral and resource redirection behaviors over Direct Stream/RDP for Azure Virtual Desktop and related services. These redirection articles typically include specific property names, allowed values, and configuration options unique to Direct Stream, which qualify as product-specific configuration details beyond generic knowledge. |
-| [USB](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-usb) | configuration | 0.80 | Describes opaque USB redirection with specific configuration keys, supported device classes, and RDP settings, which are detailed product-specific configuration options. |
 | [Watermarking](https://learn.microsoft.com/en-us/azure/virtual-desktop/watermarking) | security | 0.80 | Describes watermarking with QR codes containing Connection ID/Device ID and configuration via Intune/Group Policy; product-specific security configuration. |
 | [Enforce Microsoft Entra multifactor authentication](https://learn.microsoft.com/en-us/azure/virtual-desktop/set-up-mfa) | security | 0.78 | Page gives product-specific security configuration for enforcing Microsoft Entra MFA on Azure Virtual Desktop using Conditional Access, including specific policy settings and conditions. This is concrete security configuration guidance rather than conceptual overview. |
 | [Extended Security Updates Guidance](https://learn.microsoft.com/en-us/azure/virtual-desktop/understanding-extended-security-updates) | security | 0.78 | Page describes product-specific Extended Security Updates behavior for Windows 10 in Azure Virtual Desktop, including entitlement, activation, supported deployment models, and policy/administration details that are unique to ESU and not general knowledge. Content focuses on how ESU is technically implemented and managed in AVD, which aligns with security-focused lifecycle and patching configuration rather than generic concepts. |
@@ -182,6 +138,7 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Scale with a runbook and logic app](https://learn.microsoft.com/en-us/azure/virtual-desktop/set-up-scaling-script) | configuration | 0.75 | How-to for configuring the scaling script; likely includes runbook parameters, schedules, and Logic Apps settings that are product-specific. |
 | [Session host update diagnostic queries](https://learn.microsoft.com/en-us/azure/virtual-desktop/session-host-update-diagnostics) | troubleshooting | 0.75 | Provides concrete Kusto query examples against Azure Monitor logs for session host update diagnostics. This is symptom/diagnostic-focused content: specific tables, fields, and queries to understand update behavior and issues. These query patterns and field names are product-specific troubleshooting knowledge not obvious from general training. Best fit is troubleshooting because it centers on diagnostics rather than generic configuration. |
 | [Test MSIX packages](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-test-msix-packages) | troubleshooting | 0.75 | Focused on testing and troubleshooting MSIX packages by mounting disk images and using specific Windows APIs outside Azure Virtual Desktop. Likely includes concrete commands, API usage, and stepwise diagnosis patterns unique to App Attach/MSIX, fitting the troubleshooting category. |
+| [USB](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-usb) | configuration | 0.75 | USB redirection is typically controlled by detailed policy and configuration parameters (for example, which USB classes/devices are allowed, specific Direct Stream/RDP settings). This is product-specific and operational, not generic theory, so it best matches configuration and contains expert knowledge about the exact options and how to set them. |
 | [Ephemeral OS disks](https://learn.microsoft.com/en-us/azure/virtual-desktop/deploy/session-hosts/ephemeral-os-disks) | configuration | 0.74 | Page describes how to configure Azure Virtual Desktop session hosts with ephemeral OS disks, including product-specific settings such as where the OS disk can be placed (VM cache vs. temp disk), supported VM types/constraints, and configuration details unique to AVD ephemeral disks. This is concrete configuration guidance rather than just conceptual overview. |
 | [Publish applications with RemoteApp](https://learn.microsoft.com/en-us/azure/virtual-desktop/publish-applications-stream-remoteapp) | configuration | 0.74 | Publishing RemoteApps involves AVD-specific configuration: application group types, path formats, host pool/workspace associations, and PowerShell cmdlets with parameters. These are detailed configuration patterns unique to AVD RemoteApp rather than generic app publishing concepts. |
 | [Launch OneDrive with RemoteApp](https://learn.microsoft.com/en-us/azure/virtual-desktop/onedrive-remoteapp) | configuration | 0.72 | Describes a workaround for the standard OneDrive autostart setting not working with RemoteApp, implying specific script/configuration steps unique to AVD. |
@@ -191,6 +148,7 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Autoscale FAQ](https://learn.microsoft.com/en-us/azure/virtual-desktop/autoscale-faq) | best-practices | 0.70 | FAQ includes product-specific autoscale recommendations, gotchas, and guidance for using scaling plans effectively, going beyond generic autoscaling theory into AVD-specific practices. |
 | [Azure Virtual Desktop FAQ](https://learn.microsoft.com/en-us/azure/virtual-desktop/faq) | best-practices | 0.70 | FAQ pages for Azure Virtual Desktop typically include concrete, product-specific recommendations (for example around host pool sizing, image management, FSLogix usage, and connection behavior) and gotchas that go beyond generic concepts. While labeled as FAQ, these answers often encode actionable DO/DON'T guidance specific to the service rather than just conceptual explanations. |
 | [Bandwidth considerations](https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-bandwidth) | limits-quotas | 0.70 | Focused on bandwidth requirements for Direct Stream; such pages typically include specific Mbps values, scenarios, and thresholds that are product-specific numeric constraints. |
+| [Clipboard](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-clipboard) | configuration | 0.70 | Clipboard redirection for Azure Virtual Desktop/Windows 365/Dev Box over Direct Stream is highly product-specific. This page is likely to document exact policy names, RDP/Direct Stream settings, and configuration parameters (for example, Intune or Azure Virtual Desktop host pool settings) required to enable/disable clipboard redirection, which are not generic knowledge. That aligns best with the configuration sub-skill. |
 | [Clipboard transfer direction and data types](https://learn.microsoft.com/en-us/azure/virtual-desktop/clipboard-transfer-direction-data-types) | security | 0.70 | Focuses on restricting clipboard direction and data types to prevent data exfiltration. This is a security-focused configuration with product-specific options for allowed data types and directions. |
 | [Configure Private Link with Azure Virtual Desktop](https://learn.microsoft.com/en-us/azure/virtual-desktop/private-link-setup) | configuration | 0.70 | A setup guide for Private Link with Azure Virtual Desktop will contain detailed configuration steps: specific resource types, endpoint names, required DNS settings, and possibly parameter values unique to AVD’s broker and gateways. This is product-specific configuration knowledge beyond generic Private Link usage. |
 | [Configure load balancing method](https://learn.microsoft.com/en-us/azure/virtual-desktop/configure-host-pool-load-balancing) | configuration | 0.70 | How-to configuration article for load balancing methods; likely includes specific setting names/values for breadth-first vs depth-first, which are product-specific configuration parameters. |
@@ -206,6 +164,7 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Deploy Azure Virtual Desktop Hybrid](https://learn.microsoft.com/en-us/azure/virtual-desktop/deploy-azure-virtual-desktop-hybrid) | deployment | 0.70 | Step-by-step deployment requirements for AVD Hybrid with product-specific prerequisites and sequence for Arc-enabling and host pool registration; focused on how to deploy this specific scenario rather than generic setup. |
 | [Deploy updates with Configuration Manager](https://learn.microsoft.com/en-us/azure/virtual-desktop/configure-automatic-updates) | configuration | 0.70 | Describes creating collections and servicing plans for multi-session Windows; involves specific SCCM query/config parameters unique to this scenario. |
 | [Developer integration for WebRTC call apps](https://learn.microsoft.com/en-us/azure/virtual-desktop/multimedia-redirection-developer-integration) | integrations | 0.70 | Developer integration article will contain API usage, JavaScript hooks, and configuration parameters for WebRTC apps to work with AVD redirection, which are integration-specific coding patterns. |
+| [Drives and storage](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-drives-storage) | configuration | 0.70 | Drive redirection (fixed, removable, network) over Direct Stream for Azure Virtual Desktop/Windows 365/Dev Box requires specific configuration options and policy names unique to this streaming stack. The page is expected to list concrete settings and parameters to control which drives are redirected, making it primarily configuration-focused expert knowledge. |
 | [Enable GPU acceleration](https://learn.microsoft.com/en-us/azure/virtual-desktop/graphics-enable-gpu-acceleration) | configuration | 0.70 | GPU acceleration setup usually includes specific VM sizes, driver versions, registry/Group Policy settings, and codec options (HEVC/AVC) unique to AVD. |
 | [Enable Insights](https://learn.microsoft.com/en-us/azure/virtual-desktop/insights) | configuration | 0.70 | Walkthrough for enabling Insights and wiring diagnostic data to Log Analytics, including workspace selection and diagnostic settings—product-specific configuration steps and options. |
 | [Estimate Azure Monitor costs](https://learn.microsoft.com/en-us/azure/virtual-desktop/insights-costs) | decision-making | 0.70 | Discusses pricing based on data ingestion, retention, and plan selection; likely includes concrete GB/day, retention, and plan cost considerations to guide cost planning decisions. |
@@ -218,6 +177,7 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Migrate automatically](https://learn.microsoft.com/en-us/azure/virtual-desktop/automatic-migration) | deployment | 0.70 | Migration module usage includes specific commands, required permissions, and sequencing constraints for moving from classic to the new AVD model. |
 | [Monitor Agent updates](https://learn.microsoft.com/en-us/azure/virtual-desktop/agent-updates-diagnostics) | troubleshooting | 0.70 | Uses diagnostic logs to determine agent versions, install times, and failure causes (e.g., host powered off), mapping symptoms to causes and remediation steps. |
 | [Move resources between regions](https://learn.microsoft.com/en-us/azure/virtual-desktop/move-resources) | deployment | 0.70 | Describes a delete-and-recreate process for cross-region moves; includes deployment considerations and constraints specific to AVD resources. |
+| [Printers](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-printers) | configuration | 0.70 | Printer redirection over Direct Stream involves detailed, product-specific configuration (RDP/Direct Stream printer redirection policies, Intune/Azure Virtual Desktop settings). These are concrete settings rather than conceptual guidance, fitting the configuration sub-skill with expert knowledge about exact options and how to apply them. |
 | [Proxy support guidelines](https://learn.microsoft.com/en-us/azure/virtual-desktop/proxy-server-support) | best-practices | 0.70 | Proxy guidance for AVD typically includes concrete recommendations such as which URLs/ports to bypass, supported authentication methods, and configuration gotchas specific to AVD agents and clients. |
 | [Redirect video playback and calls](https://learn.microsoft.com/en-us/azure/virtual-desktop/multimedia-redirection-video-playback-calls) | integrations | 0.70 | Multimedia redirection for video playback and calls involves product-specific client/server capabilities, codecs, and configuration parameters for Azure Virtual Desktop, Windows 365 Cloud PC, and Dev Box. The article typically includes DS-specific integration behavior between remote session and local device, with concrete settings and constraints, fitting integrations & coding patterns more than generic concepts. |
 | [Schedule Agent updates](https://learn.microsoft.com/en-us/azure/virtual-desktop/scheduled-agent-updates) | configuration | 0.70 | Explains Scheduled Agent Updates feature and how to set maintenance windows; likely includes specific configuration options and parameters for update timing. |
@@ -272,9 +232,10 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Tag resources](https://learn.microsoft.com/en-us/azure/virtual-desktop/tag-virtual-desktop-resources) | 0.40 | Tagging usage is generic across Azure; summary suggests high-level cost organization without AVD-specific configuration parameters. |
 | [Deploy a sample Windows 11 desktop](https://learn.microsoft.com/en-us/azure/virtual-desktop/quickstart) | 0.35 | Quickstart deployment guide for a sample environment; step-by-step evaluation setup, not production constraints or matrices. |
 | [Azure Virtual Desktop Agent](https://learn.microsoft.com/en-us/azure/virtual-desktop/agent-overview) | 0.30 | Described as an overview of the agent and update processes; likely conceptual with minimal concrete configuration or troubleshooting matrices in the summary. |
+| [Connection Reliability](https://learn.microsoft.com/en-us/azure/virtual-desktop/connection-reliability-insights) | 0.30 | The summary describes connection reliability insights and the concept of mean time to failure (MTTF) but does not indicate specific error codes, configuration parameters, limits, or decision matrices. It appears to be a conceptual/monitoring overview rather than detailed troubleshooting, configuration, or limits content. |
 | [Deploy Azure Virtual Desktop](https://learn.microsoft.com/en-us/azure/virtual-desktop/deploy-azure-virtual-desktop) | 0.30 | Deployment tutorial for Azure Virtual Desktop using portal/CLI/PowerShell; summary indicates step-by-step guidance rather than matrices of deployment constraints, tier-specific limits, or production-focused CI/CD patterns. |
 | [Drain session hosts](https://learn.microsoft.com/en-us/azure/virtual-desktop/drain-mode) | 0.30 | Page explains how to use drain mode for Azure Virtual Desktop session hosts conceptually and procedurally, but does not include product-specific limits, configuration parameter tables, error codes, or decision matrices. It’s primarily operational guidance without the kind of detailed expert data required by the sub-skill types. |
-| [Fast Reconnect](https://learn.microsoft.com/en-us/azure/virtual-desktop/fast-reconnect) | 0.30 | Based on the summary, the page describes the concept and behavior of Session Auto-Reconnect in Azure Virtual Desktop (how it preserves session state and uses a retry-based recovery model) but does not clearly indicate the presence of specific numeric limits, configuration parameter tables, error codes, or decision matrices. It appears to be a conceptual/behavioral explanation rather than detailed configuration, limits, or troubleshooting content, so it does not meet the expert-knowledge criteria for any sub-skill type. |
+| [Fast Reconnect](https://learn.microsoft.com/en-us/azure/virtual-desktop/fast-reconnect) | 0.30 | Summary indicates a conceptual/behavioral description of Auto-Reconnect and fallback retry model, but does not clearly show specific numeric limits, configuration parameter tables, error codes, or decision matrices. Without evidence of concrete settings, thresholds, or codes, it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Licensing](https://learn.microsoft.com/en-us/azure/virtual-desktop/licensing) | 0.30 | Licensing overview for Azure Virtual Desktop; while licensing can be detailed, the summary suggests conceptual explanation of internal vs external use and per-user pricing, not technical limits, configs, or decision matrices with quantified trade-offs. |
 | [Understanding network connectivity](https://learn.microsoft.com/en-us/azure/virtual-desktop/network-connectivity) | 0.30 | Conceptual overview of network connectivity with diagrams; no specific limits, config tables, or troubleshooting mappings mentioned in the summary. |
 | [Use cases for Azure Virtual Desktop Insights](https://learn.microsoft.com/en-us/azure/virtual-desktop/insights-use-cases) | 0.30 | Describes use cases and scenarios for Insights at a conceptual level; does not emphasize specific parameters, limits, or decision matrices with quantified trade-offs. |
@@ -284,7 +245,6 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Add session hosts to a host pool](https://learn.microsoft.com/en-us/azure/virtual-desktop/add-session-hosts-host-pool) | 0.20 | Page appears to be a procedural how-to for adding session host VMs to an Azure Virtual Desktop host pool. From the summary, it does not clearly expose numeric limits, detailed configuration parameter tables, error-code-based troubleshooting, or decision matrices. It looks like a step-by-step task guide rather than expert reference content, so no sub-skill classification is assigned. |
 | [Agent](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new-agent) | 0.20 | Release notes / what's-new page for the Azure Virtual Desktop Agent; summary indicates high-level feature updates and rollout behavior without specific limits, configs, error codes, or decision matrices. |
 | [Azure Virtual Desktop](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new) | 0.20 | Release notes and high-level feature updates without detailed limits, configs, error codes, or decision matrices. |
-| [Browser Extension](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new-multimedia-redirection-extension) | 0.20 | Change log for a browser extension; summary indicates only new features, not detailed configuration parameters or limits. |
 | [Host Component](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new-multimedia-redirection) | 0.20 | What's-new page for multimedia redirection host; summary only mentions latest updates and installation context, without exposing specific numeric limits, config tables, or error-resolution guidance. |
 | [Identities and authentication](https://learn.microsoft.com/en-us/azure/virtual-desktop/authentication) | 0.20 | Described as a brief overview of identities and authentication methods for Azure Virtual Desktop; this is conceptual identity/auth overview content rather than detailed RBAC role lists, auth configuration parameters, or other product-specific security configuration details. |
 | [Prerequisites](https://learn.microsoft.com/en-us/azure/virtual-desktop/prerequisites) | 0.20 | Prerequisites overview; high-level list of what you need to start using Azure Virtual Desktop, without specific configuration parameters, limits, or troubleshooting details. |
@@ -295,6 +255,7 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [WebRTC Redirector Service](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new-webrtc) | 0.20 | Changelog for the Remote Desktop WebRTC Redirector Service; primarily lists latest updates rather than structured expert knowledge in the defined sub-skill categories. |
 | [What is Azure Virtual Desktop?](https://learn.microsoft.com/en-us/azure/virtual-desktop/overview) | 0.20 | High-level overview of Azure Virtual Desktop capabilities and retirement notice; no detailed limits, configs, error codes, or product-specific patterns. |
 | [Autoscale glossary](https://learn.microsoft.com/en-us/azure/virtual-desktop/autoscale-glossary) | 0.10 | A glossary of autoscale terms is conceptual reference, defining terminology without product-specific limits, configuration tables, or decision matrices. It doesn’t provide the kind of expert numeric, configuration, or troubleshooting detail required by any sub-skill type. |
+| [Browser Extension](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new-multimedia-redirection-extension) | 0.10 | Release notes/update log for multimedia redirection browser extension; no detailed limits, configuration tables, error codes, or decision matrices. Primarily describes new features at a high level without product-specific numeric constraints or troubleshooting mappings. |
 | [Glossary](https://learn.microsoft.com/en-us/azure/virtual-desktop/insights-glossary) | 0.10 | A glossary of terms and concepts; definitions are conceptual and not configuration, limits, or troubleshooting content. |
 | [Partner solutions with App Attach](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-partner-solutions) | 0.10 | Primarily a link-out/navigation page listing partner solutions for App Attach with no indication of concrete configuration parameters, limits, or troubleshooting details. |
 | [Terminology](https://learn.microsoft.com/en-us/azure/virtual-desktop/terminology) | 0.10 | Terminology and conceptual structure only; no product-specific numeric limits, configs, or troubleshooting content. |

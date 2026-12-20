@@ -49,9 +49,9 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 - **Unclassified**: 28
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 7
-- **Unchanged**: 79
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 88
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-web-application-firewall/azure-web-application-firewall.csv`
 
@@ -70,28 +70,6 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 | *(Unclassified)* | 28 | 31.8% |
 
 ## Changes
-
-### New Pages
-
-- [WAF insights dashboards](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/insights)
-- [Upgrade ruleset version](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/upgrade-ruleset-version)
-
-### Updated Pages
-
-- [WAF insights dashboards](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/insights)
-  - Updated: 2026-02-22T23:13:00.000Z → 2026-11-22T12:40:00.000Z
-- [Exception lists](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/front-door-exceptions)
-  - Updated: 2026-11-04T23:11:00.000Z → 2026-11-11T08:00:00.000Z
-- [Rate limiting](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-rate-limit)
-  - Updated: 2026-10-23T22:10:00.000Z → 2026-11-11T06:19:00.000Z
-- [Application DDoS protection](https://learn.microsoft.com/en-us/azure/web-application-firewall/application-ddos-protection)
-  - Updated: 2026-10-22T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-waf-faq)
-  - Updated: 2026-09-24T17:11:00.000Z → 2026-11-29T06:11:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-faq)
-  - Updated: 2026-10-23T22:10:00.000Z → 2026-11-24T18:15:00.000Z
-- [Exception lists](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-exceptions)
-  - Updated: 2026-07-06T22:04:00.000Z → 2026-11-11T08:00:00.000Z
 
 ## Classified Pages
 

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   decision-making: 'Guidance for choosing Azure Backup options: restore methods, VM
     backup types, SQL/PostgreSQL strategies, offline backups, reserved capacity discounts,
@@ -7,15 +7,15 @@ category_descriptions:
   configuration: 'Configuring and operating Azure Backup: setup, policies, scripts/APIs,
     diagnostics/monitoring, and restore workflows for VMs, AKS, databases, files,
     blobs, disks, and cross-tenant scenarios.'
-  limits-quotas: Limits, quotas, regions, and support matrices for Azure Backup workloads
-    (VMs, disks, files, databases, AKS, SAP, MARS/MABS/DPM), including performance,
-    retention, and reporting constraints.
+  limits-quotas: Limits, quotas, regions, and support matrices for Azure Backup across
+    workloads (VMs, disks, files, blobs, databases, SAP, AKS), including performance,
+    behavior, and reporting constraints.
   architecture-patterns: 'Azure Backup’s architecture for protecting SAP HANA: components,
     data flow, backup/restore process, scalability, security, and integration with
     Azure storage and recovery services.'
-  security: 'Securing Azure Backup: encryption, RBAC/MUA, soft delete, private endpoints,
-    ransomware protection, secure restores (VMs, AKS, DBs), and cross-tenant/subscription
-    access.'
+  security: 'Securing Azure Backup: ransomware protection, soft delete, immutable
+    vaults, RBAC/MUA/Resource Guard, encryption/CMK, private endpoints, AKS/VM/hybrid
+    backup security, and compliance mapping.'
   troubleshooting: Diagnosing and fixing backup/restore errors, performance issues,
     and agent/extension problems across Azure Backup workloads (VMs, disks, DBs, Kubernetes,
     files, SAP, MABS/DPM, vaults, monitoring).
@@ -31,12 +31,14 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Backup development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  backing up/restoring VMs, AKS, SQL/PostgreSQL, SAP HANA, or automating via REST/CLI/PowerShell,
-  and other Azure Backup related development tasks. Not for Azure Site Recovery (use
-  azure-site-recovery), Azure Virtual Machines (use azure-virtual-machines), Azure
-  Blob Storage (use azure-blob-storage), Azure Files (use azure-files).
-use_when: Use when backing up/restoring VMs, AKS, SQL/PostgreSQL, SAP HANA, or automating
-  via REST/CLI/PowerShell, and other Azure Backup related development tasks.
+  backing up/restoring Azure VMs, AKS, SQL/PostgreSQL DBs, files/blobs/disks, or SAP
+  HANA via REST/CLI/PowerShell, and other Azure Backup related development tasks.
+  Not for Azure Site Recovery (use azure-site-recovery), Azure Virtual Machines (use
+  azure-virtual-machines), Azure Blob Storage (use azure-blob-storage), Azure Files
+  (use azure-files).
+use_when: Use when backing up/restoring Azure VMs, AKS, SQL/PostgreSQL DBs, files/blobs/disks,
+  or SAP HANA via REST/CLI/PowerShell, and other Azure Backup related development
+  tasks.
 confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure Virtual
   Machines (use azure-virtual-machines), Azure Blob Storage (use azure-blob-storage),
   Azure Files (use azure-files).
@@ -45,16 +47,16 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 
 ## Summary
 
-- **Total Pages**: 424
-- **Fetched**: 424
+- **Total Pages**: 425
+- **Fetched**: 425
 - **Fetch Failed**: 0
-- **Classified**: 259
+- **Classified**: 260
 - **Unclassified**: 165
 
 ### Incremental Update
-- **New Pages**: 5
-- **Updated Pages**: 39
-- **Unchanged**: 380
+- **New Pages**: 1
+- **Updated Pages**: 4
+- **Unchanged**: 420
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-backup/azure-backup.csv`
 
@@ -64,68 +66,31 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 |------|-------|------------|
 | architecture-patterns | 1 | 0.2% |
 | best-practices | 6 | 1.4% |
-| configuration | 86 | 20.3% |
+| configuration | 86 | 20.2% |
 | decision-making | 9 | 2.1% |
 | deployment | 5 | 1.2% |
-| integrations | 52 | 12.3% |
+| integrations | 52 | 12.2% |
 | limits-quotas | 32 | 7.5% |
-| security | 37 | 8.7% |
+| security | 38 | 8.9% |
 | troubleshooting | 31 | 7.3% |
-| *(Unclassified)* | 165 | 38.9% |
+| *(Unclassified)* | 165 | 38.8% |
 
 ## Changes
 
 ### New Pages
 
-- [Back up SQL Server databases using stream-based backups](https://learn.microsoft.com/en-us/azure/backup/quickstart-backup-sql-server-database)
-- [Back up SQL Server instances using snapshot-based backups](https://learn.microsoft.com/en-us/azure/backup/quickstart-backup-sql-server-instance-snapshot)
-- [Backup](https://learn.microsoft.com/en-us/azure/backup/backup-azure-sql-vm-powershell)
-- [Restore](https://learn.microsoft.com/en-us/azure/backup/restore-azure-sql-vm-powershell)
-- [Manage](https://learn.microsoft.com/en-us/azure/backup/manage-azure-sql-vm-powershell)
+- [Plan backup and cyber recovery for regulatory requirements with Azure Backup](https://learn.microsoft.com/en-us/azure/backup/regulatory-compliance-feature-map)
 
 ### Updated Pages
 
-- [What's new in Azure Backup](https://learn.microsoft.com/en-us/azure/backup/whats-new)
-  - Updated: 2026-10-30T08:00:00.000Z → 2026-11-24T08:00:00.000Z
-- [Manage](https://learn.microsoft.com/en-us/azure/backup/manage-backup-vault)
-  - Updated: 2026-02-05T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/backup/security-overview)
-  - Updated: 2026-11-03T12:41:00.000Z → 2026-11-17T20:56:00.000Z
 - [Overview](https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-concept)
-  - Updated: 2026-10-26T08:00:00.000Z → 2026-11-19T08:00:00.000Z
+  - Updated: 2026-11-19T08:00:00.000Z → 2026-12-17T12:41:00.000Z
 - [Manage](https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-how-to-manage)
-  - Updated: 2026-10-26T08:00:00.000Z → 2026-11-19T12:46:00.000Z
-- [Secure by default with soft delete](https://learn.microsoft.com/en-us/azure/backup/secure-by-default)
-  - Updated: 2026-08-14T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- [Manage and recover soft-deleted backup items](https://learn.microsoft.com/en-us/azure/backup/backup-azure-enhanced-soft-delete-configure-manage)
-  - Updated: 2025-11-11T08:00:00.000Z → 2026-11-24T08:00:00.000Z
-- [Encryption in Azure Backup](https://learn.microsoft.com/en-us/azure/backup/backup-encryption)
-  - Updated: 2024-09-11T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [Recovery Services vault](https://learn.microsoft.com/en-us/azure/backup/encryption-at-rest-with-cmk)
-  - Updated: 2025-05-26T08:00:00.000Z → 2026-11-09T08:00:00.000Z
-- [Backup vault](https://learn.microsoft.com/en-us/azure/backup/encryption-at-rest-with-cmk-for-backup-vault)
-  - Updated: 2025-11-18T08:00:00.000Z → 2026-11-09T08:00:00.000Z
-- [Threat detection with Microsoft Defender for Cloud (preview)](https://learn.microsoft.com/en-us/azure/backup/threat-detection-overview)
-  - Updated: 2026-03-12T11:31:00.000Z → 2026-11-17T20:56:00.000Z
-- [Configure threat detection and monitor backup health (preview)](https://learn.microsoft.com/en-us/azure/backup/threat-detection-configure-monitor-tutorial)
-  - Updated: 2025-11-20T12:10:00.000Z → 2026-11-17T20:56:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/backup/cross-tenant-restore-overview)
-  - Updated: 2026-10-27T11:43:00.000Z → 2026-11-09T07:17:00.000Z
-- [Tutorial - Configure cross-tenant restore and restore data](https://learn.microsoft.com/en-us/azure/backup/tutorial-cross-tenant-restore)
-  - Updated: 2026-10-27T11:43:00.000Z → 2026-11-09T07:17:00.000Z
-- [Support matrix](https://learn.microsoft.com/en-us/azure/backup/backup-support-matrix-iaas)
-  - Updated: 2026-10-22T08:00:00.000Z → 2026-11-16T08:00:00.000Z
-- [Back up and restore Azure VMs with Azure Backup Instant Restore](https://learn.microsoft.com/en-us/azure/backup/backup-instant-restore-capability)
-  - Updated: 2026-04-01T08:00:00.000Z → 2026-11-09T08:00:00.000Z
-- [Support matrix](https://learn.microsoft.com/en-us/azure/backup/azure-data-lake-storage-backup-support-matrix)
-  - Updated: 2026-10-09T08:00:00.000Z → 2026-11-24T08:00:00.000Z
-- [Prerequisites](https://learn.microsoft.com/en-us/azure/backup/azure-kubernetes-service-cluster-backup-concept)
-  - Updated: 2026-03-16T08:00:00.000Z → 2026-12-10T08:00:00.000Z
-- [FAQ-Azure Backup for AKS](https://learn.microsoft.com/en-us/azure/backup/aks-backup-faq)
-  - Updated: 2026-04-27T06:12:00.000Z → 2026-11-11T06:19:00.000Z
-- [Support matrix](https://learn.microsoft.com/en-us/azure/backup/backup-azure-cosmos-db-support-matrix)
-  - Updated: 2026-10-30T16:23:00.000Z → 2026-12-07T18:11:00.000Z
-- *...and 19 more*
+  - Updated: 2026-11-19T12:46:00.000Z → 2026-12-17T12:41:00.000Z
+- [Support matrix](https://learn.microsoft.com/en-us/azure/backup/sap-hana-backup-support-matrix)
+  - Updated: 2026-10-09T08:00:00.000Z → 2026-12-16T08:00:00.000Z
+- [Back up SAP HANA databases using the Azure portal](https://learn.microsoft.com/en-us/azure/backup/tutorial-backup-sap-hana-db)
+  - Updated: 2026-01-29T08:00:00.000Z → 2026-12-16T08:00:00.000Z
 
 ## Classified Pages
 
@@ -167,7 +132,7 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 | [Support matrix](https://learn.microsoft.com/en-us/azure/backup/backup-azure-cosmos-db-support-matrix) | limits-quotas | 0.86 | A 'support matrix' for vaulted backup almost certainly lists supported regions, scenarios, and explicit limitations in table form (for example, which account types, APIs, or configurations are supported/unsupported, and any numeric constraints). These product-specific support and limitation details are not generally known to an LLM from training and align best with limits-quotas. |
 | [Support matrix](https://learn.microsoft.com/en-us/azure/backup/backup-azure-postgresql-flex-server-elastic-cluster-v2-support-matrix) | limits-quotas | 0.86 | A 'support matrix' for a specific backup experience typically lists supported regions, scenarios, configurations, and explicit limitations. These matrices usually include plan- and scenario-specific constraints (for example, supported storage types, backup frequency constraints, maximum number of protected servers per vault, supported versions/regions) that are not generally known to LLMs from training. The description explicitly calls out limitations, and for Azure Backup support matrices this is normally expressed as concrete values and yes/no support per scenario, which fits the limits-quotas category. |
 | [Support matrix](https://learn.microsoft.com/en-us/azure/backup/disk-backup-support-matrix) | limits-quotas | 0.86 | A 'support matrix' page for Azure Disk Backup will list detailed support constraints such as supported regions, disk types, scenarios, and explicit limitations, typically in tables with specific values. These product-specific constraints and limits qualify as expert knowledge under limits-quotas. |
-| [Support matrix](https://learn.microsoft.com/en-us/azure/backup/sap-hana-backup-support-matrix) | limits-quotas | 0.86 | Support matrix pages list precise supported/unsupported scenarios and constraints (OS versions, HANA versions, backup frequency minimums such as 15-minute log backups, VM types, and other hard limits). These are product-specific numerical and matrix-style limits that qualify as expert knowledge and fit the limits-quotas category best. |
+| [Support matrix](https://learn.microsoft.com/en-us/azure/backup/sap-hana-backup-support-matrix) | limits-quotas | 0.86 | A support matrix article for SAP HANA backups on Azure Backup that lists supported scenarios and explicit limitations. These matrices typically include version- and SKU-specific constraints, supported OS distributions and versions, backup frequency minimums (for example, log backup minimum of 15 minutes), and other precise support boundaries that are not generally known to LLMs from training. This fits the limits-quotas sub-skill because it documents concrete constraints and support boundaries for specific configurations. |
 | [System State](https://learn.microsoft.com/en-us/azure/backup/backup-azure-system-state-troubleshoot) | troubleshooting | 0.86 | System State backup problems on Windows servers with Azure Backup and targeted fixes. |
 | [Azure VM file recovery](https://learn.microsoft.com/en-us/azure/backup/backup-azure-vm-file-recovery-troubleshoot) | troubleshooting | 0.85 | Focused on file recovery problems; likely lists specific symptoms and resolutions for the mount/recovery process unique to Azure Backup. |
 | [Configure multi-user authorization using Resource Guard](https://learn.microsoft.com/en-us/azure/backup/multi-user-authorization) | security | 0.85 | How-to article on configuring MUA, including cross-tenant Resource Guard setup and Entra PIM/JIT permission flows; these are detailed, product-specific security configurations. |
@@ -285,6 +250,7 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 | [MABS V3 UR1 (and later)](https://learn.microsoft.com/en-us/azure/backup/microsoft-azure-backup-server-protection-v3-ur1) | deployment | 0.70 | Provides a detailed support/protection matrix by workload, version, installation location, and protection/recovery options for MABS v3 UR1; this is a product-specific deployment/support matrix that an LLM would not reliably know. |
 | [MABS V4 (and later) protection matrix](https://learn.microsoft.com/en-us/azure/backup/backup-mabs-protection-matrix) | deployment | 0.70 | A protection/support matrix listing which workloads, data types, and installations are supported by MABS v4 and later. This is effectively a deployment/support capability matrix by server/workload type, which is product-specific and not generally known from training. |
 | [Manage](https://learn.microsoft.com/en-us/azure/backup/azure-kubernetes-service-cluster-manage-backups) | configuration | 0.70 | The page provides Azure Backup–specific CLI commands and configuration steps to register resource providers, enable Trusted Access between AKS clusters and Backup vaults, and manage the backup extension. These are product-specific configuration details and command patterns that go beyond generic knowledge. |
+| [Manage](https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-how-to-manage) | security | 0.70 | This how-to article describes managing immutable vault operations for Recovery Services and Backup vaults, including locking settings to enable WORM immutability and prevent deletion or disabling. Managing these operations is a product-specific security control, likely including concrete steps, options, and constraints for immutability configuration, which fits the security sub-skill type. |
 | [Manage](https://learn.microsoft.com/en-us/azure/backup/backup-azure-manage-mars) | configuration | 0.70 | Managing MARS backups includes editing policies, retention, alerts, and schedules—concrete configuration parameters and monitoring settings. |
 | [Manage](https://learn.microsoft.com/en-us/azure/backup/manage-azure-sql-vm-powershell) | integrations | 0.70 | Managing SQL backups with PowerShell (monitor jobs, change policies, stop protection, unregister VMs) relies on Azure Backup–specific cmdlets and parameter combinations. These are detailed integration patterns with the Azure PowerShell modules, not generic scripting advice. |
 | [Manage](https://learn.microsoft.com/en-us/azure/backup/manage-monitor-sql-database-backup) | configuration | 0.70 | Management and monitoring article for SQL backups in Azure VMs generally documents Azure Backup–specific job states, alert behaviors, operations (stop/resume protection, unregister VM), and how they interact with Recovery Services vaults. These are product-specific operational/configuration details rather than generic backup theory. |
@@ -353,7 +319,6 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 | [FAQ-Azure Backup for AKS](https://learn.microsoft.com/en-us/azure/backup/aks-backup-faq) | limits-quotas | 0.65 | An FAQ for a specific Azure Backup feature commonly contains detailed, product-specific answers such as supported/unsupported scenarios, behavioral edge cases, and limitations. The summary explicitly points to a support matrix for region availability, supported scenarios, and limitations, and FAQs often restate or clarify those limits in question form (for example, maximum sizes, supported volume types, retention behaviors). This is expert knowledge about constraints and behaviors unique to Azure Backup for AKS, best mapped to limits-quotas. |
 | [Govern environment](https://learn.microsoft.com/en-us/azure/backup/backup-center-govern-environment) | configuration | 0.65 | Backup governance views, compliance rules, and actions in Backup Center are product-specific configuration/management features. |
 | [Instance snapshot](https://learn.microsoft.com/en-us/azure/backup/sap-hana-database-instances-restore) | configuration | 0.65 | Describes how to restore SAP HANA database instances via snapshots, including in-place restore behavior (detaching existing disks, attaching new disks) and HSR-specific workflows. These are detailed, product-specific restore configuration and procedure patterns rather than generic backup concepts. |
-| [Manage](https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-how-to-manage) | security | 0.65 | How-to for managing immutable vault operations on Recovery Services and Backup vaults; likely includes specific security-related operations, settings, and constraints unique to Azure Backup immutability, fitting the security sub-skill. |
 | [Manage](https://learn.microsoft.com/en-us/azure/backup/backup-azure-manage-windows-server) | configuration | 0.65 | Details of dashboard tiles, meanings, and actions for Azure Backup vaults are product-specific configuration/management knowledge. |
 | [Manage](https://learn.microsoft.com/en-us/azure/backup/manage-afs-backup) | configuration | 0.65 | Managing Azure Files backups involves editing backup policies, retention, and monitoring jobs—product-specific configuration and operational settings. |
 | [Manage](https://learn.microsoft.com/en-us/azure/backup/manage-azure-file-share-rest-api) | integrations | 0.65 | Management via REST API implies detailed operation/parameter references for Azure Backup, which are product-specific integration patterns. |
@@ -364,6 +329,7 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 | [Overview](https://learn.microsoft.com/en-us/azure/backup/offline-backup-overview) | decision-making | 0.65 | Explains when and how to use offline backup for initial seeding, comparing Azure Data Box vs Azure Import/Export for low-bandwidth scenarios. Provides product-specific decision guidance between these options, which aligns with technology selection and trade-off analysis. |
 | [Overview](https://learn.microsoft.com/en-us/azure/backup/private-endpoints-overview) | security | 0.65 | Private endpoints configuration for Azure Backup is security-focused and product-specific; such pages typically include endpoint configuration details, required sub-resources, and network/security settings beyond generic concepts. |
 | [Perform actions](https://learn.microsoft.com/en-us/azure/backup/backup-center-actions) | configuration | 0.65 | Lists specific actions and workflows available in Backup Center for Azure Backup; these are concrete product behaviors. |
+| [Plan backup and cyber recovery for regulatory requirements with Azure Backup](https://learn.microsoft.com/en-us/azure/backup/regulatory-compliance-feature-map) | security | 0.65 | The page focuses on planning regulatory backup and cyber recovery with Azure Backup, mapping specific Azure Backup capabilities and controls to regulatory and industry framework requirements. This is product-specific security/compliance configuration guidance rather than generic concepts, and includes how to configure controls and collect evidence for audits, which qualifies as expert security/compliance knowledge. |
 | [Query backup information using ARG](https://learn.microsoft.com/en-us/azure/backup/query-backups-using-azure-resource-graph) | integrations | 0.65 | Shows ARG query patterns and resource properties for Backup; includes Kusto queries and Backup-specific fields not generally known. |
 | [Re-register MABS using public access](https://learn.microsoft.com/en-us/azure/backup/register-public-access-vault-backup-server) | security | 0.65 | Guides switching from private endpoints to public access; involves security-related configuration of vault connectivity. |
 | [Restore](https://learn.microsoft.com/en-us/azure/backup/restore-azure-file-share-rest-api) | integrations | 0.65 | REST API-based restore article; expected to list operation names, request bodies, and parameters specific to Azure Backup, which are product-specific integration details. |
@@ -482,7 +448,7 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 | [Overview](https://learn.microsoft.com/en-us/azure/backup/azure-elastic-san-backup-overview) | 0.30 | High-level overview of Elastic SAN operational backup; description indicates conceptual explanation of how it works, not detailed limits, configuration matrices, or troubleshooting content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/backup/azure-kubernetes-service-backup-overview) | 0.30 | Conceptual overview of AKS backup features and scenarios; does not appear to include numeric limits, decision matrices, or detailed configuration references. |
 | [Overview](https://learn.microsoft.com/en-us/azure/backup/backup-azure-cosmos-db-overview) | 0.30 | Described as an overview of Azure Cosmos DB backup; likely focuses on concepts and scenarios rather than detailed limits, configuration tables, or error codes. |
-| [Overview](https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-concept) | 0.30 | Conceptual explanation of immutable vault and WORM storage; summary does not show concrete configuration parameters, limits, or role definitions required for expert-knowledge classification. |
+| [Overview](https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-concept) | 0.30 | Described as a concept article explaining what an immutable vault is and how it helps protect data. From the summary it appears to be a high-level conceptual overview of immutability and WORM storage, without specific configuration parameters, limits, or role definitions, so it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Overview](https://learn.microsoft.com/en-us/azure/backup/backup-azure-postgresql-flex-server-elastic-cluster-v2-overview) | 0.30 | Overview of v2 physical backup capability; description is conceptual and does not clearly indicate detailed limits, configs, or error mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/backup/blob-backup-overview) | 0.30 | Page is an overview of Azure Blob backup options (continuous/operational backup, etc.) without visible detailed limits, configuration tables, error codes, or decision matrices; content appears conceptual rather than containing product-specific numeric limits, configuration parameters, or troubleshooting mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/backup/disk-backup-overview) | 0.30 | High-level overview of Azure Disk Backup; primarily conceptual and marketing-style description without detailed limits or configuration tables. |
@@ -521,6 +487,7 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 | [Archived release notes](https://learn.microsoft.com/en-us/azure/backup/backup-release-notes-archived) | 0.20 | Archive of release notes; high-level listing of past features without detailed technical limits, configs, or troubleshooting mappings in this index page. |
 | [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/backup/policy-reference) | 0.20 | Page is primarily an index/list of built-in Azure Policy definitions for Azure Backup with links out to details; no explicit limits, configuration tables, error codes, or decision matrices are described on this page itself. |
 | [Back up Azure VMs with PowerShell](https://learn.microsoft.com/en-us/azure/backup/tutorial-backup-azure-vm) | 0.20 | PowerShell tutorial for backing up multiple VMs; focuses on basic deployment steps rather than expert configuration, limits, or troubleshooting. |
+| [Back up SAP HANA databases using the Azure portal](https://learn.microsoft.com/en-us/azure/backup/tutorial-backup-sap-hana-db) | 0.20 | A step-by-step tutorial on how to back up SAP HANA databases in Azure VMs to a Recovery Services vault. It focuses on procedural guidance rather than detailed configuration matrices, limits, quotas, or product-specific error codes. The mention of supported scenarios is high-level and does not indicate detailed numeric limits or configuration tables, so it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Back up Windows Server System State](https://learn.microsoft.com/en-us/azure/backup/backup-azure-system-state) | 0.20 | Tutorial-style walkthrough for backing up Windows Server system state to Azure Backup; based on the description it focuses on basic how-to steps without exposing detailed limits, configuration parameter tables, error-code mappings, or other product-specific expert references. |
 | [Back up Windows Server files and folders](https://learn.microsoft.com/en-us/azure/backup/backup-windows-with-mars-agent) | 0.20 | Step-by-step tutorial on backing up Windows machines with the MARS agent; generally procedural without configuration matrices, numeric limits, or specialized troubleshooting mappings. More of a how-to guide than expert reference content. |
 | [Configure backup](https://learn.microsoft.com/en-us/azure/backup/backup-azure-cosmos-db) | 0.20 | Describes how to configure backup via the portal; likely a how-to article without explicit numeric limits, support matrices, or specialized troubleshooting content. |
@@ -548,7 +515,6 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 | [Azure Backup terminology](https://learn.microsoft.com/en-us/azure/backup/azure-backup-glossary) | 0.10 | A glossary defines terminology and concepts but does not typically contain limits, configuration parameters, error codes, or prescriptive patterns; it is reference/overview content rather than expert operational knowledge. |
 | [Back up HANA System Replication database](https://learn.microsoft.com/en-us/azure/backup/quick-backup-hana-cli) | 0.10 | Quickstart for backing up SAP HANA with Azure CLI; focuses on how to run commands and create a vault, not on detailed limits, configuration matrices, or troubleshooting mappings. |
 | [Back up SAP HANA databases using CLI](https://learn.microsoft.com/en-us/azure/backup/tutorial-sap-hana-backup-cli) | 0.10 | Tutorial for SAP HANA backup using Azure CLI; primarily shows CLI usage and backup steps, without extensive configuration parameter tables, numeric limits, or structured troubleshooting content. |
-| [Back up SAP HANA databases using the Azure portal](https://learn.microsoft.com/en-us/azure/backup/tutorial-backup-sap-hana-db) | 0.10 | Tutorial for backing up SAP HANA databases in Azure VMs; although it mentions supported scenarios, it is framed as a how-to tutorial rather than a detailed support matrix with explicit numeric limits or configuration tables. |
 | [Back up a VM - Azure portal](https://learn.microsoft.com/en-us/azure/backup/quick-backup-vm-portal) | 0.10 | Quickstart for backing up a single VM via the portal; primarily a step-by-step tutorial without indication of detailed limits, configuration matrices, or product-specific error mappings. |
 | [Back up multiple Azure VMs](https://learn.microsoft.com/en-us/azure/backup/tutorial-backup-vm-at-scale) | 0.10 | Tutorial for backing up multiple VMs at scale; describes creating a vault and backup policy but summary does not indicate detailed configuration tables, limits, or troubleshooting mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/backup/backup-azure-recovery-services-vault-overview) | 0.10 | Overview of Recovery Services vaults; conceptual description without specific limits, configs, or troubleshooting content. |

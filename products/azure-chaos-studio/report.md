@@ -44,10 +44,10 @@ confusable_not_for: Not for Azure Resiliency (use azure-resiliency), Azure Relia
 - **Unclassified**: 14
 
 ### Incremental Update
-- **New Pages**: 4
-- **Updated Pages**: 15
-- **Unchanged**: 52
-- **Deleted Pages**: 2
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 71
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-chaos-studio/azure-chaos-studio.csv`
 
 ## Classification Statistics
@@ -65,51 +65,6 @@ confusable_not_for: Not for Azure Resiliency (use azure-resiliency), Azure Relia
 | *(Unclassified)* | 14 | 19.7% |
 
 ## Changes
-
-### New Pages
-
-- [Fault support matrix](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-fault-support-matrix)
-- [Chaos Studio Workspaces limitations](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspaces-limitations)
-- [Install and run a pod fault](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-extension-install)
-- [Troubleshoot](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-extension-troubleshoot)
-
-### Updated Pages
-
-- [Limitations and known issues for Experiments (classic)](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-limitations)
-  - Updated: 2026-09-05T08:00:00.000Z → 2026-11-29T23:14:00.000Z
-- [Regional availability by resource model](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-region-availability)
-  - Updated: 2026-09-06T12:06:00.000Z → 2026-11-19T23:11:00.000Z
-- [Chaos Studio Workspaces overview](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspaces-overview)
-  - Updated: 2026-09-25T08:00:00.000Z → 2026-11-19T23:11:00.000Z
-- [Scenarios and outage templates for Chaos Studio Workspaces](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-scenarios)
-  - Updated: 2026-10-25T12:04:00.000Z → 2026-11-19T08:00:00.000Z
-- [Chaos Studio Workspaces vs. Experiments (classic)](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspaces-vs-experiments)
-  - Updated: 2026-09-29T08:00:00.000Z → 2026-11-19T23:11:00.000Z
-- [Scenario reports in Chaos Studio Workspaces](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-scenario-reports)
-  - Updated: 2026-09-06T12:06:00.000Z → 2026-11-19T23:11:00.000Z
-- [Permissions and identity in Chaos Studio Workspaces](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspace-permissions)
-  - Updated: 2026-10-14T12:03:00.000Z → 2026-11-19T23:11:00.000Z
-- [Manage Workspaces and Scenarios with the Azure CLI](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-manage-cli)
-  - Updated: 2026-10-15T22:14:00.000Z → 2026-11-19T23:11:00.000Z
-- [Create least-privilege roles for Chaos Studio Workspaces](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspaces-least-privilege-roles)
-  - Updated: 2026-09-05T08:00:00.000Z → 2026-11-19T23:11:00.000Z
-- [Troubleshoot Chaos Studio Workspaces and Scenarios](https://learn.microsoft.com/en-us/azure/chaos-studio/troubleshoot-workspaces-scenarios)
-  - Updated: 2026-09-25T08:00:00.000Z → 2026-11-19T08:00:00.000Z
-- [Tutorial: Run a PostgreSQL zone-down failover Scenario](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-tutorial-postgresql-failover)
-  - Updated: 2026-09-06T12:06:00.000Z → 2026-12-09T23:12:00.000Z
-- [Test AKS resilience with Chaos Studio Workspaces](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-guidance)
-  - Updated: 2026-10-14T12:03:00.000Z → 2026-11-19T23:11:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-extension-overview)
-  - Updated: 2026-10-21T12:05:00.000Z → 2026-11-19T23:11:00.000Z
-- [What is Azure Chaos Studio?](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-overview)
-  - Updated: 2026-09-27T12:03:00.000Z → 2026-11-19T23:11:00.000Z
-- [Move from Experiments (classic) to Workspaces](https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-migrate-from-classic)
-  - Updated: 2026-10-14T08:00:00.000Z → 2026-11-29T08:00:00.000Z
-
-### Deleted Pages
-
-- ~~Prepare and install~~ (https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-aks-extension-install)
-- ~~Chaos Studio Workspaces limitations (preview)~~ (https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-workspaces-limitations)
 
 ## Classified Pages
 

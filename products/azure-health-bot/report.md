@@ -38,10 +38,10 @@ confusable_not_for: Not for Azure AI Bot Service (use azure-bot-service), Azure 
 - **Unclassified**: 34
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 1
-- **Unchanged**: 75
-- **Deleted Pages**: 2
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 77
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-health-bot/azure-health-bot.csv`
 
 ## Classification Statistics
@@ -55,20 +55,6 @@ confusable_not_for: Not for Azure AI Bot Service (use azure-bot-service), Azure 
 | *(Unclassified)* | 34 | 44.2% |
 
 ## Changes
-
-### New Pages
-
-- [Generative Answers On Your Sources via WebIQ](https://learn.microsoft.com/en-us/azure/health-bot/quickstart-web-iq)
-
-### Updated Pages
-
-- [Data Connections](https://learn.microsoft.com/en-us/azure/health-bot/data_connection)
-  - Updated: 2026-10-19T07:30:00.000Z → 2026-12-07T07:51:00.000Z
-
-### Deleted Pages
-
-- ~~Generative Answers On Your Sources~~ (https://learn.microsoft.com/en-us/azure/health-bot/quickstart-generative-answers-on-your-data)
-- ~~Generative Answers On Your Public Sources~~ (https://learn.microsoft.com/en-us/azure/health-bot/quickstart-generative-answers-on-your-public-data)
 
 ## Classified Pages
 

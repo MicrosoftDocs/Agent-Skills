@@ -46,16 +46,16 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 
 ## Summary
 
-- **Total Pages**: 85
-- **Fetched**: 85
+- **Total Pages**: 84
+- **Fetched**: 84
 - **Fetch Failed**: 0
-- **Classified**: 64
+- **Classified**: 63
 - **Unclassified**: 21
 
 ### Incremental Update
-- **New Pages**: 8
+- **New Pages**: 0
 - **Updated Pages**: 0
-- **Unchanged**: 77
+- **Unchanged**: 84
 - **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-app-testing/azure-app-testing.csv`
 
@@ -64,32 +64,21 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 2 | 2.4% |
-| best-practices | 5 | 5.9% |
-| configuration | 20 | 23.5% |
-| decision-making | 4 | 4.7% |
+| best-practices | 5 | 6.0% |
+| configuration | 20 | 23.8% |
+| decision-making | 3 | 3.6% |
 | deployment | 2 | 2.4% |
-| integrations | 8 | 9.4% |
-| limits-quotas | 4 | 4.7% |
-| security | 9 | 10.6% |
-| troubleshooting | 10 | 11.8% |
-| *(Unclassified)* | 21 | 24.7% |
+| integrations | 8 | 9.5% |
+| limits-quotas | 4 | 4.8% |
+| security | 9 | 10.7% |
+| troubleshooting | 10 | 11.9% |
+| *(Unclassified)* | 21 | 25.0% |
 
 ## Changes
 
-### New Pages
-
-- [CAPTCHA - Web bot auth (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/captcha-handling)
-- [Browser proxies (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/browser-proxies)
-- [Secret stores (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/secret-store)
-- [Troubleshoot session recordings](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/troubleshoot-browser-session-recordings)
-- [Perform advanced diagnostics with Playwright Workspaces observability](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-observability-with-playwright-workspaces)
-- [Troubleshoot private workspace](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/troubleshoot-private-websites)
-- [Session recordings](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/session-recording)
-- [Private website access (preview)](https://learn.microsoft.com/en-us/azure/app-testing/playwright-cloud-browsers/capabilities/private-website-access)
-
 ### Deleted Pages
 
-- ~~Perform advanced diagnostics with Playwright Workspaces reporting~~ (https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/quickstart-advanced-diagnostic-with-playwright-workspaces-reporting)
+- ~~Optimize Azure Functions~~ (https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-optimize-azure-functions)
 
 ## Classified Pages
 
@@ -134,7 +123,6 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 | [Free trial](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/how-to-try-playwright-workspaces-free) | limits-quotas | 0.70 | Explicitly states free trial duration and usage limits (30 days and 100 browser minutes), which are numeric quotas specific to this service. |
 | [Generate load from multiple regions](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-generate-load-from-multiple-regions) | configuration | 0.70 | Explains how to configure multiple Azure regions and load percentages per region—service-specific configuration details. |
 | [Monitor data reference](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/monitor-load-testing-reference) | configuration | 0.70 | Described as a data reference for what Azure Monitor collects from Azure Load Testing; likely includes tables of metric names, dimensions, and log categories, which are product-specific configuration/telemetry references. |
-| [Optimize Azure Functions](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-optimize-azure-functions) | decision-making | 0.70 | Focuses on optimizing performance and cost using the Flex Consumption plan and a performance optimizer tool; likely includes concrete configuration comparisons (memory size, scale-out settings) and guidance on selecting configurations, fitting decision-making with product-specific thresholds/trade-offs. |
 | [Optimize regional latency](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/how-to-optimize-regional-latency) | best-practices | 0.70 | Focuses on minimizing network latency by choosing regions; likely includes concrete recommendations and gotchas specific to how Playwright Workspaces routes tests and results, which are product-specific best practices. |
 | [Run load tests in CI/CD](https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-configure-load-test-cicd) | deployment | 0.70 | Shows how to wire existing tests into GitHub Actions, Azure Pipelines, and other CI tools with Azure-specific configuration. |
 | [Run tests for local and private apps](https://learn.microsoft.com/en-us/azure/app-testing/playwright-workspaces/how-to-test-local-applications) | integrations | 0.70 | Describes connecting cloud-hosted browsers to localhost/private networks; likely includes specific configuration patterns and parameters for network exposure in Playwright, which are integration patterns unique to this service. |

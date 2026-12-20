@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   security: 'Securing IoT Central apps, devices, and APIs: device auth (SAS/X.509),
     private endpoints/VNet export, orgs/roles, multi-tenant access, and admin lifecycle/security
@@ -22,12 +22,12 @@ category_descriptions:
   deployment: 'Guides for deploying and integrating IoT Central solutions: device
     bridge setup, CI/CD with Azure Pipelines, and managing IoT Edge deployments and
     jobs via UI and REST APIs.'
-  troubleshooting: 'Diagnosing and fixing IoT Central issues: common errors, device
-    connectivity/data export problems, and using audit logs to investigate configuration
-    or state changes.'
   decision-making: Planning and executing migrations from Azure IoT Central to Azure-native
     IoT solutions (IoT Hub, Fabric), including architecture choices, mapping resources,
     and migration steps.
+  troubleshooting: 'Diagnosing and fixing IoT Central issues: common errors, device
+    connectivity/data export problems, and using audit logs to investigate configuration
+    or state changes.'
 skill_description: Expert knowledge for Azure IoT Central development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
@@ -48,8 +48,8 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 - **Total Pages**: 91
 - **Fetched**: 91
 - **Fetch Failed**: 0
-- **Classified**: 57
-- **Unclassified**: 34
+- **Classified**: 56
+- **Unclassified**: 35
 
 ### Incremental Update
 - **New Pages**: 0
@@ -70,15 +70,15 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 | integrations | 12 | 13.2% |
 | limits-quotas | 2 | 2.2% |
 | security | 12 | 13.2% |
-| troubleshooting | 3 | 3.3% |
-| *(Unclassified)* | 34 | 37.4% |
+| troubleshooting | 2 | 2.2% |
+| *(Unclassified)* | 35 | 38.5% |
 
 ## Changes
 
 ### Updated Pages
 
-- [Architecture](https://learn.microsoft.com/en-us/azure/iot-central/core/concepts-architecture)
-  - Updated: 2025-04-15T08:00:00.000Z → 2026-12-07T08:00:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/iot-central/core/howto-faq)
+  - Updated: 2025-09-24T22:10:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 
@@ -115,7 +115,6 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 | [Customize application UI](https://learn.microsoft.com/en-us/azure/iot-central/core/howto-customize-ui) | configuration | 0.70 | How-to page with concrete, product-specific UI customization options (themes, text, help links, favicon). Likely includes specific setting names/locations unique to IoT Central, which are configuration details beyond generic UI concepts. |
 | [Device implementation and best practices](https://learn.microsoft.com/en-us/azure/iot-central/core/concepts-device-implementation) | best-practices | 0.70 | Explicitly states it includes best practices for implementing devices; these are product-specific recommendations and gotchas for IoT Central device behavior. |
 | [Device templates](https://learn.microsoft.com/en-us/azure/iot-central/core/concepts-device-templates) | configuration | 0.70 | Explains modeled vs unmodeled telemetry and how templates define capabilities and UI; this is core configuration schema knowledge for IoT Central. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/iot-central/core/howto-faq) | troubleshooting | 0.70 | FAQ includes product-specific behaviors and resolutions (for example, what happens when a device is deleted, how data export behaves, specific portal behaviors, and other IoT Central–specific gotchas). These are organized as question → explanation/solution and represent troubleshooting-style expert knowledge beyond generic concepts. |
 | [Integrate with DevOps](https://learn.microsoft.com/en-us/azure/iot-central/core/howto-integrate-with-devops) | deployment | 0.70 | Describes integrating IoT Central into Azure Pipelines for CI/CD of application configuration. This is product-specific deployment automation guidance, likely including pipeline/task configuration details unique to IoT Central. |
 | [Manage applications](https://learn.microsoft.com/en-us/azure/iot-central/core/howto-manage-iot-central-with-rest-api) | configuration | 0.70 | Uses management.azure.com bearer tokens and control plane endpoints to manage applications, dashboards, and file uploads, which are specific configuration APIs. |
 | [Manage jobs](https://learn.microsoft.com/en-us/azure/iot-central/core/howto-manage-jobs-with-rest-api) | deployment | 0.70 | Details scheduled vs nonscheduled jobs, recurrence, and /jobs/{job_id} usage, which are product-specific bulk operation mechanics. |
@@ -180,3 +179,4 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 | [Architecture](https://learn.microsoft.com/en-us/azure/iot-central/core/concepts-architecture) | 0.10 | Architecture article is a conceptual overview of IoT Central solution components (device management, security, integration, extensibility) without specific limits, configuration tables, error codes, or decision matrices. It doesn't include product-specific numeric thresholds, settings, or troubleshooting mappings that qualify as expert knowledge under the defined categories. |
 | [Tour of the UI](https://learn.microsoft.com/en-us/azure/iot-central/core/overview-iot-central-tour) | 0.10 | UI tour/overview; no detailed configuration parameters, limits, or troubleshooting content. |
 | [What is Azure IoT Central](https://learn.microsoft.com/en-us/azure/iot-central/core/overview-iot-central) | 0.10 | High-level product overview of Azure IoT Central without numeric limits, configuration tables, or detailed patterns. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/iot-central/core/howto-faq) | - | FAQ page with general Q&A about Azure IoT Central (features, concepts, usage). It doesn't provide detailed numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices with quantified trade-offs. Content is largely conceptual and high-level, so it doesn't meet any sub-skill expert-knowledge criteria. |

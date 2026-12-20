@@ -1,9 +1,9 @@
 ---
 name: azure-cloud-adoption-framework
-description: Expert guidance for planning and executing cloud adoption using Azure Cloud Adoption Framework. Covers strategy, planning, readiness & landing zones, adoption patterns, governance, security, operations & management, organization & teams, and adoption scenarios. Use when designing Azure landing zones, Zero Trust security, Arc-enabled Kubernetes, SAP/Oracle estates, or AI/ML platforms, and other Azure Cloud Adoption Framework related development tasks.
+description: Expert guidance for planning and executing cloud adoption using Azure Cloud Adoption Framework. Covers strategy, planning, readiness & landing zones, adoption patterns, governance, security, operations & management, organization & teams, and adoption scenarios. Use when designing Azure landing zones, AI/ML data platforms, Arc/Kubernetes estates, SAP/Oracle workloads, or AVD, and other Azure Cloud Adoption Framework related development tasks.
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Cloud Adoption Framework Skill
@@ -29,8 +29,8 @@ This skill requires **network access** to fetch documentation content:
 | Readiness & Landing Zones | L59-L147 | Designing and operating Azure landing zones: network, identity, subscriptions, management groups, security, DevOps/automation, multitenant setups, and adapting landing zones for AI, migration, and compliance. |
 | Adoption Patterns | L148-L155 | Designing and running AI workloads on Azure infrastructure: choosing compute, applying well-architected best practices, using CycleCloud/Slurm, and planning cloud-native app solutions. |
 | Governance | L156-L180 | Designing and enforcing Azure governance: AI/ML and data platform policies, NIST-aligned AI risk controls, landing zone guardrails, compliance, cost management, and policy tooling at scale. |
-| Security | L181-L203 | Security guidance for Azure adoption: Zero Trust, landing zone hardening, AI workload protection, networking/encryption, RBAC, DevOps tool security, and ongoing governance/operations. |
-| Operations & Management | L204-L219 | Operating, monitoring, and governing Azure estates and AI workloads: lifecycle standards, reliability, security, resiliency, and unified data/landing zone operations. |
+| Security | L181-L203 | Designing and operating secure Azure environments: Zero Trust, landing zones, AI workload protection, networking, encryption/keys, RBAC, DevOps tool security, and ongoing security governance. |
+| Operations & Management | L204-L219 | Operating, monitoring, and governing Azure AI and cloud estates: lifecycle standards, workload management, reliability, resiliency, security, and unified data product operations. |
 | Organization & Teams | L220-L230 | Guidance on organizing people and teams for Azure and AI adoption: roles, governance, security, DevOps, cloud strategy, and AI Centers of Excellence. |
 | Adoption Scenarios | L231-L235 | Designing and implementing Azure landing zones, networking, security, BCDR, and DevOps for AI PaaS, Azure Virtual Desktop, Arc-enabled Kubernetes/servers, Oracle, and SAP workloads. |
 
@@ -198,7 +198,7 @@ This skill requires **network access** to fetch documentation content:
 | Manage Azure cloud estate with continuous security | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/manage |
 | Plan secure Azure cloud adoption activities | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/plan |
 | Prepare a secure Azure landing zone foundation | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/ready |
-| Embed security practices into cloud adoption strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/strategy |
+| Integrate security practices into cloud adoption strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/strategy |
 | Incorporate security into your cloud strategy | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/inform/security |
 
 ### Operations & Management
@@ -210,7 +210,7 @@ This skill requires **network access** to fetch documentation content:
 | Operate and manage Azure AI PaaS workloads | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/platform/management |
 | Establish operational standards for unified data products | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/data/operational-standards-unified-data-platform |
 | Administer and control your Azure cloud estate | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/administer |
-| Plan and configure monitoring for Azure estates | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor |
+| Plan and implement end-to-end Azure estate monitoring | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor |
 | Maintain reliability and security in Azure operations | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/protect |
 | Prepare and standardize Azure cloud operations | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/ready-cloud-operations |
 | Design monitoring for shared Azure platform services | https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/platform/monitoring |

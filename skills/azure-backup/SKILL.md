@@ -1,9 +1,9 @@
 ---
 name: azure-backup
-description: Expert knowledge for Azure Backup development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when backing up/restoring VMs, AKS, SQL/PostgreSQL, SAP HANA, or automating via REST/CLI/PowerShell, and other Azure Backup related development tasks. Not for Azure Site Recovery (use azure-site-recovery), Azure Virtual Machines (use azure-virtual-machines), Azure Blob Storage (use azure-blob-storage), Azure Files (use azure-files).
+description: Expert knowledge for Azure Backup development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when backing up/restoring Azure VMs, AKS, SQL/PostgreSQL DBs, files/blobs/disks, or SAP HANA via REST/CLI/PowerShell, and other Azure Backup related development tasks. Not for Azure Site Recovery (use azure-site-recovery), Azure Virtual Machines (use azure-virtual-machines), Azure Blob Storage (use azure-blob-storage), Azure Files (use azure-files).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Backup Skill
@@ -28,11 +28,11 @@ This skill requires **network access** to fetch documentation content:
 | Best Practices | L72-L81 | Best practices for securing Azure Backup data and configuring reliable backups/restores for Azure VMs, Hyper-V (MABS), DPM, SQL Always On, and other workloads. |
 | Decision Making | L82-L94 | Guidance for choosing Azure Backup options: restore methods, VM backup types, SQL/PostgreSQL strategies, offline backups, reserved capacity discounts, and alert migration. |
 | Architecture & Design Patterns | L95-L99 | Azure Backup’s architecture for protecting SAP HANA: components, data flow, backup/restore process, scalability, security, and integration with Azure storage and recovery services. |
-| Limits & Quotas | L100-L135 | Limits, quotas, regions, and support matrices for Azure Backup workloads (VMs, disks, files, databases, AKS, SAP, MARS/MABS/DPM), including performance, retention, and reporting constraints. |
-| Security | L136-L176 | Securing Azure Backup: encryption, RBAC/MUA, soft delete, private endpoints, ransomware protection, secure restores (VMs, AKS, DBs), and cross-tenant/subscription access. |
-| Configuration | L177-L266 | Configuring and operating Azure Backup: setup, policies, scripts/APIs, diagnostics/monitoring, and restore workflows for VMs, AKS, databases, files, blobs, disks, and cross-tenant scenarios. |
-| Integrations & Coding Patterns | L267-L322 | How to script and automate Azure Backup/restore for VMs, SQL, PostgreSQL, Files, Blobs, Disks, AKS, and on-prem using REST, CLI, PowerShell, Logic Apps, and ARM APIs. |
-| Deployment | L323-L330 | Supported workloads and protection matrices for Microsoft Azure Backup Server (MABS) v3/v4, stopping protection for those workloads, and deploying vaulted AKS backups via Bicep templates. |
+| Limits & Quotas | L100-L135 | Limits, quotas, regions, and support matrices for Azure Backup across workloads (VMs, disks, files, blobs, databases, SAP, AKS), including performance, behavior, and reporting constraints. |
+| Security | L136-L177 | Securing Azure Backup: ransomware protection, soft delete, immutable vaults, RBAC/MUA/Resource Guard, encryption/CMK, private endpoints, AKS/VM/hybrid backup security, and compliance mapping. |
+| Configuration | L178-L267 | Configuring and operating Azure Backup: setup, policies, scripts/APIs, diagnostics/monitoring, and restore workflows for VMs, AKS, databases, files, blobs, disks, and cross-tenant scenarios. |
+| Integrations & Coding Patterns | L268-L323 | How to script and automate Azure Backup/restore for VMs, SQL, PostgreSQL, Files, Blobs, Disks, AKS, and on-prem using REST, CLI, PowerShell, Logic Apps, and ARM APIs. |
+| Deployment | L324-L331 | Supported workloads and protection matrices for Microsoft Azure Backup Server (MABS) v3/v4, stopping protection for those workloads, and deploying vaulted AKS backups via Bicep templates. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -128,7 +128,7 @@ This skill requires **network access** to fetch documentation content:
 | Azure Backup limits for SQL Server on Azure VMs | https://learn.microsoft.com/en-us/azure/backup/faq-backup-sql-server |
 | Use Azure Backup metrics and thresholds to monitor backup health | https://learn.microsoft.com/en-us/azure/backup/metrics-overview |
 | Check Azure Backup support limits for SAP ASE | https://learn.microsoft.com/en-us/azure/backup/sap-ase-backup-support-matrix |
-| Review Azure Backup support limits for SAP HANA | https://learn.microsoft.com/en-us/azure/backup/sap-hana-backup-support-matrix |
+| Review SAP HANA backup support limits on Azure VMs | https://learn.microsoft.com/en-us/azure/backup/sap-hana-backup-support-matrix |
 | Understand SAP HANA backup limits on Azure VMs | https://learn.microsoft.com/en-us/azure/backup/sap-hana-faq-backup-azure-vm |
 | Check Azure Backup support limits for SQL Server VMs | https://learn.microsoft.com/en-us/azure/backup/sql-support-matrix |
 | View Azure Backup reports and workspace limits | https://learn.microsoft.com/en-us/azure/backup/view-reports |
@@ -140,7 +140,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure prerequisites and trusted access for AKS backup | https://learn.microsoft.com/en-us/azure/backup/azure-kubernetes-service-cluster-backup-concept |
 | Enforce AKS backup compliance using Azure Policy | https://learn.microsoft.com/en-us/azure/backup/azure-kubernetes-service-cluster-backup-policy |
 | Configure and manage Azure Backup soft delete protection | https://learn.microsoft.com/en-us/azure/backup/backup-azure-enhanced-soft-delete-configure-manage |
-| Manage Azure Backup immutable vault security settings | https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-how-to-manage |
+| Manage Azure Backup immutable vault security operations | https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-how-to-manage |
 | Configure and manage Azure Backup private endpoints | https://learn.microsoft.com/en-us/azure/backup/backup-azure-private-endpoints-configure-manage |
 | Restore Key Vault keys and secrets for encrypted Azure VMs via Azure Backup | https://learn.microsoft.com/en-us/azure/backup/backup-azure-restore-key-secret |
 | Secure hybrid backups with Azure Backup features | https://learn.microsoft.com/en-us/azure/backup/backup-azure-security-feature |
@@ -159,6 +159,7 @@ This skill requires **network access** to fetch documentation content:
 | Create and use private endpoints for Azure Backup | https://learn.microsoft.com/en-us/azure/backup/private-endpoints |
 | Secure Azure Backup with private endpoints | https://learn.microsoft.com/en-us/azure/backup/private-endpoints-overview |
 | Re-register MABS vault access after removing private endpoints | https://learn.microsoft.com/en-us/azure/backup/register-public-access-vault-backup-server |
+| Map Azure Backup features to regulatory requirements | https://learn.microsoft.com/en-us/azure/backup/regulatory-compliance-feature-map |
 | Restore Azure PostgreSQL backups with cross-subscription access | https://learn.microsoft.com/en-us/azure/backup/restore-azure-database-postgresql |
 | Configure permissions to restore Azure Managed Disks | https://learn.microsoft.com/en-us/azure/backup/restore-managed-disks |
 | Store MARS backup passphrases securely in Key Vault | https://learn.microsoft.com/en-us/azure/backup/save-backup-passphrase-securely-in-azure-key-vault |

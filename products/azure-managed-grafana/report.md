@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   integrations: Patterns and guides for wiring Azure agents, AI Foundry, alerts, AKS
     Prometheus, and Data Explorer into Managed Grafana dashboards, MCP, and private
@@ -7,9 +7,9 @@ category_descriptions:
   configuration: 'Configuring Azure Managed Grafana: instance settings, auth/MCP,
     private endpoints, outbound IPs, zone redundancy, plugins, diagnostics/logs, and
     SMTP email alerts.'
-  security: 'Securing Managed Grafana: encryption, auth (Entra, identities, tokens),
-    RBAC and dashboard permissions, private endpoints, Azure Monitor access, group
-    sync, and security best practices.'
+  security: 'Identity, access, encryption, and network security for Managed Grafana:
+    auth methods, RBAC, tokens, private endpoints, dashboard sharing, Entra group
+    sync, and best‑practice hardening.'
   limits-quotas: Details on Managed Grafana regional availability, quotas and constraints,
     plus how to use features like reporting and image rendering within those limits.
   decision-making: 'Planning and executing Grafana decisions: choosing/activating
@@ -19,15 +19,17 @@ category_descriptions:
     access, configuration, and private endpoint connectivity and DNS problems.
 skill_description: Expert knowledge for Azure Managed Grafana development including
   troubleshooting, decision making, limits & quotas, security, configuration, and
-  integrations & coding patterns. Use when wiring Azure Monitor/AKS Prometheus, configuring
-  auth/MCP, private endpoints, plugins, or SMTP alerts, and other Azure Managed Grafana
-  related development tasks. Not for Azure Monitor (use azure-monitor), Azure Container
-  Apps (use azure-container-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
-use_when: Use when wiring Azure Monitor/AKS Prometheus, configuring auth/MCP, private
-  endpoints, plugins, or SMTP alerts, and other Azure Managed Grafana related development
-  tasks.
-confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Container Apps
-  (use azure-container-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
+  integrations & coding patterns. Use when wiring AKS Prometheus, Data Explorer, AI
+  agents, SMTP alerts, or Enterprise/v12 upgrades into Managed Grafana, and other
+  Azure Managed Grafana related development tasks. Not for Azure Monitor (use azure-monitor),
+  Azure Application Gateway (use azure-application-gateway), Azure Load Balancer (use
+  azure-load-balancer), Azure Virtual Network (use azure-virtual-network).
+use_when: Use when wiring AKS Prometheus, Data Explorer, AI agents, SMTP alerts, or
+  Enterprise/v12 upgrades into Managed Grafana, and other Azure Managed Grafana related
+  development tasks.
+confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Application Gateway
+  (use azure-application-gateway), Azure Load Balancer (use azure-load-balancer),
+  Azure Virtual Network (use azure-virtual-network).
 ---
 # Azure Managed Grafana Crawl Report
 
@@ -40,9 +42,9 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Container A
 - **Unclassified**: 12
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 2
-- **Unchanged**: 43
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 45
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-managed-grafana/azure-managed-grafana.csv`
 
@@ -60,16 +62,10 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Container A
 
 ## Changes
 
-### New Pages
-
-- [Integrate with Azure SRE Agent](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-integrate-with-sre-agent)
-
 ### Updated Pages
 
-- [Azure Managed Grafana Remote MCP](https://learn.microsoft.com/en-us/azure/managed-grafana/grafana-mcp-server)
-  - Updated: 2026-10-29T08:00:00.000Z → 2026-11-26T23:10:00.000Z
-- [Azure Monitor dashboards remote MCP server](https://learn.microsoft.com/en-us/azure/managed-grafana/azure-monitor-dashboards-mcp-server)
-  - Updated: 2026-10-30T11:41:00.000Z → 2026-11-26T23:10:00.000Z
+- [Set up private access](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-set-up-private-access)
+  - Updated: 2025-12-10T23:18:00.000Z → 2026-12-16T06:11:00.000Z
 
 ## Classified Pages
 
@@ -81,7 +77,6 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Container A
 | [Add Azure Data Explorer](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-connect-azure-data-explorer) | integrations | 0.80 | Details ADX data source configuration and authentication options; includes specific parameters and auth flows unique to this integration. |
 | [Configure SMTP settings](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-smtp-settings) | configuration | 0.80 | Details SMTP server settings and how to enable email alerts via portal/CLI; includes specific configuration parameters and constraints (e.g., not available at creation time). |
 | [Grant access to Grafana](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-manage-access-permissions-users-identities) | security | 0.80 | Describes how to use Azure RBAC to grant Microsoft Entra users, groups, service principals, and managed identities access to an Azure Managed Grafana workspace, mapping Azure roles to Grafana roles; includes product-specific access control patterns and role usage. |
-| [Set up private access](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-set-up-private-access) | security | 0.80 | Covers disabling public access and configuring private endpoints; product-specific network security configuration. |
 | [Troubleshoot common issues](https://learn.microsoft.com/en-us/azure/managed-grafana/troubleshoot-managed-grafana) | troubleshooting | 0.80 | Described as a troubleshooting guide for errors related to data fetching, dashboards, and performance, which typically includes symptom-to-cause-to-solution mappings and possibly specific error messages unique to Azure Managed Grafana. |
 | [Authenticate data plane APIs with Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-authenticate-data-plane-api) | security | 0.78 | Contains product-specific authentication details, including the exact Microsoft Entra audience value required for Azure Managed Grafana data plane APIs and guidance on token acquisition methods. These are concrete security configuration parameters unique to this service that an LLM is unlikely to infer from general training. |
 | [Grafana settings](https://learn.microsoft.com/en-us/azure/managed-grafana/grafana-settings) | configuration | 0.78 | A Grafana settings page for a managed service typically enumerates concrete configuration keys, allowed values, and defaults that differ from generic Grafana. These product-specific parameters and how they behave in Azure Managed Grafana qualify as configuration expert knowledge. |
@@ -99,6 +94,7 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Container A
 | [Microsoft Foundry dashboard](https://learn.microsoft.com/en-us/azure/managed-grafana/azure-ai-foundry-dashboard) | integrations | 0.70 | Prebuilt dashboard for AI metrics (latency, throughput, token usage); includes specific metrics, queries, and panel configurations tied to Azure AI Foundry. |
 | [Migrate to Azure Managed Grafana](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-migrate) | decision-making | 0.70 | Migration guide with what can be migrated automatically and how; supports decision-making and concrete migration steps between environments. |
 | [Secure Azure Managed Grafana](https://learn.microsoft.com/en-us/azure/managed-grafana/secure-azure-managed-grafana) | security | 0.70 | Provides security recommendations and best practices specific to Azure Managed Grafana aligned with Zero Trust principles; focuses on concrete secure configuration patterns for this service rather than generic security theory. |
+| [Set up private access](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-set-up-private-access) | security | 0.70 | The page describes product-specific steps and settings to disable public access and configure private endpoints for Azure Managed Grafana. This includes security-related configuration details unique to the service (network access controls, private endpoint setup) rather than generic networking concepts, fitting the security sub-skill type. |
 | [Use Azure Monitor alerts with Grafana](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-use-azure-monitor-alerts) | integrations | 0.70 | Describes using Azure Monitor alerts with Azure Managed Grafana, including plan-specific availability (Essential plan lacks Grafana alerts) and product-specific alerting behavior and limits, which are integration-focused details. |
 | [Use Grafana Team Sync](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-sync-teams-with-entra-groups) | security | 0.70 | Page describes product-specific RBAC role mappings (Grafana Viewer, Grafana Editor) and how Entra groups integrate with Grafana Teams and folder/dashboard permissions. This is concrete, product-specific security/authorization configuration rather than generic concepts. |
 | [Use deterministic outbound IPs](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-deterministic-ip) | configuration | 0.70 | Describes how to enable deterministic outbound IP support and configure data source firewalls to allow requests from the workspace, including the constraint that the feature is only available on the Standard plan. These are product-specific network configuration details. |

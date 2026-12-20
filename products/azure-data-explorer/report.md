@@ -53,10 +53,10 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 - **Unclassified**: 91
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 2
-- **Unchanged**: 195
-- **Deleted Pages**: 2
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 199
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-data-explorer/azure-data-explorer.csv`
 
 ## Classification Statistics
@@ -75,23 +75,6 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 | *(Unclassified)* | 91 | 45.7% |
 
 ## Changes
-
-### New Pages
-
-- [Move to a paid cluster](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free-move-to-paid)
-- [Reserved instances](https://learn.microsoft.com/en-us/azure/data-explorer/pricing-reserved-capacity)
-
-### Updated Pages
-
-- [Manage free cluster](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free-web-ui)
-  - Updated: 2026-07-23T22:03:00.000Z → 2026-12-08T18:03:00.000Z
-- [Get started for free](https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free)
-  - Updated: 2026-06-11T11:03:00.000Z → 2026-12-08T18:03:00.000Z
-
-### Deleted Pages
-
-- ~~Reserved capacity~~ (https://learn.microsoft.com/en-us/azure/data-explorer/pricing-reserved-capacity)
-- ~~Upgrade a free cluster~~ (https://learn.microsoft.com/en-us/azure/data-explorer/start-for-free-upgrade)
 
 ## Classified Pages
 

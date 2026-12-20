@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   deployment: Guides for deploying Azure Firewall (Standard/Premium) with AKS/containers,
     IP Groups, DDoS, and using ARM, Bicep, Terraform, plus SKU change and premium
@@ -12,9 +12,8 @@ category_descriptions:
   configuration: 'Configuring Azure Firewall behavior: rules, IP groups, DNS/FQDN/SQL/FTP/HTTP
     settings, geolocation/SNAT/DNAT, availability zones, maintenance windows, logging,
     and bulk management.'
-  limits-quotas: 'Configuring Azure Firewall scale limits: multiple public IPs, SNAT
-    port scaling with NAT Gateway/V2, prescaling capacity ranges, and TCP session
-    idle timeout settings.'
+  limits-quotas: Configuring Azure Firewall capacity, limits, SNAT scaling (NAT Gateway,
+    prescaling), TCP idle timeouts, and deploying multiple public IPs via ARM/Bicep/Terraform.
   troubleshooting: Diagnosing Azure Firewall issues using known limitations, packet
     captures, and Sentinel log analysis for malware detection and traffic investigation.
   best-practices: Guidance on Azure Firewall DNS proxy behavior/caching and techniques
@@ -28,79 +27,59 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Firewall development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  configuring Azure Firewall rules, DNS proxy, hub-spoke routing, DNAT/SNAT, or AKS
-  and SFTP traffic, and other Azure Firewall related development tasks. Not for Azure
-  Firewall Manager (use azure-firewall-manager), Azure Web Application Firewall (use
-  azure-web-application-firewall), Azure Virtual Network (use azure-virtual-network),
-  Azure Networking (use azure-networking).
-use_when: Use when configuring Azure Firewall rules, DNS proxy, hub-spoke routing,
-  DNAT/SNAT, or AKS and SFTP traffic, and other Azure Firewall related development
-  tasks.
+  configuring Azure Firewall SKUs, DNAT/SNAT rules, DNS proxy, hub-spoke routing,
+  or AKS protection, and other Azure Firewall related development tasks. Not for Azure
+  Firewall Manager (use azure-firewall-manager), Azure Virtual Network (use azure-virtual-network),
+  Azure Virtual Network Manager (use azure-virtual-network-manager), Azure Web Application
+  Firewall (use azure-web-application-firewall).
+use_when: Use when configuring Azure Firewall SKUs, DNAT/SNAT rules, DNS proxy, hub-spoke
+  routing, or AKS protection, and other Azure Firewall related development tasks.
 confusable_not_for: Not for Azure Firewall Manager (use azure-firewall-manager), Azure
-  Web Application Firewall (use azure-web-application-firewall), Azure Virtual Network
-  (use azure-virtual-network), Azure Networking (use azure-networking).
+  Virtual Network (use azure-virtual-network), Azure Virtual Network Manager (use
+  azure-virtual-network-manager), Azure Web Application Firewall (use azure-web-application-firewall).
 ---
 # Azure Firewall Crawl Report
 
 ## Summary
 
-- **Total Pages**: 97
-- **Fetched**: 97
+- **Total Pages**: 96
+- **Fetched**: 96
 - **Fetch Failed**: 0
 - **Classified**: 68
-- **Unclassified**: 29
+- **Unclassified**: 28
 
 ### Incremental Update
-- **New Pages**: 10
-- **Updated Pages**: 6
-- **Unchanged**: 81
-- **Deleted Pages**: 0
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 95
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-firewall/azure-firewall.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 7 | 7.2% |
+| architecture-patterns | 7 | 7.3% |
 | best-practices | 2 | 2.1% |
-| configuration | 22 | 22.7% |
-| decision-making | 4 | 4.1% |
-| deployment | 8 | 8.2% |
+| configuration | 21 | 21.9% |
+| decision-making | 4 | 4.2% |
+| deployment | 8 | 8.3% |
 | integrations | 1 | 1.0% |
-| limits-quotas | 8 | 8.2% |
-| security | 14 | 14.4% |
+| limits-quotas | 9 | 9.4% |
+| security | 14 | 14.6% |
 | troubleshooting | 2 | 2.1% |
-| *(Unclassified)* | 29 | 29.9% |
+| *(Unclassified)* | 28 | 29.2% |
 
 ## Changes
 
-### New Pages
-
-- [Prompt Threat Protection (preview)](https://learn.microsoft.com/en-us/azure/firewall/configure-prompt-threat-protection)
-- [Advanced Malware Threat Protection (preview)](https://learn.microsoft.com/en-us/azure/firewall/configure-malware-protection)
-- [Advanced Application Threat Protection (preview)](https://learn.microsoft.com/en-us/azure/firewall/configure-application-threat-protection)
-- [Network data loss prevention (preview)](https://learn.microsoft.com/en-us/azure/firewall/configure-network-dlp)
-- [Policy Advisor (preview)](https://learn.microsoft.com/en-us/azure/firewall/policy-analytics)
-- [AI Security concepts (preview)](https://learn.microsoft.com/en-us/azure/firewall/ai-security-concepts)
-- [Prompt Threat Protection concepts (preview)](https://learn.microsoft.com/en-us/azure/firewall/prompt-threat-protection)
-- [Geolocation filtering](https://learn.microsoft.com/en-us/azure/firewall/geo-ip-filtering)
-- [Deployment guide](https://learn.microsoft.com/en-us/azure/firewall/deploy-firewall-for-containers)
-- [ARM template](https://learn.microsoft.com/en-us/azure/firewall/quick-create-containers-template)
-
 ### Updated Pages
 
-- [Deploy dual-stack firewall (IPv6)](https://learn.microsoft.com/en-us/azure/firewall/deploy-dual-stack-firewall)
-  - Updated: 2026-11-02T12:43:00.000Z → 2026-11-17T20:56:00.000Z
-- [What is Azure Firewall?](https://learn.microsoft.com/en-us/azure/firewall/overview)
-  - Updated: 2026-10-09T08:00:00.000Z → 2026-11-17T19:39:00.000Z
-- [Azure Firewall features by SKU](https://learn.microsoft.com/en-us/azure/firewall/features-by-sku)
-  - Updated: 2026-10-14T08:00:00.000Z → 2026-11-04T08:00:00.000Z
-- [Preview features](https://learn.microsoft.com/en-us/azure/firewall/firewall-preview)
-  - Updated: 2026-09-17T11:41:00.000Z → 2026-11-17T19:39:00.000Z
-- [Policy Analytics](https://learn.microsoft.com/en-us/azure/firewall/policy-analytics)
-  - Updated: 2026-07-29T05:11:00.000Z → 2026-11-17T19:39:00.000Z
-- [FQDN filtering](https://learn.microsoft.com/en-us/azure/firewall/domain-filtering-overview)
-  - Updated: 2026-08-28T22:12:00.000Z → 2026-11-17T19:39:00.000Z
+- [FAQ](https://learn.microsoft.com/en-us/azure/firewall/firewall-faq)
+  - Updated: 2026-10-14T11:44:00.000Z → 2026-12-16T23:17:00.000Z
+
+### Deleted Pages
+
+- ~~Geolocation filtering~~ (https://learn.microsoft.com/en-us/azure/firewall/geo-ip-filtering)
 
 ## Classified Pages
 
@@ -116,6 +95,7 @@ confusable_not_for: Not for Azure Firewall Manager (use azure-firewall-manager),
 | [Packet capture on Azure Firewall](https://learn.microsoft.com/en-us/azure/firewall/packet-capture) | troubleshooting | 0.80 | Packet capture usage is framed for troubleshooting; article covers how to capture and analyze traffic, a product-specific diagnostic workflow. |
 | [Terraform](https://learn.microsoft.com/en-us/azure/firewall/quick-create-multiple-ip-terraform) | limits-quotas | 0.80 | Quickstart repeats the explicit quota of up to 250 public IP addresses per Azure Firewall in a virtual network and details about public IP prefix usage, which are specific numeric limits. |
 | [Choose the right SKU](https://learn.microsoft.com/en-us/azure/firewall/choose-firewall-sku) | decision-making | 0.78 | The page is a comparison guide between Azure Firewall Basic, Standard, and Premium SKUs to help users choose based on requirements. Such SKU selection content typically includes feature comparison tables and scenario-based recommendations (e.g., which SKU for specific security or performance needs), which fits the decision-making sub-skill. It goes beyond a generic overview by guiding SKU choice, even though the summary snippet doesn’t expose all details. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/firewall/firewall-faq) | limits-quotas | 0.78 | The FAQ includes product-specific expert details such as maximum number of rules per policy, supported ports and protocols, SNAT/DNAT behavior constraints, and other operational limits that are not generic networking knowledge. These are expressed as concrete numeric limits and behavioral constraints unique to Azure Firewall, fitting the limits-quotas category better than general FAQ or conceptual content. |
 | [Monitoring Azure Firewall reference](https://learn.microsoft.com/en-us/azure/firewall/monitor-firewall-reference) | configuration | 0.78 | The page is a monitoring data reference for Azure Firewall, detailing specific Azure Monitor log categories, metric names, dimensions, and schema fields unique to this service. These are product-specific configuration/telemetry parameters (table-style definitions of log types, fields, and metrics) that an LLM wouldn't reliably know from training. It doesn't focus on limits, troubleshooting, or architecture, but rather on the exact monitoring data structures and configuration options used to integrate Azure Firewall with Azure Monitor. |
 | [Performance](https://learn.microsoft.com/en-us/azure/firewall/firewall-performance) | decision-making | 0.78 | The page provides SKU-specific performance and throughput benchmarks for Azure Firewall Basic, Standard, and Premium across different use cases. These quantified metrics (throughput, performance data per SKU/use case) are used to guide selection between tiers, which aligns with decision-making. It goes beyond a conceptual overview by giving concrete performance data that helps users decide which SKU to use for their scenario. |
 | [SNAT private ranges](https://learn.microsoft.com/en-us/azure/firewall/snat-private-range) | configuration | 0.78 | The page describes Azure Firewall’s specific SNAT behavior for private and shared address spaces and how to configure SNAT private IP ranges and auto-learn SNAT routes. It focuses on product-specific configuration options and behaviors (network vs application rules, RFC1918/RFC6598 handling) rather than conceptual networking theory, fitting the configuration sub-skill. |
@@ -162,7 +142,6 @@ confusable_not_for: Not for Azure Firewall Manager (use azure-firewall-manager),
 | [FQDN filtering](https://learn.microsoft.com/en-us/azure/firewall/domain-filtering-overview) | configuration | 0.65 | Covers how FQDNs are used in DNAT, network, and application rules. Such pages typically include rule configuration details and parameter options specific to Azure Firewall policies, which are product-specific configuration knowledge beyond generic concepts. |
 | [Firewall with inbound DNAT rules](https://learn.microsoft.com/en-us/azure/firewall/tutorial-firewall-dnat-policy) | configuration | 0.65 | Details DNAT policy behavior, rule collection actions, and implicit network rules; product-specific configuration semantics for DNAT. |
 | [Forced tunneling](https://learn.microsoft.com/en-us/azure/firewall/forced-tunneling) | architecture-patterns | 0.65 | Gives product-specific architectural guidance on routing Internet-bound traffic via another NVA, including when to use Firewall Management NIC; this is a design/architecture pattern for Azure Firewall. |
-| [Geolocation filtering](https://learn.microsoft.com/en-us/azure/firewall/geo-ip-filtering) | configuration | 0.65 | Describes country/region-based matching in Firewall Policy network rules. These articles usually include rule syntax, configuration options, and behavior nuances (such as unmapped IPs), which are product-specific configuration details. |
 | [Portal](https://learn.microsoft.com/en-us/azure/firewall/premium-deploy) | deployment | 0.65 | Covers deploying Premium with a specific test topology and notes Bastion hourly pricing behavior; includes product-specific deployment considerations and requirements for this SKU. |
 | [Portal, PowerShell, and CLI](https://learn.microsoft.com/en-us/azure/firewall/create-ip-group) | configuration | 0.65 | Step-by-step creation of IP Groups with details on allowed address forms (single IP, multiple IPs, ranges); concrete configuration behavior for this feature. |
 | [Private IP DNAT for overlapped and nonroutable networks](https://learn.microsoft.com/en-us/azure/firewall/tutorial-private-ip-dnat) | architecture-patterns | 0.65 | Targets overlapped and nonroutable network scenarios using private IP DNAT; describes specific network design patterns for Azure Firewall. |
@@ -193,7 +172,6 @@ confusable_not_for: Not for Azure Firewall Manager (use azure-firewall-manager),
 | [Azure Firewall with Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/firewall/firewall-sentinel-overview) | 0.30 | Overview of integrating Azure Firewall with Microsoft Sentinel; largely conceptual about benefits and scenarios, without detailed configuration parameters or numeric thresholds. |
 | [CLI](https://learn.microsoft.com/en-us/azure/firewall/deploy-ps-policy) | 0.30 | Described as a guide to deploy and configure Azure Firewall policy via PowerShell. Likely focuses on procedural commands and basic configuration, without detailed parameter tables, limits, or product-specific best-practice nuances that go beyond standard documentation. |
 | [DNAT rule for filtering inbound traffic](https://learn.microsoft.com/en-us/azure/firewall/destination-nat-rules) | 0.30 | Explains how to set up and monitor DNAT rules, including FQDN filtering. From the summary it looks like a conceptual and procedural configuration guide, not a reference with specific limits, error codes, or detailed configuration matrices. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/firewall/firewall-faq) | 0.30 | FAQ content typically covers conceptual clarifications and common questions; summary does not indicate presence of numeric limits, error codes, or configuration tables. |
 | [Platform-managed zone allocation](https://learn.microsoft.com/en-us/azure/firewall/deploy-availability-zone-powershell) | 0.30 | Description suggests a deployment guide and regional rollout coverage, but no explicit numeric limits, configuration tables, or error codes are visible in the summary. Likely a conceptual/step-by-step deployment article without expert-only details. |
 | [Policy Advisor (preview)](https://learn.microsoft.com/en-us/azure/firewall/policy-analytics) | 0.30 | Duplicate of index 3; same conceptual description of Policy Analytics without detailed expert-level configuration or limits. |
 | [Policy Analytics](https://learn.microsoft.com/en-us/azure/firewall/policy-analytics) | 0.30 | Explains Policy Analytics conceptually and its benefits; summary does not show specific configuration parameters, thresholds, or error mappings. |

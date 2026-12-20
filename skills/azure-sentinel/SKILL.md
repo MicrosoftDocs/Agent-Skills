@@ -1,9 +1,9 @@
 ---
 name: azure-sentinel
-description: Expert knowledge for Azure Sentinel development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring data connectors, KQL analytics, playbooks/Logic Apps, UEBA/TI solutions, or Sentinel data lake, and other Azure Sentinel related development tasks. Not for Azure Defender For Cloud (use azure-defender-for-cloud), Azure Security (use azure-security), Azure External Attack Surface Management (use azure-external-attack-surface-management), Azure DDoS Protection (use azure-ddos-protection).
+description: Expert knowledge for Azure Sentinel development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Sentinel data connectors, ASIM/KQL analytics, playbooks/Logic Apps, UEBA/SAP, or data lake setups, and other Azure Sentinel related development tasks. Not for Azure Defender For Cloud (use azure-defender-for-cloud), Azure Security (use azure-security), Azure External Attack Surface Management (use azure-external-attack-surface-management), Azure Network Watcher (use azure-network-watcher).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Sentinel Skill
@@ -30,7 +30,7 @@ This skill requires **network access** to fetch documentation content:
 | Architecture & Design Patterns | L118-L129 | Designing Microsoft Sentinel architectures: workspace/tenant layouts, SIEM patterns, BCDR/resiliency, data lake/graph designs, and coexisting with or migrating from other SIEMs. |
 | Limits & Quotas | L130-L142 | Limits, quotas, and pricing for Sentinel data lake, rules, search jobs, watchlists, ASIM, and service removal, plus how to avoid ingestion/size issues and work within usage constraints. |
 | Security | L143-L165 | Configuring Sentinel security: playbook auth/permissions, RBAC and roles, data lake/graph access, SAP security integration, MSSP IP protection, storage connector hardening, and MCP/Copilot security. |
-| Configuration | L166-L306 | Configuring Microsoft Sentinel data ingestion, normalization, analytics, automation, health monitoring, multi-tenant setups, and solution content (ASIM, SAP, UEBA, TI, data lake, connectors, rules, playbooks). |
+| Configuration | L166-L306 | Configuring Microsoft Sentinel: data connectors, ASIM schemas, analytics/incident rules, automation/playbooks, data lake, UEBA, SAP, health/auditing, and solution-specific monitoring setups. |
 | Integrations & Coding Patterns | L307-L354 | Integrating Sentinel with clouds, TIPs, Purview, MCP, and REST/Logic Apps; building playbooks, connectors, ASIM/KQL/graph queries, and automations to move, enrich, and analyze security data. |
 | Deployment | L355-L368 | Deploying and customizing Sentinel content (rules, automation, notebooks, SAP/BTP, data lake), CI/CD and ARM-based deployments, cloud availability, and publishing solutions/agents. |
 
@@ -253,7 +253,7 @@ This skill requires **network access** to fetch documentation content:
 | Implement ASIM Device Entity schema in Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/normalization-entity-device |
 | Implement ASIM User Entity schema in Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/normalization-entity-user |
 | Configure ingest-time normalization for Sentinel data | https://learn.microsoft.com/en-us/azure/sentinel/normalization-ingest-time |
-| Manage ingest-time parsers with Sentinel Parser management | https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-ingest-time-parsers |
+| Configure ingest-time parsers in Microsoft Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-ingest-time-parsers |
 | Manage and customize ASIM query-time parsers in Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/normalization-manage-parsers |
 | Convert Sentinel analytics rules to ASIM schemas | https://learn.microsoft.com/en-us/azure/sentinel/normalization-modify-content |
 | Map AI agent telemetry to ASIM Agent schema | https://learn.microsoft.com/en-us/azure/sentinel/normalization-schema-agent |

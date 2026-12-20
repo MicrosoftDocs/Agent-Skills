@@ -49,8 +49,8 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 63
+- **Updated Pages**: 0
+- **Unchanged**: 65
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-dev-box/azure-dev-box.csv`
 
@@ -69,13 +69,6 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | *(Unclassified)* | 20 | 30.8% |
 
 ## Changes
-
-### Updated Pages
-
-- [FAQ](https://learn.microsoft.com/en-us/azure/dev-box/dev-box-faq)
-  - Updated: 2026-09-14T17:12:00.000Z → 2026-11-26T06:13:00.000Z
-- [Microsoft Dev Box retirement guide](https://learn.microsoft.com/en-us/azure/dev-box/dev-box-retirement-guide)
-  - Updated: 2026-09-14T17:12:00.000Z → 2026-11-30T23:13:00.000Z
 
 ## Classified Pages
 

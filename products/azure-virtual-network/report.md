@@ -1,12 +1,12 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   decision-making: 'Guidance on choosing VNet-related options: MANA support for VM
     sizes, upgrading Basic to Standard public IPs, routing preference and unmetered
     CDN traffic, cost trade-offs, and VNet integration for isolation.'
   configuration: 'Configuring Azure virtual networks: IPs, routing, peering, DNS,
-    MTU, DHCP, public IP/SNAT, IPv4/IPv6 prefixes, monitoring, and network adapters/CNI
-    for VMs and Kubernetes.'
+    MTU, DHCP, public IPs, custom prefixes, monitoring, and integration with services
+    like AKS, Firewall, VPN, and load balancers.'
   limits-quotas: 'Network resource limits and behaviors for Azure VMs/VNets: accelerated
     networking support, public IP quotas, VM throughput caps, and Virtual Network
     scale/performance constraints.'
@@ -24,16 +24,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Virtual Network development including
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, and deployment. Use when configuring VNet peering/DNS,
-  public IP/SNAT, NSGs/service endpoints, IPv6/overlap, or VM throughput limits, and
-  other Azure Virtual Network related development tasks. Not for Azure Virtual Network
-  Manager (use azure-virtual-network-manager), Azure Virtual WAN (use azure-virtual-wan),
-  Azure VPN Gateway (use azure-vpn-gateway), Azure ExpressRoute (use azure-expressroute).
-use_when: Use when configuring VNet peering/DNS, public IP/SNAT, NSGs/service endpoints,
-  IPv6/overlap, or VM throughput limits, and other Azure Virtual Network related development
-  tasks.
-confusable_not_for: Not for Azure Virtual Network Manager (use azure-virtual-network-manager),
-  Azure Virtual WAN (use azure-virtual-wan), Azure VPN Gateway (use azure-vpn-gateway),
-  Azure ExpressRoute (use azure-expressroute).
+  AKS/VPN/Firewall integration, NSGs, service endpoints, or public IP upgrades, and
+  other Azure Virtual Network related development tasks. Not for Azure Networking
+  (use azure-networking), Azure Virtual Network Manager (use azure-virtual-network-manager),
+  Azure Virtual WAN (use azure-virtual-wan), Azure VPN Gateway (use azure-vpn-gateway).
+use_when: Use when configuring VNet peering/DNS, AKS/VPN/Firewall integration, NSGs,
+  service endpoints, or public IP upgrades, and other Azure Virtual Network related
+  development tasks.
+confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtual
+  Network Manager (use azure-virtual-network-manager), Azure Virtual WAN (use azure-virtual-wan),
+  Azure VPN Gateway (use azure-vpn-gateway).
 ---
 # Azure Virtual Network Crawl Report
 
@@ -46,9 +46,9 @@ confusable_not_for: Not for Azure Virtual Network Manager (use azure-virtual-net
 - **Unclassified**: 74
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 6
-- **Unchanged**: 126
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 133
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-virtual-network/azure-virtual-network.csv`
 
@@ -67,25 +67,10 @@ confusable_not_for: Not for Azure Virtual Network Manager (use azure-virtual-net
 
 ## Changes
 
-### New Pages
-
-- [Configure IPv6-only peering](https://learn.microsoft.com/en-us/azure/virtual-network/configure-ipv6-only-vnet-peering)
-- [Enable Guest RDMA (Preview) on Azure Boost VMs](https://learn.microsoft.com/en-us/azure/virtual-network/guest-rdma)
-
 ### Updated Pages
 
-- [Virtual network routing appliance](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-routing-appliance-overview)
-  - Updated: 2026-08-27T08:00:00.000Z → 2026-11-24T23:14:00.000Z
-- [Traffic routing](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-udr-overview)
-  - Updated: 2026-03-31T08:00:00.000Z → 2026-11-24T08:00:00.000Z
-- [Create a routing appliance](https://learn.microsoft.com/en-us/azure/virtual-network/how-to-create-virtual-network-routing-appliance)
-  - Updated: 2026-08-19T08:00:00.000Z → 2026-11-24T23:14:00.000Z
-- [Virtual network peering](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-peering-overview)
-  - Updated: 2026-10-20T05:13:00.000Z → 2026-11-03T08:00:00.000Z
-- [Route network traffic](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-create-route-table)
-  - Updated: 2026-02-11T06:12:00.000Z → 2026-11-24T23:14:00.000Z
-- [MANA on Network Virtual Appliances (NVAs) for existing VM sizes](https://learn.microsoft.com/en-us/azure/virtual-network/accelerated-networking-mana-network-virtual-appliance-opt-out)
-  - Updated: 2026-08-06T22:11:00.000Z → 2026-12-09T23:08:00.000Z
+- [Virtual machine](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-vm)
+  - Updated: 2025-10-08T22:11:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 
@@ -124,6 +109,7 @@ confusable_not_for: Not for Azure Virtual Network Manager (use azure-virtual-net
 | [TCP/IP performance tuning](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-tcpip-performance-tuning) | best-practices | 0.70 | Provides Azure-specific TCP/IP tuning recommendations and considerations (e.g., window sizes, offloads) tailored to Azure VM networking behavior, which are product-specific best-practices rather than generic TCP advice. |
 | [Upgrade guidance for Basic SKU public IP addresses](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/public-ip-basic-upgrade-guidance) | decision-making | 0.70 | Provides migration guidance from Basic to Standard public IP SKUs, including SKU comparison and options after retirement. This is product-specific decision and migration content that helps choose and move between SKUs, fitting the decision-making category. |
 | [Use dynamic DNS to register hostnames](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-name-resolution-ddns) | configuration | 0.70 | Explains how to configure dynamic DNS with custom DNS servers hosted in Azure; includes specific configuration steps and parameters. |
+| [Virtual machine](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-vm) | configuration | 0.70 | The page describes how public IP addresses are used and configured with Azure Virtual Machines, including SKU-specific behavior (basic vs standard) and association rules. These are product-specific configuration details that go beyond generic VM networking concepts, but it doesn’t appear to focus on numeric limits/quotas or troubleshooting patterns. |
 | [What is IP address 168.63.129.16?](https://learn.microsoft.com/en-us/azure/virtual-network/what-is-ip-address-168-63-129-16) | configuration | 0.70 | Details the special platform IP address and its roles; includes configuration and troubleshooting considerations unique to Azure. |
 | [NAT gateway](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-nat-gateway) | configuration | 0.68 | Details NAT Gateway requirements (standard SKU only, unsupported with basic SKU resources) and how public IPs/prefixes are used; includes product-specific constraints and configuration behavior. |
 | [Service endpoints](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-service-endpoints-overview) | best-practices | 0.68 | The page goes beyond conceptual overview and includes product-specific guidance and recommendations for configuring service endpoints, including when to use them, how to scope them to subnets and services, and Microsoft’s explicit recommendations (such as preferring newer alternatives in some scenarios). These are concrete, Azure-specific implementation and usage recommendations rather than generic networking concepts. |
@@ -142,7 +128,6 @@ confusable_not_for: Not for Azure Virtual Network Manager (use azure-virtual-net
 | [Application gateway](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-application-gateway) | configuration | 0.64 | Covers how public IPs are used as frontends, SKU support, and interaction with HTTP routing; these are specific configuration patterns for Application Gateway. |
 | [Load balancer](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-load-balancer) | configuration | 0.64 | Explains how public IPs are used as frontends for load balancers, SKU relationships, and egress behavior; these are Azure-specific configuration patterns. |
 | [VPN gateway](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-vpn-gateway) | configuration | 0.64 | Describes how public IPs are used with VPN gateways, SKU relationships, and encrypted traffic paths; Azure-specific configuration behavior. |
-| [Virtual machine](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-vm) | configuration | 0.64 | Describes how public IPs attach to VMs, SKU implications, and inbound/outbound behavior; these are Azure-specific configuration semantics. |
 | [Manage a custom IP address prefix (BYOIP)](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/manage-custom-ip-address-prefix) | configuration | 0.62 | Management article for custom IP prefixes including regional commissioning and migration steps; likely includes Azure-specific operations, states, and parameters for BYOIP ranges that are not generic knowledge. |
 | [Manage public IP prefix](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/manage-public-ip-address-prefix) | configuration | 0.62 | Covers creating, modifying, deleting prefixes and creating IPs from them; involves Azure-specific resource properties and relationships beyond generic networking concepts. |
 | [Routing preference Unmetered](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/routing-preference-unmetered) | decision-making | 0.62 | Explains a specialized routing option for CDN providers with billing implications; helps decide when to use unmetered routing based on topology and cost, which is product-specific. |

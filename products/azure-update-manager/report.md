@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   deployment: 'Deploying and managing Automanage/Update Manager at scale: onboarding
     VMs/Arc, moving configs/VMs across regions, upgrading/repairing setups, enabling
@@ -7,9 +7,9 @@ category_descriptions:
   best-practices: Best practices for configuring Automanage and guest patching on
     Windows/Linux/Arc VMs, handling SQL Server and Ubuntu/Ubuntu Pro updates, and
     managing SMB over QUIC in Update Manager.
-  troubleshooting: Diagnosing and fixing onboarding failures, extension issues, and
-    common errors in Azure Update Manager, Automanage, and Change Tracking (including
-    logs, error codes, and remediation steps).
+  troubleshooting: Diagnosing and fixing onboarding, extension, and update deployment
+    failures in Azure Update Manager and Automanage, including common error causes
+    and resolution steps.
   security: Configuring disk encryption for Automanaged VMs and setting up RBAC roles/permissions
     to securely manage and control access to Azure Update Manager.
   integrations: Using SDKs (Go/Java/JS/Python) and REST APIs to assign Automanage
@@ -25,16 +25,15 @@ category_descriptions:
     migrating patch management from Configuration Manager to Azure Update Manager
 skill_description: Expert knowledge for Azure Update Manager development including
   troubleshooting, best practices, decision making, limits & quotas, security, configuration,
-  integrations & coding patterns, and deployment. Use when configuring VM/Arc patch
-  schedules, Automanage profiles, ESU, RBAC access, or SDK/REST integrations, and
-  other Azure Update Manager related development tasks. Not for Azure Automation (use
-  azure-automation), Azure Policy (use azure-policy), Azure Monitor (use azure-monitor),
-  Azure Resource Manager (use azure-resource-manager).
-use_when: Use when configuring VM/Arc patch schedules, Automanage profiles, ESU, RBAC
-  access, or SDK/REST integrations, and other Azure Update Manager related development
-  tasks.
-confusable_not_for: Not for Azure Automation (use azure-automation), Azure Policy
-  (use azure-policy), Azure Monitor (use azure-monitor), Azure Resource Manager (use
+  integrations & coding patterns, and deployment. Use when managing VM/Arc patching,
+  Automanage profiles, ESU, SDK/REST automation, or RBAC-secured access, and other
+  Azure Update Manager related development tasks. Not for Azure Automation (use azure-automation),
+  Azure Monitor (use azure-monitor), Azure Policy (use azure-policy), Azure Resource
+  Manager (use azure-resource-manager).
+use_when: Use when managing VM/Arc patching, Automanage profiles, ESU, SDK/REST automation,
+  or RBAC-secured access, and other Azure Update Manager related development tasks.
+confusable_not_for: Not for Azure Automation (use azure-automation), Azure Monitor
+  (use azure-monitor), Azure Policy (use azure-policy), Azure Resource Manager (use
   azure-resource-manager).
 ---
 # Azure Update Manager Crawl Report
@@ -72,8 +71,8 @@ confusable_not_for: Not for Azure Automation (use azure-automation), Azure Polic
 
 ### Updated Pages
 
-- [Support matrix for Azure Change Tracking and Inventory](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/change-tracking-inventory-support-matrix)
-  - Updated: 2026-01-10T06:10:00.000Z → 2026-12-07T12:40:00.000Z
+- [Azure Change Tracking and Inventory release notes](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/extension-version-details)
+  - Updated: 2026-09-24T08:00:00.000Z → 2026-12-17T08:00:00.000Z
 
 ## Classified Pages
 
@@ -82,7 +81,7 @@ confusable_not_for: Not for Azure Automation (use azure-automation), Azure Polic
 | [Troubleshoot issues](https://learn.microsoft.com/en-us/azure/update-manager/troubleshoot) | troubleshooting | 0.90 | The page is a troubleshooting guide for Azure Update Manager, describing specific errors that can occur during deployment or use, along with how to resolve them and known issues/limitations. This matches the troubleshooting category, which is defined by symptom → cause → solution mappings and product-specific error details. |
 | [Troubleshoot onboarding errors](https://learn.microsoft.com/en-us/azure/automanage/common-errors) | troubleshooting | 0.85 | Explicit troubleshooting article for onboarding; will map specific errors and causes to mitigation steps, matching troubleshooting criteria. |
 | [Roles and Permissions](https://learn.microsoft.com/en-us/azure/update-manager/roles-permissions) | security | 0.80 | Roles and permissions article will list specific Azure RBAC role names and required actions/scopes for Update Manager, which is product-specific security configuration. |
-| [Azure Change Tracking and Inventory release notes](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/extension-version-details) | troubleshooting | 0.78 | The page is a release-notes/known-issues document for the Azure Change Tracking and Inventory extensions. Such pages typically list specific extension versions, known issues, and their workarounds or fixes, which map symptoms to causes and resolutions. This is product- and version-specific expert knowledge that an LLM would not know from training and fits the troubleshooting category best. |
+| [Azure Change Tracking and Inventory release notes](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/extension-version-details) | troubleshooting | 0.78 | Release notes and known issues for specific extension versions typically include product-specific error behaviors, edge cases, and fixes that aren't captured in general training data. While the summary doesn't show exact error codes, 'known issues' for a specific Azure extension version are troubleshooting-focused expert knowledge unique to that product and version. |
 | [Support matrix for Azure Change Tracking and Inventory](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/change-tracking-inventory-support-matrix) | limits-quotas | 0.78 | A 'support matrix' for Change Tracking and Inventory typically lists supported/unsupported scenarios, regions, and limitations per environment/agent, often with explicit constraints (for example, which OS versions, regions, and agent types are supported or not). These product-specific support and limitation details are not generally known from training and map best to limits-quotas, as they define what is allowed or restricted for this service across platforms and regions. |
 | [Create Data Collection Rule](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/create-data-collection-rule) | configuration | 0.75 | Creating DCRs includes parameter names, formats, and allowed values for Change Tracking, which are detailed configuration options. |
 | [Manage updates for Arc-enabled servers using REST API](https://learn.microsoft.com/en-us/azure/update-manager/manage-arc-enabled-servers-programmatically) | integrations | 0.75 | Covers REST API usage for Arc-enabled servers with Update Manager, including product-specific endpoints and parameters. |

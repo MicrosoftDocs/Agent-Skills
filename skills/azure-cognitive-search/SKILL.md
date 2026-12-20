@@ -1,9 +1,9 @@
 ---
 name: azure-cognitive-search
-description: Expert knowledge for Azure AI Search development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing indexes/skillsets, vector/semantic search, RRF hybrid RAG, secure access, or ARM/Terraform deploys, and other Azure AI Search related development tasks. Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Database (use azure-sql-database), Azure Synapse Analytics (use azure-synapse-analytics), Azure Data Explorer (use azure-data-explorer).
+description: Expert knowledge for Azure AI Search development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing indexes/skillsets, vector & semantic search, indexers, RBAC/CMK security, or ARM/Terraform deploys, and other Azure AI Search related development tasks. Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table Storage (use azure-table-storage), Azure Open Datasets (use azure-open-datasets), Azure Data Explorer (use azure-data-explorer).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure AI Search Skill
@@ -26,13 +26,13 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L37-L47 | Diagnosing and fixing Azure AI Search indexer, skillset, OData filter, Foundry IQ connectivity/permissions, and storage/metrics issues, including cases with no explicit errors. |
 | Best Practices | L48-L72 | Best practices for designing, scaling, securing, and tuning Foundry IQ/Azure AI Search: enrichment pipelines, indexing, vectors, embeddings, relevance, performance, and safe updates. |
-| Decision Making | L73-L91 | Guides for planning and migrating Azure AI Search and Foundry IQ: choosing regions, tiers, pricing, capacity, billing plans, SDK/API versions, and semantic/agentic retrieval options. |
-| Architecture & Design Patterns | L92-L102 | Patterns for secure, scalable RAG and agentic retrieval: network topologies, Foundry IQ retrieval/vectorization, RRF hybrid scoring, multitenant SaaS, and multi‑region failover. |
-| Limits & Quotas | L103-L111 | Limits, quotas, and billing for Azure AI Search: service tier caps, vector index size limits, Foundry resource attachment, and indexer execution/runtime behavior on Serverless and S3 HD. |
-| Security | L112-L154 | Securing Foundry IQ/Azure AI Search: RBAC, ACLs, CMK encryption, private endpoints, firewalls, managed identities, API keys, and query-time access control for data sources and indexers. |
-| Configuration | L155-L288 | Configuring Azure AI Search/Foundry IQ: indexes, indexers, analyzers, enrichment skillsets, vectorization, semantic ranking, and knowledge sources (SQL, blobs, SharePoint, web, Fabric, OneLake). |
-| Integrations & Coding Patterns | L289-L351 | Patterns and APIs for integrating Foundry IQ/Azure AI Search with apps and data: SDK/REST queries, OData filters, vector search, indexers for many data sources, custom skills, agents, and BI tools. |
-| Deployment | L352-L360 | Deploying and managing Azure AI Search services via ARM/Bicep/Terraform, scaling or moving them across regions, and deploying a C# Foundry IQ app to Azure Container Apps. |
+| Decision Making | L73-L90 | Guidance on pricing, billing, capacity planning, deployment tiers, and SDK/API migrations for Azure AI Search and Foundry IQ (agentic retrieval, semantic ranking, graphs). |
+| Architecture & Design Patterns | L91-L101 | Architectures and patterns for secure agentic/RAG retrieval, hybrid scoring, multitenant SaaS, multi-region deployments, and integrated vectorization with Foundry IQ and Azure AI Search |
+| Limits & Quotas | L102-L110 | Limits, quotas, and billing for Azure AI Search: service tier caps, vector index size limits, Foundry resource attachment, and indexer execution/runtime behavior on Serverless and S3 HD. |
+| Security | L111-L153 | Securing Azure AI Search/Foundry IQ: RBAC, ACLs, CMK encryption, API keys, private endpoints, firewalls, managed identities, and secure indexer connections to data sources. |
+| Configuration | L154-L287 | Configuring Azure AI Search/Foundry IQ: indexes, indexers, analyzers, enrichment skillsets, vectorization, semantic ranking, and knowledge sources (SQL, blobs, SharePoint, web, Fabric, OneLake). |
+| Integrations & Coding Patterns | L288-L350 | Patterns and code samples for integrating Foundry IQ/Azure AI Search with apps, agents, data sources, indexers, OData filters, vector search, and external tools like Copilot, Power BI, Logic Apps. |
+| Deployment | L351-L359 | Deploying and managing Azure AI Search services via ARM/Bicep/Terraform, scaling or moving them across regions, and deploying a C# Foundry IQ app to Azure Container Apps. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -83,9 +83,8 @@ This skill requires **network access** to fetch documentation content:
 | Choose and upgrade Foundry IQ management SDK libraries | https://learn.microsoft.com/en-us/azure/search/search-dotnet-mgmt-sdk-migration |
 | Migrate Azure AI Search .NET apps to SDK v11 | https://learn.microsoft.com/en-us/azure/search/search-dotnet-sdk-migration-version-11 |
 | Plan Azure AI Search deployments in high-demand regions | https://learn.microsoft.com/en-us/azure/search/search-region-capacity |
-| Select Azure AI Search regions and feature availability | https://learn.microsoft.com/en-us/azure/search/search-region-support |
-| Plan and manage Azure AI Search service costs | https://learn.microsoft.com/en-us/azure/search/search-sku-manage-costs |
-| Choose Azure AI Search pricing model and tier | https://learn.microsoft.com/en-us/azure/search/search-sku-tier |
+| Plan and manage Foundry IQ search costs | https://learn.microsoft.com/en-us/azure/search/search-sku-manage-costs |
+| Choose Foundry IQ pricing model and tier | https://learn.microsoft.com/en-us/azure/search/search-sku-tier |
 | Migrate semantic ranking code between API versions | https://learn.microsoft.com/en-us/azure/search/semantic-code-migration |
 | Choose semantic ranker free vs standard plans | https://learn.microsoft.com/en-us/azure/search/semantic-how-to-enable-disable |
 
@@ -96,7 +95,7 @@ This skill requires **network access** to fetch documentation content:
 | Apply agentic retrieval patterns in Foundry IQ | https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-overview |
 | Use RRF hybrid scoring in Foundry IQ | https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking |
 | Design RAG solutions with Foundry IQ retrieval | https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview |
-| Implement multitenant SaaS patterns with Azure AI Search | https://learn.microsoft.com/en-us/azure/search/search-modeling-multitenant-saas-applications |
+| Design multitenant SaaS with Foundry IQ search | https://learn.microsoft.com/en-us/azure/search/search-modeling-multitenant-saas-applications |
 | Design multi-region Azure AI Search deployments and failover | https://learn.microsoft.com/en-us/azure/search/search-multi-region |
 | Understand integrated vectorization in Foundry IQ | https://learn.microsoft.com/en-us/azure/search/vector-search-integrated-vectorization |
 
@@ -114,7 +113,7 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Use built-in Azure Policy definitions for Azure AI Search | https://learn.microsoft.com/en-us/azure/search/policy-reference |
 | Configure Blob RBAC scopes for Foundry IQ indexers | https://learn.microsoft.com/en-us/azure/search/search-blob-indexer-role-based-access |
-| Implement document-level access control in Foundry IQ | https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview |
+| Configure document-level access control in Azure AI Search | https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview |
 | Configure keyless RBAC access to Azure AI Search | https://learn.microsoft.com/en-us/azure/search/search-get-started-rbac |
 | Route Foundry IQ model calls through Azure API Management | https://learn.microsoft.com/en-us/azure/search/search-how-to-configure-azure-openai-api-management |
 | Index customer-encrypted blobs with Foundry IQ indexers | https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-blob-encrypted |
@@ -328,7 +327,7 @@ This skill requires **network access** to fetch documentation content:
 | Index SharePoint Online content with Foundry IQ | https://learn.microsoft.com/en-us/azure/search/search-how-to-index-sharepoint-online |
 | Configure Azure SQL indexer for Foundry IQ search | https://learn.microsoft.com/en-us/azure/search/search-how-to-index-sql-database |
 | Import and refresh index data via REST and SDKs | https://learn.microsoft.com/en-us/azure/search/search-how-to-load-search-index |
-| Use cursor pagination for Azure AI Search list APIs | https://learn.microsoft.com/en-us/azure/search/search-how-to-page-list-results |
+| Implement cursor pagination for Foundry IQ list APIs | https://learn.microsoft.com/en-us/azure/search/search-how-to-page-list-results |
 | Use Content Understanding with SharePoint indexers | https://learn.microsoft.com/en-us/azure/search/search-how-to-use-content-understanding-sharepoint |
 | C# indexer tutorial for Azure SQL and Foundry IQ | https://learn.microsoft.com/en-us/azure/search/search-indexer-tutorial |
 | Filter collection fields with OData any/all in Foundry IQ | https://learn.microsoft.com/en-us/azure/search/search-query-odata-collection-operators |

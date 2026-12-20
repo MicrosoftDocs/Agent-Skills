@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  security: 'Configuring Defender for Cloud security: roles/RBAC, permissions, recommendations,
-    exemptions, threat protection (VMs, containers, storage, DBs, AI), compliance,
-    attack paths, and secure connectivity.'
+  security: Configuring Defender for Cloud security controls, roles, permissions,
+    exemptions, and recommendations across VMs, containers, storage, databases, Kubernetes,
+    identity, and regulatory compliance.
   integrations: Integrating Defender for Cloud with SIEMs, XDR, ITSM, CI/CD, multi-cloud
     logs, and using APIs/CLI/ARG to query, export, and automate alerts, vulnerabilities,
     SBOM, and SQL VA data.
@@ -19,9 +19,9 @@ category_descriptions:
   architecture-patterns: 'Multicloud security architecture for Defender for Cloud:
     connector auth for AWS/GCP, secure/private connectivity, container protection
     design, ownership models, and applying Zero Trust.'
-  decision-making: 'Planning and cost/plan decisions for Defender for Cloud: choosing
-    portals/plans, estimating/allocating costs, migrations (Storage, agents, FIM,
-    BYOL), DevOps/multicloud, data residency, and secure score.'
+  decision-making: Planning, cost estimation, migration, and plan selection for Defender
+    for Cloud across Azure, AWS, GCP, portals, agents, secure score, CNAPP, DevOps,
+    and multicloud ownership.
   deployment: Guides for planning and deploying Defender for Cloud and its plans/sensors
     at scale across Kubernetes, multicloud, servers, CI/CD, and automation, including
     prerequisites and platform support.
@@ -31,33 +31,32 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Defender For Cloud development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when securing VMs/containers, enabling plans/agents, exporting alerts via API/ARG,
-  or integrating SIEM/XDR, and other Azure Defender For Cloud related development
-  tasks. Not for Azure Defender For Iot (use azure-defender-for-iot), Azure DDoS Protection
-  (use azure-ddos-protection), Azure External Attack Surface Management (use azure-external-attack-surface-management),
-  Azure Security (use azure-security).
-use_when: Use when securing VMs/containers, enabling plans/agents, exporting alerts
-  via API/ARG, or integrating SIEM/XDR, and other Azure Defender For Cloud related
+  Use when securing VMs/containers, integrating SIEM via APIs/ARG, enabling multicloud
+  plans, or exporting alerts, and other Azure Defender For Cloud related development
+  tasks. Not for Azure Security (use azure-security), Azure Sentinel (use azure-sentinel),
+  Azure DDoS Protection (use azure-ddos-protection), Azure Firewall (use azure-firewall).
+use_when: Use when securing VMs/containers, integrating SIEM via APIs/ARG, enabling
+  multicloud plans, or exporting alerts, and other Azure Defender For Cloud related
   development tasks.
-confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot), Azure
-  DDoS Protection (use azure-ddos-protection), Azure External Attack Surface Management
-  (use azure-external-attack-surface-management), Azure Security (use azure-security).
+confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel (use
+  azure-sentinel), Azure DDoS Protection (use azure-ddos-protection), Azure Firewall
+  (use azure-firewall).
 ---
 # Azure Defender For Cloud Crawl Report
 
 ## Summary
 
-- **Total Pages**: 466
-- **Fetched**: 466
+- **Total Pages**: 465
+- **Fetched**: 465
 - **Fetch Failed**: 0
-- **Classified**: 274
-- **Unclassified**: 192
+- **Classified**: 272
+- **Unclassified**: 193
 
 ### Incremental Update
 - **New Pages**: 1
-- **Updated Pages**: 46
-- **Unchanged**: 419
-- **Deleted Pages**: 1
+- **Updated Pages**: 3
+- **Unchanged**: 461
+- **Deleted Pages**: 2
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-defender-for-cloud/azure-defender-for-cloud.csv`
 
 ## Classification Statistics
@@ -66,68 +65,34 @@ confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot),
 |------|-------|------------|
 | architecture-patterns | 5 | 1.1% |
 | best-practices | 14 | 3.0% |
-| configuration | 76 | 16.3% |
-| decision-making | 24 | 5.2% |
-| deployment | 17 | 3.6% |
-| integrations | 30 | 6.4% |
+| configuration | 75 | 16.1% |
+| decision-making | 25 | 5.4% |
+| deployment | 16 | 3.4% |
+| integrations | 30 | 6.5% |
 | limits-quotas | 6 | 1.3% |
-| security | 57 | 12.2% |
+| security | 56 | 12.0% |
 | troubleshooting | 45 | 9.7% |
-| *(Unclassified)* | 192 | 41.2% |
+| *(Unclassified)* | 193 | 41.5% |
 
 ## Changes
 
 ### New Pages
 
-- [Configure Defender for Endpoint protection](https://learn.microsoft.com/en-us/azure/defender-for-cloud/enable-defender-for-endpoint)
+- [Manage exemptions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource)
 
 ### Updated Pages
 
-- [What's new in Defender for Cloud features](https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes)
-  - Updated: 2026-11-05T08:00:00.000Z → 2026-12-11T08:00:00.000Z
-- [What's new in recommendations, alerts, and incidents](https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes-recommendations-alerts)
-  - Updated: 2026-08-07T17:41:00.000Z → 2026-11-24T08:00:00.000Z
-- [Overview of Defender for Cloud in Defender portal](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/defender-for-cloud-defender-portal)
-  - Updated: 2026-10-20T12:39:00.000Z → 2026-11-10T08:00:00.000Z
-- [Azure portal vs Defender portal feature comparison](https://learn.microsoft.com/en-us/azure/defender-for-cloud/azure-portal-vs-defender-portal-comparison)
-  - Updated: 2026-10-23T08:00:00.000Z → 2026-11-10T18:36:00.000Z
-- [Defender for Cloud support matrices](https://learn.microsoft.com/en-us/azure/defender-for-cloud/support-matrix-defender-for-cloud)
-  - Updated: 2026-07-01T08:00:00.000Z → 2026-12-14T23:35:00.000Z
-- [Multicloud support matrices](https://learn.microsoft.com/en-us/azure/defender-for-cloud/multicloud-support-matrix)
-  - Updated: 2026-09-11T08:00:00.000Z → 2026-11-25T08:00:00.000Z
+- [Connect Azure environments](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/connect-azure-environments-defender-portal)
+  - Updated: 2026-10-20T12:39:00.000Z → 2026-12-17T13:34:00.000Z
 - [Regional availability for Defender for Cloud plans](https://learn.microsoft.com/en-us/azure/defender-for-cloud/regional-availability)
-  - Updated: 2026-06-29T08:00:00.000Z → 2026-11-15T08:00:00.000Z
-- [Connect machines with Defender for Endpoint](https://learn.microsoft.com/en-us/azure/defender-for-cloud/onboard-machines-with-defender-for-endpoint)
-  - Updated: 2026-10-20T12:39:00.000Z → 2026-12-14T13:37:00.000Z
-- [Connect machines with Azure Arc](https://learn.microsoft.com/en-us/azure/defender-for-cloud/quickstart-onboard-machines)
-  - Updated: 2026-09-22T17:34:00.000Z → 2026-12-14T23:35:00.000Z
-- [Defender for Servers support matrices](https://learn.microsoft.com/en-us/azure/defender-for-cloud/support-matrix-defender-for-servers)
-  - Updated: 2026-06-17T12:36:00.000Z → 2026-12-14T23:35:00.000Z
-- [Deploy Defender for Servers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-enable-servers-plan)
-  - Updated: 2026-06-17T12:36:00.000Z → 2026-12-14T23:35:00.000Z
-- [Modify plan settings](https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-servers-coverage)
-  - Updated: 2026-06-17T12:36:00.000Z → 2026-12-14T23:35:00.000Z
-- [Identify SQL Servers protected by Microsoft Monitoring Agent](https://learn.microsoft.com/en-us/azure/defender-for-cloud/identify-sql-servers-protected-by-monitor-agent)
-  - Updated: 2026-09-29T22:36:00.000Z → 2026-11-25T18:37:00.000Z
-- [Support and prerequisites](https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-data-security-posture-prepare)
-  - Updated: 2026-06-17T12:36:00.000Z → 2026-11-08T13:36:00.000Z
-- [Build queries with Cloud security explorer](https://learn.microsoft.com/en-us/azure/defender-for-cloud/how-to-manage-cloud-security-explorer)
-  - Updated: 2026-08-08T07:35:00.000Z → 2026-12-14T18:41:00.000Z
-- [Common questions about Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-general)
-  - Updated: 2026-10-13T12:34:00.000Z → 2026-12-03T08:34:00.000Z
-- [Common questions about permissions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-permissions)
-  - Updated: 2026-06-16T18:23:00.000Z → 2026-12-03T08:34:00.000Z
-- [Common questions about regulatory compliance](https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-regulatory-compliance)
-  - Updated: 2026-06-16T18:23:00.000Z → 2026-12-03T08:34:00.000Z
-- [Common questions about Copilot in Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-copilot)
-  - Updated: 2026-06-16T18:23:00.000Z → 2026-12-03T08:34:00.000Z
-- [Set up cross-tenant management](https://learn.microsoft.com/en-us/azure/defender-for-cloud/cross-tenant-management)
-  - Updated: 2026-08-07T22:44:00.000Z → 2026-12-14T18:41:00.000Z
-- *...and 26 more*
+  - Updated: 2026-11-15T08:00:00.000Z → 2026-12-19T08:00:00.000Z
+- [Transition from disable rules to exemptions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/transition-disable-rules-exemptions)
+  - Updated: 2026-09-16T17:36:00.000Z → 2026-12-17T18:35:00.000Z
 
 ### Deleted Pages
 
-- ~~Enable Defender for Endpoint integration in Microsoft Defender for Cloud~~ (https://learn.microsoft.com/en-us/azure/defender-for-cloud/enable-defender-for-endpoint)
+- ~~Exempt resources from recommendations~~ (https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource)
+- ~~Exempt resources at scale~~ (https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resources-at-scale)
 
 ## Classified Pages
 
@@ -226,7 +191,6 @@ confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot),
 | [Configure gated deployment](https://learn.microsoft.com/en-us/azure/defender-for-cloud/enablement-guide-runtime-gated) | security | 0.70 | Describes configuring gated deployment rules using an admission controller tied to Defender for Containers vulnerability findings. This is product-specific security configuration for enforcing vulnerability policies on Kubernetes deployments, fitting the security sub-skill type. |
 | [Configure private endpoints with Microsoft Security Private Link](https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-private-endpoints) | security | 0.70 | Configuration-focused article for Microsoft Security Private Link and private endpoints, likely listing specific settings, supported/unsupported regions, and service-specific requirements. These are product-specific security configuration details that go beyond generic knowledge. |
 | [Configure the Microsoft Security DevOps GitHub action](https://learn.microsoft.com/en-us/azure/defender-for-cloud/github-action) | configuration | 0.70 | Page is focused on configuring the Microsoft Security DevOps GitHub Action, likely including action YAML inputs, parameter names, allowed values, and default behaviors specific to this product. These product-specific configuration details and options qualify as expert knowledge under the configuration sub-skill. |
-| [Connect Azure environments](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/connect-azure-environments-defender-portal) | configuration | 0.70 | Describes how to connect Azure subscriptions and management groups, including required permissions and connector configuration details, which are product-specific configuration steps. |
 | [Connect ServiceNow to Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/connect-servicenow) | integrations | 0.70 | Provides product-specific integration steps and behaviors for connecting Defender for Cloud to ServiceNow, including how recommendations become tickets and how workflows are managed. |
 | [Consume and export scan results](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-sql-scan-results) | integrations | 0.70 | Guides consuming scan results via Azure Resource Graph and other export methods. These docs usually include specific query schemas, property names, and API/ARG parameters unique to Defender for SQL scan results, which are product-specific integration patterns. |
 | [Container recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-container) | security | 0.70 | Reference table of detailed container security recommendations with specific configuration and policy guidance unique to Defender for Cloud, not just conceptual advice. |
@@ -264,7 +228,6 @@ confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot),
 | [Enable with the Azure policy (recommended)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-policy-enablement) | configuration | 0.70 | Policy-based enablement at scale implies specific policy definitions and configuration parameters unique to this product. |
 | [Exclude clusters from automatic sensor deployment](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-containers-exclude-cluster) | configuration | 0.70 | Uses specific resource tags and supported cluster types to control deployment, which are product-specific configuration details. |
 | [Exclude machines from agentless scanning](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exclude-machines-agentless-scanning) | configuration | 0.70 | Covers how to selectively exclude machines from default agentless scanning, which requires specific configuration rules and scopes unique to this product. |
-| [Exempt resources from recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource) | security | 0.70 | Page describes product-specific security behavior for exemptions in Microsoft Defender for Cloud, including how exemptions affect secure score and recommendation scope. This is detailed configuration/behavior unique to the service rather than generic concepts. |
 | [Express configuration](https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-vulnerability-findings-express) | configuration | 0.70 | Page describes product-specific configuration for handling vulnerability assessment findings (remediation vs. disabling findings) in Microsoft Defender for Cloud for Azure SQL, including concrete options and workflows that go beyond generic concepts. |
 | [Get started](https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers) | decision-making | 0.70 | A planning guide for Defender for Servers deployments typically includes scenario-based guidance, environment considerations (on-premises, multicloud), and recommendations on how to design the deployment. This is service-specific decision-making content helping choose approaches and architectures for protection, beyond generic concepts. |
 | [Handle Defender for Resource Manager alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-resource-manager-usage) | troubleshooting | 0.70 | Alert-response guidance for Defender for Resource Manager typically includes specific alert types/messages, investigation steps, and remediation actions unique to this product’s signals, fitting a symptom → investigation → resolution pattern beyond generic security advice. |
@@ -278,6 +241,7 @@ confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot),
 | [Known limitations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/known-limitations) | limits-quotas | 0.70 | Lists current limitations and known issues for Defender for Cloud in the Defender portal; these are product-specific constraints and edge cases that function as practical limits not generally known from training. |
 | [Kubernetes data plane hardening](https://learn.microsoft.com/en-us/azure/defender-for-cloud/kubernetes-workload-protections) | security | 0.70 | Describes specific Kubernetes hardening recommendations and Azure Policy parameters; includes product-specific security policies and configuration parameters for enforcing secure workloads. |
 | [Manage MCSB recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/manage-mcsb) | configuration | 0.70 | Describes how to manage Microsoft Cloud Security Benchmark within Defender for Cloud, including configuration of parameters and handling policy conflicts—product-specific configuration behavior not captured by generic knowledge. |
+| [Manage exemptions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource) | security | 0.70 | The page describes how to create and manage exemptions for resources and recommendations in Microsoft Defender for Cloud, which is a product-specific security/authorization mechanism. While the summary doesn’t show exact RBAC role names, it focuses on a concrete security configuration feature (exempting recommendations at resource/subscription scope) that is unique to Defender for Cloud and not generic security theory. |
 | [Multicloud support matrices](https://learn.microsoft.com/en-us/azure/defender-for-cloud/multicloud-support-matrix) | deployment | 0.70 | Multicloud support matrix for Azure, AWS, and GCP; includes which workload protection and posture features are supported per cloud, a product-specific deployment constraint matrix. |
 | [Networking recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-networking) | security | 0.70 | Contains a catalog of Defender for Cloud networking security recommendations with concrete conditions and remediation steps, representing detailed product-specific security guidance. |
 | [Onboard 42Crunch (preview)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/onboarding-guide-42crunch) | integrations | 0.70 | Technical onboarding guide for integrating 42Crunch with Defender for Cloud; likely includes specific connection settings, configuration steps, and parameter details unique to this integration. |
@@ -293,7 +257,7 @@ confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot),
 | [Protect VMs](https://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-protect-resources) | best-practices | 0.70 | Tutorial on configuring JIT VM access and application control; includes concrete Defender for Servers settings and allowlist rules, which are product-specific security best practices. |
 | [Protect resources that report to a Log Analytics workspace](https://learn.microsoft.com/en-us/azure/defender-for-cloud/prepare-deprecation-log-analytics-mma-agent) | decision-making | 0.70 | Retirement guidance usually includes specific timelines, affected plans/features, and migration or replacement paths. These details help users decide how to adjust Defender for Servers and Defender for SQL configurations and are product-specific. |
 | [Queries - Azure Resource Graph](https://learn.microsoft.com/en-us/azure/defender-for-cloud/resource-graph-samples) | integrations | 0.70 | Collection of sample ARG queries with specific table/resource type names and query patterns unique to Defender for Cloud data. |
-| [Regional availability for Defender for Cloud plans](https://learn.microsoft.com/en-us/azure/defender-for-cloud/regional-availability) | deployment | 0.70 | Regional availability matrix for plans and services across Azure, AWS, and GCP; provides environment-specific support details that are critical for deployment planning. |
+| [Regional availability for Defender for Cloud plans](https://learn.microsoft.com/en-us/azure/defender-for-cloud/regional-availability) | decision-making | 0.70 | Regional availability pages typically include detailed matrices of which Defender for Cloud plans and capabilities are supported per region and cloud (Azure, AWS, GCP), plus retirement timelines and onboarding constraints (for example, specific dates after which new subscriptions cannot be onboarded in China). This is expert knowledge used for service selection and planning, matching the decision-making category with quantified, region-specific support and retirement information. |
 | [Remediate machine vulnerabilities](https://learn.microsoft.com/en-us/azure/defender-for-cloud/remediate-vulnerability-findings-vm) | best-practices | 0.70 | A remediation guide for machine vulnerabilities in Defender for Servers commonly includes product-specific recommendations on how to interpret findings, prioritize fixes, and use integrated tools (agentless vs agent-based scanning, export flows). These are actionable, product-specific DOs and configuration patterns, aligning with best-practices. |
 | [Remediate vulnerabilities for registry images](https://learn.microsoft.com/en-us/azure/defender-for-cloud/view-and-remediate-vulnerability-registry-images) | best-practices | 0.70 | Guides how to interpret and act on vulnerability recommendations for registry images, likely including Defender-specific remediation workflows, views, and gotchas beyond generic vulnerability management. |
 | [Respond to Microsoft Defender for DNS alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-dns-alerts) | troubleshooting | 0.70 | DNS alert response content generally maps specific Defender for DNS alert types and messages to investigation and mitigation steps, providing product-specific symptom → cause → action guidance rather than generic DNS security theory. |
@@ -328,7 +292,6 @@ confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot),
 | [Determine ownership requirements](https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-multicloud-security-determine-ownership-requirements) | decision-making | 0.68 | The page is about determining ownership requirements in a multicloud deployment with Defender for Cloud. While not limits/quotas or configuration, it likely contains product-specific guidance on which teams or roles should own particular responsibilities (for example, security operations vs. platform teams vs. subscription owners) and how that affects deployment and governance. This is decision-oriented guidance unique to Defender for Cloud’s multicloud model, helping organizations choose appropriate ownership structures and responsibilities, which fits the decision-making category better than generic conceptual content. |
 | [On-demand malware scanning](https://learn.microsoft.com/en-us/azure/defender-for-cloud/on-demand-malware-scanning) | configuration | 0.68 | Describes how to run on-demand scans with filters (by blob, container, path prefix); likely includes API/parameter names and configuration options for targeting scans, which are detailed configuration patterns. |
 | [Remediate recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/implement-security-recommendations) | best-practices | 0.68 | Operational, product-specific guidance on how to interpret and remediate Defender for Cloud security recommendations across Azure, AWS, and GCP, including concrete steps and workflows that go beyond generic security concepts. |
-| [Transition from disable rules to exemptions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/transition-disable-rules-exemptions) | decision-making | 0.68 | Page provides product-specific migration guidance from deprecated grouped recommendations and disable rules to the new exemptions model in Microsoft Defender for Cloud, including explicit deprecation date, mapping of old rule types to new exemption equivalents, and step-by-step instructions on how and when to transition. This is decision-focused guidance (what to use now vs. legacy, and how to handle existing configurations) rather than generic concepts, but it does not center on limits, security config details, or troubleshooting error codes. |
 | [Transition from grouped to individual recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/transition-grouped-individual-recommendations) | decision-making | 0.68 | The page provides product-specific guidance on how and when to move from grouped to individual recommendations in Microsoft Defender for Cloud, including operational impacts and recommended approaches for different scenarios. This is decision guidance rather than generic concepts, helping users choose and plan the appropriate transition strategy, but it does not focus on numeric limits, configuration parameter tables, or error-code-based troubleshooting. |
 | [Understand data collection](https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-agents) | configuration | 0.68 | A data collection article for Defender for Servers typically details exactly which agents/extensions are installed per OS, what data types are collected, and how specific configuration settings affect collection behavior. These are product-specific configuration details (for example, which Azure VM extensions, registry settings, or agent modes are used) that go beyond generic concepts and are not just high-level marketing or overview content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/auto-deploy-vulnerability-assessment) | configuration | 0.66 | A vulnerability scanning article for Defender for Servers generally specifies which scanners are used, how they are provisioned (agentless vs agent-based), what configuration options exist, and how they behave per plan or environment. These are product-specific configuration details and options, not just conceptual vulnerability management content. |
@@ -355,7 +318,6 @@ confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot),
 | [Enable sensitive data threat detection](https://learn.microsoft.com/en-us/azure/defender-for-cloud/enable-defender-for-storage-data-sensitivity) | security | 0.65 | Covers product-specific security behavior for sensitive data threat detection, including how findings map to Microsoft Purview sensitivity settings and how to tune detection. This alignment and tuning guidance is specific to Defender for Storage and Purview, going beyond generic security concepts. |
 | [Enable vulnerability scanning with a BYOL solution](https://learn.microsoft.com/en-us/azure/defender-for-cloud/deploy-vulnerability-assessment-byol-vm) | decision-making | 0.65 | Deprecated BYOL setup and migration guidance; such content typically includes concrete migration paths, comparisons, and recommendations between BYOL and integrated Defender Vulnerability Management, which are product-specific decision criteria. |
 | [Estimate and track Cloud security costs](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/estimate-track-costs) | decision-making | 0.65 | Describes Defender Workload Units and how to use the cost estimator and reports to plan and monitor costs; provides product-specific cost modeling guidance for decision-making. |
-| [Exempt resources at scale](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resources-at-scale) | security | 0.65 | Describes product-specific exemption behavior and scope handling in Defender for Cloud (how recommendations and resources are excluded from secure score and unhealthy status across subscriptions/management groups). This is concrete, service-specific security posture configuration rather than generic concepts, but not focused on limits, quotas, or troubleshooting. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/integration-faq) | troubleshooting | 0.65 | Integration FAQ for migration and compatibility; likely includes specific symptoms and resolutions for integration and migration scenarios, mapping issues to guidance. |
 | [Gain application and end-user context for AI alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/gain-end-user-context-ai) | security | 0.65 | Page is about configuring Microsoft Defender for Cloud to enrich AI alerts with application and end-user context for Azure AI API calls. This is product-specific security configuration for threat protection on AI services, likely including concrete configuration steps and parameters unique to Defender for Cloud, which qualifies as security-focused expert knowledge rather than a generic overview. |
 | [Incidents reference list](https://learn.microsoft.com/en-us/azure/defender-for-cloud/incidents-reference) | troubleshooting | 0.65 | Incident reference listing incident types and management details, mapping correlated alerts into incidents for investigation workflows. |
@@ -371,6 +333,7 @@ confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot),
 | [Serverless containers recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-serverless-containers) | security | 0.65 | Serverless container recommendation reference with product-specific security checks for Azure Container Apps and related services. |
 | [Serverless protection recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-serverless-protection) | security | 0.65 | Serverless protection recommendation list with Defender CSPM-specific checks and required configurations for serverless workloads. |
 | [Support and prerequisites](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-apis-prepare) | deployment | 0.65 | A 'support and prerequisites' page for Defender for APIs typically lists required tiers, regions, API Management configurations, and other deployment constraints. These onboarding requirements form a product-specific deployment support matrix that an LLM is unlikely to know from training. |
+| [Transition from disable rules to exemptions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/transition-disable-rules-exemptions) | decision-making | 0.65 | The page provides guidance for transitioning from deprecated grouped recommendations and disable rules to the new exemption model in Defender for Cloud, including mapping each disable rule type to its exemption equivalent and a deprecation deadline (July 31, 2026). This is product-specific migration and choice guidance that helps users decide how and when to move to the new model, fitting the decision-making category. |
 | [Understand data storage and workspaces](https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-data-workspace) | decision-making | 0.65 | Covers data residency and workspace design; likely includes guidance on when to use which workspace patterns and trade-offs for compliance and architecture decisions. |
 | [Understand security threats and alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-threats-alerts) | troubleshooting | 0.65 | Explains threats and the specific alerts Defender for Storage raises; likely maps alert types to threat scenarios and recommended responses, fitting troubleshooting patterns. |
 | [View exported data in Azure Monitor](https://learn.microsoft.com/en-us/azure/defender-for-cloud/continuous-export-view-data) | configuration | 0.65 | Viewing exported data and creating alert rules in Azure Monitor typically uses specific KQL queries, table names, and alert rule configuration parameters that are unique to Defender for Cloud data. |
@@ -564,6 +527,7 @@ confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot),
 | [Common questions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-defender-for-servers) | 0.20 | FAQ for Defender for Servers is likely conceptual or feature-explanatory. Summary doesn’t show specific error codes, configuration parameters, or tier limits; appears general Q&A rather than expert configuration or troubleshooting content. |
 | [Common questions about CSPM](https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-cspm) | 0.20 | FAQ about CSPM appears conceptual, explaining posture management and visibility. Summary doesn’t indicate specific RBAC roles, configuration parameters, limits, or error codes. |
 | [Common questions about Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-general) | 0.20 | General FAQ about Defender for Cloud access, pricing, recommendations, and alerts; description suggests high-level Q&A without specific limits, configuration tables, or error-code-based troubleshooting. |
+| [Connect Azure environments](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/connect-azure-environments-defender-portal) | 0.20 | Appears to be a preview feature overview and basic connection/onboarding instructions for Azure environments in Defender for Cloud. No indication of detailed configuration tables, limits, quotas, error codes, or product-specific diagnostic/security settings beyond generic connection behavior. |
 | [Connect an integration](https://learn.microsoft.com/en-us/azure/defender-for-cloud/connect-an-integration) | 0.20 | Summary indicates a high-level description of connecting partner integrations without mentioning specific configuration parameters, limits, or product-specific settings; likely a conceptual/overview or navigation page rather than detailed expert guidance. |
 | [DevOps environment security posture](https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-devops-environment-posture-management-overview) | 0.20 | Posture management overview; conceptual explanation of DevOps posture management without explicit configuration tables or error codes in the summary. |
 | [Disable plans](https://learn.microsoft.com/en-us/azure/defender-for-cloud/disable-plans) | 0.20 | Page appears to be a how-to for disabling Defender for Cloud plans to manage costs. The summary does not indicate presence of detailed configuration parameter tables, RBAC role lists, or other product-specific expert details; it mainly describes the effect of disabling plans and references pricing pages. |

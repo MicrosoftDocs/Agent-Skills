@@ -37,10 +37,10 @@ confusable_not_for: Not for Azure Update Manager (use azure-update-manager), Azu
 - **Unclassified**: 15
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 1
-- **Unchanged**: 29
-- **Deleted Pages**: 2
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 32
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-osconfig/azure-osconfig.csv`
 
 ## Classification Statistics
@@ -55,21 +55,6 @@ confusable_not_for: Not for Azure Update Manager (use azure-update-manager), Azu
 | *(Unclassified)* | 15 | 46.9% |
 
 ## Changes
-
-### New Pages
-
-- [Overview: Built-in Windows LAPS policies](https://learn.microsoft.com/en-us/azure/osconfig/overview-laps-azure-arc)
-- [Quickstart: Audit and configure Windows LAPS](https://learn.microsoft.com/en-us/azure/osconfig/quickstart-laps-azure-arc)
-
-### Updated Pages
-
-- [Overview for Windows Server](https://learn.microsoft.com/en-us/azure/osconfig/osconfig-overview)
-  - Updated: 2025-03-26T18:32:00.000Z → 2026-12-09T19:13:00.000Z
-
-### Deleted Pages
-
-- ~~LAPS for Azure Arc Overview~~ (https://learn.microsoft.com/en-us/azure/osconfig/overview-laps-azure-arc)
-- ~~Quickstart: How to configure LAPS for Azure Arc~~ (https://learn.microsoft.com/en-us/azure/osconfig/quickstart-laps-azure-arc)
 
 ## Classified Pages
 

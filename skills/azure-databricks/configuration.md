@@ -20,36 +20,38 @@
 | Automate governed tag assignment at scale | https://learn.microsoft.com/en-us/azure/databricks/admin/governed-tags/automate-tag-assignment |
 | Create and manage Unity Catalog governed tags | https://learn.microsoft.com/en-us/azure/databricks/admin/governed-tags/manage-governed-tags |
 | Configure governed tag propagation based on lineage | https://learn.microsoft.com/en-us/azure/databricks/admin/governed-tags/tag-propagation |
-| Configure managed disaster recovery failover groups and cross-region access in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/admin/managed-disaster-recovery/set-up-managed-dr |
+| Configure managed disaster recovery for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/admin/managed-disaster-recovery/set-up-managed-dr |
 | Configure SQL warehouse data access properties | https://learn.microsoft.com/en-us/azure/databricks/admin/sql/data-access-configuration |
 | Set up and manage serverless SQL warehouses | https://learn.microsoft.com/en-us/azure/databricks/admin/sql/serverless |
-| Use Azure Databricks system tables for observability | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/ |
-| Monitor alert definitions with alert system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/alerts |
+| Use Azure Databricks system tables for operational analytics | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/ |
+| Use alert system tables to audit and monitor alerts | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/alerts |
 | Track Genie Code assistant usage via system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/assistant |
 | Analyze attributed cost system table for SQL warehouses | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/attributed-cost |
 | Query audit log system table for account activity | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/audit-logs |
-| Query automatic upgrades operations history system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/automatic-upgrades |
-| Query billable usage system table for cost tracking | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/billing |
-| Audit clean room events with system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/clean-rooms |
-| Monitor compute resources via system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/compute |
+| Use automatic upgrades system table in Databricks | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/automatic-upgrades |
+| Query billable usage system table for cost monitoring | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/billing |
+| Audit clean room activity with clean room events system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/clean-rooms |
+| Monitor Databricks compute using system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/compute |
 | Query cost system table for computed usage charges | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/cost |
+| Use data quality monitoring results system table for table health | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/data-quality-monitoring |
 | Query governed tags system table for tag governance | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/governed-tags |
 | Use Lakeflow jobs system tables for pipeline monitoring | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/jobs |
-| Use Lakebase Postgres observability system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/lakebase |
-| Query Unity Catalog lineage system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/lineage |
+| Use Lakebase observability system tables for Postgres telemetry | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/lakebase |
+| Query Unity Catalog lineage using lineage system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/lineage |
 | Monitor Databricks Marketplace activity via system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/marketplace |
-| Analyze OpenSharing materialization history via system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/materialization |
-| Use MLflow system tables for experiment analytics | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/mlflow |
+| Track OpenSharing materializations with history system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/materialization |
+| Query MLflow experiment metadata system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/mlflow |
 | Inspect network access events via system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/network |
 | Query Lakeflow pipeline events system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/pipeline-events |
-| Monitor predictive optimization operations with system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/predictive-optimization |
+| Analyze predictive optimization operations via system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/predictive-optimization |
 | Use pricing system table to track SKU price changes | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/pricing |
-| Analyze SQL query history via system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/query-history |
-| Monitor managed disaster recovery via replication system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/replication |
-| Track Unity Catalog table storage metrics history | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/table-metrics-history |
-| Audit SQL warehouse events with system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/warehouse-events |
-| Track SQL warehouse properties with system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/warehouses |
-| Monitor workspace lifecycle with workspaces system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/workspaces |
+| Query history system table for SQL workload analysis | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/query-history |
+| Track managed DR replication states via system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/replication |
+| Query Unity Catalog table metrics history | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/table-metrics-history |
+| Analyze Unity Gateway telemetry with system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/telemetry |
+| Track SQL warehouse lifecycle with warehouse events table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/warehouse-events |
+| Monitor SQL warehouses via warehouses system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/warehouses |
+| Analyze Databricks workspaces via workspaces system table | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/workspaces |
 | Monitor Zerobus Ingest activity with system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/zerobus-ingest |
 | Configure serverless usage policies for cost tagging | https://learn.microsoft.com/en-us/azure/databricks/admin/usage/budget-policies |
 | Use automatic identity management readiness reports | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/automatic-identity-management/readiness-report |
@@ -65,7 +67,7 @@
 | Configure Azure Databricks workspace email notifications | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/email |
 | Configure storage location for Databricks notebook results | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/notebook-results |
 | Manage user access to Databricks notebook features | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/notebooks |
-| Configure Databricks workflow notification destinations | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/notification-destinations |
+| Configure Azure Databricks notification destinations | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/notification-destinations |
 | Reference Databricks Settings API keys and scopes | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/settings-api |
 | Manage Databricks settings via Settings v2 API | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/settings-api-manage |
 | Purge Databricks workspace storage and deleted objects | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/storage |
@@ -74,68 +76,68 @@
 | Configure Databricks document parsing across formats | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-bricks/document-parsing |
 | Configure Databricks information extraction schemas and pipelines | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-bricks/info-extraction |
 | Configure Knowledge Assistant chatbots over documents | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-bricks/knowledge-assistant |
+| Configure and migrate from deprecated Supervisor API | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-bricks/supervisor-api |
 | Configure and use Databricks managed agent memory | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/managed-memory |
 | Configure legacy managed agent memory in Databricks | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/managed-memory-stores |
-| Configure Databricks agent sessions in Lakebase | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/managed-sessions |
+| Configure and use Databricks agent sessions in Lakehouse | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/managed-sessions |
 | Inspect Databricks agent memory history and versions | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/memory-history |
-| Configure Databricks agent memory pipelines | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/memory-pipelines |
+| Set up Databricks agent memory pipelines | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/memory-pipelines |
 | Implement self-managed agent memory with Lakebase | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/self-managed-memory |
-| Use Agent Bricks CLI to build and deploy agents | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/agent-bricks-cli |
 | Customize and deploy Databricks agent chat UI | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/chat-app |
 | Migrate from legacy Databricks agent schemas | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/model-serving/agent-legacy-schema |
 | Use deprecated Databricks feedback model APIs | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/model-serving/feedback-model |
-| Log and register Databricks Model Serving agents | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/model-serving/log-agent |
+| Log and register custom agents in Databricks Model Serving | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/model-serving/log-agent |
 | Migrate from deprecated agent request and assessment logs | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/model-serving/request-assessment-logs |
 | Configure agent memory with Lakebase on Databricks | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/model-serving/stateful-agents-model-serving |
 | Configure AgentKit agent server on Databricks | https://learn.microsoft.com/en-us/azure/databricks/agents/deploy/agent-server |
+| Connect MCP servers to Databricks agents via Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/ |
 | Configure Databricks managed OAuth providers for MCP tools | https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/managed-oauth |
 | Set up MCP networking for clients and servers | https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/networking |
-| Configure and deploy custom agents with Agent Bricks CLI | https://learn.microsoft.com/en-us/azure/databricks/agents/quickstart |
-| Configure and use Unity Gateway Skills in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/agents/uc-skills/ |
-| Create and share Unity Gateway Skills via Databricks | https://learn.microsoft.com/en-us/azure/databricks/agents/uc-skills/create-share-uc-skills |
-| Manage personal skills in My Skills on Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/agents/uc-skills/my-skills |
-| Discover and use governed Unity Gateway Skills | https://learn.microsoft.com/en-us/azure/databricks/agents/uc-skills/use-uc-skills |
+| Configure and use Unity Gateway Skills in Databricks | https://learn.microsoft.com/en-us/azure/databricks/agents/uc-skills/ |
+| Manage personal Unity Gateway Skills in My Skills | https://learn.microsoft.com/en-us/azure/databricks/agents/uc-skills/my-skills |
 | Configure embedding options for Databricks AI/BI | https://learn.microsoft.com/en-us/azure/databricks/ai-bi/admin/embed |
 | Configure Slack subscriptions for Databricks dashboards | https://learn.microsoft.com/en-us/azure/databricks/ai-bi/admin/slack-subscriptions |
 | Configure Microsoft Teams notifications for dashboards | https://learn.microsoft.com/en-us/azure/databricks/ai-bi/admin/teams-subscriptions |
+| Register and manage agent services in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/agent-services |
 | Connect ChatGPT subscriptions through Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/chatgpt-subscription-support |
 | Configure Anthropic OAuth for Unity Gateway Claude | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/claude-max-anthropic-enterprise-support |
-| Configure model capacity and external providers for coding agents | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-bring-your-own-providers |
+| Configure model capacity and external providers for Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-bring-your-own-providers |
 | Configure managed Claude Code settings via Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-claude-code-settings |
 | Configure Codex CLI and desktop defaults with Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-codex-settings |
-| Reference schema for Unity Gateway coding agent configuration | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-config-schema |
-| Publish managed coding agent configurations in Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-configure-govern |
+| Use Unity Gateway coding agent configuration schema | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-config-schema |
+| Configure shared coding agent setups in Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-configure-govern |
 | Manage Smart Router defaults and model selection in Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-configure-smart-routing |
-| Configure observability for Databricks coding agents | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-observability |
-| Use ug CLI to manage coding agents and MCP servers | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-ug-cli |
-| Configure legacy AI Gateway governance on endpoints | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/configure-ai-gateway-endpoints |
+| Monitor coding agent usage and traces in Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-observability |
+| Apply user and group overrides to coding agent settings | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-overrides |
+| Reference Unity Gateway CLI commands for coding agents | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-ug-cli |
+| Configure governance on legacy Databricks model endpoints | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/configure-ai-gateway-endpoints |
 | Configure traffic splitting and fallbacks for models | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/configure-traffic-splitting |
-| Create and manage custom Unity Gateway model services | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/create-model-services |
-| Monitor Genie Code and Genie One via trace table | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/genie-traces |
+| Use Unity Gateway cost system table for spend analysis | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/cost-table |
+| Configure custom model services in Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/create-model-services |
+| Monitor Genie Code and Genie One via unified tracing | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/genie-traces |
 | Configure GitHub Copilot plans with Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/github-copilot-subscription-support |
-| Configure Unity Gateway inference tables for logging | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/inference-tables |
+| Configure Unity Gateway inference tables for request logging | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/inference-tables |
 | Log legacy serving endpoint traffic to inference tables | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/inference-tables-serving-endpoints |
 | Check MCP protocol support in Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/mcp-protocol-support |
 | Automate MCP setup with Databricks APIs and SDKs | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/mcp-service-reference |
 | Understand and configure Unity Catalog model services | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/model-services |
-| Configure observability for Unity Gateway AI services | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/observability |
 | Govern legacy model serving endpoints with AI Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/overview-serving-endpoints |
 | Register and connect external MCP servers via Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/register-mcp-service |
 | Tag Databricks AI Gateway requests for cost tracking | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/request-tagging |
-| Configure Unity Gateway Smart Router for coding agents | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/smart-router |
-| Set up and use the unified trace table | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/unified-trace-table |
+| Suspend and resume Unity Gateway services safely | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/suspend-services |
+| Monitor AI activity with Unity Gateway unified trace table | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/unified-trace-table |
 | Unified trace table schema and attributes reference | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/unified-trace-table-reference |
 | Query Unity Gateway usage tracking system table | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/usage-tracking |
-| Enable and use Databricks AI Search Quality Mode logging | https://learn.microsoft.com/en-us/azure/databricks/ai-search/ai-search-quality-mode |
+| Configure and use Databricks AI Search Quality Mode | https://learn.microsoft.com/en-us/azure/databricks/ai-search/ai-search-quality-mode |
 | Configure AI Search usage policies for cost tracking | https://learn.microsoft.com/en-us/azure/databricks/ai-search/budget-policies |
 | Create and configure Databricks AI Search endpoints and indexes | https://learn.microsoft.com/en-us/azure/databricks/ai-search/create-ai-search |
 | Register custom embedding models for AI Search | https://learn.microsoft.com/en-us/azure/databricks/ai-search/custom-embedding-model |
 | Configure filters for Databricks AI Search queries | https://learn.microsoft.com/en-us/azure/databricks/ai-search/filtering-guide |
-| Configure and run Databricks AI Search reranker finetuning | https://learn.microsoft.com/en-us/azure/databricks/ai-search/reranker-finetuning |
+| Finetune and serve custom Databricks AI Search rerankers | https://learn.microsoft.com/en-us/azure/databricks/ai-search/reranker-finetuning |
 | Configure and run AI Search retrieval quality evaluation | https://learn.microsoft.com/en-us/azure/databricks/ai-search/retrieval-quality-eval |
 | Understand legacy Databricks cluster UI and access modes | https://learn.microsoft.com/en-us/azure/databricks/archive/compute/cluster-ui-preview |
 | Configure legacy Azure Databricks cluster settings | https://learn.microsoft.com/en-us/azure/databricks/archive/compute/configure |
-| Install and configure legacy Databricks CLI | https://learn.microsoft.com/en-us/azure/databricks/archive/dev-tools/cli/ |
+| Configure and use the legacy Databricks CLI | https://learn.microsoft.com/en-us/azure/databricks/archive/dev-tools/cli/ |
 | Use legacy Databricks Cluster Policies CLI commands | https://learn.microsoft.com/en-us/azure/databricks/archive/dev-tools/cli/cluster-policies-cli |
 | Use legacy DBFS CLI commands in Databricks | https://learn.microsoft.com/en-us/azure/databricks/archive/dev-tools/cli/dbfs-cli |
 | Run Spark Declarative Pipelines on Lakeflow via legacy CLI | https://learn.microsoft.com/en-us/azure/databricks/archive/dev-tools/cli/dlt-cli |
@@ -171,6 +173,7 @@
 | Manage Azure Databricks clean rooms lifecycle and monitoring | https://learn.microsoft.com/en-us/azure/databricks/clean-rooms/manage-clean-room |
 | Create and access Clean Rooms output tables | https://learn.microsoft.com/en-us/azure/databricks/clean-rooms/output-tables |
 | View and interpret compute metrics in Databricks UI | https://learn.microsoft.com/en-us/azure/databricks/compute/cluster-metrics |
+| Configure and manage Azure Databricks classic clusters | https://learn.microsoft.com/en-us/azure/databricks/compute/clusters-manage |
 | Reference compute configuration settings in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/compute/configure |
 | Configure Databricks Container Services for dedicated compute | https://learn.microsoft.com/en-us/azure/databricks/compute/custom-containers |
 | Configure Databricks Container Services for standard compute | https://learn.microsoft.com/en-us/azure/databricks/compute/custom-containers-standard |
@@ -180,12 +183,11 @@
 | Configure environments and policies for serverless compute | https://learn.microsoft.com/en-us/azure/databricks/compute/serverless/dependencies |
 | Configure serverless log delivery to Unity Catalog volumes | https://learn.microsoft.com/en-us/azure/databricks/compute/serverless/log-delivery |
 | Configure Shared Serverless environments for notebooks | https://learn.microsoft.com/en-us/azure/databricks/compute/serverless/notebooks/shared-serverless |
-| Configure Azure Databricks Sandbox environments | https://learn.microsoft.com/en-us/azure/databricks/compute/serverless/sandbox |
+| Configure Azure Databricks Sandbox for isolated compute | https://learn.microsoft.com/en-us/azure/databricks/compute/serverless/sandbox |
 | Create Databricks sandboxes from custom images | https://learn.microsoft.com/en-us/azure/databricks/compute/serverless/sandbox-custom-image |
 | Run system table queries to monitor SQL warehouses | https://learn.microsoft.com/en-us/azure/databricks/compute/sql-warehouse/monitor/queries |
 | Configure JDBC Unity Catalog connections for external databases | https://learn.microsoft.com/en-us/azure/databricks/connect/jdbc-connection |
 | Serverless write options for bundled Spark connectors | https://learn.microsoft.com/en-us/azure/databricks/connect/spark-data-sources-serverless-writes |
-| Configure Apache Pulsar streaming reads on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/connect/streaming/pulsar |
 | Configure Unity Catalog connections to external systems | https://learn.microsoft.com/en-us/azure/databricks/connect/uc-connections |
 | Manage Unity Catalog service credentials lifecycle | https://learn.microsoft.com/en-us/azure/databricks/connect/unity-catalog/cloud-services/manage-service-credentials |
 | Configure Cloudflare R2 external locations in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/connect/unity-catalog/cloud-storage/external-locations-r2 |
@@ -195,13 +197,14 @@
 | Configure field-based filters in Databricks dashboards | https://learn.microsoft.com/en-us/azure/databricks/dashboards/manage/filters/field-filters |
 | Configure global settings and themes for Databricks dashboards | https://learn.microsoft.com/en-us/azure/databricks/dashboards/manage/settings |
 | Configure map visualizations in Databricks dashboards | https://learn.microsoft.com/en-us/azure/databricks/dashboards/manage/visualizations/maps |
-| Create and manage ABAC row and column policies | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/policies |
+| Enable and tune dataset materialization for Databricks AI/BI dashboards | https://learn.microsoft.com/en-us/azure/databricks/dashboards/materialization |
+| Configure audit log queries to monitor Databricks dashboards | https://learn.microsoft.com/en-us/azure/databricks/dashboards/monitor-usage |
 | Track Unity Gateway model and provider lineage | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/ai-gateway-service-lineage |
 | Create and link Unity Catalog metastores | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/create-metastore |
+| Configure automatic data classification in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-classification |
 | Configure custom data classifiers in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-classification-custom-classifiers |
 | Reference supported data classification tags in Databricks | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-classification-tags |
 | Set up alerts for Databricks anomaly detection | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/anomaly-detection/alerts |
-| Access and interpret anomaly detection results in Databricks | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/anomaly-detection/results |
 | Create data profiles using the Databricks UI | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/data-profiling/create-monitor-ui |
 | Define and use custom metrics in Databricks data profiling | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/data-profiling/custom-metrics |
 | Query data quality monitoring billing usage | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/data-profiling/expense |
@@ -210,6 +213,7 @@
 | Understand data profiling metric tables | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/data-profiling/monitor-output |
 | Configure Databricks workspace to disable Hive metastore | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/disable-hms |
 | Enable existing workspaces for Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/enable-workspaces |
+| Configure external lineage sources in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/external-lineage |
 | Use legacy Hive metastore alongside Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/hive-metastore |
 | Configure and manage Unity Catalog metastores | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/manage-metastore |
 | Configure Unity Catalog access request destinations | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/manage-privileges/access-request-destinations |
@@ -217,20 +221,17 @@
 | Update Unity Catalog clients for paginated REST APIs | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/paginate-legacy-list-apis |
 | Author custom Unity Gateway guardrails | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/service-policies/create-service-policy |
 | Create and manage Unity Catalog guardrails | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/service-policies/manage-guardrails |
-| Reference for Unity Catalog guardrail functions | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/service-policies/policy-function-reference |
+| Reference for Unity Catalog guardrail policy functions | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/service-policies/policy-function-reference |
 | Set up Unity Catalog in new Databricks workspaces | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/setup-uc |
 | Use UCX utilities to migrate to Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/ucx |
 | Apply and manage tags on Unity Catalog objects | https://learn.microsoft.com/en-us/azure/databricks/database-objects/tags |
 | Configure and manage DBFS mounts in Databricks | https://learn.microsoft.com/en-us/azure/databricks/dbfs/mounts |
 | Identify special DBFS root directories in Databricks | https://learn.microsoft.com/en-us/azure/databricks/dbfs/root-locations |
-| Configure Delta tables for Iceberg client reads | https://learn.microsoft.com/en-us/azure/databricks/delta/iceberg-reads |
-| Configure selective overwrite options in Delta Lake | https://learn.microsoft.com/en-us/azure/databricks/delta/selective-overwrite |
-| Use built-in operators in Lakeflow Designer | https://learn.microsoft.com/en-us/azure/databricks/designer/built-in-operators |
+| Configure Iceberg reads for Delta Lake tables | https://learn.microsoft.com/en-us/azure/databricks/delta/iceberg-reads |
 | Use Genie Code to build Lakeflow Designer workflows | https://learn.microsoft.com/en-us/azure/databricks/designer/genie-code |
 | Navigate and use the Lakeflow Designer interface | https://learn.microsoft.com/en-us/azure/databricks/designer/interface |
 | Reference YAML schema for Lakeflow custom operators | https://learn.microsoft.com/en-us/azure/databricks/designer/operators-yaml-ref |
 | Configure and use parameters in Lakeflow Designer | https://learn.microsoft.com/en-us/azure/databricks/designer/parameters |
-| Preview and refine visual data prep results in Designer | https://learn.microsoft.com/en-us/azure/databricks/designer/preview-results |
 | Use Lakeflow Designer table of contents for navigation | https://learn.microsoft.com/en-us/azure/databricks/designer/table-of-contents |
 | Demo all UI widgets in Lakeflow custom operators | https://learn.microsoft.com/en-us/azure/databricks/designer/tutorial-all-ui-widgets |
 | Create and manage custom operators in Lakeflow Designer | https://learn.microsoft.com/en-us/azure/databricks/designer/user-operators |
@@ -239,12 +240,13 @@
 | Define deployment modes in Databricks bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/deployment-modes |
 | Apply example configurations for Databricks bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/examples |
 | Configure job parameters and variables in bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/job-parameters |
+| Define job tasks in Databricks bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/job-task-types |
 | Declare library dependencies in Databricks bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/library-dependencies |
-| Migrate existing Databricks resources to bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/migrate-resources |
+| Generate bundle config from existing Databricks resources | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/migrate-resources |
 | Override bundle settings with target configurations | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/overrides |
 | Configure Declarative Automation Bundles using Python | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/python/ |
 | Reference databricks.yml configuration keys for bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/reference |
-| Configure supported resources in Databricks bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/resources |
+| Configure resource types in Databricks bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/resources |
 | Understand Databricks bundle configuration syntax | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/settings |
 | Share configuration across Databricks bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/sharing |
 | Create custom Databricks bundle templates | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/template-tutorial |
@@ -269,7 +271,7 @@
 | Manage Databricks metastore assignments via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/account-metastore-assignments-commands |
 | Manage Databricks Unity Catalog metastores via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/account-metastores-commands |
 | Configure Databricks account network connectivity with CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/account-network-connectivity-commands |
-| Manage Databricks account network policies using CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/account-network-policies-commands |
+| Use Databricks CLI account network-policies commands | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/account-network-policies-commands |
 | Configure Databricks account networks (VPCs) via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/account-networks-commands |
 | List Databricks published OAuth apps with CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/account-o-auth-published-apps-commands |
 | Manage Databricks published OAuth app integrations via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/account-published-app-integration-commands |
@@ -285,7 +287,7 @@
 | Manage Databricks workspaces using CLI commands | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/account-workspaces-commands |
 | Manage AI Search endpoints and indexes via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/ai-search-commands |
 | Use Databricks CLI air commands and flags | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/air-commands |
-| Use Databricks CLI aitools commands to manage agent skills | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/aitools-commands |
+| Manage Databricks aitools skills via CLI commands | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/aitools-commands |
 | Manage Databricks SQL alerts with CLI commands | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/alerts-commands |
 | Use deprecated alerts-legacy Databricks CLI commands | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/alerts-legacy-commands |
 | Manage SQL alerts using alerts-v2 CLI commands | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/alerts-v2-commands |
@@ -294,7 +296,7 @@
 | Manage Unity Catalog artifact allowlists via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/artifact-allowlists-commands |
 | Manage Databricks CLI local cache settings | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/cache-commands |
 | Manage clean room asset revisions via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/clean-room-asset-revisions-commands |
-| Manage clean room assets with Databricks CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/clean-room-assets-commands |
+| Control Databricks clean room assets with CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/clean-room-assets-commands |
 | Configure clean room auto-approval rules via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/clean-room-auto-approval-rules-commands |
 | Manage clean room task runs using CLI commands | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/clean-room-task-runs-commands |
 | Create and manage Databricks clean rooms via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/clean-rooms-commands |
@@ -339,11 +341,12 @@
 | Configure Lakebase databases for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/lakebase |
 | Add Lakeflow Jobs as Databricks app resources | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/lakeflow |
 | Configure MLflow experiment resources in Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/mlflow |
-| Manage pre-installed Python libraries in Databricks apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/preinstalled-libraries |
+| Configure networking and traffic rules for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/networking |
+| Configure telemetry and OpenTelemetry for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/observability |
+| Opt out of pre-installed Python libraries in Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/preinstalled-libraries |
 | Configure Databricks app resources and secrets | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/resources |
 | Configure SQL warehouse resources for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/sql-warehouse |
 | Reference environment and dependencies for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/system-env |
-| Configure AI Search index resources for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/vector-search |
 | Configure compute for Databricks Connect connections | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-connect/cluster-config |
 | Use and configure Databricks Connect for Python | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-connect/python/ |
 | Install and configure Databricks Connect for Python | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-connect/python/install |
@@ -353,38 +356,27 @@
 | Install and configure Databricks Connect for Scala | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-connect/scala/install |
 | Reference Databricks Utilities (dbutils) commands | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-utils |
 | Configure SSH tunnel to Azure Databricks compute | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/ssh-tunnel |
+| Configure Azure Databricks workspace via Terraform | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/terraform/azure-workspace |
 | Configure the Databricks IDE extension for VS Code | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/vscode-ext/ |
 | Use Command Palette commands for Databricks extension | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/vscode-ext/command-palette |
 | Configure Databricks project settings in VS Code | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/vscode-ext/configure |
 | Configure settings for the Databricks IDE extension | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/vscode-ext/settings |
 | Explore Unity Catalog database objects with SQL and UI | https://learn.microsoft.com/en-us/azure/databricks/discover/database-objects |
 | Explore Unity Catalog volumes and storage files | https://learn.microsoft.com/en-us/azure/databricks/discover/files |
-| Configure external access for streaming tables and views | https://learn.microsoft.com/en-us/azure/databricks/external-access/external-for-pipelines |
 | Understand Databricks default working directory behavior | https://learn.microsoft.com/en-us/azure/databricks/files/cwd-dbr-14 |
 | Run and manage Python unit tests in Databricks workspace | https://learn.microsoft.com/en-us/azure/databricks/files/python-unit-tests |
 | Determine default data write locations in Databricks | https://learn.microsoft.com/en-us/azure/databricks/files/write-data |
 | Monitor Genie Agent usage with audit logs | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/audits-alerts |
 | Upload and analyze files in Genie Agents | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/file-upload |
-| Attach volumes for unstructured file analysis in Genie Agents | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes |
 | Configure Genie Code custom instructions and files | https://learn.microsoft.com/en-us/azure/databricks/genie-code/instructions |
 | Configure and navigate Genie Code interface | https://learn.microsoft.com/en-us/azure/databricks/genie-code/navigate-genie-code |
 | Configure Genie Code scheduled tasks | https://learn.microsoft.com/en-us/azure/databricks/genie-code/scheduled-tasks |
 | Define and manage custom Genie Code skills | https://learn.microsoft.com/en-us/azure/databricks/genie-code/skills |
 | Configure Genie Code web search behavior | https://learn.microsoft.com/en-us/azure/databricks/genie-code/web-search |
-| Administer Genie One access, branding, and data governance | https://learn.microsoft.com/en-us/azure/databricks/genie-one/admin-guide |
-| Create and manage Genie One artifacts from data | https://learn.microsoft.com/en-us/azure/databricks/genie-one/artifacts |
 | Create Genie Agents from Genie One chat context | https://learn.microsoft.com/en-us/azure/databricks/genie-one/create-agent-from-chat |
 | Create and share documents from Genie One chat | https://learn.microsoft.com/en-us/azure/databricks/genie-one/documents |
 | Browse org directories in Genie One with people sources | https://learn.microsoft.com/en-us/azure/databricks/genie-one/people |
-| Use Genie Search sources in Genie One answers | https://learn.microsoft.com/en-us/azure/databricks/genie-one/search |
-| Build and present slide artifacts in Genie One | https://learn.microsoft.com/en-us/azure/databricks/genie-one/slides |
 | Configure Genie One workspace instructions | https://learn.microsoft.com/en-us/azure/databricks/genie-one/workspace-instructions |
-| Configure Workday as Genie One people source | https://learn.microsoft.com/en-us/azure/databricks/genie/genie-ontology/connect-people-source |
-| Configure external BI knowledge sources for Genie | https://learn.microsoft.com/en-us/azure/databricks/genie/genie-ontology/external-knowledge-sources/ |
-| Connect Power BI semantic models to Genie Ontology | https://learn.microsoft.com/en-us/azure/databricks/genie/genie-ontology/external-knowledge-sources/power-bi |
-| Configure Genie Search index across knowledge sources | https://learn.microsoft.com/en-us/azure/databricks/genie/genie-ontology/search-index |
-| Set up Azure Databricks cost monitoring and tagging | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/cost-monitoring/ |
-| Install Databricks cost forecasting and attribution dashboards | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/cost-monitoring/additional-dashboards |
 | Import and manage Azure Databricks usage dashboard | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/cost-monitoring/import-usage-dashboard |
 | Tag Databricks compute and jobs for cost attribution | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/cost-monitoring/tag-compute-and-jobs |
 | Configure core Azure Databricks infrastructure and identity | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/infra-setup/ |
@@ -428,6 +420,8 @@
 | Create Anysphere Organization connection in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/anysphere-organization-connection |
 | Reference Anysphere Organization tables and schemas | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/anysphere-organization-reference |
 | Configure Anysphere Organization authentication | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/anysphere-organization-source-setup |
+| Create and manage Appfigures connections in Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/appfigures-connection |
+| Appfigures connector table and schema reference | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/appfigures-reference |
 | Create Asana connection storing OAuth credentials | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/asana-connection |
 | Configure Asana Lakeflow pipeline via UI or bundles | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/asana-pipeline |
 | Reference Asana connector tables and schemas | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/asana-reference |
@@ -478,6 +472,8 @@
 | Use LinkedIn Ads connector reference schemas | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/linkedin-ads-reference |
 | Configure Marketo connections and OAuth credentials | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/marketo-connection |
 | Use Marketo connector reference and schemas | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/marketo-reference |
+| Configure Lakeflow Connect Meta Ads connector | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/meta-ads |
+| Create and configure Meta Ads ingestion pipeline | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/meta-ads-pipeline |
 | Configure Meta Ads reports and schemas in Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/meta-ads-reference |
 | Reference Microsoft 365 audit tables, schemas, and options | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/microsoft-365-reference |
 | Reference Microsoft Advertising tables, retention, and sync | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/microsoft-ads-reference |
@@ -516,13 +512,14 @@
 | Apply Productboard connector table and sync rules | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/productboard-faq |
 | Understand Productboard connector sync and delete limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/productboard-limits |
 | Use Productboard connector table, options, and schema reference | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/productboard-reference |
-| Reference configuration for query-based Lakeflow connectors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/query-based-reference |
+| Configure query-based connectors in Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/query-based-reference |
 | Apply QuickBooks connector environment and account rules | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/quickbooks-faq |
 | Use QuickBooks connector table and schema reference | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/quickbooks-reference |
 | Create and configure RabbitMQ connections in Catalog Explorer | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/rabbitmq-connection |
 | Use RabbitMQ connector reference options | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/rabbitmq-reference |
 | Use Reddit Ads connector schemas and reference data | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/reddit-ads-reference |
 | Use Salesforce connector reference for Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/salesforce-reference |
+| Configure SCD type 2 history tracking in Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/scd |
 | Use SendGrid connector table and schema reference | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sendgrid-reference |
 | Reference SentinelOne Activity Logs tables and schemas | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sentinel-one-activity-logs-reference |
 | Reference ServiceNow connector type mappings and schemas | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/servicenow-reference |
@@ -534,6 +531,10 @@
 | Use Shopify connector reference tables and schemas | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/shopify-reference |
 | Create Smartsheet connections for Lakeflow ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/smartsheet-connection |
 | Apply Smartsheet connector type mappings and settings | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/smartsheet-reference |
+| Configure Snyk Audit Logs connector in Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/snyk-audit-logs |
+| Create and store Snyk Audit Logs connection | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/snyk-audit-logs-connection |
+| Reference Snyk Audit Logs connector tables and schema | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/snyk-audit-logs-reference |
+| Set up Snyk service account and API token | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/snyk-audit-logs-source-setup |
 | Prepare SQL Server with utility objects for Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sql-server-utility |
 | Reference SQL Server utility script components and parameters | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sql-server-utility-reference |
 | Create Square connections for Lakeflow ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/square-connection |
@@ -552,6 +553,8 @@
 | Create a TikTok Ads Lakeflow connection | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/tiktok-ads-connection |
 | Review TikTok Ads connector behavior and support | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/tiktok-ads-faq |
 | Reference TikTok Ads tables, dimensions, metrics | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/tiktok-ads-reference |
+| Create and manage Twilio connections in Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/twilio-connection |
+| Configure and understand Twilio Lakeflow connector tables | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/twilio-reference |
 | Ingest Veeva Vault objects with Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/veeva-vault |
 | Create a Veeva Vault Lakeflow connection | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/veeva-vault-connection |
 | Reference Veeva Vault connector data mappings | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/veeva-vault-reference |
@@ -577,7 +580,10 @@
 | Create Workiva connection for Lakeflow ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/workiva-connection |
 | Use Workiva connector table and schema reference | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/workiva-reference |
 | Use Xero connector table, schema, and OAuth reference | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/xero-reference |
-| Reference Zendesk Support connector tables and models | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zendesk-support-reference |
+| Create and secure YouTube Analytics connections in Catalog Explorer | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-connection |
+| Use YouTube Analytics connector reference tables and options | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-reference |
+| Configure OAuth and YouTube APIs for Databricks Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-source-setup |
+| Reference supported tables for Zendesk Support connector | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zendesk-support-reference |
 | Use Zip connector table and schema reference | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zip-reference |
 | Reference Zoho Books connector tables and schemas | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zoho-books-reference |
 | Configure Zoho CRM Lakeflow Connect connection | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zoho-crm-connection |
@@ -590,17 +596,15 @@
 | Set environment variables with Databricks init scripts | https://learn.microsoft.com/en-us/azure/databricks/init-scripts/environment-variables |
 | Manage global init scripts for all Databricks clusters | https://learn.microsoft.com/en-us/azure/databricks/init-scripts/global |
 | Configure partner SSO sign-on to Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/integrations/configuration |
-| Configure Azure Databricks Excel Add-in and SSO | https://learn.microsoft.com/en-us/azure/databricks/integrations/excel/connect |
-| Configure scheduled refresh in Databricks Excel Add-in | https://learn.microsoft.com/en-us/azure/databricks/integrations/excel/schedule-refresh |
+| Set up and deploy the Azure Databricks Excel Add-in | https://learn.microsoft.com/en-us/azure/databricks/integrations/excel/connect |
 | Manage Databricks Excel query templates | https://learn.microsoft.com/en-us/azure/databricks/integrations/excel/templates |
 | Manage Databricks Google Sheets templates and permissions | https://learn.microsoft.com/en-us/azure/databricks/integrations/google-sheets/templates |
-| Configure Databricks JDBC driver connection properties | https://learn.microsoft.com/en-us/azure/databricks/integrations/jdbc-oss/properties |
-| Tune advanced capability settings for Simba JDBC | https://learn.microsoft.com/en-us/azure/databricks/integrations/jdbc/capability |
-| Configure compute resource settings for Simba JDBC | https://learn.microsoft.com/en-us/azure/databricks/integrations/jdbc/compute |
+| Configure Databricks JDBC Driver connection properties | https://learn.microsoft.com/en-us/azure/databricks/integrations/jdbc-oss/properties |
+| Configure advanced capabilities for Simba JDBC Driver | https://learn.microsoft.com/en-us/azure/databricks/integrations/jdbc/capability |
+| Set compute options for Simba JDBC connections | https://learn.microsoft.com/en-us/azure/databricks/integrations/jdbc/compute |
 | Configure Databricks connections using Simba JDBC | https://learn.microsoft.com/en-us/azure/databricks/integrations/jdbc/configure |
 | Configure advanced capability settings for Databricks ODBC | https://learn.microsoft.com/en-us/azure/databricks/integrations/odbc/capability |
 | Configure compute for Databricks ODBC connections | https://learn.microsoft.com/en-us/azure/databricks/integrations/odbc/compute |
-| Download, install, and configure the Databricks ODBC Driver | https://learn.microsoft.com/en-us/azure/databricks/integrations/odbc/download |
 | Create Databricks ODBC DSNs on each OS | https://learn.microsoft.com/en-us/azure/databricks/integrations/odbc/dsn |
 | Build DSN-less ODBC connection strings for Databricks | https://learn.microsoft.com/en-us/azure/databricks/integrations/odbc/dsn-less |
 | Run backfill operations for existing Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/backfill-jobs |
@@ -614,17 +618,16 @@
 | Configure environment variables for serverless Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/environment-variables |
 | Configure file arrival triggers for Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/file-arrival-triggers |
 | Configure Git-backed tasks in Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/git |
-| Configure job completion triggers across workspaces | https://learn.microsoft.com/en-us/azure/databricks/jobs/job-completion-triggers |
-| Configure Lakeflow job parameters via UI and APIs | https://learn.microsoft.com/en-us/azure/databricks/jobs/job-parameters |
+| Set up job parameters in Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/job-parameters |
 | Configure model update triggers for Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/model-update-triggers |
 | Monitor Lakeflow Jobs and export run data | https://learn.microsoft.com/en-us/azure/databricks/jobs/monitor |
-| Configure Lakeflow Jobs notifications and thresholds | https://learn.microsoft.com/en-us/azure/databricks/jobs/notifications |
-| Parameterize Lakeflow Jobs and tasks effectively | https://learn.microsoft.com/en-us/azure/databricks/jobs/parameters |
+| Configure Lakeflow job and task notifications | https://learn.microsoft.com/en-us/azure/databricks/jobs/notifications |
+| Configure and use parameters in Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/parameters |
 | Configure conditional task dependencies in Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/run-if |
 | Set time-based schedules for Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/scheduled |
 | Configure task parameters and dynamic values in jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/task-parameters |
 | Use dbutils.taskValues to share data between tasks | https://learn.microsoft.com/en-us/azure/databricks/jobs/task-values |
-| Configure AI Function tasks for Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/ai-functions/ |
+| Configure AI Function tasks in Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/ai-functions/ |
 | Configure ai_classify tasks for text labeling | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/ai-functions/classification |
 | Set up ai_parse_document tasks in Databricks | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/ai-functions/document-parsing |
 | Configure ai_extract tasks for information extraction | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/ai-functions/information-extraction |
@@ -640,27 +643,24 @@
 | Configure Python wheel tasks in Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/python-wheel |
 | Configure legacy Spark Submit tasks for Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/spark-submit-legacy |
 | Configure SQL tasks on Databricks SQL warehouses | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/sql |
-| Add SQL conditions to Lakeflow Job triggers | https://learn.microsoft.com/en-us/azure/databricks/jobs/trigger-sql-conditions |
+| Configure SQL condition triggers for Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/trigger-sql-conditions |
 | Configure table-update triggers for Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/trigger-table-update |
-| Configure Lakeflow Jobs schedules and trigger types | https://learn.microsoft.com/en-us/azure/databricks/jobs/triggers |
 | Organize Lakeflow jobs and pipelines in workspace folders | https://learn.microsoft.com/en-us/azure/databricks/jobs/workspace-folders |
+| Enable required workspace features for Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/admin/prerequisites |
+| Initialize Lakewatch environment and access in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/admin/set-up-workspace |
 | Configure Lakewatch environment and default settings | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/admin/workspace-config |
 | Work with alerts in Lakewatch investigations | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/alerts/ |
-| Install prebuilt Lakewatch detection rules | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/content-library/ |
 | Define and manage Lakewatch detection rules | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/detections/ |
-| Configure and manage Lakewatch detection rules | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/detections/manage-detection-rules |
+| Manage and edit Lakewatch detection rule settings | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/detections/manage-detection-rules |
+| Configure scheduled detection rules in Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/detections/scheduled-detection-rules |
 | Understand and use Lakewatch signals | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/detections/signals |
+| Set up streaming detection rules for Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/detections/streaming-detection-rules |
 | Configure Lakewatch enrichments and lookup queries | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/enrichments/ |
 | Analyze security data using Lakewatch explorations | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/explorations/ |
 | Configure Lakewatch datasources and parsers | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/ |
 | Author custom YAML parsers for Lakewatch logs | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/custom-logs/ |
 | Create, attach, and test custom Lakewatch parsers | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/custom-logs/create-a-custom-parser |
-| Reference for Lakewatch parser YAML syntax | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/custom-logs/parser-reference |
-| Create and manage Lakewatch datasources | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/datasources/ |
-| Configure Lakewatch API connectors via Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/ingestion-methods/api-connectors |
-| Configure cloud storage ingestion for Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/ingestion-methods/cloud-storage |
-| Ingest existing Unity Catalog tables into Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/ingestion-methods/existing-table |
-| Select and configure supported Lakewatch log sources | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/supported-logs/ |
+| Author and configure Lakewatch YAML parsers | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/custom-logs/parser-reference |
 | Configure Lakewatch 1Password audit log connector | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/supported-logs/1password |
 | Configure Akamai WAF log ingestion in Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/supported-logs/akamai-waf |
 | Set up Atlassian audit log connector for Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/supported-logs/atlassian |
@@ -688,18 +688,17 @@
 | Query Lakewatch security data with SQL | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/queries/ |
 | Monitor Lakewatch system health and failures | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/system-health/ |
 | Configure and use Databricks AI Functions in SQL and Python | https://learn.microsoft.com/en-us/azure/databricks/large-language-models/ai-functions |
-| Configure and call ai_query for Databricks AI models | https://learn.microsoft.com/en-us/azure/databricks/large-language-models/ai-query |
 | Configure Foundation Model Fine-tuning API runs | https://learn.microsoft.com/en-us/azure/databricks/large-language-models/foundation-model-training/create-fine-tune-run |
 | Prepare data formats for Databricks fine-tuning | https://learn.microsoft.com/en-us/azure/databricks/large-language-models/foundation-model-training/data-preparation |
 | Set up fine-tuning runs in Databricks UI | https://learn.microsoft.com/en-us/azure/databricks/large-language-models/foundation-model-training/ui |
 | Route streams to many tables with Auto Router | https://learn.microsoft.com/en-us/azure/databricks/ldp/auto-router |
-| Implement AUTO CDC APIs in Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/cdc |
 | Configure advanced AUTO CDC options in Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ldp/cdc-advanced |
 | Configure dataset refresh behavior in Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/concepts/refresh |
 | Configure classic compute for Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/configure-compute |
 | Configure Lakeflow pipelines in the workspace UI | https://learn.microsoft.com/en-us/azure/databricks/ldp/configure-pipeline |
 | Configure environment versions for Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/environment-versions |
-| Define materialized views in Lakeflow pipelines SQL | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/ldp-sql-ref-create-materialized-view |
+| Create flows and backfills with CREATE FLOW in Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/ldp-sql-ref-create-flow |
+| Create materialized views in Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/ldp-sql-ref-create-materialized-view |
 | Configure REFRESH POLICY for Lakeflow materialized views | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/ldp-sql-ref-create-materialized-view-refresh-policy |
 | Create streaming tables with Lakeflow pipelines SQL | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/ldp-sql-ref-create-streaming-table |
 | Use CREATE TABLE FLOW for managed pipeline tables | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/ldp-sql-ref-create-table-flow |
@@ -708,28 +707,29 @@
 | Reference pyspark.pipelines Python decorators and functions | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/python-ref |
 | Reference Lakeflow pipelines SQL statements | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/sql-ref |
 | Manage data quality with Lakeflow expectations | https://learn.microsoft.com/en-us/azure/databricks/ldp/expectations |
-| Order Lakeflow flows with depends_on | https://learn.microsoft.com/en-us/azure/databricks/ldp/flows-depends-on |
 | Configure MERGE flows for streaming upserts | https://learn.microsoft.com/en-us/azure/databricks/ldp/flows-merge |
 | Configure Lakeflow pipelines with legacy Hive metastore | https://learn.microsoft.com/en-us/azure/databricks/ldp/hive-metastore |
 | Import Python modules into Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/import-workspace-files |
-| Configure incremental refresh for Lakeflow views | https://learn.microsoft.com/en-us/azure/databricks/ldp/incremental-refresh |
 | Configure maintenance windows for continuous Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/maintenance-windows |
+| Migrate Databricks pipelines to default publishing mode | https://learn.microsoft.com/en-us/azure/databricks/ldp/migrate-to-dpm |
 | Query Lakeflow pipeline events system table | https://learn.microsoft.com/en-us/azure/databricks/ldp/monitor-and-query-events |
-| Reference Lakeflow pipeline event log schema | https://learn.microsoft.com/en-us/azure/databricks/ldp/monitor-event-log-schema |
+| Understand Lakeflow pipeline event log JSON schema | https://learn.microsoft.com/en-us/azure/databricks/ldp/monitor-event-log-schema |
 | Use Lakeflow pipeline event log in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/ldp/monitor-event-logs |
+| Reassign Databricks Lakeflow tables between pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/move-table |
 | Develop and debug pipelines with the Lakeflow Pipelines Editor | https://learn.microsoft.com/en-us/azure/databricks/ldp/multi-file-editor |
 | Use legacy notebook experience for Lakeflow pipeline development | https://learn.microsoft.com/en-us/azure/databricks/ldp/notebook-devex |
 | Use parameters to reuse Lakeflow pipeline code | https://learn.microsoft.com/en-us/azure/databricks/ldp/parameters |
 | Reference Lakeflow pipeline JSON properties | https://learn.microsoft.com/en-us/azure/databricks/ldp/properties |
+| Configure real-time mode in Databricks Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/real-time |
 | Use Rewind to restore Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/rewind |
 | Configure source-controlled Lakeflow pipelines with Git | https://learn.microsoft.com/en-us/azure/databricks/ldp/source-controlled |
+| Alter Databricks streaming table schemas without full refresh | https://learn.microsoft.com/en-us/azure/databricks/ldp/streaming-table-schema-evolution |
 | Configure target freshness for Lakeflow tables | https://learn.microsoft.com/en-us/azure/databricks/ldp/target-freshness |
 | Set default target catalog and schema for pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/target-schema |
 | Define transformations in Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/transform |
 | Use ALTER statements with pipeline datasets safely | https://learn.microsoft.com/en-us/azure/databricks/ldp/using-alter-sql |
 | Install and manage libraries on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/libraries/ |
 | Configure and use compute-scoped libraries in Databricks | https://learn.microsoft.com/en-us/azure/databricks/libraries/cluster-libraries |
-| Manage notebook-scoped Python libraries in Databricks | https://learn.microsoft.com/en-us/azure/databricks/libraries/notebooks-python-libraries |
 | Manage notebook-scoped R libraries in Databricks | https://learn.microsoft.com/en-us/azure/databricks/libraries/notebooks-r-libraries |
 | Install Azure Databricks libraries from object storage | https://learn.microsoft.com/en-us/azure/databricks/libraries/object-storage-libraries |
 | Install Databricks libraries from package repositories | https://learn.microsoft.com/en-us/azure/databricks/libraries/package-repositories |
@@ -747,16 +747,14 @@
 | Configure AutoML classification data preparation options | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/automl/classification-data-prep |
 | Configure AutoML forecasting data preparation options | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/automl/forecasting-data-prep |
 | Configure AutoML regression data preparation options | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/automl/regression-data-prep |
-| Configure automatic feature lookup in Model Serving | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/automatic-feature-lookup |
 | Serve feature tables from Unity Catalog in real time | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/feature-function-serving |
-| Configure Feature Views for Databricks Feature Store | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/feature-views |
-| Use Feature Views API for feature configuration | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/feature-views-api-reference |
+| Use Databricks Feature Views API configuration options | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/feature-views-api-reference |
 | Set up notifications for Feature View materialization | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/materialization-notifications |
-| Configure materialization of Databricks Feature Views | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/materialized-features |
+| Materialize Databricks Feature Views to stores | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/materialized-features |
 | Purge entity feature values from Feature Views | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/purge-feature-entities |
 | Use Lakeflow pipeline outputs as Feature View sources | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/sdp-source |
 | Serve Feature Views via Databricks endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/serve-declarative-features |
-| Configure Streams as feature sources in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/streams |
+| Configure Databricks Streams for external ingestion | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/streams |
 | Create and manage Unity Catalog feature tables | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/uc/feature-tables-uc |
 | Manage feature tables in Workspace Feature Store | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/workspace-feature-store/feature-tables |
 | Access and use pretrained models in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-models/pretrained-models |
@@ -764,46 +762,48 @@
 | Copy MLflow model versions from Workspace Registry to Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/manage-model-lifecycle/migrate-models |
 | Share Databricks models across multiple workspaces | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/manage-model-lifecycle/multiple-workspaces |
 | Manage MLflow models with the legacy Workspace Model Registry | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/manage-model-lifecycle/workspace-model-registry |
-| Create custom model endpoints on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/create-manage-serving-endpoints |
-| Persist serving telemetry to Unity Catalog tables | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/custom-model-serving-uc-logs |
-| Configure custom model deployments on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/custom-models |
 | Use legacy foundation model serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/foundation-model-endpoints-legacy |
-| Manage Databricks Model Serving endpoints and policies | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/manage-serving-endpoints |
-| Export Databricks endpoint metrics to Prometheus/Datadog | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/metrics-export-serving-endpoint |
-| Configure inference tables for request/response logging | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-requests-responses |
-| Add MLflow tracing to Databricks serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-traces |
-| Enable route optimization for Databricks endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/route-optimization |
-| Serve multiple models and manage traffic splits | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/serve-multiple-models-to-serving-endpoint |
-| Update compute and traffic configuration for endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/update-endpoint-configuration |
+| Monitor and manage Databricks Model Serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/manage-serving-endpoints |
+| Access and export metrics for Databricks Model Serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/metrics-export-serving-endpoint |
+| Configure inference tables for Databricks model serving | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-requests-responses |
+| Configure MLflow tracing for Databricks model endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-traces |
+| Configure private Python dependencies for Model Serving | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/private-libraries-model-serving |
+| Enable route optimization for Databricks Model Serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/route-optimization |
+| Configure multi-model endpoints and traffic splitting | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/serve-multiple-models-to-serving-endpoint |
+| Update configuration of Databricks Model Serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/update-endpoint-configuration |
 | Configure and run Ray clusters on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/ray/ray-create |
 | Configure Azure Databricks Marketplace listings and shares | https://learn.microsoft.com/en-us/azure/databricks/marketplace/create-listing |
 | Access Databricks Marketplace products with Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/marketplace/get-started-consumer |
 | Configure Databricks Marketplace private exchanges | https://learn.microsoft.com/en-us/azure/databricks/marketplace/private-exchange |
-| Configure and analyze Genie Migrate projects | https://learn.microsoft.com/en-us/azure/databricks/migration/genie-migrate/projects |
+| Configure Genie Migrate to convert SQL and ETL | https://learn.microsoft.com/en-us/azure/databricks/migration/genie-migrate/convert |
 | Configure Databricks Autologging with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow/databricks-autologging |
 | Configure and use MLflow 3 deployment jobs on Databricks | https://learn.microsoft.com/en-us/azure/databricks/mlflow/deployment-job |
-| Use MLflow Logged Models to track model lifecycle | https://learn.microsoft.com/en-us/azure/databricks/mlflow/logged-model |
 | Use MLflow 3 Model Registry in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/mlflow/model-registry-3 |
-| View and manage MLflow runs on Databricks | https://learn.microsoft.com/en-us/azure/databricks/mlflow/runs |
 | Configure MLflow tracking for Databricks experiments | https://learn.microsoft.com/en-us/azure/databricks/mlflow/tracking |
 | Configure MLflow tracking server storage locations | https://learn.microsoft.com/en-us/azure/databricks/mlflow/tracking-server-configuration |
 | Visualize and compare MLflow runs and models | https://learn.microsoft.com/en-us/azure/databricks/mlflow/visualize-runs |
 | Backfill historical GenAI traces with MLflow scorers | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/backfill-scorers |
-| Create and manage MLflow evaluation datasets | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/build-eval-dataset |
+| Build and store MLflow evaluation datasets in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/build-eval-dataset |
 | Reference schema for MLflow evaluation datasets | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/concepts/eval-datasets |
 | Use built-in MLflow LLM judges for evaluation | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/concepts/judges/ |
-| Create custom LLM judges with MLflow make_judge | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/custom-judge/ |
+| Configure scorers and LLM judges for MLflow evaluation | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/concepts/scorers |
 | Reference for MLflow custom code-based scorers | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/custom-scorer-reference |
 | Manage lifecycle of MLflow production scorers | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/manage-production-scorers |
-| Configure MLflow production monitoring for GenAI traces | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/production-monitoring |
+| Configure MLflow production monitoring for GenAI agents | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/production-monitoring |
 | Configure serverless budget policies for MLflow experiments | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/serverless-budget-policy |
+| Define labeling schemas for MLflow Review App | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/human-feedback/concepts/labeling-schemas |
+| Manage MLflow labeling sessions for expert review | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/human-feedback/concepts/labeling-sessions |
+| Test deployed MLflow agents via Review App Chat UI | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/human-feedback/expert-feedback/live-app-testing |
+| Route AI traces to human reviewers with MLflow Reviews | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/human-feedback/expert-feedback/review-queues |
 | Manage MLflow prompt versions for agents | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/prompt-version-mgmt/ |
-| Configure MLflow prompt optimization with GEPA | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/prompt-version-mgmt/prompt-registry/automatically-optimize-prompts |
 | Set up MLflow skills for coding agents | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/recipes/set-up-coding-agent |
+| Configure MLflow experiments for production and judges | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/recipes/set-up-experiments |
 | Configure the MLflow MCP server for coding agents | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/recipes/set-up-mcp-server |
+| Export MLflow traces using OpenTelemetry format | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/open-telemetry |
 | Configure custom MLflow trace views with Genie | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/observe-with-traces/custom-trace-view |
 | View and configure traces in the MLflow UI | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/observe-with-traces/ui-traces |
 | Configure MLflow Tracing for Databricks agents | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/overview |
+| Store MLflow OpenTelemetry traces in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/trace-unity-catalog |
 | Use ipywidgets for interactive Databricks Python notebooks | https://learn.microsoft.com/en-us/azure/databricks/notebooks/ipywidgets |
 | Migrate from legacy ${param} to :param widgets in Databricks | https://learn.microsoft.com/en-us/azure/databricks/notebooks/legacy-widgets |
 | Import and export Databricks notebooks in multiple formats | https://learn.microsoft.com/en-us/azure/databricks/notebooks/notebook-export-import |
@@ -820,7 +820,6 @@
 | Create and manage Lakebase project branches | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/manage-branches |
 | Enable and configure Lakebase high availability | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/manage-high-availability |
 | Monitor Lakebase system and database metrics | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/metrics |
-| Enable and use Lakebase observability tools | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/monitor |
 | Reference Lakebase telemetry system tables | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/observability-telemetry-reference |
 | Configure OpenTelemetry export for Lakebase metrics and logs | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/opentelemetry |
 | Monitor Lakebase system operations and health | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/operations |
@@ -833,15 +832,14 @@
 | Migrate Databricks Asset Bundles to Lakebase Autoscaling | https://learn.microsoft.com/en-us/azure/databricks/oltp/update-to-autoscaling-dabs |
 | Update Terraform configs to Lakebase Autoscaling | https://learn.microsoft.com/en-us/azure/databricks/oltp/update-to-autoscaling-terraform |
 | Set up Omnigent against an Azure Databricks workspace | https://learn.microsoft.com/en-us/azure/databricks/omnigent/quickstart |
-| Use audit logs to monitor OpenSharing activity | https://learn.microsoft.com/en-us/azure/databricks/opensharing/audit-logs |
+| Configure audit logs for Databricks OpenSharing events | https://learn.microsoft.com/en-us/azure/databricks/opensharing/audit-logs |
 | Create OpenSharing recipients using bearer tokens | https://learn.microsoft.com/en-us/azure/databricks/opensharing/create-recipient-token |
-| Create and configure OpenSharing data shares | https://learn.microsoft.com/en-us/azure/databricks/opensharing/create-share |
+| Create and configure OpenSharing shares in Databricks | https://learn.microsoft.com/en-us/azure/databricks/opensharing/create-share |
 | Configure Global Distribution for OpenSharing replication | https://learn.microsoft.com/en-us/azure/databricks/opensharing/global-distribution |
 | Manage OpenSharing provider objects in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/opensharing/manage-provider |
-| Manage OpenSharing recipient configuration and access | https://learn.microsoft.com/en-us/azure/databricks/opensharing/manage-recipients |
-| Manage existing OpenSharing shares and permissions | https://learn.microsoft.com/en-us/azure/databricks/opensharing/manage-share |
+| Configure and manage OpenSharing recipients in Databricks | https://learn.microsoft.com/en-us/azure/databricks/opensharing/manage-recipients |
+| View and update existing OpenSharing shares in Databricks | https://learn.microsoft.com/en-us/azure/databricks/opensharing/manage-share |
 | Mount shared Genie Agents in Databricks | https://learn.microsoft.com/en-us/azure/databricks/opensharing/mount-genie-agent |
-| Access Databricks-to-Databricks OpenSharing data as recipients | https://learn.microsoft.com/en-us/azure/databricks/opensharing/read-data-databricks |
 | Read OpenSharing data using bearer token credentials | https://learn.microsoft.com/en-us/azure/databricks/opensharing/read-data-open |
 | Access OpenSharing data as a recipient in Databricks | https://learn.microsoft.com/en-us/azure/databricks/opensharing/recipient |
 | Understand SAP BDC semantic metadata in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/opensharing/sap-bdc/semantic-metadata |
@@ -851,11 +849,9 @@
 | Configure adaptive query execution on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/optimizations/aqe |
 | Enable archival support for Delta tables on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/optimizations/archive-delta |
 | Configure and use cost-based optimizer statistics on Databricks | https://learn.microsoft.com/en-us/azure/databricks/optimizations/cbo |
-| Configure full-text search indexes on Unity Catalog tables | https://learn.microsoft.com/en-us/azure/databricks/optimizations/full-text-search-indexes |
-| Configure predictive optimization for Unity Catalog tables | https://learn.microsoft.com/en-us/azure/databricks/optimizations/predictive-optimization |
-| Enable vector optimization indexes for similarity search | https://learn.microsoft.com/en-us/azure/databricks/optimizations/vector-optimization |
+| Enable and tune search optimization on Unity Catalog tables | https://learn.microsoft.com/en-us/azure/databricks/optimizations/search-optimization |
+| Configure vector optimization for similarity search on Databricks | https://learn.microsoft.com/en-us/azure/databricks/optimizations/vector-optimization |
 | Enable BI compatibility mode for metric views | https://learn.microsoft.com/en-us/azure/databricks/partners/bi/bi-metric-view |
-| Configure ADBC or ODBC drivers for Power BI with Databricks | https://learn.microsoft.com/en-us/azure/databricks/partners/bi/power-bi/adbc |
 | Configure PySpark DataFrameReader options in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/pyspark/reference/classes/dataframereader/options |
 | Configure PySpark DataStreamWriter trigger options | https://learn.microsoft.com/en-us/azure/databricks/pyspark/reference/classes/datastreamwriter/trigger |
 | Manage Spark runtime settings with RuntimeConfig | https://learn.microsoft.com/en-us/azure/databricks/pyspark/reference/classes/runtimeconfig |
@@ -899,28 +895,27 @@
 | Enable Hive metastore federation for external metastores | https://learn.microsoft.com/en-us/azure/databricks/query-federation/hms-federation-external |
 | Enable Hive metastore federation for legacy workspaces | https://learn.microsoft.com/en-us/azure/databricks/query-federation/hms-federation-internal |
 | Configure HTTP Unity Catalog connections for external APIs | https://learn.microsoft.com/en-us/azure/databricks/query-federation/http |
-| Configure OneLake catalog federation with Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/query-federation/onelake |
+| Configure OneLake catalog federation in Databricks | https://learn.microsoft.com/en-us/azure/databricks/query-federation/onelake |
 | Configure Palantir Foundry Iceberg catalog federation | https://learn.microsoft.com/en-us/azure/databricks/query-federation/palantir-foundry |
 | Configure Workday Data Connect Iceberg catalog federation | https://learn.microsoft.com/en-us/azure/databricks/query-federation/workday-data-connect |
 | Configure data format options in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/query/formats/ |
 | Configure Parquet read and write in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/query/formats/parquet |
 | Reference available Databricks serverless environment versions | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/ |
-| Review serverless environment version 5 details | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/five |
+| Use environment version 5 configuration details for serverless workloads | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/five |
 | Use AI Runtime environment version 5 (GPU) | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/five-gpu |
-| Review serverless environment version 4 details | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/four |
+| Reference environment version 4 system configuration for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/four |
 | Use AI Runtime environment version 4 (GPU) | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/four-gpu |
 | Review serverless environment version 1 details | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/one |
-| Use Databricks serverless environment version 6 details | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/six |
-| Configure AI Runtime environment version 6 for GPU workloads | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/six-gpu |
-| Review serverless environment version 3 details | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/three |
+| Review environment version 6 system configuration for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/six |
+| Inspect AI Runtime environment 6 GPU system and library configuration | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/six-gpu |
+| Check environment version 3 configuration for serverless compute | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/three |
 | Understand AI Runtime environment 3 GPU configuration and status | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/three-gpu |
-| Review serverless environment version 2 details | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/two |
+| Review environment version 2 system configuration for Databricks | https://learn.microsoft.com/en-us/azure/databricks/release-notes/serverless/environment-version/two |
 | Enable or disable Databricks Git folders via API | https://learn.microsoft.com/en-us/azure/databricks/repos/enable-disable-repos-with-api |
 | Configure Git proxy clusters for private repos | https://learn.microsoft.com/en-us/azure/databricks/repos/git-proxy |
 | Configure Git integration and security for Databricks Git folders | https://learn.microsoft.com/en-us/azure/databricks/repos/repos-setup |
 | Configure domain-based firewall rules for Databricks | https://learn.microsoft.com/en-us/azure/databricks/resources/firewall-rules |
 | Configure networking with Databricks IPs and domains | https://learn.microsoft.com/en-us/azure/databricks/resources/ip-domain-region |
-| Map legacy Databricks product names to current names | https://learn.microsoft.com/en-us/azure/databricks/resources/product-name-changes |
 | Create and configure schemas in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/schemas/create-schema |
 | Administer Unity Catalog schemas in Databricks | https://learn.microsoft.com/en-us/azure/databricks/schemas/manage-schema |
 | Configure customer-managed keys for Azure Databricks managed disks | https://learn.microsoft.com/en-us/azure/databricks/security/keys/cmk-managed-disks-azure/cmk-managed-disks-azure |
@@ -936,45 +931,43 @@
 | Configure Private Link for classic Databricks compute connectivity | https://learn.microsoft.com/en-us/azure/databricks/security/network/classic/private-link-standard |
 | Configure Azure service endpoint policies for Databricks classic compute | https://learn.microsoft.com/en-us/azure/databricks/security/network/classic/service-endpoints |
 | Configure user-defined routes for Azure Databricks VNets | https://learn.microsoft.com/en-us/azure/databricks/security/network/classic/udr |
+| Reconfigure Azure Databricks workspace VNet settings | https://learn.microsoft.com/en-us/azure/databricks/security/network/classic/update-workspaces |
 | Configure VNet peering for Azure Databricks workspaces | https://learn.microsoft.com/en-us/azure/databricks/security/network/classic/vnet-peering |
 | Configure inbound Private Link for Databricks workspaces | https://learn.microsoft.com/en-us/azure/databricks/security/network/front-end/front-end-private-connect |
-| Configure inbound Private Link to Databricks account resources | https://learn.microsoft.com/en-us/azure/databricks/security/network/front-end/front-end-private-connect-account |
+| Set up inbound Private Link for Databricks account resources | https://learn.microsoft.com/en-us/azure/databricks/security/network/front-end/front-end-private-connect-account |
 | Migrate IP access lists to context-based ingress policies | https://learn.microsoft.com/en-us/azure/databricks/security/network/front-end/migrate-to-context-based-ingress |
 | Configure Private Link for Databricks performance-intensive services | https://learn.microsoft.com/en-us/azure/databricks/security/network/front-end/service-direct-privatelink |
 | Configure Lakeflow Connect networking for on-premises ingestion | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/lakeflow-connect |
 | Configure Lakehouse Federation for on-premises databases networking | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/lakehouse |
 | Configure OpenSharing access to on-premises object storage | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/open-sharing |
 | Manage serverless Private Link endpoint rules in Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/manage-private-endpoint-rules |
-| Configure Private Link from serverless compute to VNets | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/pl-to-internal-network |
-| Configure Databricks private network gateway for serverless | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/private-network-gateway/configure-private-network-gateway |
+| Configure serverless Private Link to resources in your VNet | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/pl-to-internal-network |
+| Configure a private network gateway for Databricks serverless | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/private-network-gateway/configure-private-network-gateway |
 | Configure firewalls for Azure Databricks serverless compute access | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/serverless-firewall-config |
 | Configure Private Link from Databricks serverless to Azure services | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/serverless-private-link |
 | Configure SSH reverse tunnels for Databricks compute | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/ssh-reverse-tunnel |
 | Enable firewall support on Azure Databricks workspace storage accounts | https://learn.microsoft.com/en-us/azure/databricks/security/network/storage/firewall-support |
 | Export Azure Databricks workspace configuration and data | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/export-workspace-data |
-| Use Azure Key Vault-backed Unity Catalog secrets across Databricks workspaces | https://learn.microsoft.com/en-us/azure/databricks/security/secrets/external-secrets |
 | Reference secrets in Spark configuration properties and environment variables | https://learn.microsoft.com/en-us/azure/databricks/security/secrets/secrets-spark-conf-env-var |
 | Create and manage Unity Catalog secrets in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/secrets/unity-catalog-secrets |
-| Manage workspace secret scopes and permissions in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/secrets/workspace-secret-scopes |
-| Query VARIANT semi-structured data in Databricks | https://learn.microsoft.com/en-us/azure/databricks/semi-structured/variant |
-| Reference Spark read/write options on Databricks | https://learn.microsoft.com/en-us/azure/databricks/spark/api-options |
+| Query and configure VARIANT semi-structured data in Databricks | https://learn.microsoft.com/en-us/azure/databricks/semi-structured/variant |
+| Reference Spark reader and writer options on Databricks | https://learn.microsoft.com/en-us/azure/databricks/spark/api-options |
 | Set and manage Spark configuration on Databricks | https://learn.microsoft.com/en-us/azure/databricks/spark/conf |
 | Configure and use DECFLOAT in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/decfloat-type |
 | Use FILE data type in Azure Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/file-type |
 | Use GEOGRAPHY data type in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/geography-type |
 | Use GEOMETRY data type in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/geometry-type |
+| Work with VOID (untyped NULL) in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/null-type |
 | Handle OBJECT type within VARIANT in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/object-type |
+| Use STRING data type in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/string-type |
 | Use TIME data type in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/time-type |
-| Use TIMESTAMP_NTZ in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/timestamp-ntz-type |
+| Configure TIMESTAMP_NTZ type in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/timestamp-ntz-type |
 | Use TIMESTAMP type in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/timestamp-type |
-| Clone Delta and Iceberg tables with CREATE TABLE CLONE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-clone |
+| Use VARIANT type for semi-structured data in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/data-types/variant-type |
 | Convert Parquet tables to Delta with CONVERT TO DELTA | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-convert-to-delta |
 | View Delta table history with DESCRIBE HISTORY in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-describe-history |
 | Generate Delta table artifacts with GENERATE command | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-generate |
-| Configure MERGE INTO operations for Delta Lake tables | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-merge-into |
 | Restore Delta tables to previous versions with RESTORE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-restore |
-| Remove unused table files with VACUUM in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-vacuum |
-| List and understand supported SQL collations in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/collations |
 | Use getdate and precision options in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/getdate |
 | Use Databricks SQL now() precision options by runtime | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/now |
 | Use parse_json VARIANT support in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/parse_json |
@@ -985,9 +978,10 @@
 | List routine parameters with INFORMATION_SCHEMA.PARAMETERS | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/parameters |
 | Query RECIPIENT_TOKENS information schema in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/recipient_tokens |
 | Query RECIPIENTS information schema in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/recipients |
-| Use REFERENTIAL_CONSTRAINTS information schema in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/referential_constraints |
+| Query referential constraint metadata in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/referential_constraints |
 | Query ROUTINE_COLUMNS information schema in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/routine_columns |
 | List catalog routines using Databricks information schema | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/routines |
+| Inspect row filter metadata via Databricks INFORMATION_SCHEMA | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/row_filters |
 | Inspect schema share usage via Databricks information schema | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/schema_share_usage |
 | Query schema tags using Databricks information schema | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/schema_tags |
 | Query INFORMATION_SCHEMA.SCHEMATA in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/information-schema/schemata |
@@ -1009,14 +1003,14 @@
 | Configure session TIMEZONE in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/parameters/timezone |
 | Control USE_CACHED_RESULT behavior in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/parameters/use_cached_result |
 | Configure ANSI compliance options in Databricks Runtime | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-ansi-compliance |
-| Configure string collations in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-collation |
-| Apply Databricks SQL data type rules | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-datatype-rules |
+| Understand SQL data type rules in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-datatype-rules |
 | Use Databricks SQL data types and ranges | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-datatypes |
 | Use Databricks SQL datetime format patterns | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-datetime-pattern |
 | Invoke Databricks SQL functions with parameters | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-function-invocation |
 | Use INFORMATION_SCHEMA metadata in Azure Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-information-schema |
 | Configure Databricks SQL parameters and defaults | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-parameters |
 | Use regular expressions in Databricks SQL functions | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-regexp-pattern |
+| Refresh Apache Spark cache for data source paths | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-cache-refresh |
 | Invoke stored procedures with CALL in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-call |
 | Reset Databricks SQL session configuration parameters | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-conf-mgmt-reset |
 | Set Databricks SQL session configuration parameters | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-conf-mgmt-set |
@@ -1024,10 +1018,8 @@
 | Configure schema search path with SET PATH | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-conf-mgmt-set-path |
 | Configure Databricks SQL session query tags | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-conf-mgmt-set-query-tags |
 | Configure Databricks SQL session time zone | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-conf-mgmt-set-timezone |
-| Use DESCRIBE TABLE to inspect Databricks tables | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-describe-table |
 | Set CURRENT_RECIPIENT for Databricks sharing sessions | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-set-recipient |
 | Modify Databricks SQL temporary variables | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-set-variable |
-| Use SHOW VOLUMES to list accessible Unity Catalog volumes | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-volumes |
 | Configure and manage Databricks SQL catalogs | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-catalog |
 | Use DROP CONNECTION for Unity Catalog foreign catalogs | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-catalog-drop-connection |
 | Configure Databricks SQL connections with ALTER | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-connection |
@@ -1036,7 +1028,7 @@
 | Configure schemas with ALTER SCHEMA in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-schema |
 | Set managed locations for foreign schemas | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-schema-set-managed-location |
 | Alter streaming table schedules and properties | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-streaming-table |
-| Use ALTER TABLE to modify Databricks SQL tables | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-table |
+| Alter Databricks tables and properties safely | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-table |
 | Add constraints to Delta Lake tables in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-table-add-constraint |
 | Drop constraints from Databricks tables | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-table-drop-constraint |
 | Manage Delta Lake table columns with ALTER TABLE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-table-manage-column |
@@ -1044,49 +1036,45 @@
 | Modify view definitions and properties with ALTER VIEW | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-view |
 | Manage Unity Catalog view column tags with ALTER VIEW | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-view-manage-column |
 | Convert foreign views to managed Unity views | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-view-set-managed |
-| Rename and reassign ownership of volumes | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-volume |
+| Rename and reassign ownership of Databricks volumes | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-alter-volume |
 | Set object comments with COMMENT ON in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-comment |
 | Create Unity Catalog catalogs with CREATE CATALOG | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-catalog |
+| Create Databricks foreign and HTTP connections | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-connection |
 | Create schemas using CREATE DATABASE alias | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-database |
 | Create external locations for cloud storage | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-location |
 | Create and refresh materialized views in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-materialized-view |
 | Configure materialized view refresh policies | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-materialized-view-refresh-policy |
 | Create schemas (databases) with CREATE SCHEMA in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-schema |
 | Create servers using CREATE SERVER alias | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-server |
+| Create SQL and language UDFs in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-sql-function |
 | Create streaming tables for Lakeflow pipelines with CREATE STREAMING TABLE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-streaming-table |
 | Process CDC feeds with FLOW AUTO CDC in streaming tables | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-streaming-table-auto-cdc |
 | Choose and use Databricks CREATE TABLE variants | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-table |
-| Create FLOW-managed Unity Catalog tables with serverless pipelines | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-table-flow |
 | Create Hive-format tables in Databricks Runtime | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-table-hiveformat |
 | Create tables from existing definitions with LIKE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-table-like |
 | Create managed, external, and temporary tables with CREATE TABLE [USING] | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-table-using |
-| Create virtual and metric views with CREATE VIEW in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-view |
 | Create Unity Catalog volumes for data storage | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-create-volume |
-| Declare and use session variables in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-declare-variable |
 | Use DROP CATALOG to remove Unity Catalog catalogs | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-drop-catalog |
 | Use DROP CONNECTION to remove Unity Catalog connections | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-drop-connection |
 | Use DROP SCHEMA to delete Databricks schemas | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-drop-schema |
-| Refresh foreign catalogs, schemas, and tables in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-refresh-foreign |
-| Refresh Databricks materialized views and streaming tables | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-refresh-full |
 | Configure Databricks table properties and options | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-tblproperties |
 | Set current catalog using USE CATALOG in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-use-catalog |
 | Set current schema for Databricks SQL object resolution | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-use-schema |
 | Use DATABASE alias to set current schema | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-ddl-usedb |
 | Write data with INSERT OVERWRITE DIRECTORY in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-dml-insert-overwrite-directory |
-| Use NEAREST BY clause in Databricks SQL joins | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-nearest-by |
 | Transform columns to rows with UNPIVOT in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-unpivot |
 | Begin interactive transactions with BEGIN TRANSACTION in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-txn-begin |
 | Commit interactive transactions with COMMIT in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-txn-commit |
 | Configure compute requirements for standalone pipelines | https://learn.microsoft.com/en-us/azure/databricks/sql/mv-st/compute |
-| Create and manage standalone materialized views | https://learn.microsoft.com/en-us/azure/databricks/sql/mv-st/materialized |
+| Create and refresh Databricks standalone materialized views | https://learn.microsoft.com/en-us/azure/databricks/sql/mv-st/materialized |
 | Configure access and ownership for materialized views | https://learn.microsoft.com/en-us/azure/databricks/sql/mv-st/materialized-configure |
 | Configure refresh schedules for pipelines and views | https://learn.microsoft.com/en-us/azure/databricks/sql/mv-st/schedule-refreshes |
-| Configure and run standalone streaming tables | https://learn.microsoft.com/en-us/azure/databricks/sql/mv-st/streaming |
+| Configure and manage Databricks standalone streaming tables | https://learn.microsoft.com/en-us/azure/databricks/sql/mv-st/streaming |
 | Use built-in TPC-DS datasets to benchmark Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/tpcds-eval |
 | Configure Databricks SQL alerts and schedules | https://learn.microsoft.com/en-us/azure/databricks/sql/user/alerts/ |
 | Create and customize Databricks SQL alerts | https://learn.microsoft.com/en-us/azure/databricks/sql/user/alerts/create |
 | Manage, share, and govern Databricks SQL alerts | https://learn.microsoft.com/en-us/azure/databricks/sql/user/alerts/manage |
-| Configure and manage query caching in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/user/queries/query-caching |
+| Configure and control query caching in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/user/queries/query-caching |
 | Configure schedules for Databricks SQL queries | https://learn.microsoft.com/en-us/azure/databricks/sql/user/queries/schedule-query |
 | Use SQL warehouse sessions to manage stateful queries | https://learn.microsoft.com/en-us/azure/databricks/sql/user/queries/sessions |
 | Customize SQL auto-formatting options in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/user/sql-editor/custom-format |
@@ -1094,30 +1082,34 @@
 | Configure parameter widgets in the Databricks SQL editor | https://learn.microsoft.com/en-us/azure/databricks/sql/user/sql-editor/parameter-widgets |
 | Use the new SQL editor to query data | https://learn.microsoft.com/en-us/azure/databricks/sql/user/sql-editor/write-queries |
 | Configure Structured Streaming batch size with admission controls | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/batch-size |
-| Read and inspect Structured Streaming state data | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/read-state |
+| Read Databricks Structured Streaming state and metadata | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/read-state |
+| Reference supported features for Databricks real-time mode | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/real-time/reference |
 | Set up real-time mode for Structured Streaming | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/real-time/setup |
 | Configure RocksDB state store for Databricks streaming | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/rocksdb-state-store |
-| Configure and interpret Databricks streaming monitoring metrics | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/stream-monitoring |
-| Configure Structured Streaming triggers on Databricks | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/triggers |
-| Configure automatic liquid clustering on Databricks | https://learn.microsoft.com/en-us/azure/databricks/tables/automatic-liquid-clustering |
-| Manage constraints on Databricks Delta tables | https://learn.microsoft.com/en-us/azure/databricks/tables/constraints |
+| Apply on-demand state repartitioning in Databricks streaming | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/state-repartitioning |
+| Monitor Databricks Structured Streaming queries and metrics | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/stream-monitoring |
+| Enable automatic liquid clustering with CLUSTER BY AUTO | https://learn.microsoft.com/en-us/azure/databricks/tables/automatic-liquid-clustering |
+| Manage constraints on Delta tables in Databricks | https://learn.microsoft.com/en-us/azure/databricks/tables/constraints |
+| Convert foreign tables to Unity Catalog external tables | https://learn.microsoft.com/en-us/azure/databricks/tables/convert-foreign-external |
 | Convert partitioned tables to liquid clustering | https://learn.microsoft.com/en-us/azure/databricks/tables/convert-to-liquid-clustering |
 | Convert Delta Lake tables to Unity Catalog managed | https://learn.microsoft.com/en-us/azure/databricks/tables/convert-to-managed |
-| Configure change data feed on Databricks tables | https://learn.microsoft.com/en-us/azure/databricks/tables/features/change-data-feed |
+| Configure and manage Unity Catalog external tables | https://learn.microsoft.com/en-us/azure/databricks/tables/external |
+| Configure change data feed for Delta and Iceberg v3 | https://learn.microsoft.com/en-us/azure/databricks/tables/features/change-data-feed |
 | Use Checkpoint V2 for high-concurrency Delta tables | https://learn.microsoft.com/en-us/azure/databricks/tables/features/checkpoint-v2 |
 | Rename and drop columns with Delta column mapping | https://learn.microsoft.com/en-us/azure/databricks/tables/features/column-mapping |
+| Use deletion vectors to accelerate row modifications | https://learn.microsoft.com/en-us/azure/databricks/tables/features/deletion-vectors |
 | Drop Delta table features and downgrade protocols | https://learn.microsoft.com/en-us/azure/databricks/tables/features/drop-feature |
-| Enable Efficient Column Updates in Delta tables | https://learn.microsoft.com/en-us/azure/databricks/tables/features/efficient-column-updates |
-| Delta Lake feature compatibility and protocol reference | https://learn.microsoft.com/en-us/azure/databricks/tables/features/feature-compatibility |
-| Configure Delta generated and identity columns | https://learn.microsoft.com/en-us/azure/databricks/tables/features/generated-columns |
-| Use type widening for Delta table schemas | https://learn.microsoft.com/en-us/azure/databricks/tables/features/type-widening |
+| Enable Efficient Column Updates for Delta tables | https://learn.microsoft.com/en-us/azure/databricks/tables/features/efficient-column-updates |
+| Reference Delta Lake feature compatibility and protocols | https://learn.microsoft.com/en-us/azure/databricks/tables/features/feature-compatibility |
+| Configure Delta Lake generated and identity columns | https://learn.microsoft.com/en-us/azure/databricks/tables/features/generated-columns |
+| Use row tracking for lineage in Delta and Iceberg | https://learn.microsoft.com/en-us/azure/databricks/tables/features/row-tracking |
+| Enable type widening for Delta Lake columns | https://learn.microsoft.com/en-us/azure/databricks/tables/features/type-widening |
 | Enable VARIANT type for Databricks tables | https://learn.microsoft.com/en-us/azure/databricks/tables/features/variant |
 | Interpret DESCRIBE HISTORY schema and metrics | https://learn.microsoft.com/en-us/azure/databricks/tables/history-schema |
-| Configure auto time-to-live for managed tables | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/auto-ttl |
-| Configure shallow clone for Unity Catalog tables | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/clone-unity-catalog |
-| Inspect table metadata with DESCRIBE DETAIL | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/table-details |
-| Reference table properties for Delta and Iceberg | https://learn.microsoft.com/en-us/azure/databricks/tables/table-properties |
-| Perform schema evolution on Databricks tables | https://learn.microsoft.com/en-us/azure/databricks/tables/update-schema |
+| Configure auto time-to-live for Unity Catalog tables | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/auto-ttl |
+| Clone Delta and Iceberg tables with CLONE | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/clone |
+| Retrieve detailed table metadata with DESCRIBE DETAIL | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/table-details |
+| Configure Delta and Iceberg table properties on Databricks | https://learn.microsoft.com/en-us/azure/databricks/tables/table-properties |
 | Run multi-statement transactions on Databricks | https://learn.microsoft.com/en-us/azure/databricks/transactions/ |
 | Configure agent metadata for Databricks metric views | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/agent-metadata |
 | Configure Unity Catalog domains and subdomains | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/domains |
@@ -1126,12 +1118,10 @@
 | Configure relationships between Databricks metric views | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/relationships |
 | Use parameters in Unity Catalog metric views | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/use-parameters |
 | Reference YAML syntax for Databricks metric views | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/yaml-reference |
-| Create and govern Pages in Unity Catalog domains | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/pages |
 | Create and manage Unity Catalog table wikis | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/wikis |
 | Register and use Python scalar UDFs in Databricks | https://learn.microsoft.com/en-us/azure/databricks/udf/python |
-| Create batch Python UDFs with Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/udf/python-batch-udf |
 | Register Python UDTFs in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/udf/udtf-unity-catalog |
-| Configure SQL and Python UDFs in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/udf/unity-catalog |
+| Use Ontology Manager to curate Unity Ontology domains | https://learn.microsoft.com/en-us/azure/databricks/unity-ontology/ontology-manager |
 | Configure FILE type for governed unstructured data | https://learn.microsoft.com/en-us/azure/databricks/unstructured/file |
 | Configure box chart visualizations in Databricks | https://learn.microsoft.com/en-us/azure/databricks/visualizations/boxplot |
 | Configure chart visualization options in Databricks | https://learn.microsoft.com/en-us/azure/databricks/visualizations/charts |
@@ -1142,4 +1132,3 @@
 | Configure map visualizations in Databricks | https://learn.microsoft.com/en-us/azure/databricks/visualizations/maps |
 | Configure table visualizations in Databricks | https://learn.microsoft.com/en-us/azure/databricks/visualizations/tables |
 | Create and manage Unity Catalog volumes via SQL | https://learn.microsoft.com/en-us/azure/databricks/volumes/utility-commands |
-| Set up and configure Genie ZeroOps monitoring | https://learn.microsoft.com/en-us/azure/databricks/zeroops/get-started |

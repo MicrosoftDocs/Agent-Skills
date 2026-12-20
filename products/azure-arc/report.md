@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  configuration: 'Configuring Azure Arc: agents, knowledge bases, data services, Kubernetes,
-    networking, monitoring, VM extensions, and multicloud/Edge storage settings for
-    connected environments.'
+  configuration: 'Configuring Azure Arc components: agents, data services, Kubernetes,
+    networking, storage, monitoring, VM extensions, and multicloud connectors, plus
+    CLI-based setup and management.'
   best-practices: Best practices for Arc storage and volumes, document parsing for
     Foundry Local, Kubernetes upgrades, SCVMM admin, and namespace-scoped validation
     patterns.
@@ -13,9 +13,9 @@ category_descriptions:
   deployment: Deploying and upgrading Azure Arc components (data controllers, Kubernetes
     agents, SCVMM/VMware, resource bridge), including prerequisites, disconnected
     setups, workloads, and monitoring agents.
-  troubleshooting: Diagnosing and fixing Azure Arc deployment, connectivity, extension,
-    agent, and workload issues across Kubernetes, servers, VMs, resource bridge, site
-    manager, and Foundry Local APIs.
+  troubleshooting: Diagnosing and fixing Azure Arc issues across Kubernetes, servers,
+    VMs, resource bridge, site manager, SQL, storage, agents, extensions, connectivity,
+    and deprecated APIs.
   integrations: APIs, CLIs, and automation patterns to integrate Azure Arc (servers,
     VMs, Kubernetes) with agents/RAG tools, manage extensions, licensing, onboarding,
     monitoring, and event validation.
@@ -31,32 +31,33 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Arc development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  managing Arc-enabled Kubernetes, data controllers, SQL MI, resource bridge, or Foundry
-  Local agents, and other Azure Arc related development tasks. Not for Azure Kubernetes
-  Service (AKS) (use azure-kubernetes-service), Azure Stack Edge (use azure-stack-edge),
-  Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Network (use
-  azure-virtual-network).
-use_when: Use when managing Arc-enabled Kubernetes, data controllers, SQL MI, resource
-  bridge, or Foundry Local agents, and other Azure Arc related development tasks.
+  managing Arc-enabled Kubernetes, servers/VMs, data controllers, resource bridge,
+  or Arc SQL Managed Instance, and other Azure Arc related development tasks. Not
+  for Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Stack Edge
+  (use azure-stack-edge), Azure Local (use azure-local), Azure Virtual Machines (use
+  azure-virtual-machines).
+use_when: Use when managing Arc-enabled Kubernetes, servers/VMs, data controllers,
+  resource bridge, or Arc SQL Managed Instance, and other Azure Arc related development
+  tasks.
 confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
-  Azure Stack Edge (use azure-stack-edge), Azure Virtual Machines (use azure-virtual-machines),
-  Azure Virtual Network (use azure-virtual-network).
+  Azure Stack Edge (use azure-stack-edge), Azure Local (use azure-local), Azure Virtual
+  Machines (use azure-virtual-machines).
 ---
 # Azure Arc Crawl Report
 
 ## Summary
 
-- **Total Pages**: 477
-- **Fetched**: 477
+- **Total Pages**: 478
+- **Fetched**: 478
 - **Fetch Failed**: 0
-- **Classified**: 307
-- **Unclassified**: 170
+- **Classified**: 309
+- **Unclassified**: 169
 
 ### Incremental Update
-- **New Pages**: 33
-- **Updated Pages**: 74
-- **Unchanged**: 370
-- **Deleted Pages**: 8
+- **New Pages**: 1
+- **Updated Pages**: 3
+- **Unchanged**: 474
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-arc/azure-arc.csv`
 
 ## Classification Statistics
@@ -67,93 +68,27 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | best-practices | 7 | 1.5% |
 | configuration | 107 | 22.4% |
 | decision-making | 20 | 4.2% |
-| deployment | 27 | 5.7% |
-| integrations | 27 | 5.7% |
+| deployment | 27 | 5.6% |
+| integrations | 27 | 5.6% |
 | limits-quotas | 8 | 1.7% |
 | security | 65 | 13.6% |
-| troubleshooting | 41 | 8.6% |
-| *(Unclassified)* | 170 | 35.6% |
+| troubleshooting | 43 | 9.0% |
+| *(Unclassified)* | 169 | 35.4% |
 
 ## Changes
 
 ### New Pages
 
-- [Configure Foundry Local inference authentication](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/configure-foundry-inference-authentication)
-- [Configure embedding models](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/configure-embedding-models)
-- [Connect a SQL database](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/connect-sql-database)
-- [Create and manage agents](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/create-manage-agents)
-- [Add tools to an agent](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/add-agent-tools)
-- [Run agents with the Responses API](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/run-agents-responses-api)
-- [Run agents using Kubernetes ServiceAccount tokens](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/authenticate-with-service-account-token)
-- [Security and access](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/agent-service-security)
-- [Local chat UI](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/chat-experience)
-- [Troubleshoot Agent Service](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/troubleshoot-agent-service)
-- [Platform card: Agents and tools with Foundry Local](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/platform-card)
-- [Agent Service limits](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/reference/agent-service-limits)
-- [KnowledgeBase CRD](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/reference/knowledgebase-crd-reference)
-- [Agents REST API](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/reference/agents-api-reference)
-- [Knowledge Bases REST API](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/reference/knowledge-bases-api-reference)
-- [Responses and Conversations REST API](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/reference/responses-api-reference)
-- [Configure a knowledge source (deprecated)](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/knowledge-sources-guide-deprecated)
-- [Manage the knowledge base (deprecated)](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/knowledge-bases-guide-deprecated)
-- [Agent Service overview](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/agentic-overview)
-- [Quickstart: Deploy Agents and Tools with Foundry Local](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/quickstart-edge-rag)
-- *...and 13 more*
+- [Prechecks](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting-prerequisites)
 
 ### Updated Pages
 
-- [Release notes](https://learn.microsoft.com/en-us/azure/azure-arc/data/release-notes)
-  - Updated: 2026-06-03T08:00:00.000Z → 2026-12-09T23:11:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-arc/data/upgrade-overview)
-  - Updated: 2024-09-19T17:07:00.000Z → 2026-12-09T23:11:00.000Z
-- [Verify NFS server](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/prepare-file-server)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Connect NFS with Kerberos (optional)](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/connect-file-share-kerberos-setup)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Connect SharePoint Server](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/connect-sharepoint-setup)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Prepare AKS cluster](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/prepare-aks-cluster)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-12-03T18:12:00.000Z
-- [Configure authentication](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/prepare-authentication)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-12-03T18:12:00.000Z
-- [Install networking components](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/prepare-networking-observability)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Configure DNS](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/prepare-dns)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Deploy Agents and Tools with Foundry Local](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/deploy)
-  - Updated: 2026-06-22T11:03:00.000Z → 2026-11-12T15:57:00.000Z
-- [Configure authentication for BYOM](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/configure-endpoint-authentication)
-  - Updated: 2026-06-22T11:03:00.000Z → 2026-11-12T15:57:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/knowledge-layer-overview)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Knowledge sources](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/knowledge-sources-guide)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Knowledge bases](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/knowledge-bases-guide)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Agent knowledge connectivity](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/mcp-server-overview)
-  - Updated: 2026-07-17T22:09:00.000Z → 2026-11-12T15:57:00.000Z
-- [Data collections](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/collections-overview)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Advanced data parsing](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/advanced-data-parsing)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Add data source](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/add-data-source)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Search types](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/search-types)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- [Set up the data query](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/set-up-data-query)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-12T15:57:00.000Z
-- *...and 54 more*
-
-### Deleted Pages
-
-- ~~Agentic layer overview~~ (https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/agentic-overview)
-- ~~Overview~~ (https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/chat-experience)
-- ~~Evaluate system~~ (https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/evaluate-solution)
-- ~~Evaluation metrics~~ (https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/evaluation-metrics)
-- ~~Deploy Agents and Tools~~ (https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/quickstart-edge-rag)
-- ~~Agents Runtime REST API~~ (https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/reference/agents-runtime-api)
-- ~~Knowledge Base Manager REST API~~ (https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/reference/knowledge-base-manager-api)
-- ~~Use Run command~~ (https://learn.microsoft.com/en-us/azure/azure-arc/servers/run-command)
+- [FAQ](https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/faq)
+  - Updated: 2026-12-03T18:12:00.000Z → 2026-12-16T18:13:00.000Z
+- [Platform issues](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting)
+  - Updated: 2026-03-31T06:03:00.000Z → 2026-12-14T08:00:00.000Z
+- [Manage proxy settings](https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-agent-proxy-settings)
+  - Updated: 2026-09-25T17:06:00.000Z → 2026-12-17T23:14:00.000Z
 
 ## Classified Pages
 
@@ -187,7 +122,7 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Connection issues](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/diagnose-connection-issues) | troubleshooting | 0.85 | Focuses on diagnosing connection issues with guided flowcharts; likely includes specific checks, commands, and conditions unique to Arc connectivity, fitting symptom-to-solution troubleshooting. |
 | [Enable GPU on AKS](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/enable-gpu-aks) | limits-quotas | 0.85 | Explicitly lists required numbers of GPU and CPU VMs under different flags (indexedSourcesEnabled, Foundry Local models)—clear numeric resource limits. |
 | [Network requirements](https://learn.microsoft.com/en-us/azure/azure-arc/network-requirements-consolidated) | configuration | 0.85 | Consolidated network requirements listing endpoints, ports, and protocols for Azure Arc-enabled services. This is detailed, product-specific configuration (ports, URLs, protocols) that LLMs typically don’t know from training. |
-| [Platform issues](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting) | troubleshooting | 0.85 | Explicitly a troubleshooting article for Arc-enabled Kubernetes connectivity, permissions, agents, and GitOps; likely organized by specific issues, causes, and resolutions with product-specific commands and behaviors. |
+| [Platform issues](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting) | troubleshooting | 0.85 | The article focuses on diagnosing and fixing platform issues for Azure Arc-enabled Kubernetes and GitOps, organized around specific symptoms (connectivity, permissions, agents, extensions) and their resolutions. It likely includes product-specific commands, error patterns, and remediation steps that go beyond generic debugging advice, fitting the troubleshooting sub-skill. |
 | [Resize persistent volume (PVC)](https://learn.microsoft.com/en-us/azure/azure-arc/data/resize-persistent-volume-claim) | configuration | 0.85 | Explains resizing PVCs and references specific parameters like --volume-size-data/logs/datalogs/backups and StorageClass AllowVolumeExpansion; clearly a configuration-parameter focused article. |
 | [Security and access](https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/agent-service-security) | security | 0.85 | Explains who can call APIs, identity used for models/tools, credential storage, and isolation of conversations—detailed product-specific security behavior. |
 | [Troubleshooting](https://learn.microsoft.com/en-us/azure/azure-arc/multicloud-connector/troubleshoot-multicloud-connector) | troubleshooting | 0.85 | Dedicated troubleshooting article for the multicloud connector; such content normally includes specific error states, causes, and remediation steps unique to this connector. |
@@ -233,6 +168,7 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Onboard to Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/azure-arc/servers/scenario-onboard-azure-sentinel) | integrations | 0.80 | Shows how to connect Arc machines to Sentinel, including workspace, connector, and data collection configuration parameters that are specific to this integration. |
 | [Plan for deployment](https://learn.microsoft.com/en-us/azure/azure-arc/vmware-vsphere/support-matrix-for-arc-enabled-vmware-vsphere) | deployment | 0.80 | A support matrix for Arc-enabled VMware vSphere with prerequisites and support requirements usually includes detailed version matrices (supported vCenter/ESXi versions), network port and protocol requirements, and other environment constraints for deploying the resource bridge. These are product-specific deployment constraints and platform support details, which qualify as expert knowledge under the deployment sub-skill. |
 | [Pod scheduling](https://learn.microsoft.com/en-us/azure/azure-arc/data/pod-scheduling) | configuration | 0.80 | Describes default pod anti-affinity and three control options; likely includes specific Kubernetes spec fields and allowed values for scheduling behavior. |
+| [Prechecks](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting-prerequisites) | troubleshooting | 0.80 | The page is a symptom-oriented checklist for failed onboarding of Azure Arc-enabled Kubernetes clusters, covering specific diagnostic commands, required tools, permissions, and network checks. It maps common onboarding issues to concrete verification steps and resolutions, which are product-specific troubleshooting guidance rather than generic concepts. |
 | [Prerequisites](https://learn.microsoft.com/en-us/azure/azure-arc/data/active-directory-prerequisites) | security | 0.80 | Details required AD objects, OU setup, and permissions for AD Connector; includes domain account requirements and object configurations specific to this integration. |
 | [Programmatically manage Extended Security Updates licenses](https://learn.microsoft.com/en-us/azure/azure-arc/servers/api-extended-security-updates) | integrations | 0.80 | This page describes programmatic management of ESU licenses via Azure Resource Manager APIs, including required parameters such as location, state, edition, type, and processor counts. These are product-specific API integration details and parameter requirements, matching the integrations & coding patterns sub-skill. |
 | [Rotate certificates](https://learn.microsoft.com/en-us/azure/azure-arc/data/rotate-user-tls-certificate) | security | 0.80 | Covers rotation of user-provided TLS certs using Azure CLI/kubectl/OpenSSL; likely includes specific secret names, certificate fields, and command parameters. |
@@ -256,7 +192,7 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Configure Workload Identity](https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/howto-configure-workload-identity) | security | 0.78 | How-to for configuring Workload Identity for Cloud subvolumes; likely includes specific Kubernetes/Azure identity configuration fields, annotations, and role assignments unique to Azure Container Storage enabled by Azure Arc. |
 | [Create custom roles](https://learn.microsoft.com/en-us/azure/azure-arc/system-center-virtual-machine-manager/create-custom-roles) | security | 0.78 | Describes creating custom roles with granular permissions and scope for Arc-enabled SCVMM. This is security-focused configuration (RBAC scopes, role definitions) specific to this product, beyond generic security concepts. |
 | [Enable local identity access](https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/howto-enable-local-identity-access) | security | 0.78 | Describes a product-specific security configuration (localhost token endpoint) for Azure Container Storage enabled by Azure Arc, including how it changes required Linux capabilities (NET_ADMIN, NET_RAW) for the identity adapter sidecar. This is concrete, implementation-level security guidance unique to this product rather than generic concepts. |
-| [Manage proxy settings](https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-agent-proxy-settings) | configuration | 0.78 | Page focuses on configuring Azure Connected Machine (Arc) agent proxy behavior using azcmagent config and environment variables, including precedence rules between agent config and system variables and product-specific parameters. These are concrete configuration details unique to this agent rather than generic proxy concepts. |
+| [Manage proxy settings](https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-agent-proxy-settings) | configuration | 0.78 | The page describes product-specific configuration of proxy settings for the Azure Connected Machine agent, including use of the `azcmagent config` command and system environment variables, and precedence rules between agent config and OS env vars. These are concrete, implementation-specific settings and behaviors that go beyond generic proxy concepts, fitting the configuration sub-skill. |
 | [Managed identity and access control](https://learn.microsoft.com/en-us/azure/azure-arc/servers/security-identity-authorization) | security | 0.78 | Identity and authorization article for Arc-enabled servers typically includes specific Microsoft Entra managed identity behavior and Azure built-in role names/scopes unique to Azure Arc (for example, exact role names and what permissions they grant to the Arc server resource). These product-specific RBAC details and identity usage patterns qualify as security expert knowledge. |
 | [Network requirements](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/network-requirements) | configuration | 0.78 | The page documents product-specific network requirements for Azure Arc-enabled Kubernetes, including required outbound endpoints, ports, and protocols. These are concrete configuration details (hostnames, port numbers, and which services/features require which endpoints) that an LLM is unlikely to know from training and that are needed to correctly configure connectivity, fitting the configuration sub-skill. |
 | [Plan for deployment](https://learn.microsoft.com/en-us/azure/azure-arc/system-center-virtual-machine-manager/support-matrix-for-system-center-virtual-machine-manager) | deployment | 0.78 | A 'support matrix' article for Arc-enabled SCVMM typically lists exact supported versions, OS builds, hypervisor versions, and other environment constraints in table form. These product- and version-specific matrices are expert knowledge not inferable from training and directly impact deployment feasibility. |
@@ -341,6 +277,7 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Encrypt a database](https://learn.microsoft.com/en-us/azure/azure-arc/data/configure-transparent-data-encryption-manually) | security | 0.70 | How-to for enabling TDE on Arc-enabled SQL Managed Instance databases; likely includes product-specific SQL commands, configuration steps, and options unique to this deployment model. |
 | [Extensions overview](https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-vm-extensions) | configuration | 0.70 | Explains how Arc manages VM extensions on non-Azure VMs, including which extensions are supported and how they interact with services like Azure Monitor—product-specific configuration behavior. |
 | [Extensions security](https://learn.microsoft.com/en-us/azure/azure-arc/servers/security-extensions) | security | 0.70 | Explains security fundamentals and settings for VM extensions, including how extension settings can be customized; likely includes product-specific configuration fields and security behaviors. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/faq) | troubleshooting | 0.70 | FAQ pages for a specific Azure preview feature typically include product-specific error messages, behavioral clarifications, and edge-case guidance that go beyond generic concepts. These answers often map symptoms or questions (for example, unexpected behavior, limitations, or compatibility issues) to causes and resolutions unique to Azure Container Storage enabled by Azure Arc, which fits the troubleshooting sub-skill type. |
 | [Filesystem behavior](https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/reference-filesystem-behavior) | best-practices | 0.70 | Describes product-specific filesystem behavior for shared and mirror filesystems in Azure Container Storage enabled by Azure Arc, including how changes propagate and what happens during mirror synchronization. This is actionable, implementation-specific guidance that applications must account for, and is not generic filesystem theory. |
 | [Filesystem out of space behavior](https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/reference-filesystem-out-of-space) | best-practices | 0.70 | Explains product-specific behavior when the underlying filesystem becomes full for EdgeVolume filesystems in Azure Container Storage enabled by Azure Arc, including how the system behaves and what applications must handle. This is concrete, product-unique behavior guidance rather than generic storage concepts. |
 | [Frequently Asked Questions](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/faq) | troubleshooting | 0.70 | FAQ for Arc-enabled Kubernetes and GitOps likely includes specific error messages, behaviors, and resolutions, mapping symptoms to causes and fixes. |
@@ -603,7 +540,6 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Data collection and reporting](https://learn.microsoft.com/en-us/azure/azure-arc/data/privacy-data-collection-and-reporting) | 0.20 | Describes telemetry/data collection behavior; policy/behavioral info rather than configuration parameters, limits, or troubleshooting mappings. |
 | [Data exchange between cluster and Azure](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-data-exchange) | 0.20 | Appears to be a conceptual description of data exchanged and connectivity behavior for Arc-enabled Kubernetes; no clear evidence of numeric limits, config tables, error codes, or other detailed expert-only data. |
 | [Explore multi-cluster workload management](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/workload-management) | 0.20 | Described as exploring typical use cases and challenges for multi-cluster Kubernetes workload management with GitOps; appears to be conceptual/overview guidance without mention of concrete limits, configuration parameter tables, error codes, or decision matrices with quantified trade-offs. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/faq) | 0.20 | Described as a general FAQ for Azure Container Storage enabled by Azure Arc (preview). FAQs are often high-level and conceptual; without evidence of detailed error codes, configuration tables, or limits, it likely doesn’t contain the kind of expert, product-specific technical data required by the sub-skill types. |
 | [GitOps Overview](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/gitops-overview) | 0.20 | Page is an overview of GitOps-based deployment for AKS and Azure Arc-enabled Kubernetes. It describes concepts and benefits but, based on the summary, does not expose specific limits, configuration parameter tables, error codes, or product-specific decision matrices. |
 | [Identity and access overview](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/identity-access-overview) | 0.20 | Identity and access overview focuses on conceptual options (cluster connect, Azure RBAC) without specific RBAC role lists, permission scopes, or configuration parameter details. |
 | [Inner loop developer experience](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-inner-loop-gitops) | 0.20 | Inner loop developer experience is process/practice oriented; unlikely to contain product-specific configuration or limits. |

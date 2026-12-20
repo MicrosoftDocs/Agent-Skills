@@ -53,8 +53,8 @@ confusable_not_for: Not for Azure Role-based access control (use azure-rbac), Az
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 6
-- **Unchanged**: 283
+- **Updated Pages**: 0
+- **Unchanged**: 289
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-active-directory-b2c/azure-active-directory-b2c.csv`
 
@@ -74,21 +74,6 @@ confusable_not_for: Not for Azure Role-based access control (use azure-rbac), Az
 | *(Unclassified)* | 34 | 11.8% |
 
 ## Changes
-
-### Updated Pages
-
-- [Web API authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-web-api)
-  - Updated: 2026-06-11T06:13:00Z → 2026-11-26T06:13:00Z
-- [Mobile app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-mobile)
-  - Updated: 2026-06-11T06:13:00Z → 2026-11-26T06:13:00Z
-- [Desktop app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-desktop)
-  - Updated: 2026-06-11T06:13:00Z → 2026-11-26T06:13:00Z
-- [SPA authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-spa)
-  - Updated: 2026-06-11T06:13:00Z → 2026-11-26T06:13:00Z
-- [Web app authentication documentation](https://learn.microsoft.com/en-us/azure/active-directory-b2c/index-web-app)
-  - Updated: 2026-06-11T06:13:00Z → 2026-11-26T06:13:00Z
-- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/active-directory-b2c/faq)
-  - Updated: 2026-06-11T06:13:00.000Z → 2026-11-20T23:21:00.000Z
 
 ## Classified Pages
 

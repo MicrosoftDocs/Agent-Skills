@@ -51,8 +51,8 @@ confusable_not_for: Not for Azure Data Box (use azure-data-box-family), Azure Io
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 4
-- **Unchanged**: 231
+- **Updated Pages**: 0
+- **Unchanged**: 235
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-stack-edge/azure-stack-edge.csv`
 
@@ -71,17 +71,6 @@ confusable_not_for: Not for Azure Data Box (use azure-data-box-family), Azure Io
 | *(Unclassified)* | 89 | 37.9% |
 
 ## Changes
-
-### Updated Pages
-
-- [FAQ - Billing model](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-faq-billing-model)
-  - Updated: 2026-06-03T22:23:00.000Z → 2026-11-29T06:11:00.000Z
-- [Configure client TLS settings](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-gpu-configure-tls-settings)
-  - Updated: 2026-06-03T22:23:00.000Z → 2026-11-26T06:13:00.000Z
-- [FAQ - Operational guidelines](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-operational-guidelines-faq)
-  - Updated: 2026-08-03T05:10:00.000Z → 2026-11-26T06:13:00.000Z
-- [Reset, reactivate device](https://learn.microsoft.com/en-us/azure/databox-online/azure-stack-edge-reset-reactivate-device)
-  - Updated: 2026-07-28T17:15:00.000Z → 2026-11-26T06:13:00.000Z
 
 ## Classified Pages
 

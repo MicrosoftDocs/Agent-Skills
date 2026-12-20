@@ -1,14 +1,14 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: 'Configuring SignalR apps: connection strings, upstream and negotiation
     endpoints, custom domains, monitoring/metrics, Functions bindings, and using the
     local emulator for serverless development.'
   decision-making: Guidance on choosing the right SignalR Service mode (Default/Serverless/Classic)
     and configuring availability zones/zone redundancy for high availability and resilience.
-  security: 'Securing Azure SignalR: auth (keys, Entra ID, managed identities, custom
-    client auth), RBAC, cross-tenant access, network/private endpoints, NSGs, firewall,
-    key rotation, and Azure Policy compliance.'
+  security: 'Securing Azure SignalR: auth methods, Entra ID/RBAC, managed identities,
+    key rotation, network/private endpoints, NSGs, firewall, Key Vault, and Azure
+    Policy compliance.'
   deployment: Deploying and managing Azure SignalR via CLI, ARM/Bicep templates, autoscale
     setup, regional moves, and end-to-end web app deployment (incl. GitHub auth)
   best-practices: Guidance on safely shutting down SignalR app servers and managing
@@ -28,15 +28,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure SignalR Service development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when configuring SignalR modes, auth/network access, scaling multi-region hubs,
-  autoscale, or REST/Event Grid APIs, and other Azure SignalR Service related development
+  Use when building ASP.NET Core SignalR apps with Azure SignalR modes, upstream endpoints,
+  Event Grid, or management REST APIs, and other Azure SignalR Service related development
   tasks. Not for Azure Web PubSub (use azure-web-pubsub), Azure Service Bus (use azure-service-bus),
-  Azure Event Hubs (use azure-event-hubs).
-use_when: Use when configuring SignalR modes, auth/network access, scaling multi-region
-  hubs, autoscale, or REST/Event Grid APIs, and other Azure SignalR Service related
-  development tasks.
+  Azure Event Hubs (use azure-event-hubs), Azure Relay (use azure-relay).
+use_when: Use when building ASP.NET Core SignalR apps with Azure SignalR modes, upstream
+  endpoints, Event Grid, or management REST APIs, and other Azure SignalR Service
+  related development tasks.
 confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Service
-  Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs).
+  Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs), Azure Relay
+  (use azure-relay).
 ---
 # Azure SignalR Service Crawl Report
 
@@ -49,9 +50,9 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 - **Unclassified**: 13
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 4
-- **Unchanged**: 69
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 73
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-signalr-service/azure-signalr-service.csv`
 
@@ -72,20 +73,10 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 
 ## Changes
 
-### New Pages
-
-- [v20260701](https://learn.microsoft.com/en-us/azure/azure-signalr/swagger/signalr-data-plane-rest-v20260701)
-
 ### Updated Pages
 
-- [Troubleshooting guides](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-troubleshoot-guide)
-  - Updated: 2024-09-02T11:11:00.000Z → 2026-12-07T08:00:00.000Z
-- [Data plane](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-reference-data-plane-rest-api)
-  - Updated: 2026-06-05T11:44:00.000Z → 2026-10-29T08:00:00.000Z
-- [Client negotiation](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-concept-client-negotiation)
-  - Updated: 2024-12-11T23:02:00.000Z → 2026-12-07T06:11:00.000Z
-- [Use the Azure SignalR SDK](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-use)
-  - Updated: 2024-12-11T23:02:00.000Z → 2026-12-08T06:14:00.000Z
+- [Disable local authentication](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-disable-local-auth)
+  - Updated: 2023-10-13T22:42:00.000Z → 2026-12-17T06:22:00.000Z
 
 ## Classified Pages
 
@@ -101,7 +92,6 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 | [Authorize from Azure application](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-authorize-application) | security | 0.80 | Details how to configure Entra applications and code to authorize requests to SignalR; includes specific scopes, roles, and auth parameters unique to this product. |
 | [Authorize from managed identity](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-authorize-managed-identity) | security | 0.80 | Provides product-specific instructions for using Entra managed identities with SignalR, including resource configuration and code patterns for authorization. |
 | [Configure cross tenant authorization](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-authorize-cross-tenant) | security | 0.80 | Describes multi-tenant auth where server and SignalR are in different tenants, including app registration and enterprise app setup; these are detailed, product-specific security patterns. |
-| [Disable local authentication](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-disable-local-auth) | security | 0.80 | Explains how to disable local key authentication and rely solely on Entra ID, including implications and configuration steps; this is a product-specific security configuration. |
 | [Overview of Microsoft Entra ID for Azure SignalR Service](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-concept-authorize-azure-active-directory) | security | 0.80 | Describes using Entra ID and RBAC roles to authorize SignalR requests; includes role names and scope usage specific to this service. |
 | [Use managed identity](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-use-managed-identity) | security | 0.80 | Explains managed identity support (only one identity, system vs user-assigned) and how to configure it in SignalR serverless scenarios; includes product-specific identity configuration behavior. |
 | [Data plane](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-reference-data-plane-rest-api) | integrations | 0.78 | A data-plane REST API reference for Azure SignalR will list concrete endpoints, required headers, request/response schemas, and constraints specific to managing connections and sending messages. These are product-specific API parameters and patterns for integrating SignalR with serverless or other services, which fits the integrations & coding patterns category rather than a conceptual overview. |
@@ -120,6 +110,7 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 | [Move across regions](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-move-across-regions) | deployment | 0.75 | Describes constraints (resources are region-specific and cannot be moved) and a template-based pattern to recreate configuration in another region—product-specific deployment behavior. |
 | [Troubleshooting with live trace tool](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-troubleshoot-live-trace) | troubleshooting | 0.75 | Explains how to capture and interpret live traces, including log categories and limitations (e.g., Entra ID not supported); this is product-specific diagnostic tooling knowledge. |
 | [Use the Management SDK](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-use-management-sdk) | integrations | 0.75 | Describes Management SDK usage for broadcasting and client management; includes SDK methods and parameters unique to this product. |
+| [Disable local authentication](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-disable-local-auth) | security | 0.72 | The article describes product-specific security behavior when disabling local (access key) authentication for Azure SignalR Service and switching to Microsoft Entra ID. It includes concrete effects on how clients and servers authenticate, and configuration steps unique to this service’s security model, which go beyond generic security concepts. |
 | [Access key rotation](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-key-rotation) | security | 0.70 | Covers primary/secondary keys, rotation process, and likely includes specific CLI/portal parameters and patterns unique to SignalR key management, which are product-specific security configuration details. |
 | [Application firewall](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-configure-application-firewall) | security | 0.70 | Application Firewall for SignalR is a product-specific security feature; full article is expected to define rule types, scopes, and configuration parameters that go beyond generic firewall concepts. |
 | [Audit compliance using Azure Policy](https://learn.microsoft.com/en-us/azure/azure-signalr/signalr-howto-azure-policy) | security | 0.70 | Introduces built-in policies for SignalR; these are product-specific security/compliance configurations with defined policy names and effects. |

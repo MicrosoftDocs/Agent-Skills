@@ -1,24 +1,23 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
+  configuration: 'Configuring HorizonDB clusters: AI calls, backups/restore, networking/firewalls,
+    extensions, logging/metrics, and detailed PostgreSQL parameter tuning (performance,
+    WAL, replication).'
   best-practices: Best practices for data prep, vector/hybrid search, pgvector and
     Apache AGE tuning, Query Store config/usage, autovacuum tuning, and planned failover
     in Azure HorizonDB.
   integrations: Patterns and SQL functions for integrating HorizonDB with AI tools
     (LangChain, orchestration), vector/BM25 search, embeddings, ranking, knowledge
     graphs, and Azure Storage data pipelines.
-  configuration: 'Configuring HorizonDB clusters: AI models, backups/restore, extensions,
-    logging/monitoring, networking/firewalls, and detailed PostgreSQL parameter tuning
-    (performance, WAL, memory, replication).'
-  deployment: 'Guides for deploying HorizonDB: building a semantic search app and
-    migrating data from PostgreSQL and Oracle using dumps and Azure Database Migration
-    Service.'
+  deployment: 'Guides for deploying HorizonDB: building a semantic search app, migrating
+    PostgreSQL/Oracle via DMS, and dumping/restoring PostgreSQL data into HorizonDB.'
   architecture-patterns: 'Patterns for building HorizonDB apps: graph-augmented RAG,
     hybrid BM25+vector search, durable SQL workflows, AI pipelines for AGE graphs,
     and HA/failover architectures.'
-  decision-making: Guidance on choosing optimal vector index types for HorizonDB workloads
-    and designing business continuity, backup, and disaster recovery strategies for
-    HorizonDB deployments.
+  decision-making: Guidance on choosing vector indexes, planning HorizonDB disaster
+    recovery/backup strategies, and optimizing costs with reserved capacity options
+    and management.
   limits-quotas: Maintenance windows, reader node limits, quota increase requests,
     and how HorizonDB compute SKUs affect limits and PostgreSQL defaults
   security: 'Securing HorizonDB: auth (SCRAM, Entra, users/roles), TLS/SSL, data-at-rest
@@ -29,12 +28,12 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Horizondb development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  building HorizonDB vector/graph search, pgvector/AGE tuning, AI pipelines, HA failover,
-  or secure auth, and other Azure Horizondb related development tasks. Not for Azure
-  Cosmos DB (use azure-cosmos-db), Azure SQL Database (use azure-sql-database), Azure
-  Table Storage (use azure-table-storage), Azure Blob Storage (use azure-blob-storage).
-use_when: Use when building HorizonDB vector/graph search, pgvector/AGE tuning, AI
-  pipelines, HA failover, or secure auth, and other Azure Horizondb related development
+  building vector/hybrid search, pgvector/AGE graphs, AI pipelines, HA clusters, or
+  semantic search apps, and other Azure Horizondb related development tasks. Not for
+  Azure Cosmos DB (use azure-cosmos-db), Azure SQL Database (use azure-sql-database),
+  Azure Table Storage (use azure-table-storage), Azure Blob Storage (use azure-blob-storage).
+use_when: Use when building vector/hybrid search, pgvector/AGE graphs, AI pipelines,
+  HA clusters, or semantic search apps, and other Azure Horizondb related development
   tasks.
 confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Database
   (use azure-sql-database), Azure Table Storage (use azure-table-storage), Azure Blob
@@ -44,17 +43,17 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 
 ## Summary
 
-- **Total Pages**: 146
-- **Fetched**: 146
+- **Total Pages**: 148
+- **Fetched**: 148
 - **Fetch Failed**: 0
-- **Classified**: 117
+- **Classified**: 119
 - **Unclassified**: 29
 
 ### Incremental Update
-- **New Pages**: 24
-- **Updated Pages**: 120
-- **Unchanged**: 2
-- **Deleted Pages**: 24
+- **New Pages**: 2
+- **Updated Pages**: 1
+- **Unchanged**: 145
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-horizondb/azure-horizondb.csv`
 
 ## Classification Statistics
@@ -62,109 +61,27 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 5 | 3.4% |
-| best-practices | 9 | 6.2% |
-| configuration | 59 | 40.4% |
-| decision-making | 2 | 1.4% |
+| best-practices | 9 | 6.1% |
+| configuration | 60 | 40.5% |
+| decision-making | 3 | 2.0% |
 | deployment | 4 | 2.7% |
-| integrations | 15 | 10.3% |
+| integrations | 15 | 10.1% |
 | limits-quotas | 5 | 3.4% |
-| security | 15 | 10.3% |
-| troubleshooting | 3 | 2.1% |
-| *(Unclassified)* | 29 | 19.9% |
+| security | 15 | 10.1% |
+| troubleshooting | 3 | 2.0% |
+| *(Unclassified)* | 29 | 19.6% |
 
 ## Changes
 
 ### New Pages
 
-- [Develop with SQLAlchemy](https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-search-with-python)
-- [Knowledge graph construction with AI Pipelines](https://learn.microsoft.com/en-us/azure/horizondb/graph/knowledge-graph-ai-pipelines)
-- [Build a knowledge graph with AI Pipelines](https://learn.microsoft.com/en-us/azure/horizondb/graph/build-knowledge-graph-ai-pipelines)
-- [PostgreSQL to Azure HorizonDB using DMS](https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-postgresql-using-database-migration-service)
-- [Oracle to Azure HorizonDB using DMS](https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-oracle-to-horizondb)
-- [SKU-dependent parameters](https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-sku-dependent)
-- [Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/horizondb/security/security-microsoft-entra-authentication)
-- [User-assigned managed identities](https://learn.microsoft.com/en-us/azure/horizondb/security/security-user-assigned-managed-identities)
-- [Configure Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/horizondb/security/security-microsoft-entra-how-to-configure)
-- [Configure data encryption](https://learn.microsoft.com/en-us/azure/horizondb/security/security-configure-data-encryption)
-- [Monitor metrics](https://learn.microsoft.com/en-us/azure/horizondb/monitor/concepts-monitoring)
-- [Overview](https://learn.microsoft.com/en-us/azure/horizondb/monitor/concepts-logging)
-- [Configure and access logs](https://learn.microsoft.com/en-us/azure/horizondb/monitor/how-to-configure-and-access-logs)
-- [Private endpoints](https://learn.microsoft.com/en-us/azure/horizondb/network/concepts-network-private-link)
-- [Restore to a paired region](https://learn.microsoft.com/en-us/azure/horizondb/backup-restore/how-to-restore-paired-region)
-- [Migrate to the ai schema](https://learn.microsoft.com/en-us/azure/horizondb/ai/migrate-ai-schema)
-- [Legacy AI functions](https://learn.microsoft.com/en-us/azure/horizondb/ai/legacy-ai-functions)
-- [AI search (ai.search)](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-search)
-- [What is Azure HorizonDB?](https://learn.microsoft.com/en-us/azure/horizondb/overview/overview)
-- [Limits in Azure HorizonDB](https://learn.microsoft.com/en-us/azure/horizondb/overview/limits-in-azure-horizondb)
-- *...and 4 more*
+- [Use Azure API Management with azure_ai](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-api-management)
+- [Azure HorizonDB reserved capacity](https://learn.microsoft.com/en-us/azure/horizondb/configure-maintain/concepts-reserved-pricing)
 
 ### Updated Pages
 
-- [Vector search (pgvector)](https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-search-pgvector)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Full-text search (pg_textsearch)](https://learn.microsoft.com/en-us/azure/horizondb/ai/full-text-search)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-17T19:48:00.000Z
-- [Hybrid search](https://learn.microsoft.com/en-us/azure/horizondb/ai/hybrid-search)
-  - Updated: 2026-09-04T08:00:00.000Z → 2026-11-17T19:48:00.000Z
-- [Tutorial - Build a semantic search application](https://learn.microsoft.com/en-us/azure/horizondb/ai/build-semantic-search-app)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-17T19:48:00.000Z
-- [Optimize pgvector performance](https://learn.microsoft.com/en-us/azure/horizondb/ai/optimize-pgvector-performance)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Scalable vector indexing with DiskANN](https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-index-diskann)
-  - Updated: 2026-09-29T11:08:00.000Z → 2026-12-08T08:00:00.000Z
-- [Index selection guide](https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-index-selection-guide)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Semantic reranking](https://learn.microsoft.com/en-us/azure/horizondb/ai/semantic-rank-function)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-17T19:48:00.000Z
-- [GraphRAG for knowledge graph enhanced search](https://learn.microsoft.com/en-us/azure/horizondb/ai/graph-rag)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-17T19:48:00.000Z
-- [Build a knowledge graph from unstructured text](https://learn.microsoft.com/en-us/azure/horizondb/ai/build-knowledge-graph)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-17T19:48:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-agents)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Integrate with LLM orchestration frameworks](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-frameworks)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-17T19:48:00.000Z
-- [Develop with LangChain](https://learn.microsoft.com/en-us/azure/horizondb/ai/develop-with-langchain)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-12-11T23:10:00.000Z
-- [Samples](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-samples)
-  - Updated: 2026-07-07T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Graph data capabilities with Apache AGE](https://learn.microsoft.com/en-us/azure/horizondb/graph/age-overview)
-  - Updated: 2026-06-02T18:59:00.000Z → 2026-11-11T08:00:00.000Z
-- [Performance best practices for Apache AGE](https://learn.microsoft.com/en-us/azure/horizondb/graph/age-performance)
-  - Updated: 2026-06-02T18:59:00.000Z → 2026-11-17T19:48:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/horizondb/development/vs-code-extension/vs-code-overview)
-  - Updated: 2026-06-12T22:15:00.000Z → 2026-11-11T08:00:00.000Z
-- [Quickstart](https://learn.microsoft.com/en-us/azure/horizondb/development/vs-code-extension/vs-code-connect)
-  - Updated: 2026-06-02T18:59:00.000Z → 2026-11-17T19:48:00.000Z
-- [Configure GitHub Copilot](https://learn.microsoft.com/en-us/azure/horizondb/development/vs-code-extension/vs-code-github-copilot)
-  - Updated: 2026-06-02T18:59:00.000Z → 2026-11-17T19:48:00.000Z
-- [Durable execution with pg_durable](https://learn.microsoft.com/en-us/azure/horizondb/development/durable-functions)
-  - Updated: 2026-06-12T22:15:00.000Z → 2026-12-14T23:06:00.000Z
-- *...and 100 more*
-
-### Deleted Pages
-
-- ~~Add or remove replicas~~ (https://learn.microsoft.com/en-us/azure/horizondb/configure-maintain/how-to-add-remove-replica)
-- ~~What is Azure HorizonDB?~~ (https://learn.microsoft.com/en-us/azure/horizondb/overview)
-- ~~Connect clusters to parameter groups~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/how-to-parameter-groups-connect)
-- ~~Create parameter groups~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/how-to-parameter-groups-create)
-- ~~Delete parameter groups~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/how-to-parameter-groups-delete)
-- ~~Identify parameter group connected to a cluster~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/how-to-parameter-groups-identify-connected-cluster)
-- ~~List parameter groups~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/how-to-parameter-groups-list)
-- ~~List clusters connected to parameter groups~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/how-to-parameter-groups-list-connected)
-- ~~Update parameter groups~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/how-to-parameter-groups-update)
-- ~~List parameter group versions~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/how-to-parameter-groups-versions)
-- ~~Adaptive autovacuum~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-adaptive-autovacuum)
-- ~~Developer Options~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-developer-options)
-- ~~File Locations~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-file-locations)
-- ~~Migration~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-migration)
-- ~~PgBouncer~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-pgbouncer)
-- ~~Process Title~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-process-title)
-- ~~Replication / Master Server~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-replication-master-server)
-- ~~Replication / Primary Server~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-replication-primary-server)
-- ~~Resource Usage / Background Writer~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-resource-usage-background-writer)
-- ~~Resource Usage / Kernel Resources~~ (https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-resource-usage-kernel-resources)
-- *...and 4 more*
+- [PostgreSQL to Azure HorizonDB using DMS](https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-postgresql-using-database-migration-service)
+  - Updated: 2026-11-17T19:48:00.000Z → 2026-12-16T12:06:00.000Z
 
 ## Classified Pages
 
@@ -222,7 +139,6 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Optimize pgvector performance](https://learn.microsoft.com/en-us/azure/horizondb/ai/optimize-pgvector-performance) | best-practices | 0.80 | Explicitly about limitations and tradeoffs of pgvector and performance tuning; likely includes concrete index settings, partitioning strategies, and configuration values specific to HorizonDB. |
 | [Oracle to Azure HorizonDB using DMS](https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-oracle-to-horizondb) | deployment | 0.80 | Describes offline Oracle-to-HorizonDB migration via DMS with portal-based configuration; includes product-specific migration steps and constraints for deployment. |
 | [Possible errors when managing extensions](https://learn.microsoft.com/en-us/azure/horizondb/extensions/errors-extensions) | troubleshooting | 0.80 | Explicitly describes possible errors when managing extensions. Likely includes specific error messages/codes, causes, and resolutions unique to HorizonDB’s extension model. |
-| [PostgreSQL to Azure HorizonDB using DMS](https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-postgresql-using-database-migration-service) | deployment | 0.80 | Step-by-step migration using Azure Database Migration Service, including supported sources and HorizonDB-specific migration flow; fits deployment/migration patterns with product-specific guidance. |
 | [Version and Platform Compatibility / Other Platforms and Clients](https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-version-platform-compatibility-platforms-clients) | configuration | 0.80 | Provides parameter tables for 'other platforms and clients' compatibility in HorizonDB, including specific settings and defaults. This is configuration reference. |
 | [Version and Platform Compatibility / Previous PostgreSQL Versions](https://learn.microsoft.com/en-us/azure/horizondb/parameters/parameters-version-platform-compatibility-postgresql-versions) | configuration | 0.80 | Lists parameters related to compatibility with previous PostgreSQL versions, with explicit values and attributes in HorizonDB. This is detailed configuration guidance. |
 | [AI functions (azure_ai)](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-functions) | integrations | 0.78 | Overview of AI functions in a specific extension likely includes function signatures, arguments, and return types that are product-specific API details. |
@@ -249,6 +165,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Update firewall rules](https://learn.microsoft.com/en-us/azure/horizondb/network/how-to-network-cluster-public-access-update-firewall) | configuration | 0.72 | Covers updating rule name, start/end IP, and description; includes concrete configuration fields and constraints for HorizonDB firewall rules. |
 | [Update trusted root certificate for Java](https://learn.microsoft.com/en-us/azure/horizondb/security/security-update-trusted-root-java) | security | 0.72 | Java TLS client certificate update guidance is security-focused and likely includes exact keystore commands, certificate locations, and HorizonDB-specific trust chain details. |
 | [Add or remove nodes](https://learn.microsoft.com/en-us/azure/horizondb/configure-maintain/how-to-add-remove-replica) | limits-quotas | 0.70 | Explicitly states a maximum of 15 reader nodes per cluster and discusses zone-based HA implications; includes concrete numeric limit and HA behavior specific to the product. |
+| [Azure HorizonDB reserved capacity](https://learn.microsoft.com/en-us/azure/horizondb/configure-maintain/concepts-reserved-pricing) | decision-making | 0.70 | Reserved capacity/pricing pages typically include specific discount percentages (for example, up to 40% for one-year and 60% for three-year commitments), eligible SKUs, and purchase/management rules that affect cost planning and commitment decisions. This is product- and pricing-specific guidance that helps users decide when and how to use reservations, which fits the decision-making sub-skill. It goes beyond generic cost-saving concepts with quantified trade-offs and reservation behavior details. |
 | [Build a knowledge graph from unstructured text](https://learn.microsoft.com/en-us/azure/horizondb/ai/build-knowledge-graph) | integrations | 0.70 | Tutorial for converting text into a graph using AI functions and Apache AGE; likely includes concrete pipeline steps, function calls, and graph schema patterns specific to HorizonDB. |
 | [Build a knowledge graph with AI Pipelines](https://learn.microsoft.com/en-us/azure/horizondb/graph/build-knowledge-graph-ai-pipelines) | integrations | 0.70 | Step-by-step guide for building a graph from nested JSON; likely includes concrete pipeline configuration, graph schema, and ingestion patterns unique to HorizonDB. |
 | [Configure](https://learn.microsoft.com/en-us/azure/horizondb/extensions/how-to-configure-azure-storage-extension) | configuration | 0.70 | Explains how to configure the Azure Storage extension, likely including specific parameters (account names, keys, options) and required settings unique to this extension in HorizonDB. |
@@ -261,6 +178,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Migrate using dump and restore](https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-dump-restore) | deployment | 0.70 | Covers pg_dump/pg_restore usage targeting HorizonDB, with bash commands and format-specific restore procedures; includes concrete deployment/migration steps beyond generic knowledge. |
 | [Monitor metrics](https://learn.microsoft.com/en-us/azure/horizondb/monitor/concepts-monitoring) | configuration | 0.70 | Monitoring concepts page for a specific service typically lists metric names, dimensions, and usage patterns that are product-specific configuration/usage details. |
 | [Overview](https://learn.microsoft.com/en-us/azure/horizondb/extensions/concepts-storage-extension) | integrations | 0.70 | Describes a specific integration between HorizonDB and Azure Storage, including SQL-based access patterns and supported formats. As an extension-based integration, it contains product-specific integration behavior beyond generic ETL concepts. |
+| [PostgreSQL to Azure HorizonDB using DMS](https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-postgresql-using-database-migration-service) | deployment | 0.70 | The page is a detailed, product-specific migration guide from PostgreSQL to Azure HorizonDB using Azure Database Migration Service. Such migration content typically includes expert, non-obvious steps, prerequisites, and constraints unique to HorizonDB and DMS (for example, supported source types, required configuration, and sequencing of offline migration). This aligns best with deployment, as it describes how to move and stand up workloads on HorizonDB rather than just conceptual guidance. |
 | [Private endpoints](https://learn.microsoft.com/en-us/azure/horizondb/network/concepts-network-private-link) | configuration | 0.70 | Private endpoint article describes how HorizonDB integrates with Private Link, including endpoint properties, DNS behavior, and cluster-specific constraints. |
 | [Query Store](https://learn.microsoft.com/en-us/azure/horizondb/monitor/concepts-query-store) | configuration | 0.70 | Query Store feature description for HorizonDB likely includes configuration options, retention settings, and product-specific behavior beyond generic PostgreSQL knowledge. |
 | [Scalable vector indexing with DiskANN](https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-index-diskann) | configuration | 0.70 | Describes pg_diskann extension with capabilities like max dimensions and advanced filtering; likely includes index build parameters, supported ranges, and HorizonDB-specific constraints. |
@@ -272,6 +190,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [List firewall rules](https://learn.microsoft.com/en-us/azure/horizondb/network/how-to-network-cluster-public-access-list-firewall) | configuration | 0.68 | Explains how to enumerate firewall rules; likely includes specific API/CLI commands and response schema for HorizonDB. |
 | [Overview](https://learn.microsoft.com/en-us/azure/horizondb/monitor/concepts-logging) | configuration | 0.68 | Describes resource log categories, KQL tables, prerequisites, and retention/cost behavior, which are product-specific logging configuration details. |
 | [Scheduled maintenance](https://learn.microsoft.com/en-us/azure/horizondb/configure-maintain/concepts-maintenance) | limits-quotas | 0.68 | Describes system-managed maintenance windows, timing, and service impact. HorizonDB maintenance docs typically include specific window durations, scheduling rules, and constraints on operations during maintenance—service-specific limits/constraints not known to LLMs. |
+| [Use Azure API Management with azure_ai](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-api-management) | configuration | 0.68 | The page describes a specific, product-focused request flow (HorizonDB azure_ai → APIM → Foundry/Azure OpenAI) and how to route and manage those calls via APIM for throttling, quotas, and governance. This implies concrete configuration of APIM as a gateway for HorizonDB’s azure_ai extension, which is specialized integration/configuration knowledge not generally known from training, even though the summary doesn’t expose all parameter details. |
 | [Perform failover](https://learn.microsoft.com/en-us/azure/horizondb/high-availability/how-to-perform-failover) | best-practices | 0.66 | Describes failover behavior, client impact, and retry logic recommendations; includes product-specific operational guidance and best practices. |
 | [Data encryption overview](https://learn.microsoft.com/en-us/azure/horizondb/security/security-data-encryption) | security | 0.65 | Service-specific description of encryption at rest, including what components are encrypted and how keys are managed, is product-specific security knowledge. |
 | [Hybrid search](https://learn.microsoft.com/en-us/azure/horizondb/ai/hybrid-search) | architecture-patterns | 0.65 | Covers hybrid search patterns combining BM25 and vector search with ai.search; likely includes product-specific query patterns, fusion strategies, and trade-offs for HorizonDB workloads. |

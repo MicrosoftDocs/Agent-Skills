@@ -26,9 +26,9 @@ confusable_not_for: Not for Azure VMware Solution (use azure-vmware-solution), A
 - **Unclassified**: 5
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 1
-- **Unchanged**: 4
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 6
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-nutanix/azure-nutanix.csv`
 
@@ -40,15 +40,6 @@ confusable_not_for: Not for Azure VMware Solution (use azure-vmware-solution), A
 | *(Unclassified)* | 5 | 83.3% |
 
 ## Changes
-
-### New Pages
-
-- [Nutanix Cloud Clusters on Azure Partners](https://learn.microsoft.com/en-us/azure/nutanix/nc2-partners)
-
-### Updated Pages
-
-- [Available Regions and SKUs](https://learn.microsoft.com/en-us/azure/nutanix/available-regions-skus)
-  - Updated: 2026-07-24T17:11:00.000Z → 2026-11-17T20:56:00.000Z
 
 ## Classified Pages
 

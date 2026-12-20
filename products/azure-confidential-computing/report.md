@@ -51,8 +51,8 @@ confusable_not_for: Not for Azure Enclave (use azure-enclave), Azure Dedicated H
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 5
-- **Unchanged**: 64
+- **Updated Pages**: 0
+- **Unchanged**: 69
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-confidential-computing/azure-confidential-computing.csv`
 
@@ -71,19 +71,6 @@ confusable_not_for: Not for Azure Enclave (use azure-enclave), Azure Dedicated H
 | *(Unclassified)* | 22 | 31.9% |
 
 ## Changes
-
-### Updated Pages
-
-- [Confidential enclave nodes FAQ (specialized)](https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-nodes-aks-faq)
-  - Updated: 2026-04-30T11:20:00.000Z → 2026-11-26T06:13:00.000Z
-- [Application enclave VM FAQ (specialized)](https://learn.microsoft.com/en-us/azure/confidential-computing/faq-application-enclaves)
-  - Updated: 2026-05-25T05:26:00.000Z → 2026-11-26T06:13:00.000Z
-- [Azure confidential computing products](https://learn.microsoft.com/en-us/azure/confidential-computing/overview-azure-products)
-  - Updated: 2026-10-28T22:31:00.000Z → 2026-12-09T08:00:00.000Z
-- [Guest attestation design for confidential VMs](https://learn.microsoft.com/en-us/azure/confidential-computing/guest-attestation-confidential-virtual-machines-design)
-  - Updated: 2026-10-04T11:43:00.000Z → 2026-12-03T12:41:00.000Z
-- [Attest a Linux workload with dm-verity and IMA](https://learn.microsoft.com/en-us/azure/confidential-computing/how-to-attest-linux-workload)
-  - Updated: 2026-10-04T11:43:00.000Z → 2026-12-03T12:41:00.000Z
 
 ## Classified Pages
 

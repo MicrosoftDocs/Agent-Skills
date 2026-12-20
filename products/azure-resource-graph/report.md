@@ -43,8 +43,8 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Policy (use
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 33
+- **Updated Pages**: 0
+- **Unchanged**: 34
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-resource-graph/azure-resource-graph.csv`
 
@@ -61,11 +61,6 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Policy (use
 | *(Unclassified)* | 11 | 32.4% |
 
 ## Changes
-
-### Updated Pages
-
-- [Supported Azure Resource Manager resource types](https://learn.microsoft.com/en-us/azure/governance/resource-graph/reference/supported-tables-resources)
-  - Updated: 2025-03-13T17:09:00.000Z → 2026-11-17T20:56:00.000Z
 
 ## Classified Pages
 

@@ -1,38 +1,41 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   limits-quotas: Guest OS versions, retirement timelines, upgrade planning, and VM
     size/capacity options for Azure Cloud Services deployments
   security: Using Key Vault for certificates in Cloud Services and understanding Azure
     Guest OS security updates, support lifecycle, and retirement policies
+  deployment: Planning and managing Guest OS upgrades for Cloud Services, including
+    supported OS families, upgrade strategies, scheduling, and minimizing downtime
+    or compatibility issues.
   configuration: 'Configuring Cloud Services: .csdef/.cscfg schemas, roles, networking,
     load balancer, diagnostics, RDP, Key Vault, extensions, alerts, and guest OS/security
     update settings.'
-  decision-making: Guidance on planning Cloud Services guest OS upgrades, comparing
-    Cloud Services vs VM Scale Sets, and migrating classic/non-VNet Cloud Services
-    to extended support and VNets.
   best-practices: Guidance on designing and configuring autoscale rules for Cloud
     Services, including metrics, thresholds, and patterns to optimize performance,
     reliability, and cost.
   troubleshooting: Diagnosing and fixing common Cloud Services (extended support)
     issues, plus troubleshooting errors and failures when migrating classic Cloud
     Services to extended support.
+  decision-making: Guidance on planning Cloud Services guest OS upgrades, comparing
+    Cloud Services vs VM Scale Sets, and migrating classic/non-VNet Cloud Services
+    to extended support and VNets.
   integrations: 'Automating Azure Cloud Services (extended support) with PowerShell:
     creating deployments, retrieving service details, and resetting or redeploying
     cloud service instances.'
 skill_description: Expert knowledge for Azure Cloud Services development including
   troubleshooting, best practices, decision making, limits & quotas, security, configuration,
-  and integrations & coding patterns. Use when managing Cloud Services guest OS versions,
-  .csdef/.cscfg configs, autoscale rules, Key Vault certs, or PowerShell automation,
-  and other Azure Cloud Services related development tasks. Not for Azure Networking
-  (use azure-networking), Azure Virtual Machines (use azure-virtual-machines), Azure
-  App Service (use azure-app-service), Azure Functions (use azure-functions).
-use_when: Use when managing Cloud Services guest OS versions, .csdef/.cscfg configs,
-  autoscale rules, Key Vault certs, or PowerShell automation, and other Azure Cloud
-  Services related development tasks.
+  integrations & coding patterns, and deployment. Use when managing Cloud Services
+  guest OS versions, Key Vault certs, .csdef/.cscfg configs, autoscale rules, or PowerShell
+  automation, and other Azure Cloud Services related development tasks. Not for Azure
+  Networking (use azure-networking), Azure Virtual Machines (use azure-virtual-machines),
+  Azure Resource Manager (use azure-resource-manager), Azure Portal (use azure-portal).
+use_when: Use when managing Cloud Services guest OS versions, Key Vault certs, .csdef/.cscfg
+  configs, autoscale rules, or PowerShell automation, and other Azure Cloud Services
+  related development tasks.
 confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtual
-  Machines (use azure-virtual-machines), Azure App Service (use azure-app-service),
-  Azure Functions (use azure-functions).
+  Machines (use azure-virtual-machines), Azure Resource Manager (use azure-resource-manager),
+  Azure Portal (use azure-portal).
 ---
 # Azure Cloud Services Crawl Report
 
@@ -41,13 +44,13 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 - **Total Pages**: 45
 - **Fetched**: 45
 - **Fetch Failed**: 0
-- **Classified**: 32
-- **Unclassified**: 13
+- **Classified**: 31
+- **Unclassified**: 14
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 3
-- **Unchanged**: 42
+- **Updated Pages**: 2
+- **Unchanged**: 43
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cloud-services/azure-cloud-services.csv`
 
@@ -56,24 +59,23 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 | Type | Count | Percentage |
 |------|-------|------------|
 | best-practices | 1 | 2.2% |
-| configuration | 16 | 35.6% |
-| decision-making | 5 | 11.1% |
+| configuration | 15 | 33.3% |
+| decision-making | 4 | 8.9% |
+| deployment | 1 | 2.2% |
 | integrations | 3 | 6.7% |
 | limits-quotas | 3 | 6.7% |
 | security | 2 | 4.4% |
 | troubleshooting | 2 | 4.4% |
-| *(Unclassified)* | 13 | 28.9% |
+| *(Unclassified)* | 14 | 31.1% |
 
 ## Changes
 
 ### Updated Pages
 
 - [Guest OS release news](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/cloud-services-guestos-update-matrix)
-  - Updated: 2026-10-14T08:00:00.000Z → 2026-12-10T08:00:00.000Z
-- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/faq)
-  - Updated: 2026-03-17T22:33:00.000Z → 2026-11-26T06:13:00.000Z
+  - Updated: 2026-12-10T08:00:00.000Z → 2026-12-18T08:00:00.000Z
 - [Guest OS patches](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/cloud-services-guestos-microsoft-security-response-center-releases)
-  - Updated: 2026-10-14T08:00:00.000Z → 2026-12-10T08:00:00.000Z
+  - Updated: 2026-12-10T08:00:00.000Z → 2026-12-18T08:00:00.000Z
 
 ## Classified Pages
 
@@ -91,9 +93,8 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 | [WorkerRole schema](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/schema-csdef-workerrole) | configuration | 0.85 | WorkerRole schema reference in .csdef; includes configuration elements/attributes unique to Cloud Services. |
 | [Certificates](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/certificates-and-key-vault) | security | 0.80 | Describes using Key Vault for certificates, referencing thumbprints in .cscfg, and enabling Key Vault permissions; product-specific security configuration. |
 | [Common errors and known issues](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/in-place-migration-common-errors) | troubleshooting | 0.80 | Explicitly about common errors and known issues during migration; likely maps specific error messages/conditions to causes and resolutions. |
-| [Guest OS patches](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/cloud-services-guestos-microsoft-security-response-center-releases) | configuration | 0.80 | The page is a detailed list of Microsoft Security Response Center updates applied to specific Azure Guest OS families and versions. It provides exact mappings between Guest OS images and applied updates, which is product-specific expert knowledge not generally known to LLMs. This functions as a configuration/reference matrix for which security updates are present on which Guest OS, best aligned with the configuration sub-skill type. |
+| [Guest OS release news](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/cloud-services-guestos-update-matrix) | deployment | 0.78 | The page is an update matrix for Azure Cloud Services Guest OS releases, including specific version details and retirement timelines that are needed to plan upgrade paths before a Guest OS is disabled. These product-specific lifecycle and compatibility details are not generally known from training and directly affect deployment and ongoing operation of Cloud Services instances, fitting best under deployment. |
 | [Override SKU details](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/override-sku) | configuration | 0.75 | Explains allowModelOverride property and how to change role size and instance count without editing .cscfg/.csdef; product-specific configuration behavior. |
-| [Guest OS release news](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/cloud-services-guestos-update-matrix) | decision-making | 0.72 | The page provides a detailed Guest OS update matrix for Azure Cloud Services (extended support), including specific OS versions, release dates, SDK compatibility, and deprecation/retirement timelines. This information is used to plan when and how to upgrade or migrate roles before a Guest OS is disabled, which aligns with decision-making guidance around upgrade paths and lifecycle planning rather than simple configuration or limits. |
 | [Apply Remote Desktop extension](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/enable-rdp) | configuration | 0.70 | Describes RDP extension settings including certificates, admin account, and expiration; product-specific configuration parameters. |
 | [Apply WAD extension](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/enable-wad) | configuration | 0.70 | Covers Microsoft.Azure.Diagnostics extension and metrics collection; includes extension configuration details unique to Cloud Services. |
 | [Apply the Key Vault extension](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/enable-key-vault-virtual-machine) | configuration | 0.70 | Explains enabling Key Vault VM extension and its parameters; product-specific extension configuration. |
@@ -122,6 +123,7 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 | [Deploy the cloud service - PowerShell](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/deploy-powershell) | 0.40 | PowerShell deployment tutorial; uses Az.CloudService but appears as a how-to guide rather than a constraints/matrix-focused deployment reference. |
 | [Deploy the cloud service - SDK](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/deploy-sdk) | 0.40 | SDK deployment how-to; focuses on creating a deployment and RDP extension usage, but framed as a tutorial rather than a config/options reference. |
 | [Generate ARM template using the portal](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/generate-template-portal) | 0.40 | Portal-based template generation how-to; mainly procedural without deep configuration option tables or constraints. |
+| [Guest OS patches](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/cloud-services-guestos-microsoft-security-response-center-releases) | 0.40 | The page is primarily a listing of MSRC security updates applied to Azure Cloud Services Guest OS families. While it likely contains detailed patch/version information, it does not fit any defined sub-skill type: it is not about limits/quotas, architecture, best practices, troubleshooting, decision-making, security configuration (no RBAC or auth settings), integrations, configuration parameters, or deployment constraints. It functions as a release/update catalog rather than actionable expert guidance in the specified categories. |
 | [Migrate using PowerShell](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/in-place-migration-powershell) | 0.40 | PowerShell migration tutorial; step-by-step commands without strong indication of decision matrices or config parameter tables. |
 | [Migrate using the Azure portal](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/in-place-migration-portal) | 0.40 | Portal-based migration how-to; primarily procedural steps rather than decision matrices or detailed configuration references. |
 | [Deploy the cloud service - Portal](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/deploy-portal) | 0.30 | Portal deployment walkthrough; primarily step-by-step UI instructions without deployment matrices or tier-specific constraints. |

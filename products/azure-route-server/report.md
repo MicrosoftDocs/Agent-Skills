@@ -44,9 +44,9 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 - **Unclassified**: 12
 
 ### Incremental Update
-- **New Pages**: 1
+- **New Pages**: 0
 - **Updated Pages**: 0
-- **Unchanged**: 33
+- **Unchanged**: 34
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-route-server/azure-route-server.csv`
 
@@ -63,10 +63,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | *(Unclassified)* | 12 | 35.3% |
 
 ## Changes
-
-### New Pages
-
-- [About Integrated NVA](https://learn.microsoft.com/en-us/azure/route-server/about-integrated-network-virtual-appliances)
 
 ## Classified Pages
 

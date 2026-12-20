@@ -46,9 +46,9 @@ confusable_not_for: Not for Azure Batch (use azure-batch), Azure HDInsight (use 
 - **Unclassified**: 26
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 3
-- **Unchanged**: 121
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 125
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cyclecloud/azure-cyclecloud.csv`
 
@@ -67,19 +67,6 @@ confusable_not_for: Not for Azure Batch (use azure-batch), Azure HDInsight (use 
 | *(Unclassified)* | 26 | 20.8% |
 
 ## Changes
-
-### New Pages
-
-- [8.11.0 Release Notes](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes/8-11-0?view=cyclecloud-8)
-
-### Updated Pages
-
-- [Previous Release - 2026.09.02](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes/ccws/2026-09-02?view=cyclecloud-8)
-  - Updated: 2026-09-01T22:21:00.000Z → 2026-09-02T08:00:00.000Z
-- [REST API Reference](https://learn.microsoft.com/en-us/azure/cyclecloud/api?view=cyclecloud-8)
-  - Updated: 2026-06-19T08:00:00.000Z → 2026-06-21T11:40:00.000Z
-- [Current Release - v8.x](https://learn.microsoft.com/en-us/azure/cyclecloud/release-notes?view=cyclecloud-8)
-  - Updated: 2026-10-21T08:00:00.000Z → 2026-11-25T08:00:00.000Z
 
 ## Classified Pages
 

@@ -1,9 +1,9 @@
 ---
 name: microsoft-foundry
-description: Expert knowledge for Microsoft Foundry (aka Azure AI Foundry) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Foundry agents with Entra auth, VNet hosting, Azure OpenAI, REST APIs, or voice/telephony, and other Microsoft Foundry related development tasks. Not for Content Safety in Foundry Control Plane (use azure-content-safety), Azure Content Understanding in Foundry Tools (use azure-content-understanding), Azure Speech in Foundry Tools (use azure-speech), Microsoft Foundry Classic (use microsoft-foundry-classic).
+description: Expert knowledge for Microsoft Foundry (aka Azure AI Foundry) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Foundry agents with Entra auth, VNet/AKS hosting, Responses API, MCP tools, or telephony/voice, and other Microsoft Foundry related development tasks. Not for Content Safety in Foundry Control Plane (use azure-content-safety), Azure Content Understanding in Foundry Tools (use azure-content-understanding), Azure Speech in Foundry Tools (use azure-speech), Microsoft Foundry Classic (use microsoft-foundry-classic).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Microsoft Foundry Skill
@@ -24,27 +24,27 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Location | Description |
 |----------|----------|-------------|
-| Troubleshooting | L37-L74 | Diagnosing and fixing issues with Foundry agents: logs, networking/VNet, BYO-AKS, browser automation, evaluations, voice/telephony jobs, REST APIs, sessions, deletions, and known errors. |
-| Best Practices | L75-L102 | Best practices for designing, operating, and recovering Foundry agents and voice agents, including tools, memory, latency, HA/DR, AKS capacity, safety, groundedness, and Azure OpenAI tuning. |
-| Decision Making | L103-L156 | Guides for choosing models, hosting, billing, networking, and migration paths in Foundry, including cost optimization, governance, Azure Gov specifics, and agent/model upgrade decisions. |
-| Architecture & Design Patterns | L157-L175 | Architectural patterns for hosting Foundry agents (VNet/AKS/managed compute), isolation and routing, and designing retrieval, toolboxes, subagents, and programmatic tool calling. |
-| Limits & Quotas | L176-L211 | Quotas, rate limits, and usage rules for agents, sessions, models, storage, uploads, and Azure OpenAI in Foundry, plus how to monitor, configure, and stay within those limits. |
-| Security | L212-L269 | Securing Foundry agents and tools: auth/RBAC, Entra and network isolation, policy-based governance, safety/egress guardrails, data privacy, keys, traces, and compliant integrations. |
-| Configuration | L270-L402 | Configuring Foundry agents, environments, networks, tools, evaluations, monitoring, and model/router settings, plus voice, telephony, storage, security, and cost controls. |
-| Integrations & Coding Patterns | [integrations.md](integrations.md) | Integrating Foundry agents and models with external tools, voice/telephony, MCP, LangChain, Azure OpenAI, and using Foundry REST APIs for conversations, data, evals, fine-tuning, and realtime. |
-| Deployment | [deployment.md](deployment.md) | Deploying and operating Foundry agents and models: azd/Terraform/Bicep/GitHub CI/CD, networking, environments, recovery, voice/open-source models, and regional/retirement planning. |
+| Troubleshooting | L37-L74 | Diagnosing and fixing Foundry agent issues: hosting (AKS/VNet/network), logs/traces, browser automation, evaluations, Copilot/Teams auth, telephony jobs, sessions, and common Azure OpenAI errors. |
+| Best Practices | L75-L101 | Best practices for designing, operating, and recovering Foundry agents and voice agents, including tools, memory, latency, HA/DR, AKS capacity, safety, groundedness, and Azure OpenAI tuning. |
+| Decision Making | L102-L160 | Guides for choosing models, hosting, networking, billing, and lifecycle options, plus migration, cost optimization, and governance decisions for Foundry agents and model deployments. |
+| Architecture & Design Patterns | L161-L178 | Architectural patterns for hosting Foundry agents (VNet/AKS/BYO), routing and failover, data isolation, toolboxes, subagents, routines, and programmatic Responses API usage. |
+| Limits & Quotas | L179-L215 | Quotas, limits, and rate caps for Foundry agents, models, sessions, storage, uploads, and Azure OpenAI, plus how to monitor usage, avoid throttling, and configure timeouts and throughput. |
+| Security | L216-L274 | Securing Foundry agents and tools: identity/RBAC, Entra auth and consent, network/isolation, egress controls, Azure Policy governance, safety guardrails, and data privacy/compliance. |
+| Configuration | L275-L404 | Configuring Foundry agents, voice/coding tools, networking, security, monitoring, evaluations, and model routing—plus Azure/OpenAI, telephony, storage, and cost-control setup. |
+| Integrations & Coding Patterns | [integrations.md](integrations.md) | Patterns and APIs for integrating Foundry agents, models, voice, telephony, MCP tools, LangChain/LangGraph, Azure OpenAI, and REST endpoints into apps and external systems. |
+| Deployment | [deployment.md](deployment.md) | Deploying and operating Foundry agents/models: azd/Terraform/Bicep setup, CI/CD, networking, resilience/recovery, region planning, and hosting custom/open-source/voice/LangGraph models. |
 
 ### Troubleshooting
 | Topic | URL |
 |-------|-----|
 | Diagnose Foundry hosted agent projects with azd agent doctor | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/agent-doctor |
-| Inspect local Foundry agents with Agent Inspector | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/agent-inspector |
+| Inspect and debug local Foundry agents with Agent Inspector | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/agent-inspector |
 | Troubleshoot Microsoft Foundry hosted agents with azd | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/debug-hosted-agent |
 | Monitor and debug Foundry hosted agent logs with azd | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/monitor-hosted-agent-logs |
 | Manage and troubleshoot Foundry Browser automation tool | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/browser-automation-manage-troubleshoot |
 | Troubleshoot Foundry hosted agent network egress decisions | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/troubleshoot-hosted-agent-egress |
 | Troubleshoot hosted agent VNet connectivity in Foundry | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/troubleshoot-hosted-agent-networking |
-| Troubleshoot Foundry hosted agents on BYO-AKS | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/troubleshoot-hosted-agent-own-aks |
+| Troubleshoot Foundry hosted agents on AKS | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/troubleshoot-hosted-agent-own-aks |
 | Troubleshoot publishing Foundry agents to Copilot and Teams | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/troubleshoot-publish-copilot |
 | Resolve authorization errors for Foundry agents in Copilot | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/troubleshoot-publish-copilot-authorization |
 | Troubleshoot Programmed Training issues in Foundry | https://learn.microsoft.com/en-us/azure/foundry/fine-tuning/programmed-training/troubleshoot |
@@ -81,7 +81,6 @@ This skill requires **network access** to fetch documentation content:
 | Monitor and evaluate Foundry voice-based agents | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/voice-agent-observability |
 | Add human-in-the-loop pauses to Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/add-human-in-the-loop |
 | Manage durable task state for long-running Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/manage-task-state |
-| Plan and operate BYO-AKS capacity for Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/operate-hosted-agent-own-aks |
 | Reduce container startup latency for Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/optimize-hosted-agent-latency |
 | Optimize instructions and greetings for voice agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/optimize-voice-agent-instructions |
 | Implement crash recovery for long-running Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/recover-long-running-work |
@@ -111,9 +110,10 @@ This skill requires **network access** to fetch documentation content:
 | Plan migration to Foundry Agent Service | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate |
 | Decide and migrate to new Foundry agent model | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-agent-applications |
 | Migrate Voice Live integrations to Foundry voice agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-from-voice-live |
-| Migrate Foundry hosted agents from initial preview to latest | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-hosted-agent-preview |
+| Migrate Foundry hosted agents from preview to latest backend | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-hosted-agent-preview |
+| Plan and operate Foundry hosted agents on AKS | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/operate-hosted-agent-own-aks |
 | Migrate from Fabric data agent to Fabric IQ | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/fabric |
-| Choose the right web grounding tool for Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/web-overview |
+| Choose web grounding tools for Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/web-overview |
 | Choose Microsoft Foundry billing models and offers | https://learn.microsoft.com/en-us/azure/foundry/concepts/billing-concepts |
 | Choose the right custom evaluator type in Foundry | https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/custom-evaluators |
 | Select and use other custom evaluator types in Foundry | https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/other-custom-evaluators |
@@ -134,8 +134,10 @@ This skill requires **network access** to fetch documentation content:
 | Plan and execute model migration in Microsoft Foundry | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/model-migration |
 | Manage model versioning and upgrade policies in Foundry | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/model-versions |
 | Choose and manage model version policies in Foundry Gov | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/model-versions-gov |
-| Choose Azure Government Foundry models by region and type | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-gov |
+| Choose partner and community Foundry models | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners |
+| Select Azure Government Foundry models by region | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-gov |
 | Migrate applications from GitHub Models to Foundry | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/quickstart-github-models |
+| Compare Baseten model deployments and regions in Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/baseten/baseten-model-catalog |
 | Use Foundry model leaderboard for selection | https://learn.microsoft.com/en-us/azure/foundry/how-to/benchmark-model-in-catalog |
 | Choose Microsoft Foundry SDKs and endpoints | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/sdk-overview |
 | Select healthcare AI models in Foundry for imaging workflows | https://learn.microsoft.com/en-us/azure/foundry/how-to/healthcare-ai/healthcare-ai-models |
@@ -143,7 +145,9 @@ This skill requires **network access** to fetch documentation content:
 | Plan migration from Foundry classic to current portal | https://learn.microsoft.com/en-us/azure/foundry/how-to/navigate-from-classic |
 | Upgrade Azure OpenAI resources to Microsoft Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/upgrade-azure-openai |
 | Choose content streaming mode for Azure OpenAI | https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-streaming |
+| Use Foundry model retirement schedule for migration | https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule |
 | Use Azure Government model retirement schedule for migrations | https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule-gov |
+| Plan around Foundry model lifecycle and support | https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements |
 | Plan for Foundry model lifecycle in Azure Government | https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements-gov |
 | Enable and evaluate priority processing in Foundry | https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/priority-processing |
 | Decide when to use Azure OpenAI prompt transformation | https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-transformation |
@@ -160,8 +164,7 @@ This skill requires **network access** to fetch documentation content:
 | Design VNet architecture for Foundry Agent Service | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agents-networking-deep-dive |
 | Understand azd-scaffolded infrastructure for Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/cli-infrastructure |
 | Run Foundry hosted agents on your own AKS cluster | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-own-aks |
-| Architecture and resource model for Foundry agents on customer AKS | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-own-aks-architecture-resources |
-| Use hosted agents for containerized AI workloads | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents |
+| Understand Foundry hosted agents on BYO AKS | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-own-aks-architecture-resources |
 | Use routines to trigger Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/routines |
 | Choose agents, conversations, and responses in Foundry | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components |
 | Set up standard agent resources with data isolation | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/standard-agent-setup |
@@ -184,14 +187,15 @@ This skill requires **network access** to fetch documentation content:
 | Run exec commands in Foundry hosted agent sessions | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/exec-hosted-agent-session |
 | Meet AKS and Azure prerequisites for Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/hosted-agent-own-aks-prerequisites |
 | View and manage Foundry hosted agents and versions | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/manage-hosted-agent |
-| Create and manage Foundry hosted agent sessions | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/manage-hosted-sessions |
+| Manage Foundry hosted agent sessions and timeouts | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/manage-hosted-sessions |
 | Use function calling tools with run expiration limits | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/function-calling |
+| Understand BYOW limits on Foundry managed compute | https://learn.microsoft.com/en-us/azure/foundry/concepts/custom-weights-managed-compute |
 | Evaluation rate limits, regions, and enterprise options | https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-regions-limits-virtual-network |
 | Understand Claude model quotas and rate limits in Foundry | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-quotas-limits |
 | Model availability and deployment options for Foundry Models | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure |
 | Deploy and use Grok 4.7 models in Foundry | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-grok |
-| Reference quotas and limits for Foundry Models | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/quotas-limits |
-| Compare Baseten model catalog and regions in Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/baseten/baseten-model-catalog |
+| Reference quotas and limits for Foundry models | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/quotas-limits |
+| Manage Baseten quotas and rate limits in Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/baseten/enable-and-deploy-models |
 | Compare Fireworks model catalog, deployments, and regions | https://learn.microsoft.com/en-us/azure/foundry/how-to/fireworks/fireworks-model-catalog |
 | Understand Fireworks quotas and adaptive rate limits in Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/fireworks/fireworks-quota |
 | Fine-tune CxrReportGen Premium with quotas | https://learn.microsoft.com/en-us/azure/foundry/how-to/healthcare-ai/fine-tune-cxrreportgen-premium |
@@ -217,17 +221,18 @@ This skill requires **network access** to fetch documentation content:
 | Understand agent identity and RBAC in Foundry | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-identity |
 | Choose authentication methods for A2A tools in Foundry | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-to-agent-authentication |
 | Manage Entra consent for delegated agent access | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/entra-delegated-access-consent |
-| Reference required permissions for Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-permissions |
+| Reference hosted agent permissions and RBAC in Foundry | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-permissions |
+| Use Foundry hosted-agent token service for downstream access | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-token-service |
 | Select user delegation options for agent tools | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/user-delegation |
 | Attach Responsible AI and egress guardrails to Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/add-hosted-agent-guardrails |
 | Publish and secure Microsoft Foundry agent applications | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/agent-applications |
 | Set up endpoint authorization for Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/configure-agent-endpoint-authorization |
 | Configure secretRef-backed egress headers for Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/configure-hosted-agent-secret-references |
 | Configure user delegation for Foundry tools | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/configure-user-delegation |
-| Govern Foundry agent egress with Azure Policy initiatives | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/govern-hosted-agent-egress-azure-policy |
+| Govern Foundry hosted agent egress with Azure Policy | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/govern-hosted-agent-egress-azure-policy |
 | Assign Agent 365 observability app role in Entra | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/grant-agent-365-permissions |
 | Isolate Microsoft Foundry hosted agent sessions per user | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/isolate-sessions-per-user |
-| Configure authentication for MCP servers in Foundry | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/mcp-authentication |
+| Configure MCP server authentication for Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/mcp-authentication |
 | Multiplex users safely in Foundry agent sessions | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/multiplex-session-users |
 | Trust private certificate authorities in Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/private-certificate-authority |
 | Connect Foundry hosted agents to external private registries | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/private-registry-connections |
@@ -235,7 +240,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure toolbox authentication and identity passthrough | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/tool-authentication |
 | Map elevated roles to Foundry admin tasks | https://learn.microsoft.com/en-us/azure/foundry/concepts/administrator-guide |
 | Configure authentication and RBAC for Microsoft Foundry | https://learn.microsoft.com/en-us/azure/foundry/concepts/authentication-authorization-foundry |
-| Assign roles for Foundry cost data and controls | https://learn.microsoft.com/en-us/azure/foundry/concepts/cost-management-permissions |
+| Assign Foundry roles for cost data and controls | https://learn.microsoft.com/en-us/azure/foundry/concepts/cost-management-permissions |
 | Use customer-managed keys to encrypt Foundry data | https://learn.microsoft.com/en-us/azure/foundry/concepts/customer-managed-keys |
 | Configure virtual network isolation for Foundry evaluation | https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-virtual-network |
 | Configure RBAC roles and scopes for Microsoft Foundry | https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry |
@@ -250,14 +255,14 @@ This skill requires **network access** to fetch documentation content:
 | Review Baseten on Foundry privacy and compliance terms | https://learn.microsoft.com/en-us/azure/foundry/how-to/baseten/privacy-compliance-faq |
 | Create custom Azure Policies for Foundry governance | https://learn.microsoft.com/en-us/azure/foundry/how-to/custom-policy-definition |
 | Apply Foundry Content Safety middleware in LangChain | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-middleware |
-| Restrict preview features in Microsoft Foundry environments | https://learn.microsoft.com/en-us/azure/foundry/how-to/disable-preview-features |
+| Restrict and disable preview features in Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/disable-preview-features |
 | Use built-in policies to govern model deployment | https://learn.microsoft.com/en-us/azure/foundry/how-to/model-deployment-policy |
 | Govern model router deployments with Azure Policy | https://learn.microsoft.com/en-us/azure/foundry/how-to/model-router-policy |
 | Apply security and governance to Foundry MCP Server tools | https://learn.microsoft.com/en-us/azure/foundry/mcp/security-best-practices |
 | Control and govern trace data collection in Foundry | https://learn.microsoft.com/en-us/azure/foundry/observability/concepts/trace-data |
 | Assign Foundry evaluation roles and permissions | https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluation-permissions |
-| Configure Entra-based trace ingestion for Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-ingestion-entra-authentication |
-| Restrict access to sensitive content in Foundry traces | https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/traces-sensitive-content |
+| Set up Entra-based trace ingestion security for Foundry | https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-ingestion-entra-authentication |
+| Protect sensitive AI trace data in Microsoft Foundry | https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/traces-sensitive-content |
 | Design safety system messages for Azure OpenAI in Foundry | https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/system-message |
 | Apply safety evaluation to fine-tuned models | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/fine-tuning-safety-evaluation |
 | Create hosted agent sessions with version and ownership enforcement | https://learn.microsoft.com/en-us/azure/foundry/reference/rest/agents-create-session |
@@ -271,9 +276,9 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Use agent.yaml schema to define Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-yaml-reference |
-| Configure hosted agents with azd azure.yaml reference | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference |
+| Configure hosted agents with azure.yaml in Azure Developer CLI | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/azure-yaml-reference |
 | Configure capability hosts for Foundry Agent Service | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/capability-hosts |
-| Implement the hosted agent runtime contract in Foundry | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-contract |
+| Meet the runtime contract for Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-contract |
 | Configure speech and language models for voice agents | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/voice-agent-models |
 | Set up Foundry Agent Service environment and roles | https://learn.microsoft.com/en-us/azure/foundry/agents/environment-setup |
 | Author azure.yaml configuration for Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/author-azure-yaml |
@@ -306,7 +311,6 @@ This skill requires **network access** to fetch documentation content:
 | Configure structured inputs for Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/structured-inputs |
 | Configure custom code interpreter via Dynamic Sessions | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/custom-code-interpreter |
 | Monitor toolbox usage with Foundry Monitor dashboard | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/monitor-toolbox |
-| Author, version, and attach skills to Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/skills |
 | Attach skills to shell tool workflows in Foundry | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/skills-shell-tool |
 | Create and manage toolboxes for hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/toolbox |
 | Configure and manage toolboxes for Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/toolbox |
@@ -318,7 +322,6 @@ This skill requires **network access** to fetch documentation content:
 | Configure delegate subagents in voice-based agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-delegate-subagent-voice-agent |
 | Configure inline subagents for Foundry voice agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-inline-subagent-voice-agent |
 | Automate Foundry agents with routines and triggers | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-routines |
-| Configure Copilot harness tools and skills securely | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-tools-skills-copilot-harness |
 | Configure Foundry Agent Service to use your own Azure resources | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-your-own-resources |
 | Configure outbound calls and campaigns for voice agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/voice-agent-outbound-calls |
 | Configure system tools for Foundry voice agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/voice-agent-system-tools |
@@ -338,11 +341,10 @@ This skill requires **network access** to fetch documentation content:
 | Configure guardrails and controls in Microsoft Foundry | https://learn.microsoft.com/en-us/azure/foundry/guardrails/how-to-create-guardrails |
 | Connect Microsoft Foundry to customer-managed storage | https://learn.microsoft.com/en-us/azure/foundry/how-to/bring-your-own-azure-storage-foundry |
 | Configure BYOS storage for Foundry Speech and Language | https://learn.microsoft.com/en-us/azure/foundry/how-to/bring-your-own-azure-storage-speech-language-services |
-| Configure private endpoints for Microsoft Foundry isolation | https://learn.microsoft.com/en-us/azure/foundry/how-to/configure-private-link |
+| Configure private endpoints for Microsoft Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/configure-private-link |
 | Add and configure connections in Microsoft Foundry projects | https://learn.microsoft.com/en-us/azure/foundry/how-to/connections-add |
-| Configure and manage Microsoft Foundry cost controls | https://learn.microsoft.com/en-us/azure/foundry/how-to/create-cost-controls |
+| Configure and manage Foundry cost control policies | https://learn.microsoft.com/en-us/azure/foundry/how-to/create-cost-controls |
 | Create and manage prompt agents with VS Code Toolkit | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/create-prompt-agent-visual-studio-code |
-| Prepare a development environment for Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/install-cli-sdk |
 | Enable diagnostic logging for Microsoft Foundry resources | https://learn.microsoft.com/en-us/azure/foundry/how-to/diagnostic-logging |
 | Run evaluations from Microsoft Foundry portal | https://learn.microsoft.com/en-us/azure/foundry/how-to/evaluate-generative-ai-app |
 | View and analyze evaluation results in Foundry portal | https://learn.microsoft.com/en-us/azure/foundry/how-to/evaluate-results |
@@ -359,7 +361,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure end user feedback logging with OpenTelemetry | https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/log-end-user-feedback |
 | Set up project-level monitoring for Foundry agents and models | https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/monitor-project |
 | Analyze agent traces with Trace Replay in Foundry | https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-replay |
-| Set up tracing for AI agents with Application Insights | https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup |
+| Configure tracing for Microsoft Foundry AI agents | https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup |
 | Configure and use Azure OpenAI v1 API in Foundry | https://learn.microsoft.com/en-us/azure/foundry/openai/api-version-lifecycle |
 | Use model router API endpoints, fields, and errors | https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router-reference |
 | Configure GPT-Live events and session settings | https://learn.microsoft.com/en-us/azure/foundry/openai/gpt-live-reference |

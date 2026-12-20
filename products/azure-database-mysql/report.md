@@ -54,9 +54,9 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 - **Unclassified**: 53
 
 ### Incremental Update
-- **New Pages**: 3
-- **Updated Pages**: 7
-- **Unchanged**: 161
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 171
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-database-mysql/azure-database-mysql.csv`
 
@@ -76,29 +76,6 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | *(Unclassified)* | 53 | 31.0% |
 
 ## Changes
-
-### New Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage)
-- [Premium file share](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage-premium-file-share)
-- [Premium SSD v2](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage-premium-ssd-v2)
-
-### Updated Pages
-
-- [FAQ](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026)
-  - Updated: 2026-11-03T12:03:00.000Z → 2026-11-18T07:10:00.000Z
-- [Application development best practices](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026)
-  - Updated: 2026-11-03T12:03:00.000Z → 2026-11-18T07:10:00.000Z
-- [Azure portal](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-manage-server-portal)
-  - Updated: 2025-05-20T22:01:00.000Z → 2026-11-18T07:10:00.000Z
-- [Configure data-in replication](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-data-in-replication)
-  - Updated: 2026-01-08T06:04:00.000Z → 2026-12-04T12:05:00.000Z
-- [2026](https://learn.microsoft.com/en-us/azure/mysql/whats-new/whats-new-2026)
-  - Updated: 2026-11-03T12:03:00.000Z → 2026-11-18T07:10:00.000Z
-- [2026](https://learn.microsoft.com/en-us/azure/mysql/release-notes/release-notes-2026)
-  - Updated: 2026-09-15T17:06:00.000Z → 2026-11-19T07:05:00.000Z
-- [Servers](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concept-servers)
-  - Updated: 2024-12-02T23:02:00.000Z → 2026-11-18T07:10:00.000Z
 
 ## Classified Pages
 

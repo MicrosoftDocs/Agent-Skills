@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-09-13'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: 'Configuring Azure Load Balancer behavior: backend pools (incl. cross-subscription),
     rules/NAT, health probes, SNAT outbound, IPv6 DHCPv6, portal settings, and monitoring/metrics/logs.'
@@ -17,8 +17,8 @@ category_descriptions:
   best-practices: Designing and deploying Azure Load Balancer and VM scale set architectures
     for reliability, performance, scaling, health probes, and high availability best
     practices.
-  limits-quotas: Limits, behaviors, and configuration of Load Balancer TCP idle timeouts,
-    TCP resets, and outbound SNAT connection quotas for inbound and outbound traffic.
+  limits-quotas: Load Balancer capacity limits, connection/idle timeout and TCP reset
+    behavior, and configuring outbound SNAT limits and constraints for TCP/UDP traffic
   troubleshooting: 'Diagnosing and fixing Azure Load Balancer issues: health event
     logs, monitoring/alerts, connectivity problems, and testing public frontend reachability.'
   security: 'Security guidance for Azure Load Balancer: hardening, access controls,
@@ -26,14 +26,14 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Load Balancer development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when configuring backend pools/rules, SNAT/outbound, dual-stack IPv4/IPv6, health
-  probes, or LB metrics/APIs, and other Azure Load Balancer related development tasks.
-  Not for Azure Application Gateway (use azure-application-gateway), Azure Front Door
-  (use azure-front-door), Azure Traffic Manager (use azure-traffic-manager), Azure
-  Virtual Network (use azure-virtual-network).
-use_when: Use when configuring backend pools/rules, SNAT/outbound, dual-stack IPv4/IPv6,
-  health probes, or LB metrics/APIs, and other Azure Load Balancer related development
-  tasks.
+  Use when configuring backend pools/NAT rules, health probes, SNAT outbound, dual-stack
+  IPv4/IPv6, or DDoS protection, and other Azure Load Balancer related development
+  tasks. Not for Azure Application Gateway (use azure-application-gateway), Azure
+  Front Door (use azure-front-door), Azure Traffic Manager (use azure-traffic-manager),
+  Azure Virtual Network (use azure-virtual-network).
+use_when: Use when configuring backend pools/NAT rules, health probes, SNAT outbound,
+  dual-stack IPv4/IPv6, or DDoS protection, and other Azure Load Balancer related
+  development tasks.
 confusable_not_for: Not for Azure Application Gateway (use azure-application-gateway),
   Azure Front Door (use azure-front-door), Azure Traffic Manager (use azure-traffic-manager),
   Azure Virtual Network (use azure-virtual-network).
@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 87
+- **Updated Pages**: 1
+- **Unchanged**: 86
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-load-balancer/azure-load-balancer.csv`
 
@@ -72,6 +72,11 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 
 ## Changes
 
+### Updated Pages
+
+- [FAQ](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-faqs)
+  - Updated: 2026-04-14T22:21:00.000Z → 2026-12-16T23:17:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
@@ -81,7 +86,7 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 | [Load Balancer Health Event Logs](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-health-event-logs) | troubleshooting | 0.80 | Explicitly about health event logs, including severity definitions, event types, and publishing frequency. This is a symptom→event→meaning mapping for a specific log category (LoadBalancerHealthEvent), which is product-specific troubleshooting information. |
 | [Load balancer best practices](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-best-practices) | best-practices | 0.80 | The page explicitly focuses on best practices for deploying and configuring Azure Load Balancer, derived from platform experience and customer scenarios. These are product-specific DO/DON'T recommendations and configuration guidance that go beyond generic load balancing theory, fitting the best-practices sub-skill. While the summary doesn’t show exact numbers, such pages typically include concrete Azure-specific recommendations and gotchas. |
 | [Configuring outbound rules](https://learn.microsoft.com/en-us/azure/load-balancer/outbound-rules) | limits-quotas | 0.78 | Outbound rules documentation for Azure Load Balancer includes expert-level details such as SNAT port allocation behavior, idle timeout values, and how these limits change based on configuration. These are product-specific numeric constraints and tuning parameters that go beyond generic knowledge, fitting the limits-quotas category. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-faqs) | limits-quotas | 0.78 | FAQ includes product-specific behaviors and several concrete limits (for example SNAT port counts, timeout durations, and other numeric constraints) that qualify as expert knowledge beyond generic concepts, fitting the limits-quotas category best. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-faqs) | limits-quotas | 0.78 | The FAQ includes product-specific numeric limits and behavioral constraints that an LLM is unlikely to know from training, such as maximum number of backend pool instances, rules per load balancer, supported port ranges, SNAT port allocations, and specific timeout values for TCP/UDP and idle timeouts. These are expressed as exact numbers and units and describe how limits differ by scenario (e.g., outbound vs inbound, basic vs standard), matching the limits-quotas criteria. |
 | [Manage admin state](https://learn.microsoft.com/en-us/azure/load-balancer/manage-admin-state-how-to) | configuration | 0.75 | Describes Admin State feature with specific values (Up, Down, None) and how to set/update/remove via portal/CLI/PowerShell; clearly a product-specific configuration option. |
 | [Health probes](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-custom-probe-overview) | configuration | 0.74 | Health probe overview pages for Azure Load Balancer typically include detailed probe properties (e.g., interval, unhealthy threshold, protocol, port, path) and SKU-specific behavior/comparison tables. These are concrete, product-specific configuration options rather than just conceptual explanations, and they often differ by SKU, which qualifies as expert configuration knowledge. |
 | [Portal settings](https://learn.microsoft.com/en-us/azure/load-balancer/manage) | configuration | 0.72 | The page explains individual Azure Load Balancer settings and how to choose the right configuration, which implies detailed, product-specific configuration options and parameters rather than just conceptual overview. This aligns with the configuration sub-skill type. |

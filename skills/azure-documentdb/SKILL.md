@@ -1,9 +1,9 @@
 ---
 name: azure-documentdb
-description: Expert knowledge for Azure DocumentDB development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using MongoDB APIs, Data API, search/vector indexes, Spark integration, or HA/sharded clusters, and other Azure DocumentDB related development tasks. Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table Storage (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance).
+description: Expert knowledge for Azure DocumentDB development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using MongoDB APIs, search/vector indexes, Data API, change streams, or Spark with Azure DocumentDB, and other Azure DocumentDB related development tasks. Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table Storage (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure DocumentDB Skill
@@ -24,9 +24,9 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L37-L46 | Diagnosing and fixing DocumentDB issues: CMK encryption, query performance (explain), connectivity/migration networking, replication problems, and Apache Spark integration errors. |
-| Best Practices | L47-L60 | Indexing, replication, HA, and performance tuning for DocumentDB: background/ordered indexes, cross-region setup, Spark integration, query optimization, and MongoDB migration best practices. |
-| Decision Making | L61-L82 | Guidance on choosing Azure DocumentDB vs other MongoDB services, planning migrations, cross-region failover, pricing, and selecting optimal vector index/search and Spark options. |
+| Troubleshooting | L37-L46 | Diagnosing and fixing DocumentDB issues: CMK encryption, query performance (explain), connectivity and migration networking, replication problems, and Apache Spark integration errors. |
+| Best Practices | L47-L59 | Indexing, replication, HA, and performance tuning for DocumentDB: background/ordered indexes, cross-region setup, Spark integration, query optimization, and MongoDB migration best practices. |
+| Decision Making | L60-L82 | Guides for choosing Azure DocumentDB vs other MongoDB services, planning and executing migrations, cross-region failover, pricing trade-offs, and selecting vector index/search and Spark options. |
 | Architecture & Design Patterns | L83-L92 | Patterns for scaling, HA/DR, sharding, multi‑cloud setups, and building Go/TypeScript AI agents (including autonomous travel) on Azure DocumentDB. |
 | Limits & Quotas | L93-L107 | Limits, quotas, and configuration constraints for DocumentDB: storage/compute tiers, free tier caps, indexing/text index limits, document size/batch limits, cluster/service boundaries, and feature rollout info. |
 | Security | L108-L120 | Securing DocumentDB clusters: encryption at rest, customer-managed keys, RBAC/native users, Entra ID auth, firewall rules, Private Link, and public network access controls. |
@@ -40,7 +40,7 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot CMK encryption issues in Azure DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/how-to-database-encryption-troubleshoot |
 | Diagnose query performance using explain() in DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/how-to-read-explain-output |
 | Troubleshoot Azure DocumentDB connectivity and service errors | https://learn.microsoft.com/en-us/azure/documentdb/troubleshoot-common-issues |
-| Troubleshoot network connectivity for DocumentDB migrations | https://learn.microsoft.com/en-us/azure/documentdb/troubleshoot-connectivity |
+| Diagnose network connectivity issues in Azure DocumentDB migrations | https://learn.microsoft.com/en-us/azure/documentdb/troubleshoot-connectivity |
 | Troubleshoot Azure DocumentDB replication issues | https://learn.microsoft.com/en-us/azure/documentdb/troubleshoot-replication |
 | Troubleshoot Apache Spark integrations with Azure DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/troubleshoot-spark |
 
@@ -55,7 +55,6 @@ This skill requires **network access** to fetch documentation content:
 | Migrate safely to ordered indexes in Azure DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/how-to-migrate-ordered-indexes |
 | Parallelize reads of unsharded Azure DocumentDB collections with Spark | https://learn.microsoft.com/en-us/azure/documentdb/how-to-parallelize-reads-with-spark |
 | Optimize Azure DocumentDB queries with Index Advisor | https://learn.microsoft.com/en-us/azure/documentdb/index-advisor |
-| Apply best practices for MongoDB to Azure DocumentDB migrations | https://learn.microsoft.com/en-us/azure/documentdb/migration-options |
 | Optimize Apache Spark batch workloads for Azure DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/spark-best-practices |
 
 ### Decision Making
@@ -71,7 +70,8 @@ This skill requires **network access** to fetch documentation content:
 | Plan migration from MongoDB Atlas to Azure DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/migrate-from-mongodb-atlas |
 | Select approaches to migrate or copy Azure DocumentDB clusters | https://learn.microsoft.com/en-us/azure/documentdb/migrate-or-copy-cluster |
 | Decide and plan migration from self-hosted MongoDB to Azure DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/migrate-self-hosted-mongodb |
-| Choose migration connectivity scenarios for Azure DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/migration-scenarios |
+| Choose and plan MongoDB to Azure DocumentDB migrations | https://learn.microsoft.com/en-us/azure/documentdb/migration-options |
+| Select connectivity scenarios for Azure DocumentDB migrations | https://learn.microsoft.com/en-us/azure/documentdb/migration-scenarios |
 | Understand Azure DocumentDB pricing and cost trade-offs | https://learn.microsoft.com/en-us/azure/documentdb/pricing-explained |
 | Evaluate vector search algorithms with .NET | https://learn.microsoft.com/en-us/azure/documentdb/quickstart-dotnet-select-algorithm |
 | Compare vector index options in Go on DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/quickstart-go-select-algorithm |

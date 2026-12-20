@@ -1,12 +1,9 @@
 ---
-generated_at: '2026-11-08'
+generated_at: '2026-12-20'
 category_descriptions:
   best-practices: 'Guidance on Agile/Scrum best practices in Azure Boards: work item
     management, scalable product and sprint planning, process customization, and querying
     for workflow/board changes.'
-  integrations: Connecting Azure Boards to Excel, GitHub, Copilot, Slack, and Teams,
-    plus using WIQL—covering bulk edits, status badges, artifact linking, chat integrations,
-    and query syntax.
   troubleshooting: 'Diagnosing and fixing Azure Boards issues: Office integration
     errors, backlog hierarchy/nesting and reordering problems, and common query failures
     or unexpected results.'
@@ -15,6 +12,9 @@ category_descriptions:
     your project.
   security: 'Managing Azure Boards security: default permissions, configuring query/folder
     access, and setting access controls and policies for teams and users.'
+  integrations: Integrating Azure Boards with GitHub, Copilot, Slack, Teams, adding
+    status badges, linking code artifacts, and writing WIQL queries for advanced work
+    item filtering.
   configuration: 'Configuring Azure Boards: work item fields and processes (Agile/Scrum/CMMI),
     bug/risk tracking, code review/feedback fields, query fields/macros, charts, and
     GitHub Enterprise integration.'
@@ -23,12 +23,12 @@ category_descriptions:
     and best practices.
 skill_description: Expert knowledge for Azure Boards development including troubleshooting,
   best practices, decision making, limits & quotas, security, configuration, and integrations
-  & coding patterns. Use when managing work items, WIQL queries, Excel/GitHub integrations,
-  Teams/Slack links, or test/attachment limits, and other Azure Boards related development
+  & coding patterns. Use when managing work items, queries/WIQL, process templates,
+  GitHub integration, or board/backlog setup, and other Azure Boards related development
   tasks. Not for Azure DevOps (use azure-devops), Azure Pipelines (use azure-pipelines),
   Azure Test Plans (use azure-test-plans), Azure Repos (use azure-repos).
-use_when: Use when managing work items, WIQL queries, Excel/GitHub integrations, Teams/Slack
-  links, or test/attachment limits, and other Azure Boards related development tasks.
+use_when: Use when managing work items, queries/WIQL, process templates, GitHub integration,
+  or board/backlog setup, and other Azure Boards related development tasks.
 confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (use
   azure-pipelines), Azure Test Plans (use azure-test-plans), Azure Repos (use azure-repos).
 ---
@@ -39,14 +39,14 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 - **Total Pages**: 124
 - **Fetched**: 124
 - **Fetch Failed**: 0
-- **Classified**: 34
-- **Unclassified**: 90
+- **Classified**: 33
+- **Unclassified**: 91
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 124
-- **Deleted Pages**: 0
+- **New Pages**: 2
+- **Updated Pages**: 1
+- **Unchanged**: 121
+- **Deleted Pages**: 2
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-boards/azure-boards.csv`
 
 ## Classification Statistics
@@ -56,13 +56,28 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | best-practices | 7 | 5.6% |
 | configuration | 7 | 5.6% |
 | decision-making | 3 | 2.4% |
-| integrations | 8 | 6.5% |
+| integrations | 7 | 5.6% |
 | limits-quotas | 1 | 0.8% |
 | security | 3 | 2.4% |
 | troubleshooting | 5 | 4.0% |
-| *(Unclassified)* | 90 | 72.6% |
+| *(Unclassified)* | 91 | 73.4% |
 
 ## Changes
+
+### New Pages
+
+- [Bulk add or modify (Excel Plugin)](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/office/bulk-add-modify-work-items-excel?view=azure-devops)
+- [Bulk import or update](https://learn.microsoft.com/en-us/azure/devops/boards/queries/import-work-items-from-csv?view=azure-devops)
+
+### Updated Pages
+
+- [Connect Azure Boards (cloud)](https://learn.microsoft.com/en-us/azure/devops/boards/github/connect-to-github?view=azure-devops)
+  - Updated: 2026-09-15T08:00:00.000Z → 2026-12-16T08:00:00.000Z
+
+### Deleted Pages
+
+- ~~Bulk add or modify  (Excel)~~ (https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/office/bulk-add-modify-work-items-excel?view=azure-devops)
+- ~~Bulk import or update  (CSV)~~ (https://learn.microsoft.com/en-us/azure/devops/boards/queries/import-work-items-from-csv?view=azure-devops)
 
 ## Classified Pages
 
@@ -78,7 +93,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Azure Boards with Teams](https://learn.microsoft.com/en-us/azure/devops/boards/integrations/boards-teams?view=azure-devops) | integrations | 0.70 | Covers Azure Boards/Azure DevOps apps for Teams; includes product-specific integration behaviors and configuration steps beyond generic Teams usage. |
 | [Best practices for Agile project management](https://learn.microsoft.com/en-us/azure/devops/boards/best-practices-agile-project-management?view=azure-devops) | best-practices | 0.70 | Contains Azure Boards–specific recommendations on configuring teams, boards, backlogs, iterations, and Delivery Plans. Guidance is concrete and product-specific (how to structure work, use features effectively), going beyond generic Agile theory. |
 | [Bugs, issues, & risks fields](https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/cmmi/guidance-bugs-issues-risks-field-reference-cmmi?view=azure-devops) | configuration | 0.70 | Described as listing fields that track bugs, issues, and risks for the CMMI process template. This is a product-specific field reference (names, meanings, likely types) that functions as configuration metadata. |
-| [Connect Azure Boards (cloud)](https://learn.microsoft.com/en-us/azure/devops/boards/github/connect-to-github?view=azure-devops) | integrations | 0.70 | Page provides product-specific integration details for connecting Azure Boards/Azure DevOps to GitHub, including required configuration steps and settings unique to this integration, which go beyond generic knowledge. |
+| [Connect Azure Boards (cloud)](https://learn.microsoft.com/en-us/azure/devops/boards/github/connect-to-github?view=azure-devops) | integrations | 0.70 | The page describes product-specific integration between Azure Boards/Azure DevOps and GitHub, including how commits and pull requests link to work items. This is a concrete, service-specific integration pattern rather than a generic tutorial, and includes configuration details unique to Azure Boards–GitHub connectivity. |
 | [Fix reordering and nesting issues](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/resolve-backlog-reorder-issues?view=azure-devops) | troubleshooting | 0.70 | Article is explicitly about resolving specific reordering and nesting issues and error messages in Azure Boards, mapping symptoms (hierarchy issues, errors) to causes (invalid link types) and resolutions, which fits the troubleshooting sub-skill. |
 | [Office integration issues](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/office/tfs-office-integration-issues?view=azure-devops) | troubleshooting | 0.70 | Page explicitly focuses on resolving common integration issues; such docs typically map specific Office/Azure DevOps integration errors and symptoms to causes and resolutions, which is product-specific troubleshooting knowledge. |
 | [Query FAQs](https://learn.microsoft.com/en-us/azure/devops/boards/queries/query-faqs?view=azure-devops) | troubleshooting | 0.70 | A query FAQ for Azure Boards typically includes product-specific behaviors and edge cases for work item queries (for example, how certain fields can or can't be queried, limitations of query operators, and explanations of unexpected query results). These are organized around common user questions and resolutions, which aligns with troubleshooting. The content is not just conceptual; it addresses concrete, Azure DevOps–specific query issues that an LLM is unlikely to know from training. |
@@ -89,7 +104,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Set query permissions (Security)](https://learn.microsoft.com/en-us/azure/devops/boards/queries/set-query-permissions?view=azure-devops) | security | 0.70 | Describes setting permissions on queries and folders; such pages typically list specific permission names/RBAC actions and scopes unique to Azure DevOps, which qualifies as product-specific security/authorization configuration. |
 | [Use GitHub Copilot](https://learn.microsoft.com/en-us/azure/devops/boards/github/work-item-integration-github-copilot?view=azure-devops) | integrations | 0.70 | Describes a specific integration between GitHub Copilot and Azure Boards, including requirements (GitHub repos, GitHub App auth, no Azure Repos support) and product-specific behavior for creating branches and draft PRs from work items. |
 | [Work item field index](https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/work-item-field?view=azure-devops) | configuration | 0.70 | Described as an index of default and system work item fields for Agile and Scrum processes. This is effectively a configuration reference of field names, types, and usage that is product-specific and unlikely to be fully captured in training data. |
-| [Bulk add or modify  (Excel)](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/office/bulk-add-modify-work-items-excel?view=azure-devops) | integrations | 0.65 | Contains product-specific details about the Azure DevOps Office integration add-in, how it interacts with Azure Boards work items, and specific behaviors/steps for bulk import/update that go beyond generic knowledge. Focused on a concrete integration pattern between Azure DevOps and Excel, including constraints and usage nuances. |
 | [Configure & customize boards](https://learn.microsoft.com/en-us/azure/devops/boards/configure-customize?view=azure-devops) | best-practices | 0.65 | Article describes recommended tasks and considerations for configuring area/iteration structures, WITs, workflows, and board behavior. This is product-specific guidance on how to organize and customize Azure Boards, fitting best-practices. While not numeric, it provides concrete, Azure Boards–specific recommendations beyond generic concepts. |
 | [Connect Azure Boards (on-premises)](https://learn.microsoft.com/en-us/azure/devops/boards/github/connect-on-premises-to-github?view=azure-devops-server) | configuration | 0.65 | On-premises integration with GitHub Enterprise Server usually requires specific configuration parameters and constraints unique to this product combination. |
 | [Example query charts](https://learn.microsoft.com/en-us/azure/devops/boards/queries/example-query-charts?view=azure-devops) | configuration | 0.65 | Provides ready-to-use query chart examples including query clauses and chart configuration; this is concrete configuration guidance (fields, filters, chart settings) specific to Azure Boards, fitting the configuration sub-skill. |
@@ -117,7 +131,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [About work items](https://learn.microsoft.com/en-us/azure/devops/boards/work-items/about-work-items?view=azure-devops) | 0.30 | Explains what work items are and their role in Azure Boards. This is a conceptual description of entities and usage, without detailed configuration parameters, limits, or troubleshooting mappings. |
 | [Agile process guidance](https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/agile-process?view=azure-devops) | 0.30 | Describes Agile process work item types and artifacts and how they’re used, but is largely conceptual/usage guidance without decision matrices, limits, or product-specific configuration tables. |
 | [Automate work item state transitions](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/automate-work-item-state-transitions?view=azure-devops) | 0.30 | Explains how to set work item automation rules and notes service vs server support, but lacks detailed configuration parameter tables, numeric thresholds, or error-code-based troubleshooting. It’s a feature usage guide rather than expert-knowledge reference. |
-| [Bulk import or update  (CSV)](https://learn.microsoft.com/en-us/azure/devops/boards/queries/import-work-items-from-csv?view=azure-devops) | 0.30 | Describes CSV import/export workflow; likely step-by-step instructions without detailed config tables, limits, or error-code troubleshooting. |
+| [Bulk import or update](https://learn.microsoft.com/en-us/azure/devops/boards/queries/import-work-items-from-csv?view=azure-devops) | 0.30 | Describes how to export/import Azure Boards work items via Excel/CSV and mentions AI assistance, but focuses on procedural steps rather than detailed configuration parameters, limits, or troubleshooting mappings. No tables of settings, quotas, or error codes. |
 | [Bulk modify (web)](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/bulk-modify-work-items?view=azure-devops) | 0.30 | Bulk edit guidance for work items; describes capabilities and tips but lacks numeric limits, configuration parameter tables, or error-code-based troubleshooting. |
 | [CMMI workflow](https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/cmmi-process-workflow?view=azure-devops) | 0.30 | Describes CMMI work item types and workflow and how teams use them, but is primarily conceptual and procedural guidance without expert-only limits, configuration parameters, or decision matrices. |
 | [Change work item type, move work items](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/move-change-type?view=azure-devops) | 0.30 | How-to guide for moving/changing work items; lacks numeric limits, config parameter tables, or detailed troubleshooting mappings. |
@@ -157,6 +171,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Add features & epics](https://learn.microsoft.com/en-us/azure/devops/boards/boards/kanban-epics-features-stories?view=azure-devops) | 0.20 | How-to content for tracking epics and features on boards; focuses on usage, not on numeric limits, configuration parameters, or decision matrices. |
 | [Add tags for work items](https://learn.microsoft.com/en-us/azure/devops/boards/queries/add-tags-to-work-items?view=azure-devops) | 0.20 | Page describes how to add and use tags on Azure Boards work items; it is a basic usage/how-to article without product-specific limits, configuration tables, error codes, or detailed decision matrices. No expert-only numeric limits, configuration parameter tables, or troubleshooting mappings are present. |
 | [Agile workflow](https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/agile-process-workflow?view=azure-devops) | 0.20 | Describes Agile workflow and work item types in Azure Boards; conceptual process guidance without numeric thresholds, configuration tables, or specific error/role details. |
+| [Bulk add or modify (Excel Plugin)](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/office/bulk-add-modify-work-items-excel?view=azure-devops) | 0.20 | Primarily a how-to/tutorial for using the legacy Excel add-in and web portal to bulk edit work items. It doesn't present product-specific limits, configuration tables, error-code-based troubleshooting, or decision matrices with quantified trade-offs. |
 | [CMMI process guidance](https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/cmmi-process?view=azure-devops) | 0.20 | Page is an overview of CMMI work tracking artifacts (work item types, queries, charts, dashboards) in Azure Boards. It describes concepts and usage but does not focus on numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices with quantified trade-offs. Content is primarily conceptual guidance on process and artifacts, not detailed expert configuration or constraints. |
 | [Change sprint dates](https://learn.microsoft.com/en-us/azure/devops/boards/sprints/define-sprints?view=azure-devops) | 0.20 | Explains setting sprint dates and iteration paths; standard usage guidance without numeric limits or specialized configuration references. |
 | [Connect to an Office client](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/office/track-work?view=azure-devops) | 0.20 | Page describes how to use the legacy Azure DevOps Office integration add-in with Excel for bulk work item tracking. It is a procedural/tutorial-style article without product-specific limits, configuration parameter tables, error-code-based troubleshooting, or other expert-only numeric or configuration details. |

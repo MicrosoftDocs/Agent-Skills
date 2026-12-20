@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-10-18'
+generated_at: '2026-12-20'
 category_descriptions:
   integrations: How to connect Static Web Apps APIs to Azure databases (Cosmos DB,
     SQL, MySQL, PostgreSQL), including Mongoose usage, connection strings, and typical
@@ -43,13 +43,13 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 - **Total Pages**: 79
 - **Fetched**: 79
 - **Fetch Failed**: 0
-- **Classified**: 58
-- **Unclassified**: 21
+- **Classified**: 57
+- **Unclassified**: 22
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 79
+- **Updated Pages**: 1
+- **Unchanged**: 78
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-static-web-apps/azure-static-web-apps.csv`
 
@@ -58,15 +58,20 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | Type | Count | Percentage |
 |------|-------|------------|
 | configuration | 23 | 29.1% |
-| decision-making | 4 | 5.1% |
+| decision-making | 3 | 3.8% |
 | deployment | 14 | 17.7% |
 | integrations | 5 | 6.3% |
 | limits-quotas | 3 | 3.8% |
 | security | 8 | 10.1% |
 | troubleshooting | 1 | 1.3% |
-| *(Unclassified)* | 21 | 26.6% |
+| *(Unclassified)* | 22 | 27.8% |
 
 ## Changes
+
+### Updated Pages
+
+- [Enterprise-grade edge](https://learn.microsoft.com/en-us/azure/static-web-apps/enterprise-edge)
+  - Updated: 2024-09-23T22:04:00.000Z → 2026-12-18T06:13:00.000Z
 
 ## Classified Pages
 
@@ -129,7 +134,6 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Next.js](https://learn.microsoft.com/en-us/azure/static-web-apps/nextjs) | decision-making | 0.65 | Explains hybrid vs static deployment models; likely includes feature comparison and guidance on when to choose each model, which is decision-focused. |
 | [Overview](https://learn.microsoft.com/en-us/azure/static-web-apps/monitor) | configuration | 0.65 | Explains how to connect Application Insights to Static Web Apps APIs and notes separate pricing; includes service-specific monitoring configuration. |
 | [Set up password protection](https://learn.microsoft.com/en-us/azure/static-web-apps/password-protection) | security | 0.65 | Describes Static Web Apps–specific password protection feature, its scope, and configuration behavior; security feature unique to this service. |
-| [Enterprise-grade edge](https://learn.microsoft.com/en-us/azure/static-web-apps/enterprise-edge) | decision-making | 0.60 | Explains enterprise-grade edge capabilities, global footprint, and security/performance benefits; helps decide when to enable this SKU-level feature with quantified edge locations. |
 
 ## Unclassified Pages
 
@@ -145,6 +149,7 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [About Azure Static Web Apps](https://learn.microsoft.com/en-us/azure/static-web-apps/overview) | 0.20 | High-level service overview and feature description without detailed limits, configuration tables, or error mappings. |
 | [Add an API](https://learn.microsoft.com/en-us/azure/static-web-apps/add-api) | 0.20 | The page is a getting-started tutorial for adding an Azure Functions API to Azure Static Web Apps. It focuses on step-by-step instructions and basic concepts, without detailed limits, configuration parameter tables, error-code-based troubleshooting, or product-specific decision matrices. It does not meet the criteria for any expert-knowledge sub-skill type. |
 | [Blazor](https://learn.microsoft.com/en-us/azure/static-web-apps/deploy-blazor) | 0.20 | Tutorial-style deployment walkthrough for a Blazor app to Azure Static Web Apps using GitHub/Visual Studio; does not emphasize tier-specific deployment matrices, constraints, or configuration tables with defaults. Primarily step-by-step instructions rather than expert reference details. |
+| [Enterprise-grade edge](https://learn.microsoft.com/en-us/azure/static-web-apps/enterprise-edge) | 0.20 | Primarily a feature/marketing-style overview of enterprise-grade edge for Azure Static Web Apps. The summary mentions global presence and capabilities but doesn't indicate detailed limits, configuration parameters, error codes, or decision matrices. Lacks the specific numeric limits, configuration tables, or troubleshooting mappings required for any sub-skill type. |
 | [Gatsby](https://learn.microsoft.com/en-us/azure/static-web-apps/publish-gatsby) | 0.20 | Gatsby deployment tutorial; primarily step-by-step with GitHub Actions, not a catalog of settings or quotas. |
 | [Hugo](https://learn.microsoft.com/en-us/azure/static-web-apps/publish-hugo) | 0.20 | Hugo deployment tutorial; similar to other framework tutorials, not focused on expert configuration details. |
 | [Jekyll](https://learn.microsoft.com/en-us/azure/static-web-apps/publish-jekyll) | 0.20 | Jekyll deployment tutorial; procedural content without evidence of detailed configuration or limits. |

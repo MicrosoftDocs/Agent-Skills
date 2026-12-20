@@ -38,8 +38,8 @@ confusable_not_for: Not for Azure Machine Learning (use azure-machine-learning),
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 12
+- **Updated Pages**: 0
+- **Unchanged**: 14
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-anyscale-on-azure/azure-anyscale-on-azure.csv`
 
@@ -55,13 +55,6 @@ confusable_not_for: Not for Azure Machine Learning (use azure-machine-learning),
 | *(Unclassified)* | 7 | 50.0% |
 
 ## Changes
-
-### Updated Pages
-
-- [Deploy to AKS](https://learn.microsoft.com/en-us/azure/anyscale-on-azure/quickstart-azure-cli)
-  - Updated: 2026-10-21T08:00:00.000Z → 2026-11-17T08:00:00.000Z
-- [Networking and traffic flows](https://learn.microsoft.com/en-us/azure/anyscale-on-azure/networking)
-  - Updated: 2026-11-02T18:02:00.000Z → 2026-12-07T23:08:00.000Z
 
 ## Classified Pages
 

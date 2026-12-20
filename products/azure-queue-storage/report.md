@@ -40,7 +40,7 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 - **New Pages**: 0
 - **Updated Pages**: 0
 - **Unchanged**: 23
-- **Deleted Pages**: 2
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-queue-storage/azure-queue-storage.csv`
 
 ## Classification Statistics
@@ -55,11 +55,6 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | *(Unclassified)* | 1 | 4.3% |
 
 ## Changes
-
-### Deleted Pages
-
-- ~~Queue storage~~ (https://learn.microsoft.com/en-us/azure/storage/queues/scalability-targets)
-- ~~Performance and scalability checklist~~ (https://learn.microsoft.com/en-us/azure/storage/queues/storage-performance-checklist)
 
 ## Classified Pages
 

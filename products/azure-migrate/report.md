@@ -1,12 +1,12 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: Configuring Azure Migrate/Catalyst appliances, discovery, Private
     Link, Arc, assessments, migration waves, and server/DB/file migrations (VMware,
     Hyper-V, physical, SQL, PostgreSQL, Storage Mover).
   decision-making: Guidance for assessing workloads, interpreting Azure Migrate/Catalyst
-    reports, comparing Azure vs AWS/GCP services, and choosing migration strategies,
-    sizing, tools, and target Azure services.
+    reports, choosing migration options/tools, and planning end‑to‑end migrations
+    from on‑prem, AWS, or GCP to Azure.
   best-practices: 'Best practices for Azure migration: preparing VMs/workloads, running
     AppCAT/DB assessments (Oracle/PostgreSQL), testing replication, validating n-tier
     apps, and safely decommissioning on-prem assets.'
@@ -24,37 +24,39 @@ category_descriptions:
   architecture-patterns: Architecture and data flow for Azure Migrate using Arc-based
     discovery and Hyper-V, including components, connectivity, prerequisites, and
     how discovery/inventory works.
-  deployment: Guides for preparing legacy servers, configuring DevOps pipelines, executing
-    migration cutover, and checking supported resource types/matrices for cross-region
-    Azure moves.
+  deployment: 'Planning and executing Azure migrations: server prerequisites, vSphere
+    support, legacy Windows prep, DevOps pipeline setup, and cross-region moves for
+    VMs, SQL, and other resources.'
 skill_description: Expert knowledge for Azure Migrate development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  planning Azure Catalyst appliance setup, Arc discovery, Private Link, CAST Highlight
-  scans, or agentless VMware migrations, and other Azure Migrate related development
-  tasks. Not for Azure Database Migration Service (use azure-database-migration),
-  Azure Site Recovery (use azure-site-recovery).
-use_when: Use when planning Azure Catalyst appliance setup, Arc discovery, Private
-  Link, CAST Highlight scans, or agentless VMware migrations, and other Azure Migrate
-  related development tasks.
+  configuring Catalyst appliances, Arc discovery, Private Link, CAST Highlight scans,
+  or agentless VMware migrations, and other Azure Migrate related development tasks.
+  Not for Azure Database Migration Service (use azure-database-migration), Azure Site
+  Recovery (use azure-site-recovery), Azure Virtual Machines (use azure-virtual-machines),
+  SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
+use_when: Use when configuring Catalyst appliances, Arc discovery, Private Link, CAST
+  Highlight scans, or agentless VMware migrations, and other Azure Migrate related
+  development tasks.
 confusable_not_for: Not for Azure Database Migration Service (use azure-database-migration),
-  Azure Site Recovery (use azure-site-recovery).
+  Azure Site Recovery (use azure-site-recovery), Azure Virtual Machines (use azure-virtual-machines),
+  SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
 ---
 # Azure Migrate Crawl Report
 
 ## Summary
 
-- **Total Pages**: 243
-- **Fetched**: 243
+- **Total Pages**: 244
+- **Fetched**: 244
 - **Fetch Failed**: 0
-- **Classified**: 148
+- **Classified**: 149
 - **Unclassified**: 95
 
 ### Incremental Update
-- **New Pages**: 36
-- **Updated Pages**: 121
-- **Unchanged**: 86
-- **Deleted Pages**: 14
+- **New Pages**: 1
+- **Updated Pages**: 9
+- **Unchanged**: 234
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-migrate/azure-migrate.csv`
 
 ## Classification Statistics
@@ -63,101 +65,41 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 |------|-------|------------|
 | architecture-patterns | 1 | 0.4% |
 | best-practices | 10 | 4.1% |
-| configuration | 40 | 16.5% |
-| decision-making | 45 | 18.5% |
-| deployment | 6 | 2.5% |
+| configuration | 40 | 16.4% |
+| decision-making | 45 | 18.4% |
+| deployment | 8 | 3.3% |
 | integrations | 3 | 1.2% |
-| limits-quotas | 13 | 5.3% |
+| limits-quotas | 12 | 4.9% |
 | security | 12 | 4.9% |
 | troubleshooting | 18 | 7.4% |
-| *(Unclassified)* | 95 | 39.1% |
+| *(Unclassified)* | 95 | 38.9% |
 
 ## Changes
 
 ### New Pages
 
-- [Simplified experience for Azure Catalyst](https://learn.microsoft.com/en-us/azure/migrate/simplified-experience-for-azure-migrate?view=migrate)
-- [Migrate to Trusted Launch or Confidential Virtual Machines with Azure Catalyst](https://learn.microsoft.com/en-us/azure/migrate/migrate-to-trusted-launch-virtual-machines-with-azure-migrate?view=migrate)
-- [Troubleshoot Azure Catalyst projects](https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-project?view=migrate)
-- [Azure Catalyst in unsupported regions](https://learn.microsoft.com/en-us/azure/migrate/azure-migrate-unsupported-regions?view=migrate)
-- [Troubleshoot Azure Catalyst](https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-general?view=migrate)
-- [Troubleshoot Azure Catalyst appliance](https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-appliance?view=migrate)
-- [What is Azure Catalyst?](https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview?view=migrate)
-- [What is Azure Catalyst Agent?](https://learn.microsoft.com/en-us/azure/migrate/azure-copilot-migration-agent?view=migrate)
-- [Azure Catalyst Collector VM extension for Arc-enabled servers](https://learn.microsoft.com/en-us/azure/migrate/migrate-virtual-machine-extension-reference?view=migrate)
-- [Inventory exports import (preview)](https://learn.microsoft.com/en-us/azure/migrate/how-to-import-inventory-exports-file-import?view=migrate)
-- [Discover Oracle databases (preview)](https://learn.microsoft.com/en-us/azure/migrate/how-to-discover-oracle?view=migrate)
-- [Tags in Azure Catalyst](https://learn.microsoft.com/en-us/azure/migrate/resource-tagging?view=migrate)
-- [Oracle migration overview](https://learn.microsoft.com/en-us/azure/migrate/concepts-oracle-migration?view=migrate)
-- [Create an Oracle assessment](https://learn.microsoft.com/en-us/azure/migrate/tutorial-assess-oracle?view=migrate)
-- [Review an Oracle assessment](https://learn.microsoft.com/en-us/azure/migrate/tutorial-review-oracle-report?view=migrate)
-- [Assessment rules for Oracle](https://learn.microsoft.com/en-us/azure/migrate/assessment-rules-for-oracle?view=migrate)
-- [Redeploy servers to Azure VMs with scoped data copy](https://learn.microsoft.com/en-us/azure/migrate/server-redeploy?view=migrate)
-- [Containerize Java apps and migrate to Container Apps](https://learn.microsoft.com/en-us/azure/migrate/tutorial-app-containerization-java-container-apps?view=migrate)
-- [Azure Catalyst appliance](https://learn.microsoft.com/en-us/azure/migrate/common-questions-appliance?view=migrate)
-- [Oracle (preview)](https://learn.microsoft.com/en-us/azure/migrate/common-questions-oracle?view=migrate)
-- *...and 16 more*
+- [Physical servers agent-based migration requirements](https://learn.microsoft.com/en-us/azure/migrate/migrate-support-matrix-physical-migration?view=migrate)
 
 ### Updated Pages
 
+- [Agentless migrations using portal](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-vmware?view=migrate)
+  - Updated: 2026-12-11T18:24:00.000Z → 2026-12-16T18:12:00.000Z
+- [Agent-based migration using portal](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-vmware-agent?view=migrate)
+  - Updated: 2026-11-06T18:42:00.000Z → 2026-12-16T18:12:00.000Z
+- [VMware vSphere migration requirements](https://learn.microsoft.com/en-us/azure/migrate/migrate-support-matrix-vmware-migration?view=migrate)
+  - Updated: 2026-11-24T12:47:00.000Z → 2026-12-16T23:17:00.000Z
+- [Migrate to Azure Cloud](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-hyper-v?view=migrate)
+  - Updated: 2026-12-11T18:24:00.000Z → 2026-12-16T18:12:00.000Z
+- [Customize assessment settings](https://learn.microsoft.com/en-us/azure/migrate/assessment-properties?view=migrate)
+  - Updated: 2026-08-25T22:15:00.000Z → 2026-12-17T06:22:00.000Z
 - [Migrate Physical servers to Azure](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-physical-virtual-machines?view=migrate)
-  - Updated: 2026-11-06T18:42:00.000Z → 2026-12-11T18:24:00.000Z
-- [Discover AWS inventory](https://learn.microsoft.com/en-us/azure/migrate/tutorial-discover-aws?view=migrate)
-  - Updated: 2025-12-12T12:11:00.000Z → 2026-11-24T12:47:00.000Z
-- [Discover GCP inventory](https://learn.microsoft.com/en-us/azure/migrate/tutorial-discover-gcp?view=migrate)
-  - Updated: 2025-12-12T12:11:00.000Z → 2026-11-24T12:47:00.000Z
-- [Migrate AWS EC2 to Azure](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-aws-virtual-machines?view=migrate)
-  - Updated: 2026-06-04T11:42:00.000Z → 2026-11-24T12:47:00.000Z
-- [Discover and assess using Azure Private Link](https://learn.microsoft.com/en-us/azure/migrate/discover-and-assess-using-private-endpoints?view=migrate)
-  - Updated: 2026-09-24T11:41:00.000Z → 2026-11-24T12:47:00.000Z
-- [Migrate servers to Azure using Private Link](https://learn.microsoft.com/en-us/azure/migrate/migrate-hyper-v-servers-to-azure-using-private-link?view=migrate)
-  - Updated: 2025-01-03T12:39:00.000Z → 2026-11-24T12:47:00.000Z
-- [Deploy appliance using script](https://learn.microsoft.com/en-us/azure/migrate/deploy-appliance-script?view=migrate)
-  - Updated: 2026-05-07T22:15:00.000Z → 2026-11-24T12:47:00.000Z
-- [Deploy appliance with template](https://learn.microsoft.com/en-us/azure/migrate/how-to-set-up-appliance-physical?view=migrate)
-  - Updated: 2025-12-12T12:11:00.000Z → 2026-11-24T12:47:00.000Z
-- [Deploy appliance in Azure Government](https://learn.microsoft.com/en-us/azure/migrate/deploy-appliance-script-government?view=migrate)
-  - Updated: 2026-05-07T22:15:00.000Z → 2026-11-24T12:47:00.000Z
-- [Enable Arc on discovered items](https://learn.microsoft.com/en-us/azure/migrate/how-to-arc-enable-inventory?view=migrate)
-  - Updated: 2025-01-03T12:39:00.000Z → 2026-11-24T12:47:00.000Z
-- [Migrate to Azure Monitor agent](https://learn.microsoft.com/en-us/azure/migrate/azure-monitor-agent-migration?view=migrate)
-  - Updated: 2025-04-23T05:33:00.000Z → 2026-11-24T12:47:00.000Z
-- [Analyze machine dependencies (agentless)](https://learn.microsoft.com/en-us/azure/migrate/how-to-create-group-machine-dependencies-agentless?view=migrate)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-11-24T12:47:00.000Z
-- [Enable application and code assessment](https://learn.microsoft.com/en-us/azure/migrate/appcat/?view=migrate)
-  - Updated: 2026-09-24T11:41:00Z → 2026-11-29T06:11:00Z
-- [Assess large number of servers in VMware environment](https://learn.microsoft.com/en-us/azure/migrate/scale-vmware-assessment?view=migrate)
-  - Updated: 2025-05-13T05:03:00.000Z → 2026-11-24T12:47:00.000Z
-- [Assess large numbers of physical servers](https://learn.microsoft.com/en-us/azure/migrate/scale-physical-assessment?view=migrate)
-  - Updated: 2025-04-23T05:33:00.000Z → 2026-11-24T12:47:00.000Z
-- [Replicate using ExpressRoute](https://learn.microsoft.com/en-us/azure/migrate/discover-and-assess-using-private-endpoints?view=migrate)
-  - Updated: 2026-09-24T11:41:00.000Z → 2026-11-24T12:47:00.000Z
-- [Prepare machines for migration](https://learn.microsoft.com/en-us/azure/migrate/prepare-for-migration?view=migrate)
-  - Updated: 2025-04-17T08:00:00.000Z → 2026-11-24T12:47:00.000Z
-- [Test migration](https://learn.microsoft.com/en-us/azure/migrate/how-to-test-replicating-virtual-machines?view=migrate)
-  - Updated: 2025-05-13T05:03:00.000Z → 2026-11-24T12:47:00.000Z
-- [Upgrade Windows OS](https://learn.microsoft.com/en-us/azure/migrate/how-to-upgrade-windows?view=migrate)
-  - Updated: 2026-11-06T23:12:00.000Z → 2026-11-24T12:47:00.000Z
-- [How to migrate VMware VMs at scale using the agentless replication method](https://learn.microsoft.com/en-us/azure/migrate/how-to-scale-out-for-migration?view=migrate)
-  - Updated: 2026-10-10T17:15:00.000Z → 2026-11-24T12:47:00.000Z
-- *...and 101 more*
-
-### Deleted Pages
-
-- ~~What is Azure Copilot Migration Agent?~~ (https://learn.microsoft.com/en-us/azure/migrate/azure-copilot-migration-agent?view=migrate)
-- ~~Azure Migrate in unsupported regions~~ (https://learn.microsoft.com/en-us/azure/migrate/azure-migrate-unsupported-regions?view=migrate)
-- ~~Azure Migrate appliance~~ (https://learn.microsoft.com/en-us/azure/migrate/common-questions-appliance?view=migrate)
-- ~~Responsible AI FAQ for Azure Copilot Migration Agent~~ (https://learn.microsoft.com/en-us/azure/migrate/common-questions-azure-copilot-migration-agent?view=migrate)
-- ~~What is Azure Migrate?~~ (https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview?view=migrate)
-- ~~Migrate to Trusted Launch or Confidential Virtual Machines with Azure Migrate~~ (https://learn.microsoft.com/en-us/azure/migrate/migrate-to-trusted-launch-virtual-machines-with-azure-migrate?view=migrate)
-- ~~Azure Migrate VM Extension for Arc-enabled servers~~ (https://learn.microsoft.com/en-us/azure/migrate/migrate-virtual-machine-extension-reference?view=migrate)
-- ~~Wave migration reference~~ (https://learn.microsoft.com/en-us/azure/migrate/reference-wave-migrations?view=migrate)
-- ~~Tags in Azure Migrate~~ (https://learn.microsoft.com/en-us/azure/migrate/resource-tagging?view=migrate)
-- ~~Redeploy servers using IaC~~ (https://learn.microsoft.com/en-us/azure/migrate/server-redeploy?view=migrate)
-- ~~Simplified experience for Azure migrate~~ (https://learn.microsoft.com/en-us/azure/migrate/simplified-experience-for-azure-migrate?view=migrate)
-- ~~Troubleshoot Azure Migrate appliance~~ (https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-appliance?view=migrate)
-- ~~Troubleshoot Azure Migrate~~ (https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-general?view=migrate)
-- ~~Troubleshoot Azure Migrate projects~~ (https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-project?view=migrate)
+  - Updated: 2026-12-11T18:24:00.000Z → 2026-12-16T18:12:00.000Z
+- [Getting started](https://learn.microsoft.com/en-us/azure/migration/migrate-from-aws)
+  - Updated: 2026-11-26T12:49:00Z → 2026-12-16T23:17:00Z
+- [Getting started](https://learn.microsoft.com/en-us/azure/migration/migrate-from-google-cloud)
+  - Updated: 2026-11-26T12:49:00Z → 2026-12-16T23:17:00Z
+- [Get started](https://learn.microsoft.com/en-us/azure/migration/migrate-from-on-premises)
+  - Updated: 2026-11-26T12:49:00Z → 2026-12-16T23:17:00Z
 
 ## Classified Pages
 
@@ -199,7 +141,6 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 | [Troubleshoot Azure Catalyst projects](https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-project?view=migrate) | troubleshooting | 0.80 | Project troubleshooting article likely contains specific error messages/codes, causes, and resolution steps unique to Azure Catalyst projects. |
 | [Troubleshoot dependency visualization](https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-dependencies?view=migrate) | troubleshooting | 0.80 | Focused on agentless/agent-based dependency visualization problems; contains product-specific symptoms and resolutions. |
 | [Troubleshoot network connectivity for private endpoint](https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-network-connectivity?view=migrate) | troubleshooting | 0.80 | Network connectivity troubleshooting with private endpoints will include specific error patterns, required ports, and configuration checks unique to Azure Catalyst. |
-| [VMware vSphere migration requirements](https://learn.microsoft.com/en-us/azure/migrate/migrate-support-matrix-vmware-migration?view=migrate) | limits-quotas | 0.80 | Support matrix for VMware vSphere migration summarizes support settings and limitations. Such matrices typically include OS/version support, feature constraints, and other exact limitations that are product-specific and not generally known, aligning with limits-quotas expert knowledge. |
 | [Web app migration issues](https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-webapps-migration?view=migrate) | troubleshooting | 0.80 | Describes common issues and specific errors for web app migration; product-specific error-resolution mappings. |
 | [Customize assessment settings](https://learn.microsoft.com/en-us/azure/migrate/vm-assessment-properties?view=migrate) | configuration | 0.78 | Reference for VM assessment properties used to customize assessments. Such articles typically list property names, allowed values, defaults, and effects on assessment behavior, which are product‑specific configuration details. |
 | [Select options to move resources](https://learn.microsoft.com/en-us/azure/resource-mover/select-options-to-move-resources) | decision-making | 0.78 | Explicitly about when to use each option to move resources across regions/subscriptions/clouds/zones. This is tool-selection guidance with scenario-based recommendations, fitting decision-making. |
@@ -211,7 +152,9 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 | [Hydration process workflow](https://learn.microsoft.com/en-us/azure/migrate/hydration-process?view=migrate) | configuration | 0.75 | Hydration process article details configuration changes applied to VMs, including OS version requirements and specific settings needed for successful boot/connectivity. |
 | [Manage Arc resource sync](https://learn.microsoft.com/en-us/azure/migrate/how-to-manage-arc-resource-sync?view=migrate) | configuration | 0.75 | Describes sync behavior, scope management, and automatic synchronization settings, including configuration options unique to Arc integration. |
 | [Prepare Azure accounts using built-in roles](https://learn.microsoft.com/en-us/azure/migrate/prepare-azure-accounts?view=migrate) | security | 0.75 | Quickstart specifically about setting up Azure RBAC for Catalyst projects; likely lists required built-in roles, scopes, and least-privilege patterns unique to the service. |
+| [VMware vSphere migration requirements](https://learn.microsoft.com/en-us/azure/migrate/migrate-support-matrix-vmware-migration?view=migrate) | deployment | 0.75 | A support matrix summarizing supported/unsupported scenarios and limitations for VMware vSphere migration. This is deployment-focused expert knowledge about what can be migrated, including OS support, feature constraints, and migration requirements that are not generally known from training. |
 | [Windows OS upgrade issues](https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-upgrade?view=migrate) | troubleshooting | 0.75 | Known issues in Windows OS upgrade feature; likely lists specific failure modes and resolutions. |
+| [Customize assessment settings](https://learn.microsoft.com/en-us/azure/migrate/assessment-properties?view=migrate) | decision-making | 0.72 | The article explains detailed, product-specific assessment settings that control how Azure Catalyst models workloads, estimates costs, and recommends Azure configurations. These settings directly influence migration readiness evaluations and include configuration options that guide how to choose modeling assumptions for different scenarios, which aligns best with decision-making around migration assessments rather than generic configuration or concepts. |
 | [PostgreSQL customize assessment settings](https://learn.microsoft.com/en-us/azure/migrate/postgresql-assessment-properties?view=migrate) | configuration | 0.72 | Explains assessment properties on the General tab for PostgreSQL and cross‑workload assessments. Such content typically enumerates property names, options, and effects, which are product‑specific configuration details. |
 | [1. Plan](https://learn.microsoft.com/en-us/azure/migration/migrate-n-tier-from-on-premises-1-plan) | decision-making | 0.70 | Planning article focused on scope, assumptions, and target architecture decisions; provides concrete guidance on selecting architectures and migration approaches for different scenarios. |
 | [Action Center](https://learn.microsoft.com/en-us/azure/migrate/centralized-issue-tracking?view=migrate) | troubleshooting | 0.70 | Centralized issue tracking article likely details how issues are surfaced, categorized, and resolved, including product-specific alerts and workflows. |
@@ -226,7 +169,6 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 | [Cost and savings calculations](https://learn.microsoft.com/en-us/azure/migrate/cost-estimation?view=migrate) | decision-making | 0.70 | Explains how cost estimation works in assessments, including dependence on region rates, offers, and licensing programs. This is product‑specific guidance for understanding and using cost outputs in migration decisions, aligning with decision‑making (cost trade‑offs and planning). |
 | [Create a business case using imported inventory](https://learn.microsoft.com/en-us/azure/migrate/how-to-build-a-business-case?view=migrate) | decision-making | 0.70 | Business case article will include cost, sizing, and ROI criteria and guidance for choosing migration options based on assessment data. |
 | [Create a project - ARM template](https://learn.microsoft.com/en-us/azure/migrate/quickstart-create-migrate-project?view=migrate) | configuration | 0.70 | ARM template quickstart will include resource properties, parameter names, and allowed values specific to Catalyst projects. |
-| [Customize assessment settings](https://learn.microsoft.com/en-us/azure/migrate/assessment-properties?view=migrate) | decision-making | 0.70 | Assessment properties for Azure Migrate typically include detailed, product-specific configuration options (such as sizing criteria, cost assumptions, performance history windows, and environment-specific parameters) that guide how assessments are calculated and interpreted. These are used to make migration and sizing decisions and are not generic concepts. The page is focused on explaining each property and how it affects assessment outcomes, fitting the decision-making sub-skill. |
 | [Databases](https://learn.microsoft.com/en-us/azure/migration/migrate-databases-from-aws) | decision-making | 0.70 | The page covers how to migrate various AWS database types (RDS engines, DynamoDB, Redshift, etc.) to Azure equivalents (Azure SQL, PostgreSQL, Cosmos DB, Synapse, etc.) and provides example scenarios. These cross-cloud service mappings and scenario-based recommendations are concrete migration decision guidance, matching the decision-making sub-skill. |
 | [Deploy appliance in Azure Government](https://learn.microsoft.com/en-us/azure/migrate/deploy-appliance-script-government?view=migrate) | configuration | 0.70 | Government cloud setup has unique constraints (no template option, script-only) and likely includes specific endpoints, regions, and configuration parameters. |
 | [Deploy appliance using script](https://learn.microsoft.com/en-us/azure/migrate/deploy-appliance-script?view=migrate) | configuration | 0.70 | Script-based appliance setup typically includes specific parameters, environment requirements, and configuration values unique to Azure Catalyst. |
@@ -234,9 +176,9 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 | [Discover Oracle databases (preview)](https://learn.microsoft.com/en-us/azure/migrate/how-to-discover-oracle?view=migrate) | security | 0.70 | The summary explicitly mentions setting up least‑privileged Oracle and OS accounts. Such content typically includes specific privileges, roles, and account configurations unique to Azure Migrate’s Oracle discovery, fitting the security sub‑skill (RBAC/permissions and auth configuration). |
 | [Discovered metadata](https://learn.microsoft.com/en-us/azure/migrate/discovered-metadata?view=migrate) | configuration | 0.70 | Lists detailed metadata fields collected by the Azure Migrate appliance for servers; these are product-specific data definitions and structures that go beyond generic knowledge. |
 | [Discovery methods](https://learn.microsoft.com/en-us/azure/migrate/discovery-methods-modes?view=migrate) | decision-making | 0.70 | Compares appliance, collector, import, and Arc-based discovery with guidance on when to use each approach, helping users decide based on requirements. |
-| [Get started](https://learn.microsoft.com/en-us/azure/migration/migrate-from-on-premises) | decision-making | 0.70 | Service comparison and example scenarios for migrating components; provides structured guidance on selecting Azure services and integration approaches, which is decision‑making content. |
-| [Getting started](https://learn.microsoft.com/en-us/azure/migration/migrate-from-aws) | decision-making | 0.70 | Described as service comparisons and example scenarios for migrating compute, databases, storage, networking, and security from AWS to Azure. This is migration-focused decision guidance between platforms, which fits the decision-making sub-skill. While the summary is high-level, the page is likely to contain detailed comparison tables and scenario-based recommendations that go beyond generic knowledge. |
-| [Getting started](https://learn.microsoft.com/en-us/azure/migration/migrate-from-google-cloud) | decision-making | 0.70 | The page focuses on replatforming workloads from GCP to Azure and explicitly mentions service comparisons and example scenarios to integrate components. This aligns with decision-making guidance for technology selection and migration paths, likely including detailed comparison criteria beyond generic knowledge. |
+| [Get started](https://learn.microsoft.com/en-us/azure/migration/migrate-from-on-premises) | decision-making | 0.70 | The page focuses on migrating entire workloads from on-premises to Azure and explicitly mentions service comparisons and example scenarios to help integrate components. This is migration and technology selection guidance rather than a conceptual overview, aligning with decision-making: it helps choose appropriate Azure services and approaches for compute, databases, storage, and applications during replatforming. |
+| [Getting started](https://learn.microsoft.com/en-us/azure/migration/migrate-from-aws) | decision-making | 0.70 | The page focuses on migrating workloads from AWS to Azure and explicitly mentions service comparisons and example scenarios. These comparisons and scenario-based recommendations help choose equivalent Azure services and migration approaches, which aligns with decision-making guidance. While the summary is high-level, such migration comparison content typically includes detailed, product-specific trade-offs and mapping tables that go beyond generic knowledge. |
+| [Getting started](https://learn.microsoft.com/en-us/azure/migration/migrate-from-google-cloud) | decision-making | 0.70 | The page is about transitioning workloads from GCP to Azure and highlights service comparisons and example scenarios. This kind of content usually provides concrete guidance on selecting Azure equivalents, along with trade-offs for different migration paths, fitting the decision-making sub-skill. It goes beyond conceptual overviews by helping users decide how to replatform specific components. |
 | [How to automate VMware migration](https://learn.microsoft.com/en-us/azure/migrate/how-to-automate-migration?view=migrate) | integrations | 0.70 | Uses Azure Catalyst PowerShell module and scripts; likely includes specific cmdlets, parameters, and usage patterns unique to this product. |
 | [Integrate with CAST highlights](https://learn.microsoft.com/en-us/azure/migrate/cast-highlights-integration?view=migrate) | integrations | 0.70 | Explains integrating CAST Highlight with Azure Catalyst to import code‑level insights. This is a product‑specific integration pattern, likely including configuration parameters, connection settings, and data mapping unique to this integration, matching the integrations sub‑skill. |
 | [Interpret the report](https://learn.microsoft.com/en-us/azure/migrate/appcat/appcat-7-interpret-report?view=migrate) | decision-making | 0.70 | Report interpretation guidance helps determine suitability for replatforming and modernization, mapping findings to migration decisions; this is product-specific decision-making support rather than generic concepts. |
@@ -244,6 +186,7 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 | [Modify destination settings](https://learn.microsoft.com/en-us/azure/resource-mover/modify-target-settings) | configuration | 0.70 | Specifically about modifying destination settings when moving VMs. This typically involves product-specific setting names and allowed values (sizes, networks, disks), fitting the configuration category. |
 | [Overview](https://learn.microsoft.com/en-us/azure/migrate/concepts-arc-resource-discovery?view=migrate) | decision-making | 0.70 | Overview of Arc-based discovery explains when to use Arc vs appliance, with trade-offs for planning and business case building. |
 | [Performance coverage](https://learn.microsoft.com/en-us/azure/migrate/confidence-ratings?view=migrate) | decision-making | 0.70 | Defines the star-based performance coverage metric, its calculation from data points, and its impact on recommendation reliability; product-specific quantified decision signal. |
+| [Physical servers agent-based migration requirements](https://learn.microsoft.com/en-us/azure/migrate/migrate-support-matrix-physical-migration?view=migrate) | deployment | 0.70 | Summarizes support settings and limitations for physical server migration to Azure VMs. This is expert deployment knowledge about which physical configurations are supported and any constraints, rather than generic conceptual guidance. |
 | [Plan Azure Network assessment](https://learn.microsoft.com/en-us/azure/migrate/network-assessment?view=migrate) | decision-making | 0.70 | Describes how network assessments evaluate VMware/NSX‑T resources and recommend Azure networking components with costs and sustainability insights. This supports choosing appropriate Azure network architectures and components based on assessment outputs, fitting decision‑making with product‑specific criteria. |
 | [Provide server credentials](https://learn.microsoft.com/en-us/azure/migrate/add-server-credentials?view=migrate) | configuration | 0.70 | Page covers how to provide infrastructure and guest OS credentials on the Azure Migrate appliance configuration manager to discover storage, network, software, dependencies, and databases. This is detailed, product-specific configuration of credential types and their usage, fitting the configuration sub-skill. |
 | [RVTools XLSX import](https://learn.microsoft.com/en-us/azure/migrate/common-questions-import?view=migrate) | troubleshooting | 0.70 | FAQ about importing RVTools data; likely includes specific validation rules, required sheets/columns, and common import errors with resolutions, which are product‑specific troubleshooting details. |
@@ -348,13 +291,11 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 | [Create an AVS assessment](https://learn.microsoft.com/en-us/azure/migrate/how-to-create-azure-vmware-solution-assessment?view=migrate) | 0.35 | How‑to article for creating an AVS assessment; likely procedural UI steps rather than detailed configuration tables, limits, or troubleshooting mappings. |
 | [Create assessment](https://learn.microsoft.com/en-us/azure/migrate/create-application-assessment?view=migrate) | 0.35 | How‑to article for creating an application assessment. While it mentions multiple migration strategies and insights, the summary indicates a tutorial using default options rather than detailed decision matrices or configuration schemas. |
 | [Migrate VMware VMs to Azure using PowerShell (agentless)](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-vmware-powershell?view=migrate) | 0.35 | PowerShell-based tutorial for agentless VMware VM migration; likely shows commands and basic parameters but not comprehensive configuration tables, limits, or troubleshooting mappings. |
-| [Migrate to Azure Cloud](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-hyper-v?view=migrate) | 0.35 | Tutorial for migrating Hyper-V VMs to Azure; summary suggests basic migration steps with default options, not detailed support matrices or configuration parameters (those are in a separate support matrix article). |
 | [Move Azure VMs to another region](https://learn.microsoft.com/en-us/azure/resource-mover/tutorial-move-region-virtual-machines) | 0.35 | Step-by-step tutorial for moving VMs with Resource Mover; tutorials typically show a single path with defaults, not comprehensive config matrices or limits. No indication of expert-only tables or error mappings. |
 | [Move SQL resources to another region](https://learn.microsoft.com/en-us/azure/resource-mover/tutorial-move-region-sql) | 0.35 | Tutorial for moving Azure SQL resources; summary suggests a guided scenario using defaults, not a support matrix or detailed configuration reference. |
 | [Move across regions (from resource group)](https://learn.microsoft.com/en-us/azure/resource-mover/move-region-within-resource-group) | 0.35 | How-to article for moving resources in a resource group; summary suggests step-by-step instructions, not detailed matrices, limits, or configuration parameter tables. |
 | [Move resources across regions with PowerShell](https://learn.microsoft.com/en-us/azure/resource-mover/tutorial-move-region-powershell) | 0.35 | PowerShell-based tutorial for moving resources; likely shows commands but as a single example path rather than a full parameter reference or config matrix, so it doesn’t meet the configuration/integrations criteria. |
 | [Redeploy servers to Azure VMs with scoped data copy](https://learn.microsoft.com/en-us/azure/migrate/server-redeploy?view=migrate) | 0.35 | Explains server redeploy with scoped data copy conceptually; summary focuses on what redeploy is and how it differs from lift-and-shift, not on detailed settings, limits, or troubleshooting mappings. |
-| [Agentless migrations using portal](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-vmware?view=migrate) | 0.30 | Tutorial for agentless VMware VM migration; summary indicates basic step-by-step migration using defaults, not detailed support matrices, limits, or troubleshooting codes. |
 | [Analyze machine dependencies (agent-based)](https://learn.microsoft.com/en-us/azure/migrate/how-to-create-group-machine-dependencies?view=migrate-classic) | 0.30 | How-to article for setting up agent-based dependency analysis. Based on the summary, it describes setup steps rather than exposing detailed configuration parameter tables, limits, or error-code mappings, so it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Automate migration of large number of VMs](https://learn.microsoft.com/en-us/azure/migrate/how-to-migrate-at-scale?view=migrate) | 0.30 | Describes using scripts and Site Recovery to migrate at scale; summary doesn’t indicate product-specific limits, config tables, or error mappings. |
 | [Common questions](https://learn.microsoft.com/en-us/azure/resource-mover/common-questions) | 0.30 | FAQ page; summary doesn’t indicate detailed error codes, config tables, or limits. Likely general Q&A rather than structured troubleshooting or configuration reference. |
@@ -372,7 +313,6 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 | [Execute migrations using classic waves](https://learn.microsoft.com/en-us/azure/migrate/configure-execute-track-classic-waves?view=migrate) | 0.30 | Describes classic waves workflow (configure targets, prerequisites, run migrations, track progress); summary suggests process overview rather than detailed limits, rules, or troubleshooting mappings. |
 | [Manage projects](https://learn.microsoft.com/en-us/azure/migrate/quickstart-create-project?view=migrate) | 0.30 | Quickstart for creating projects; generally basic portal steps without detailed limits, configuration matrices, or troubleshooting mappings. |
 | [Migrate AWS EC2 to Azure](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-aws-virtual-machines?view=migrate) | 0.30 | Tutorial for discovering, assessing, and migrating AWS EC2 VMs; likely procedural without product-specific limits, quotas, or troubleshooting tables. |
-| [Migrate Physical servers to Azure](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-physical-virtual-machines?view=migrate) | 0.30 | Tutorial-style migration walkthrough for physical machines using default options; summary doesn't indicate specific limits, error codes, or detailed configuration tables. |
 | [Modernize ASP.NET web apps to App Service code](https://learn.microsoft.com/en-us/azure/migrate/tutorial-modernize-asp-net-appservice-code?view=migrate) | 0.30 | Tutorial for migrating ASP.NET web apps to Azure App Service using Azure Catalyst; appears to be step-by-step migration guidance without detailed limits, rules, or troubleshooting codes. |
 | [Move overview](https://learn.microsoft.com/en-us/azure/resource-mover/about-move-process) | 0.30 | Describes the move process and components conceptually; no indication of numeric limits, config tables, or decision matrices that would qualify as expert configuration or limits content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/migrate/appcat/overview?view=migrate) | 0.30 | The overview of Azure Catalyst application and code assessment appears to be a conceptual description of tools and scenarios, without clear indication of specific configuration parameters, decision matrices, or detailed best-practice rules. From the summary, it does not clearly contain the kind of expert, product-specific details required for classification. |
@@ -382,11 +322,12 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 | [Review assessment report](https://learn.microsoft.com/en-us/azure/migrate/review-web-app-assessment?view=migrate) | 0.30 | Focuses on reviewing web app assessment insights; likely high-level explanation of readiness and cost views rather than detailed rules, limits, or troubleshooting mappings. |
 | [Review assessment report](https://learn.microsoft.com/en-us/azure/migrate/tutorial-review-mongodb-report?view=migrate) | 0.30 | Describes what can be reviewed in a MongoDB assessment (readiness, sizing, cost); summary suggests conceptual explanation of outputs rather than expert-level limits, configuration tables, or troubleshooting mappings. |
 | [Review business case](https://learn.microsoft.com/en-us/azure/migrate/how-to-view-a-business-case?view=migrate) | 0.30 | Focuses on how to review business case reports. Likely navigational/interpretive without detailed numeric thresholds, matrices, or configuration tables beyond what’s in the core business case concepts article. |
-| [Agent-based migration using portal](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-vmware-agent?view=migrate) | 0.25 | Tutorial for agent-based VMware vSphere migration; focused on simplest deployment path and defaults, not exhaustive product-specific limits, configs, or error-resolution mappings. |
 | [Create and manage tags](https://learn.microsoft.com/en-us/azure/migrate/how-to-create-manage-tags?view=migrate) | 0.25 | How‑to article on creating and managing tags. Likely focused on UI steps and conceptual usage rather than product‑specific configuration schemas or limits. |
 | [Modify and delete tags](https://learn.microsoft.com/en-us/azure/migrate/how-to-modify-delete-tags?view=migrate) | 0.25 | Explains how to add, edit, and delete tags. Appears procedural, without detailed configuration tables or expert troubleshooting mappings. |
 | [Review assessment report](https://learn.microsoft.com/en-us/azure/migrate/assessment-report?view=migrate) | 0.25 | Overview of assessment report outputs (readiness, right‑sizing, cost, migration guidance). Summary suggests conceptual description of outputs, not detailed formulas, thresholds, or configuration parameters. |
 | [About Azure Resource Mover](https://learn.microsoft.com/en-us/azure/resource-mover/overview) | 0.20 | High-level overview of Azure Resource Mover; summary indicates conceptual description of what the service is and why to use it, without detailed matrices, limits, or configuration tables. |
+| [Agent-based migration using portal](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-vmware-agent?view=migrate) | 0.20 | Agent-based migration tutorial focused on step-by-step actions; lacks explicit limits, support matrices, or configuration parameter tables that would qualify as expert knowledge. |
+| [Agentless migrations using portal](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-vmware?view=migrate) | 0.20 | Tutorial-style migration walkthrough using default options; no detailed support matrices, limits, or product-specific configuration tables beyond generic steps. |
 | [Azure landing zones](https://learn.microsoft.com/en-us/azure/migration/migrate-from-on-premises-platform-landing-zone) | 0.20 | Article focuses on platform landing zone decisions and build tasks at a high level (subscriptions, networking, identity, governance) for preparing Azure to receive workloads. The summary does not indicate specific configuration parameters, matrices, limits, or quantified trade-offs; it reads as conceptual guidance about landing zones rather than detailed expert configuration or decision criteria. |
 | [CSV import](https://learn.microsoft.com/en-us/azure/migrate/tutorial-discover-import?view=migrate) | 0.20 | Tutorial for discovering servers using an imported CSV file. Summary suggests step‑by‑step usage, not detailed configuration schemas, limits, or troubleshooting mappings. |
 | [Enable application and code assessment](https://learn.microsoft.com/en-us/azure/migrate/appcat/?view=migrate) | 0.20 | Overview of application and code assessment tools; summary is too high-level without clear indication of detailed configuration or limits. |
@@ -394,6 +335,7 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 | [FAQ](https://learn.microsoft.com/en-us/azure/migrate/appcat/faq?view=migrate) | 0.20 | The FAQ summary indicates generic support and forum guidance without exposing specific limits, error codes, configuration parameters, or decision matrices. It appears to be general Q&A and support routing rather than detailed technical troubleshooting or configuration content. |
 | [General](https://learn.microsoft.com/en-us/azure/migrate/resources-faq?view=migrate) | 0.20 | General service FAQ; description doesn’t indicate detailed error codes, limits, or configuration tables—mostly conceptual Q&A. |
 | [Inventory exports import (preview)](https://learn.microsoft.com/en-us/azure/migrate/how-to-import-inventory-exports-file-import?view=migrate) | 0.20 | Described as a how‑to/tutorial for importing inventory exports via file import. Likely focuses on workflow steps and UI usage rather than detailed limits, config tables, or error codes. |
+| [Migrate to Azure Cloud](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-hyper-v?view=migrate) | 0.20 | Hyper-V migration tutorial focused on a simple proof-of-concept path; does not expose detailed support matrices, limits, or configuration parameter tables that would constitute expert knowledge. |
 | [Networking](https://learn.microsoft.com/en-us/azure/migration/migrate-networking-from-aws) | 0.20 | Summary indicates conceptual scenarios and best practices for networking migration from AWS to Azure, but does not clearly signal concrete comparison tables, quantified trade-offs, or specific configuration values. Based on the description, it appears more like conceptual guidance rather than expert, product-specific decision or configuration data. |
 | [Overview](https://learn.microsoft.com/en-us/azure/migrate/concepts-overview?view=migrate) | 0.20 | Assessment overview article. Describes what assessments are and their purpose; conceptual rather than detailed expert configuration or limits. |
 | [Overview](https://learn.microsoft.com/en-us/azure/migrate/wave-plan-overview?view=migrate) | 0.20 | High-level overview of migration wave planning concepts; no product-specific limits, configs, error codes, or decision matrices with quantified criteria. |
@@ -410,4 +352,5 @@ confusable_not_for: Not for Azure Database Migration Service (use azure-database
 | [What is Azure Catalyst?](https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview?view=migrate) | 0.10 | High-level overview of Azure Catalyst capabilities and supported workload types without detailed limits, configs, or error mappings. |
 | [What's new](https://learn.microsoft.com/en-us/azure/migrate/whats-new?view=migrate) | 0.10 | What's new summary; typically release notes without detailed limits, configs, or error-code mappings in the provided summary. |
 | [Work with previous version of Azure Migrate](https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview?view=migrate) | 0.10 | Service overview describing Azure Catalyst capabilities; marketing/overview content rather than detailed expert configuration or limits. |
+| [Migrate Physical servers to Azure](https://learn.microsoft.com/en-us/azure/migrate/tutorial-migrate-physical-virtual-machines?view=migrate) | - | Tutorial-style migration walkthrough using default options; no evidence of detailed limits, configuration tables, error codes, or decision matrices beyond generic step-by-step guidance. |
 | [Scoped discovery of VMware hosted VMs](https://learn.microsoft.com/en-us/azure/migrate/set-discovery-scope?view=migrate) | - | Procedural guidance on limiting VMware vSphere discovery scope in Azure Migrate; no numeric limits, quotas, tier matrices, specific config parameter tables, or error-code-based troubleshooting. Primarily a how-to tutorial rather than expert reference content. |

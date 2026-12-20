@@ -39,10 +39,10 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT Central
 - **Unclassified**: 11
 
 ### Incremental Update
-- **New Pages**: 5
-- **Updated Pages**: 18
-- **Unchanged**: 8
-- **Deleted Pages**: 2
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 31
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-iot/azure-iot.csv`
 
 ## Classification Statistics
@@ -57,58 +57,6 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT Central
 | *(Unclassified)* | 11 | 35.5% |
 
 ## Changes
-
-### New Pages
-
-- [Azure IoT Hub](https://learn.microsoft.com/en-us/azure/iot/device-registry/get-started-azure-device-registry)
-- [Disable or enable a device](https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-disable-enable-device)
-- [Define, run, and monitor jobs (preview)](https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-define-run-monitor-jobs)
-- [Reconcile IoT Hub twin properties with ADR](https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-reconcile-iot-hub-twins)
-- [Understand billing](https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-billing)
-
-### Updated Pages
-
-- [What is Azure Device Registry?](https://learn.microsoft.com/en-us/azure/iot/device-registry/overview-device-registry)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-12-01T23:16:00.000Z
-- [What is an Azure Device Registry namespace?](https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-namespaces)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-11-19T23:26:00.000Z
-- [Best practices for namespaces](https://learn.microsoft.com/en-us/azure/iot/device-registry/best-practices-namespaces)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-12-11T23:12:00.000Z
-- [Best practices for schema registries](https://learn.microsoft.com/en-us/azure/iot/device-registry/best-practices-schema-registries)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-11-10T12:42:00.000Z
-- [Unified Azure IoT SDKs for IoT Hub and Azure Device Registry](https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-unified-iot-sdks)
-  - Updated: 2026-10-05T22:13:00.000Z → 2026-11-10T12:42:00.000Z
-- [Certificate Authorities in Azure Device Registry](https://learn.microsoft.com/en-us/azure/iot/concept-managed-ca-hierarchy)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-11-17T20:56:00.000Z
-- [Set up a root and intermediate CA](https://learn.microsoft.com/en-us/azure/iot/how-to-create-policy)
-  - Updated: 2026-10-15T22:12:00.000Z → 2026-11-17T20:56:00.000Z
-- [Bring your own CA](https://learn.microsoft.com/en-us/azure/iot/how-to-create-policy-external-certificate)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-11-17T20:56:00.000Z
-- [Create or edit a certificate policy](https://learn.microsoft.com/en-us/azure/iot/how-to-create-edit-certificate-policy)
-  - Updated: 2026-11-02T23:14:00.000Z → 2026-11-17T20:56:00.000Z
-- [Issue device certificates](https://learn.microsoft.com/en-us/azure/iot/concept-certificate-issuance)
-  - Updated: 2026-10-06T22:16:00.000Z → 2026-11-17T20:56:00.000Z
-- [Renew device certificates](https://learn.microsoft.com/en-us/azure/iot/concept-certificate-renewal)
-  - Updated: 2026-07-31T22:11:00.000Z → 2026-11-17T20:56:00.000Z
-- [Revoke certificates](https://learn.microsoft.com/en-us/azure/iot/concepts-certificate-policy-management)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-11-17T20:56:00.000Z
-- [Groups concepts (preview)](https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-groups)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-11-10T08:00:00.000Z
-- [Jobs concepts (preview)](https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-jobs)
-  - Updated: 2026-10-28T05:11:00.000Z → 2026-11-12T06:15:00.000Z
-- [Software updates concepts (preview)](https://learn.microsoft.com/en-us/azure/iot/device-registry/concept-software-updates)
-  - Updated: 2026-10-05T22:13:00.000Z → 2026-11-19T12:46:00.000Z
-- [Import a software update (preview)](https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-import-software-update)
-  - Updated: 2026-10-05T22:13:00.000Z → 2026-11-19T12:46:00.000Z
-- [Deploy a software update to a group (preview)](https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-deploy-software-update-group)
-  - Updated: 2026-10-05T22:13:00.000Z → 2026-11-19T12:46:00.000Z
-- [Deploy an onboarding update to a namespace (preview)](https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-deploy-onboarding-update-namespace)
-  - Updated: 2026-10-05T22:13:00.000Z → 2026-11-19T12:46:00.000Z
-
-### Deleted Pages
-
-- ~~Azure IoT Hub get started (preview)~~ (https://learn.microsoft.com/en-us/azure/iot/device-registry/get-started-azure-device-registry)
-- ~~Disable or enable a device (preview)~~ (https://learn.microsoft.com/en-us/azure/iot/device-registry/how-to-disable-enable-device)
 
 ## Classified Pages
 

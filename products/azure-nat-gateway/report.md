@@ -49,8 +49,8 @@ confusable_not_for: Not for Azure Load Balancer (use azure-load-balancer), Azure
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 6
-- **Unchanged**: 19
+- **Updated Pages**: 0
+- **Unchanged**: 25
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-nat-gateway/azure-nat-gateway.csv`
 
@@ -69,21 +69,6 @@ confusable_not_for: Not for Azure Load Balancer (use azure-load-balancer), Azure
 | *(Unclassified)* | 10 | 40.0% |
 
 ## Changes
-
-### Updated Pages
-
-- [What is Azure NAT Gateway?](https://learn.microsoft.com/en-us/azure/nat-gateway/nat-overview)
-  - Updated: 2026-08-31T08:00:00.000Z → 2026-10-29T08:00:00.000Z
-- [NAT gateway resource](https://learn.microsoft.com/en-us/azure/nat-gateway/nat-gateway-resource)
-  - Updated: 2026-10-13T22:18:00.000Z → 2026-10-29T08:00:00.000Z
-- [Azure NAT Gateway SKUs](https://learn.microsoft.com/en-us/azure/nat-gateway/nat-sku)
-  - Updated: 2026-09-24T22:17:00.000Z → 2026-11-17T20:56:00.000Z
-- [Migrate Azure NAT Gateway to Standard V2](https://learn.microsoft.com/en-us/azure/nat-gateway/nat-gateway-v2-migrate)
-  - Updated: 2026-08-11T08:00:00.000Z → 2026-10-29T08:00:00.000Z
-- [Secure NAT Gateway deployment](https://learn.microsoft.com/en-us/azure/nat-gateway/secure-nat-gateway)
-  - Updated: 2026-06-05T11:44:00.000Z → 2026-11-17T20:56:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/nat-gateway/faq)
-  - Updated: 2026-10-12T22:13:00.000Z → 2026-11-17T20:56:00.000Z
 
 ## Classified Pages
 

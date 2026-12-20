@@ -49,10 +49,10 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure Logic A
 - **Unclassified**: 8
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 11
-- **Unchanged**: 10
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 22
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-durable-task/azure-durable-task.csv`
 
 ## Classification Statistics
@@ -70,39 +70,6 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure Logic A
 | *(Unclassified)* | 8 | 36.4% |
 
 ## Changes
-
-### New Pages
-
-- [Metrics](https://learn.microsoft.com/en-us/azure/durable-task/common/durable-task-metrics)
-
-### Updated Pages
-
-- [What is Durable Task?](https://learn.microsoft.com/en-us/azure/durable-task/common/what-is-durable-task)
-  - Updated: 2026-10-12T08:00:00.000Z → 2026-11-23T08:00:00.000Z
-- [Choose your hosting model](https://learn.microsoft.com/en-us/azure/durable-task/common/choose-orchestration-framework)
-  - Updated: 2026-10-12T08:00:00.000Z → 2026-11-23T08:00:00.000Z
-- [Programming model](https://learn.microsoft.com/en-us/azure/durable-task/common/programming-model-overview)
-  - Updated: 2026-10-12T08:00:00.000Z → 2026-11-24T23:14:00.000Z
-- [Orchestrations](https://learn.microsoft.com/en-us/azure/durable-task/common/durable-task-orchestrations)
-  - Updated: 2026-07-24T17:11:00.000Z → 2026-11-24T23:14:00.000Z
-- [Durable entities](https://learn.microsoft.com/en-us/azure/durable-task/common/durable-task-entities)
-  - Updated: 2026-10-13T05:17:00.000Z → 2026-11-23T08:00:00.000Z
-- [Instance management](https://learn.microsoft.com/en-us/azure/durable-task/common/durable-task-instance-management)
-  - Updated: 2026-10-12T08:00:00.000Z → 2026-11-24T23:14:00.000Z
-- [Function chaining](https://learn.microsoft.com/en-us/azure/durable-task/common/durable-task-sequence)
-  - Updated: 2026-10-12T08:00:00.000Z → 2026-11-23T08:00:00.000Z
-- [Fan-out/fan-in](https://learn.microsoft.com/en-us/azure/durable-task/common/durable-task-fan-in-fan-out)
-  - Updated: 2026-10-13T05:17:00.000Z → 2026-11-23T08:00:00.000Z
-- [Error handling and retries](https://learn.microsoft.com/en-us/azure/durable-task/common/durable-task-error-handling)
-  - Updated: 2026-10-13T05:17:00.000Z → 2026-11-24T23:14:00.000Z
-- [Orchestration versioning](https://learn.microsoft.com/en-us/azure/durable-task/common/durable-orchestration-versioning)
-  - Updated: 2026-10-12T08:00:00.000Z → 2026-11-23T08:00:00.000Z
-- [Storage providers overview](https://learn.microsoft.com/en-us/azure/durable-task/common/durable-task-storage-providers)
-  - Updated: 2026-04-22T17:34:00.000Z → 2026-11-24T23:14:00.000Z
-
-### Deleted Pages
-
-- ~~Action metrics~~ (https://learn.microsoft.com/en-us/azure/durable-task/common/durable-task-metrics)
 
 ## Classified Pages
 

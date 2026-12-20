@@ -1,9 +1,9 @@
 ---
 name: azure-operator-nexus
-description: Expert knowledge for Azure Operator Nexus development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when managing Nexus clusters, network fabric (BGP/ACL/QoS), isolation domains, bare metal lifecycle, or upgrades, and other Azure Operator Nexus related development tasks. Not for Azure Operator Insights (use azure-operator-insights), Azure Operator Service Manager (use azure-operator-service-manager), Azure Networking (use azure-networking), Azure Virtual Network (use azure-virtual-network).
+description: Expert knowledge for Azure Operator Nexus development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when managing Nexus clusters, network fabric (BGP/ACL/QoS), near‑edge storage, bare metal lifecycle, or upgrades, and other Azure Operator Nexus related development tasks. Not for Azure Operator Insights (use azure-operator-insights), Azure Operator Service Manager (use azure-operator-service-manager), Azure Networking (use azure-networking), Azure Virtual Network (use azure-virtual-network).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Operator Nexus Skill
@@ -24,14 +24,14 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L36-L87 | Diagnosing and fixing Nexus issues: bare metal, storage, networking, Kubernetes clusters, upgrades, connectivity, performance, and log/health problems across Operator Nexus components. |
-| Best Practices | L88-L93 | Guidance on managing bare metal lifecycle (provisioning, maintenance, retirement) and validating, upgrading, and safely operating Azure Operator Nexus Network Fabric. |
-| Decision Making | L94-L100 | Guidance on planning Nexus Kubernetes cluster placement, choosing appropriate VM SKUs, and selecting/upgrading supported Kubernetes versions in Azure Operator Nexus. |
-| Architecture & Design Patterns | L101-L105 | Design patterns and reference architectures for resilient Nexus deployments, including rack-failure-tolerant control planes and near-edge storage topology and capacity planning. |
-| Limits & Quotas | L106-L117 | Limits, capacity planning, and quotas for Nexus storage and isolation domains, supported software/runtime versions, upgrade cadence, and troubleshooting issues like node restarts or log disruption. |
-| Security | L118-L155 | Securing Nexus: identity/RBAC, managed identities, ACLs, SSH/serial access, break-glass methods, credential/Key Vault rotation, Defender/Policy, and secure VM/cluster connectivity. |
-| Configuration | L156-L229 | Configuring and operating Nexus clusters and network fabric: ARM/JSONC templates, isolation domains, routing/BGP/ACL/QoS, Kubernetes settings, monitoring, security, and staged/commit-based config changes. |
-| Deployment | L230-L235 | Deploying and maintaining Nexus platform and fabric: prerequisites, image building, OS and fabric upgrades, and replacing or updating terminal servers in the network fabric. |
+| Troubleshooting | L36-L88 | Diagnosing and fixing Azure Operator Nexus issues: bare metal/VM recovery, Kubernetes and storage errors, network fabric/DNS/LACP problems, upgrades, connectivity, and health alerts. |
+| Best Practices | L89-L94 | Guidance on managing bare metal lifecycle (provisioning, maintenance, retirement) and validating, upgrading, and safely operating Azure Operator Nexus Network Fabric. |
+| Decision Making | L95-L101 | Guidance on planning Nexus Kubernetes cluster placement, choosing appropriate VM SKUs, and selecting/upgrading supported Kubernetes versions in Azure Operator Nexus. |
+| Architecture & Design Patterns | L102-L106 | Design patterns and reference architectures for resilient Nexus deployments, including rack-failure-tolerant control planes and near-edge storage topology and capacity planning. |
+| Limits & Quotas | L107-L119 | Storage and capacity limits, quotas, isolation domain requirements, near‑edge storage constraints, node restart behavior, and supported/upgradeable Nexus platform software versions. |
+| Security | L120-L157 | Securing Nexus: identity/RBAC, managed identities, ACLs, SSH/serial access, break-glass methods, credential/Key Vault rotation, Defender/Policy, and secure VM/cluster connectivity. |
+| Configuration | L158-L231 | Configuring and operating Nexus clusters and network fabric: ARM/JSONC templates, isolation domains, routing/BGP/ACL/QoS, Kubernetes settings, monitoring, security, and staged/commit-based config changes. |
+| Deployment | L232-L237 | Deploying and maintaining Nexus platform and fabric: prerequisites, image building, OS and fabric upgrades, and replacing or updating terminal servers in the network fabric. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -62,6 +62,7 @@ This skill requires **network access** to fetch documentation content:
 | Fix Azure Operator Nexus hardware validation failures | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-hardware-validation-failure |
 | Troubleshoot CSN-connected internet host access in AKS hybrid | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-internet-host-virtual-machine |
 | Troubleshoot isolation domain provisioning failures in Nexus | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-isolation-domain |
+| Troubleshoot unresponsive workloads in Nexus Kubernetes clusters | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-kubernetes-cluster-data-plane-loss |
 | Troubleshoot dual-stack Nexus Kubernetes cluster configuration | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-kubernetes-cluster-dual-stack-configuration |
 | Resolve Ready, SchedulingDisabled nodes after Nexus runtime upgrade | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-kubernetes-cluster-node-cordoned |
 | Fix Nexus workloads stuck after node power failure | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-kubernetes-cluster-stuck-workloads-due-to-power-failure |
@@ -72,10 +73,10 @@ This skill requires **network access** to fetch documentation content:
 | Fix Neighbor Group creation AuthorizationFailed errors in Nexus | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-neighbor-group-creation-error |
 | Resolve high disk utilization on Nexus network devices | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-network-device-disk-utilization |
 | Troubleshoot unhealthy NFS pods in Operator Nexus | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-network-file-system-unhealthy |
-| Fix Nexus Kubernetes pods stuck in ContainerCreating | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-nexus-kubernetes-cluster-pods |
+| Diagnose Nexus Kubernetes pods stuck in ContainerCreating | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-nexus-kubernetes-cluster-pods |
 | Troubleshoot Nexus KubernetesCluster node in NotReady | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-not-ready-kubernetes-cluster-node |
 | Recover Nexus OpenTelemetry collectors after storage loss | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-opentelemetry-storage-path-loss |
-| Troubleshoot packet loss between NAKS worker nodes | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-packet-loss |
+| Diagnose packet loss between Nexus AKS worker nodes | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-packet-loss |
 | Troubleshoot Operator Nexus bare metal server actions | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-reboot-reimage-replace |
 | Interpret and act on Azure Operator Nexus resource health alerts | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-resource-health-alerts |
 | Resolve storage control plane connectivity issues in Nexus | https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-storage-control-plane-disconnected |
@@ -106,6 +107,7 @@ This skill requires **network access** to fetch documentation content:
 ### Limits & Quotas
 | Topic | URL |
 |-------|-----|
+| Understand storage classes and capacity in Azure Operator Nexus Kubernetes | https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-storage-kubernetes |
 | Plan storage capacity with multiple Nexus appliances | https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-storage-multiple-appliances |
 | Expand nexus-shared storage capacity in Operator Nexus | https://learn.microsoft.com/en-us/azure/operator-nexus/howto-expand-csn-shared-storage |
 | Restart Nexus Kubernetes nodes and handle timeouts | https://learn.microsoft.com/en-us/azure/operator-nexus/howto-kubernetes-cluster-action-restart |

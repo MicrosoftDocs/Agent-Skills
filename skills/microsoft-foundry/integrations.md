@@ -7,14 +7,13 @@
 ### Integrations & Coding Patterns
 | Topic | URL |
 |-------|-----|
-| Use the Foundry hosted-agent token service for downstream calls | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-token-service |
 | Use long-running AgentServer SDK APIs in Foundry | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/long-running-agent-reference |
 | Handle native Activity protocol in Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/native-activity-adapter |
 | Add protocol adapters to Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/add-protocol-adapter |
 | Connect external model gateways to Foundry Agent Service | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/ai-gateway |
 | Build real-time voice agents on Foundry using invocations_ws | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/build-voice-agent |
 | Use cancel routes for long-running Foundry agent turns | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/cancel-hosted-agent-turn |
-| Connect browser audio to voice agents via WebRTC | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/connect-voice-agent-webrtc |
+| Integrate Foundry voice agents with WebRTC and Node.js | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/connect-voice-agent-webrtc |
 | Connect Foundry agents to Foundry IQ knowledge bases via MCP | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/foundry-iq-connect |
 | Host native Agent2Agent servers with Foundry A2A passthrough | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/host-agent-to-agent-server |
 | Enable agent optimizer integration for hosted agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/make-agent-optimizer-ready |
@@ -24,7 +23,7 @@
 | Connect Foundry IQ search indexes to agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/ai-search |
 | Integrate Azure Speech MCP tool with Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/azure-ai-speech |
 | Integrate Azure Functions as tools for Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/azure-functions |
-| Use Bing grounding tools with Foundry agents API | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/bing-tools |
+| Use Bing grounding tools with Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/bing-tools |
 | Automate browser tasks with Foundry Browser tool | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/browser-automation |
 | Use Code Interpreter tool in Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/code-interpreter |
 | Configure computer use tool for UI automation | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/computer-use |
@@ -37,7 +36,7 @@
 | Use reminder_preview tool for self-scheduling agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/reminder-tool |
 | Ground Foundry agents with SharePoint content | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/sharepoint |
 | Connect Foundry hosted agents to toolboxes over MCP | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/use-toolbox-hosted-agent |
-| Configure and use the web search tool in Foundry Agent Service | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/web-search |
+| Integrate web search tool with Foundry agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/web-search |
 | Integrate Foundry agents with Work IQ for M365 | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/work-iq |
 | Forward user tokens to Foundry hosted-agent code | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-on-behalf-of-flow |
 | Integrate Teams Phone or Twilio with voice agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/voice-agent-telephony-channels |
@@ -55,9 +54,8 @@
 | Deploy and call DeepSeek reasoning models in Foundry | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/tutorials/get-started-deepseek-r1 |
 | Integrate third-party safety guardrails with Foundry | https://learn.microsoft.com/en-us/azure/foundry/guardrails/third-party-integrations |
 | Route Foundry managed network traffic to on-premises | https://learn.microsoft.com/en-us/azure/foundry/how-to/access-on-premises-resources |
-| Enable Baseten on Foundry and manage quotas | https://learn.microsoft.com/en-us/azure/foundry/how-to/baseten/enable-and-deploy-models |
 | Deploy LoRA adapters on Foundry managed compute | https://learn.microsoft.com/en-us/azure/foundry/how-to/deploy-lora-managed-compute |
-| Host Microsoft Agent Framework agents as Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/framework-hosted-agents |
+| Host Microsoft Agent Framework agents on Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/framework-hosted-agents |
 | Integrate LangChain and LangGraph with Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain |
 | Connect LangGraph agents to Foundry Agent Service | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-agents |
 | Add Foundry long-term Memory to LangChain apps | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-memory |
@@ -85,8 +83,8 @@
 | Call o3-deep-research via Azure OpenAI Responses API | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/deep-research |
 | Fine-tune Azure OpenAI tool calling behavior | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/fine-tuning-functions |
 | Use function calling with Foundry chat models | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/function-calling |
-| Connect and stream audio with GPT-Live WebSockets | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-live |
-| Integrate GPT‑Live audio via WebRTC | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-live-webrtc |
+| Integrate GPT-Live over WebSocket for real-time voice | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-live |
+| Connect GPT-Live via WebRTC for low-latency audio | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-live-webrtc |
 | Call Azure OpenAI vision-enabled chat models via API | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision |
 | Configure JSON mode responses for Azure OpenAI | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/json-mode |
 | Integrate model router with agents and coding tools | https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/model-router-agents |

@@ -43,9 +43,9 @@ confusable_not_for: Not for Azure Data Box (use azure-data-box-family), Azure Da
 - **Unclassified**: 11
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 25
-- **Unchanged**: 0
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 26
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-data-share/azure-data-share.csv`
 
@@ -63,54 +63,6 @@ confusable_not_for: Not for Azure Data Box (use azure-data-box-family), Azure Da
 | *(Unclassified)* | 11 | 42.3% |
 
 ## Changes
-
-### New Pages
-
-- [Retirement](https://learn.microsoft.com/en-us/azure/data-share/retirement)
-
-### Updated Pages
-
-- [What is Azure Data Share?](https://learn.microsoft.com/en-us/azure/data-share/overview)
-  - Updated: 2026-01-09T08:00:00.000Z → 2026-10-13T08:00:00.000Z
-- [Supported data stores](https://learn.microsoft.com/en-us/azure/data-share/supported-data-stores)
-  - Updated: 2026-01-21T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Share data - Azure portal](https://learn.microsoft.com/en-us/azure/data-share/share-your-data-portal)
-  - Updated: 2026-01-21T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Share data - Bicep](https://learn.microsoft.com/en-us/azure/data-share/share-your-data-bicep)
-  - Updated: 2026-01-21T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Share data - ARM template](https://learn.microsoft.com/en-us/azure/data-share/share-your-data-arm)
-  - Updated: 2026-01-21T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Share data](https://learn.microsoft.com/en-us/azure/data-share/share-your-data)
-  - Updated: 2026-01-21T08:00:00.000Z → 2026-10-13T08:00:00.000Z
-- [Accept and receive data](https://learn.microsoft.com/en-us/azure/data-share/subscribe-to-data-share)
-  - Updated: 2026-01-21T08:00:00.000Z → 2026-10-13T08:00:00.000Z
-- [Security overview](https://learn.microsoft.com/en-us/azure/data-share/security)
-  - Updated: 2026-01-21T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Azure Data Share terminology](https://learn.microsoft.com/en-us/azure/data-share/terminology)
-  - Updated: 2026-01-21T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Roles and requirements](https://learn.microsoft.com/en-us/azure/data-share/concepts-roles-permissions)
-  - Updated: 2026-01-20T08:00:00.000Z → 2026-10-13T08:00:00.000Z
-- [Understand pricing](https://learn.microsoft.com/en-us/azure/data-share/concepts-pricing)
-  - Updated: 2026-01-20T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Azure PowerShell](https://learn.microsoft.com/en-us/azure/data-share/samples-powershell)
-  - Updated: 2026-01-21T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Share from Azure Storage](https://learn.microsoft.com/en-us/azure/data-share/how-to-share-from-storage)
-  - Updated: 2026-01-20T08:00:00.000Z → 2026-10-13T08:00:00.000Z
-- [Share from Azure SQL Database or Azure Synapse Analytics](https://learn.microsoft.com/en-us/azure/data-share/how-to-share-from-sql)
-  - Updated: 2026-01-20T08:00:00.000Z → 2026-10-13T08:00:00.000Z
-- [Add datasets](https://learn.microsoft.com/en-us/azure/data-share/how-to-add-datasets)
-  - Updated: 2026-01-20T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Configure dataset mappings](https://learn.microsoft.com/en-us/azure/data-share/how-to-configure-mapping)
-  - Updated: 2026-01-20T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Add recipients](https://learn.microsoft.com/en-us/azure/data-share/how-to-add-recipients)
-  - Updated: 2026-01-20T23:26:00.000Z → 2026-11-12T18:20:00.000Z
-- [Delete an invitation](https://learn.microsoft.com/en-us/azure/data-share/how-to-delete-invitation)
-  - Updated: 2026-01-20T08:00:00.000Z → 2026-11-12T18:20:00.000Z
-- [Revoke a share subscription](https://learn.microsoft.com/en-us/azure/data-share/how-to-revoke-share-subscription)
-  - Updated: 2026-01-20T23:26:00.000Z → 2026-11-12T18:20:00.000Z
-- [Monitor Data Share](https://learn.microsoft.com/en-us/azure/data-share/monitor-data-share)
-  - Updated: 2026-01-20T08:00:00.000Z → 2026-10-13T08:00:00.000Z
-- *...and 5 more*
 
 ## Classified Pages
 

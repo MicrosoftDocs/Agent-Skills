@@ -1,12 +1,12 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: 'Configuring AVS infrastructure: networking, storage, backup, monitoring,
     Arc/HCX/Cloud Director setup, SNAT/DNS/DHCP, vSAN policies, and integration with
     Azure services.'
   architecture-patterns: 'Network, storage, and sizing design for AVS: hub-spoke integration,
-    network patterns, storage planning, VMware Cloud Foundation/Cloud Director setups,
-    and GitHub Enterprise Server on AVS.'
+    network patterns, storage planning, VCF/VMware Cloud Director setups, GitHub Enterprise
+    Server, and Gen 2 private cloud architecture.'
   decision-making: 'Guidance for planning and choosing AVS solutions: API Management
     SKUs, backup and storage options, migration/region moves, and licensing/RI decisions
     for VMware, SQL, Windows, and VCF.'
@@ -19,8 +19,9 @@ category_descriptions:
   deployment: Guides for planning and deploying AVS for production, including Horizon/Citrix
     VDI, JetStream DR, VMware Cloud Director, and migrating SQL (Always On, FCI, standalone)
     to Azure VMware Solution.
-  troubleshooting: 'Diagnosing and fixing AVS issues: deployment failures, known platform
-    problems, DR/replication errors for VMs, and troubleshooting AVS Run Commands.'
+  troubleshooting: 'Diagnosing and fixing AVS issues: deployment failures, disaster
+    recovery problems for VMs, and Run Command errors, plus workarounds for common
+    operational faults.'
   best-practices: Best practices for preparing AVS private clouds for maintenance
     and tuning NSX/HCX scale and performance to optimize large-scale migration throughput
     and stability.
@@ -30,16 +31,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure VMware Solution development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when designing AVS networking/HCX, vSAN storage, Horizon/Citrix VDI, JetStream
-  DR, or SQL migrations, and other Azure VMware Solution related development tasks.
-  Not for Azure Virtual Machines (use azure-virtual-machines), Azure Large Instances
-  (use azure-large-instances), Azure Nutanix (use azure-nutanix), Azure Oracle (use
-  azure-oracle).
-use_when: Use when designing AVS networking/HCX, vSAN storage, Horizon/Citrix VDI,
-  JetStream DR, or SQL migrations, and other Azure VMware Solution related development
-  tasks.
+  Use when designing AVS private clouds, NSX/HCX networking, vSAN storage, Horizon/VDI,
+  or JetStream DR workloads, and other Azure VMware Solution related development tasks.
+  Not for Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Machine
+  Scale Sets (use azure-vm-scalesets), Azure Nutanix (use azure-nutanix), Azure Oracle
+  (use azure-oracle).
+use_when: Use when designing AVS private clouds, NSX/HCX networking, vSAN storage,
+  Horizon/VDI, or JetStream DR workloads, and other Azure VMware Solution related
+  development tasks.
 confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines), Azure
-  Large Instances (use azure-large-instances), Azure Nutanix (use azure-nutanix),
+  Virtual Machine Scale Sets (use azure-vm-scalesets), Azure Nutanix (use azure-nutanix),
   Azure Oracle (use azure-oracle).
 ---
 # Azure VMware Solution Crawl Report
@@ -53,10 +54,10 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 - **Unclassified**: 39
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 11
-- **Unchanged**: 132
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 3
+- **Unchanged**: 141
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-vmware-solution/azure-vmware-solution.csv`
 
 ## Classification Statistics
@@ -76,38 +77,14 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 
 ## Changes
 
-### New Pages
-
-- [Install Arc agent and extensions on discovered VMs](https://learn.microsoft.com/en-us/azure/azure-vmware/arc-onboard-vms)
-
 ### Updated Pages
 
-- [Deploy Arc-enabled VMware vSphere for Azure VMware Solution private cloud](https://learn.microsoft.com/en-us/azure/azure-vmware/deploy-arc-for-azure-vmware-solution)
-  - Updated: 2026-03-09T22:17:00.000Z → 2026-11-17T20:56:00.000Z
-- [Manage Arc-enabled Azure VMware Solution](https://learn.microsoft.com/en-us/azure/azure-vmware/manage-arc-enabled-azure-vmware-solution)
-  - Updated: 2026-03-13T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [Remove Arc-enabled Azure VMware Solution vSphere resources from Azure](https://learn.microsoft.com/en-us/azure/azure-vmware/remove-arc-enabled-azure-vmware-solution-vsphere-resources-from-azure)
-  - Updated: 2026-03-18T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [VMware Cloud Foundation 9.1](https://learn.microsoft.com/en-us/azure/azure-vmware/architecture-vmware-cloud-foundation)
-  - Updated: 2026-11-06T08:00:00.000Z → 2026-11-25T08:00:00.000Z
-- [What's new](https://learn.microsoft.com/en-us/azure/azure-vmware/azure-vmware-solution-platform-updates)
-  - Updated: 2026-11-04T08:00:00.000Z → 2026-11-26T08:00:00.000Z
+- [Plan maintenance for Azure VMware Solution](https://learn.microsoft.com/en-us/azure/azure-vmware/maintenance-orchestration)
+  - Updated: 2026-10-22T17:12:00.000Z → 2026-12-16T23:17:00.000Z
+- [Design considerations for Gen 2](https://learn.microsoft.com/en-us/azure/azure-vmware/native-network-design-consideration)
+  - Updated: 2026-10-29T08:00:00.000Z → 2026-12-18T18:13:00.000Z
 - [Known issues](https://learn.microsoft.com/en-us/azure/azure-vmware/azure-vmware-solution-known-issues)
-  - Updated: 2026-11-03T08:00:00.000Z → 2026-11-24T18:15:00.000Z
-- [4 - Install and activate VMware HCX in Azure VMware Solution](https://learn.microsoft.com/en-us/azure/azure-vmware/install-vmware-hcx)
-  - Updated: 2025-12-08T23:11:00.000Z → 2026-12-11T06:10:00.000Z
-- [6 - Uninstall VMware HCX in Azure VMware Solution](https://learn.microsoft.com/en-us/azure/azure-vmware/uninstall-vmware-hcx)
-  - Updated: 2026-06-02T08:00:00.000Z → 2026-11-19T23:26:00.000Z
-- [1 - Network planning checklist](https://learn.microsoft.com/en-us/azure/azure-vmware/tutorial-network-checklist)
-  - Updated: 2025-12-16T08:00:00.000Z → 2026-12-09T23:08:00.000Z
-- [Configure portable VCF](https://learn.microsoft.com/en-us/azure/azure-vmware/vmware-cloud-foundations-license-portability)
-  - Updated: 2026-08-17T18:22:00.000Z → 2026-11-19T18:12:00.000Z
-- [Azure VMware Solution private cloud maintenance](https://learn.microsoft.com/en-us/azure/azure-vmware/azure-vmware-solution-private-cloud-maintenance)
-  - Updated: 2026-11-02T06:11:00.000Z → 2026-11-23T18:12:00.000Z
-
-### Deleted Pages
-
-- ~~Enable guest management and install extensions on Arc-enabled VMs~~ (https://learn.microsoft.com/en-us/azure/azure-vmware/arc-enable-guest-management)
+  - Updated: 2026-11-24T18:15:00.000Z → 2026-12-18T08:00:00.000Z
 
 ## Classified Pages
 
@@ -162,7 +139,7 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Install Arc agent and extensions on discovered VMs](https://learn.microsoft.com/en-us/azure/azure-vmware/arc-onboard-vms) | configuration | 0.70 | Onboarding discovered VMs and installing Arc agents/extensions for Azure VMware Solution generally requires product-specific commands, extension identifiers, and configuration parameters (such as agent settings and extension names) that are not generic. This is primarily about configuring agents and extensions, so configuration is the closest matching sub-skill. |
 | [Install Cloud Backup for Virtual Machines](https://learn.microsoft.com/en-us/azure/azure-vmware/install-cloud-backup-virtual-machines) | integrations | 0.70 | Covers installing a specific Cloud Backup for Virtual Machines plug-in within Azure VMware Solution to back up Azure NetApp Files datastores and VMs. This is a product-specific integration pattern between AVS and NetApp, likely including configuration steps and parameters unique to this integration, which qualifies as integrations-focused expert knowledge. |
 | [Internet connectivity design considerations](https://learn.microsoft.com/en-us/azure/azure-vmware/architecture-design-public-internet-access) | architecture-patterns | 0.70 | Network design considerations and solutions for AVS-specific use cases constitute product-specific architecture patterns. |
-| [Known issues](https://learn.microsoft.com/en-us/azure/azure-vmware/azure-vmware-solution-known-issues) | troubleshooting | 0.70 | A known-issues article usually contains specific symptoms, causes, and workarounds, often organized in tables. This matches the troubleshooting pattern (symptom → cause → resolution) and is product-specific expert knowledge not generally known from training. |
+| [Known issues](https://learn.microsoft.com/en-us/azure/azure-vmware/azure-vmware-solution-known-issues) | troubleshooting | 0.70 | A 'known issues' page typically lists product-specific symptoms, causes, and workarounds that aren't inferable from general knowledge. These are unique, time-bound troubleshooting details for Azure VMware Solution rather than conceptual guidance. |
 | [License SQL Server, Windows Server and Linux in Azure VMware Solution](https://learn.microsoft.com/en-us/azure/azure-vmware/license-sql-windows-in-avs) | decision-making | 0.70 | Provides detailed, product-specific licensing considerations for SQL Server, Windows Server, and Linux on Azure VMware Solution, including how Azure Hybrid Benefit applies and compliance implications. This is specialized decision guidance not derivable from generic knowledge. |
 | [Manage Arc-enabled Azure VMware Solution](https://learn.microsoft.com/en-us/azure/azure-vmware/manage-arc-enabled-azure-vmware-solution) | configuration | 0.70 | Managing Arc-enabled Azure VMware private cloud (updating vSphere credentials, upgrading the Arc resource bridge, collecting logs) involves specific resource names, configuration flows, and log collection mechanisms unique to Arc-enabled AVS. These are concrete, product-specific management and configuration operations, best classified as configuration. |
 | [Migrate](https://learn.microsoft.com/en-us/azure/azure-vmware/architecture-migrate) | configuration | 0.70 | Contains product-specific behavior (ICMP disabled, interaction with default routes) and configuration steps for Managed SNAT. |
@@ -182,7 +159,7 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [VMware HCX Mobility Optimized Networking (MON) guidance](https://learn.microsoft.com/en-us/azure/azure-vmware/vmware-hcx-mon-guidance) | best-practices | 0.70 | Provides recommended configurations to mitigate NSX data path constraints and improve HCX migration performance—product-specific best practices. |
 | [Configure VMware Aria Operations](https://learn.microsoft.com/en-us/azure/azure-vmware/vrealize-operations-for-azure-vmware-solution) | configuration | 0.68 | The page describes detailed, product-specific setup of VMware Aria Operations with Azure VMware Solution, including configuration steps and parameters unique to this integration (vCenter, NSX Manager, AVS private cloud specifics). This goes beyond generic concepts and provides concrete configuration knowledge that an LLM is unlikely to infer from training alone, but it does not focus on limits, troubleshooting, or decision matrices. |
 | [Configure vSAN ESA](https://learn.microsoft.com/en-us/azure/azure-vmware/configure-vsan-esa) | limits-quotas | 0.68 | Summary indicates a table of AVS host types that support vSAN ESA as default and their per-cluster configurations; these are concrete, SKU-specific configuration/limit values that qualify as expert knowledge about supported host types and configurations. |
-| [Design considerations for Gen 2](https://learn.microsoft.com/en-us/azure/azure-vmware/native-network-design-consideration) | architecture-patterns | 0.68 | Design considerations for AVS Gen2 private clouds are product-specific and include concrete guidance on how to architect connectivity between on-premises, Azure resources, and AVS. This is architecture and pattern guidance unique to Azure VMware Solution rather than generic networking concepts. |
+| [Design considerations for Gen 2](https://learn.microsoft.com/en-us/azure/azure-vmware/native-network-design-consideration) | architecture-patterns | 0.68 | The page provides product-specific design considerations and patterns for Azure VMware Solution Generation 2 private clouds, focusing on how to connect on-premises and Azure resources and addressing concrete use cases. It goes beyond conceptual overview by giving implementation-oriented guidance unique to this service’s networking and access model, fitting the architecture-patterns category best. |
 | [Elastic SAN datastore support on Azure VMware Solution using Service Endpoints](https://learn.microsoft.com/en-us/azure/azure-vmware/elastic-san-datastore-support-service-endpoints) | configuration | 0.68 | The summary indicates product-specific constraints (only new datastores, only AVS Gen 2 architecture) and details about using service endpoints for Elastic SAN as an external datastore on AVS. This is configuration-focused guidance with AVS/Elastic SAN–specific requirements that go beyond generic knowledge, but there’s no clear mention of numeric limits/quotas or decision matrices. |
 | [External storage solutions](https://learn.microsoft.com/en-us/azure/azure-vmware/ecosystem-external-storage-solutions) | decision-making | 0.68 | The page discusses Azure VMware Solution vSAN capacity constraints and when to use external storage solutions. While the summary is truncated, this type of overview for external storage solutions typically includes product-specific guidance on selecting between options (for example, scenarios where vSAN capacity or performance characteristics drive the choice of external storage). This is decision-oriented content specific to AVS storage architecture rather than generic storage theory, so it fits best under decision-making. |
 | [Move Azure VMware Solution resources across regions](https://learn.microsoft.com/en-us/azure/azure-vmware/move-azure-vmware-solution-across-regions) | decision-making | 0.68 | Migration article for moving AVS between regions typically includes region-specific capabilities, prerequisites, and step-by-step migration guidance (source vs target regions, sequencing, constraints). This is specialized decision/migration guidance that helps choose how and when to move AVS resources, beyond generic concepts. |
@@ -247,7 +224,6 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Deploy vSAN stretched clusters](https://learn.microsoft.com/en-us/azure/azure-vmware/deploy-vsan-stretched-clusters) | 0.30 | Summary indicates a procedural deployment guide for vSAN stretched clusters without exposing specific limits, configuration parameter tables, or decision matrices. Likely step-by-step instructions rather than reusable expert configuration or limits data. |
 | [Internet connectivity options](https://learn.microsoft.com/en-us/azure/azure-vmware/native-internet-connectivity-design-considerations) | 0.30 | Internet connectivity options article; summary indicates design considerations and options, but no clear evidence of numeric thresholds, decision matrices, or detailed configuration tables. |
 | [Move Azure VMware Solution subscriptions](https://learn.microsoft.com/en-us/azure/azure-vmware/move-ea-csp-subscriptions) | 0.30 | Describes moving an AVS subscription between subscriptions, likely as a procedural/billing operation. The summary does not indicate presence of limits tables, configuration parameter references, or decision matrices; it appears to be a how-to without reusable expert constraints. |
-| [Plan maintenance for Azure VMware Solution](https://learn.microsoft.com/en-us/azure/azure-vmware/maintenance-orchestration) | 0.30 | The page appears to be a procedural guide on using maintenance orchestration for Azure VMware Solution via the Azure portal. From the summary, it doesn't clearly indicate specific numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Without evidence of detailed limits, configuration options, or troubleshooting mappings, it doesn't meet the expert-knowledge criteria for any sub-skill type. |
 | [Restore VMs](https://learn.microsoft.com/en-us/azure/azure-vmware/restore-azure-netapp-files-vms) | 0.30 | Procedural restore-how-to for Cloud Backup and vCenter; description suggests step-by-step operations without explicit limits, config tables, error-code mappings, or product-specific parameter references that meet any sub-skill criteria. |
 | [Restore guest files and folders](https://learn.microsoft.com/en-us/azure/azure-vmware/restore-guest-files-folders) | 0.30 | How-to guide for restoring guest files/folders from VMDK; summary indicates operational steps only, with no numeric limits, configuration matrices, error-code troubleshooting, or detailed parameter tables required for any sub-skill type. |
 | [Run Command](https://learn.microsoft.com/en-us/azure/azure-vmware/using-run-command) | 0.30 | Appears to be a general overview of Run Commands in Azure VMware Solution and CloudAdmin role capabilities. The summary does not indicate detailed parameter tables, configuration values, or error mappings; it mainly explains what Run Commands are and supported operations, which is conceptual rather than expert-level specifics. |
@@ -262,3 +238,4 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Security solutions for Azure VMware Solution](https://learn.microsoft.com/en-us/azure/azure-vmware/ecosystem-security-solutions) | 0.20 | High-level description of security partner solutions and ecosystem; appears marketing/overview oriented without specific RBAC roles, configuration parameters, or detailed integration settings. Lacks the concrete, product-specific security configuration details required for the security or other expert categories. |
 | [What's new](https://learn.microsoft.com/en-us/azure/azure-vmware/azure-vmware-solution-platform-updates) | 0.20 | A 'what's new' platform updates page typically lists feature changes and maintenance timelines but not detailed limits, configuration matrices, or decision criteria. It’s mostly release/marketing-style information rather than reusable expert knowledge per the defined sub-skill types. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/azure-vmware/faq) | - | FAQ page with general Q&A about Azure VMware Solution; does not primarily provide structured limits, configuration tables, error-code-based troubleshooting, or other detailed expert-only data as defined by the sub-skill types. |
+| [Plan maintenance for Azure VMware Solution](https://learn.microsoft.com/en-us/azure/azure-vmware/maintenance-orchestration) | - | Likely a procedural guide on using maintenance orchestration in the Azure portal without detailed limits, quotas, configuration tables, or error-code-based troubleshooting. Appears focused on how to schedule/reschedule maintenance rather than product-specific numeric constraints, decision matrices, or configuration parameter references. |

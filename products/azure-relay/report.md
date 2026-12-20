@@ -37,9 +37,9 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 - **Unclassified**: 16
 
 ### Incremental Update
-- **New Pages**: 1
+- **New Pages**: 0
 - **Updated Pages**: 0
-- **Unchanged**: 27
+- **Unchanged**: 28
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-relay/azure-relay.csv`
 
@@ -54,10 +54,6 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Eve
 | *(Unclassified)* | 16 | 57.1% |
 
 ## Changes
-
-### New Pages
-
-- [Migrate WCF Relay to Hybrid Connections](https://learn.microsoft.com/en-us/azure/azure-relay/migrate-wcf-relay-to-hybrid-connections-how-to)
 
 ## Classified Pages
 

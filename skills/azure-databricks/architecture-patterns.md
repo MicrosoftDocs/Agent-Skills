@@ -17,21 +17,16 @@
 | Choose data modeling options in AI/BI dashboards | https://learn.microsoft.com/en-us/azure/databricks/dashboards/manage/data-modeling/ |
 | Design dashboard relationships for multi-fact AI/BI models | https://learn.microsoft.com/en-us/azure/databricks/dashboards/manage/data-modeling/dashboard-relationships/ |
 | Implement fan-in and fan-out in Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/data-engineering/fan-in-fan-out |
-| Design schema evolution for Databricks pipelines | https://learn.microsoft.com/en-us/azure/databricks/data-engineering/schema-evolution |
 | Model CDC and snapshots in Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/data-engineering/what-is-cdc |
 | Design data quality monitoring with Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/ |
 | Use data profiling for table and model monitoring | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/data-profiling/ |
-| Implement horizontal scaling patterns for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/horizontal-scaling |
 | Use Genie for Industries context engines for domain AI | https://learn.microsoft.com/en-us/azure/databricks/genie-one/genie-for-industries |
 | Use Unity Catalog naming and access pattern for large organizations | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-governance-strategy/medium-large-organizations |
 | Apply Unity Catalog pattern for small Databricks organizations | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-governance-strategy/small-organizations |
-| Understand Lakeflow Connect connector architecture | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/ |
-| Apply common patterns for Lakeflow managed ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/common-patterns |
 | Choose and configure continuous mode for CDC pipelines | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/continuous-integrated-cdc |
 | Understand Oracle integrated CDC connector concepts | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/oracle-concepts |
-| Configure SCD type 1 and 2 history in Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/scd |
 | Design Zerobus Ingest schemas for validation and evolution | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-schema-management |
-| Use metadata-driven For each jobs with control tables | https://learn.microsoft.com/en-us/azure/databricks/jobs/how-to/foreach-sql-lookup-tutorial |
+| Understand Azure Databricks Excel Add-in architecture and security | https://learn.microsoft.com/en-us/azure/databricks/integrations/excel/architecture |
 | Apply data and AI governance architecture in Databricks | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/data-governance/ |
 | Design HA and disaster recovery for Databricks | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/deployment-guide/ha-dr |
 | Design interoperability and usability for Databricks platforms | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/interoperability-and-usability/ |
@@ -48,7 +43,6 @@
 | Use REPLACE WHERE flows for batch recomputes | https://learn.microsoft.com/en-us/azure/databricks/ldp/flows-replace-where |
 | Design online workflows with Databricks Feature Serving | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/online-workflows |
 | Choose Databricks model deployment patterns | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/mlops/deployment-patterns |
-| Use Triton backend for high-throughput GPU serving | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/serve-triton |
 | Choose between single-node and distributed training on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/train-model/distributed-training/ |
 | Choose and train deep learning recommenders on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/train-recommender-models |
 | Design Lakebase high availability compute topology | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/high-availability |
@@ -65,7 +59,7 @@
 | Understand serverless connectivity options to on-premises networks | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/ |
 | Connect serverless to on-premises HTTP(S) via Azure Application Gateway | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/azure-app-gateway |
 | Use serverless outbound IP ranges to reach public endpoints | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/outbound-ips |
-| Design private network gateways for on-premises connectivity | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/private-gateway |
+| Design private network gateways for on-premises Databricks access | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/private-gateway |
 | Use Private Link service to connect serverless to on-premises | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/private-link-service |
 | Connect serverless to on-premises via SSH reverse tunnels | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/reverse-ssh |
 | Choose storage patterns for semi-structured data in Databricks | https://learn.microsoft.com/en-us/azure/databricks/semi-structured/ |

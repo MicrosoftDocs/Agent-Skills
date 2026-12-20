@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   architecture-patterns: 'Designing Service Fabric cluster architecture: cross-AZ
     replica rings, CRP/CRM internals, service affinity, movement cost, defragmentation,
@@ -25,23 +25,22 @@ category_descriptions:
   integrations: Patterns and tools for integrating Service Fabric apps with Azure
     services, remoting/actors/ASP.NET Core, containers, API Management, and managing
     clusters via CLI/PowerShell/sfctl.
-  limits-quotas: 'Configuring Service Fabric app upgrade settings: health policies,
-    rolling upgrade behavior, monitoring, and timeout parameters to control safe,
-    reliable deployments.'
+  limits-quotas: Configuring Service Fabric app upgrade settings/timeouts and checking
+    supported cluster versions, compatibility, and upgrade paths.
 skill_description: Expert knowledge for Azure Service Fabric development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when designing clusters, Reliable Services/Actors, reverse proxy/API gateway,
-  backups, or CI/CD deployments, and other Azure Service Fabric related development
-  tasks. Not for Azure Cloud Services (use azure-cloud-services), Azure Kubernetes
-  Service (AKS) (use azure-kubernetes-service), Azure Container Apps (use azure-container-apps),
-  Azure App Service (use azure-app-service).
-use_when: Use when designing clusters, Reliable Services/Actors, reverse proxy/API
-  gateway, backups, or CI/CD deployments, and other Azure Service Fabric related development
-  tasks.
+  Use when designing Service Fabric clusters, Reliable Services/Actors, containers,
+  reverse proxy/API gateway, or CI/CD deployments, and other Azure Service Fabric
+  related development tasks. Not for Azure Cloud Services (use azure-cloud-services),
+  Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Container Apps
+  (use azure-container-apps), Azure Virtual Machines (use azure-virtual-machines).
+use_when: Use when designing Service Fabric clusters, Reliable Services/Actors, containers,
+  reverse proxy/API gateway, or CI/CD deployments, and other Azure Service Fabric
+  related development tasks.
 confusable_not_for: Not for Azure Cloud Services (use azure-cloud-services), Azure
   Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Container Apps (use
-  azure-container-apps), Azure App Service (use azure-app-service).
+  azure-container-apps), Azure Virtual Machines (use azure-virtual-machines).
 ---
 # Azure Service Fabric Crawl Report
 
@@ -55,8 +54,8 @@ confusable_not_for: Not for Azure Cloud Services (use azure-cloud-services), Azu
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 7
-- **Unchanged**: 399
+- **Updated Pages**: 1
+- **Unchanged**: 405
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-service-fabric/azure-service-fabric.csv`
 
@@ -67,10 +66,10 @@ confusable_not_for: Not for Azure Cloud Services (use azure-cloud-services), Azu
 | architecture-patterns | 10 | 2.5% |
 | best-practices | 30 | 7.4% |
 | configuration | 118 | 29.1% |
-| decision-making | 8 | 2.0% |
+| decision-making | 7 | 1.7% |
 | deployment | 57 | 14.0% |
 | integrations | 34 | 8.4% |
-| limits-quotas | 1 | 0.2% |
+| limits-quotas | 2 | 0.5% |
 | security | 53 | 13.1% |
 | troubleshooting | 19 | 4.7% |
 | *(Unclassified)* | 76 | 18.7% |
@@ -79,20 +78,8 @@ confusable_not_for: Not for Azure Cloud Services (use azure-cloud-services), Azu
 
 ### Updated Pages
 
-- [Back up and restore actors](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-reliable-actors-backup-and-restore)
-  - Updated: 2026-03-22T08:00:00.000Z → 2026-12-01T23:03:00.000Z
-- [Use Patch Orchestration Application (POA)](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-patch-orchestration-application)
-  - Updated: 2026-03-22T08:00:00.000Z → 2026-11-05T08:00:00.000Z
-- [Set up Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-creation-setup-aad)
-  - Updated: 2026-03-22T08:00:00.000Z → 2026-12-01T08:00:00.000Z
-- [Manually scale out](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-scale-in-out)
-  - Updated: 2026-03-22T08:00:00.000Z → 2026-12-03T18:05:00.000Z
-- [Service Fabric managed clusters FAQ](https://learn.microsoft.com/en-us/azure/service-fabric/faq-managed-cluster)
-  - Updated: 2026-03-22T22:03:00.000Z → 2026-12-03T18:05:00.000Z
-- [Use a certificate in a container](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-securing-containers)
-  - Updated: 2026-03-22T08:00:00.000Z → 2026-12-01T23:03:00.000Z
-- [How to deploy application with a system-assigned managed identity](https://learn.microsoft.com/en-us/azure/service-fabric/how-to-deploy-service-fabric-application-system-assigned-managed-identity)
-  - Updated: 2026-03-22T08:00:00.000Z → 2026-12-01T23:03:00.000Z
+- [Service Fabric versions](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-versions)
+  - Updated: 2026-10-20T17:08:00.000Z → 2026-12-15T14:16:00.000Z
 
 ## Classified Pages
 
@@ -347,7 +334,7 @@ confusable_not_for: Not for Azure Cloud Services (use azure-cloud-services), Azu
 | [Service Fabric cluster with ARM template](https://learn.microsoft.com/en-us/azure/service-fabric/quickstart-cluster-template) | deployment | 0.70 | ARM template quickstart for Service Fabric test clusters; includes cluster resource schema and required properties that are product-specific. |
 | [Service Fabric cluster with Bicep](https://learn.microsoft.com/en-us/azure/service-fabric/quickstart-cluster-bicep) | deployment | 0.70 | Bicep-based deployment of a Service Fabric test cluster; includes resource definitions and cluster-specific deployment parameters unique to Service Fabric. |
 | [Service Fabric events](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-diagnostics-events) | configuration | 0.70 | Describes structured events, their mapping to entities, and provides a list; product-specific event schema and usage patterns qualify as expert configuration knowledge. |
-| [Service Fabric versions](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-versions) | decision-making | 0.70 | Page contains detailed tables of currently supported Service Fabric and platform versions, with specific version numbers and support status. This is expert, time-sensitive knowledge used to decide which runtime/cluster version to deploy or upgrade to, fitting decision-making around version selection and support lifecycle rather than generic concepts. |
+| [Service Fabric versions](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-versions) | limits-quotas | 0.70 | Page contains detailed tables of actively supported Service Fabric and platform versions, which are specific, time-bound compatibility and support constraints that an LLM wouldn’t reliably know from training. These version matrices function as precise limits on what cluster versions are supported, aligning best with limits-quotas. |
 | [Service Remoting - C#](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-reliable-services-communication-remoting) | integrations | 0.70 | Shows how to configure Service Fabric remoting for C# services with specific APIs, listener setup, and parameters unique to Service Fabric remoting. |
 | [Service Remoting - Java](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-reliable-services-communication-remoting-java) | integrations | 0.70 | Provides Java-specific Service Fabric remoting setup with concrete API usage and configuration patterns unique to this product. |
 | [Service movement](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-resource-manager-movement-cost) | architecture-patterns | 0.70 | Explains movement cost concept and how to specify it to meet architectural needs; includes product-specific trade-offs and configuration patterns. |

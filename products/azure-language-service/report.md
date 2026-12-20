@@ -55,8 +55,8 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 13
-- **Unchanged**: 167
+- **Updated Pages**: 0
+- **Unchanged**: 180
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-language-service/azure-language-service.csv`
 
@@ -76,35 +76,6 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | *(Unclassified)* | 98 | 54.4% |
 
 ## Changes
-
-### Updated Pages
-
-- [Encrypt data at rest](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/encrypt-data-at-rest)
-  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Configure your environment and Azure resources](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/configure-azure-resources)
-  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Network isolation and private endpoints](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/network-isolation)
-  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Troubleshooting](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/how-to/troubleshooting)
-  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/language-support)
-  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Plan your app](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/plan)
-  - Updated: 2026-06-30T22:14:00.000Z → 2026-11-17T19:54:00.000Z
-- [Confidence score](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/confidence-score)
-  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Limits](https://learn.microsoft.com/en-us/azure/ai-services/language-service/question-answering/concepts/limits)
-  - Updated: 2026-06-30T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [What's new](https://learn.microsoft.com/en-us/azure/ai-services/language-service/whats-new)
-  - Updated: 2026-07-21T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/concepts/language-support)
-  - Updated: 2026-08-17T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- [Language support](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/language-support)
-  - Updated: 2026-08-17T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- [Extended format](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/concepts/entity-categories)
-  - Updated: 2026-06-02T08:00:00.000Z → 2026-12-10T08:00:00.000Z
-- [List format](https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/concepts/entity-categories-list)
-  - Updated: 2026-08-15T08:00:00.000Z → 2026-12-10T08:00:00.000Z
 
 ## Classified Pages
 

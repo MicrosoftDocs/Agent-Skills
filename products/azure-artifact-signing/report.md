@@ -16,6 +16,8 @@ skill_description: Expert knowledge for Azure Artifact Signing development inclu
   decision making, security, configuration, and integrations & coding patterns. Use
   when managing signing certs, RBAC, DGSSv2 migration, diagnostics/logs, or CI/CD
   signing integrations, and other Azure Artifact Signing related development tasks.
+  Not for Azure Key Vault (use azure-key-vault), Azure Artifacts (use azure-artifacts),
+  Azure Information Protection (use azure-information-protection).
 use_when: Use when managing signing certs, RBAC, DGSSv2 migration, diagnostics/logs,
   or CI/CD signing integrations, and other Azure Artifact Signing related development
   tasks.
@@ -34,8 +36,8 @@ confusable_not_for: Not for Azure Key Vault (use azure-key-vault), Azure Artifac
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 12
+- **Updated Pages**: 0
+- **Unchanged**: 14
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-artifact-signing/azure-artifact-signing.csv`
 
@@ -50,13 +52,6 @@ confusable_not_for: Not for Azure Key Vault (use azure-key-vault), Azure Artifac
 | *(Unclassified)* | 5 | 35.7% |
 
 ## Changes
-
-### Updated Pages
-
-- [Artifact Signing certificate management](https://learn.microsoft.com/en-us/azure/artifact-signing/concept-certificate-management)
-  - Updated: 2026-10-01T11:42:00.000Z → 2026-11-24T23:14:00.000Z
-- [Frequently asked questions about Artifact Signing](https://learn.microsoft.com/en-us/azure/artifact-signing/faq)
-  - Updated: 2026-10-27T22:17:00.000Z → 2026-11-20T23:21:00.000Z
 
 ## Classified Pages
 

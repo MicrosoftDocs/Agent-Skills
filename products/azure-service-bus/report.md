@@ -52,8 +52,8 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Relay
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 3
-- **Unchanged**: 128
+- **Updated Pages**: 0
+- **Unchanged**: 131
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-service-bus/azure-service-bus.csv`
 
@@ -73,15 +73,6 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Relay
 | *(Unclassified)* | 38 | 29.0% |
 
 ## Changes
-
-### Updated Pages
-
-- [Monitoring data reference](https://learn.microsoft.com/en-us/azure/service-bus-messaging/monitor-service-bus-reference)
-  - Updated: 2026-10-20T05:13:00.000Z → 2026-11-10T08:00:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-faq)
-  - Updated: 2026-07-20T22:11:00.000Z → 2026-11-20T23:21:00.000Z
-- [Handling outages and disasters](https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-outages-disasters)
-  - Updated: 2026-02-02T06:11:00.000Z → 2026-11-24T23:14:00.000Z
 
 ## Classified Pages
 

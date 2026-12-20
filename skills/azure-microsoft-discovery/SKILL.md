@@ -1,9 +1,9 @@
 ---
 name: azure-microsoft-discovery
-description: Expert knowledge for Azure Microsoft Discovery development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when sharing Discovery sessions, securing supercomputers, planning quotas, deploying Discovery Engine, or using REST/SDK APIs, and other Azure Microsoft Discovery related development tasks.
+description: Expert knowledge for Azure Microsoft Discovery development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Discovery workspaces, shared sessions, supercomputers, REST/SDK job runs, or observability logs, and other Azure Microsoft Discovery related development tasks.
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Microsoft Discovery Skill
@@ -24,22 +24,22 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L37-L46 | Diagnosing and fixing Discovery Engine task, onboarding, and deployment failures, using activity log correlation IDs, and resolving specific Microsoft Discovery error codes and known issues. |
+| Troubleshooting | L37-L46 | Diagnosing and fixing Discovery Engine task, deployment, onboarding, and activity log issues, including known problems, error codes/messages, and correlation ID-based troubleshooting. |
 | Best Practices | L47-L54 | Safe and effective Discovery usage: project/session setup, responsible AI guidelines, and NSG/UDR network planning for supercomputer access. |
-| Decision Making | L55-L66 | Architecture, deployment, networking, regions, BCDR, billing, and model/agent selection guidance to design and plan a Discovery setup that meets capacity, compliance, and cost needs. |
+| Decision Making | L55-L66 | Guidance on Discovery architecture, deployment paths, agent/model types, regions, networking, BCDR, and billing to choose the right setup and costs for your scenario. |
 | Architecture & Design Patterns | L67-L72 | Designing and implementing shared session patterns in Discovery Engine, including trust models, basic vs advanced session sharing, and how to structure multi-user or multi-app Discovery sessions |
-| Limits & Quotas | L73-L80 | File size/format limits, job and onboarding bounds, required Azure quotas/reservations, and naming rules/constraints for Discovery resources. |
-| Security | L81-L101 | Security, encryption, identities, RBAC, networking, audit logging, STRIDE threat mapping, and secure configuration of Discovery projects, storage, and supercomputers |
-| Configuration | L102-L125 | Configuring Discovery resources (workspaces, supercomputers, storage, networking, ACR), onboarding settings, data handling, and accessing/analysing logs and reports for observability and troubleshooting |
-| Integrations & Coding Patterns | L126-L135 | Using REST APIs and SDKs (.NET, Java, JavaScript) to provision Discovery supercomputers, run/monitor jobs, and implement tool action scripts and I/O integration. |
-| Deployment | L136-L144 | Guides for preparing Azure environments and deploying, hardening, upgrading, validating, and registering tools/resources for the Microsoft Discovery platform and Supercomputer. |
+| Limits & Quotas | L73-L80 | Discovery limits on files, jobs, naming, and required Azure quotas/reservations, including size/count caps, onboarding bounds, and resource naming rules. |
+| Security | L81-L101 | Security, encryption, identities, RBAC, networking, audit logging, and threat mapping for Discovery projects, workspaces, and supercomputers, including keys, private endpoints, and provenance. |
+| Configuration | L102-L127 | Configuring Discovery tools, workspaces, networking, storage, bookshelves, supercomputers, data handling, and observability/logging (Log Analytics, activity logs, onboarding reports). |
+| Integrations & Coding Patterns | L128-L137 | Using REST APIs and SDKs (.NET, Java, JavaScript) to provision Discovery supercomputers, run/monitor jobs, and implement tool action scripts and I/O integration. |
+| Deployment | L138-L147 | Guides for preparing Azure environments and deploying Discovery: AKS upgrades, multi-region setups, hardened networks, core platform onboarding, tool registration, and readiness validation. |
 
 ### Troubleshooting
 | Topic | URL |
 |-------|-----|
 | Troubleshoot task execution issues in Discovery Engine | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-debug-task-execution |
 | Find Activity Log correlation IDs for Discovery operations | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-get-correlation-id |
-| Work around known issues in Microsoft Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/known-issues |
+| Resolve known issues in Microsoft Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/known-issues |
 | Resolve Microsoft Discovery onboarding tool failures | https://learn.microsoft.com/en-us/azure/microsoft-discovery/troubleshoot-deployment-tool |
 | Troubleshoot common Microsoft Discovery deployment issues | https://learn.microsoft.com/en-us/azure/microsoft-discovery/troubleshoot-microsoft-discovery |
 | Resolve Microsoft Discovery error codes and messages | https://learn.microsoft.com/en-us/azure/microsoft-discovery/troubleshooting-error-code |
@@ -55,12 +55,12 @@ This skill requires **network access** to fetch documentation content:
 ### Decision Making
 | Topic | URL |
 |-------|-----|
-| Choose Discovery architecture and immutable settings | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-deployment-decisions |
+| Make architecture and deployment decisions for Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-deployment-decisions |
 | Plan Microsoft Discovery deployment paths and prerequisites | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-deployment-planning |
 | Choose appropriate agent types in Microsoft Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-discovery-agent-types |
 | Understand Microsoft Discovery billing and charges | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-discovery-billing |
 | Plan BCDR strategy for Microsoft Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-discovery-business-continuity-disaster-recovery |
-| Deploy Discovery across regions for capacity and compliance | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-deploy-across-regions |
+| Choose model deployment types and regions for Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-model-deployment-data-residency |
 | Plan networking and routing for Discovery onboarding | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-plan-deployment-network |
 | Select optimal models for Microsoft Discovery agents | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-select-models-for-agents |
 
@@ -83,12 +83,12 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Understand Microsoft Discovery code of conduct and acceptable use | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-code-of-conduct |
 | Manage data encryption at rest in Microsoft Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-data-encryption-at-rest |
-| Map Discovery data flows to STRIDE threats | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-data-flows-threat-model |
+| Map Microsoft Discovery data flows to threats | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-data-flows-threat-model |
 | Understand managed identity usage in Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-managed-identities |
 | Understand Discovery network security and perimeters | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-network-security |
 | Use project-level RBAC isolation in Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-project-rbac |
 | Configure provenance and watermarking in Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-provenance-and-watermarking |
-| Use Discovery-specific RBAC roles and assignments | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-role-assignments |
+| Configure RBAC role assignments for Microsoft Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-role-assignments |
 | Assign Discovery persona roles via PowerShell script | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-assign-persona-roles |
 | Create and attach UAMIs for Discovery resources | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-configure-managed-identity |
 | Configure private endpoints and DNS for Discovery workspaces | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-configure-network-security |
@@ -102,17 +102,19 @@ This skill requires **network access** to fetch documentation content:
 ### Configuration
 | Topic | URL |
 |-------|-----|
+| Configure and connect tools in Microsoft Discovery app | https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/how-to-create-tools |
+| Configure bookshelves and document indexing in Discovery app | https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/how-to-index-documents |
 | Configure observability for Microsoft Discovery resources | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-observability |
 | Access Discovery application logs in managed workspaces | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-access-resource-logs |
 | Configure Azure Container Registry for Discovery tools | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-configure-container-registry |
 | Create and manage Microsoft Discovery onboarding config.json | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-create-deployment-configuration |
 | Author Discovery tool definition YAML configuration | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-create-tool-definition |
 | Configure data handling for tools and agents in Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-data-handling-with-tools-agents |
-| Delete Microsoft Discovery resources in dependency order | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-delete-discovery-resources |
+| Delete Microsoft Discovery resources safely | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-delete-discovery-resources |
 | Create and index Discovery Bookshelf knowledge bases | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-index-bookshelf-knowledgebase |
 | Manage Discovery storage containers and assets | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-manage-storage-containers |
 | Create and manage Discovery supercomputers and node pools | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-manage-supercomputers |
-| Manage Discovery workspaces and networking settings | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-manage-workspaces |
+| Manage Discovery workspaces and networking configuration | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-manage-workspaces |
 | Preview Microsoft Discovery onboarding stages with DryRun | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-preview-deployment-changes |
 | Query bookshelf indexing logs in Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-query-bookshelf-indexing-logs |
 | Query bookshelf knowledgebase query logs in Discovery | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-query-bookshelf-logs |
@@ -137,6 +139,7 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Understand AKS upgrade behavior for Discovery Supercomputer | https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-supercomputer-aks-upgrades |
+| Deploy Microsoft Discovery across Azure regions | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-deploy-across-regions |
 | Deploy a fully network-hardened Discovery stack | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-deploy-network-hardened-stack |
 | Deploy core Microsoft Discovery platform with onboarding tool | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-deploy-platform |
 | Deploy and register tools as Discovery resources | https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-deploy-tool-to-discovery |

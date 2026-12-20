@@ -45,8 +45,8 @@ confusable_not_for: Not for Azure Import Export (use azure-import-export), Azure
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 77
+- **Updated Pages**: 0
+- **Unchanged**: 79
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-data-box-family/azure-data-box-family.csv`
 
@@ -63,13 +63,6 @@ confusable_not_for: Not for Azure Import Export (use azure-import-export), Azure
 | *(Unclassified)* | 28 | 35.4% |
 
 ## Changes
-
-### Updated Pages
-
-- [FAQ](https://learn.microsoft.com/en-us/azure/databox/data-box-disk-faq)
-  - Updated: 2026-01-22T19:36:00.000Z → 2026-11-26T06:13:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/databox/data-box-faq)
-  - Updated: 2026-08-03T05:10:00.000Z → 2026-11-29T06:11:00.000Z
 
 ## Classified Pages
 

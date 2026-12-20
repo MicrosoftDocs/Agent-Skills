@@ -50,9 +50,9 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 - **Unclassified**: 37
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 4
-- **Unchanged**: 120
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 125
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-batch/azure-batch.csv`
 
@@ -72,21 +72,6 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | *(Unclassified)* | 37 | 29.6% |
 
 ## Changes
-
-### New Pages
-
-- [Investigate issues with Azure SRE Agent](https://learn.microsoft.com/en-us/azure/batch/batch-sre-agent)
-
-### Updated Pages
-
-- [Create a Batch account and run a job - Azure portal](https://learn.microsoft.com/en-us/azure/batch/quick-create-portal)
-  - Updated: 2026-06-16T08:00:00.000Z → 2026-12-04T23:11:00.000Z
-- [Role-based access control for Azure Batch service](https://learn.microsoft.com/en-us/azure/batch/batch-role-based-access-control)
-  - Updated: 2026-06-16T08:00:00.000Z → 2026-12-04T23:11:00.000Z
-- [Persist job and task output](https://learn.microsoft.com/en-us/azure/batch/batch-task-output)
-  - Updated: 2026-06-16T08:00:00.000Z → 2026-12-04T23:11:00.000Z
-- [Persist output with File Conventions library](https://learn.microsoft.com/en-us/azure/batch/batch-task-output-file-conventions)
-  - Updated: 2026-06-16T08:00:00.000Z → 2026-12-08T08:00:00.000Z
 
 ## Classified Pages
 

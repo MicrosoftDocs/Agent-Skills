@@ -51,9 +51,9 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 - **Unclassified**: 38
 
 ### Incremental Update
-- **New Pages**: 4
-- **Updated Pages**: 12
-- **Unchanged**: 117
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 133
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-container-registry/azure-container-registry.csv`
 
@@ -73,40 +73,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | *(Unclassified)* | 38 | 28.6% |
 
 ## Changes
-
-### New Pages
-
-- [Enable writable artifact cache repositories (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-writable-repos)
-- [Cache images from an Azure container registry in another tenant (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-cross-tenant)
-- [Cache private Google Artifact Registry images (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-gar)
-- [Cache private Amazon ECR images (preview)](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-acr-to-ecr)
-
-### Updated Pages
-
-- [Tasks YAML](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-reference-yaml)
-  - Updated: 2024-09-19T17:07:00.000Z → 2026-11-19T08:00:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-faq)
-  - Updated: 2026-06-12T06:03:00.000Z → 2026-11-20T07:04:00.000Z
-- [Azure ABAC repository permissions](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-rbac-abac-repository-permissions)
-  - Updated: 2026-06-29T22:18:00.000Z → 2026-12-01T08:00:00.000Z
-- [Geo-replication](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-geo-replication)
-  - Updated: 2026-08-26T08:00:00.000Z → 2026-12-14T23:05:00.000Z
-- [Enable Customer managed key on your registry](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-enable-customer-managed-keys)
-  - Updated: 2026-10-14T22:10:00.000Z → 2026-11-17T23:12:00.000Z
-- [Automatically purge tags and manifests (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-auto-purge)
-  - Updated: 2026-08-28T08:00:00.000Z → 2026-11-20T07:04:00.000Z
-- [Artifact cache overview](https://learn.microsoft.com/en-us/azure/container-registry/artifact-cache-overview)
-  - Updated: 2026-04-14T22:12:00.000Z → 2026-12-08T23:13:00.000Z
-- [Transfer artifacts - Overview (preview)](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-transfer-prerequisites)
-  - Updated: 2026-02-15T12:02:00.000Z → 2026-12-01T08:00:00.000Z
-- [Rotate or revoke a Customer managed key](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-rotate-revoke-customer-managed-keys)
-  - Updated: 2026-10-14T22:10:00.000Z → 2026-12-01T08:00:00.000Z
-- [Troubleshoot customer managed keys](https://learn.microsoft.com/en-us/azure/container-registry/tutorial-troubleshoot-customer-managed-keys)
-  - Updated: 2026-10-14T22:10:00.000Z → 2026-10-30T08:00:00.000Z
-- [About ACR Tasks](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-overview)
-  - Updated: 2024-09-19T17:07:00.000Z → 2026-12-07T07:05:00.000Z
-- [Multi-step tasks](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-tasks-multi-step)
-  - Updated: 2024-09-19T17:07:00.000Z → 2026-11-20T07:04:00.000Z
 
 ## Classified Pages
 

@@ -31,8 +31,8 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 16
+- **Updated Pages**: 0
+- **Unchanged**: 18
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-extended-zones/azure-extended-zones.csv`
 
@@ -46,13 +46,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | *(Unclassified)* | 14 | 77.8% |
 
 ## Changes
-
-### Updated Pages
-
-- [What is Azure Extended Zones?](https://learn.microsoft.com/en-us/azure/extended-zones/overview)
-  - Updated: 2026-06-11T22:20:00.000Z → 2026-11-25T08:00:00.000Z
-- [Deploy Azure Firewall in an Extended Zone (Preview)](https://learn.microsoft.com/en-us/azure/extended-zones/deploy-azure-firewall)
-  - Updated: 2026-04-17T22:08:00.000Z → 2026-11-25T23:11:00.000Z
 
 ## Classified Pages
 

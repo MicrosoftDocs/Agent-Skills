@@ -1,9 +1,9 @@
 ---
 name: azure-ddos-protection
-description: Expert knowledge for Azure DDoS Protection development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, and deployment. Use when configuring DDoS policies, NAT Gateway StdV2 protection, alerts/logs, Rapid Response, or Log Analytics, and other Azure DDoS Protection related development tasks. Not for Azure Firewall (use azure-firewall), Azure Firewall Manager (use azure-firewall-manager), Azure Web Application Firewall (use azure-web-application-firewall), Azure Virtual Network (use azure-virtual-network).
+description: Expert knowledge for Azure DDoS Protection development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, and deployment. Use when configuring DDoS policies, IP/Network Protection, NAT Gateway StandardV2, alerts/logs, or Rapid Response, and other Azure DDoS Protection related development tasks. Not for Azure Firewall (use azure-firewall), Azure Firewall Manager (use azure-firewall-manager), Azure Web Application Firewall (use azure-web-application-firewall), Azure Virtual Network (use azure-virtual-network).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure DDoS Protection Skill
@@ -28,9 +28,9 @@ This skill requires **network access** to fetch documentation content:
 | Best Practices | L41-L48 | Guidance on safe cost optimization, incident response planning, core configuration best practices, and how to run controlled DDoS simulation tests with Azure DDoS Protection. |
 | Decision Making | L49-L55 | Guidance on when to use custom DDoS policies, and how to compare Azure DDoS Protection tiers, features, and pricing to choose the right plan and settings. |
 | Architecture & Design Patterns | L56-L61 | Reference architectures and design patterns for deploying Azure DDoS Protection, including inline L7 protection using NVAs and integrating DDoS with network topologies. |
-| Security | L62-L72 | Configuring and securing Azure DDoS IP/Network Protection using portal, CLI, and PowerShell, including permissions setup and hardening best practices. |
-| Configuration | L73-L89 | Configuring Azure DDoS Protection policies, deployments, alerts, logging, monitoring schemas, and Azure Policy via portal, CLI, PowerShell, ARM, and Bicep. |
-| Deployment | L90-L93 | How to enable and configure Azure DDoS Protection for NAT Gateway StandardV2, including setup steps, prerequisites, and integration details for protected outbound traffic. |
+| Security | L62-L73 | Configuring and managing Azure DDoS IP/Network Protection (portal, CLI, PowerShell), understanding limits/behavior, permissions, and security hardening for DDoS deployments |
+| Configuration | L74-L90 | Configuring Azure DDoS Protection policies, deployments, alerts, logging, monitoring schemas, and Azure Policy via portal, CLI, PowerShell, ARM, and Bicep. |
+| Deployment | L91-L94 | How to enable and configure Azure DDoS Protection for NAT Gateway StandardV2, including setup steps, prerequisites, and integration details for protected outbound traffic. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -62,6 +62,7 @@ This skill requires **network access** to fetch documentation content:
 ### Security
 | Topic | URL |
 |-------|-----|
+| Understand Azure DDoS Protection behavior and limits | https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-faq |
 | Set up Azure DDoS IP Protection using Azure CLI | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-ip-protection-cli |
 | Enable Azure DDoS IP Protection in portal | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-ip-protection-portal |
 | Create and configure Azure DDoS Network Protection in portal | https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-protection |

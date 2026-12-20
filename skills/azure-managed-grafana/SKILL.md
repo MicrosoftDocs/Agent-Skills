@@ -1,9 +1,9 @@
 ---
 name: azure-managed-grafana
-description: Expert knowledge for Azure Managed Grafana development including troubleshooting, decision making, limits & quotas, security, configuration, and integrations & coding patterns. Use when wiring Azure Monitor/AKS Prometheus, configuring auth/MCP, private endpoints, plugins, or SMTP alerts, and other Azure Managed Grafana related development tasks. Not for Azure Monitor (use azure-monitor), Azure Container Apps (use azure-container-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
+description: Expert knowledge for Azure Managed Grafana development including troubleshooting, decision making, limits & quotas, security, configuration, and integrations & coding patterns. Use when wiring AKS Prometheus, Data Explorer, AI agents, SMTP alerts, or Enterprise/v12 upgrades into Managed Grafana, and other Azure Managed Grafana related development tasks. Not for Azure Monitor (use azure-monitor), Azure Application Gateway (use azure-application-gateway), Azure Load Balancer (use azure-load-balancer), Azure Virtual Network (use azure-virtual-network).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Managed Grafana Skill
@@ -27,7 +27,7 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshooting | L34-L39 | Diagnosing and resolving common Azure Managed Grafana issues, including access, configuration, and private endpoint connectivity and DNS problems. |
 | Decision Making | L40-L45 | Planning and executing Grafana decisions: choosing/activating Enterprise plans, migrating from self‑hosted or Azure Grafana Essential, and upgrading Azure Managed Grafana (incl. v12). |
 | Limits & Quotas | L46-L52 | Details on Managed Grafana regional availability, quotas and constraints, plus how to use features like reporting and image rendering within those limits. |
-| Security | L53-L66 | Securing Managed Grafana: encryption, auth (Entra, identities, tokens), RBAC and dashboard permissions, private endpoints, Azure Monitor access, group sync, and security best practices. |
+| Security | L53-L66 | Identity, access, encryption, and network security for Managed Grafana: auth methods, RBAC, tokens, private endpoints, dashboard sharing, Entra group sync, and best‑practice hardening. |
 | Configuration | L67-L79 | Configuring Azure Managed Grafana: instance settings, auth/MCP, private endpoints, outbound IPs, zone redundancy, plugins, diagnostics/logs, and SMTP email alerts. |
 | Integrations & Coding Patterns | L80-L90 | Patterns and guides for wiring Azure agents, AI Foundry, alerts, AKS Prometheus, and Data Explorer into Managed Grafana dashboards, MCP, and private monitoring setups. |
 
@@ -59,7 +59,7 @@ This skill requires **network access** to fetch documentation content:
 | Grant user and identity access to Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-manage-access-permissions-users-identities |
 | Authorize Azure Monitor access for Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-permissions |
 | Use service accounts and tokens in Azure Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-service-accounts |
-| Configure private access and endpoints for Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-set-up-private-access |
+| Configure private access for Azure Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-set-up-private-access |
 | Configure dashboard sharing and permissions in Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-share-dashboard |
 | Configure Entra group-based team sync in Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-sync-teams-with-entra-groups |
 | Apply security best practices to Managed Grafana | https://learn.microsoft.com/en-us/azure/managed-grafana/secure-azure-managed-grafana |

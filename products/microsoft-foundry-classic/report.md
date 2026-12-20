@@ -1,24 +1,24 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  configuration: 'Configuring, hosting, monitoring, and tracing Foundry agents/models
-    and Azure OpenAI: infra setup, storage/network, evaluators, compute, SDKs, quotas,
-    logging, and cross-project access.'
-  decision-making: Guidance on choosing Foundry/Azure OpenAI models, regions, deployment
-    and billing options, sizing PTU, and planning migrations, lifecycle, DR, and cost
-    management for agents and hubs.
+  configuration: Configuring, deploying, monitoring, and evaluating Foundry agents
+    and models, Azure OpenAI, storage, networking, tracing, and cross-project/hub
+    resources for production AI apps.
+  decision-making: Model and deployment selection, cost and billing planning, migration
+    paths, lifecycle/DR strategy, and sizing/config decisions for Foundry and Azure
+    OpenAI workloads.
   architecture-patterns: Designing multi-agent architectures, configuring Foundry
     Agent Service for resilience, and understanding model router behavior, failover,
     and disaster recovery strategies.
-  integrations: 'Integrating Foundry agents and models with external tools and data:
-    search indexes, Bing/SharePoint, files, MCP/OpenAPI/Azure Functions, RAG patterns,
-    fine-tuning, realtime audio, and Azure OpenAI APIs.'
+  integrations: Patterns and code for integrating Foundry/ Azure OpenAI agents and
+    models with tools, search indexes, external services, SDKs, RAG data sources,
+    function calling, realtime audio, and fine-tuning APIs.
   security: 'Security, privacy, and compliance for Foundry: RBAC/Entra auth, keys,
     networks/Private Link, Azure Policy guardrails, content filters/PII, and secure
     use of tools and models.'
-  limits-quotas: Quotas, rate limits, and regional availability for Foundry Agents,
-    Models, Claude, and Azure OpenAI, plus how to manage, request, and increase deployment
-    and throughput quotas.
+  limits-quotas: Quotas, rate limits, regions, and throughput for Foundry agents,
+    models (Claude, Azure OpenAI), deployments, batch jobs, and how to manage, increase,
+    or request these limits.
   deployment: Deploying Foundry hubs, models, prompt flows, and agents to Azure (CLI/Bicep/Terraform/serverless/managed
     compute), handling outages, upgrades, regions, and CI/CD integration.
   troubleshooting: 'Diagnosing and fixing Foundry issues: data loss recovery, compute
@@ -30,18 +30,17 @@ category_descriptions:
 skill_description: Expert knowledge for Microsoft Foundry Classic (aka Azure AI Foundry
   classic) development including troubleshooting, best practices, decision making,
   architecture & design patterns, limits & quotas, security, configuration, integrations
-  & coding patterns, and deployment. Use when building Foundry hubs/agents, using
-  model router, Azure OpenAI APIs, RAG/search integrations, or RBAC/Private Link,
-  and other Microsoft Foundry Classic related development tasks. Not for Microsoft
-  Foundry (use microsoft-foundry), Microsoft Foundry Local (use microsoft-foundry-local),
-  Content Safety in Foundry Control Plane (use azure-content-safety), Azure Speech
-  in Foundry Tools (use azure-speech).
-use_when: Use when building Foundry hubs/agents, using model router, Azure OpenAI
-  APIs, RAG/search integrations, or RBAC/Private Link, and other Microsoft Foundry
-  Classic related development tasks.
+  & coding patterns, and deployment. Use when building Foundry agents, Azure OpenAI
+  deployments, RAG/tool integrations, secure hubs, or CI/CD pipelines, and other Microsoft
+  Foundry Classic related development tasks. Not for Microsoft Foundry (use microsoft-foundry),
+  Microsoft Foundry Local (use microsoft-foundry-local), Azure Speech in Foundry Tools
+  (use azure-speech), Azure Content Understanding in Foundry Tools (use azure-content-understanding).
+use_when: Use when building Foundry agents, Azure OpenAI deployments, RAG/tool integrations,
+  secure hubs, or CI/CD pipelines, and other Microsoft Foundry Classic related development
+  tasks.
 confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft Foundry
-  Local (use microsoft-foundry-local), Content Safety in Foundry Control Plane (use
-  azure-content-safety), Azure Speech in Foundry Tools (use azure-speech).
+  Local (use microsoft-foundry-local), Azure Speech in Foundry Tools (use azure-speech),
+  Azure Content Understanding in Foundry Tools (use azure-content-understanding).
 ---
 # Microsoft Foundry Classic Crawl Report
 
@@ -50,14 +49,14 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 - **Total Pages**: 369
 - **Fetched**: 369
 - **Fetch Failed**: 0
-- **Classified**: 259
-- **Unclassified**: 110
+- **Classified**: 258
+- **Unclassified**: 111
 
 ### Incremental Update
-- **New Pages**: 3
-- **Updated Pages**: 48
-- **Unchanged**: 318
-- **Deleted Pages**: 3
+- **New Pages**: 0
+- **Updated Pages**: 9
+- **Unchanged**: 360
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/microsoft-foundry-classic/microsoft-foundry-classic.csv`
 
 ## Classification Statistics
@@ -66,78 +65,43 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 |------|-------|------------|
 | architecture-patterns | 1 | 0.3% |
 | best-practices | 13 | 3.5% |
-| configuration | 48 | 13.0% |
+| configuration | 49 | 13.3% |
 | decision-making | 25 | 6.8% |
-| deployment | 18 | 4.9% |
+| deployment | 17 | 4.6% |
 | integrations | 92 | 24.9% |
 | limits-quotas | 13 | 3.5% |
-| security | 42 | 11.4% |
+| security | 41 | 11.1% |
 | troubleshooting | 7 | 1.9% |
-| *(Unclassified)* | 110 | 29.8% |
+| *(Unclassified)* | 111 | 30.1% |
 
 ## Changes
 
-### New Pages
-
-- [How to use Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/azure-ai-search-samples)
-- [Data source - Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/references/azure-search)
-- [Data source - Azure DocumentDB](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/references/cosmos-db)
-
 ### Updated Pages
 
-- [Deploy and use web apps](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/use-web-app)
-  - Updated: 2026-02-27T23:08:00.000Z → 2026-11-17T19:54:00.000Z
-- [Role-based access control (Azure RBAC)](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/role-based-access-control)
-  - Updated: 2026-09-10T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [High availability & disaster recovery](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/high-availability-resiliency)
-  - Updated: 2026-04-21T06:08:00.000Z → 2026-06-19T17:10:00.000Z
-- [Limited access](https://learn.microsoft.com/en-us/azure/foundry-classic/responsible-ai/openai/limited-access)
-  - Updated: 2026-05-19T06:08:00.000Z → 2026-08-18T22:34:00.000Z
+- [Customer Copyright Commitment](https://learn.microsoft.com/en-us/azure/foundry-classic/responsible-ai/openai/customer-copyright-commitment)
+  - Updated: 2026-03-26T06:04:00.000Z → 2026-07-13T22:14:00.000Z
 - [FAQ](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/faq)
-  - Updated: 2026-06-05T22:11:00.000Z → 2026-12-15T05:04:00.000Z
-- [Environment setup](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/environment-setup)
-  - Updated: 2026-04-14T22:13:00.000Z → 2026-11-24T15:07:00.000Z
-- [Quickstart](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/quickstart)
-  - Updated: 2026-04-14T22:13:00.000Z → 2026-08-06T17:13:00.000Z
-- [Tool Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/overview)
-  - Updated: 2026-08-19T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/azure-ai-search)
-  - Updated: 2026-03-06T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [How to use Azure Functions with queues](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/azure-functions-samples)
-  - Updated: 2026-03-06T08:00:00.000Z → 2026-12-02T23:13:00.000Z
-- [Computer Use](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/computer-use)
-  - Updated: 2026-03-11T05:31:00.000Z → 2026-12-03T23:15:00.000Z
-- [Abuse monitoring](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/abuse-monitoring)
-  - Updated: 2026-05-19T06:08:00.000Z → 2026-06-05T22:11:00.000Z
-- [Audio](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/audio)
-  - Updated: 2026-02-27T23:08:00.000Z → 2026-12-01T23:14:00.000Z
-- [Embeddings](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/understand-embeddings)
-  - Updated: 2026-02-27T23:08:00.000Z → 2026-11-25T06:07:00.000Z
-- [Text data](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/use-your-data)
-  - Updated: 2026-10-14T17:06:00.000Z → 2026-11-17T19:54:00.000Z
-- [Network and access configuration](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/on-your-data-configuration)
-  - Updated: 2026-06-05T22:11:00.000Z → 2026-11-17T19:54:00.000Z
-- [Azure OpenAI FAQ](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/faq)
-  - Updated: 2026-09-11T22:11:00.000Z → 2026-11-17T19:54:00.000Z
-- [Realtime API for speech and audio](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/realtime-audio)
-  - Updated: 2026-06-05T22:11:00.000Z → 2026-12-01T23:14:00.000Z
-- [Realtime API via WebRTC](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/realtime-audio-webrtc)
-  - Updated: 2026-06-05T22:11:00.000Z → 2026-12-01T23:14:00.000Z
-- [Realtime API via WebSockets](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/realtime-audio-websockets)
-  - Updated: 2026-10-23T22:13:00.000Z → 2026-12-01T23:14:00.000Z
-- *...and 28 more*
-
-### Deleted Pages
-
-- ~~How to use Azure AI Search~~ (https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/azure-ai-search-samples)
-- ~~Data source - Azure AI Search~~ (https://learn.microsoft.com/en-us/azure/foundry-classic/openai/references/azure-search)
-- ~~Data source - Azure Cosmos DB for MongoDB vCore~~ (https://learn.microsoft.com/en-us/azure/foundry-classic/openai/references/cosmos-db)
+  - Updated: 2026-12-15T05:04:00.000Z → 2026-12-16T01:08:00.000Z
+- [Reasoning models](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/reasoning)
+  - Updated: 2026-12-03T08:00:00.000Z → 2026-12-15T08:00:00.000Z
+- [Foundry Models lifecycle and support policy](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/model-retirements)
+  - Updated: 2026-06-05T22:11:00.000Z → 2026-12-16T01:08:00.000Z
+- [Foundry Models retirement schedule](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/model-retirement-schedule)
+  - Updated: 2026-11-24T15:07:00.000Z → 2026-12-16T01:08:00.000Z
+- [Foundry Models quotas and limits](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/quotas-limits)
+  - Updated: 2026-05-18T17:15:00.000Z → 2026-11-24T15:07:00.000Z
+- [Create using Terraform template](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-resource-terraform)
+  - Updated: 2026-12-02T23:13:00.000Z → 2026-12-16T01:08:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-grounding)
+  - Updated: 2026-03-06T08:00:00.000Z → 2026-12-17T23:12:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-custom-search)
+  - Updated: 2026-03-06T08:00:00.000Z → 2026-12-17T23:12:00.000Z
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Foundry Models quotas and limits](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/quotas-limits) | limits-quotas | 0.95 | Explicitly described as quotas and limits with per-model token and request limits and client timeouts; these numeric constraints are expert knowledge and match the limits-quotas criteria. |
+| [Foundry Models quotas and limits](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/quotas-limits) | limits-quotas | 0.95 | The page explicitly describes quotas, rate limits, per-model token and request limits, and client timeouts. These are numeric, product-specific constraints (often in tables) that LLMs won't know from training. This matches the limits-quotas sub-skill: exact limits, quotas, and timeout values used for capacity planning and implementation. |
 | [Quotas and limits](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/quotas-limits) | limits-quotas | 0.95 | The page is explicitly a quotas and limits reference for Azure OpenAI in Foundry (classic) and is described as containing detailed descriptions and best practices. Such quota/limit references typically include exact numeric values (rate limits, token caps, request sizes, tier-specific limits) that aren't generally known to an LLM from training, matching the limits-quotas criteria. |
 | [Quotas and rate limits](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/claude-models-quotas-limits) | limits-quotas | 0.94 | The page is a reference for Claude model quotas and rate limits in Microsoft Foundry, describing RPM, ITPM, OTPM, prompt caching effects, and default subscription limits per model. This is product-specific expert knowledge with concrete numeric limits and quota behaviors that an LLM would not reliably know from training. |
 | [Manage quotas for Foundry resources](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/quota) | limits-quotas | 0.90 | Quota article explicitly covers TPM units, per-subscription/region/model allocations, and differences between Standard and Provisioned deployments; it will contain numeric limits and quota behaviors. |
@@ -148,6 +112,7 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [Evals (preview)](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/latest) | integrations | 0.85 | Duplicate v1 REST API reference entry; integration-focused with concrete API details. |
 | [Files](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/latest) | integrations | 0.85 | Duplicate v1 REST API reference entry; contains expert API integration knowledge. |
 | [Fine-tuning](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/latest) | integrations | 0.85 | Duplicate v1 REST API reference entry; same integration-focused content. |
+| [Foundry Models retirement schedule](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/model-retirement-schedule) | decision-making | 0.85 | A retirement schedule listing lifecycle stage, retirement date, and suggested replacement is expert knowledge: it contains model-specific timelines and recommended alternatives that change over time and aren't derivable from general training. It directly supports decision-making about when and to move workloads between specific Foundry models. |
 | [GPT-5 vs GPT-4.1](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/how-to/model-choice-guide) | decision-making | 0.85 | Compares GPT-5 vs GPT-4.1 with reasoning depth, latency, cost, and ideal scenarios; this is model- and platform-specific selection guidance with quantified trade-offs, fitting decision-making. |
 | [Models](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/latest) | integrations | 0.85 | Duplicate v1 REST API reference entry; detailed API usage patterns. |
 | [Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/openapi-spec) | integrations | 0.85 | Details connecting agents to external APIs via OpenAPI 3.0, including managed identity and API key options; likely lists config parameters and auth scopes unique to this product. |
@@ -164,7 +129,6 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [Deploy Foundry Models using code](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/how-to/create-model-deployments) | deployment | 0.80 | How-to for creating model deployments using Azure CLI and Bicep likely includes resource types, properties, and deployment constraints specific to Foundry Models, which are product-specific deployment details. |
 | [Develop with Semantic Kernel](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/semantic-kernel) | integrations | 0.80 | Describes how to configure Semantic Kernel to call Foundry models, including SDK migration notes and product-specific integration settings. |
 | [Disable shared key access to storage](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/disable-local-auth) | security | 0.80 | Article explains how to disable shared-key auth for the hub’s default storage account, including specific Azure Storage settings and Foundry implications, which are concrete security configuration steps. |
-| [Foundry Models retirement schedule](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/model-retirement-schedule) | decision-making | 0.80 | A retirement schedule with lifecycle stage, retirement date, and suggested replacement is expert knowledge: it’s time-bound, model-specific, and used to plan migrations. This aligns with decision-making guidance (when to move, which replacement to choose) based on concrete dates and model mappings that an LLM wouldn’t know from training. |
 | [How to use Model Context Protocol](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/model-context-protocol-samples) | integrations | 0.80 | Code samples for MCP tool integration; expected to show concrete SDK/API parameters, payloads, and configuration not derivable from generic MCP knowledge. |
 | [How to use OpenAPI defined tools](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/openapi-spec-samples) | integrations | 0.80 | Step-by-step code samples for OpenAPI tools; likely includes tool definitions, parameter schemas, and configuration values specific to Foundry’s OpenAPI integration. |
 | [Manage and increase quotas](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/hub-quota) | limits-quotas | 0.80 | Quota management article will list specific quota types, default values, and steps to request increases for hub-level resources. |
@@ -205,8 +169,6 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [How to use Grounding with Bing Search](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-code-samples) | integrations | 0.75 | Code-sample article for a specific grounding tool; expected to show SDK calls, parameter names, and configuration details not covered by generic knowledge. |
 | [Network and access configuration](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/on-your-data-configuration) | configuration | 0.75 | Title and description indicate detailed network and access configuration for the On Your Data feature, which typically includes specific settings, endpoints, and access patterns. This is product-specific configuration guidance beyond generic knowledge, fitting the configuration sub-skill type. |
 | [Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/azure-functions) | integrations | 0.75 | This page describes using Azure Functions as custom tools for Foundry agents, which is a concrete integration pattern between two Azure services. Such docs typically include binding configuration, trigger settings, and agent-tool wiring details that are product-specific, matching the integrations & coding patterns sub-skill. |
-| [Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-custom-search) | integrations | 0.75 | Describes a configurable search tool over selected domains; likely includes domain configuration, parameters, and limits specific to this integration. |
-| [Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-grounding) | integrations | 0.75 | Tool-specific integration with Bing Search; likely includes configuration parameters (keys, endpoints, options) and usage constraints unique to this grounding feature. |
 | [Personally identifiable information (PII) detection](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/content-filter-personal-information) | security | 0.75 | Details a product-specific PII filter for LLM outputs, including what is detected and how it is applied to protect personal data. This is a concrete security/safety control unique to the service, matching the security sub-skill. |
 | [Realtime API via WebRTC](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/realtime-audio-webrtc) | integrations | 0.75 | WebRTC-specific Realtime API guidance will include configuration fields (ICE servers, signaling URLs, codec/format parameters, Realtime session options) and event names unique to this Azure OpenAI integration. This is detailed, product-specific integration content rather than a generic tutorial. |
 | [Realtime API via WebSockets](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/realtime-audio-websockets) | integrations | 0.75 | WebSocket usage for the Realtime API will document message types, event names, JSON payload schemas, and connection parameters specific to Azure OpenAI Realtime. These concrete API details and patterns align with the integrations sub-skill type. |
@@ -245,11 +207,10 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [Create a hub using Terraform](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-hub-terraform) | deployment | 0.70 | Using Terraform to create a Foundry hub, project, AI services resource, and other dependencies involves product-specific resource types, arguments, and required combinations. This is specialized deployment-as-code knowledge for Foundry, fitting the deployment sub-skill. |
 | [Create and manage compute session](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-manage-compute-session) | configuration | 0.70 | A 'create and manage compute sessions' article for a specific portal typically documents session configuration options (session types, parameters, resource selections, allowed values, lifecycle behaviors) that are unique to Microsoft Foundry classic. These product-specific settings and constraints go beyond generic knowledge and align best with the configuration sub-skill type. |
 | [Create and manage connections](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/hub-connections-add) | configuration | 0.70 | Connection management docs for Foundry hubs generally include specific connection types, required configuration fields, authentication options, and portal/API parameters for integrating external resources (like Foundry Tools or data sources). These are product-specific configuration details beyond generic integration tutorials, matching the configuration sub-skill. |
-| [Create using Terraform template](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-resource-terraform) | deployment | 0.70 | Describes using AzAPI vs AzureRM providers for Foundry resources and includes a table showing which aspects of Foundry control plane configuration each provider supports, which is product-specific deployment guidance beyond generic Terraform usage. |
+| [Create using Terraform template](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-resource-terraform) | configuration | 0.70 | The summary indicates a table showing which Foundry control plane configurations are supported by the AzAPI vs AzureRM Terraform providers, including distinctions like preview feature support and core management capabilities. This is product-specific configuration knowledge (which provider to use for which Foundry resource types/features) that goes beyond generic Terraform usage and would not be reliably known from training. It maps provider options to Foundry capabilities, fitting the configuration sub-skill. |
 | [Create your first hub](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-azure-ai-resource) | security | 0.70 | How-to includes configuring security settings, networking, and access control; likely documents specific RBAC roles, network options, and security parameters. |
 | [Custom evaluators](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/evaluation-evaluators/custom-evaluators) | configuration | 0.70 | Explains code-based and prompt-based custom evaluators; typically includes required function signatures, schema, and configuration fields that are product-specific. |
 | [Custom policies for model deployment](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/how-to/configure-deployment-policies) | security | 0.70 | Shows how to author custom Azure Policy definitions that deny non-approved model deployments and deployment types for Foundry and Azure OpenAI. Involves product-specific policy JSON structure and fields, which are concrete security configuration details. |
-| [Customer Copyright Commitment](https://learn.microsoft.com/en-us/azure/foundry-classic/responsible-ai/openai/customer-copyright-commitment) | security | 0.70 | Customer Copyright Commitment mitigation requirements are service-specific compliance and usage rules that define what configurations and processes are required to use Azure OpenAI in Foundry. These are not generic concepts and directly affect how the service must be set up and governed, fitting best under security/compliance guidance. |
 | [Data monitoring reference](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/reference/monitor-service) | configuration | 0.70 | A 'monitoring data reference' page for a specific Azure service typically lists detailed Azure Monitor metrics, dimensions, log categories, and schema fields unique to that service. These are product-specific configuration/telemetry parameters (metric names, log table names, dimensions, units) that LLMs are unlikely to know from training and are needed to correctly configure monitoring and queries, fitting the configuration sub-skill. |
 | [Data, privacy, and security](https://learn.microsoft.com/en-us/azure/foundry-classic/responsible-ai/openai/data-privacy) | security | 0.70 | The page focuses on product-specific data handling, privacy, and security behavior for Foundry Models sold by Azure, which is specialized operational knowledge not generally known from training. It likely includes concrete details about how customer data is stored, processed, isolated, and protected, and may reference specific security controls or compliance-related behaviors unique to this service. This aligns best with the security sub-skill, even though it’s more policy- and behavior-focused than configuration tables. |
 | [Data, privacy, and security for Model Catalog](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/concept-data-privacy) | security | 0.70 | Data, privacy, and security behavior for a specific platform is product-specific expert knowledge; such pages typically detail how data is processed/stored and may reference concrete security configurations or scopes. |
@@ -272,6 +233,7 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [Feature availability](https://learn.microsoft.com/en-us/azure/foundry-classic/reference/region-support) | deployment | 0.70 | The page provides a region-by-region feature availability matrix for Microsoft Foundry (classic), which is product-specific and not generally known to LLMs. While it’s not about quotas or configuration values, it is a deployment-relevant constraint (which features can be used in which regions) and fits best under deployment as a platform/region support matrix. |
 | [Fine-tune models deployed via serverless API](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/fine-tune-serverless) | deployment | 0.70 | Serverless deployment of fine-tuned models; likely includes deployment options, constraints, and possibly tier-specific behavior for serverless hosting. |
 | [Fine-tuning cost management](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/fine-tuning-cost-management) | decision-making | 0.70 | The page focuses on training and hosting cost estimation for Azure OpenAI fine-tuning in Foundry (classic). Cost-management docs for a specific fine-tuning implementation typically include concrete, product-specific pricing dimensions, billing behaviors, and differences between managed jobs vs interactive sessions that aren't inferable from general knowledge. This aligns with decision-making because it helps choose approaches and plan usage based on quantified cost trade-offs. |
+| [Foundry Models lifecycle and support policy](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/model-retirements) | decision-making | 0.70 | Lifecycle and support policy pages typically include concrete timelines, support phases, and migration guidance tied to specific dates and stages (preview, GA, deprecated, retired). This is product-specific decision guidance for when to migrate or switch models, which an LLM wouldn't know from training. While not a limits page, it informs decisions about model usage over time. |
 | [Foundry Models sold by Azure](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/models-sold-directly-by-azure) | decision-making | 0.70 | Lists specific Foundry models sold by Azure with detailed capability descriptions, deployment types, and regional availability. This supports concrete model selection decisions (which model, where it’s available, and how it can be deployed), which is product- and SKU-specific information not reliably known from training. |
 | [Function calling](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/function-calling) | integrations | 0.70 | How-to page for function calling with Azure OpenAI in Foundry (classic) is likely to include product-specific request/response JSON schemas, parameter names, and configuration details (for example, how to define functions, how the model returns arguments, and how to handle tool calls) that are unique to this portal and API surface. These are concrete integration patterns and config details rather than just conceptual explanation. |
 | [General purpose evaluators](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/evaluation-evaluators/general-purpose-evaluators) | configuration | 0.70 | Describes specific general-purpose evaluators (coherence, fluency, QA composite) with likely parameter names and usage patterns; this is product-specific evaluator configuration rather than generic theory. |
@@ -339,6 +301,8 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [Disaster recovery for agent services](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/agent-service-disaster-recovery) | decision-making | 0.68 | The page is a DR planning guide specific to Foundry Agent Service in Standard deployment mode, describing what can and can't be recovered, readiness checklists, and recovery paths for different outage/data-loss scenarios. This is product-specific decision guidance on how to plan and choose recovery approaches rather than generic DR concepts, fitting the decision-making category best. |
 | [Get started with a DeepSeek reasoning model](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/tutorials/get-started-deepseek-r1) | integrations | 0.68 | Tutorial focuses on deploying a specific DeepSeek reasoning model in Microsoft Foundry and sending inference requests programmatically, which typically includes product-specific API parameters, request/response formats, and code patterns unique to Foundry Models and DeepSeek reasoning outputs. This aligns with integrations & coding patterns rather than generic tutorials, as it likely documents concrete configuration and parsing details for reasoning traces. |
 | [Microsoft Foundry SDKs](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/sdk-overview) | decision-making | 0.68 | The page goes beyond a generic SDK overview and provides product-specific guidance on which Foundry SDK and endpoint to use for different scenarios, including how to configure a project endpoint and how higher-level SDKs (like the Agent Framework foundry package) depend on the core Foundry SDK. This is concrete decision-making guidance about technology and endpoint selection in the Foundry (classic) environment, not just conceptual explanation. |
+| [Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-custom-search) | integrations | 0.68 | Page explains using the Grounding with Bing Custom Search tool to restrict agent search to specific domains. Custom Bing Search integration docs generally include detailed configuration options (such as domain lists, filters, keys, endpoints, and tool wiring into agents) that are specific to Foundry Agent Service (classic) and not just generic Bing Custom Search usage, matching the integrations sub-skill definition. |
+| [Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-grounding) | integrations | 0.68 | Page describes configuring the Grounding with Bing Search tool for Foundry Agent Service (classic). These tool docs typically include product-specific parameters (for example, endpoint URLs, required configuration fields, options for query behavior, and how results are passed into agents) that go beyond generic knowledge of Bing Search and Foundry. That fits the integrations sub-skill, which focuses on configuration parameters and SDK/API usage for connecting services. |
 | [Overview](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/file-search) | integrations | 0.68 | How-to for the classic file search tool likely includes tool-specific parameters (e.g., index configuration, grounding options, limits on file types or sizes) and concrete configuration/code patterns unique to Azure AI Agents classic, which fits the integrations category best among the options. |
 | [Predicted outputs](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/predicted-outputs) | best-practices | 0.68 | How-to page for predicted outputs in Azure OpenAI within Foundry classic; likely includes concrete, product-specific guidance such as when to use predicted outputs, how to structure prompts, and configuration/usage patterns that are unique to this feature and not broadly known. This is actionable optimization guidance rather than just conceptual description, fitting best-practices. |
 | [Realtime API reference](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/realtime-audio-reference-ga) | integrations | 0.68 | An audio events reference for the Realtime API/Voice Live API is likely to include detailed event names, payload structures, and product-specific parameters that define how clients and servers communicate. These are integration-focused, code-level patterns unique to the Azure OpenAI Realtime implementation, which qualifies as expert knowledge under the integrations sub-skill. |
@@ -361,7 +325,6 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [Environment setup](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/environment-setup) | configuration | 0.65 | Environment setup for agents typically includes resource types, required settings, and service-specific configuration steps (for SDK or portal) that go beyond generic tutorials, fitting configuration. |
 | [Fine-tune models deployed via managed compute](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/fine-tune-managed-compute) | deployment | 0.65 | The article is a step-by-step guide to fine-tune, train, and deploy custom models with GPU managed compute. Such pages typically include product-specific deployment requirements (for example, supported compute SKUs, GPU constraints, and deployment options) that qualify as expert deployment knowledge beyond generic LLM training. Among the categories, deployment best fits because it focuses on how to deploy fine-tuned models using Foundry-managed compute resources. |
 | [Fine-tuning in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview) | decision-making | 0.65 | Explains when to fine-tune and which type to choose; likely includes scenario-based guidance and trade-offs for different fine-tuning approaches, which is decision-making content. |
-| [Foundry Models lifecycle and support policy](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/model-retirements) | decision-making | 0.65 | Describes the lifecycle and support policy for Foundry models, including deprecation/retirement behavior and how it affects deployments. This provides concrete guidance for when and how to migrate or choose replacement models, which fits decision-making around lifecycle and upgrade paths. |
 | [Generate synthetic and simulated data for evaluation](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/simulator-interaction-data) | configuration | 0.65 | How-to for generating synthetic data for evaluation; likely includes SDK calls, parameters, and dataset schema requirements that are specific to Foundry’s evaluation system. |
 | [Get started with model router](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/model-router) | integrations | 0.65 | A 'how to use model router' article for Azure OpenAI in Foundry is likely to include deployment and usage patterns, request/response structures, and configuration parameters specific to the router (for example, deployment names, routing options, or API usage details). These are product-specific integration and coding patterns beyond generic SDK usage. |
 | [MedImageInsight model for embedding](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/healthcare-ai/deploy-medimageinsight) | integrations | 0.65 | Step-by-step deployment plus API examples for a specific healthcare model; likely includes endpoint paths, request/response schemas, and model-specific parameters that qualify as product-specific integration patterns. |
@@ -435,7 +398,6 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [Deploy your Azure OpenAI fine-tuned model](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/fine-tuning-deploy) | 0.30 | Page appears to be a how-to guide for deploying fine-tuned Azure OpenAI models via portal, Python, or REST. From the summary, it focuses on general deployment steps and billing behavior, without clear evidence of detailed limits, configuration parameter tables, error-code-based troubleshooting, or tier-specific deployment matrices. Lacking explicit expert-only numeric limits, config tables, or decision matrices, it does not meet the thresholds for any defined sub-skill type. |
 | [Develop an evaluation flow in Prompt flow](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/flow-develop-evaluation) | 0.30 | Developing an evaluation flow is a customization/how-to article; summary doesn’t mention specific configuration parameter tables or numeric constraints. |
 | [Embeddings](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/understand-embeddings) | 0.30 | Embeddings concept page likely explains cosine similarity and general usage. Summary indicates conceptual explanation of embeddings and similarity, which is generic ML knowledge rather than product-specific limits, configs, or troubleshooting details. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/faq) | 0.30 | FAQ page likely mixes conceptual and high-level answers; summary doesn’t show structured error-code troubleshooting, config tables, or numeric limits specific to the product. |
 | [Fine-tuning](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/fine-tuning-considerations) | 0.30 | Fine-tuning considerations are likely conceptual guidance (data quality, overfitting, etc.) without product-specific numeric thresholds or configuration tables. |
 | [Fine-tuning GPT-4o mini](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/tutorials/fine-tune) | 0.30 | Tutorial on fine-tuning gpt-4o-mini in Foundry (classic) is primarily a step-by-step how-to; summary does not indicate configuration tables, limits, or product-specific best-practice/diagnostic content that meets the expert-knowledge criteria. |
 | [GPT Realtime 2.1](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/realtime-2) | 0.30 | This is an overview of GPT Realtime 2.1 models, describing capabilities (speech-to-speech, low latency, deployments). Overviews typically explain what the model is and high-level usage, not detailed limits, configuration parameters, or troubleshooting mappings. The summary doesn't indicate numeric thresholds, config tables, or decision matrices, so it doesn't qualify for any expert-knowledge sub-skill type. |
@@ -459,7 +421,6 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [Prompt transformations](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/prompt-transformation) | 0.30 | Page is a conceptual explanation of prompt transformation for Azure OpenAI image generation; available snippet shows no numeric limits, configuration tables, error codes, or product-specific configuration parameters. It describes what prompt transformation is and why it's needed, not detailed settings, quotas, or troubleshooting mappings. |
 | [Python tool](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/prompt-flow-tools/python-tool) | 0.30 | Python tool article is an introductory how-to; no sign of configuration parameter tables, numeric ranges, or error-code-based troubleshooting. |
 | [Quickstart](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/quickstart) | 0.30 | Quickstart for creating an agent project is likely a step-by-step tutorial; summary doesn’t indicate detailed config tables, limits, or troubleshooting mappings beyond generic getting-started content. |
-| [Reasoning models](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/reasoning) | 0.30 | The reasoning models page appears to be a capabilities/how-to overview (what GPT-6 Astra and GPT-5 reasoning models are and what they’re good at). The summary doesn’t indicate detailed numeric limits, configuration parameter tables, or error-code-based troubleshooting, so it likely lacks the required expert knowledge details. |
 | [Retired Foundry Models](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/retired-models) | 0.30 | Lists retired models and alternatives; likely a catalog/status list rather than detailed limits, configuration parameters, or troubleshooting mappings. |
 | [Run evaluations in the cloud](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/cloud-evaluation) | 0.30 | How-to for running cloud evaluations with the Foundry SDK; likely focuses on workflow and usage patterns rather than detailed limits, configuration matrices, or troubleshooting mappings. |
 | [Submit batch run and evaluate a flow](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/flow-bulk-test-evaluation) | 0.30 | The summary emphasizes how to submit a batch run and use built-in evaluation methods, which is likely a procedural tutorial. There's no clear indication of detailed configuration tables, limits, or error-code-based troubleshooting, so it likely doesn't meet the expert-knowledge bar. |
@@ -480,10 +441,12 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [Configure Models from partners and community](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/models-from-partners) | 0.20 | Duplicate of index 0: partner and community models overview. Same reasoning: primarily descriptive listing of models and capabilities, without clear evidence of numeric limits, configuration parameter tables, or troubleshooting mappings. |
 | [Consolidated view](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/ai-foundry-consolidated-view) | 0.20 | Conceptual description of a consolidated view for costs, usage, and quotas; summary does not show concrete numeric limits, configuration parameters, or decision matrices—more of a monitoring/overview page. |
 | [Create using Bicep template](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-resource-template) | 0.20 | This is a quickstart showing how to deploy a Foundry resource and project using a Bicep template. From the summary it appears to be a step-by-step tutorial without configuration parameter tables, limits, or product-specific constraints; it focuses on basic deployment mechanics that an LLM can already generalize, so it does not meet the expert-knowledge criteria for any sub-skill type. |
+| [Customer Copyright Commitment](https://learn.microsoft.com/en-us/azure/foundry-classic/responsible-ai/openai/customer-copyright-commitment) | 0.20 | Appears to describe responsible AI copyright-related requirements and mitigations for Azure OpenAI in Foundry classic. Based on the summary, it likely focuses on policy/requirements rather than numeric limits, configuration tables, error codes, or product-specific settings with parameters. No clear indication of expert technical details that match any sub-skill type. |
 | [Deploy and use web apps](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/use-web-app) | 0.20 | Appears to be a usage/tutorial guide for the Azure OpenAI web app with general instructions; summary doesn't indicate specific limits, config tables, error codes, or product-unique patterns. |
 | [Evaluate your AI agents](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/agent-evaluate-sdk) | 0.20 | The article is described as instructions on how to evaluate an AI agent with the Foundry SDK. This sounds like a how-to/tutorial rather than a reference of configuration parameters, limits, or error-code-based troubleshooting. With only the summary, there’s no clear indication of detailed config tables, quotas, or error mappings, so it doesn’t meet any expert-knowledge sub-skill criteria. |
 | [Explore Foundry Models](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/foundry-models-overview) | 0.20 | Overview of Microsoft Foundry Models and catalog; appears conceptual/introductory without detailed limits, configuration tables, or product-specific troubleshooting or decision matrices. |
 | [Explore the model playgrounds](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/concept-playgrounds) | 0.20 | Describes how to use Foundry playgrounds for experimentation; sounds like a conceptual/how-to overview without configuration tables, quotas, or error-code-based troubleshooting. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/faq) | 0.20 | FAQ page about Foundry Agent Service setup, data handling, pricing, and networking. From the summary, it sounds like general Q&A and conceptual guidance, not detailed limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Lacks clear evidence of expert technical content per the sub-skill definitions. |
 | [Foundational AI models for healthcare](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/healthcare-ai/healthcare-ai-models) | 0.20 | Healthcare AI foundation models article appears to be an overview of available models and their intended research-only use, with warnings about non-clinical deployment. The summary doesn’t indicate specific configuration parameters, limits, or detailed patterns; it reads as conceptual/marketing and compliance positioning rather than expert, parameterized guidance. |
 | [Foundry Models FAQ](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/faq) | 0.20 | FAQ page likely contains general Q&A and conceptual clarifications about Microsoft Foundry Models without detailed limits, configuration tables, error-code-based troubleshooting, or other product-specific numeric or parameterized guidance described in the sub-skill definitions. |
 | [Foundry Models from partners and community](https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/models-from-partners) | 0.20 | Appears to be a catalog/overview of partner and community models (capabilities, supported input/output types, language support). Summary does not indicate concrete limits, quotas, configuration tables, or error-code-based troubleshooting. Likely descriptive/selection info without product-specific numeric constraints or config parameters. |
@@ -493,6 +456,7 @@ confusable_not_for: Not for Microsoft Foundry (use microsoft-foundry), Microsoft
 | [Network security perimeter](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/add-foundry-to-network-security-perimeter) | 0.20 | High-level pointer page that references other Azure networking docs; the summary shows no specific NSP configuration parameters, limits, RBAC roles, or error codes. It mainly explains that detailed guidance is elsewhere, so it doesn't itself contain expert, product-specific configuration or security details. |
 | [Prompt flow overview](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/prompt-flow) | 0.20 | Conceptual introduction to Prompt flow in Foundry classic; summary indicates overview/retirement notice without concrete limits, configs, or error mappings. |
 | [Quickstart](https://learn.microsoft.com/en-us/azure/foundry-classic/quickstarts/get-started-code) | 0.20 | Quickstart for using the Foundry SDK in multiple languages; summary suggests step-by-step project creation and basic usage, but no indication of product-specific limits, error codes, or detailed configuration tables beyond generic tutorial content. |
+| [Reasoning models](https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/reasoning) | 0.20 | The summary indicates a capability-focused overview of Azure OpenAI reasoning models (GPT-6 Astra, GPT-5, o-series) without exposing specific limits, configuration parameters, error codes, or decision matrices. It appears to describe what the models are and their strengths conceptually, rather than providing product-specific numeric limits, configuration tables, or troubleshooting details that would qualify as expert knowledge under the defined sub-skill types. |
 | [Transparency Note for safety evaluations](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/safety-evaluations-transparency-note) | 0.20 | The transparency note describes purpose, capabilities, limitations, and usage guidance for safety evaluations at a conceptual level. From the available summary, it doesn't indicate specific numeric limits, configuration parameters, error codes, or decision matrices with quantified trade-offs. It appears to be high-level risk/safety documentation rather than detailed configuration, limits, or troubleshooting content. |
 | [Use the Microsoft Foundry Agent Service in VS Code](https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/vs-code-agents) | 0.20 | VS Code article appears to be a workflow/tutorial for creating and managing agents with the extension and designer, without clear evidence of detailed configuration tables, limits, or error-code-based troubleshooting. |
 | [Use the chat playground](https://learn.microsoft.com/en-us/azure/foundry-classic/quickstarts/get-started-playground) | 0.20 | Quickstart for using the chat playground UI; appears to be a step-by-step tutorial without detailed limits, configuration tables, error codes, or product-specific decision matrices. |

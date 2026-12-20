@@ -50,9 +50,9 @@ confusable_not_for: Not for Azure Internet Peering (use azure-internet-peering),
 - **Unclassified**: 33
 
 ### Incremental Update
-- **New Pages**: 3
-- **Updated Pages**: 4
-- **Unchanged**: 94
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 101
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-expressroute/azure-expressroute.csv`
 
@@ -72,23 +72,6 @@ confusable_not_for: Not for Azure Internet Peering (use azure-internet-peering),
 | *(Unclassified)* | 33 | 32.7% |
 
 ## Changes
-
-### New Pages
-
-- [Diagnose packet loss with Connection Analyzer (preview)](https://learn.microsoft.com/en-us/azure/expressroute/connection-analyzer)
-- [ExpressRoute Last Mile](https://learn.microsoft.com/en-us/azure/expressroute/last-mile)
-- [About ExpressRoute Direct link groups](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-direct-link-groups)
-
-### Updated Pages
-
-- [Providers by location](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-locations-providers)
-  - Updated: 2026-09-16T08:00:00.000Z → 2026-12-01T06:12:00.000Z
-- [Locations by provider](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-locations)
-  - Updated: 2026-09-16T08:00:00.000Z → 2026-12-01T12:44:00.000Z
-- [ExpressRoute Metro](https://learn.microsoft.com/en-us/azure/expressroute/metro)
-  - Updated: 2026-08-18T17:35:00.000Z → 2026-11-25T06:12:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/expressroute/scalable-gateway)
-  - Updated: 2025-11-18T17:01:00.000Z → 2026-11-24T23:14:00.000Z
 
 ## Classified Pages
 

@@ -1,9 +1,9 @@
 ---
 name: azure-virtual-machines
-description: Expert knowledge for Azure Virtual Machines development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when choosing VM sizes, disks/NVMe, Trusted Launch, GPU/HPC or Oracle workloads, or AKS node VMs, and other Azure Virtual Machines related development tasks. Not for SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Virtual Machine Scale Sets (use azure-vm-scalesets), Azure Virtual Desktop (use azure-virtual-desktop), Azure Red Hat OpenShift (use azure-redhat-openshift).
+description: Expert knowledge for Azure Virtual Machines development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when choosing VM SKUs, configuring disks/GPU/HPC, securing with Trusted Launch/Key Vault, or automating via CLI/REST, and other Azure Virtual Machines related development tasks. Not for Azure Virtual Machine Scale Sets (use azure-vm-scalesets), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Red Hat OpenShift (use azure-redhat-openshift), Azure VMware Solution (use azure-vmware-solution).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Virtual Machines Skill
@@ -24,14 +24,14 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Location | Description |
 |----------|----------|-------------|
-| Troubleshooting | L37-L73 | Diagnosing and fixing Azure VM issues: kernel, AKS nodes, disk/NVMe performance, encryption, extensions, hibernation, networking/NSG, restore, Trusted Launch, and image/maintenance problems. |
+| Troubleshooting | L37-L73 | Diagnosing and fixing Azure VM issues: kernel, hibernation, extensions, disk encryption, networking/NSG, AKS nodes, Trusted Launch, Image Builder, and performance/resiliency problems. |
 | Best Practices | L74-L115 | Best practices for VM performance, cost, HA, disk usage, OS images, encryption, Linux/Windows tuning, HPC workloads, AKS node upgrades, and safe OS/package updates on Azure VMs. |
-| Decision Making | L116-L199 | Guidance for planning and choosing Azure VM, disk, OS, GPU/HPC, confidential, and Oracle/RHEL/Ubuntu options, including retirements, migrations, costs, reservations, and performance/resiliency. |
-| Architecture & Design Patterns | L200-L216 | Design patterns for Azure VMs: fleet allocation and capacity, low-latency placement, secure key release, and detailed HPC and Oracle app/database architectures (including cross-cloud and DR). |
-| Limits & Quotas | L217-L431 | VM size specs, disk and storage limits, GPU/CPU/memory capacities, quotas, and packing guidance for Azure VMs, Dedicated Hosts, and managed disks. |
-| Security | [security.md](security.md) | Securing Azure VMs and Azure Linux: disk and host encryption, keys/Key Vault, Trusted Launch, SELinux/ACL hardening, policies/RBAC, metadata protection, TLS certs, and compliance controls. |
-| Configuration | [configuration.md](configuration.md) | Configuring Azure VMs and images: OS, disks, NVMe, networking, agents/extensions, maintenance, monitoring, SSH/WinRM, Oracle workloads, and Azure Linux/Windows VM tuning. |
-| Integrations & Coding Patterns | [integrations.md](integrations.md) | Scripts and REST/CLI/PowerShell patterns for VM backup/restore, maintenance/availability monitoring, disk/image operations, networking, encryption, and integrating Linux/SQL/Oracle workloads. |
+| Decision Making | L116-L200 | Planning and choosing Azure VM, disk, OS, and SKU options: migrations, retirements, cost optimization, capacity, encryption, Linux/Windows images, Oracle/RHEL/AKS support, and modernization paths. |
+| Architecture & Design Patterns | L201-L217 | Design patterns for Azure VMs: fleet allocation and capacity, low-latency placement, secure key release, and detailed HPC and Oracle app/database architectures (including cross-cloud and DR). |
+| Limits & Quotas | L218-L433 | VM size specs, disk and storage limits, GPU/CPU/memory capacities, quotas, and packing guidance for Azure VMs, Dedicated Hosts, and managed disks. |
+| Security | [security.md](security.md) | Securing Azure VMs and Azure Linux: disk and host encryption, keys/Key Vault, Trusted Launch, SELinux/ACL hardening, network/SSH controls, VM extensions, RBAC/Policy, and image/gallery security. |
+| Configuration | [configuration.md](configuration.md) | Configuring Azure VMs and images: OS, disks, networking, maintenance, extensions, telemetry, NVMe/HPC/GPU, Oracle workloads, and Azure Linux/Windows VM agent and runtime settings. |
+| Integrations & Coding Patterns | [integrations.md](integrations.md) | Automation-focused guides for integrating, managing, backing up, encrypting, monitoring, and restoring Azure VMs via CLI, PowerShell, REST APIs, Resource Graph, and templates. |
 | Deployment | [deployment.md](deployment.md) | Guides for deploying and migrating Azure VMs/disks: storage/availability changes, cross-region moves, AKS/scale sets, WinRE, GPU/VDI, and CI/CD rollout patterns (blue‑green, rolling). |
 
 ### Troubleshooting
@@ -49,8 +49,8 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot Azure Windows VM extension failures | https://learn.microsoft.com/en-us/azure/virtual-machines/extensions/troubleshoot |
 | Diagnose and fix Azure VM hibernation issues | https://learn.microsoft.com/en-us/azure/virtual-machines/hibernate-resume-troubleshooting |
 | Diagnose and fix Azure cloud-init VM provisioning issues | https://learn.microsoft.com/en-us/azure/virtual-machines/linux/cloud-init-troubleshooting |
-| Resolve common Azure Disk Encryption issues on Linux VMs | https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-faq |
-| Run ADE on Linux VMs in isolated networks | https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-isolated-network |
+| Resolve common issues with Azure Disk Encryption on Linux | https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-faq |
+| Troubleshoot Azure Disk Encryption on isolated Linux networks | https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-isolated-network |
 | Troubleshoot Azure Disk Encryption on Linux VMs | https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-troubleshooting |
 | Resolve common issues for Azure Linux VMs | https://learn.microsoft.com/en-us/azure/virtual-machines/linux/faq |
 | Troubleshoot hibernation problems on Linux Azure VMs | https://learn.microsoft.com/en-us/azure/virtual-machines/linux/hibernate-resume-troubleshooting-linux |
@@ -65,7 +65,7 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot Azure VM Maintenance Configuration deployment and patching issues | https://learn.microsoft.com/en-us/azure/virtual-machines/troubleshoot-maintenance-configurations |
 | Troubleshoot Azure Compute Gallery shared image issues | https://learn.microsoft.com/en-us/azure/virtual-machines/troubleshooting-shared-images |
 | Troubleshoot common issues with Azure Trusted Launch VMs | https://learn.microsoft.com/en-us/azure/virtual-machines/trusted-launch-faq |
-| Troubleshoot Azure Disk Encryption for Windows VMs | https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-faq |
+| Troubleshoot Azure Disk Encryption on Windows VMs | https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-faq |
 | Troubleshoot Azure Disk Encryption on Windows VMs | https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-troubleshooting |
 | Resolve common issues for Azure Windows VMs | https://learn.microsoft.com/en-us/azure/virtual-machines/windows/faq |
 | Troubleshoot hibernation problems on Windows Azure VMs | https://learn.microsoft.com/en-us/azure/virtual-machines/windows/hibernate-resume-troubleshooting-windows |
@@ -132,6 +132,7 @@ This skill requires **network access** to fetch documentation content:
 | Purchase and scope Azure Dedicated Host reservations | https://learn.microsoft.com/en-us/azure/virtual-machines/dedicated-hosts/prepay-reserved-instances |
 | Choose and modernize Azure Dedicated Host SKUs | https://learn.microsoft.com/en-us/azure/virtual-machines/dedicated-hosts/sku-lifecycle |
 | Handle deprecated Azure Marketplace VM images | https://learn.microsoft.com/en-us/azure/virtual-machines/deprecated-images |
+| Choose Azure VM managed disk encryption options | https://learn.microsoft.com/en-us/azure/virtual-machines/disk-encryption-overview |
 | Plan migration from Standard HDD OS disks by 2028 | https://learn.microsoft.com/en-us/azure/virtual-machines/disks-hdd-os-retirement |
 | Choose and tune Azure managed disk performance options | https://learn.microsoft.com/en-us/azure/virtual-machines/disks-performance-options |
 | Choose redundancy options for Azure managed disks | https://learn.microsoft.com/en-us/azure/virtual-machines/disks-redundancy |
@@ -316,6 +317,7 @@ This skill requires **network access** to fetch documentation content:
 | Reference Dv5 Azure VM size specifications | https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dv5-series |
 | Reference NC family GPU VM sizes | https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nc-family |
 | Reference NC RTX PRO 6000 BSE v6 VM specs | https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nc-rtxpro6000-bse-v6-series |
+| NCv6 RTX PRO 6000 VM size specs and limits | https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nc-rtxpro6000-bse-v6-series-overview |
 | Reference NC A100 v4 GPU VM size specifications | https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nca100v4-series |
 | Reference NCads H100 v5 GPU VM specifications | https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/ncadsh100v5-series |
 | Reference NCasT4 v3 GPU VM size specifications | https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/ncast4v3-series |

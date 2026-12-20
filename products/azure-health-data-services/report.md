@@ -1,12 +1,12 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  integrations: Patterns and code samples for calling FHIR/DICOM APIs, bulk import/export,
-    search and updates, de-identification, event workflows, and integrating with Synapse,
-    Logic Apps, and other Azure services.
-  security: Configuring auth, RBAC, policies, keys, network/Private Link, SMART on
-    FHIR, and client/identity setup for secure access to FHIR, DICOM, and de-identification
-    in Azure Health Data Services.
+  integrations: Patterns and examples for calling FHIR/DICOM APIs, bulk import/export,
+    search and update, de-identification, event workflows, and integrating with tools
+    like Synapse, Data Lake, Logic Apps, and SDKs.
+  security: Configuring auth, RBAC, keys, policies, network/Private Link, SMART on
+    FHIR, and Entra/identity setup for secure access to FHIR, DICOM, and de-identification
+    services.
   limits-quotas: Autoscaling, capacity, DR behavior, deprecation impacts, de-identification
     language/locale support, and DICOM service requirements, quotas, and limits.
   troubleshooting: 'Diagnosing and fixing Azure Health Data Services issues: FHIR
@@ -14,9 +14,9 @@ category_descriptions:
     setup, and known service limitations.'
   deployment: Deploying and moving FHIR, DICOM, de-identification services and workspaces
     using ARM, Bicep, portal, CLI, PowerShell, plus checking regional availability.
-  configuration: 'Configuring Azure FHIR and DICOM services: CORS, logging, storage,
-    bulk import/export, de-identification, profiles, search, history, events, and
-    interoperability operations (CARIN, Da Vinci, etc.).'
+  configuration: 'Configuring Azure FHIR/DICOM services: CORS, logging, profiles,
+    search, history, bulk import/export, de-identification, CARIN/Da Vinci tests,
+    and event/audit settings.'
   architecture-patterns: BCDR planning, reliable de-identification deployments, and
     reference architectures for integrating DICOM service with Azure Data Lake and
     digital pathology workflows.
@@ -28,13 +28,14 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Health Data Services development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when using FHIR/DICOM APIs, bulk import/export, de-identification, Synapse integration,
-  or SMART on FHIR, and other Azure Health Data Services related development tasks.
-  Not for Azure Health Bot (use azure-health-bot), Azure Data Manager for Agriculture
-  (use azure-data-manager-for-agri), Azure Energy Data Services (use azure-energy-data-services).
-use_when: Use when using FHIR/DICOM APIs, bulk import/export, de-identification, Synapse
-  integration, or SMART on FHIR, and other Azure Health Data Services related development
-  tasks.
+  Use when using FHIR/DICOM APIs, bulk import/export, de-identification, event workflows,
+  or Synapse/Data Lake integrations, and other Azure Health Data Services related
+  development tasks. Not for Azure Health Bot (use azure-health-bot), Azure Data Manager
+  for Agriculture (use azure-data-manager-for-agri), Azure Energy Data Services (use
+  azure-energy-data-services).
+use_when: Use when using FHIR/DICOM APIs, bulk import/export, de-identification, event
+  workflows, or Synapse/Data Lake integrations, and other Azure Health Data Services
+  related development tasks.
 confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data Manager
   for Agriculture (use azure-data-manager-for-agri), Azure Energy Data Services (use
   azure-energy-data-services).
@@ -51,8 +52,8 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 4
-- **Unchanged**: 198
+- **Updated Pages**: 6
+- **Unchanged**: 196
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-health-data-services/azure-health-data-services.csv`
 
@@ -62,10 +63,10 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 |------|-------|------------|
 | architecture-patterns | 4 | 2.0% |
 | best-practices | 4 | 2.0% |
-| configuration | 45 | 22.3% |
+| configuration | 44 | 21.8% |
 | decision-making | 2 | 1.0% |
 | deployment | 14 | 6.9% |
-| integrations | 33 | 16.3% |
+| integrations | 34 | 16.8% |
 | limits-quotas | 5 | 2.5% |
 | security | 37 | 18.3% |
 | troubleshooting | 6 | 3.0% |
@@ -75,14 +76,18 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 
 ### Updated Pages
 
-- [V2](https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/dicom-services-conformance-statement-v2)
-  - Updated: 2026-08-11T08:00:00.000Z → 2026-12-02T08:00:00.000Z
-- [Azure API for FHIR](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/overview)
-  - Updated: 2025-11-21T08:00:00.000Z → 2025-11-21T18:10:00.000Z
-- [Regional availability of services & features](https://learn.microsoft.com/en-us/azure/healthcare-apis/services-features-regional-availability)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-12-01T23:16:00.000Z
 - [2026](https://learn.microsoft.com/en-us/azure/healthcare-apis/release-notes-2026)
-  - Updated: 2026-10-01T22:10:00.000Z → 2026-11-17T20:56:00.000Z
+  - Updated: 2026-11-17T20:56:00.000Z → 2026-12-17T08:00:00.000Z
+- [SMART on FHIR](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/smart-on-fhir)
+  - Updated: 2026-10-05T11:41:00.000Z → 2026-12-18T23:11:00.000Z
+- [FHIR search overview](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/overview-of-search)
+  - Updated: 2026-07-07T22:18:00.000Z → 2026-12-18T23:11:00.000Z
+- [Define custom search parameters](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/how-to-do-custom-search)
+  - Updated: 2026-07-07T22:18:00.000Z → 2026-12-17T08:00:00.000Z
+- [Export FHIR data](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/export-data)
+  - Updated: 2025-10-01T08:00:00.000Z → 2026-12-18T23:11:00.000Z
+- [Import FHIR data](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/import-data)
+  - Updated: 2026-10-23T08:00:00.000Z → 2026-12-17T08:00:00.000Z
 
 ## Classified Pages
 
@@ -131,7 +136,6 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 | [Copy data to Synapse](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/copy-to-synapse) | integrations | 0.76 | Describes three concrete methods to move FHIR data into Synapse with service-specific configuration steps, connectors, and parameter settings. |
 | [DICOMweb standard APIs](https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/dicomweb-standard-apis-with-dicom-services) | integrations | 0.76 | Lists supported DICOMweb operations plus Microsoft-specific custom APIs, including endpoints and capabilities not generally known. |
 | [Enable diagnostic settings in the FHIR service](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-service-diagnostic-logs) | configuration | 0.76 | Describes enabling diagnostic settings and provides sample log queries. Contains product-specific log categories, settings, and Kusto query examples that are not generic knowledge. |
-| [Export FHIR data](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/export-data) | configuration | 0.76 | Explains how to invoke $export with this FHIR service, including endpoint usage, required configuration, and behavior aligned with Bulk Data Access spec but implemented specifically here. |
 | [$member-match](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/tutorial-member-match) | integrations | 0.75 | Describes the $member-match operation, including request/response structure, headers, and constraints specific to this implementation. |
 | [$purge-history](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/purge-history) | configuration | 0.75 | Describes the $purge-history operation, including constraints, parameters, and operational behavior specific to Azure API for FHIR. |
 | [Confidential client application](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/register-confidential-azure-ad-client-app) | security | 0.75 | Covers registering a confidential client with specific redirect URIs, secrets/certs, and API permissions for Azure API for FHIR; these are concrete security configuration steps. |
@@ -170,7 +174,6 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 | [Customer-managed keys best practices](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/customer-managed-keys) | best-practices | 0.70 | Described explicitly as best practices for CMK in the FHIR service; likely includes product-specific recommendations around key rotation, access updates, and Azure Key Vault usage beyond generic encryption concepts. |
 | [Da Vinci Drug Formulary](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/davinci-drug-formulary-tutorial) | integrations | 0.70 | Page describes defining search parameters and storing profiles in Azure FHIR to pass Da Vinci Drug Formulary Touchstone tests. This is concrete, product-specific configuration and integration work (profiles, search params, test harness behavior), which aligns with integrations & coding patterns. |
 | [Da Vinci PDex](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/davinci-pdex-tutorial) | configuration | 0.70 | Tutorial to pass PDex IG tests; contains product-specific configuration of capabilities, operations, and profiles required for compliance. |
-| [Define custom search parameters](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/how-to-do-custom-search) | configuration | 0.70 | Describes how to define custom search parameters in the Azure FHIR service, including creation, update, and testing before reindexing. This is product-specific configuration of search behavior rather than generic FHIR concepts. |
 | [Deploy the DICOM service with Data Lake Storage](https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/deploy-dicom-services-in-azure-data-lake) | deployment | 0.70 | Provides deployment steps and configuration for enabling Data Lake-backed storage for the DICOM service, including service URL patterns and API versioning requirements. |
 | [Deploy the DICOM service with the Azure portal](https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/deploy-dicom-services-in-azure) | deployment | 0.70 | Quickstart with concrete deployment parameters and service URL patterns for the DICOM service, which are product-specific deployment details. |
 | [Enable audit and diagnostic logging](https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/enable-diagnostic-logging) | configuration | 0.70 | Diagnostic logging setup will specify diagnostic settings categories, log types, and sample Kusto queries specific to this service. |
@@ -180,7 +183,6 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 | [Find identity object IDs](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/find-identity-object-ids) | security | 0.70 | Focuses on locating identity object IDs for configuring authentication with external/secondary Azure AD tenants; this is product-specific security configuration knowledge (object ID locations, portal/CLI paths) that an LLM is unlikely to infer generically. |
 | [Get an access token](https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/get-access-token) | security | 0.70 | Explains how to obtain tokens for the DICOM service using Azure CLI and specific identifiers/scopes, which are security/auth configuration details. |
 | [Get an access token](https://learn.microsoft.com/en-us/azure/healthcare-apis/get-access-token) | security | 0.70 | Describes concrete steps and commands to get access tokens and manage permissions via role assignments for FHIR/DICOM services. This is product-specific authentication and authorization configuration, matching the security category. |
-| [Import FHIR data](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/import-data) | integrations | 0.70 | The page describes the FHIR $import operation for Azure Health Data Services, including product-specific request formats, NDJSON usage, and operation behavior that go beyond generic knowledge. It focuses on how to ingest FHIR data with high throughput using Azure’s specific import mechanism, which aligns best with integrations & coding patterns. |
 | [Known issues](https://learn.microsoft.com/en-us/azure/healthcare-apis/known-issues) | troubleshooting | 0.70 | Known issues pages typically list specific symptoms, causes, and workarounds with dates. These are highly product-specific troubleshooting details that an LLM will not know from training. |
 | [Languages supported](https://learn.microsoft.com/en-us/azure/healthcare-apis/deidentification/languages-supported) | limits-quotas | 0.70 | Contains a table of supported languages and language-locale pairs with examples of input/output behavior; these are specific capability limits (which languages/locales are supported) that are not generic knowledge. |
 | [Manage network access security](https://learn.microsoft.com/en-us/azure/healthcare-apis/network-access-security) | security | 0.70 | Focuses on securing network access and outbound connections for FHIR and DICOM; likely includes product-specific network security options and settings (firewall, private endpoints, allowed origins) that qualify as security configuration details. |
@@ -192,6 +194,7 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 | [Register an application via Azure portal](https://learn.microsoft.com/en-us/azure/healthcare-apis/register-application) | security | 0.70 | Covers registering a client application in Microsoft Entra ID specifically for Azure Health Data Services, including adding secrets, certificates, and API permissions. This implies product-specific permission scopes and configuration steps for FHIR and DICOM access, which fall under security (auth configuration and access control) and are detailed, product-specific settings. |
 | [Register applications for Azure API for FHIR overview](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/fhir-app-registration) | security | 0.70 | Explains which Microsoft Entra applications must be registered for Azure API for FHIR and FHIR Server for Azure, including specific app roles and relationships; these are product-specific security/identity configurations. |
 | [Run a reindex job](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/how-to-run-a-reindex) | best-practices | 0.70 | The article provides product-specific operational guidance for running FHIR service reindex jobs, including warnings about performance impact and options to throttle and control reindexing. This is concrete, scenario-specific best-practice guidance rather than generic concepts, but it does not primarily focus on limits, configuration matrices, or error-code-based troubleshooting. |
+| [SMART on FHIR](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/smart-on-fhir) | security | 0.70 | The page describes product-specific security behavior for enabling SMART on FHIR with the Azure Health Data Services FHIR service, including OAuth 2.0/OpenID Connect server-side requirements and how SMART clients securely access FHIR data. This is implementation-focused security guidance rather than a generic overview. |
 | [Search examples](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/search-samples) | integrations | 0.70 | Provides concrete HTTP query examples with parameters, modifiers, and behavior specific to Azure API for FHIR’s search implementation. |
 | [Troubleshoot events](https://learn.microsoft.com/en-us/azure/healthcare-apis/events/events-troubleshooting-guide) | troubleshooting | 0.70 | Explicitly positioned as a troubleshooting guide for events; likely organized around common issues and resolutions for delivery, metrics, and diagnostics. Contains product-specific behavior (for example, events not sent for past FHIR/DICOM changes or when the feature is off), which is expert troubleshooting knowledge. |
 | [Use $validate](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/validation-against-profiles) | configuration | 0.70 | Describes how to store and reference FHIR profiles and configure validation behavior for Azure API for FHIR, including product-specific settings and options beyond generic FHIR knowledge. |
@@ -207,7 +210,6 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 | [Copy data to Synapse](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/copy-to-synapse) | integrations | 0.68 | Describes concrete, product-specific methods to move FHIR data into Azure Synapse Analytics, likely including configuration details (e.g., specific connectors, parameters, or pipeline settings) that go beyond generic ETL concepts and are unique to this integration scenario. |
 | [Da Vinci Plan Net](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/davinci-plan-net) | integrations | 0.68 | Tutorial guides defining search parameters and loading Plan-Net profiles to pass Touchstone tests. This is detailed, product-specific setup for a particular implementation guide, representing integration patterns between Azure FHIR and Da Vinci Plan Net. |
 | [Import DICOM files](https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/import-files) | configuration | 0.68 | The article appears to give product-specific steps and settings to enable bulk import for the Azure Health Data Services DICOM service (for example, enabling the bulk import feature, configuring storage locations, and possibly specifying parameters like containers, paths, or service settings). These are configuration details unique to this service rather than generic concepts or simple tutorials, and they would not be reliably known from pretraining alone. |
-| [SMART on FHIR](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/smart-on-fhir) | security | 0.68 | SMART on FHIR support in Azure Health Data Services FHIR service is highly product-specific security guidance. Such a page typically documents required OAuth 2.0/OpenID Connect settings, scopes, audience values, and FHIR-specific authorization behavior for SMART apps. It focuses on configuring secure access, including server-side behaviors and security parameters unique to this service, which fits the security sub-skill. The content goes beyond generic OAuth concepts and into concrete configuration for AHDS FHIR. |
 | [$bulk-update](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-bulk-update) | integrations | 0.65 | Page describes the $bulk-update FHIR operation in Azure Health Data Services, including supported patch types and how the asynchronous bulk update job behaves. This is a product-specific operation/integration pattern with concrete behavior (e.g., non-rollbackable commits, guidance to pre-validate via FHIR search) that goes beyond generic FHIR knowledge, fitting integrations & coding patterns better than generic best practices. |
 | [ARM template](https://learn.microsoft.com/en-us/azure/healthcare-apis/deidentification/quickstart-arm) | deployment | 0.65 | ARM template quickstart typically includes resource types, properties, and deployment constraints specific to the de-identification service; these are product-specific deployment details beyond generic ARM usage. |
 | [Access Azure Health Data Services](https://learn.microsoft.com/en-us/azure/healthcare-apis/access-healthcare-apis) | integrations | 0.65 | Shows how to call the services via cURL, REST Client, Python, and C#; likely includes endpoint formats, headers, and request parameters unique to these APIs, fitting integrations & coding patterns. |
@@ -219,6 +221,7 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 | [Customize format of redacted text during de-identification](https://learn.microsoft.com/en-us/azure/healthcare-apis/deidentification/redaction-format) | configuration | 0.65 | Describes configuration options and schema for specifying custom redaction formats, which are service-specific configuration details. |
 | [Da Vinci drug formulary](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/davinci-drug-formulary-tutorial) | configuration | 0.65 | Tutorial focuses on configuring Azure API for FHIR to satisfy Da Vinci Drug Formulary IG tests, involving specific settings and resource configurations unique to this product. |
 | [Da Vinci plan net](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/davinci-plan-net) | configuration | 0.65 | Describes detailed setup of FHIR service to pass Da Vinci PDEX Plan-Net Touchstone tests, including product-specific configuration of resources and endpoints. |
+| [Define custom search parameters](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/how-to-do-custom-search) | configuration | 0.65 | Describes how to define and test custom search parameters in the Azure FHIR service. This is product-specific configuration behavior (creation, update, delete implications like reindexing) that goes beyond generic FHIR knowledge, fitting configuration for the FHIR service. |
 | [Deploy services with Bicep](https://learn.microsoft.com/en-us/azure/healthcare-apis/deploy-healthcare-apis-using-bicep) | deployment | 0.65 | Describes deploying an Azure Health Data Services workspace including FHIR and DICOM services using Bicep. While summarized as a quickstart, such deployment articles typically include resource types, properties, and constraints specific to this product’s deployment model (for example, required parameters, supported API versions, and resource relationships), which are product-specific deployment details rather than generic IaC usage. |
 | [Events FAQ](https://learn.microsoft.com/en-us/azure/healthcare-apis/events/events-faqs) | troubleshooting | 0.65 | FAQ for events in FHIR/DICOM services likely includes specific constraints (for example, which resource changes raise events, supported endpoints, and error behaviors) and concrete Q&A about what works and what doesn't, which is product-specific troubleshooting-style knowledge beyond generic concepts. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/dicom-services-faqs) | limits-quotas | 0.65 | FAQ pages for specific Azure services typically include concrete service constraints (for example, supported regions, maximum object sizes, retention behaviors, or protocol/version support). For a DICOM service FAQ, this often includes exact limits or requirements (such as supported transfer syntaxes, maximum study/series sizes, or API constraints) that are not generic knowledge. While it’s an FAQ (not a pure limits page), it is the most likely place among the options to expose numeric or hard requirements, so limits-quotas is the closest fit. |
@@ -234,6 +237,8 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 | [3. Write web application](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/tutorial-web-app-write-web-app) | integrations | 0.60 | Walkthrough for writing a web app that integrates with Azure API for FHIR, likely including FHIR-specific endpoints, headers, and request patterns beyond generic HTTP usage. |
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/healthcare-apis/deidentification/quickstart-azure-cli) | deployment | 0.60 | Azure CLI quickstart for this service likely includes exact CLI commands, resource names, and required parameters unique to the de-identification service, which are product-specific deployment details. |
 | [Azure PowerShell](https://learn.microsoft.com/en-us/azure/healthcare-apis/deidentification/quickstart-powershell) | deployment | 0.60 | PowerShell deployment guide likely specifies cmdlets, parameter names, and resource types specific to the de-identification service, which are expert deployment details. |
+| [Export FHIR data](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/export-data) | integrations | 0.60 | Covers using the FHIR bulk $export operation specifically with Azure Data Lake Storage Gen2 and requires configuration of export settings and storage accounts. This is an Azure-specific integration pattern between the FHIR service and Data Lake, beyond generic FHIR bulk data concepts. |
+| [Import FHIR data](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/import-data) | integrations | 0.60 | Describes the Azure FHIR service import operation, including ingesting NDJSON format with high throughput. This is a product-specific data ingestion/integration mechanism rather than generic FHIR behavior, and likely includes operation-specific parameters or constraints. |
 | [Reliability](https://learn.microsoft.com/en-us/azure/healthcare-apis/deidentification/reliability-health-data-services-deidentification) | architecture-patterns | 0.60 | Reliability article likely describes active-active configurations, Azure Front Door routing, and patterns specific to this service’s reliability, including when to use certain patterns for traffic routing. |
 | [SMART on FHIR](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/smart-on-fhir) | security | 0.60 | Describes configuring SMART on FHIR with Azure API for FHIR, including OAuth2/OpenID Connect settings and app registration specifics; these are product-specific security configuration details. |
 | [Search examples](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/search-samples) | integrations | 0.60 | Provides concrete search examples (parameters, modifiers, chained and reverse-chained, composite, POST-based searches) against the Azure FHIR service API. These are product-specific query patterns and API usage details, aligning with integrations & coding patterns. |
@@ -259,6 +264,7 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 | [2023](https://learn.microsoft.com/en-us/azure/healthcare-apis/release-notes-2023) | 0.30 | Release notes for 2023; change log content rather than structured expert-knowledge reference material. |
 | [2024](https://learn.microsoft.com/en-us/azure/healthcare-apis/release-notes-2024) | 0.30 | Release notes for 2024; similar to other release notes, not a stable reference for limits, configuration, or troubleshooting. |
 | [2025](https://learn.microsoft.com/en-us/azure/healthcare-apis/release-notes-2025) | 0.30 | Release notes for 2025; primarily feature and bug-fix history, not structured limits, configuration, or troubleshooting guidance. |
+| [2026](https://learn.microsoft.com/en-us/azure/healthcare-apis/release-notes-2026) | 0.30 | Release notes typically list features, fixes, and changes but the description does not indicate presence of specific limits, configuration tables, error-code mappings, or decision matrices. Without clear evidence of detailed constraints, settings, or troubleshooting mappings, it doesn't match any defined sub-skill type. |
 | [ARM template](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-service-resource-manager-template) | 0.30 | Page appears to be a how-to guide for deploying an Azure Health Data Services FHIR service using an ARM template with PowerShell or Azure CLI. From the summary, it does not clearly indicate detailed configuration parameter tables, deployment matrices, limits, or other product-specific expert details; it mainly explains using ARM templates and basic deployment steps, which are generic patterns an LLM likely already knows. |
 | [Availability zones](https://learn.microsoft.com/en-us/azure/healthcare-apis/availability-zones) | 0.30 | Availability Zones overview; describes high availability conceptually without specific numeric thresholds or configuration parameter tables. |
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/fhir-paas-cli-quickstart) | 0.30 | Quickstart for deploying Azure API for FHIR via Azure CLI; primarily a step-by-step tutorial with commands, not a catalog of configuration parameters, limits, or decision matrices. No evidence of detailed config tables, quotas, or product-specific troubleshooting content. |
@@ -274,14 +280,13 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Data 
 | [View metrics](https://learn.microsoft.com/en-us/azure/healthcare-apis/events/events-use-metrics) | 0.30 | Primarily a how-to for viewing metrics in the Azure portal; summary does not indicate specific limits, configuration parameter tables, or product-specific thresholds beyond generic monitoring concepts. |
 | [What is the DICOM service?](https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/overview) | 0.30 | High-level overview of the DICOM service benefits and use cases; primarily conceptual/marketing without detailed configuration or limits. |
 | [$convert-data overview](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/convert-data-overview) | 0.20 | This is an overview of the $convert-data operation: what formats it supports, that it uses Liquid templates, and general capabilities. It doesn’t indicate detailed configuration parameters, limits, or decision matrices. It’s conceptual functionality description rather than expert, product-specific configuration or troubleshooting content. |
-| [2026](https://learn.microsoft.com/en-us/azure/healthcare-apis/release-notes-2026) | 0.20 | Release notes summary only; without detailed content it appears to list features and fixes, but no explicit limits, configuration tables, error codes, or decision matrices are evident from the description. |
 | [Azure Health Data Services quickstart](https://learn.microsoft.com/en-us/azure/healthcare-apis/healthcare-apis-quickstart) | 0.20 | Quickstart for creating a workspace via portal; primarily step-by-step tutorial without detailed configuration parameter tables or product-specific constraints. |
 | [CMS Interoperability and Patient Access rule overview](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/centers-for-medicare-tutorial-introduction) | 0.20 | The page is an overview of the CMS Interoperability and Patient Access rule and lists related implementation guides and tutorials. It does not appear to contain specific configuration parameter tables, numeric limits, error codes, or detailed Azure FHIR service configuration steps; instead it is primarily conceptual and navigational, so it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Configure events](https://learn.microsoft.com/en-us/azure/healthcare-apis/events/events-deploy-portal) | 0.20 | A quickstart for deploying an event subscription via the portal is primarily step-by-step tutorial content. It usually shows basic configuration and UI steps without detailed parameter tables, limits, or product-specific diagnostic patterns, so it doesn’t meet the expert-knowledge thresholds for any sub-skill type. |
 | [DICOM service open-source projects](https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/references-for-dicom-service) | 0.20 | Reference to external GitHub projects; acts as a link hub rather than containing detailed expert configuration itself. |
 | [Events](https://learn.microsoft.com/en-us/azure/healthcare-apis/events/events-overview) | 0.20 | Overview of events in Azure Health Data Services using Event Grid and system topics; appears conceptual without specific limits, configuration tables, error codes, or decision matrices. |
 | [FHIR REST API capabilities](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/rest-api-capabilities) | 0.20 | The REST API capabilities article appears to describe standard FHIR REST interactions (create, update, delete, history, patch) at a capability level. The summary doesn’t indicate specific numeric limits, configuration tables, error-code mappings, or product-specific decision matrices. It is primarily conceptual/functional documentation that an LLM is likely to know generically, so it doesn’t qualify as expert knowledge under the defined sub-skill types. |
-| [FHIR search overview](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/overview-of-search) | 0.20 | Appears to be a conceptual overview of FHIR search in Azure Health Data Services (parameters, modifiers, pagination, chained searches) without product-specific limits, configuration tables, or error-code-based troubleshooting. |
+| [FHIR search overview](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/overview-of-search) | 0.20 | Appears to be a conceptual overview of FHIR search (parameters, modifiers, pagination, chained searches) aligned with the HL7 FHIR spec. No indication of Azure-specific limits, configuration tables, error codes, or product-specific gotchas beyond standard FHIR behavior. |
 | [FHIR service FAQ](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-faq) | 0.20 | FAQ-style page about FHIR service; based on description it focuses on general questions (data location, version support, deprecation notice) without clear evidence of detailed limits, configuration tables, or error-code-based troubleshooting. Likely conceptual/overview FAQ rather than deep expert configuration or troubleshooting content. |
 | [FHIR service autoscale](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/autoscale) | 0.20 | The autoscale article description focuses on conceptual behavior (managed environment, automatic scaling, no configuration needed) without indicating specific numeric thresholds, configuration parameters, or tier-based matrices. It reads as a conceptual/behavior overview rather than a detailed limits, configuration, or decision guide, so it doesn’t meet the expert-knowledge criteria for any sub-skill type. |
 | [GitHub Projects](https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/fhir-github-projects) | 0.20 | Page primarily lists related open-source GitHub projects and mentions service retirement/migration at a high level. It does not expose product-specific limits, configuration tables, error codes, or detailed decision matrices; content is more navigational/curatorial than expert reference. |

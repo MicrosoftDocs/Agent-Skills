@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   security: Configuring authentication, encryption, auditing, network access, backup
     immutability, and Azure Policy for securing Azure SQL Managed Instance and related
@@ -16,9 +16,9 @@ category_descriptions:
   integrations: Client connectivity, coding patterns, data import, automation, tracing,
     and Managed Instance link/HA setup for Azure SQL MI across .NET, Java, Python,
     Node, PHP, Go, Spark, and various networks.
-  deployment: 'Deploying and managing Azure SQL Managed Instance and databases: scaling,
-    start/stop for cost control, DR/replication, region/subnet moves, and required
-    virtual network setup.'
+  deployment: 'Deploying and scaling Managed Instance: region moves, subnet/vNet setup,
+    feature availability, resource scaling, and data migration/replication via BACPAC
+    and transactional replication.'
   limits-quotas: 'Limits, quotas, and behaviors for SQL Managed Instance: resource
     caps, memory/OLTP limits, free tier constraints, backups/retention, maintenance
     windows, operation durations, and regional feature availability.'
@@ -27,13 +27,13 @@ category_descriptions:
     configuring DR/standby/link scenarios.
 skill_description: Expert knowledge for Azure SQL Managed Instance development including
   troubleshooting, best practices, decision making, limits & quotas, security, configuration,
-  integrations & coding patterns, and deployment. Use when configuring MI networking/VNET,
-  failover groups/geo-replication, Kerberos auth, backups, or Managed Instance link,
-  and other Azure SQL Managed Instance related development tasks. Not for Azure SQL
-  Database (use azure-sql-database), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines),
+  integrations & coding patterns, and deployment. Use when configuring MI networking/endpoints,
+  failover groups, geo-replication, backups/restore, or Managed Instance link, and
+  other Azure SQL Managed Instance related development tasks. Not for Azure SQL Database
+  (use azure-sql-database), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines),
   Azure Virtual Machines (use azure-virtual-machines).
-use_when: Use when configuring MI networking/VNET, failover groups/geo-replication,
-  Kerberos auth, backups, or Managed Instance link, and other Azure SQL Managed Instance
+use_when: Use when configuring MI networking/endpoints, failover groups, geo-replication,
+  backups/restore, or Managed Instance link, and other Azure SQL Managed Instance
   related development tasks.
 confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Server
   on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Virtual Machines
@@ -46,14 +46,14 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Ser
 - **Total Pages**: 256
 - **Fetched**: 256
 - **Fetch Failed**: 0
-- **Classified**: 192
-- **Unclassified**: 64
+- **Classified**: 191
+- **Unclassified**: 65
 
 ### Incremental Update
-- **New Pages**: 3
-- **Updated Pages**: 37
-- **Unchanged**: 216
-- **Deleted Pages**: 2
+- **New Pages**: 0
+- **Updated Pages**: 2
+- **Unchanged**: 254
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sql-managed-instance/azure-sql-managed-instance.csv`
 
 ## Classification Statistics
@@ -63,69 +63,21 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Ser
 | best-practices | 26 | 10.2% |
 | configuration | 44 | 17.2% |
 | decision-making | 13 | 5.1% |
-| deployment | 10 | 3.9% |
-| integrations | 21 | 8.2% |
-| limits-quotas | 8 | 3.1% |
+| deployment | 11 | 4.3% |
+| integrations | 20 | 7.8% |
+| limits-quotas | 7 | 2.7% |
 | security | 51 | 19.9% |
 | troubleshooting | 19 | 7.4% |
-| *(Unclassified)* | 64 | 25.0% |
+| *(Unclassified)* | 65 | 25.4% |
 
 ## Changes
 
-### New Pages
-
-- [Build apps with Azure SQL Dev Hub and AI coding agents](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-dev-hub?view=azuresql)
-- [LTR backup immutability](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/backup-immutability?view=azuresql)
-- [Extend an Always On availability group](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/managed-instance-link-extend-availability-group?view=azuresql)
-
 ### Updated Pages
 
-- [Connect and query](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-content-reference-guide?view=azuresql)
-  - Updated: 2026-09-29T17:41:00.000Z → 2026-11-10T18:36:00.000Z
-- [What is Azure SQL?](https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview?view=azuresql)
-  - Updated: 2026-03-11T08:00:00.000Z → 2026-11-16T08:00:00.000Z
-- [Feature comparison](https://learn.microsoft.com/en-us/azure/azure-sql/database/features-comparison?view=azuresql)
-  - Updated: 2026-09-30T08:00:00.000Z → 2026-10-30T08:00:00.000Z
-- [Dynamic data masking](https://learn.microsoft.com/en-us/azure/azure-sql/database/dynamic-data-masking-overview?view=azuresql)
-  - Updated: 2026-11-03T08:00:00.000Z → 2026-11-25T08:00:00.000Z
-- [Transparent data encryption (TDE) in Azure SQL](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql)
-  - Updated: 2026-10-08T17:40:00.000Z → 2026-11-17T19:49:00.000Z
-- [Bring Your Own Key (BYOK)](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-byok-overview?view=azuresql)
-  - Updated: 2026-10-06T08:00:00.000Z → 2026-10-14T08:00:00.000Z
-- [Cross-tenant CMK](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-byok-cross-tenant?view=azuresql)
-  - Updated: 2025-07-02T17:39:00.000Z → 2026-11-17T19:49:00.000Z
-- [Step 0 - Protect](https://learn.microsoft.com/en-us/azure/azure-sql/database/ransomware-recovery-protect?view=azuresql)
-  - Updated: 2026-11-02T18:37:00.000Z → 2026-11-06T08:00:00.000Z
-- [Step 6 - Harden](https://learn.microsoft.com/en-us/azure/azure-sql/database/ransomware-recovery-harden?view=azuresql)
-  - Updated: 2026-11-02T18:37:00.000Z → 2026-11-06T08:00:00.000Z
-- [Long-term backup retention](https://learn.microsoft.com/en-us/azure/azure-sql/database/long-term-retention-overview?view=azuresql)
-  - Updated: 2026-10-23T22:37:00.000Z → 2026-11-06T08:00:00.000Z
-- [Application development overview](https://learn.microsoft.com/en-us/azure/azure-sql/database/develop-overview?view=azuresql)
-  - Updated: 2026-05-26T08:00:00.000Z → 2026-12-07T23:39:00.000Z
-- [What's new?](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/doc-changes-updates-release-notes-whats-new?view=azuresql)
-  - Updated: 2026-10-29T08:00:00.000Z → 2026-11-17T19:49:00.000Z
-- [Try for free](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/free-offer?view=azuresql)
-  - Updated: 2026-03-19T17:42:00.000Z → 2026-12-08T08:00:00.000Z
-- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/frequently-asked-questions-faq?view=azuresql)
-  - Updated: 2026-10-19T17:38:00.000Z → 2026-11-17T19:49:00.000Z
-- [Azure portal, PowerShell, Azure CLI](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/instance-create-quickstart?view=azuresql)
-  - Updated: 2026-03-18T08:00:00.000Z → 2026-12-10T08:00:00.000Z
-- [Managed Instance link](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/managed-instance-link-feature-overview?view=azuresql)
-  - Updated: 2026-09-29T05:53:00.000Z → 2026-12-07T08:00:00.000Z
-- [Resource limits](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/resource-limits?view=azuresql)
-  - Updated: 2026-09-28T08:00:00.000Z → 2026-11-17T19:49:00.000Z
-- [Transactional replication](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/replication-transactional-overview?view=azuresql)
-  - Updated: 2026-09-28T08:00:00.000Z → 2026-11-17T08:00:00.000Z
-- [High availability](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/high-availability-sla-local-zone-redundancy?view=azuresql)
-  - Updated: 2026-09-29T05:53:00.000Z → 2026-11-17T19:49:00.000Z
-- [Automated backups](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/automated-backups-overview?view=azuresql)
-  - Updated: 2026-01-15T08:00:00.000Z → 2026-11-08T08:00:00.000Z
-- *...and 17 more*
-
-### Deleted Pages
-
-- ~~Azure SQL decision tree~~ (https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-decision-tree?view=azuresql)
-- ~~Extend an Always On availability group (preview)~~ (https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/managed-instance-link-extend-availability-group?view=azuresql)
+- [Node.js](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-nodejs?view=azuresql)
+  - Updated: 2025-06-17T22:32:00.000Z → 2026-12-08T08:00:00.000Z
+- [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql)
+  - Updated: 2026-11-02T08:00:00.000Z → 2026-12-16T23:38:00.000Z
 
 ## Classified Pages
 
@@ -194,7 +146,6 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Ser
 | [Managed identity](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-azure-ad-user-assigned-managed-identity?view=azuresql) | security | 0.78 | Page is focused on Microsoft Entra managed identities (system-assigned and user-assigned) for Azure SQL Database and Managed Instance, including product-specific identity/auth configuration details and role/identity behavior that go beyond generic concepts. |
 | [Microsoft Entra server logins](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-azure-ad-logins-tutorial?view=azuresql) | security | 0.78 | Tutorial for creating and using Entra-backed logins in virtual master; this will include specific T-SQL statements, login options, and permission patterns that are concrete, product-specific security configuration details. |
 | [Use DMVs to monitor performance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/monitoring-with-dmvs?view=azuresql) | troubleshooting | 0.78 | The article provides product-specific guidance on using Azure SQL Managed Instance DMVs to detect and diagnose performance issues (blocked/long-running queries, resource bottlenecks, poor query plans). It maps specific DMVs and query patterns to performance symptoms and how to interpret them, which is structured symptom → diagnosis → resolution guidance unique to this product, fitting the troubleshooting category. |
-| [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql) | limits-quotas | 0.77 | Centralized list of which features are available in which Azure regions. This is a matrix of regional support constraints—effectively limits on where features can be used—represented in tables with specific feature/region mappings, aligning best with limits/quotas for regional availability. |
 | [Configure In-memory OLTP](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/in-memory-oltp-configure?view=azuresql) | limits-quotas | 0.76 | Mentions that Business Critical tier includes a certain amount of Max In-Memory OLTP memory determined by vCores; the full article typically includes specific per-vCore limits and configuration steps, which are quota-like expert details. |
 | [Connect with Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-microsoft-entra-connect-to-azure-sql?view=azuresql) | security | 0.76 | Connection/auth configuration content for Azure SQL with Microsoft Entra typically includes product-specific connection strings, authentication modes, and parameter values (e.g., specific connection properties for AAD auth in drivers), which are security-focused and configuration-specific rather than conceptual. |
 | [Database using Log Replay Service](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/log-replay-service-migrate?view=azuresql) | best-practices | 0.76 | The LRS migration article explicitly mentions best practices and troubleshooting tips for a specialized migration mechanism. It likely includes product-specific recommendations (sequence of steps, cutover strategies, gotchas) and symptom→solution guidance unique to LRS on Azure SQL Managed Instance, which fits best-practices (with some overlap into troubleshooting). |
@@ -224,6 +175,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Ser
 | [Analyze monitoring data](https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-analyze?view=azuresql) | best-practices | 0.70 | Provides concrete KQL and T-SQL query examples for analyzing watcher data; product-specific analytical patterns and queries. |
 | [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/azure-sql/database/policy-reference?view=azuresql) | security | 0.70 | Lists concrete Azure Policy definitions, including policy names and scopes that enforce security/compliance and configuration; these are product-specific security and governance settings. |
 | [Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/region-availability?view=azuresql) | deployment | 0.70 | Centralized matrix of which Azure SQL Database features are available in which Azure regions; region-by-feature support tables are product-specific deployment constraints that an LLM wouldn't reliably know. |
+| [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql) | deployment | 0.70 | The page is a centralized matrix of which Azure SQL Managed Instance features are available in which Azure regions. This region-by-feature support information is product-specific, not generally known, and directly affects deployment and planning decisions (where you can deploy instances that rely on certain features). While it doesn’t list numeric limits, it provides expert, SKU/region-specific availability constraints that best align with deployment-focused guidance. |
 | [Backup transparency](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/backup-transparency?view=azuresql) | configuration | 0.70 | Explains how to access and interpret backup history; includes product-specific DMVs or views and their fields, which are concrete configuration/inspection details. |
 | [Best practices](https://learn.microsoft.com/en-us/azure/azure-sql/database/security-best-practice?view=azuresql) | best-practices | 0.70 | A security playbook for Azure SQL Database and Managed Instance will contain concrete, product-specific recommendations (for example, which features to enable, how to configure them, and in what combinations) that go beyond generic security advice and qualify as expert best-practices content. |
 | [Cancel operations](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/management-operations-cancel?view=azuresql) | troubleshooting | 0.70 | Page is focused on canceling specific Azure SQL Managed Instance management operations (such as deployment or property updates), which typically includes operation states, supported/unsupported operations, and consequences of cancellation. This is effectively symptom → action guidance for stuck or long-running management operations, a product-specific troubleshooting pattern that an LLM wouldn't reliably infer from training data. |
@@ -256,7 +208,6 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Ser
 | [Migrate to Azure SQL](https://learn.microsoft.com/en-us/azure/azure-sql/migration-guides/?view=azuresql) | decision-making | 0.70 | Landing page for Azure SQL migration guides that aggregates scenario-based guidance and likely includes comparisons between Azure SQL Database, Managed Instance, and SQL Server on Azure VMs, helping users decide migration paths and options. This is migration/selection-focused content rather than generic overview. |
 | [Move SQL MI to another subnet](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/vnet-subnet-move-instance?view=azuresql) | deployment | 0.70 | The page explains a specific operational procedure for moving an Azure SQL Managed Instance between subnets with quantified downtime ('typically up to 10 seconds') and compares it to scaling vCores or changing service tier. This is a product-specific deployment/operations pattern with concrete behavior and constraints (short failover downtime even with long-running transactions), which an LLM is unlikely to know from training. It fits the deployment category as it covers a supported migration/relocation method and its operational characteristics. |
 | [Native Windows principals](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/native-windows-principals?view=azuresql) | security | 0.70 | Describes specific authentication metadata modes and how Windows/Entra principals are used with Managed Instance; contains product-specific identity behavior and constraints beyond generic auth concepts. |
-| [Node.js](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-nodejs?view=azuresql) | integrations | 0.70 | Contains Node.js code and connection string details for Azure SQL; focuses on SDK/driver parameters and patterns unique to this integration. |
 | [PHP](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-php?view=azuresql) | integrations | 0.70 | Demonstrates PHP connection code, driver usage, and Azure SQL connection string specifics, which are concrete integration patterns. |
 | [Periodic maintenance events](https://learn.microsoft.com/en-us/azure/azure-sql/database/planned-maintenance?view=azuresql) | best-practices | 0.70 | Provides concrete recommendations on how to configure applications and databases to handle planned maintenance, including product-specific behaviors and patterns, which are best practices. |
 | [Prepare environment for link](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/managed-instance-link-preparation?view=azuresql) | integrations | 0.70 | Preparing the environment for Managed Instance link involves product-specific integration steps (network, permissions, configuration prerequisites) to connect SQL Server (Windows/Linux) with Azure SQL MI. These are concrete integration patterns and settings unique to this feature, beyond generic connectivity knowledge. |
@@ -373,6 +324,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Ser
 | [Microsoft Entra authentication documentation](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-azure-ad-landing?view=azuresql) | 0.20 | Landing page for Microsoft Entra authentication documentation; description suggests it primarily routes to other articles and does not itself contain detailed RBAC roles, parameters, or configuration tables. |
 | [Monitoring and tuning in SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/monitor-tune-overview?view=azuresql) | 0.20 | Described as an overview of monitoring and performance tuning capabilities and methodology; overviews generally lack specific limits, configuration tables, or error-code-based troubleshooting. It’s primarily conceptual guidance rather than detailed expert knowledge. |
 | [Multi-model features](https://learn.microsoft.com/en-us/azure/azure-sql/multi-model-features?view=azuresql) | 0.20 | Explains multi-model capabilities conceptually (relational, graph, JSON, XML, spatial, key-value) without product-specific limits, configuration parameters, or decision matrices. |
+| [Node.js](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-nodejs?view=azuresql) | 0.20 | Quickstart tutorial showing how to connect and query Azure SQL using Node.js; focuses on basic SDK usage and sample code without product-specific configuration tables, limits, error codes, or specialized patterns beyond what an LLM would already know. |
 | [Query editor (Classic)](https://learn.microsoft.com/en-us/azure/azure-sql/database/query-editor-classic?view=azuresql) | 0.20 | Appears to be a high-level description of the classic Azure portal query editor experience; no clear indication of detailed configuration tables, limits, or troubleshooting mappings. |
 | [Request quota increases](https://learn.microsoft.com/en-us/azure/azure-sql/database/quota-increase-request?view=azuresql) | 0.20 | Page focuses on the process for submitting a support request to increase quotas, not on listing specific numeric limits, tier-specific quotas, or timeout values. It lacks detailed configuration parameters, decision matrices, or error-code-based troubleshooting, so none of the expert-knowledge sub-skill types apply. |
 | [Reservations](https://learn.microsoft.com/en-us/azure/azure-sql/database/reservations-discount-overview?view=azuresql) | 0.20 | Overview of reservations discount; billing concept without technical limits or configuration parameters. |

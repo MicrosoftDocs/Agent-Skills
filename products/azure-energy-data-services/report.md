@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   security: 'Securing Azure Energy Data Services: auth tokens, identities, entitlements,
     legal tags, encryption, API protection, Private Link, and access control for ADME
@@ -49,8 +49,8 @@ confusable_not_for: Not for Azure Health Data Services (use azure-health-data-se
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 62
+- **Updated Pages**: 1
+- **Unchanged**: 63
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-energy-data-services/azure-energy-data-services.csv`
 
@@ -71,10 +71,8 @@ confusable_not_for: Not for Azure Health Data Services (use azure-health-data-se
 
 ### Updated Pages
 
-- [Set up Private Links](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-set-up-private-links)
-  - Updated: 2024-09-27T11:13:00.000Z → 2026-11-10T06:18:00.000Z
-- [Release notes](https://learn.microsoft.com/en-us/azure/energy-data-services/release-notes)
-  - Updated: 2026-10-30T16:23:00.000Z → 2026-11-14T08:00:00.000Z
+- [Change tier for seismic workloads](https://learn.microsoft.com/en-us/azure/energy-data-services/tutorial-seismic-change-tier)
+  - Updated: 2026-04-13T06:11:00.000Z → 2026-12-15T06:10:00.000Z
 
 ## Classified Pages
 
@@ -143,7 +141,7 @@ confusable_not_for: Not for Azure Health Data Services (use azure-health-data-se
 | [Restore a seismic dataset](https://learn.microsoft.com/en-us/azure/energy-data-services/tutorial-seismic-restore-dataset) | 0.30 | Tutorial-style walkthrough for restoring a seismic dataset; appears to be procedural steps without detailed limits, configuration tables, error-code mappings, or product-specific best-practice guidance that meets the expert-knowledge criteria. |
 | [About Domain Data Management Services (DDMS)](https://learn.microsoft.com/en-us/azure/energy-data-services/overview-ddms) | 0.20 | Conceptual overview of domain data management services; no specific parameters, limits, or troubleshooting mappings. |
 | [About Microsoft Azure Data Manager for Energy](https://learn.microsoft.com/en-us/azure/energy-data-services/overview-microsoft-energy-data-services) | 0.20 | High-level product overview without concrete limits, configs, or error details. |
-| [Change tier for seismic workloads](https://learn.microsoft.com/en-us/azure/energy-data-services/tutorial-seismic-change-tier) | 0.20 | Tutorial-style guidance on changing storage tiers (Hot/Cool/Cold) for seismic datasets; no evidence of numeric limits, configuration parameter tables, error codes, or decision matrices with quantified trade-offs. Content appears conceptual/operational rather than detailed expert reference. |
+| [Change tier for seismic workloads](https://learn.microsoft.com/en-us/azure/energy-data-services/tutorial-seismic-change-tier) | 0.20 | Tutorial-style content about changing storage tiers (Hot, Cool, Cold) for seismic datasets; based on the summary, it doesn't show specific limits, configuration parameter tables, error codes, or decision matrices with quantified trade-offs. It appears to be a how-to guide rather than detailed expert configuration, limits, or troubleshooting information. |
 | [Deploy OSDU Admin UI](https://learn.microsoft.com/en-us/azure/energy-data-services/how-to-deploy-osdu-admin-ui) | 0.20 | Appears to be a how-to deployment guide for the OSDU Admin UI on Azure Data Manager for Energy. Based on the summary, it likely focuses on step-by-step deployment instructions without detailed tier matrices, limits, configuration parameter tables, or error-code-based troubleshooting. Without evidence of specific numeric limits, config tables, or decision matrices, it doesn't meet the expert-knowledge criteria for any sub-skill type. |
 | [Release notes](https://learn.microsoft.com/en-us/azure/energy-data-services/release-notes) | 0.20 | Release notes pages can contain expert details, but the provided summary only indicates general information about updates and timing, without specific limits, configuration parameters, error codes, or decision matrices. Based on the available description, it appears to be high-level release information rather than structured expert knowledge matching any sub-skill type. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/energy-data-services/faq-energy-data-services) | 0.10 | FAQ pages are typically high-level Q&A and conceptual clarifications. Based on the description, it likely covers general questions about Azure Data Manager for Energy rather than detailed limits, configuration parameters, error codes, or decision matrices, so it doesn’t meet the expert-knowledge criteria for any sub-skill type. |

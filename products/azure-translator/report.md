@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: 'Configuring Azure Translator and Custom Translator: containers,
     resources, clouds, API parameters (translate/detect/dictionary), formatting/tagging,
@@ -7,6 +7,8 @@ category_descriptions:
   integrations: Using Translator REST APIs, SDKs, and containers for text/document
     translation, including batch jobs, status queries, formats, custom models, glossaries,
     and integration patterns.
+  troubleshooting: Troubleshooting Azure Translator containers, Foundry Tools integration
+    issues, and understanding/handling HTTP status codes and error responses.
   deployment: 'Running Translator as a Docker container: setup, configuration, authentication,
     environment variables, and deployment best practices on local or on-prem infrastructure.'
   best-practices: Best practices for preparing training data, training Custom Translator
@@ -18,20 +20,18 @@ category_descriptions:
   decision-making: Guidance on choosing and upgrading Translator models and platforms,
     selecting regions/endpoints, setting up document translation, and migrating between
     Translator API versions.
-  limits-quotas: Language, locale, and feature availability for Azure Translator/Translator
-    Pro, plus text and document size, rate, and usage limits and quotas.
-  troubleshooting: Diagnosing known Azure Translator issues in Foundry Tools and understanding
-    HTTP status/error codes, their causes, and how to resolve them.
+  limits-quotas: Language availability and feature support per language, plus usage
+    limits, quotas, and throttling rules for Azure Translator APIs.
 skill_description: Expert knowledge for Azure Translator development including troubleshooting,
   best practices, decision making, limits & quotas, security, configuration, integrations
-  & coding patterns, and deployment. Use when using Translator REST APIs, document/batch
-  translation, Custom Translator models, glossaries, or Docker containers, and other
+  & coding patterns, and deployment. Use when using Translator text/document APIs,
+  Custom Translator models, glossaries, Docker containers, or Entra ID auth, and other
   Azure Translator related development tasks. Not for Azure AI Language (use azure-language-service),
   Azure Speech in Foundry Tools (use azure-speech), Azure AI Document Intelligence
   (use azure-document-intelligence), Azure AI Immersive Reader (use azure-immersive-reader).
-use_when: Use when using Translator REST APIs, document/batch translation, Custom
-  Translator models, glossaries, or Docker containers, and other Azure Translator
-  related development tasks.
+use_when: Use when using Translator text/document APIs, Custom Translator models,
+  glossaries, Docker containers, or Entra ID auth, and other Azure Translator related
+  development tasks.
 confusable_not_for: Not for Azure AI Language (use azure-language-service), Azure
   Speech in Foundry Tools (use azure-speech), Azure AI Document Intelligence (use
   azure-document-intelligence), Azure AI Immersive Reader (use azure-immersive-reader).
@@ -48,8 +48,8 @@ confusable_not_for: Not for Azure AI Language (use azure-language-service), Azur
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 6
-- **Unchanged**: 110
+- **Updated Pages**: 4
+- **Unchanged**: 112
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-translator/azure-translator.csv`
 
@@ -58,37 +58,33 @@ confusable_not_for: Not for Azure AI Language (use azure-language-service), Azur
 | Type | Count | Percentage |
 |------|-------|------------|
 | best-practices | 6 | 5.2% |
-| configuration | 19 | 16.4% |
+| configuration | 18 | 15.5% |
 | decision-making | 6 | 5.2% |
 | deployment | 1 | 0.9% |
 | integrations | 35 | 30.2% |
 | limits-quotas | 2 | 1.7% |
 | security | 8 | 6.9% |
-| troubleshooting | 2 | 1.7% |
+| troubleshooting | 3 | 2.6% |
 | *(Unclassified)* | 37 | 31.9% |
 
 ## Changes
 
 ### Updated Pages
 
+- [Service limits](https://learn.microsoft.com/en-us/azure/ai-services/translator/service-limits)
+  - Updated: 2026-08-11T08:00:00.000Z → 2026-12-17T18:10:00.000Z
+- [Status codes](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/reference/status-response-codes)
+  - Updated: 2026-06-02T08:00:00.000Z → 2026-12-15T08:00:00.000Z
 - [Translator container FAQ](https://learn.microsoft.com/en-us/azure/ai-services/translator/containers/faq)
-  - Updated: 2026-08-19T22:12:00.000Z → 2026-11-24T15:07:00.000Z
+  - Updated: 2026-11-24T15:07:00.000Z → 2026-12-16T01:08:00.000Z
 - [Translator Pro FAQ](https://learn.microsoft.com/en-us/azure/ai-services/translator/solutions/translator-pro/faq)
-  - Updated: 2026-09-15T17:18:00.000Z → 2026-11-24T15:07:00.000Z
-- [Azure Translator known issues](https://learn.microsoft.com/en-us/azure/ai-services/translator/reference/known-issues)
-  - Updated: 2026-04-10T06:03:00.000Z → 2026-11-11T23:08:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/overview)
-  - Updated: 2026-08-23T11:06:00.000Z → 2026-12-07T23:09:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/ai-services/translator/document-translation/latest/overview)
-  - Updated: 2026-10-28T22:11:00.000Z → 2026-12-01T23:14:00.000Z
-- [Prerequisites and setup](https://learn.microsoft.com/en-us/azure/ai-services/translator/document-translation/latest/prerequisites)
-  - Updated: 2026-10-28T22:11:00.000Z → 2026-11-17T19:54:00.000Z
+  - Updated: 2026-11-24T15:07:00.000Z → 2026-12-16T01:08:00.000Z
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Service limits](https://learn.microsoft.com/en-us/azure/ai-services/translator/service-limits) | limits-quotas | 0.95 | Explicitly lists numeric limits such as 50,000 characters per request and 2 million characters per hour for F0, and describes subscription-based character and array limits. This matches the limits-quotas criteria with tier-specific values. |
+| [Service limits](https://learn.microsoft.com/en-us/azure/ai-services/translator/service-limits) | limits-quotas | 0.95 | The page explicitly lists concrete numeric limits (for example, 50,000 characters per request, 2 million characters per hour for F0) and other detailed constraints for text and document translation. These subscription- and tier-specific limits are not generally known from training and match the limits-quotas criteria. |
 | [Container: Translate text](https://learn.microsoft.com/en-us/azure/ai-services/translator/containers/translate-text-parameters) | integrations | 0.90 | Focused on parameters, headers, and body schema for the container’s translate text operation. This is detailed API surface (names, types, constraints) specific to the container, matching integrations & coding patterns. |
 | [Container: Transliterate text ](https://learn.microsoft.com/en-us/azure/ai-services/translator/containers/transliterate-text-parameters) | integrations | 0.90 | Documents parameters, headers, and request body for the transliterate text operation in the container. Contains product-specific API parameter definitions and constraints, which is expert integration knowledge. |
 | [Container configuration guide](https://learn.microsoft.com/en-us/azure/ai-services/translator/containers/configuration) | configuration | 0.85 | Explicitly about configuring Translator containers using docker run arguments. Likely contains tables of required/optional settings, billing configuration parameters, default values, and allowed ranges, which match the configuration sub-skill criteria. |
@@ -97,7 +93,7 @@ confusable_not_for: Not for Azure AI Language (use azure-language-service), Azur
 | [Azure Translator known issues](https://learn.microsoft.com/en-us/azure/ai-services/translator/reference/known-issues) | troubleshooting | 0.80 | A 'known issues' article for a specific integration (Azure Translator in Foundry Tools) typically lists concrete symptoms, product-specific behaviors, and mitigation steps. These pages often include error messages, feature-specific limitations, and resolution guidance that are unique to this integration and not broadly known, aligning with the troubleshooting sub-skill. |
 | [Document formats](https://learn.microsoft.com/en-us/azure/ai-services/translator/custom-translator/concepts/document-formats-naming-convention) | configuration | 0.80 | Mentions minimum filename length and a table of supported file formats; such a guide typically lists allowed extensions, constraints, and naming rules, which are product-specific configuration details. |
 | [Enable Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/ai-services/translator/how-to/microsoft-entra-id-auth) | security | 0.80 | A how-to for enabling Entra ID authentication will include specific app registration steps, scopes, roles, and configuration parameters for securing Translator requests. These are product-specific security settings and identity configuration details, matching the security sub-skill. |
-| [Status codes](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/reference/status-response-codes) | troubleshooting | 0.80 | Response codes and messages reference; maps specific status/error codes to meanings, which is classic troubleshooting content. |
+| [Status codes](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/reference/status-response-codes) | troubleshooting | 0.80 | The page focuses on response status and error code messages for Azure Translator operations. It provides product-specific mappings of HTTP/Translator status codes and messages to meanings, which are used for diagnosing and resolving issues. This aligns with troubleshooting: symptom (status/error code) → meaning/diagnosis, and is more detailed than generic HTTP status code knowledge. |
 | [Text translation authentication](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/reference/authentication) | security | 0.80 | Authentication article describing header formats, token/key usage, and possibly scopes; these are concrete security configuration patterns for this service. |
 | [Translate](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/2026-06-06/translate-api) | configuration | 0.80 | Method reference for translate; describes headers, query/body parameters, and their allowed values, which are concrete configuration options for this product. |
 | [Translate](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/reference/v3/translate) | configuration | 0.80 | Translate method reference with parameters, headers, and body schema; these are concrete configuration options for the V3 API. |
@@ -132,7 +128,7 @@ confusable_not_for: Not for Azure AI Language (use azure-language-service), Azur
 | [Region support](https://learn.microsoft.com/en-us/azure/ai-services/translator/region-support) | decision-making | 0.70 | Region support and endpoint/data-processing location comparisons are product-specific and used to decide where to create resources and which endpoints to call. This is concrete decision guidance rather than a generic overview, but likely lacks detailed numeric limits so decision-making fits best. |
 | [Train a portal custom model](https://learn.microsoft.com/en-us/azure/ai-services/translator/custom-translator/how-to/train-custom-model) | best-practices | 0.70 | Details required document types (training, tuning, testing), automatic splitting behavior, and minimum data requirements, which are product-specific training best practices and constraints. |
 | [Translate behind firewalls](https://learn.microsoft.com/en-us/azure/ai-services/translator/how-to/use-firewalls) | security | 0.70 | Explains how to use domain-name or IP filtering and references the specific CognitiveServicesManagement service tag and IP address handling. These are concrete, product-specific network security configuration details, fitting the security category. |
-| [Translator container FAQ](https://learn.microsoft.com/en-us/azure/ai-services/translator/containers/faq) | configuration | 0.70 | FAQ pages for Azure service containers typically include product-specific configuration details (environment variables, licensing/usage constraints, networking requirements, supported platforms, and operational behaviors) that go beyond generic knowledge. These are often expressed as exact parameter names, required values, and container-specific behaviors that an LLM wouldn't reliably know from training, fitting best under configuration. |
+| [Translator container FAQ](https://learn.microsoft.com/en-us/azure/ai-services/translator/containers/faq) | troubleshooting | 0.70 | FAQ pages for product containers typically include specific error messages, configuration nuances, and container-behavior edge cases (such as licensing, network, startup, and resource usage questions) that go beyond generic concepts. These are organized by question/issue with product-specific answers, fitting the troubleshooting pattern. |
 | [Transliterate](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/2026-06-06/transliterate-api) | integrations | 0.70 | A method-specific page for the transliterate API will describe the exact REST endpoint, query/body parameters (such as language, fromScript, toScript), required headers, and response format. These are concrete, product-specific API integration details that match the integrations & coding patterns category rather than conceptual or marketing content. |
 | [Use text translation APIs](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/how-to/use-rest-api) | integrations | 0.70 | How-to for using multiple REST operations with examples and core configuration options; focuses on API parameters and usage patterns, which are integration and configuration details. |
 | [Use the neural dictionary feature](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/how-to/use-neural-dictionary) | integrations | 0.70 | Describes how to use neural dictionary with dynamic/phrase dictionaries; such how-to content usually includes request parameters, payload formats, and constraints specific to this feature, which are integration-focused details. |
@@ -200,7 +196,7 @@ confusable_not_for: Not for Azure AI Language (use azure-language-service), Azur
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/translator/document-translation/latest/overview) | 0.20 | Conceptual overview of document translation features and processes (batch vs single-file) without detailed limits, configuration parameters, or troubleshooting mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/overview) | 0.20 | High-level product overview of Azure text translation with general capabilities and release info, but no specific limits, configuration tables, error codes, or decision matrices. |
 | [Parallel documents](https://learn.microsoft.com/en-us/azure/ai-services/translator/custom-translator/concepts/parallel-documents) | 0.20 | Defines parallel documents conceptually; no evidence of numeric constraints, config parameters, or troubleshooting mappings. |
-| [Translator Pro FAQ](https://learn.microsoft.com/en-us/azure/ai-services/translator/solutions/translator-pro/faq) | 0.20 | Mobile app retirement FAQ is primarily lifecycle, support, and usage information, likely focused on dates, availability, and high-level guidance rather than technical limits, configuration parameters, or product-specific troubleshooting. It doesn't match any expert-knowledge sub-skill type defined (no config tables, quotas, error codes, or integration details). |
+| [Translator Pro FAQ](https://learn.microsoft.com/en-us/azure/ai-services/translator/solutions/translator-pro/faq) | 0.20 | Mobile app retirement FAQ is primarily lifecycle, support, and high-level usage information. It’s unlikely to contain detailed technical limits, configuration parameters, or error-code-based troubleshooting specific enough to qualify as expert knowledge under the defined sub-skill types. |
 | [What is Azure Translator document translation?](https://learn.microsoft.com/en-us/azure/ai-services/translator/document-translation/overview) | 0.20 | High-level overview of Azure Translator document translation capabilities and processes; no specific limits, configuration tables, error codes, or product-specific decision matrices. |
 | [What is Microsoft Translator Pro?](https://learn.microsoft.com/en-us/azure/ai-services/translator/solutions/translator-pro/overview) | 0.20 | Overview/retirement notice for Microsoft Translator Pro; describes what the app is and retirement dates but lacks detailed configuration, limits, or troubleshooting content. |
 | [Workspaces and projects](https://learn.microsoft.com/en-us/azure/ai-services/translator/custom-translator/concepts/workspace-and-project) | 0.20 | Explains what workspaces and projects are; primarily conceptual with access descriptions, not detailed configuration or limits. |

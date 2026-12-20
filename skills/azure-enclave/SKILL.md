@@ -1,9 +1,9 @@
 ---
 name: azure-enclave
-description: Expert knowledge for Azure Enclave development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when deploying enclave workloads, configuring communities/endpoints, securing AKS/SQL/Storage, or fixing attestation issues, and other Azure Enclave related development tasks. Not for Azure Confidential Computing (use azure-confidential-computing), Azure Attestation (use azure-attestation), Azure Dedicated HSM (use azure-dedicated-hsm), Azure Cloud Hsm (use azure-cloud-hsm).
+description: Expert knowledge for Azure Enclave development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when deploying AVD/App Service, configuring enclave communities/endpoints, or securing AKS/SQL/Storage workloads, and other Azure Enclave related development tasks. Not for Azure Confidential Computing (use azure-confidential-computing), Azure Attestation (use azure-attestation), Azure Dedicated HSM (use azure-dedicated-hsm), Azure Cloud Hsm (use azure-cloud-hsm).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Enclave Skill
@@ -29,9 +29,9 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L47-L51 | Guidance on designing and planning disaster recovery, backup, and failover strategies specifically for Azure Enclave workloads. |
 | Architecture & Design Patterns | L52-L58 | Architectural patterns for Azure Enclave apps: DMZ-based public access, planning AVD/AKS topologies, and designing hybrid setups with Azure Local. |
 | Limits & Quotas | L59-L64 | Naming rules for Azure Enclave resources plus quota limits, capacity constraints, and which regions/supporting SKUs are available. |
-| Security | L65-L87 | RBAC, identities, encryption, guardrails, and policies to secure Azure Enclave resources (SQL, Storage, AKS, ACR, Cosmos DB, Key Vault, App Service, Service Bus) and set up governance/monitoring. |
-| Configuration | L88-L107 | Configuring Azure Enclave setup and governance: enclaves/communities, endpoints, networking/DNS, approvals, policies, maintenance, observability, and service catalog resources. |
-| Deployment | L108-L121 | Deploying and migrating Azure resources into Enclave workloads using catalog templates, Bicep/ARM, CLI, including AVD, App Service, VPN/ExpressRoute, and common dependencies. |
+| Security | L65-L88 | Securing Azure Enclave: RBAC, approvals, identities, encryption, guardrails, and security policies for AKS, App Service, SQL, Storage, Key Vault, Cosmos DB, ACR, PostgreSQL, Service Bus, and monitoring. |
+| Configuration | L89-L107 | Configuring Azure Enclave setup and governance: enclaves/communities, endpoints, networking/DNS, approvals, policies, maintenance, observability, and service catalog resources. |
+| Deployment | L108-L120 | Deploying and migrating Azure resources into Enclave workloads using catalog templates, Bicep/ARM, CLI, including AVD, App Service, VPN/ExpressRoute, and common dependencies. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -83,6 +83,7 @@ This skill requires **network access** to fetch documentation content:
 | Understand Azure Enclave shared security responsibilities | https://learn.microsoft.com/en-us/azure/enclave/shared-responsibility-model |
 | Secure Azure SQL deployments with Enclave policies | https://learn.microsoft.com/en-us/azure/enclave/sql-initiative |
 | Secure Azure Storage accounts with Enclave policies | https://learn.microsoft.com/en-us/azure/enclave/storage-initiative |
+| Configure approvals and approver role in Azure Enclave | https://learn.microsoft.com/en-us/azure/enclave/understand-approvals |
 | Configure approval-based governance in Azure Enclave | https://learn.microsoft.com/en-us/azure/enclave/what-approvals |
 
 ### Configuration
@@ -102,7 +103,6 @@ This skill requires **network access** to fetch documentation content:
 | Configure observability destinations for Azure Enclave | https://learn.microsoft.com/en-us/azure/enclave/observability |
 | Configure providers and permissions to onboard Azure Enclave | https://learn.microsoft.com/en-us/azure/enclave/onboard |
 | Configure policy exemptions for Azure Enclave workloads | https://learn.microsoft.com/en-us/azure/enclave/policy-compliance-exemptions |
-| Understand and use approvals for Azure Enclave changes | https://learn.microsoft.com/en-us/azure/enclave/understand-approvals |
 | Configure DNS behavior for Azure Enclave workloads | https://learn.microsoft.com/en-us/azure/enclave/understand-domain-name-service |
 
 ### Deployment
@@ -117,5 +117,4 @@ This skill requires **network access** to fetch documentation content:
 | Deploy ExpressRoute connections in Azure Enclave workloads | https://learn.microsoft.com/en-us/azure/enclave/deploy-express-route-connection-service-catalog |
 | Deploy catalog templates with Azure CLI in Enclave | https://learn.microsoft.com/en-us/azure/enclave/deploy-template-service-catalog-azure-cli |
 | Deploy VPN connections for Azure Enclave transit hubs | https://learn.microsoft.com/en-us/azure/enclave/deploy-vpn-connection-service-catalog |
-| Use Enclave service catalog templates for Azure resource deployment | https://learn.microsoft.com/en-us/azure/enclave/list-service-catalog-templates |
 | Migrate Azure resources into Azure Enclave safely | https://learn.microsoft.com/en-us/azure/enclave/migrate-azure-resources-azure-enclave |

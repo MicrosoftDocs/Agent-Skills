@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  security: 'Securing Web PubSub: authN/authZ for clients (Entra, keys, certs, managed
-    identities, roles), network controls (private endpoints, firewalls, gateways),
-    and compliance/policy configuration.'
+  security: 'Securing Web PubSub: authN/authZ for clients (Entra, keys, certs, roles),
+    network controls (private endpoints, firewall, tags), key rotation, and compliance
+    via Azure Policy.'
   configuration: 'Configuring Web PubSub runtime: storage/chat setup, metrics/logs
     and alerts, monitoring, custom domains, event routing, geo-replication, local
     tunneling, MQTT/Socket.IO options, and admin UI.'
@@ -28,16 +28,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Web PubSub development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  building WebSocket/MQTT apps, using Chat SDK/REST, integrating Socket.IO, or scaling
-  multi-region PubSub, and other Azure Web PubSub related development tasks. Not for
-  Azure SignalR Service (use azure-signalr-service), Azure Relay (use azure-relay),
-  Azure Notification Hubs (use azure-notification-hubs), Azure Service Bus (use azure-service-bus).
-use_when: Use when building WebSocket/MQTT apps, using Chat SDK/REST, integrating
-  Socket.IO, or scaling multi-region PubSub, and other Azure Web PubSub related development
+  building WebSocket/MQTT chat, using Chat SDK/REST APIs, Socket.IO, geo-replication,
+  or Premium autoscale, and other Azure Web PubSub related development tasks. Not
+  for Azure SignalR Service (use azure-signalr-service), Azure Service Bus (use azure-service-bus),
+  Azure Event Hubs (use azure-event-hubs), Azure Relay (use azure-relay).
+use_when: Use when building WebSocket/MQTT chat, using Chat SDK/REST APIs, Socket.IO,
+  geo-replication, or Premium autoscale, and other Azure Web PubSub related development
   tasks.
 confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), Azure
-  Relay (use azure-relay), Azure Notification Hubs (use azure-notification-hubs),
-  Azure Service Bus (use azure-service-bus).
+  Service Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs), Azure
+  Relay (use azure-relay).
 ---
 # Azure Web PubSub Crawl Report
 
@@ -75,8 +75,8 @@ confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), A
 
 ### Updated Pages
 
-- [SDKs and REST API](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-reference-sdk-and-rest)
-  - Updated: 2026-10-12T11:45:00.000Z → 2026-11-23T12:43:00.000Z
+- [Disable local authentication](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-disable-local-auth)
+  - Updated: 2024-08-27T22:05:00.000Z → 2026-12-17T06:22:00.000Z
 
 ## Classified Pages
 
@@ -113,7 +113,6 @@ confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), A
 | [REST API](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/reference-rest-api-data-plane) | integrations | 0.78 | REST API reference pages list product-specific endpoints, parameters, and behaviors for managing WebSocket connections and sending messages. These details (paths, required headers, query parameters, example payloads, and response schemas) are expert knowledge beyond generic LLM training and align best with the integrations & coding patterns category. |
 | [Socket.IO Serverless Mode Specification](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/socket-io-serverless-protocol) | configuration | 0.78 | The page is a protocol/specification document for Web PubSub's Socket.IO serverless mode, describing detailed mappings and transformations between Socket.IO and Azure Web PubSub interfaces. This constitutes product-specific configuration and behavior knowledge (protocol-level settings, message formats, and mappings) that an LLM is unlikely to fully know from training. It is not primarily about limits, troubleshooting, or deployment, but about how to configure and interpret the serverless protocol and its bindings. |
 | [Unsupported Socket.IO server APIs](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/socketio-supported-server-apis) | limits-quotas | 0.78 | Lists which Socket.IO server APIs are partially or not supported; effectively a capability/behavior limit matrix specific to this service. |
-| [Disable local authentication](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-disable-local-auth) | security | 0.76 | Covers turning off local access key authentication and enforcing Entra ID; such articles typically list exact portal/ARM settings and side effects, which are product-specific security configuration details. |
 | [Authenticate and connect clients](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-howto-authenticate) | security | 0.75 | Covers issuing client access tokens, tying user IDs to identities, and portal vs server-issued tokens; likely includes token fields, scopes, and auth configuration details specific to Web PubSub chat. |
 | [Web PubSub client specification](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/reference-client-specification) | integrations | 0.75 | Client specification summary will define required behaviors, headers, and protocol details for Web PubSub clients—product-specific integration contract. |
 | [Use secure private endpoints](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-secure-private-endpoints) | security | 0.74 | The page is a how-to for securing Azure Web PubSub using private endpoints from a VNet. It likely includes product-specific security configuration steps such as required subnet setup, DNS configuration, and possibly specific Azure role/permission requirements for managing private endpoints. This is concrete, product-specific security configuration rather than a conceptual overview, so it fits the security sub-skill. |
@@ -131,6 +130,7 @@ confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), A
 | [Choose Web PubSub capability](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/choose-web-pubsub-capability) | decision-making | 0.70 | Compares base Web PubSub, Socket.IO, MQTT, and chat capabilities to guide choice for different application scenarios. While summary is high-level, this type of page typically includes comparison criteria and guidance on when to choose each option, which fits the decision-making sub-skill. |
 | [Collect logs](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/socketio-troubleshoot-logging) | troubleshooting | 0.70 | Explains how to collect server and client logs when using Web PubSub for Socket.IO; includes product-specific logging configuration and locations. |
 | [Configure storage and enable Chat](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-howto-enable-chat) | configuration | 0.70 | Page describes product-specific configuration steps to attach Azure Storage to an Azure Web PubSub resource and enable the Chat feature on a hub, including concrete settings and wiring between storage and hub. This is detailed configuration knowledge specific to Azure Web PubSub Chat rather than generic tutorial content. |
+| [Disable local authentication](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-disable-local-auth) | security | 0.70 | Page describes product-specific security behavior when turning off local (access key) authentication for Azure Web PubSub, including implications for key revocation and exclusive use of Microsoft Entra ID. This is concrete, service-specific security configuration guidance rather than generic concepts. |
 | [Disaster recovery](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/concept-disaster-recovery) | architecture-patterns | 0.70 | The page describes specific disaster recovery approaches and resiliency patterns for Azure Web PubSub, including how to set up and coordinate multiple service instances across regions. This is product-specific architecture guidance on when and how to use particular patterns for regional failover, which goes beyond generic concepts. |
 | [Generate client access URL](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-generate-client-access-url) | integrations | 0.70 | Likely includes the exact URL pattern, required query parameters, and service-specific configuration details for constructing client access URLs, which are product-specific integration details rather than generic knowledge. |
 | [Geo-replication](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-enable-geo-replication) | configuration | 0.70 | Describes enabling geo-replication via portal with service-specific options and behavior; this is concrete configuration of a specialized feature. |

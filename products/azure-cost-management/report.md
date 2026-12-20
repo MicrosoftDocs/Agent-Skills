@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  security: Managing secure access to Azure billing, cost data, reservations, and
-    savings plans using RBAC and admin roles, plus policies for subscription transfers
-    and compliant purchasing/tax documents.
+  security: Managing secure access to Azure billing, cost data, subscriptions, reservations,
+    savings plans, tax docs, and EA/MCA roles using RBAC, admin roles, policies, and
+    cross-tenant configurations
   integrations: APIs, scripts, and PowerShell patterns to automate Azure cost management,
     billing analysis, and subscription lifecycle across EA, MCA, Partner, and multi-tenant/Entra
     scenarios.
@@ -13,9 +13,9 @@ category_descriptions:
   limits-quotas: Limits, quotas, and timing for Cost Management data, free account
     credits, subscription spending, reservations, savings plans, multiple subscriptions,
     and dormant billing accounts.
-  decision-making: Guidance for choosing and configuring Azure billing, cost allocation,
-    reservations, savings plans, Hybrid Benefit, and EA/MCA/CSP migrations to optimize
-    cloud costs and discounts.
+  decision-making: Guidance on choosing Azure billing models, reservations, savings
+    plans, cost allocation, subscription/offer transfers, and EA/MCA/CSP migrations
+    to optimize and understand costs.
   configuration: 'Configuring Cost Management: tags, alerts, budgets, exports, cost
     views/filtering, reservation scope/renewal/amortization, SQL license/HBI setup,
     and subscription/billing ownership policies.'
@@ -28,15 +28,16 @@ category_descriptions:
 skill_description: Expert knowledge for Cost Management development including troubleshooting,
   best practices, decision making, limits & quotas, security, configuration, integrations
   & coding patterns, and deployment. Use when managing Azure billing APIs, budgets/alerts,
-  reservations & savings plans, exports, or EA/MCA/CSP accounts, and other Cost Management
-  related development tasks. Not for Azure Advisor (use azure-advisor), Azure Monitor
-  (use azure-monitor), Azure Policy (use azure-policy), Azure Impact Reporting (use
-  azure-impact-reporting).
-use_when: Use when managing Azure billing APIs, budgets/alerts, reservations & savings
-  plans, exports, or EA/MCA/CSP accounts, and other Cost Management related development
-  tasks.
+  reservations/savings plans, exports to storage, or EA/MCA/CSP accounts, and other
+  Cost Management related development tasks. Not for Azure Advisor (use azure-advisor),
+  Azure Monitor (use azure-monitor), Azure Impact Reporting (use azure-impact-reporting),
+  Azure Quotas (use azure-quotas).
+use_when: Use when managing Azure billing APIs, budgets/alerts, reservations/savings
+  plans, exports to storage, or EA/MCA/CSP accounts, and other Cost Management related
+  development tasks.
 confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (use
-  azure-monitor), Azure Policy (use azure-policy), Azure Impact Reporting (use azure-impact-reporting).
+  azure-monitor), Azure Impact Reporting (use azure-impact-reporting), Azure Quotas
+  (use azure-quotas).
 ---
 # Cost Management Crawl Report
 
@@ -45,13 +46,13 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 - **Total Pages**: 286
 - **Fetched**: 286
 - **Fetch Failed**: 0
-- **Classified**: 143
-- **Unclassified**: 143
+- **Classified**: 142
+- **Unclassified**: 144
 
 ### Incremental Update
-- **New Pages**: 12
-- **Updated Pages**: 96
-- **Unchanged**: 178
+- **New Pages**: 0
+- **Updated Pages**: 13
+- **Unchanged**: 273
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cost-management/azure-cost-management.csv`
 
@@ -60,75 +61,45 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | Type | Count | Percentage |
 |------|-------|------------|
 | best-practices | 8 | 2.8% |
-| configuration | 24 | 8.4% |
-| decision-making | 40 | 14.0% |
+| configuration | 21 | 7.3% |
+| decision-making | 42 | 14.7% |
 | deployment | 1 | 0.3% |
-| integrations | 16 | 5.6% |
+| integrations | 15 | 5.2% |
 | limits-quotas | 9 | 3.1% |
-| security | 19 | 6.6% |
+| security | 20 | 7.0% |
 | troubleshooting | 26 | 9.1% |
-| *(Unclassified)* | 143 | 50.0% |
+| *(Unclassified)* | 144 | 50.3% |
 
 ## Changes
 
-### New Pages
-
-- [Compare downloads and exports for cost and price data](https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/compare-downloads-exports)
-- [Flex Plan](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/)
-- [What is a Flex Plan?](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/flex-plan-overview)
-- [Buy a Flex Plan](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/buy-flex-plan)
-- [Manage a Flex Plan](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/manage-flex-plan)
-- [Billing and charges](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/flex-plan-billing)
-- [Manage Microsoft 365 subscriptions in the Azure portal](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/manage-office-subscriptions-azure-portal)
-- [View Flex Plan costs and usage](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/view-flex-plan-costs)
-- [Review Flex Plan prices in your price sheet](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/review-flex-plan-prices)
-- [Reconcile Flex Plan charges and calculate savings](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/reconcile-flex-plan-charges)
-- [Automate Flex Plan operations](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/automate-flex-plan)
-- [Troubleshoot Flex Plan](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/troubleshoot-flex-plan)
-
 ### Updated Pages
 
-- [Individual subscription usage terms](https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/understand-usage)
-  - Updated: 2026-04-29T08:00:00.000Z → 2026-11-24T23:14:00.000Z
-- [Microsoft Customer Agreement usage terms](https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/mca-understand-your-usage)
-  - Updated: 2026-03-03T23:37:00.000Z → 2026-11-24T23:14:00.000Z
-- [Microsoft Customer Agreement price sheet terms](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-understand-pricesheet)
-  - Updated: 2026-06-25T08:00:00.000Z → 2026-11-24T23:14:00.000Z
-- [Edit billing contact information](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/change-azure-account-profile)
-  - Updated: 2026-06-03T22:23:00.000Z → 2026-11-29T06:11:00.000Z
-- [View billing accounts](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/view-all-accounts)
-  - Updated: 2026-06-25T08:00:00.000Z → 2026-11-18T08:00:00.000Z
-- [Set up Microsoft Customer Agreement billing account](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-setup-account)
-  - Updated: 2026-03-31T08:00:00.000Z → 2026-11-09T18:14:00.000Z
-- [View and download EA usage details](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/direct-ea-azure-usage-charges-invoices)
-  - Updated: 2026-04-20T08:00:00.000Z → 2026-11-19T08:00:00.000Z
-- [View and download your Azure usage and charges](https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/download-azure-daily-usage)
-  - Updated: 2026-02-06T18:19:00.000Z → 2026-11-24T23:14:00.000Z
-- [View and download your organization's pricing](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/ea-pricing)
-  - Updated: 2025-07-31T08:00:00.000Z → 2026-11-24T23:14:00.000Z
-- [Manage a Microsoft Azure Consumption Commitment](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/macc/manage-consumption-commitment)
-  - Updated: 2026-09-30T08:00:00.000Z → 2026-12-07T08:00:00.000Z
+- [Copy MCA billing roles across tenants](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-role-migration)
+  - Updated: 2025-12-29T08:00:00.000Z → 2026-12-08T08:00:00.000Z
 - [Azure billing product transfers](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/subscription-transfer)
-  - Updated: 2026-10-16T08:00:00.000Z → 2026-11-09T18:14:00.000Z
+  - Updated: 2026-11-09T18:14:00.000Z → 2026-12-08T08:00:00.000Z
+- [Transfer MOSP subscription ownership](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/billing-subscription-transfer)
+  - Updated: 2025-12-29T08:00:00.000Z → 2026-12-08T08:00:00.000Z
+- [Transfer subscriptions between partners](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/azure-plan-subscription-transfer-partners)
+  - Updated: 2026-06-23T22:12:00.000Z → 2026-12-08T08:00:00.000Z
+- [Transfer subscription to EA](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mosp-ea-transfer)
+  - Updated: 2025-12-29T08:00:00.000Z → 2026-12-08T08:00:00.000Z
+- [Transfer MCA-Online subscriptions to EA](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-online-ea-transfer)
+  - Updated: 2026-10-23T17:13:00.000Z → 2026-12-08T08:00:00.000Z
+- [Transfer CSP subscriptions](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/transfer-subscriptions-subscribers-csp)
+  - Updated: 2026-08-20T17:12:00.000Z → 2026-12-18T23:11:00.000Z
 - [Transfer Microsoft Customer Agreement ownership](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-request-billing-ownership)
-  - Updated: 2026-05-09T17:14:00.000Z → 2026-10-30T08:00:00.000Z
-- [Create EA subscriptions programmatically](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/programmatically-create-subscription-enterprise-agreement)
-  - Updated: 2026-06-07T08:00:00.000Z → 2026-11-24T08:00:00.000Z
-- [Create subscriptions programmatically - legacy APIs](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/programmatically-create-subscription-preview)
-  - Updated: 2026-06-07T08:00:00.000Z → 2026-11-24T08:00:00.000Z
-- [EA roles in Azure](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/understand-ea-roles)
-  - Updated: 2026-10-08T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [Manage a Conditional Azure Credit Offer](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/caco/manage-conditional-credit-offer)
-  - Updated: 2026-09-30T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- [Azure account sign-up issues](https://learn.microsoft.com/en-us/azure/cost-management-billing/troubleshoot-subscription/troubleshoot-azure-sign-up)
-  - Updated: 2025-02-05T18:02:00.000Z → 2026-11-19T06:16:00.000Z
-- [Not available due to conflict error](https://learn.microsoft.com/en-us/azure/cost-management-billing/troubleshoot-subscription/troubleshoot-not-available-conflict)
-  - Updated: 2026-07-17T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- [Azure Reservations and Savings Plan FAQ](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations-savings-plan-faq)
-  - Updated: 2026-07-17T22:12:00.000Z → 2026-12-07T23:11:00.000Z
-- [SQL IaaS extension registration options](https://learn.microsoft.com/en-us/azure/cost-management-billing/scope-level/sql-iaas-extension-registration)
-  - Updated: 2026-07-17T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- *...and 76 more*
+  - Updated: 2026-10-30T08:00:00.000Z → 2026-12-18T23:11:00.000Z
+- [Discover cloud footprint FAQ](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/discover-cloud-footprint)
+  - Updated: 2025-12-29T08:00:00.000Z → 2026-12-08T08:00:00.000Z
+- [Copilot Credit Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/copilot-credit-p3)
+  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-16T18:12:00.000Z
+- [GitHub AI Credits Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/github-ai-credits-pre-purchase-plan)
+  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-15T08:00:00.000Z
+- [GitHub Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/github-pre-purchase)
+  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-15T08:00:00.000Z
+- [Microsoft Agent Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/agent-pre-purchase)
+  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-15T08:00:00.000Z
 
 ## Classified Pages
 
@@ -175,6 +146,7 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [Grant RBAC access to Azure Reservations using PowerShell](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/manage-reservations-rbac-powershell) | security | 0.75 | Shows how to delegate reservation access via Azure PowerShell; expected to contain specific RBAC role names and commands, matching the security category. |
 | [Migrate from EA to MCA APIs](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/migrate-cost-management-api) | decision-making | 0.75 | Details differences in data structures, APIs, and integrations between EA and MCA accounts and how migration affects systems. This is explicit decision and migration guidance unique to these billing models. |
 | [Reservation recommendations](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/reserved-instance-purchase-recommendations) | decision-making | 0.75 | Describes how reservation recommendations are calculated (via specific APIs and Advisor) and how existing reservations, discounts, and usage patterns are factored. This is product-specific guidance for deciding what reservations to buy, including quantified savings logic. |
+| [Copy MCA billing roles across tenants](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-role-migration) | security | 0.72 | The article describes a PowerShell-based process to copy billing roles between Microsoft Customer Agreement billing accounts across tenants. It includes product-specific RBAC role names and assignment patterns for Cost Management/Billing, and a scripted approach that is unique to this scenario. This is security/identity-focused rather than generic scripting or conceptual billing guidance. |
 | [How reservation and pre-purchase plan benefits are applied](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/benefit-application-order) | decision-making | 0.72 | Describes the precedence rules for how different discounts (reservations vs pre-purchase plans) apply, with product-specific logic about which discount is used first. This is specialized billing decision logic that helps users understand trade-offs and interactions between options. |
 | [Act on recommendations](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-opt-recommendations) | best-practices | 0.70 | Tutorial on acting on optimization recommendations; provides concrete, product-specific actions and patterns to lower costs, aligning with best practices. |
 | [Analyze Azure costs with the Power BI template app](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/analyze-cost-data-azure-cost-management-power-bi-template-app) | integrations | 0.70 | Covers installing and using a specific Power BI app with constraints (EA-only, unsupported clouds) and likely connection parameters; fits integrations & coding patterns. |
@@ -182,7 +154,6 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [Azure DocumentDB](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/azure-documentdb) | decision-making | 0.70 | Describes how to choose region, vCore tier, quantity, and term (1-year or 3-year) for DocumentDB reservations and how discounts apply to vCore compute. This is specialized guidance for selecting reservation parameters and understanding their billing impact. |
 | [Azure SQL Database](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/understand-reservation-charges) | decision-making | 0.70 | Details which components of SQL Database are covered (compute, primary and billable secondary replicas) and which aren’t (software, storage, networking), plus interaction with Azure Hybrid Benefit. These product-specific billing rules inform reservation and licensing decisions. |
 | [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/understand-reservation-charges-sql-managed-instance) | decision-making | 0.70 | Explains discount coverage for SQL Managed Instance (compute, replicas) and exclusions, and how Azure Hybrid Benefit can be used for licensing. This is specialized billing and licensing guidance that supports decisions on reservations and licensing strategy. |
-| [Azure billing product transfers](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/subscription-transfer) | decision-making | 0.70 | Describes supported transfer types for subscriptions, reservations, and savings plans across different Azure agreement types, with requirements and constraints. This is product-specific transfer guidance to choose appropriate transfer paths and understand support boundaries, fitting decision-making rather than generic overview. |
 | [Calculate EA cost savings](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/calculate-ea-reservations-savings) | best-practices | 0.70 | Provides a detailed, product-specific procedure using amortized usage and charges files and spreadsheet calculations to determine savings; this is actionable guidance with Azure-specific data fields and steps. |
 | [Calculate EA cost savings](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/calculate-ea-savings-plan-savings) | decision-making | 0.70 | Provides a concrete, product-specific method to compute savings using amortized usage files and spreadsheets, supporting quantitative cost decision-making. |
 | [Can't view or find invoices](https://learn.microsoft.com/en-us/azure/cost-management-billing/troubleshoot-billing/troubleshoot-cant-find-invoice) | troubleshooting | 0.70 | Explicit troubleshooting guide for not being able to view invoices; likely organized by symptom with specific causes and steps, which is product-specific troubleshooting knowledge. |
@@ -191,7 +162,6 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [Change reservation directory](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/troubleshoot-reservation-transfers-between-tenants) | configuration | 0.70 | Explains how transferring a reservation order between Microsoft Entra tenants affects RBAC access and billing ownership; includes product-specific behavior and configuration implications. |
 | [Charge back reservation costs](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/charge-back-usage) | configuration | 0.70 | Describes how EA and MCA billing readers can access amortized cost data, including effective price and cost fields, and where to get usage files; these are product-specific data model and configuration details. |
 | [Choose reservation to purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/determine-reservation-purchase) | decision-making | 0.70 | Focused on how to choose reservation types based on usage patterns and underutilization; likely includes concrete guidance and criteria for purchase decisions, fitting decision-making. |
-| [Copy MCA billing roles across tenants](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-role-migration) | integrations | 0.70 | Provides a PowerShell script and process to copy billing roles across tenants; includes product-specific API/role parameters and scripting patterns, fitting integrations & coding patterns. |
 | [Cost Management + Billing FAQ](https://learn.microsoft.com/en-us/azure/cost-management-billing/cost-management-billing-faq) | limits-quotas | 0.70 | FAQ includes concrete numeric limits and constraints (for example, data retention periods, number of exports, refresh frequencies, and scope-related limits) that are specific to Azure Cost Management + Billing and not generally known from training. |
 | [Create and manage budgets](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets) | configuration | 0.70 | Tutorial for configuring budgets and alerts with thresholds; includes specific settings and allowed values, fitting configuration of budget features. |
 | [Create free services](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/create-free-services) | limits-quotas | 0.70 | Includes specific, time-bound and monetary limits for Azure free accounts (for example, $200 credit in billing currency, valid for the first 30 days, lost if unused). These are concrete numeric limits/quotas that are subject to change and are not reliably known from pretraining. |
@@ -228,7 +198,6 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [Savings plan recommendations](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/purchase-recommendations) | decision-making | 0.70 | Explains how Azure generates savings plan recommendations via Advisor, portal, and API, including term, scope, and lookback considerations; this is concrete decision guidance specific to the product. |
 | [Split shared costs](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/allocate-costs) | decision-making | 0.70 | Covers how to reassign or distribute shared service costs via cost allocation rules. It provides concrete guidance on when and how to allocate costs between subscriptions, resource groups, or tags, which is decision-focused and specific to Azure Cost Management. |
 | [Subscription sign-in issues](https://learn.microsoft.com/en-us/azure/cost-management-billing/troubleshoot-subscription/troubleshoot-sign-in-issue) | troubleshooting | 0.70 | Guide specifically for resolving Azure subscription sign-in issues; likely includes distinct scenarios, causes, and steps, aligning with troubleshooting symptom → cause → solution patterns. |
-| [Transfer MCA-Online subscriptions to EA](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-online-ea-transfer) | decision-making | 0.70 | The article gives detailed, agreement-specific rules for when and how you can transfer Azure subscriptions from an MCA-Online billing account to an EA enrollment, including that only Individual MCA-Online accounts are supported and that other account types require alternative approaches. It includes warnings and constraints that determine whether a transfer is possible and what path to choose, which is specialized policy/process knowledge used to make transfer decisions between billing constructs, not generic conceptual content. |
 | [Transition guide for retired Azure Reserved VM Instances](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/manage-legacy-vm-reservations-after-july-1-2026) | decision-making | 0.70 | Retirement/transition guide for specific VM series and dates (July 1, 2026) with concrete options and timing considerations to maintain savings; this is product- and date-specific guidance LLMs are unlikely to know and is focused on what actions to take when. |
 | [Transition to centrally managed Azure Hybrid Benefit](https://learn.microsoft.com/en-us/azure/cost-management-billing/scope-level/transition-existing) | decision-making | 0.70 | Describes specific transition scenarios and resulting behavior when moving from resource-level to scope-level Azure Hybrid Benefit, helping users decide how and when to switch and what impact it has on discounts and licensing. This is detailed migration/decision guidance. |
 | [Understand Cost Management data](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/understand-cost-mgt-data) | limits-quotas | 0.70 | Explains how frequently data is processed, collected, and shown; typically includes specific time delays, closure times, and processing cadences, which are numeric service limits/behaviors. |
@@ -238,9 +207,9 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [What are Azure Reservations?](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/save-compute-costs-reservations) | decision-making | 0.70 | Explains when and how to use Azure Reservations, including specific term options (1-year, 3-year), discount ranges (up to 72%), and payment options. This is product-specific cost optimization and plan-selection guidance with quantified trade-offs, fitting decision-making. |
 | [App Service](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/reservation-discount-app-service) | decision-making | 0.68 | Explains product-specific discount application rules for App Service Premium v3 and Isolated v2, including the requirement for App Service Environment for Isolated v2. This is specialized guidance on how reservations interact with these SKUs, supporting plan and environment selection. |
 | [Azure Cache for Redis](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/understand-azure-cache-for-redis-reservation-charges) | decision-making | 0.68 | Clarifies that reservations cover only compute costs, not storage or networking, and are only available for premium tier caches. These product-specific constraints and coverage rules guide tier selection and cost planning, fitting decision-making. |
+| [Azure billing product transfers](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/subscription-transfer) | decision-making | 0.68 | A transfer hub article for subscriptions, reservations, and savings plans typically includes detailed, agreement-specific rules about which source/target combinations are supported, unsupported, or have constraints. These product- and agreement-specific matrices and conditions are not generic knowledge and help users decide if and how they can transfer between billing agreements, fitting decision-making. |
 | [Checklist for billing migration](https://learn.microsoft.com/en-us/azure/cost-management-billing/microsoft-customer-agreement/checklist-microsoft-customer-agreement-billing-migration) | decision-making | 0.68 | A migration checklist for moving billing to MCA with concrete, stepwise readiness and configuration guidance specific to Azure billing. While not numeric limits, it contains product-specific migration considerations and required configuration steps that help decide and plan how/when to migrate subscriptions. |
 | [Markup - China](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/markup-china) | configuration | 0.68 | The article describes how to configure markup rules specifically for Microsoft Azure operated by 21Vianet, including product applicability constraints (first-party vs third-party, marketplace, seat-based) and how markup is reflected in pricing and cost experiences. This is product- and region-specific configuration behavior that is unlikely to be fully known from generic training data, and it focuses on concrete configuration of a Cost Management feature rather than conceptual billing overviews. |
-| [Transfer subscription to EA](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mosp-ea-transfer) | configuration | 0.68 | Describes detailed steps and constraints to transfer specific offer types (for example, MS-AZR-0003P) to EA without downtime; these are product-specific operational procedures. |
 | [Apply billing tags](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/billing-tags) | configuration | 0.65 | Describes billing tags on MCA entities (billing profiles, invoice sections) and how to apply them in Cost Management. This is a product-specific tagging mechanism and configuration, beyond generic tagging concepts. |
 | [Automate Flex Plan operations](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/automate-flex-plan) | integrations | 0.65 | Centers on using Azure Billing Benefits and Cost Management interfaces and the Azure Billing Benefits REST API to integrate Flex Plan tasks into workflows. Likely includes specific API operations, parameters, and tool availability details that are product-specific integration patterns. |
 | [Avoid charges](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/avoid-charges-free-account) | limits-quotas | 0.65 | Describes eligibility for $200 credit for 30 days and references limited quantities of free services for 12 months, with conditions under which charges occur. This is product-specific numeric limit/entitlement behavior for the Azure free account. |
@@ -262,12 +231,13 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [Switch subscription offer](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/switch-azure-offer) | decision-making | 0.65 | The page provides concrete, offer-specific guidance on when and how you can switch between Azure subscription offers (for example, from Pay-As-You-Go to Visual Studio subscriber offers or from Free Trial to Pay-As-You-Go). This is subscription-type decision guidance tied to specific agreement/offer constraints, which is product- and contract-specific knowledge not reliably known from training. It helps users choose between offers and understand allowed upgrade paths, fitting the decision-making category. |
 | [Track credits for Microsoft Customer Agreement](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/credits/mca-check-azure-credits-balance) | security | 0.65 | Describes how to check Azure credit balance for MCA billing accounts, including required Azure roles/permissions and use of specific REST APIs. This is product-specific IAM/role guidance that an LLM is unlikely to know in detail and fits the security (RBAC/permissions) category. |
 | [Trade a reservation for a savings plan](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/reservation-trade-in) | decision-making | 0.65 | Covers when and how to trade reservations for savings plans, including term commitments and product-specific trade-off considerations, aiding migration decisions. |
-| [Transfer MOSP subscription ownership](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/billing-subscription-transfer) | configuration | 0.65 | Step-by-step process to transfer billing ownership for MOSP subscriptions; includes specific requirements and constraints unique to this transfer scenario. |
-| [Transfer Microsoft Customer Agreement ownership](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-request-billing-ownership) | configuration | 0.65 | Covers specific process options and steps to transfer billing ownership of subscriptions, reservations, and savings plans to an MCA. While not limits-focused, it likely includes product-specific options, prerequisites, and settings for how billing responsibility is configured, aligning best with configuration of billing relationships. |
+| [Transfer subscription to EA](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mosp-ea-transfer) | decision-making | 0.65 | Covers transferring MOSP (pay-as-you-go) or Microsoft Customer Agreement subscriptions to an EA, including constraints like unsupported tenant types and multiple steps to enable the transfer. Such EA-specific transfer rules and conditions are product- and agreement-specific decision criteria that go beyond generic knowledge, helping users decide if and how to move to EA. |
 | [Upgrade free account](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/upgrade-azure-subscription) | decision-making | 0.65 | Page provides concrete, product-specific upgrade paths between Azure Free, Azure for Students Starter, Azure for Students, and Pay-As-You-Go, including eligibility conditions, credit amounts ($200 in billing currency), and when to use support requests; this is tier/plan selection and upgrade guidance that fits the decision-making category. |
 | [View amortized costs](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/view-amortized-costs) | configuration | 0.65 | Explains amortized cost model and how to view it in cost analysis, likely including specific fields, filters, and configuration options for cost views that are unique to Azure Cost Management. |
 | [View reservations as a CSP](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/how-to-view-csp-reservations) | security | 0.65 | Describes CSP-specific access requirements (admin agent, billing admin) and limitations (no Lighthouse roles); includes concrete role names and access rules, fitting security. |
 | [View savings plan utilization](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/view-utilization) | limits-quotas | 0.65 | Includes specific timing limits for when utilization data appears (e.g., up to 48 hours initially, 2–24 hours ongoing), which are product-specific time constraints. |
+| [Transfer MCA-Online subscriptions to EA](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-online-ea-transfer) | decision-making | 0.64 | Explains that only Individual MCA-Online billing accounts can be transferred to EA and points to unsupported account types and warnings. These specific eligibility constraints and alternatives form expert, agreement-specific guidance that informs whether a given account can be migrated, aligning with decision-making. |
+| [Transfer Microsoft Customer Agreement ownership](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-request-billing-ownership) | decision-making | 0.63 | Describes four options to transfer billing ownership of subscriptions, reservations, and savings plans to an MCA, along with conditions (billing responsibility moves, resources don’t). The multiple options and agreement-specific constraints provide structured guidance on which transfer path to choose, representing expert decision-making information about billing migration. |
 | [Azure EA VM reserved instances](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/ea-portal-vm-reservations) | decision-making | 0.60 | Explains how VM reserved instances save money within EA enrollments; while summary-like, it is specific to EA reservations and cost-optimization decisions, providing product-specific decision guidance. |
 | [Billing meter ID updates](https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/billing-meter-id-updates) | decision-making | 0.60 | Details how meter ID metadata changes and unique meter behavior affect consumption and billing; specialized billing rules that guide how to interpret charges over time. |
 | [Customize views](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/customize-cost-analysis-views) | configuration | 0.60 | Details how to customize views to understand charges and investigate changes; likely includes specific view settings and options, fitting configuration of the Cost Analysis tool. |
@@ -282,10 +252,6 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 
 | TOC Title | Confidence | Reason |
 |-----------|------------|--------|
-| [Copilot Credit Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/copilot-credit-p3) | 0.55 | Copilot Credit P3 article describes availability changes and channels from 2027; policy/marketing oriented, not technical limits or configuration guidance. |
-| [GitHub AI Credits Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/github-ai-credits-pre-purchase-plan) | 0.55 | GitHub AI Credits pre-purchase plan article focuses on availability changes and channels; policy/commerce info rather than technical expert knowledge. |
-| [GitHub Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/github-pre-purchase) | 0.55 | GitHub Pre-Purchase Plan article describes future availability changes; commercial policy content, not technical limits or configuration details. |
-| [Microsoft Agent Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/agent-pre-purchase) | 0.55 | Microsoft Agent Prepurchase Plan article outlines availability changes and channels; not focused on technical configuration or limits. |
 | [Save and share customized views](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/save-share-views) | 0.55 | Explains saving and sharing views; mostly workflow/UX guidance rather than detailed configuration parameters or limits. |
 | [View Kubernetes costs](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/view-kubernetes-costs) | 0.55 | Shows how to view AKS costs; likely focused on using specific views but not on deep configuration tables, limits, or troubleshooting. |
 | [Charge back savings plan costs](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/charge-back-costs) | 0.50 | Explains how to use amortized cost data for chargeback; summary lacks explicit numeric limits, config tables, or decision matrices. |
@@ -336,6 +302,7 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [Software plans](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/understand-suse-reservation-charges) | 0.35 | Describes SUSE/Red Hat software plan discounts conceptually; no indication of detailed limits, RBAC roles, or troubleshooting mappings. |
 | [Storage](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/understand-storage-charges) | 0.35 | Overview of how reserved capacity discounts apply to storage services; summary lacks specific numeric limits or configuration option tables. |
 | [Track your Conditional Azure Credit Offer](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/caco/track-conditional-credit-offer) | 0.35 | Explains CACO concept and milestone behavior at a high level; summary does not expose specific numeric thresholds, configuration parameters, or decision matrices. |
+| [Transfer CSP subscriptions](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/transfer-subscriptions-subscribers-csp) | 0.35 | Provides high-level steps to transfer subscriptions between subscribers and CSPs and advises exporting billing data before starting. The summary does not indicate detailed matrices, limits, or configuration tables; it appears to be general process guidance rather than expert, product-specific decision or configuration data. |
 | [Add, update, or delete payment method](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/change-credit-card) | 0.30 | Describes how to manage payment methods and supported methods at a high level; lacks detailed configuration parameter tables, limits, or troubleshooting mappings. |
 | [Avoid unused subscriptions](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/avoid-unused-subscriptions) | 0.30 | Guidance on avoiding unused subscriptions and related risk; appears to be policy/process guidance without numeric limits, config parameters, or detailed error mappings. |
 | [Azure EA agreements and amendments](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/ea-portal-agreements) | 0.30 | Describes how EA agreements and amendments affect access and payments; appears procedural/overview without specific numeric limits, configuration parameters, or detailed troubleshooting mappings. |
@@ -348,7 +315,6 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [Database for MySQL](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/understand-reservation-charges-mysql) | 0.30 | Describes how MySQL reserved capacity discounts apply to compute vs storage/networking; lacks numeric limits or detailed configuration tables. |
 | [Dedicated Hosts](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/billing-understand-dedicated-hosts-reservation-charges) | 0.30 | Explains how Dedicated Host reservation discounts apply to compute costs; no expert-level numeric limits or troubleshooting details indicated. |
 | [Direct EA billing invoice documents](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/direct-ea-billing-invoice-documents) | 0.30 | Explains invoice files for direct EA billing and notes document availability dates; while it mentions a 12th–15th day window, the page is primarily descriptive billing documentation, not a limits/quotas or configuration reference. |
-| [Discover cloud footprint FAQ](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/discover-cloud-footprint) | 0.30 | Cloud footprint FAQ mainly links to other articles and explains concepts; not focused on limits, configs, or troubleshooting mappings. |
 | [Disk Storage](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/understand-disk-reservations) | 0.30 | Conceptual explanation of disk reservation discounts and scope (managed disks vs snapshots); summary suggests no detailed limits or config tables. |
 | [Download price sheet](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/download-savings-plan-price-sheet) | 0.30 | Describes how to download a price sheet; the expert numeric content is in the downloaded sheet, not in the doc itself. |
 | [Enterprise agreement price sheet terms](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/ea-understand-pricesheet) | 0.30 | Describes terms in an Enterprise Agreement price sheet and access roles; appears focused on understanding billing documents rather than providing numeric limits, configuration tables, or troubleshooting mappings. |
@@ -377,9 +343,9 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [Supported payment methods](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/supported-payment-methods) | 0.30 | Page lists supported payment methods by country/region but is primarily descriptive and policy/eligibility oriented; no detailed numeric limits, configuration parameters, or product-specific technical patterns that match any sub-skill category. |
 | [Synapse Analytics - Data warehouse](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/reservation-discount-azure-sql-dw) | 0.30 | Explains Synapse reservation discount behavior (cDWU meter, storage/networking pay-as-you-go) at a high level; no expert numeric or config details evident. |
 | [Track your Microsoft Azure Consumption Commitment](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/macc/track-consumption-commitment) | 0.30 | Defines MACC and notes that you can track dates, balance, and eligible spending; summary does not show concrete limits, role mappings, or configuration tables. |
-| [Transfer CSP subscriptions](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/transfer-subscriptions-subscribers-csp) | 0.30 | Article describes high-level steps and coordination process for transferring Azure subscriptions between subscribers and CSP partners; summary indicates procedural guidance without specific limits, configuration parameters, error codes, or decision matrices. Content is primarily process/portal workflow, not detailed expert configuration or troubleshooting data. |
+| [Transfer MOSP subscription ownership](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/billing-subscription-transfer) | 0.30 | Described as step-by-step instructions to transfer billing ownership of an MOSP subscription. From the summary, it appears to be a procedural tutorial without mention of specific limits, quotas, configuration tables, or error-code-based troubleshooting. Likely standard guidance an LLM could infer from general product behavior. |
 | [Transfer Microsoft Partner Agreement ownership](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mpa-request-ownership) | 0.30 | Page focuses on requesting billing ownership of Azure products under a Microsoft Partner Agreement, with eligibility and portal steps. The summary suggests procedural instructions rather than detailed limits, configuration tables, security roles, or troubleshooting mappings. It does not clearly expose product-specific numeric limits, config parameters, or error codes that qualify as expert knowledge under the defined sub-skill types. |
-| [Transfer subscriptions between partners](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/azure-plan-subscription-transfer-partners) | 0.30 | Content is primarily procedural and policy-oriented about transferring billing ownership under an Azure plan between partners. It describes high-level steps and coordination rather than detailed technical limits, configuration parameters, or error-based troubleshooting. No clear sub-skill category with expert-only numeric limits, config tables, or error mappings is evident from the summary. |
+| [Transfer subscriptions between partners](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/azure-plan-subscription-transfer-partners) | 0.30 | Focuses on what customers of partners need to know before and after transferring billing ownership under an Azure plan. The summary suggests high-level process guidance and coordination steps, not detailed matrices, limits, or configuration parameters that would qualify as expert knowledge under the defined categories. |
 | [View Flex Plan costs and usage](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/view-flex-plan-costs) | 0.30 | Appears to be a how-to/usage view article for Flex Plan costs in Cost Management without specific limits, quotas, error codes, or detailed configuration parameter tables. |
 | [View and download your organization's pricing](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/ea-pricing) | 0.30 | Describes how to view and download pricing and mentions price sheets availability up to 13 months and a priceFactors column. While those are specific, the page is primarily about accessing pricing data, not limits/quotas, configuration, or decision-making guidance with quantified trade-offs. |
 | [View savings plan transactions](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/view-transactions) | 0.30 | How-to for viewing transactions; summary does not show detailed configuration parameters, limits, or troubleshooting mappings. |
@@ -390,13 +356,17 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [Cancellation policy](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/cancel-savings-plan) | 0.20 | States cancellation is not allowed; policy-level info without detailed numeric limits, configs, or decision matrices. |
 | [Changes to your updated pay-as-you-go billing account](https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/mosp-new-customer-experience) | 0.20 | Overview of updated Azure billing account experience; largely conceptual and UI-oriented, not focused on numeric limits, configuration settings, or troubleshooting. |
 | [Check usage](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/check-free-service-usage) | 0.20 | Page explains how to view free service usage in the Azure portal and mentions that usage data is delayed by 1–2 days, but does not list specific numerical limits, quotas, configuration parameters, or decision matrices. Content is procedural/overview rather than detailed expert reference. |
+| [Copilot Credit Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/copilot-credit-p3) | 0.20 | Summary indicates availability and purchasing-channel changes for Copilot Credit P3 plans (dates, EA/MCA-E/CSP distinctions) but no specific numeric limits, quotas, configuration parameters, or decision matrices. Content is primarily commercial/availability information rather than technical expert knowledge as defined. |
 | [Download your invoice](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/download-azure-invoice-daily-usage-date) | 0.20 | Content focuses on how to download or view Azure billing invoices and mentions roles that can access invoices; it lacks detailed configuration parameters, limits, or troubleshooting mappings that would qualify as expert knowledge under the defined categories. |
 | [EA tasks in Microsoft Customer Agreement](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-enterprise-operations) | 0.20 | Page describes how to perform EA-related billing tasks in a Microsoft Customer Agreement; it appears to be procedural/account-management guidance without product-specific limits, configuration tables, error-code troubleshooting, or quantified decision matrices. |
 | [Edit billing contact information](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/change-azure-account-profile) | 0.20 | Provides instructions to change contact information for an Azure billing account. This is procedural portal navigation without product-specific limits, configuration tables, or troubleshooting content, so it doesn't fit any expert sub-skill type. |
 | [Enable preview features](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/enable-preview-features-cost-management-labs) | 0.20 | Explains how to explore preview features; mostly portal navigation and feature list, not deep configuration or troubleshooting content. |
 | [Find tenant ID and primary domain name](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/find-tenant-id-domain) | 0.20 | Shows how to find tenant ID and primary domain in the portal; straightforward navigation steps without advanced security configuration, limits, or troubleshooting mappings. |
 | [Get started with EA billing in the Azure portal](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/ea-direct-portal-get-started) | 0.20 | Guidance for EA customers using the Azure portal for billing; focuses on getting started and high-level administration, not on limits, configuration tables, or troubleshooting codes. |
+| [GitHub AI Credits Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/github-ai-credits-pre-purchase-plan) | 0.20 | Page describes availability changes and purchasing restrictions for GitHub AI Credits pre-purchase plans starting January 1, 2027. It lacks product-specific limits, configuration tables, error codes, or technical decision criteria; therefore it does not meet the expert-knowledge thresholds for any sub-skill type. |
+| [GitHub Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/github-pre-purchase) | 0.20 | Content focuses on when and through which agreements GitHub pre-purchase plans can be bought or renewed. No detailed technical configuration, limits, troubleshooting, or quantified decision guidance is evident from the summary, so it does not qualify as expert knowledge under the defined categories. |
 | [Manage a Flex Plan](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/flex-plan/manage-flex-plan) | 0.20 | Covers monitoring utilization, changing settings, and managing access for a Flex Plan. The summary suggests general management instructions rather than detailed configuration parameter tables, numeric limits, or troubleshooting mappings. |
+| [Microsoft Agent Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/agent-pre-purchase) | 0.20 | The page outlines commercial availability changes for Microsoft Agent pre-purchase plans (date-based and channel-based restrictions). It does not present technical limits, configuration parameters, error codes, or detailed decision matrices, so it falls outside the expert-knowledge scope for the sub-skill types. |
 | [Microsoft Entra ID Free](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/microsoft-entra-id-free) | 0.20 | Appears to be a conceptual/overview page describing what Microsoft Entra ID Free is in the context of Cost Management and billing, without detailed limits, configuration tables, error codes, or decision matrices. No clear product-specific numeric limits, configuration parameters, or troubleshooting mappings are indicated in the summary. |
 | [Organize costs with invoice sections](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-section-invoice) | 0.20 | The page describes how to organize costs and invoices using billing profiles and invoice sections in the Azure portal. It appears to be a conceptual/usage guide without specific numeric limits, configuration parameter tables, error codes, or decision matrices. No product-specific expert details that match any sub-skill type criteria are evident from the summary. |
 | [Region optimization](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/region-optimization) | 0.20 | Describes Azure region optimization policy conceptually and its impact when creating resources; summary does not indicate presence of numeric limits, configuration parameters, or detailed troubleshooting mappings. |
@@ -415,6 +385,7 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [View billing accounts](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/view-all-accounts) | 0.20 | Explains what billing accounts are and how to view them in the Azure portal, listing types of billing accounts. This is conceptual/overview and navigation guidance, not detailed limits, configuration, or troubleshooting information. |
 | [What are savings plans?](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/savings-plan-overview) | 0.20 | High-level overview of savings plans; no detailed limits, configs, or product-specific numeric constraints beyond generic discount ranges. |
 | [Billing accounts for Microsoft Partner Agreement](https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/mpa-overview) | 0.10 | Overview of Microsoft Partner Agreement billing accounts; primarily conceptual and procedural without product-specific limits, configuration tables, or decision matrices. |
+| [Discover cloud footprint FAQ](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/discover-cloud-footprint) | 0.10 | FAQ and navigation-style content about discovering Microsoft cloud footprint; no specific limits, configuration parameters, error codes, or decision matrices with quantified criteria. |
 | [Overview](https://learn.microsoft.com/en-us/azure/cost-management-billing/benefits/overview) | 0.10 | Conceptual overview of billing benefits; no numeric limits, decision matrices, or detailed configuration/troubleshooting content. |
 | [View and download your Azure invoice](https://learn.microsoft.com/en-us/azure/cost-management-billing/understand/download-azure-invoice) | 0.10 | Procedural guidance for viewing/downloading Azure invoices; no numeric limits, configuration tables, error codes, or decision matrices. Primarily portal navigation and role-based access notes, which are not detailed RBAC or security configuration. |
 | [View payment history](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/view-payment-history) | 0.10 | Simple guidance on viewing payment history in the Azure portal; no specific limits, configuration parameters, or technical troubleshooting content. |

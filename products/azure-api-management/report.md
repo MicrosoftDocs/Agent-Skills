@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   integrations: Patterns and samples for integrating API Management with LLMs, Dapr,
     Event Hubs, Service Bus, Graph, GitHub OAuth, OpenAPI/SAP sources, logging, and
@@ -13,9 +13,9 @@ category_descriptions:
   security: 'Securing APIs and gateways: authN/authZ (OAuth2, Entra ID, B2C, JWT,
     certs, managed identity), TLS/ciphers, portal access, policies (content safety,
     validation), DDoS/Defender, and best practices.'
-  decision-making: Planning and migrating API Management deployments, including pricing
-    tiers, scaling, networking, DevOps, analytics, portals, workspaces, monetization,
-    and cross-platform/API gateway migrations.
+  decision-making: Planning and decision guides for scaling, pricing tiers, cost management,
+    networking, DevOps/CI/CD, monetization, and migrations/portal/workspace changes
+    in Azure API Management
   troubleshooting: 'Diagnosing and fixing API Management issues: request tracing,
     SNAT port exhaustion, custom domain/Key Vault cert errors, and developer portal
     problems using Diagnose and Solve tools.'
@@ -31,12 +31,12 @@ category_descriptions:
 skill_description: Expert knowledge for Azure API Management development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when integrating APIM with LLMs/Dapr, securing with OAuth/JWT, configuring VNets/domains,
-  or scaling gateways, and other Azure API Management related development tasks. Not
-  for Azure App Service (use azure-app-service), Azure Functions (use azure-functions),
+  Use when integrating APIM with LLMs/Dapr, securing with OAuth/JWT, scaling gateways,
+  or configuring VNet/domains, and other Azure API Management related development
+  tasks. Not for Azure App Service (use azure-app-service), Azure Functions (use azure-functions),
   Azure Logic Apps (use azure-logic-apps), Azure Service Bus (use azure-service-bus).
-use_when: Use when integrating APIM with LLMs/Dapr, securing with OAuth/JWT, configuring
-  VNets/domains, or scaling gateways, and other Azure API Management related development
+use_when: Use when integrating APIM with LLMs/Dapr, securing with OAuth/JWT, scaling
+  gateways, or configuring VNet/domains, and other Azure API Management related development
   tasks.
 confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Functions
   (use azure-functions), Azure Logic Apps (use azure-logic-apps), Azure Service Bus
@@ -54,9 +54,9 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 11
-- **Unchanged**: 268
-- **Deleted Pages**: 1
+- **Updated Pages**: 1
+- **Unchanged**: 278
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-api-management/azure-api-management.csv`
 
 ## Classification Statistics
@@ -78,32 +78,8 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 
 ### Updated Pages
 
-- [Configure a custom domain](https://learn.microsoft.com/en-us/azure/api-management/configure-custom-domain)
-  - Updated: 2026-06-03T08:00:00.000Z → 2026-12-02T06:11:00.000Z
-- [Virtual network integration (v2 tiers)](https://learn.microsoft.com/en-us/azure/api-management/integrate-vnet-outbound)
-  - Updated: 2026-10-29T05:12:00.000Z → 2026-12-01T08:00:00.000Z
-- [Protect product APIs with Microsoft Entra ID applications](https://learn.microsoft.com/en-us/azure/api-management/applications)
-  - Updated: 2025-07-14T22:09:00.000Z → 2026-11-17T08:00:00.000Z
-- [Configure Service Fabric backend](https://learn.microsoft.com/en-us/azure/api-management/how-to-configure-service-fabric-backend)
-  - Updated: 2026-06-26T05:22:00.000Z → 2026-11-24T06:03:00.000Z
-- [9 - Customize developer portal](https://learn.microsoft.com/en-us/azure/api-management/api-management-howto-developer-portal-customize)
-  - Updated: 2025-05-28T08:00:00.000Z → 2026-11-25T08:00:00.000Z
-- [Create a unified model API](https://learn.microsoft.com/en-us/azure/api-management/unified-model-api)
-  - Updated: 2026-06-02T20:30:00.000Z → 2026-11-17T08:00:00.000Z
-- [Regional availability](https://learn.microsoft.com/en-us/azure/api-management/api-management-region-availability)
-  - Updated: 2026-09-28T22:12:00.000Z → 2026-12-08T23:12:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/api-management/api-management-faq)
-  - Updated: 2026-06-26T05:22:00.000Z → 2026-11-24T06:03:00.000Z
-- [Managed certificates suspension (August 2025 - June 2026)](https://learn.microsoft.com/en-us/azure/api-management/breaking-changes/managed-certificates-suspension-august-2025)
-  - Updated: 2026-08-27T09:10:00.000Z → 2026-12-02T06:11:00.000Z
-- [Understand subscriptions](https://learn.microsoft.com/en-us/azure/api-management/api-management-subscriptions)
-  - Updated: 2025-12-11T23:16:00.000Z → 2026-11-11T23:11:00.000Z
-- [Understand the developer portal](https://learn.microsoft.com/en-us/azure/api-management/developer-portal-overview)
-  - Updated: 2025-06-04T08:00:00.000Z → 2026-11-25T08:00:00.000Z
-
-### Deleted Pages
-
-- ~~Reduce environmental impact~~ (https://learn.microsoft.com/en-us/azure/api-management/sustainability)
+- [Upgrade and scale](https://learn.microsoft.com/en-us/azure/api-management/upgrade-and-scale)
+  - Updated: 2025-11-11T08:00:00.000Z → 2026-12-18T06:13:00.000Z
 
 ## Classified Pages
 
@@ -279,7 +255,7 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Fun
 | [Security controls by Azure Policy](https://learn.microsoft.com/en-us/azure/api-management/security-controls-policy) | security | 0.70 | Lists Azure Policy regulatory compliance controls and built-in policy definitions specific to Azure API Management. These are concrete, product-specific security/compliance configuration artifacts rather than conceptual security guidance. |
 | [Self-hosted gateway support policy](https://learn.microsoft.com/en-us/azure/api-management/self-hosted-gateway-support-policies) | limits-quotas | 0.70 | Support policy pages for self-hosted gateway typically enumerate explicit technical limitations and constraints (for example, which features are unsupported, environment constraints, and version/support boundaries) that are not generic knowledge. These are effectively product-specific limits/constraints, even if framed as support policies rather than classic quotas. |
 | [Set or edit policies](https://learn.microsoft.com/en-us/azure/api-management/set-edit-policies) | configuration | 0.70 | Explains how to configure policies via XML policy definitions and the policy editor. Policy configuration in API Management is highly product-specific and typically includes concrete policy names, XML elements, and allowed settings, which qualifies as expert configuration knowledge. |
-| [Upgrade and scale](https://learn.microsoft.com/en-us/azure/api-management/upgrade-and-scale) | decision-making | 0.70 | Covers tier-specific scaling behavior, unit-based capacity guidance, and how to choose scale units/tiers for load, which is concrete decision guidance beyond generic knowledge. |
+| [Upgrade and scale](https://learn.microsoft.com/en-us/azure/api-management/upgrade-and-scale) | decision-making | 0.70 | The page discusses how to upgrade and scale API Management instances across specific tiers (Developer, Basic, Standard, Premium and v2 variants) and explains unit-based capacity and throughput for capacity planning. While the summary snippet doesn’t show exact numeric limits, the full article is known to include tier- and unit-specific guidance that helps decide how many units and which tier to choose, which aligns with decision-making criteria around scaling and upgrading rather than just conceptual overview. |
 | [Use capacity for scaling decisions](https://learn.microsoft.com/en-us/azure/api-management/api-management-capacity) | decision-making | 0.70 | Describes specific Azure Monitor capacity metrics for API Management and how they behave, and uses them to decide when to scale or upgrade an instance. This is product-specific decision guidance using concrete metrics rather than generic concepts. |
 | [Virtual network changes (March 2023)](https://learn.microsoft.com/en-us/azure/api-management/breaking-changes/rp-source-ip-address-change-mar-2023) | configuration | 0.70 | Describes specific new source IP addresses per region and required network configuration updates, which are concrete, product-specific configuration details. |
 | [Virtual network changes (September 2023)](https://learn.microsoft.com/en-us/azure/api-management/breaking-changes/rp-source-ip-address-change-sep-2023) | configuration | 0.70 | Provides exact new source IP address for Switzerland North and steps to adjust network configuration, which are concrete configuration details. |

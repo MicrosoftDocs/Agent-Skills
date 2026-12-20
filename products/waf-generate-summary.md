@@ -1,7 +1,7 @@
 # Generation Summary
 
-**Generated**: 2026-12-15 05:08:26
-**Total Duration**: 0m 20s
+**Generated**: 2026-12-20 02:02:19
+**Total Duration**: 0m 15s
 
 ## Product Crawl Summary
 
@@ -9,15 +9,15 @@ Quick overview for reviewers. See individual product reports for details.
 
 | # | Product | Pages | Classified | New | Updated | Deleted | Status |
 |---|---------|-------|------------|-----|---------|---------|--------|
-| 1 | Azure Well Architected | 216 | 177 | 2 | 8 | 0 | OK |
+| 1 | Azure Well Architected | 216 | 177 | 0 | 2 | 0 | OK |
 
 ### Totals
 
 - **Products Processed**: 1 success, 0 failed
 - **Total Pages**: 216
 - **Total Classified**: 177
-- **Total New Pages**: 2
-- **Total Updated Pages**: 8
+- **Total New Pages**: 0
+- **Total Updated Pages**: 2
 - **Total Deleted Pages**: 0
 
 ### Classification by Type (All Products)

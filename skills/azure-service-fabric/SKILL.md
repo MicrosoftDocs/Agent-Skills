@@ -1,9 +1,9 @@
 ---
 name: azure-service-fabric
-description: Expert knowledge for Azure Service Fabric development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing clusters, Reliable Services/Actors, reverse proxy/API gateway, backups, or CI/CD deployments, and other Azure Service Fabric related development tasks. Not for Azure Cloud Services (use azure-cloud-services), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Container Apps (use azure-container-apps), Azure App Service (use azure-app-service).
+description: Expert knowledge for Azure Service Fabric development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when designing Service Fabric clusters, Reliable Services/Actors, containers, reverse proxy/API gateway, or CI/CD deployments, and other Azure Service Fabric related development tasks. Not for Azure Cloud Services (use azure-cloud-services), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Container Apps (use azure-container-apps), Azure Virtual Machines (use azure-virtual-machines).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Service Fabric Skill
@@ -26,9 +26,9 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L37-L59 | Diagnosing and fixing Service Fabric issues: connectivity, upgrades, health, logging/monitoring, container and Java logs, reverse proxy, Reliable Services/Actors, and local cluster setup. |
 | Best Practices | L60-L93 | Best practices for designing, deploying, upgrading, testing, monitoring, and operating Azure Service Fabric apps and clusters, including Reliable Collections/Actors, backup/restore, networking, capacity, and DR. |
-| Decision Making | L94-L105 | Guidance on sizing and configuring Service Fabric clusters: capacity planning, disk and OS options, stateless node types, platform (Linux vs Windows), versions, and migration targets. |
-| Architecture & Design Patterns | L106-L119 | Designing Service Fabric cluster architecture: cross-AZ replica rings, CRP/CRM internals, service affinity, movement cost, defragmentation, metrics balancing, networking, and API gateway patterns. |
-| Limits & Quotas | L120-L124 | Configuring Service Fabric app upgrade settings: health policies, rolling upgrade behavior, monitoring, and timeout parameters to control safe, reliable deployments. |
+| Decision Making | L94-L104 | Guidance on sizing and configuring Service Fabric clusters: capacity planning, disk and OS options, stateless node types, platform (Linux vs Windows), versions, and migration targets. |
+| Architecture & Design Patterns | L105-L118 | Designing Service Fabric cluster architecture: cross-AZ replica rings, CRP/CRM internals, service affinity, movement cost, defragmentation, metrics balancing, networking, and API gateway patterns. |
+| Limits & Quotas | L119-L124 | Configuring Service Fabric app upgrade settings/timeouts and checking supported cluster versions, compatibility, and upgrade paths. |
 | Security | L125-L181 | Securing Service Fabric clusters/apps: certs, Entra ID, managed identities, secrets, disk/DDoS protection, policies, remoting/HTTP security, accounts, and best‑practice configuration. |
 | Configuration | L182-L303 | Configuring Service Fabric clusters, apps, and services: networking, scaling, backups, manifests, actors, containers, monitoring/telemetry, and resource/placement policies. |
 | Integrations & Coding Patterns | L304-L341 | Patterns and tools for integrating Service Fabric apps with Azure services, remoting/actors/ASP.NET Core, containers, API Management, and managing clusters via CLI/PowerShell/sfctl. |
@@ -101,7 +101,6 @@ This skill requires **network access** to fetch documentation content:
 | Estimate resource capacity for Service Fabric applications | https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-capacity-planning |
 | Plan Service Fabric cluster capacity, durability, and reliability | https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-cluster-capacity |
 | Choose between Service Fabric on Linux or Windows | https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-linux-windows-differences |
-| Select supported Azure Service Fabric cluster versions | https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-versions |
 
 ### Architecture & Design Patterns
 | Topic | URL |
@@ -121,6 +120,7 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Configure Service Fabric application upgrade parameters and timeouts | https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-application-upgrade-parameters |
+| Review supported Azure Service Fabric cluster versions | https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-versions |
 
 ### Security
 | Topic | URL |

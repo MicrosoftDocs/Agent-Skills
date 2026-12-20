@@ -1,24 +1,24 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  decision-making: 'Guidance on planning DR/migration with Azure Site Recovery: sizing,
-    cost estimation, VM size choices, failover/failback types, VMware/Hyper‑V/classic‑to‑modern
-    moves, and Citrix DR evaluation.'
+  decision-making: 'Guidance on planning Azure Site Recovery DR: sizing, cost estimation,
+    VM/managed disk choices, migration paths (VMware/Hyper-V/classic/Windows 2008),
+    and comparing ASR with Azure Catalyst.'
   configuration: 'Configuring Azure Site Recovery for VMware/Hyper-V/Azure VMs: networking,
     IPs, disks, appliances, policies, monitoring, and DR setup for AVS, Extended Zones,
     and shared/clustered workloads.'
   architecture-patterns: Design patterns and reference architectures for using Azure
     Site Recovery to protect networks and complex apps (SAP, SharePoint, IIS, Dynamics
     AX, SQL, file servers) and build end-to-end DR solutions.
-  troubleshooting: Diagnosing and fixing Azure Site Recovery issues across Azure VMs,
-    Hyper-V, VMware, and physical servers, including replication, failover, agent/extension,
-    connectivity, and appliance/Provider errors
+  troubleshooting: Diagnosing and fixing Azure Site Recovery replication, failover,
+    agent/extension, connectivity, and provider errors across Azure, Hyper‑V, VMware,
+    and physical server scenarios.
   deployment: 'Setting up and managing ASR disaster recovery: enabling VM replication
     (Azure, VMware, Hyper-V), zone-to-zone DR, migration scenarios, support matrices,
     and appliance requirements.'
-  security: 'Encrypting and securing ASR: handling ADE/CMK-encrypted VMs, NSGs, TLS,
-    RBAC, trusted launch, VMware-to-Azure security, and replacing legacy Run As/encryption
-    setups'
+  security: 'Encrypting and securing Site Recovery: VM disk encryption (ADE/CMK),
+    NSGs, trusted launch, TLS 1.2, RBAC, managed identities, and secure VMware-to-Azure
+    replication.'
   integrations: Automating and integrating Azure Site Recovery using PowerShell, ARM/Bicep/Terraform,
     ExpressRoute, Traffic Manager, and runbooks, including Hyper-V, VMware, shared
     disk, and Azure VM DR setups.
@@ -30,13 +30,13 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Site Recovery development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when protecting VMware/Hyper‑V/AVS workloads, SAP/SQL apps, encrypted VMs, or
-  automating ASR via PowerShell/Terraform, and other Azure Site Recovery related development
+  Use when planning ASR for VMware/Hyper‑V, Azure VM DR, SAP/SQL apps, ADE/CMK encryption,
+  or Terraform/PowerShell automation, and other Azure Site Recovery related development
   tasks. Not for Azure Backup (use azure-backup), Azure Migrate (use azure-migrate),
   Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Network (use
   azure-virtual-network).
-use_when: Use when protecting VMware/Hyper‑V/AVS workloads, SAP/SQL apps, encrypted
-  VMs, or automating ASR via PowerShell/Terraform, and other Azure Site Recovery related
+use_when: Use when planning ASR for VMware/Hyper‑V, Azure VM DR, SAP/SQL apps, ADE/CMK
+  encryption, or Terraform/PowerShell automation, and other Azure Site Recovery related
   development tasks.
 confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use azure-migrate),
   Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Network (use
@@ -54,8 +54,8 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 9
-- **Unchanged**: 171
+- **Updated Pages**: 4
+- **Unchanged**: 176
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-site-recovery/azure-site-recovery.csv`
 
@@ -66,8 +66,8 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 | architecture-patterns | 8 | 4.4% |
 | best-practices | 3 | 1.7% |
 | configuration | 37 | 20.6% |
-| decision-making | 14 | 7.8% |
-| deployment | 9 | 5.0% |
+| decision-making | 15 | 8.3% |
+| deployment | 8 | 4.4% |
 | integrations | 13 | 7.2% |
 | limits-quotas | 5 | 2.8% |
 | security | 9 | 5.0% |
@@ -78,24 +78,14 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 
 ### Updated Pages
 
-- [Migrate on-premises machines to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/migrate-tutorial-on-premises-azure)
-  - Updated: 2025-10-31T08:00:00.000Z → 2026-11-25T23:11:00.000Z
-- [Migrate AWS instances to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/migrate-tutorial-aws-azure)
-  - Updated: 2022-11-07T12:21:00.000Z → 2026-11-25T23:11:00.000Z
-- [Azure to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-support-matrix)
-  - Updated: 2026-11-05T12:41:00.000Z → 2026-11-23T08:00:00.000Z
-- [Migrate to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/migrate-overview)
-  - Updated: 2024-09-23T22:04:00.000Z → 2026-11-25T23:11:00.000Z
-- [Site Recovery - FAQ](https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-faq)
-  - Updated: 2026-09-17T11:41:00.000Z → 2026-11-20T23:21:00.000Z
-- [Feature releases](https://learn.microsoft.com/en-us/azure/site-recovery/feature-updates-whats-new)
-  - Updated: 2026-10-31T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Enable replication between zones within a region](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-how-to-enable-zone-to-zone-disaster-recovery)
-  - Updated: 2026-08-31T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Deployment Planner version history](https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-deployment-planner-history)
-  - Updated: 2025-12-18T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [Analyze the generated cost report](https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-vmware-deployment-planner-analyze-report)
-  - Updated: 2026-04-06T08:00:00.000Z → 2026-12-07T08:00:00.000Z
+- [Migrate on-premises Windows Server 2008 servers to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/migrate-tutorial-windows-server-2008)
+  - Updated: 2026-10-15T11:42:00.000Z → 2026-11-29T06:11:00.000Z
+- [Transport Layer Security](https://learn.microsoft.com/en-us/azure/site-recovery/transport-layer-security)
+  - Updated: 2026-10-15T11:42:00.000Z → 2026-12-09T06:11:00.000Z
+- [Reprotect VMs](https://learn.microsoft.com/en-us/azure/site-recovery/avs-tutorial-reprotect)
+  - Updated: 2026-10-15T11:42:00.000Z → 2026-11-29T06:11:00.000Z
+- [Reprotection and failback of VMware VMs errors](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-failback-reprotect)
+  - Updated: 2026-10-15T11:42:00.000Z → 2026-11-29T06:11:00.000Z
 
 ## Classified Pages
 
@@ -111,8 +101,8 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 | [Mobility service - push installation errors](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-push-install) | troubleshooting | 0.90 | Content focuses on diagnosing and resolving Mobility Service push install failures, with symptom → cause → fix structure, including specific error conditions, prerequisite checks, connectivity requirements, and configuration server behaviors that are unique to Azure Site Recovery, fitting the troubleshooting category. |
 | [Protection errors](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-protection-errors) | troubleshooting | 0.90 | Explicit troubleshooting guide for protection errors; will contain specific error codes/messages and their resolutions, which is classic expert troubleshooting content. |
 | [Replication errors](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-replication) | troubleshooting | 0.90 | Explicit troubleshooting for replication issues; includes common issues and specific errors with their resolutions. |
-| [Reprotection and failback of VMware VMs errors](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-failback-reprotect) | troubleshooting | 0.90 | Article describes concrete failback and reprotection issues for VMware-to-Azure scenarios, with detailed steps to diagnose and resolve problems during reprotect and failback operations. It uses product-specific workflows, states, and error situations, clearly aligning with the troubleshooting sub-skill. |
 | [Virtual Machine errors](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-virtual-machine-errors) | troubleshooting | 0.90 | Troubleshooting VM errors during replication; organized by error with causes and fixes, which is product-specific troubleshooting knowledge. |
+| [Reprotection and failback of VMware VMs errors](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-failback-reprotect) | troubleshooting | 0.86 | The article focuses on diagnosing and resolving specific failback and reprotection issues for VMware VM disaster recovery with Azure Site Recovery. It is organized around concrete failure scenarios during failback from Azure to on-premises, with product-specific steps and guidance unique to Azure Site Recovery, fitting the troubleshooting criteria. |
 | [VMware vCenter discovery failures](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-vcenter-discovery-failures) | troubleshooting | 0.86 | The page is a focused troubleshooting guide for VMware vCenter discovery failures in Azure Site Recovery. It is organized around specific failure scenarios and provides product-specific diagnosis and resolution steps, likely including concrete error messages, log locations, and prescribed fixes. This matches the troubleshooting criteria of symptom → cause → solution with Azure Site Recovery–specific details that go beyond generic debugging knowledge. |
 | [Azure Site Recovery Provider upgrade failures](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-upgrade-failures) | troubleshooting | 0.85 | Targets upgrade failures with specific causes and fixes; product-version-specific troubleshooting guidance. |
 | [Azure to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-support-matrix) | limits-quotas | 0.85 | Support matrix pages for Azure Site Recovery typically list detailed, product-specific constraints (supported/unsupported VM types, OS versions, disk sizes, replication limits) in tabular form, which are exact values and conditions not generally known from training. |
@@ -153,6 +143,7 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 | [ExpressRoute with Azure VM disaster recovery](https://learn.microsoft.com/en-us/azure/site-recovery/azure-vm-disaster-recovery-with-expressroute) | integrations | 0.70 | Describes integration of ExpressRoute with Site Recovery; includes product-specific connectivity patterns and configuration details. |
 | [For S2D VMs](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-how-to-enable-replication-s2d-vms) | configuration | 0.70 | Describes S2D-specific support (only crash-consistent points) and configuration; product-specific behavior and constraints for S2D clusters. |
 | [For global disaster recovery](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-enable-global-disaster-recovery) | architecture-patterns | 0.70 | Global DR feature guidance generally covers patterns for cross-zone and cross-region replication, use of third-region vaults, and data residency behavior, providing product-specific architectural patterns and trade-offs for DR topology. |
+| [Migrate on-premises Windows Server 2008 servers to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/migrate-tutorial-windows-server-2008) | decision-making | 0.70 | Contains product-specific migration guidance and a dated support cutoff (March 1, 2027) for specific Windows OS versions, with clear implications for replication and failover support. This is expert, time-bound knowledge that affects decisions about whether and how to use ASR vs Azure Catalyst for these workloads. |
 | [Migrate to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/migrate-overview) | decision-making | 0.70 | Comparison page explicitly focused on when to use Azure Catalyst vs Site Recovery for migration; likely includes scenario-based recommendations and trade-offs specific to these services, providing decision guidance beyond generic marketing. |
 | [Monitoring data reference](https://learn.microsoft.com/en-us/azure/site-recovery/monitor-site-recovery-reference) | configuration | 0.70 | Explicitly a monitoring data reference; likely lists specific metrics, dimensions, and log fields for Site Recovery, which are configuration/monitoring reference details not inferable from general knowledge. |
 | [Network Security Groups with Site Recovery](https://learn.microsoft.com/en-us/azure/site-recovery/concepts-network-security-group-with-site-recovery) | security | 0.70 | Describes NSG use with Site Recovery; likely includes specific rule and association guidance for secure DR networking. |
@@ -167,7 +158,7 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 | [Set up disaster recovery of Hyper-V VMs to Azure using PowerShell](https://learn.microsoft.com/en-us/azure/site-recovery/hyper-v-azure-powershell-resource-manager) | integrations | 0.70 | The article describes detailed, product-specific PowerShell automation for replicating Hyper-V VMs to Azure via Azure Site Recovery and Azure Resource Manager. It likely includes specific cmdlet names, parameters, and configuration patterns unique to this integration scenario, which go beyond generic PowerShell or Azure usage and qualify as expert integration knowledge. |
 | [Set up disaster recovery of VMware VMs to Azure using PowerShell](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-disaster-recovery-powershell) | integrations | 0.70 | Describes replicating and failing over VMware VMs to Azure using Azure Site Recovery PowerShell, which generally includes specific cmdlets, parameter sets, and configuration steps unique to this integration scenario that are not just generic PowerShell usage. |
 | [Set up network mapping and retain IP addresses after failover](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-network-mapping) | configuration | 0.70 | Describes mapping VNets between regions and IP addressing behavior; such docs usually include specific configuration steps, parameter names (source/target networks, subnets, IP ranges), and default mapping behavior that are product-specific configuration details. |
-| [Transport Layer Security](https://learn.microsoft.com/en-us/azure/site-recovery/transport-layer-security) | security | 0.70 | Describes how Site Recovery uses TLS (now specifically TLS 1.2) and how to enable/configure it. This is product-specific security configuration behavior, including protocol version requirements, which qualifies as expert security knowledge. |
+| [Transport Layer Security](https://learn.microsoft.com/en-us/azure/site-recovery/transport-layer-security) | security | 0.70 | Provides product-specific security behavior: Azure Site Recovery now uses TLS 1.2, including how it protects data in transit. This is a concrete security configuration/behavior detail for this service rather than a generic TLS overview. |
 | [Upgrade the Mobility agent (Modernized)](https://learn.microsoft.com/en-us/azure/site-recovery/upgrade-mobility-service-modernized) | configuration | 0.70 | Details automatic vs manual upgrade procedures for modernized components, likely including versioning, prerequisites, and specific settings unique to this product. |
 | [Using public IP addresses with Site Recovery](https://learn.microsoft.com/en-us/azure/site-recovery/concepts-public-ip-address-with-site-recovery) | configuration | 0.70 | Explains how to set up public IPs with Site Recovery and Traffic Manager; includes product-specific configuration steps and behaviors. |
 | [For shared disk](https://learn.microsoft.com/en-us/azure/site-recovery/tutorial-shared-disk) | configuration | 0.68 | The tutorial contains product-specific, step-by-step configuration details for enabling replication, failover, and failback of Azure VMs using shared disks and Windows Server Failover Clusters. It describes how to set up protection and monitoring for WSFC workloads with Azure Site Recovery, including specific settings and sequences unique to this scenario, which go beyond generic knowledge. |
@@ -182,7 +173,6 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 | [ExpressRoute with Site Recovery](https://learn.microsoft.com/en-us/azure/site-recovery/concepts-expressroute-with-site-recovery) | integrations | 0.65 | Explains using ExpressRoute with Site Recovery for DR/migration; contains integration-specific guidance and constraints. |
 | [Failback location options from Azure to VMware](https://learn.microsoft.com/en-us/azure/site-recovery/concepts-types-of-failback) | decision-making | 0.65 | Explains different failback types (original vs alternate location) and considerations; helps decide which approach to use in which scenario. |
 | [Hyper-V to Azure disaster recovery](https://learn.microsoft.com/en-us/azure/site-recovery/hyper-v-azure-common-questions) | troubleshooting | 0.65 | FAQ for Hyper-V DR typically includes specific error scenarios, behaviors, and product-specific clarifications (e.g., support nuances, limitations, and resolutions). Organized around common questions/symptoms and their answers, which is troubleshooting-style expert knowledge. |
-| [Migrate on-premises Windows Server 2008 servers to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/migrate-tutorial-windows-server-2008) | deployment | 0.65 | Tutorial for migrating Windows Server 2008 to Azure using Azure Migrate/Site Recovery, including product- and OS-version-specific support timelines and constraints that affect whether migration/replication is allowed after specific dates. These are concrete, time-bound product behaviors relevant to deployment/migration decisions. |
 | [Move resources from classic to modernized experience](https://learn.microsoft.com/en-us/azure/site-recovery/how-to-move-from-classic-to-modernized-vmware-disaster-recovery) | deployment | 0.65 | Step-focused article on moving resources from classic to modernized VMware disaster recovery; describes how to transfer protection without full re-replication, which is a product-specific deployment/migration pattern and constraint. |
 | [Prepare Azure](https://learn.microsoft.com/en-us/azure/site-recovery/avs-tutorial-prepare-azure) | configuration | 0.65 | Preparation for AVS DR includes specific Azure-side resources, networking, and vault configuration unique to AVS integration. |
 | [Prepare Azure](https://learn.microsoft.com/en-us/azure/site-recovery/tutorial-prepare-azure) | configuration | 0.65 | Preparation article for Azure side typically lists required resource types, network settings, storage accounts, and vault settings with specific options and constraints. |
@@ -259,6 +249,7 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 | [Other workloads](https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-workload) | 0.30 | Same workload overview content; high-level description of protectable workloads without expert numeric or configuration detail. |
 | [Prepare Azure](https://learn.microsoft.com/en-us/azure/site-recovery/tutorial-prepare-azure-for-hyperv) | 0.30 | Intro tutorial for preparing Azure resources for Hyper-V disaster recovery; focuses on the simplest deployment path and general setup steps, not on detailed configuration matrices, limits, or troubleshooting mappings. |
 | [RDS](https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-workload) | 0.30 | Same as other workload overview; conceptual list of protectable workloads without deep expert configuration or numeric guidance. |
+| [Reprotect VMs](https://learn.microsoft.com/en-us/azure/site-recovery/avs-tutorial-reprotect) | 0.30 | Tutorial-style guidance on reprotecting Azure VMs to Azure VMware Solution after failover. It describes steps and workflow but does not expose product-specific limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices with quantified trade-offs. The content is procedural rather than expert reference material. |
 | [Run VMware VMs failover to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-tutorial-failover-failback-modernized) | 0.30 | Tutorial on running failover for VMware VMs; primarily step-by-step usage with defaults and no clear evidence of detailed limits, configuration tables, or error-code-based troubleshooting. |
 | [Set up disaster recovery on Azure Extended Zones VMs using PowerShell](https://learn.microsoft.com/en-us/azure/site-recovery/tutorial-replicate-vms-edge-zone-to-azure-region) | 0.30 | Preview feature tutorial for Extended Zones; description suggests scenario walkthrough rather than expert reference material. |
 | [Set up disaster recovery on an Azure VM](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-quickstart) | 0.30 | Quickstart/tutorial for enabling Azure-to-Azure VM disaster recovery; summary mentions a high-churn option but not concrete limits tables, config parameters, or error codes. Primarily step-by-step guidance without product-specific limits, configuration matrices, or troubleshooting mappings. |
@@ -277,7 +268,6 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 | [Manage Site Recovery updates](https://learn.microsoft.com/en-us/azure/site-recovery/service-updates-how-to) | 0.20 | Overview of update process and component upgrades; likely procedural without detailed config tables, limits, or troubleshooting mappings. |
 | [Migrate AWS instances to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/migrate-tutorial-aws-azure) | 0.20 | Describes options for migrating AWS instances to Azure and recommends Azure Catalyst; appears conceptual with no specific quotas, configs, or troubleshooting mappings. |
 | [Migrate on-premises machines to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/migrate-tutorial-on-premises-azure) | 0.20 | Tutorial-style migration overview recommending Azure Catalyst; no detailed limits, configs, error codes, or decision matrices with quantified criteria. |
-| [Reprotect VMs](https://learn.microsoft.com/en-us/azure/site-recovery/avs-tutorial-reprotect) | 0.20 | Tutorial-style guidance on reprotecting Azure VMs to Azure VMware Solution after failover; primarily procedural steps without detailed limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Does not meet the specific expert-knowledge criteria for any sub-skill type. |
 | [Run failover and reprotect](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-tutorial-failover-failback) | 0.20 | Tutorial for failover and reprotect; focuses on procedural steps with minimal product-specific limits, configs, or troubleshooting mappings. |
 | [Set up disaster recovery for Azure VMs](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-tutorial-enable-replication) | 0.20 | Tutorial for enabling replication; mainly step-by-step guidance. The noted regional support constraint is a simple statement, not a structured limits/quotas or deployment matrix. |
 | [Set up replication](https://learn.microsoft.com/en-us/azure/site-recovery/avs-tutorial-replication) | 0.20 | Tutorial for setting up replication for Azure VMware Solution VMs; described as simplest deployment path, likely procedural without detailed configuration tables or limits. |

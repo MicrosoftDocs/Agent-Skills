@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   security: 'Securing Container Apps: auth (Entra, social, OIDC, mTLS), secrets/managed
     identity, domains/TLS, network egress/ingress, sandboxes, Azure Firewall/WAF,
@@ -54,9 +54,9 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 - **Unclassified**: 104
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 10
-- **Unchanged**: 225
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 236
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-container-apps/azure-container-apps.csv`
 
@@ -77,33 +77,10 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 
 ## Changes
 
-### New Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/container-apps/migrate-overview)
-- [Migrate to Azure Container Apps with Azure Catalyst](https://learn.microsoft.com/en-us/azure/container-apps/migrate-azure-migrate)
-
 ### Updated Pages
 
-- [Functions](https://learn.microsoft.com/en-us/azure/container-apps/functions-overview)
-  - Updated: 2026-09-04T08:00:00.000Z → 2026-11-30T08:00:00.000Z
-- [Workflow](https://learn.microsoft.com/en-us/azure/container-apps/workflows-overview)
-  - Updated: 2026-07-29T08:00:00.000Z → 2026-11-25T23:11:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-overview)
-  - Updated: 2026-11-06T08:00:00.000Z → 2026-11-10T06:18:00.000Z
-- [Authentication](https://learn.microsoft.com/en-us/azure/container-apps/mcp-authentication)
-  - Updated: 2026-04-13T22:10:00.000Z → 2026-11-17T20:56:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/container-apps/authentication)
-  - Updated: 2025-12-04T08:00:00.000Z → 2026-12-01T18:19:00.000Z
-- [Manage secrets](https://learn.microsoft.com/en-us/azure/container-apps/manage-secrets)
-  - Updated: 2026-09-11T17:13:00.000Z → 2026-11-11T08:00:00.000Z
-- [Azure Container Apps extension release notes](https://learn.microsoft.com/en-us/azure/container-apps/container-apps-extension-release-notes)
-  - Updated: 2026-01-05T23:10:00.000Z → 2026-11-09T17:22:00.000Z
-- [Container Apps frequently asked questions](https://learn.microsoft.com/en-us/azure/container-apps/faq)
-  - Updated: 2026-06-30T22:12:00.000Z → 2026-11-20T23:21:00.000Z
-- [Express frequently asked questions](https://learn.microsoft.com/en-us/azure/container-apps/express-faq)
-  - Updated: 2026-09-23T05:11:00.000Z → 2026-11-20T23:21:00.000Z
-- [Application-level configuration](https://learn.microsoft.com/en-us/azure/container-apps/ingress-how-to)
-  - Updated: 2026-08-31T22:26:00.000Z → 2026-12-01T18:19:00.000Z
+- [Modernize .NET & Java apps](https://learn.microsoft.com/en-us/azure/container-apps/modernize-ai)
+  - Updated: 2025-11-05T23:10:00.000Z → 2026-12-15T06:10:00.000Z
 
 ## Classified Pages
 
@@ -331,7 +308,6 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Express frequently asked questions](https://learn.microsoft.com/en-us/azure/container-apps/express-faq) | 0.20 | Similar to the main FAQ, this express FAQ summary does not show any concrete limits, quotas, configuration parameters, or troubleshooting mappings; it appears to be general Q&A rather than detailed expert guidance. |
 | [Launch Java microservice apps](https://learn.microsoft.com/en-us/azure/container-apps/java-microservice-get-started) | 0.20 | Tutorial-style deployment of a Java microservice (PetClinic) on Container Apps. From the summary, it appears to be architectural and tutorial guidance without detailed configuration tables, limits, or product-specific diagnostic/security settings. |
 | [Migrate to Azure Container Apps with Azure Catalyst](https://learn.microsoft.com/en-us/azure/container-apps/migrate-azure-migrate) | 0.20 | Introductory description of using Azure Catalyst to discover and assess workloads for migration; lacks product-specific limits, configuration tables, troubleshooting mappings, or detailed decision matrices. |
-| [Modernize .NET & Java apps](https://learn.microsoft.com/en-us/azure/container-apps/modernize-ai) | 0.20 | High-level modernization and Copilot tooling overview; no indication of concrete limits, configs, or error mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/ai-integration) | 0.20 | High-level overview of AI workloads on Azure Container Apps; summary suggests examples and scenarios but no indication of numeric limits, config tables, error codes, or decision matrices. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/azure-arc-overview) | 0.20 | An overview of Container Apps on Azure Arc (benefits, architecture, supported features, prerequisites, limitations) is primarily conceptual and marketing/overview content without detailed numeric limits, config tables, or error mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/dotnet-overview) | 0.20 | Described as an overview of running .NET/ASP.NET Core on Azure Container Apps, covering key concepts and high-level deployment considerations. No indication of specific limits, configuration tables, error codes, or detailed security/decision matrices; it appears to be conceptual guidance rather than expert, product-specific reference content. |
@@ -344,6 +320,7 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Functions](https://learn.microsoft.com/en-us/azure/container-apps/functions-overview) | 0.10 | Page is an overview of Azure Functions on Azure Container Apps, describing capabilities (autoscaling, Dapr, GPU support, VNet connectivity, etc.) without specific limits, configuration tables, error codes, or decision matrices. Content is conceptual and marketing-style rather than detailed expert guidance. |
 | [Introduction to containers](https://learn.microsoft.com/en-us/azure/container-apps/java-containers-intro) | 0.10 | Intro to containers for Java is conceptual and generic; not specific to Container Apps configuration or limits. |
 | [Introduction to containers](https://learn.microsoft.com/en-us/azure/container-apps/start-containers) | 0.10 | Introductory explanation of containers and motivations; no product-specific limits, configs, or troubleshooting content. |
+| [Modernize .NET & Java apps](https://learn.microsoft.com/en-us/azure/container-apps/modernize-ai) | 0.10 | Content appears to be a conceptual/marketing-style overview of using GitHub Copilot with Azure Container Apps for app modernization, without detailed limits, configuration tables, error codes, or product-specific decision matrices. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/java-overview) | 0.10 | High-level overview of running Java on Azure Container Apps with benefits and general capabilities; no specific limits, configuration tables, error codes, or decision matrices that meet the expert-knowledge criteria. |
 | [Samples](https://learn.microsoft.com/en-us/azure/container-apps/samples) | 0.10 | Index page listing sample scenarios; primarily navigation to other content. No indication of limits, configuration tables, troubleshooting mappings, or decision matrices. |
 | [Use serverless containers](https://learn.microsoft.com/en-us/azure/container-apps/start-serverless-containers) | 0.10 | Conceptual overview of serverless containers and scaling; lacks specific configuration parameters or numeric thresholds. |

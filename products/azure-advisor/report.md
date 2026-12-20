@@ -41,8 +41,8 @@ confusable_not_for: Not for Cost Management (use azure-cost-management), Azure M
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 32
+- **Updated Pages**: 0
+- **Unchanged**: 33
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-advisor/azure-advisor.csv`
 
@@ -59,11 +59,6 @@ confusable_not_for: Not for Cost Management (use azure-cost-management), Azure M
 | *(Unclassified)* | 10 | 30.3% |
 
 ## Changes
-
-### Updated Pages
-
-- [Advisor MCP Tools](https://learn.microsoft.com/en-us/azure/advisor/advisor-mcp-tools)
-  - Updated: 2026-06-01T22:08:00.000Z → 2026-11-17T23:10:00.000Z
 
 ## Classified Pages
 

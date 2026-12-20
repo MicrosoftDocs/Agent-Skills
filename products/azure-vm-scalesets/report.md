@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  configuration: 'Configuring VM scale sets: templates, images, networking, zones,
-    upgrades, autoscale, instance mix/protection, health/repairs, maintenance, and
-    CLI/PowerShell/API management.'
+  configuration: 'Configuring VM scale sets: templates, images, networking, disks,
+    zones, health/repairs, upgrades, autoscale, metrics, instance mix/protection,
+    and CLI/PowerShell/API management.'
   architecture-patterns: Designing VM scale sets for high availability and low latency
     using automatic zone balancing and proximity placement groups for optimal placement
     and resilience.
@@ -29,32 +29,32 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Virtual Machine Scale Sets development
   including troubleshooting, best practices, decision making, architecture & design
   patterns, limits & quotas, security, configuration, integrations & coding patterns,
-  and deployment. Use when configuring autoscale, instance mix/standby pools, zone-aware
-  placement, disk encryption, or VMSS APIs, and other Azure Virtual Machine Scale
-  Sets related development tasks. Not for Azure Virtual Machines (use azure-virtual-machines),
-  SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Kubernetes
-  Service (AKS) (use azure-kubernetes-service), Azure Container Instances (use azure-container-instances).
-use_when: Use when configuring autoscale, instance mix/standby pools, zone-aware placement,
-  disk encryption, or VMSS APIs, and other Azure Virtual Machine Scale Sets related
-  development tasks.
-confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines), SQL
-  Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Kubernetes
-  Service (AKS) (use azure-kubernetes-service), Azure Container Instances (use azure-container-instances).
+  and deployment. Use when configuring autoscale, zone-aware placement, standby pools,
+  Spot mix, or VMSS upgrades via CLI/PowerShell/API, and other Azure Virtual Machine
+  Scale Sets related development tasks. Not for Azure Virtual Machines (use azure-virtual-machines),
+  Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure App Service
+  (use azure-app-service), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
+use_when: Use when configuring autoscale, zone-aware placement, standby pools, Spot
+  mix, or VMSS upgrades via CLI/PowerShell/API, and other Azure Virtual Machine Scale
+  Sets related development tasks.
+confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines), Azure
+  Kubernetes Service (AKS) (use azure-kubernetes-service), Azure App Service (use
+  azure-app-service), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
 ---
 # Azure Virtual Machine Scale Sets Crawl Report
 
 ## Summary
 
-- **Total Pages**: 96
-- **Fetched**: 96
+- **Total Pages**: 97
+- **Fetched**: 97
 - **Fetch Failed**: 0
-- **Classified**: 74
+- **Classified**: 75
 - **Unclassified**: 22
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 30
-- **Unchanged**: 66
+- **New Pages**: 1
+- **Updated Pages**: 0
+- **Unchanged**: 96
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-vm-scalesets/azure-vm-scalesets.csv`
 
@@ -64,60 +64,20 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 |------|-------|------------|
 | architecture-patterns | 1 | 1.0% |
 | best-practices | 3 | 3.1% |
-| configuration | 36 | 37.5% |
-| decision-making | 14 | 14.6% |
+| configuration | 37 | 38.1% |
+| decision-making | 14 | 14.4% |
 | deployment | 3 | 3.1% |
 | integrations | 2 | 2.1% |
 | limits-quotas | 5 | 5.2% |
-| security | 8 | 8.3% |
+| security | 8 | 8.2% |
 | troubleshooting | 2 | 2.1% |
-| *(Unclassified)* | 22 | 22.9% |
+| *(Unclassified)* | 22 | 22.7% |
 
 ## Changes
 
-### Updated Pages
+### New Pages
 
-- [Use PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/disk-encryption-powershell)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-20T23:05:00.000Z
-- [Use the Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/disk-encryption-cli)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-20T23:05:00.000Z
-- [Use Azure Resource Manager templates](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/disk-encryption-azure-resource-manager)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-20T23:05:00.000Z
-- [Extension sequencing](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/disk-encryption-extension-sequencing)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-20T23:05:00.000Z
-- [Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/disk-encryption-overview)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-20T23:05:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-automatic-upgrade)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-25T08:00:00.000Z
-- [API comparison](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/orchestration-modes-api-comparison)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-12-01T08:00:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/standby-pools-overview)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-10T08:00:00.000Z
-- [Create a standby pool](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/standby-pools-create)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Update or delete a standby pool](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/standby-pools-update-delete)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-11T23:04:00.000Z
-- [Use spot instances (Preview)](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/standby-pools-spot-instances)
-  - Updated: 2026-05-26T22:10:00.000Z → 2026-11-09T08:00:00.000Z
-- [Get pool and instance details](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/standby-pools-get-details)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-11T23:04:00.000Z
-- [Utilize predictive pooling (Preview)](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/standby-pools-prediction-results)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-11T07:03:00.000Z
-- [Understand standby pool health](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/standby-pools-health-state)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Configure monitoring and alerts](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/standby-pools-monitor-pool-events)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/standby-pools-faq)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-11T08:00:00.000Z
-- [Working with large uniform scale sets](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-placement-groups)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-24T08:00:00.000Z
-- [Availability zone options](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-use-availability-zones)
-  - Updated: 2026-09-09T22:03:00.000Z → 2026-11-11T23:04:00.000Z
-- [Customer-selected availability zones](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-configure-customer-selected-zones)
-  - Updated: 2026-09-09T22:03:00.000Z → 2026-11-11T23:04:00.000Z
-- [Resilient create and delete (Preview)](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/resilient-vm-create-delete)
-  - Updated: 2026-05-19T08:00:00.000Z → 2026-11-18T08:00:00.000Z
-- *...and 10 more*
+- [Configure monitoring for Flexible scale sets](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/flexible-virtual-machine-scale-sets-monitor-azure-monitor-agent)
 
 ## Classified Pages
 
@@ -144,6 +104,7 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | [Automatic zone placement (Preview)](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-automatic-zone-placement) | configuration | 0.70 | The page describes how to configure automatic zone placement, including placement requirements and supported orchestration modes. This is detailed, product-specific configuration of a preview feature, aligning with the configuration sub-skill. |
 | [Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/disk-encryption-overview) | security | 0.70 | Provides detailed instructions and prerequisites for enabling Azure Disk Encryption on VM Scale Sets, including Azure-specific configuration steps and resource requirements. These are concrete security configuration details, not just conceptual overview. |
 | [Azure Spot Virtual Machines](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/use-spot) | decision-making | 0.70 | Covers when to use Spot VMs, eviction behavior, and introduces Spot Plus tier; such pages typically include trade-offs and scenario guidance for cost vs reliability, which is product-specific decision-making rather than generic overview. |
+| [Configure monitoring for Flexible scale sets](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/flexible-virtual-machine-scale-sets-monitor-azure-monitor-agent) | configuration | 0.70 | The page describes product-specific configuration of Azure Monitor Agent and data collection rules for Flexible Virtual Machine Scale Sets, including how associations work with Microsoft.Compute/virtualMachines resources and how to ensure monitoring during scale-out. This is detailed configuration behavior unique to this scenario rather than generic monitoring concepts. |
 | [Configure rolling upgrade policy](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-configure-rolling-upgrades) | best-practices | 0.70 | Recommends rolling upgrades as safest for production, with batch behavior and availability guarantees; product-specific operational guidance. |
 | [Create a scale set with instance mix](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/instance-mix-create) | configuration | 0.70 | Shows how to define multiple VM sizes and allocation strategies; includes specific configuration fields and allowed values for instance mix. |
 | [Custom metrics for rolling upgrades](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-rolling-upgrade-custom-metrics) | configuration | 0.70 | Describes specific custom metric signals and how they control upgrade ordering and skipping instances; detailed configuration semantics. |
