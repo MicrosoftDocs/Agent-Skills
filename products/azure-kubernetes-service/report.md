@@ -1,18 +1,18 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   security: 'Securing AKS clusters: identity & access (Entra, RBAC, managed identities),
-    network & API protection, encryption & certificates, CIS/regulatory hardening,
-    PCI controls, and secure integrations (Istio, ACR, OpenAI, Fleet).'
+    network & API hardening, encryption & certificates, policies & PCI compliance,
+    and secure node/workload configuration.'
   architecture-patterns: AKS architecture patterns for HA/DR, multi-region and multi-cluster
     networking, PCI/GPU design, node/pod networking, GitOps/Fleet migration, and resilient
     stateful app deployments.
-  configuration: 'Configuring AKS clusters and node pools: networking, storage, GPUs,
-    autoscaling, security, extensions, app routing, databases, and multi-cluster/Fleet
-    settings and policies.'
-  troubleshooting: Troubleshooting AKS clusters, networking, storage, upgrades, fleet,
-    Windows/GPU nodes, and add-ons using logs, metrics, events, diagnostics tools,
-    and support options.
+  configuration: 'Configuring AKS and Fleet clusters: networking, storage, GPUs, autoscaling,
+    security, node pools, extensions, ingress, encryption, and monitoring for AI,
+    data, and app workloads.'
+  troubleshooting: 'Diagnosing and fixing AKS cluster issues: networking, DNS, GPU,
+    encryption, upgrades, Windows nodes, Fleet, CLI/desktop tools, logs, events, and
+    add-ons like OSM and Inspektor Gadget.'
   integrations: Patterns and code to integrate AKS workloads with AI/LLM tools (KAITO,
     Ray, AI Manager), storage, security (Key Vault, CSI), observability, autoscaling
     (KEDA, Kueue), and dev tools like VS Code and Telepresence.
@@ -31,33 +31,33 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Kubernetes Service (AKS) development
   including troubleshooting, best practices, decision making, architecture & design
   patterns, limits & quotas, security, configuration, integrations & coding patterns,
-  and deployment. Use when configuring AKS with Entra/RBAC, Istio/ACR, GPUs, Fleet
-  Manager, or AI/LLM tools like KAITO and Ray, and other Azure Kubernetes Service
+  and deployment. Use when configuring AKS with Entra/RBAC, Fleet, GPUs, KEDA/Kueue
+  autoscaling, or AI/LLM tools like KAITO/Ray, and other Azure Kubernetes Service
   (AKS) related development tasks. Not for Azure Container Apps (use azure-container-apps),
   Azure Container Instances (use azure-container-instances), Azure Red Hat OpenShift
-  (use azure-redhat-openshift), Azure Virtual Machine Scale Sets (use azure-vm-scalesets).
-use_when: Use when configuring AKS with Entra/RBAC, Istio/ACR, GPUs, Fleet Manager,
-  or AI/LLM tools like KAITO and Ray, and other Azure Kubernetes Service (AKS) related
+  (use azure-redhat-openshift).
+use_when: Use when configuring AKS with Entra/RBAC, Fleet, GPUs, KEDA/Kueue autoscaling,
+  or AI/LLM tools like KAITO/Ray, and other Azure Kubernetes Service (AKS) related
   development tasks.
 confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azure
   Container Instances (use azure-container-instances), Azure Red Hat OpenShift (use
-  azure-redhat-openshift), Azure Virtual Machine Scale Sets (use azure-vm-scalesets).
+  azure-redhat-openshift).
 ---
 # Azure Kubernetes Service (AKS) Crawl Report
 
 ## Summary
 
-- **Total Pages**: 717
-- **Fetched**: 717
+- **Total Pages**: 718
+- **Fetched**: 718
 - **Fetch Failed**: 0
-- **Classified**: 533
-- **Unclassified**: 184
+- **Classified**: 532
+- **Unclassified**: 186
 
 ### Incremental Update
-- **New Pages**: 39
-- **Updated Pages**: 87
-- **Unchanged**: 591
-- **Deleted Pages**: 15
+- **New Pages**: 1
+- **Updated Pages**: 9
+- **Unchanged**: 708
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-kubernetes-service/azure-kubernetes-service.csv`
 
 ## Classification Statistics
@@ -66,102 +66,41 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 |------|-------|------------|
 | architecture-patterns | 25 | 3.5% |
 | best-practices | 54 | 7.5% |
-| configuration | 181 | 25.2% |
+| configuration | 178 | 24.8% |
 | decision-making | 60 | 8.4% |
 | deployment | 58 | 8.1% |
 | integrations | 28 | 3.9% |
 | limits-quotas | 24 | 3.3% |
-| security | 80 | 11.2% |
+| security | 82 | 11.4% |
 | troubleshooting | 23 | 3.2% |
-| *(Unclassified)* | 184 | 25.7% |
+| *(Unclassified)* | 186 | 25.9% |
 
 ## Changes
 
 ### New Pages
 
-- [Use Upgrade Insights](https://learn.microsoft.com/en-us/azure/aks/upgrade-insights)
-- [Monitor AKS clusters in Kubernetes Center](https://learn.microsoft.com/en-us/azure/aks/kubernetes-center-monitoring)
-- [Azure Kubernetes Application Network (preview)](https://learn.microsoft.com/en-us/azure/aks/application-network-overview)
-- [Choose cross-cluster networking](https://learn.microsoft.com/en-us/azure/aks/cross-cluster-networking-overview)
-- [Cilium Cluster Mesh use cases (preview)](https://learn.microsoft.com/en-us/azure/aks/cross-cluster-networking-fleet-use-cases)
-- [Service connectivity with Application Network (preview)](https://learn.microsoft.com/en-us/azure/aks/application-network-multi-cluster)
-- [Review upgrade readiness in Kubernetes Center](https://learn.microsoft.com/en-us/azure/aks/kubernetes-center-upgrade-readiness)
-- [Upgrade health gates (preview)](https://learn.microsoft.com/en-us/azure/aks/upgrade-health-gates)
-- [Connect to and manage AKS on bare metal clusters with AKS desktop (preview)](https://learn.microsoft.com/en-us/azure/aks/aks-desktop-bare-metal)
-- [Enable private links for cluster extensions](https://learn.microsoft.com/en-us/azure/aks/private-links-for-extensions)
-- [AI Manager concepts](https://learn.microsoft.com/en-us/azure/aks/ai-manager/concepts)
-- [Run isolated AI agent workloads with the Agent Sandbox cluster extension (preview)](https://learn.microsoft.com/en-us/azure/aks/agent-sandbox-cluster-extension)
-- [Capture pod state for faster startup with the Pod snapshot cluster extension (preview)](https://learn.microsoft.com/en-us/azure/aks/pod-snapshot-cluster-extension)
-- [Overview](https://learn.microsoft.com/en-us/azure/aks/kms-data-encryption-concepts)
-- [Enable KMS data encryption](https://learn.microsoft.com/en-us/azure/aks/kms-data-encryption)
-- [Migrate from legacy KMS to KMS data encryption](https://learn.microsoft.com/en-us/azure/aks/migrate-key-management-service-platform-managed-key-customer-managed-key)
-- [Use legacy KMS etcd encryption](https://learn.microsoft.com/en-us/azure/aks/use-kms-etcd-encryption)
-- [Migrate from KMS v1 to KMS v2](https://learn.microsoft.com/en-us/azure/aks/use-kms-v2)
-- [Update key vault mode](https://learn.microsoft.com/en-us/azure/aks/update-kms-key-vault)
-- [KMS observability](https://learn.microsoft.com/en-us/azure/aks/kms-observability)
-- *...and 19 more*
+- [Cluster-level FIPS (preview)](https://learn.microsoft.com/en-us/azure/aks/enable-fips-cluster)
 
 ### Updated Pages
 
-- [Identity and access concepts](https://learn.microsoft.com/en-us/azure/aks/flex-nodes-identity-access-concepts)
-  - Updated: 2026-09-22T17:10:00.000Z → 2026-11-11T07:08:00.000Z
-- [Prepare a host and identity](https://learn.microsoft.com/en-us/azure/aks/prepare-flex-node-host-identity)
-  - Updated: 2026-09-22T17:10:00.000Z → 2026-11-11T07:08:00.000Z
-- [Manage and remove flex nodes](https://learn.microsoft.com/en-us/azure/aks/manage-and-remove-flex-nodes)
-  - Updated: 2026-09-22T17:10:00.000Z → 2026-11-05T08:00:00.000Z
-- [Support policy](https://learn.microsoft.com/en-us/azure/aks/flex-nodes-support-policy)
-  - Updated: 2026-09-22T17:10:00.000Z → 2026-11-05T08:00:00.000Z
-- [Windows container best practices](https://learn.microsoft.com/en-us/azure/aks/windows-best-practices)
-  - Updated: 2026-07-13T08:00:00.000Z → 2026-11-19T08:00:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/aks/azure-container-linux-overview)
-  - Updated: 2026-11-07T07:03:00.000Z → 2026-11-23T08:00:00.000Z
-- [Stop/deallocate nodes with Scale-down Mode](https://learn.microsoft.com/en-us/azure/aks/scale-down-mode)
-  - Updated: 2024-08-01T20:29:00.000Z → 2026-12-14T12:04:00.000Z
-- [Deploy trusted launch on AKS](https://learn.microsoft.com/en-us/azure/aks/use-trusted-launch)
-  - Updated: 2026-10-13T22:09:00.000Z → 2026-11-18T19:46:00.000Z
-- [Node auto-repair](https://learn.microsoft.com/en-us/azure/aks/node-auto-repair)
-  - Updated: 2026-07-02T06:09:00.000Z → 2026-12-02T23:08:00.000Z
-- [Configure pod eviction for freeze events](https://learn.microsoft.com/en-us/azure/aks/node-auto-drain-evict-on-freeze)
-  - Updated: 2026-05-16T06:03:00.000Z → 2026-12-07T18:04:00.000Z
-- [Node Problem Detector (NPD)](https://learn.microsoft.com/en-us/azure/aks/node-problem-detector)
-  - Updated: 2026-03-10T22:16:00.000Z → 2026-11-10T23:10:00.000Z
-- [Scale node pools](https://learn.microsoft.com/en-us/azure/aks/scale-node-pools)
-  - Updated: 2025-12-02T06:03:00.000Z → 2026-11-30T23:09:00.000Z
-- [Assign capacity reservation groups to node pools](https://learn.microsoft.com/en-us/azure/aks/use-capacity-reservation-groups)
-  - Updated: 2026-10-27T17:08:00.000Z → 2026-11-11T23:06:00.000Z
-- [Enable Artifact Streaming on AKS](https://learn.microsoft.com/en-us/azure/aks/artifact-streaming)
-  - Updated: 2026-08-24T22:14:00.000Z → 2026-11-18T19:46:00.000Z
-- [Use generation 2 VMs](https://learn.microsoft.com/en-us/azure/aks/generation-2-vms)
-  - Updated: 2025-10-23T22:11:00.000Z → 2026-11-19T23:07:00.000Z
-- [Use managed support for DRANET](https://learn.microsoft.com/en-us/azure/aks/managed-support-for-dranet)
-  - Updated: 2026-11-03T23:59:00.000Z → 2026-11-09T08:00:00.000Z
-- [Resize node pools](https://learn.microsoft.com/en-us/azure/aks/resize-node-pool)
-  - Updated: 2026-06-11T22:20:00.000Z → 2026-11-19T23:07:00.000Z
-- [Create and manage AKS resources in the Azure portal with Kubernetes center](https://learn.microsoft.com/en-us/azure/aks/kubernetes-center-azure-portal)
-  - Updated: 2025-11-18T16:04:00.000Z → 2026-11-17T19:52:00.000Z
-- [About Istio](https://learn.microsoft.com/en-us/azure/aks/istio-about)
-  - Updated: 2026-09-17T06:03:00.000Z → 2026-11-20T23:04:00.000Z
-- [Configure LocalDNS](https://learn.microsoft.com/en-us/azure/aks/localdns-custom)
-  - Updated: 2026-09-18T08:00:00.000Z → 2026-12-02T08:00:00.000Z
-- *...and 67 more*
-
-### Deleted Pages
-
-- ~~GPU node partitioning strategies~~ (https://learn.microsoft.com/en-us/azure/aks/concepts-gpu-partitioning)
-- ~~Use cases (Preview)~~ (https://learn.microsoft.com/en-us/azure/aks/cross-cluster-networking-fleet-use-cases)
-- ~~Deploy Periscope for AKS~~ (https://learn.microsoft.com/en-us/azure/aks/deploy-periscope-aks)
-- ~~Multi-instance GPU node pool~~ (https://learn.microsoft.com/en-us/azure/aks/gpu-multi-instance)
-- ~~Configure KMS encryption at rest of K8s API resources~~ (https://learn.microsoft.com/en-us/azure/aks/kms-data-encryption)
-- ~~KMS encryption at rest of K8s API resources (overview)~~ (https://learn.microsoft.com/en-us/azure/aks/kms-data-encryption-concepts)
-- ~~KMS observability (legacy)~~ (https://learn.microsoft.com/en-us/azure/aks/kms-observability)
-- ~~Migrate to KMS with platform-managed or customer-managed keys~~ (https://learn.microsoft.com/en-us/azure/aks/migrate-key-management-service-platform-managed-key-customer-managed-key)
-- ~~Update key vault mode for legacy KMS~~ (https://learn.microsoft.com/en-us/azure/aks/update-kms-key-vault)
-- ~~Use KMS etcd encryption (legacy)~~ (https://learn.microsoft.com/en-us/azure/aks/use-kms-etcd-encryption)
-- ~~Migrate to KMS v2 (legacy)~~ (https://learn.microsoft.com/en-us/azure/aks/use-kms-v2)
-- ~~Automated deployments overview~~ (https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-automated-deployments)
-- ~~Fleet and Arc integration~~ (https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-fleet-arc-integration)
-- ~~Fleet hub cluster overview~~ (https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-lifecycle)
-- ~~Use Automated Deployments with resource placement~~ (https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-automated-deployments)
+- [Support policy](https://learn.microsoft.com/en-us/azure/aks/istio-support-policy)
+  - Updated: 2026-10-27T22:11:00.000Z → 2026-12-17T07:04:00.000Z
+- [Use instance-level public IP addresses](https://learn.microsoft.com/en-us/azure/aks/use-node-public-ips)
+  - Updated: 2026-10-13T11:03:00.000Z → 2026-12-15T18:08:00.000Z
+- [AKS service permissions reference](https://learn.microsoft.com/en-us/azure/aks/aks-service-permissions)
+  - Updated: 2026-04-23T06:10:00.000Z → 2026-12-16T07:05:00.000Z
+- [Manage SSH access to nodes](https://learn.microsoft.com/en-us/azure/aks/manage-ssh-node-access)
+  - Updated: 2026-11-30T23:09:00.000Z → 2026-12-19T07:04:00.000Z
+- [FIPS-compliant node pools](https://learn.microsoft.com/en-us/azure/aks/enable-fips-nodes)
+  - Updated: 2026-10-28T08:00:00.000Z → 2026-12-18T08:00:00.000Z
+- [Subscribe to AKS security bulletins](https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview)
+  - Updated: 2026-12-09T07:04:00.000Z → 2026-12-17T23:09:00.000Z
+- [Mixed strategy MIG](https://learn.microsoft.com/en-us/azure/aks/mixed-gpu-multi-instance)
+  - Updated: 2026-11-11T23:06:00.000Z → 2026-12-15T08:00:00.000Z
+- [Using member cluster labels](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-member-cluster-labels)
+  - Updated: 2026-10-19T08:00:00.000Z → 2026-12-16T07:05:00.000Z
+- [Use annotations to distribute resources](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-annotation-based)
+  - Updated: 2026-11-04T12:03:00.000Z → 2026-12-18T07:04:00.000Z
 
 ## Classified Pages
 
@@ -178,7 +117,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [FAQ](https://learn.microsoft.com/en-us/azure/aks/faq) | limits-quotas | 0.86 | The AKS FAQ includes multiple exact numeric limits and constraints (for example, maximum nodes per cluster, node pools per cluster, pods per node, supported Kubernetes version windows, and other platform-specific caps). These are concrete, product-specific values that change over time and aren't reliably known from pretraining. The content is not just conceptual; it lists specific numbers and constraints, matching the limits-quotas criteria. |
 | [Integrate ACR with an AKS cluster](https://learn.microsoft.com/en-us/azure/aks/cluster-container-registry-integration) | security | 0.86 | Page focuses on configuring authentication between AKS and ACR, including specific RBAC role names (such as AcrPull), identity types (managed identity for agent pools), and how to assign these roles via CLI/PowerShell. This is product-specific security and IAM configuration, matching the security sub-skill. |
 | [Update custom roles for external-node bootstrap](https://learn.microsoft.com/en-us/azure/aks/update-custom-roles-external-node-certificate-bootstrap) | security | 0.86 | Provides precise Azure RBAC security configuration for AKS external nodes, including a new required DataAction for kubelet client certificate issuance/renewal, the deadline date, and how to update custom roles. It includes specific RBAC constructs and security behavior unique to AKS, matching the security category. |
-| [AKS service permissions reference](https://learn.microsoft.com/en-us/azure/aks/aks-service-permissions) | security | 0.85 | A permissions reference for AKS service identities necessarily lists specific Azure RBAC roles, required permissions, and scope details for cluster creation and runtime, which is product-specific security configuration knowledge. |
 | [Configure AKSNodeClass custom resources](https://learn.microsoft.com/en-us/azure/aks/node-auto-provisioning-aksnodeclass) | configuration | 0.85 | AKSNodeClass resources define Azure-specific settings such as VM image, OS disk size, max pods per node, and kubelet configurations. The article will list specific fields, allowed ranges, and defaults for these properties, which are detailed configuration parameters unique to AKS/Karpenter integration and thus expert configuration knowledge. |
 | [Configure and troubleshoot the Azure Key Vault provider for Secrets Store CSI Driver](https://learn.microsoft.com/en-us/azure/aks/csi-secrets-store-configuration-options) | configuration | 0.85 | Explicitly about configuration options for the Key Vault provider (autorotation, secret sync, metrics); such pages typically list configuration keys, allowed values, and defaults, which are detailed configuration references. |
 | [Configure the Dapr extension](https://learn.microsoft.com/en-us/azure/aks/dapr-settings) | configuration | 0.85 | Focuses on Dapr extension configuration via --configuration-settings and Bicep configurationSettings; includes specific parameter names and options, matching configuration criteria. |
@@ -202,6 +140,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Best practices for network connectivity and security](https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-network) | best-practices | 0.80 | Operator best-practices article for AKS networking; contains DO/DON'T guidance, deprecation timelines (kubenet retirement), and product-specific recommendations for IP ranges, load balancers, and connectivity. |
 | [CI/CD with Azure Pipelines](https://learn.microsoft.com/en-us/azure/aks/devops-pipeline) | deployment | 0.80 | Provides concrete Azure Pipelines YAML and configuration to build, push to ACR, and deploy to AKS; product-specific CI/CD deployment patterns. |
 | [CIS Ubuntu benchmark](https://learn.microsoft.com/en-us/azure/aks/cis-ubuntu) | security | 0.80 | Describes how AKS applies CIS benchmarks to Ubuntu node images, including recommendation statuses and specific OS security configurations; this is detailed, product-specific security configuration and compliance guidance. |
+| [Cluster-level FIPS (preview)](https://learn.microsoft.com/en-us/azure/aks/enable-fips-cluster) | security | 0.80 | The article explains enabling FIPS at the AKS cluster level, enforcing that all node pools use FIPS-enabled OS images and blocking non–FIPS-compliant AKS-managed components. This is product-specific security configuration behavior (cluster-level enforcement semantics and constraints) that goes beyond generic FIPS knowledge, fitting the security sub-skill. |
 | [Conditional Access for cluster and node access](https://learn.microsoft.com/en-us/azure/aks/access-control-managed-azure-ad) | security | 0.80 | Shows how to use Microsoft Entra Conditional Access with AKS for control plane and node SSH access; this requires specific policy settings, scopes, and integration steps, which are detailed security configuration knowledge. |
 | [Configure Azure App Configuration AKS extension](https://learn.microsoft.com/en-us/azure/aks/azure-app-configuration-settings) | configuration | 0.80 | Explicitly about configuring the extension using --configuration-settings and references Helm values; likely contains parameter names, allowed values, and defaults, which are expert configuration details. |
 | [Configure Kueue queues](https://learn.microsoft.com/en-us/azure/aks/configure-ray-kueue-queues) | configuration | 0.80 | Explains configuring ResourceFlavors, ClusterQueues, and LocalQueues for Ray workloads, including queue labels and suspend/unsuspend behavior. This is product-specific admission control configuration not generally known to LLMs. |
@@ -248,6 +187,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Use Upgrade Insights](https://learn.microsoft.com/en-us/azure/aks/upgrade-insights) | troubleshooting | 0.80 | The page explains how to use the Upgrade Insights API to evaluate upgrade readiness, interpret results, and troubleshoot common issues. This implies symptom → cause → solution guidance, likely including specific diagnostic outputs, conditions, and remediation steps unique to AKS upgrades, fitting the troubleshooting category. |
 | [Use the AKS Vulnerability Data API](https://learn.microsoft.com/en-us/azure/aks/security-vulnerability-api-reference) | integrations | 0.80 | API reference for the AKS Vulnerability Data API with endpoint definitions and request/response schemas. This is product-specific integration knowledge, including parameter names, models, and usage patterns for programmatic access, matching the integrations & coding patterns sub-skill. |
 | [AKS monitoring data reference](https://learn.microsoft.com/en-us/azure/aks/monitor-aks-reference) | configuration | 0.78 | A monitoring data reference for AKS in Azure Monitor typically includes detailed tables of metrics, logs, and dimensions that are specific to AKS (for example, metric names, categories, units, and field schemas). These product-specific data schemas and parameter names are not generally known from training and map directly to configuration of monitoring and alerting. This aligns best with the configuration sub-skill, as it documents concrete monitoring fields and options rather than conceptual guidance. |
+| [AKS service permissions reference](https://learn.microsoft.com/en-us/azure/aks/aks-service-permissions) | security | 0.78 | The page is a reference for AKS service permissions, detailing which Azure resources and RBAC roles/permissions are required by the identity that creates the cluster, the cluster identity at runtime, and node access. It focuses on product-specific security configuration and role requirements (RBAC roles and scopes) rather than conceptual guidance, matching the security sub-skill definition. |
 | [Abort long running operations](https://learn.microsoft.com/en-us/azure/aks/manage-abort-operations) | troubleshooting | 0.78 | The article provides product-specific operational troubleshooting guidance for AKS long-running resource operations (create, upgrade, scale). It uses Azure CLI commands like `az aks operation show-latest` and `az aks operation abort` tied to AKS-managed clusters/node pools, explaining how to diagnose operation state and abort stuck operations. This is symptom → action guidance specific to AKS resource operations, not generic Kubernetes knowledge. |
 | [Advanced application routing add-on configurations (NGINX)](https://learn.microsoft.com/en-us/azure/aks/app-routing-nginx-configuration) | configuration | 0.78 | Advanced, product-specific configuration of multiple ingress controllers and NGINX ingress annotations for the AKS application routing add-on; includes concrete annotation names, supported options, and AKS-specific behaviors that go beyond generic NGINX knowledge. |
 | [Automatically upgrade an AKS cluster](https://learn.microsoft.com/en-us/azure/aks/auto-upgrade-cluster) | limits-quotas | 0.78 | The page includes specific platform-initiated upgrade behavior and timing, such as the 60‑day platform support grace period before forced upgrades and how those upgrades ignore maintenance windows and Pod Disruption Budgets. These are concrete, numeric constraints and behaviors that function as operational limits on version support, matching limits-quotas more than other categories. |
@@ -263,6 +203,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Deployment and cluster reliability best practices](https://learn.microsoft.com/en-us/azure/aks/best-practices-app-cluster-reliability) | best-practices | 0.78 | The page focuses on AKS-specific deployment and cluster reliability guidance. These are concrete DO/DON'T recommendations tailored to AKS Automatic and AKS Standard modes, including product-specific behaviors and configuration guidance that go beyond generic Kubernetes best practices. While the summary doesn’t show exact numbers, AKS reliability tuning details are typically implementation-specific and not broadly known from training, fitting the best-practices sub-skill. |
 | [Disable local cluster admin accounts](https://learn.microsoft.com/en-us/azure/aks/local-accounts) | security | 0.78 | Operational, product-specific security guidance for enabling/disabling non-auditable local accounts and re-enabling them; includes AKS-specific commands/flags and behavior not obvious from general Kubernetes knowledge. |
 | [Enhanced MFA implementation](https://learn.microsoft.com/en-us/azure/aks/pci-enhanced-mfa-implementation) | security | 0.78 | PCI-focused MFA implementation details for AKS admin and CDE access, with AKS/Azure-specific security configuration patterns. |
+| [FIPS-compliant node pools](https://learn.microsoft.com/en-us/azure/aks/enable-fips-nodes) | security | 0.78 | The page describes how to enable FIPS 140-3 for AKS Linux and Windows node pools, including product-specific security behavior (FIPS-enabled OS images, cryptographic modules usage, FedRAMP-related compliance context). It focuses on concrete security configuration steps and AKS-specific implications rather than generic FIPS theory, which qualifies as expert, product-specific security configuration guidance. |
 | [Kubernetes migration rollback strategies](https://learn.microsoft.com/en-us/azure/aks/kubernetes-migration-rollback-strategies) | best-practices | 0.78 | The page provides AKS-specific rollback patterns for traffic, application, data, and infrastructure layers, with concrete command snippets and operational guidance tailored to Kubernetes migrations on AKS. This is actionable, product-specific guidance (how to structure rollback playbooks, how to handle traffic cutover and data sync) rather than generic theory, fitting the best-practices category. |
 | [Network security](https://learn.microsoft.com/en-us/azure/aks/pci-network) | security | 0.78 | Network security guidance for AKS under PCI DSS with specific topology (hub-spoke) and segmentation considerations; security-focused and AKS-specific. |
 | [Resource management best practices](https://learn.microsoft.com/en-us/azure/aks/developer-best-practices-resource-management) | best-practices | 0.78 | Developer best practices for AKS resource management with concrete recommendations on deployment patterns and resource usage specific to AKS. |
@@ -308,7 +249,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Provision Azure NetApp Files dual-protocol volumes for AKS](https://learn.microsoft.com/en-us/azure/aks/azure-netapp-files-dual-protocol) | configuration | 0.75 | Shows dual-protocol (NFS/SMB) volume configuration details and constraints for AKS, including specific fields and options. |
 | [Rearchitect for AKS](https://learn.microsoft.com/en-us/azure/aks/eks-edw-rearchitect) | architecture-patterns | 0.75 | Covers how to modify the EDW workflow architecture to run on AKS with KEDA and Karpenter; product-specific pattern mapping and trade-offs. |
 | [Rearchitect for AKS](https://learn.microsoft.com/en-us/azure/aks/eks-web-rearchitect) | architecture-patterns | 0.75 | Details architectural modifications to move an AWS EKS web app with AWS WAF to AKS with Azure WAF and Application Gateway for Containers; product-specific pattern guidance. |
-| [Subscribe to AKS security bulletins](https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview) | troubleshooting | 0.75 | Security bulletin overview that aggregates vulnerability updates and troubleshooting guides for AKS components; likely references specific CVEs, issues, and resolution steps, which are product-specific troubleshooting/security information. |
 | [Telemetry API](https://learn.microsoft.com/en-us/azure/aks/istio-telemetry) | configuration | 0.75 | Describes how to use MeshConfig and Telemetry API v1 for the add-on, including supported options and scopes, which are detailed configuration parameters. |
 | [Update key vault mode](https://learn.microsoft.com/en-us/azure/aks/update-kms-key-vault) | configuration | 0.75 | Focused on changing Key Vault mode for AKS KMS etcd encryption; likely includes specific configuration flags, API/CLI parameters, and allowed mode values (public/private) that are product-specific configuration details. |
 | [Use Grace-Blackwell GPUs with managed GPU nodes](https://learn.microsoft.com/en-us/azure/aks/use-grace-blackwell-series-gpus) | configuration | 0.75 | Shows how AKS manages GPU software, cross-node NVLink, and RDMA networking, and how applications use DRA and RDMA devices. This is detailed configuration of GPU and networking components specific to AKS Grace-Blackwell nodes. |
@@ -337,6 +277,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Deploy PostgreSQL](https://learn.microsoft.com/en-us/azure/aks/deploy-postgresql-ha) | configuration | 0.72 | Deployment article using CloudNativePG; likely includes CRD specs, storage and replica settings, and AKS-specific YAML configuration. |
 | [Detecting and managing resource drift](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-drift) | best-practices | 0.72 | Explains how authorized changes on member clusters cause drift and how the applyStrategy property controls detection and remediation of that drift for ResourcePlacement/ClusterResourcePlacement. This is detailed, product-specific behavior and guidance on avoiding outages due to drift, aligning with best-practices. |
 | [Fleet-scale GitOps](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-gitops-fleet-scale) | architecture-patterns | 0.72 | Describes product-specific GitOps architecture patterns using Fleet Manager as a Kubernetes-native CDN for deployments, including when to use hub-cluster GitOps and how to scale across many clusters. Content focuses on architecture choices and trade-offs unique to Fleet Manager rather than generic GitOps concepts. |
+| [Mixed strategy MIG](https://learn.microsoft.com/en-us/azure/aks/mixed-gpu-multi-instance) | configuration | 0.72 | The page describes how to configure mixed multi-instance GPU (MIG) strategies on AKS, including product-specific settings for GPU partitioning and Kubernetes extended resources. While the summary doesn't show exact numeric limits, MIG configuration for AKS involves specific resource names and node pool settings that are unique to AKS and not generally known from training. This fits best under configuration rather than generic tutorial content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/aks/certificate-rotation) | security | 0.72 | Contains AKS-specific details on certificate rotation behavior, including product timelines, feature flags/tags (such as aks-disable-kubelet-serving-certificate-rotation), and how rotation affects control plane and node components. These are product-specific security configuration details that an LLM is unlikely to know from training and map to security-focused configuration of certificates. |
 | [Proactive monitoring best practices](https://learn.microsoft.com/en-us/azure/aks/best-practices-monitoring-proactive) | best-practices | 0.72 | Explicit best-practices article with recommended key signals and proactive monitoring patterns specific to AKS; likely includes concrete metric names and thresholds. |
 | [Secure application routing Gateway API ingress traffic](https://learn.microsoft.com/en-us/azure/aks/app-routing-gateway-api-tls) | configuration | 0.72 | The article describes detailed, product-specific configuration steps for securing ingress traffic using the AKS application routing Gateway API, Azure Key Vault, and the Secrets Store CSI Driver. It involves authoring a SecretProviderClass, mounting the AKV provider via a sample pod, and referencing the resulting Kubernetes Secret in Gateway listener certificateRefs. These are concrete configuration objects and parameters unique to AKS and its Gateway API implementation, going beyond generic TLS or Kubernetes knowledge. |
@@ -445,7 +386,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [KMS observability](https://learn.microsoft.com/en-us/azure/aks/kms-observability) | troubleshooting | 0.70 | Observability article for AKS KMS etcd encryption; likely includes specific metrics, log locations, and diagnostic patterns for KMS-related issues, which are product-specific troubleshooting guidance. |
 | [Kubernetes Event-driven Autoscaler (KEDA) integrations](https://learn.microsoft.com/en-us/azure/aks/keda-integrations) | integrations | 0.70 | Describes KEDA integrations with Azure and open-source projects; expected to list specific scalers, configuration parameters, and integration patterns unique to AKS KEDA add-on. |
 | [List available VM SKUs for cluster nodes](https://learn.microsoft.com/en-us/azure/aks/aks-list-skus) | configuration | 0.70 | Page documents the az aks list-vm-skus command and its parameters for AKS, including product-specific CLI options and usage patterns to retrieve region-specific VM SKUs. This is configuration/integration-level detail about how to query supported SKUs for AKS clusters, which is not purely conceptual and includes concrete command syntax and options. |
-| [Manage SSH access to nodes](https://learn.microsoft.com/en-us/azure/aks/manage-ssh-node-access) | configuration | 0.70 | The page describes specific AKS configuration options for enabling and managing SSH access on cluster nodes and node pools, including how to set and update SSH keys during deployment and later. These are product-specific configuration details rather than generic SSH usage, matching the configuration sub-skill. |
+| [Manage SSH access to nodes](https://learn.microsoft.com/en-us/azure/aks/manage-ssh-node-access) | configuration | 0.70 | The article describes concrete ways to configure SSH access on AKS cluster nodes, including supported configuration options and SSH key management. This is product-specific configuration guidance for AKS node access rather than generic SSH usage, aligning with the configuration sub-skill type. |
 | [Managed identities overview](https://learn.microsoft.com/en-us/azure/aks/managed-identity-overview) | security | 0.70 | The page explains AKS-specific behavior of system-assigned, user-assigned, and kubelet managed identities, including how they are used for cluster-to-Azure operations and role assignments. While partly an overview, it contains AKS-specific identity patterns and configuration nuances that qualify as product-focused security/identity guidance. |
 | [Migrate between AKS Automatic and Base clusters](https://learn.microsoft.com/en-us/azure/aks/automatic/aks-automatic-sku-migration) | deployment | 0.70 | Migration between AKS Automatic managed system node pools and AKS Standard is a product-specific migration/deployment scenario. Such guidance typically includes exact prerequisites, supported/unsupported configurations, and ordered steps unique to AKS SKUs, which are not generic knowledge. This aligns with deployment/migration decision and execution patterns rather than generic tutorials. |
 | [Migrate from Cluster Autoscaler to NAP](https://learn.microsoft.com/en-us/azure/aks/migrate-from-autoscaler-to-node-auto-provisioning) | deployment | 0.70 | Migration guidance between cluster autoscaler and node auto-provisioning in AKS typically includes AKS-specific requirements, sequencing constraints, and configuration steps unique to this feature (for example, how and when to disable the old autoscaler, enable NAP, and handle workloads during the transition). These are product-specific deployment/migration details that go beyond generic Kubernetes autoscaling knowledge. |
@@ -458,7 +399,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Migrate nodes to ACL](https://learn.microsoft.com/en-us/azure/aks/migrate-nodes-azure-container-linux) | decision-making | 0.70 | The article covers methods to migrate existing AKS node pools to Azure Container Linux and explicitly calls out considerations and limitations. These constraints and method options help users decide how and whether to migrate, including product-specific limitations, which fits the decision-making category around migration paths. |
 | [Migrate preview instances to supported instances](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-migrate-preview-to-ga-fleets) | troubleshooting | 0.70 | Helps detect instances affected by CRD API changes and migrate; includes specific API versions and mappings, used to resolve compatibility issues. |
 | [Migration from open source Istio](https://learn.microsoft.com/en-us/azure/aks/migration-from-open-source-istio-to-addon) | decision-making | 0.70 | Provides a recommended migration strategy (canary cluster migration) with concrete steps and trade-offs for moving from OSS Istio to the managed add-on. |
-| [Mixed strategy MIG](https://learn.microsoft.com/en-us/azure/aks/mixed-gpu-multi-instance) | configuration | 0.70 | Describes enabling mixed MIG strategy, mapping workloads with different GPU needs to partitions via Kubernetes extended resources. This is detailed, product-specific configuration of MIG behavior on AKS. |
 | [Monitor with Percona Monitoring and Management](https://learn.microsoft.com/en-us/azure/aks/monitor-aks-mongodb) | configuration | 0.70 | Monitoring setup using Percona Monitoring and Management; likely includes exporter configuration, metric names, and integration details specific to AKS+MongoDB. |
 | [Move a persistent volume between clusters](https://learn.microsoft.com/en-us/azure/aks/csi-disk-move-subscriptions) | deployment | 0.70 | Stepwise procedure for safely moving Azure Disk-backed PVs across AKS clusters/subscriptions, including ordering and AKS-specific operations, is specialized operational knowledge. |
 | [Multi-cluster Services with layer 4 load balancing](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/l4-load-balancing) | configuration | 0.70 | Page provides step-by-step, product-specific configuration for Azure Kubernetes Fleet Manager multi-cluster Layer 4 load balancing, including required resource definitions, annotations, and settings unique to Fleet and AKS networking. This is concrete configuration knowledge rather than generic concepts. |
@@ -517,6 +457,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Stateful workload upgrade patterns](https://learn.microsoft.com/en-us/azure/aks/stateful-workload-upgrades) | architecture-patterns | 0.70 | The article provides product-specific upgrade patterns for PostgreSQL, Redis Cluster, and MongoDB running on AKS during node pool rolling upgrades. It focuses on how and when to coordinate database availability with AKS upgrade behavior, including topology- and replication-mode-specific procedures. This is architecture/pattern guidance unique to AKS stateful workloads rather than generic Kubernetes concepts. |
 | [Stop cluster upgrades on API breaking changes](https://learn.microsoft.com/en-us/azure/aks/stop-cluster-upgrade-api-breaking-changes) | best-practices | 0.70 | The page explains how AKS detects deprecated Kubernetes API usage, blocks upgrades, and how to remediate or bypass validation. It likely includes specific behaviors, flags, and remediation steps tied to AKS upgrade validation, which are product-specific gotchas and actionable recommendations, fitting best-practices with expert troubleshooting-like guidance. |
 | [Stop/deallocate nodes with Scale-down Mode](https://learn.microsoft.com/en-us/azure/aks/scale-down-mode) | configuration | 0.70 | Feature-specific AKS guidance on choosing delete vs deallocate behavior when scaling down, including configuration flags and behavior details that are product-specific rather than generic Kubernetes knowledge. |
+| [Subscribe to AKS security bulletins](https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview) | troubleshooting | 0.70 | The overview page aggregates AKS security/vulnerability updates and troubleshooting guides for AKS components. These bulletins typically include specific vulnerabilities, affected components, and remediation steps, which are product-specific symptom→cause→solution information. Even though the summary is high-level, the page’s purpose and linked content are focused on troubleshooting security issues in AKS. |
 | [Support options for AKS](https://learn.microsoft.com/en-us/azure/aks/aks-support-help) | troubleshooting | 0.70 | Central troubleshooting article likely maps common AKS issues and error conditions to diagnostic steps and solutions, including product-specific commands and guidance. |
 | [Support policies](https://learn.microsoft.com/en-us/azure/aks/support-policies) | limits-quotas | 0.70 | Support policy pages for AKS typically include explicit technical limitations (for example, supported Kubernetes versions, support windows, constraints on node management, preview feature restrictions). These are product-specific limits and constraints that guide what is supported, aligning best with limits-quotas. While some content is conceptual, the policy and limitation details constitute expert knowledge. |
 | [Targeted risk analysis](https://learn.microsoft.com/en-us/azure/aks/pci-targeted-risk-analysis) | decision-making | 0.70 | Guides how to perform and document targeted risk analysis for AKS under PCI DSS, supporting structured decision-making on controls. |
@@ -551,7 +492,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Use a static IP address and DNS label](https://learn.microsoft.com/en-us/azure/aks/static-ip) | configuration | 0.70 | Describes how to create and bind a static public IP to AKS load balancer services; likely includes Azure resource property names, annotations, and configuration steps specific to AKS. |
 | [Use a user-assigned managed identity](https://learn.microsoft.com/en-us/azure/aks/user-assigned-managed-identity) | security | 0.70 | Page covers enabling a user-assigned managed identity on new or existing AKS clusters, retrieving its principal ID, and assigning roles. These are concrete, product-specific identity and access configuration steps for AKS, matching the security sub-skill criteria around RBAC and authentication configuration. |
 | [Use an HTTP proxy](https://learn.microsoft.com/en-us/azure/aks/http-proxy) | configuration | 0.70 | Configuring AKS nodes to use an HTTP proxy for outbound access usually involves specific environment variables, bootstrap parameters, and possibly node/cluster configuration fields unique to AKS. These are concrete configuration settings and patterns that go beyond generic proxy usage and thus count as expert configuration knowledge. |
-| [Use annotations to distribute resources](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-annotation-based) | configuration | 0.70 | Describes using a specific Kubernetes annotation to drive placement policies in Fleet Manager, referencing the KubeFleet placement policy API and alpha-level feature behavior. This is product-specific configuration knowledge about how annotations map to placement policies, beyond generic Kubernetes annotation usage. |
 | [Use dynamic resource allocation (DRA) for GPUs](https://learn.microsoft.com/en-us/azure/aks/managed-dra-for-gpus) | configuration | 0.70 | A how-to article on using Kubernetes DRA for NVIDIA GPUs in AKS will contain AKS-specific resource claim patterns, CRD names, field values, and configuration examples (for example, device classes, claim parameters, and AKS-managed GPU node pool settings). These are concrete configuration details and code patterns unique to AKS GPU DRA, not just conceptual guidance. |
 | [Use eTags for Concurrency Control](https://learn.microsoft.com/en-us/azure/aks/use-etags) | configuration | 0.70 | Explains AKS control-plane behavior with eTags, including request/response patterns and failure semantics when tags mismatch, which are specific to AKS management APIs. |
 | [Use full caching mode for ephemeral OS disks](https://learn.microsoft.com/en-us/azure/aks/full-cache-ephemeral-os-disk) | configuration | 0.70 | Page is a how-to for enabling a specific AKS feature (full caching for ephemeral OS disks) and will include AKS- and VM-specific configuration flags/parameters (e.g., node pool settings, disk options) that are product-specific and not generally known. It is not primarily about limits, troubleshooting, or architecture patterns. |
@@ -622,7 +562,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Deploy and test GitHub Actions](https://learn.microsoft.com/en-us/azure/aks/github-actions-azure-files-deploy-test) | deployment | 0.65 | Scenario-specific deployment of self-hosted GitHub Actions on AKS with Azure Files; includes AKS- and storage-specific configuration details beyond generic CI/CD knowledge. |
 | [Deploy to Azure](https://learn.microsoft.com/en-us/azure/aks/eks-web-deploy) | deployment | 0.65 | Walks through deploying the Yelb application to an AKS cluster created earlier; includes Azure-specific deployment steps beyond generic Kubernetes commands. |
 | [Deploy with default policy](https://learn.microsoft.com/en-us/azure/aks/deploy-confidential-containers-default-policy) | deployment | 0.65 | CLI-based deployment of confidential containers generally includes AKS-specific flags, required node pool settings, and constraints (such as supported OS images and preview requirements). These are product-specific deployment details not captured by generic knowledge. |
-| [FIPS-compliant node pools](https://learn.microsoft.com/en-us/azure/aks/enable-fips-nodes) | configuration | 0.65 | Explains enabling FIPS 140-3 for AKS node pools; likely includes AKS-specific configuration options, supported OS/node types, and flags required to turn on FIPS, which are concrete configuration details. |
 | [Fine-tune an AI model for inferencing](https://learn.microsoft.com/en-us/azure/aks/ai-toolchain-operator-fine-tune) | integrations | 0.65 | Shows how to fine-tune and deploy language model inference workloads using the AI toolchain operator; this typically involves operator-specific CRDs, parameters, and workflows that constitute product-specific integration patterns. |
 | [GPU profiling FAQ](https://learn.microsoft.com/en-us/azure/aks/gpu-profiling-faq) | limits-quotas | 0.65 | A GPU profiling FAQ for AKS that mentions 'GPU bridge limitations' and 'profile storage' typically includes concrete constraints such as maximum supported GPUs, supported/unsupported scenarios, retention or size limits for stored profiles, and integration-specific constraints. These are service-specific numeric or capability limits that fit the limits-quotas category. |
 | [IP address planning](https://learn.microsoft.com/en-us/azure/aks/concepts-network-ip-address-planning) | decision-making | 0.65 | The article gives concrete guidance on IP address planning for AKS clusters, including how to size address spaces for nodes and pods and how to choose ranges for different CNI options. This is used to make design decisions about cluster networking and capacity, aligning with decision-making rather than just conceptual networking content. |
@@ -659,7 +598,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Upgrades](https://learn.microsoft.com/en-us/azure/aks/istio-upgrade) | deployment | 0.65 | Upgrade guidance for a managed add-on usually includes supported revision paths, constraints, and timing/behavior unique to AKS. |
 | [Use Azure Policy to enforce AKS cluster enrollment](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-use-policy-to-add-clusters-to-fleet) | configuration | 0.65 | Uses built-in Fleet Manager policies; likely includes policy definitions/parameters and assignment details, which are configuration-centric. |
 | [Use Bicep template](https://learn.microsoft.com/en-us/azure/aks/open-service-mesh-deploy-addon-bicep) | deployment | 0.65 | Bicep deployment article includes resource types, properties, and constraints specific to the OSM add-on on AKS. |
-| [Use instance-level public IP addresses](https://learn.microsoft.com/en-us/azure/aks/use-node-public-ips) | configuration | 0.65 | Describes how to attach and manage instance-level public IPs for AKS node pools; likely includes specific CLI/ARM parameters, setting names, and constraints for node public IP configuration, which are product-specific configuration details. |
 | [Use managed namespaces](https://learn.microsoft.com/en-us/azure/aks/managed-namespaces) | configuration | 0.65 | Step-by-step guide for managed namespaces; likely includes AKS-specific resource definitions, quota settings, and access control configuration fields. |
 | [Use staged rollouts to control resource placements](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-staged-update-run) | deployment | 0.65 | Describes executing staged update runs, including sequencing, wait times, approval gates, and rollback behavior for multi-cluster deployments, which are product-specific deployment patterns and constraints. |
 | [Use virtual nodes](https://learn.microsoft.com/en-us/azure/aks/virtual-nodes) | configuration | 0.65 | Describes how to create and configure AKS clusters with virtual nodes, including specific AKS/ACI parameters, cluster extension settings, and possibly constraints. These are product-specific configuration details beyond generic Kubernetes knowledge. |
@@ -784,7 +722,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Security overview](https://learn.microsoft.com/en-us/azure/aks/concepts-security) | 0.30 | High-level security concepts for AKS (identity, network, workload protection, defaults) without clear indication of detailed RBAC roles, config parameters, or numeric limits; appears to be a conceptual overview rather than a configuration, security, or best-practices deep dive. |
 | [Service meshes overview](https://learn.microsoft.com/en-us/azure/aks/servicemesh-about) | 0.30 | Conceptual overview of service meshes and capabilities; lacks product-specific numeric thresholds, configs, or error mappings. |
 | [Stop and start an AKS cluster](https://learn.microsoft.com/en-us/azure/aks/start-stop-cluster) | 0.30 | Page appears to be a how-to guide for stopping and starting AKS clusters (e.g., scaling node pools to zero vs. using stop/start). It likely focuses on operational steps and cost optimization concepts rather than detailed limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices with quantified trade-offs. No clear evidence from the summary that it includes specific numeric limits, RBAC role lists, or other expert-only configuration details. |
-| [Support policy](https://learn.microsoft.com/en-us/azure/aks/istio-support-policy) | 0.30 | A support policy page for an Istio-based service mesh add-on is primarily policy/contractual information (support boundaries, lifecycle, what is or isn’t supported). It does not clearly map to limits, configuration, troubleshooting, or other technical sub-skills as defined, and is unlikely to contain the kind of numeric limits, config matrices, or error mappings required for expert-knowledge classification. |
 | [Upgrade FAQ](https://learn.microsoft.com/en-us/azure/aks/upgrade-aks-faq) | 0.30 | An FAQ about AKS upgrades is likely to be a mix of conceptual and procedural Q&A. From the summary alone, there is no clear evidence of detailed limits, configuration tables, or specific error codes; it appears more like general guidance and explanations rather than structured expert knowledge as defined. |
 | [Upgrade concepts](https://learn.microsoft.com/en-us/azure/aks/upgrade-conceptual) | 0.30 | Describes how AKS performs rolling upgrades and differences between AKS Automatic and Standard, but the summary suggests a conceptual explanation of upgrade behavior and recommendations. It doesn't show specific numeric limits, configuration parameter tables, or error-code-based troubleshooting. |
 | [Use AI with AKS desktop](https://learn.microsoft.com/en-us/azure/aks/aks-desktop-deploy-ai-assistant) | 0.30 | Describes the AI-powered troubleshooting assistant conceptually (capabilities, integration with GitHub Copilot) but does not expose concrete error-code mappings, diagnostic commands, or configuration parameter tables. |
@@ -794,6 +731,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Use Bicep](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-resources-bicep) | 0.30 | Bicep quickstart; shows how to deploy but not deep configuration matrices, limits, or troubleshooting mappings. |
 | [Use Terraform](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-resources-terraform) | 0.30 | Terraform quickstart; example-focused, not a comprehensive configuration or limits reference. |
 | [Use an ARM template](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-resources-arm-template) | 0.30 | ARM template quickstart; focuses on example deployment, not exhaustive parameter tables or product-specific constraints. |
+| [Use instance-level public IP addresses](https://learn.microsoft.com/en-us/azure/aks/use-node-public-ips) | 0.30 | Page is a scenario/tutorial on assigning instance-level public IPs to AKS nodes. From the summary, it describes creating a resource group, an AKS cluster, and attaching public IPs, but does not indicate presence of configuration parameter tables, limits/quotas, error codes, or tier-specific constraints. It appears to be procedural guidance rather than detailed expert configuration, limits, or troubleshooting content. |
 | [Use network policies in the Azure portal](https://learn.microsoft.com/en-us/azure/aks/use-network-policies-in-the-azure-portal) | 0.30 | Portal how-to for creating network policies; primarily step-by-step UI guidance without detailed product-specific config tables or nuanced patterns. |
 | [Use the Azure CLI](https://learn.microsoft.com/en-us/azure/aks/open-service-mesh-deploy-addon-az-cli) | 0.30 | Primarily a step-by-step tutorial for installing the OSM add-on via Azure CLI. It does not emphasize configuration parameter tables, limits, security roles, or troubleshooting mappings with error codes; instead it focuses on basic deployment commands that are largely generic and not deeply product-specific expert knowledge. |
 | [Use the Azure Developer CLI](https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-azd) | 0.30 | Quickstart for deploying AKS via Azure Developer CLI; uses defaults and focuses on workflow, not expert configuration or decision guidance. |
@@ -856,6 +794,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Safe multi-cluster upgrades](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-update-orchestration) | 0.20 | Describes concepts for multi-cluster update runs (stages, groups, strategies) and auto-upgrade profiles; appears conceptual orchestration guidance without specific numeric limits, configuration tables, or error codes. |
 | [Start and stop node pools](https://learn.microsoft.com/en-us/azure/aks/start-stop-nodepools) | 0.20 | The page is a how-to guide for stopping and starting AKS node pools using Azure CLI. Based on the summary, it focuses on operational steps and cost optimization, without mentioning specific numerical limits, quotas, configuration parameter tables, error codes, or tier-specific constraints. It doesn't match any of the expert-knowledge sub-skill criteria. |
 | [Storage concepts](https://learn.microsoft.com/en-us/azure/aks/concepts-storage) | 0.20 | Appears to be a conceptual overview of storage options in AKS (volumes, persistent volumes, storage classes, claims, distributed caching) without clear indication of specific numeric limits, configuration tables, or product-specific error codes. Likely high-level guidance LLM already knows. |
+| [Support policy](https://learn.microsoft.com/en-us/azure/aks/istio-support-policy) | 0.20 | Support policy content describes support boundaries and lifecycle, but does not include product-specific limits, configuration parameters, error codes, or decision matrices with quantified criteria. It is primarily policy/overview rather than technical expert knowledge as defined by the sub-skill types. |
 | [Sustainable software engineering best practices](https://learn.microsoft.com/en-us/azure/aks/concepts-sustainable-software-engineering) | 0.20 | Conceptual sustainability principles and high-level guidance; lacks concrete AKS-specific configuration values, limits, or patterns. |
 | [Update Kubernetes and node images](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/update-orchestration) | 0.20 | Described as a how-to for orchestrating updates using update runs. From the summary, it looks like a procedural/tutorial-style guide without explicit limits, configuration parameter tables, or error-code mappings. Likely general usage instructions rather than expert-level reference details. |
 | [Use Azure PowerShell](https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-powershell) | 0.20 | Quickstart tutorial showing how to deploy an AKS cluster and sample app with default settings using PowerShell; it does not list limits/quotas, configuration matrices, error codes, or product-specific decision criteria. The content is procedural, not expert reference material. |
@@ -866,7 +805,6 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Use the Azure CLI](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-and-members) | 0.20 | Quickstart focuses on creating Fleet Manager and joining clusters via Azure CLI with step-by-step commands, but does not expose detailed limits, configuration parameter tables, error-code-based troubleshooting, or product-specific best-practice guidance beyond generic tutorial content. |
 | [Use the Azure portal](https://learn.microsoft.com/en-us/azure/aks/learn/quick-windows-container-deploy-portal) | 0.20 | Portal-based quickstart for creating an AKS cluster and deploying a Windows Server container; primarily a guided walkthrough without expert-only configuration details, limits, or decision matrices. |
 | [Use the Azure portal](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-create-fleet-and-members-portal) | 0.20 | Quickstart for creating Fleet Manager and joining clusters via portal; primarily step-by-step tutorial without evidence of detailed limits, configuration tables, or product-specific patterns beyond generic portal usage. |
-| [Using member cluster labels](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-member-cluster-labels) | 0.20 | Explains how member cluster labels work conceptually and how to use them; summary does not show detailed label schemas, reserved keys, or configuration tables that would count as expert configuration knowledge. |
 | [Vertical Pod Autoscaler overview](https://learn.microsoft.com/en-us/azure/aks/vertical-pod-autoscaler) | 0.20 | Summary indicates a conceptual overview of Vertical Pod Autoscaler and AKS Automatic vs Standard, without clear evidence of numeric limits, detailed config tables, or error/symptom mappings. Likely high-level guidance rather than expert-only specifics. |
 | [Vulnerability management overview](https://learn.microsoft.com/en-us/azure/aks/concepts-vulnerability-management) | 0.20 | Describes how Microsoft manages vulnerabilities and the shared responsibility model for AKS, likely a conceptual/security overview without specific RBAC roles, config parameters, or error-code-level troubleshooting details. |
 | [Workload identity overview](https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview) | 0.20 | Page is an overview of Microsoft Entra Workload ID on AKS and migration concepts. It doesn't include specific RBAC role names, configuration parameter tables, numeric limits, or detailed error/diagnostic mappings. Content is primarily conceptual rather than product-specific expert configuration or troubleshooting guidance. |
@@ -887,5 +825,7 @@ confusable_not_for: Not for Azure Container Apps (use azure-container-apps), Azu
 | [Monitor control plane metrics](https://learn.microsoft.com/en-us/azure/aks/control-plane-metrics-monitor) | - | Based on the summary, the page explains how to monitor AKS control plane metrics conceptually and via Azure Monitor, but it doesn't indicate the presence of detailed error codes, configuration tables, limits, or product-specific diagnostic mappings. It appears to be a usage/overview article rather than expert-knowledge content as defined. |
 | [Monitor kube-audit events](https://learn.microsoft.com/en-us/azure/aks/monitor-aks) | - | Duplicate of index 1: same monitoring overview content for AKS, without clear indication of detailed limits, configuration tables, or error-code-based troubleshooting. Treated as conceptual guidance rather than expert configuration. |
 | [Monitoring concepts and resources](https://learn.microsoft.com/en-us/azure/aks/monitor-aks) | - | General monitoring overview for AKS with how-to-enable guidance and service descriptions. From the summary, it doesn’t expose detailed configuration tables, limits, or error mappings; it’s primarily conceptual and integrative, not expert-level specifics. |
+| [Use annotations to distribute resources](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-annotation-based) | - | Describes annotation-based placement conceptually; no detailed configuration parameters, limits, error codes, or decision matrices specific enough to count as expert knowledge. |
 | [Use the Azure CLI](https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-cli) | - | Quickstart tutorial for deploying an AKS cluster and sample app using Azure CLI. Focuses on basic deployment steps, not on configuration matrices, limits, or product-specific expert patterns. |
+| [Using member cluster labels](https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-member-cluster-labels) | - | Conceptual overview of member cluster labels usage in Azure Kubernetes Fleet Manager without numeric limits, configuration tables, error codes, or product-specific parameter details. |
 | [Windows AKS customer stories](https://learn.microsoft.com/en-us/azure/aks/windows-aks-customer-stories) | - | Customer story/marketing-style content about how organizations use Windows containers on AKS; no detailed limits, configuration parameters, error codes, or decision matrices. |

@@ -1,13 +1,13 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   integrations: Using Bastion with AKS private clusters, VM scale sets, and native
     Windows/Linux clients, including RDP/SSH setup and file transfer workflows through
     Bastion.
   security: 'Configuring secure Azure Bastion access: Entra ID auth setup, NSG rule
     hardening, and applying security benchmark best practices for Bastion deployments.'
-  decision-making: Guidance on choosing and upgrading Bastion SKU tiers and using
-    IP-based Bastion connections across VNets, subscriptions, and environments.
+  decision-making: Guidance on choosing Bastion SKU tiers, safely upgrading them,
+    and using IP-based Bastion connections across VNets and hybrid environments.
   configuration: Configuring Bastion settings, auth (Kerberos), monitoring/metrics/logs,
     native client access, RDP/SSH Vision, session management/recording, and shareable
     links.
@@ -23,16 +23,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Bastion development including best practices,
   decision making, architecture & design patterns, limits & quotas, security, configuration,
   and integrations & coding patterns. Use when configuring Bastion for AKS/VM access,
-  Entra auth, native RDP/SSH, session recording, or hub-spoke VNets, and other Azure
+  Entra auth, Kerberos/RDP/SSH, session limits, or hub-spoke VNets, and other Azure
   Bastion related development tasks. Not for Azure Virtual Network (use azure-virtual-network),
-  Azure VPN Gateway (use azure-vpn-gateway), Azure Firewall (use azure-firewall),
-  Azure Web Application Firewall (use azure-web-application-firewall).
-use_when: Use when configuring Bastion for AKS/VM access, Entra auth, native RDP/SSH,
-  session recording, or hub-spoke VNets, and other Azure Bastion related development
+  Azure Virtual Network Manager (use azure-virtual-network-manager), Azure VPN Gateway
+  (use azure-vpn-gateway), Azure Firewall (use azure-firewall).
+use_when: Use when configuring Bastion for AKS/VM access, Entra auth, Kerberos/RDP/SSH,
+  session limits, or hub-spoke VNets, and other Azure Bastion related development
   tasks.
 confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), Azure
-  VPN Gateway (use azure-vpn-gateway), Azure Firewall (use azure-firewall), Azure
-  Web Application Firewall (use azure-web-application-firewall).
+  Virtual Network Manager (use azure-virtual-network-manager), Azure VPN Gateway (use
+  azure-vpn-gateway), Azure Firewall (use azure-firewall).
 ---
 # Azure Bastion Crawl Report
 
@@ -45,9 +45,9 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 - **Unclassified**: 16
 
 ### Incremental Update
-- **New Pages**: 1
+- **New Pages**: 0
 - **Updated Pages**: 1
-- **Unchanged**: 39
+- **Unchanged**: 40
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-bastion/azure-bastion.csv`
 
@@ -66,22 +66,18 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ## Changes
 
-### New Pages
-
-- [RDP/SSH Vision](https://learn.microsoft.com/en-us/azure/bastion/rdp-ssh-vision)
-
 ### Updated Pages
 
-- [Bastion configuration settings](https://learn.microsoft.com/en-us/azure/bastion/configuration-settings)
-  - Updated: 2026-08-12T22:14:00.000Z → 2026-11-17T19:39:00.000Z
+- [Bastion SKU comparison](https://learn.microsoft.com/en-us/azure/bastion/bastion-sku-comparison)
+  - Updated: 2026-03-17T17:17:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Bastion SKU comparison](https://learn.microsoft.com/en-us/azure/bastion/bastion-sku-comparison) | decision-making | 0.80 | SKU comparison pages for Azure services usually include feature/limit comparison tables and guidance on when to choose each tier; this directly supports tier/SKU selection with criteria and trade-offs, matching the decision-making category. |
 | [Secure Bastion](https://learn.microsoft.com/en-us/azure/bastion/secure-bastion) | security | 0.80 | Provides actionable security guidance aligned to Microsoft Cloud Security Benchmark; likely includes Bastion-specific security settings, RBAC roles, and configuration recommendations. |
 | [Work with NSGs](https://learn.microsoft.com/en-us/azure/bastion/bastion-nsg) | security | 0.80 | NSG configuration for Bastion necessarily involves specific inbound/outbound rules, ports, and possibly service tags that are product-specific security settings; this matches the security category with concrete configuration guidance. |
+| [Bastion SKU comparison](https://learn.microsoft.com/en-us/azure/bastion/bastion-sku-comparison) | decision-making | 0.78 | The page compares Azure Bastion Developer, Basic, Standard, and Premium SKUs to help users choose between tiers. Microsoft SKU comparison pages typically include feature matrices, constraints, and scenario-based recommendations (for example, which SKU to use for specific scale, connectivity, or security needs). This is product-specific decision guidance rather than a generic overview, matching the decision-making sub-skill criteria. |
 | [Bastion monitoring data reference](https://learn.microsoft.com/en-us/azure/bastion/monitor-bastion-reference) | configuration | 0.78 | The page is a monitoring data reference for Azure Bastion, listing specific Azure Monitor metrics, diagnostic log categories, and their fields. These are product-specific configuration/telemetry parameters (metric names, dimensions, log categories, schema fields) that an LLM is unlikely to fully know from training. It does not focus on limits, troubleshooting, or decision-making, but rather on the detailed configuration of what monitoring data is available and how it is structured. |
 | [Bastion configuration settings](https://learn.microsoft.com/en-us/azure/bastion/configuration-settings) | configuration | 0.75 | The page is explicitly about Azure Bastion configuration settings and discusses the available resources and settings. This aligns with product-specific configuration options (setting names, behaviors, and allowed values) that an LLM is unlikely to fully know from training. It’s not about limits, architecture, or deployment; it focuses on how Bastion can be configured. |
 | [Bastion and VNet peering](https://learn.microsoft.com/en-us/azure/bastion/vnet-peering) | architecture-patterns | 0.70 | Describes how a single Bastion host can serve peered VNets, a product-specific architecture pattern with deployment implications. |

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   security: 'Securing Event Grid: auth for publishers/handlers/MQTT, managed identities/RBAC,
     keys/SAS/JWT/webhooks, IP firewalls, private endpoints, TLS, network perimeters,
@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Servi
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 264
+- **Updated Pages**: 1
+- **Unchanged**: 265
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-event-grid/azure-event-grid.csv`
 
@@ -73,10 +73,8 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Servi
 
 ### Updated Pages
 
-- [Event Grid on Kubernetes documentation](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/)
-  - Updated: 2026-06-11T22:20:00Z → 2026-11-24T18:15:00Z
-- [Voice and video calling Events](https://learn.microsoft.com/en-us/azure/event-grid/communication-services-voice-video-events)
-  - Updated: 2025-06-04T05:14:00.000Z → 2026-11-17T20:56:00.000Z
+- [Event handlers](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/event-handlers)
+  - Updated: 2026-06-10T08:00:00.000Z → 2026-12-17T06:22:00.000Z
 
 ## Classified Pages
 
@@ -289,7 +287,6 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Servi
 | [Azure portal](https://learn.microsoft.com/en-us/azure/event-grid/mqtt-publish-and-subscribe-portal) | 0.30 | Quickstart for publishing/subscribing via portal; primarily step-by-step tutorial, not a reference of configuration parameters, limits, or troubleshooting mappings. |
 | [Create and manage namespaces](https://learn.microsoft.com/en-us/azure/event-grid/create-view-manage-namespaces) | 0.30 | Article describes how to create and manage Event Grid namespaces via the portal, including enabling MQTT and configuring throughput units, but the summary does not indicate detailed configuration parameter tables, numeric limits, or other expert-only specifics; likely a step-by-step portal tutorial. |
 | [Event handlers](https://learn.microsoft.com/en-us/azure/event-grid/event-handlers) | 0.30 | High-level overview of supported handlers; lacks detailed configuration parameters, limits, or error codes. |
-| [Event handlers](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/event-handlers) | 0.30 | Describes event handlers and destinations conceptually and how to configure subscriptions at a high level; no indication of detailed configuration parameter tables or limits. |
 | [Event schemas](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/event-schemas) | 0.30 | Explains supported event schemas (JSON, CloudEvents 1.0); schema support is largely standard and conceptual, without product-specific limits, config tables, or error mappings. |
 | [Filter events](https://learn.microsoft.com/en-us/azure/event-grid/how-to-filter-events) | 0.30 | Shows how to apply filters when creating Event Grid subscriptions using various tools, but is primarily a how-to tutorial without detailed configuration parameter tables, limits, or advanced product-specific patterns. |
 | [MQTT features support](https://learn.microsoft.com/en-us/azure/event-grid/mqtt-support) | 0.30 | Describes which MQTT versions and features are supported, but summary does not show detailed configuration parameters, limits, or decision matrices; appears to be a capability overview. |
@@ -353,3 +350,4 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Servi
 | [Terminology](https://learn.microsoft.com/en-us/azure/event-grid/mqtt-event-grid-namespace-terminology) | 0.10 | Terminology reference for Event Grid namespace MQTT (definitions of topics, clients, etc.). This is conceptual vocabulary, not detailed limits, configuration parameters, or decision matrices. |
 | [What is Event Grid?](https://learn.microsoft.com/en-us/azure/event-grid/overview) | 0.10 | High-level introduction to Azure Event Grid capabilities and scenarios without specific limits, configuration tables, error codes, or decision matrices. Primarily conceptual overview and marketing-style description, not expert operational details. |
 | [Event Grid on Kubernetes documentation](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/) | - | Landing/overview page for Event Grid on Kubernetes with Azure Arc; based on the description it introduces the capability and how to use it conceptually, without exposing specific limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. |
+| [Event handlers](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/event-handlers) | - | Appears to be a conceptual description of event handlers and destinations for Event Grid on Kubernetes and how to configure event subscriptions; no indication of numeric limits, detailed configuration tables, error-code-based troubleshooting, or other product-specific expert details. |

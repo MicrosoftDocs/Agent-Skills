@@ -1,9 +1,9 @@
 ---
 name: azure-architecture
-description: Expert guidance for designing Azure solutions using Azure Architecture. Covers reference architectures, solution ideas, design patterns, technology choices, architecture styles, best practices, anti-patterns, example workloads, and migration guides. Use when designing AKS microservices, SAP/mainframe integrations, RAG/ML workloads, hybrid networks, or AWS/GCP-to-Azure migrations, and other Azure Architecture related development tasks.
+description: Expert guidance for designing Azure solutions using Azure Architecture. Covers reference architectures, solution ideas, design patterns, technology choices, architecture styles, best practices, anti-patterns, example workloads, and migration guides. Use when designing AKS/microservices, SAP/mainframe migration, GenAI/RAG, hybrid/IoT, or mission-critical Azure workloads, and other Azure Architecture related development tasks.
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Architecture Skill
@@ -29,10 +29,10 @@ This skill requires **network access** to fetch documentation content:
 | Design Patterns | L131-L181 | Patterns for resilient, scalable, secure app design on Azure: messaging, transactions, routing, identity, caching, sharding, legacy migration, and distributed systems best practices. |
 | Technology Choices | L182-L216 | Guides for choosing Azure/Fabric services (AI/ML, data, analytics, storage, compute, containers, networking, messaging, search) and matching technologies to workload and deployment needs. |
 | Architecture Styles | L217-L228 | Guidance on Azure architecture styles (big compute, big data, event-driven, microservices, N-tier, web-queue-worker) and how to design, choose, and implement them for cloud solutions. |
-| Best Practices | L229-L287 | Best-practice patterns for Azure apps: generative AI/RAG, REST APIs, autoscaling, multitenancy, networking, AKS, Event Hubs, Functions, DR, monitoring, security, and cost management. |
-| Anti-patterns | L288-L302 | Diagnosing and fixing common cloud performance anti-patterns (busy tiers, chatty I/O, no caching, noisy neighbors, retry storms, sync I/O) and applying scalable Azure design practices. |
-| Example Workloads | L303-L388 | End-to-end reference architectures and implementation guides for real-world Azure workloads (data, apps, IoT, hybrid, mainframe, SAP, security, networking, and Microsoft Fabric). |
-| Migration Guides | L389-L419 | Guides for mapping AWS/GCP services to Azure, comparing EKS vs AKS, and step‑by‑step migration of Kubernetes, Oracle, Kafka, identity, networking, and security to Azure. |
+| Best Practices | L229-L290 | Best-practice patterns for Azure solutions: GenAI/RAG, REST APIs, autoscaling, caching, multitenancy, AKS ops, networking, DR, security, monitoring, and Event Hubs/Functions integration. |
+| Anti-patterns | L291-L305 | Diagnosing and fixing common cloud performance anti-patterns (busy tiers, chatty I/O, no caching, noisy neighbors, retry storms, sync I/O) and applying scalable Azure design practices. |
+| Example Workloads | L306-L392 | End-to-end reference architectures and implementation guides for real-world Azure workloads: data platforms, caching, AKS, hybrid/IoT, mainframe/SAP migrations, security, BCDR, and observability. |
+| Migration Guides | L393-L423 | Guides for mapping AWS/Google Cloud services to Azure, comparing AKS/EKS, and planning migrations of Kubernetes, Oracle, Kafka, and security setups to Azure. |
 
 ### Reference Architectures
 | Topic | URL |
@@ -276,6 +276,9 @@ This skill requires **network access** to fetch documentation content:
 | Monitor and triage AKS workload deployments | https://learn.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-deployment |
 | Use top-down triage practices for AKS operations | https://learn.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-practices |
 | Apply day-2 operations practices for AKS clusters | https://learn.microsoft.com/en-us/azure/architecture/operator-guides/aks/day-2-operations-guide |
+| Plan multiregion encryption key management with Key Vault and HSM | https://learn.microsoft.com/en-us/azure/architecture/security/multiregion-keys |
+| Design multiregion secrets and certificate management with Key Vault | https://learn.microsoft.com/en-us/azure/architecture/security/multiregion-secrets-certificates |
+| Validate multiregion recovery requirements for customer-managed keys | https://learn.microsoft.com/en-us/azure/architecture/security/multiregion-service-requirements |
 | Optimize Azure Functions with Event Hubs integration | https://learn.microsoft.com/en-us/azure/architecture/serverless/event-hubs-functions/event-hubs-functions |
 | Monitor Azure Functions and Event Hubs topologies | https://learn.microsoft.com/en-us/azure/architecture/serverless/event-hubs-functions/observability |
 | Optimize Event Hubs-triggered Azure Functions performance | https://learn.microsoft.com/en-us/azure/architecture/serverless/event-hubs-functions/performance-scale |
@@ -366,6 +369,7 @@ This skill requires **network access** to fetch documentation content:
 | Reengineer mainframe batch applications on Azure | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/mainframe/reengineer-mainframe-batch-apps-azure |
 | Rehost IMS databases and data communications on Azure | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/mainframe/rehost-ims-raincode-imsql |
 | Implement Siemens Teamcenter PLM baseline on Azure | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/manufacturing/teamcenter-baseline |
+| Implement Teamcenter PLM on Azure with NetApp Files | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/manufacturing/teamcenter-plm-netapp-files |
 | Build real-time monitoring and observability for media telemetry | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/monitoring/monitoring-observable-systems-media |
 | Implement split-brain DNS for internal and internet web access | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/networking/split-brain-dns |
 | Integrate quantum computing with classical Azure apps | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/quantum/quantum-computing-integration-with-classical-apps |
@@ -407,13 +411,13 @@ This skill requires **network access** to fetch documentation content:
 | Map AWS messaging services to Azure equivalents | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/messaging |
 | Compare AWS and Azure networking services for migration | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/networking |
 | Compare AWS and Azure regions and zones for resiliency | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/regions-zones |
-| Compare AWS and Azure resource management models | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/resources |
+| Map AWS resource management concepts to Azure | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/resources |
 | Map AWS identity services to Azure equivalents | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/security-identity |
 | Compare Azure and AWS storage services for migration | https://learn.microsoft.com/en-us/azure/architecture/aws-professional/storage |
 | Migrate on-premises Oracle databases to Azure VMs | https://learn.microsoft.com/en-us/azure/architecture/databases/idea/migrate-oracle-azure-iaas |
 | Migrate Exadata Oracle databases to OD@A Exadata | https://learn.microsoft.com/en-us/azure/architecture/databases/idea/migrate-oracle-odaa-exadata |
 | Migrate on-premises Oracle databases to Azure | https://learn.microsoft.com/en-us/azure/architecture/databases/idea/topic-migrate-oracle-azure |
-| Map Google Cloud services and concepts to Azure | https://learn.microsoft.com/en-us/azure/architecture/gcp-professional/ |
+| Understand Azure for Google Cloud professionals | https://learn.microsoft.com/en-us/azure/architecture/gcp-professional/ |
 | Map Google Cloud services to Azure equivalents | https://learn.microsoft.com/en-us/azure/architecture/gcp-professional/services |
 | Secure AWS environments with Microsoft security solutions | https://learn.microsoft.com/en-us/azure/architecture/guide/aws/aws-azure-security-solutions |
 | Plan and execute Apache Kafka migration to Azure | https://learn.microsoft.com/en-us/azure/architecture/guide/hadoop/apache-kafka-migration |

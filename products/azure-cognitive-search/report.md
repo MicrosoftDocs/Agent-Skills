@@ -1,18 +1,18 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: 'Configuring Azure AI Search/Foundry IQ: indexes, indexers, analyzers,
     enrichment skillsets, vectorization, semantic ranking, and knowledge sources (SQL,
     blobs, SharePoint, web, Fabric, OneLake).'
-  integrations: 'Patterns and APIs for integrating Foundry IQ/Azure AI Search with
-    apps and data: SDK/REST queries, OData filters, vector search, indexers for many
-    data sources, custom skills, agents, and BI tools.'
-  decision-making: 'Guides for planning and migrating Azure AI Search and Foundry
-    IQ: choosing regions, tiers, pricing, capacity, billing plans, SDK/API versions,
-    and semantic/agentic retrieval options.'
-  architecture-patterns: 'Patterns for secure, scalable RAG and agentic retrieval:
-    network topologies, Foundry IQ retrieval/vectorization, RRF hybrid scoring, multitenant
-    SaaS, and multi‑region failover.'
+  integrations: Patterns and code samples for integrating Foundry IQ/Azure AI Search
+    with apps, agents, data sources, indexers, OData filters, vector search, and external
+    tools like Copilot, Power BI, Logic Apps.
+  decision-making: Guidance on pricing, billing, capacity planning, deployment tiers,
+    and SDK/API migrations for Azure AI Search and Foundry IQ (agentic retrieval,
+    semantic ranking, graphs).
+  architecture-patterns: Architectures and patterns for secure agentic/RAG retrieval,
+    hybrid scoring, multitenant SaaS, multi-region deployments, and integrated vectorization
+    with Foundry IQ and Azure AI Search
   limits-quotas: 'Limits, quotas, and billing for Azure AI Search: service tier caps,
     vector index size limits, Foundry resource attachment, and indexer execution/runtime
     behavior on Serverless and S3 HD.'
@@ -22,26 +22,25 @@ category_descriptions:
   best-practices: 'Best practices for designing, scaling, securing, and tuning Foundry
     IQ/Azure AI Search: enrichment pipelines, indexing, vectors, embeddings, relevance,
     performance, and safe updates.'
-  security: 'Securing Foundry IQ/Azure AI Search: RBAC, ACLs, CMK encryption, private
-    endpoints, firewalls, managed identities, API keys, and query-time access control
-    for data sources and indexers.'
+  security: 'Securing Azure AI Search/Foundry IQ: RBAC, ACLs, CMK encryption, API
+    keys, private endpoints, firewalls, managed identities, and secure indexer connections
+    to data sources.'
   deployment: Deploying and managing Azure AI Search services via ARM/Bicep/Terraform,
     scaling or moving them across regions, and deploying a C# Foundry IQ app to Azure
     Container Apps.
 skill_description: Expert knowledge for Azure AI Search development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  designing indexes/skillsets, vector/semantic search, RRF hybrid RAG, secure access,
+  designing indexes/skillsets, vector & semantic search, indexers, RBAC/CMK security,
   or ARM/Terraform deploys, and other Azure AI Search related development tasks. Not
-  for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Database (use azure-sql-database),
-  Azure Synapse Analytics (use azure-synapse-analytics), Azure Data Explorer (use
-  azure-data-explorer).
-use_when: Use when designing indexes/skillsets, vector/semantic search, RRF hybrid
-  RAG, secure access, or ARM/Terraform deploys, and other Azure AI Search related
-  development tasks.
-confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Database
-  (use azure-sql-database), Azure Synapse Analytics (use azure-synapse-analytics),
-  Azure Data Explorer (use azure-data-explorer).
+  for Azure Cosmos DB (use azure-cosmos-db), Azure Table Storage (use azure-table-storage),
+  Azure Open Datasets (use azure-open-datasets), Azure Data Explorer (use azure-data-explorer).
+use_when: Use when designing indexes/skillsets, vector & semantic search, indexers,
+  RBAC/CMK security, or ARM/Terraform deploys, and other Azure AI Search related development
+  tasks.
+confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table Storage
+  (use azure-table-storage), Azure Open Datasets (use azure-open-datasets), Azure
+  Data Explorer (use azure-data-explorer).
 ---
 # Azure AI Search Crawl Report
 
@@ -50,14 +49,14 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 - **Total Pages**: 327
 - **Fetched**: 327
 - **Fetch Failed**: 0
-- **Classified**: 289
-- **Unclassified**: 38
+- **Classified**: 288
+- **Unclassified**: 39
 
 ### Incremental Update
-- **New Pages**: 28
-- **Updated Pages**: 280
-- **Unchanged**: 19
-- **Deleted Pages**: 16
+- **New Pages**: 0
+- **Updated Pages**: 7
+- **Unchanged**: 320
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cognitive-search/azure-cognitive-search.csv`
 
 ## Classification Statistics
@@ -67,102 +66,32 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | architecture-patterns | 7 | 2.1% |
 | best-practices | 21 | 6.4% |
 | configuration | 130 | 39.8% |
-| decision-making | 15 | 4.6% |
+| decision-making | 14 | 4.3% |
 | deployment | 6 | 1.8% |
 | integrations | 59 | 18.0% |
 | limits-quotas | 5 | 1.5% |
 | security | 39 | 11.9% |
 | troubleshooting | 7 | 2.1% |
-| *(Unclassified)* | 38 | 11.6% |
+| *(Unclassified)* | 39 | 11.9% |
 
 ## Changes
 
-### New Pages
-
-- [SharePoint in Microsoft 365](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-sharepoint-online)
-- [Extract and enrich SharePoint documents](https://learn.microsoft.com/en-us/azure/search/search-how-to-use-content-understanding-sharepoint)
-- [What's Foundry IQ (Azure AI Search)?](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)
-- [Foundry IQ (Azure AI Search) feature terms of use](https://learn.microsoft.com/en-us/azure/search/search-feature-terms)
-- [Connect to a Foundry IQ service](https://learn.microsoft.com/en-us/azure/search/search-get-started-rbac)
-- [Configure a Foundry IQ service](https://learn.microsoft.com/en-us/azure/search/search-manage)
-- [Page through list results](https://learn.microsoft.com/en-us/azure/search/search-how-to-page-list-results)
-- [Sample custom skill (indexing-time prompts)](https://learn.microsoft.com/en-us/azure/search/cognitive-search-create-custom-skill-example)
-- [Migrate embedding models](https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-migrate-embedding-models)
-- [Use Azure API Management (APIM) with model calls](https://learn.microsoft.com/en-us/azure/search/search-how-to-configure-azure-openai-api-management)
-- [Indexer execution on Serverless and S3 HD](https://learn.microsoft.com/en-us/azure/search/search-indexer-high-density-serverless-overview)
-- [Diversify results with a topic graph (preview)](https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-topic-graph)
-- [Compare knowledge graph features (preview)](https://learn.microsoft.com/en-us/azure/search/knowledge-graph-features-overview)
-- [Install Foundry IQ skills](https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-install-foundry-iq-skills)
-- [Configure topic graph retrieval (preview)](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-topic-graph)
-- [Create an entity graph (preview)](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-entity-graph)
-- [Azure SQL](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-azure-sql)
-- [File](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-file)
-- [SharePoint](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-sharepoint-indexed)
-- [Use Microsoft Retriever 1 (preview)](https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-use-microsoft-retriever)
-- *...and 8 more*
-
 ### Updated Pages
 
-- [ADLS Gen2](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-data-lake-storage)
-  - Updated: 2026-08-31T08:00:00.000Z → 2026-11-25T08:00:00.000Z
-- [Blobs](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-blob-storage)
-  - Updated: 2026-08-08T08:00:00.000Z → 2026-11-25T08:00:00.000Z
-- [Files (preview)](https://learn.microsoft.com/en-us/azure/search/search-file-storage-integration)
-  - Updated: 2026-08-08T08:00:00.000Z → 2026-11-25T08:00:00.000Z
-- [Tables](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-tables)
-  - Updated: 2026-08-31T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Index changed and deleted content](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-blob-changed-deleted)
-  - Updated: 2026-06-02T19:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Azure Cosmos DB for NoSQL](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-cosmosdb-sql)
-  - Updated: 2026-08-31T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Azure Cosmos DB for MongoDB (preview)](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-cosmosdb-mongodb)
-  - Updated: 2026-08-31T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Azure Cosmos DB for Apache Gremlin (preview)](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-cosmosdb-gremlin)
-  - Updated: 2026-08-31T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Azure DB for MySQL (preview)](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-mysql)
-  - Updated: 2026-09-17T22:12:00.000Z → 2026-11-17T19:54:00.000Z
-- [Azure SQL Databases](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-sql-database)
-  - Updated: 2026-08-31T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Azure SQL Managed Instances](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-sql-managed-instance)
-  - Updated: 2026-09-17T22:12:00.000Z → 2026-11-17T19:54:00.000Z
-- [Azure SQL Server VMs](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-sql-server)
-  - Updated: 2026-06-02T19:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [OneLake](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-onelake-files)
-  - Updated: 2026-08-08T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Content metadata properties](https://learn.microsoft.com/en-us/azure/search/search-blob-metadata-properties)
-  - Updated: 2026-08-31T08:00:00.000Z → 2026-11-17T19:54:00.000Z
-- [Index one-to-many](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-blob-one-to-many)
-  - Updated: 2026-07-02T22:13:00.000Z → 2026-11-25T08:00:00.000Z
-- [Index plain text](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-blob-plaintext)
-  - Updated: 2026-07-02T22:13:00.000Z → 2026-11-25T08:00:00.000Z
-- [Index CSV](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-blob-csv)
-  - Updated: 2026-09-17T22:12:00.000Z → 2026-11-17T19:54:00.000Z
-- [Index JSON](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-blob-json)
-  - Updated: 2025-10-09T05:03:00.000Z → 2026-11-25T08:00:00.000Z
-- [Index Markdown](https://learn.microsoft.com/en-us/azure/search/search-how-to-index-azure-blob-markdown)
-  - Updated: 2026-07-02T22:13:00.000Z → 2026-11-25T08:00:00.000Z
-- [Troubleshoot an indexer](https://learn.microsoft.com/en-us/azure/search/search-indexer-troubleshooting)
-  - Updated: 2026-09-17T08:00:00.000Z → 2026-12-03T08:00:00.000Z
-- *...and 260 more*
-
-### Deleted Pages
-
-- ~~Azure SQL (preview)~~ (https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-azure-sql)
-- ~~File (preview)~~ (https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-file)
-- ~~SharePoint (preview)~~ (https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-sharepoint-indexed)
-- ~~Enable answer synthesis (preview)~~ (https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-answer-synthesis)
-- ~~Set retrieval reasoning effort (preview)~~ (https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-set-retrieval-reasoning-effort)
-- ~~Sample custom skill (Bing Entity Search)~~ (https://learn.microsoft.com/en-us/azure/search/cognitive-search-create-custom-skill-example)
-- ~~Connect to a search service~~ (https://learn.microsoft.com/en-us/azure/search/search-get-started-rbac)
-- ~~Use Azure API Management with Azure OpenAI skills and vectorizers~~ (https://learn.microsoft.com/en-us/azure/search/search-how-to-configure-azure-openai-api-management)
-- ~~SharePoint in Microsoft 365 (preview)~~ (https://learn.microsoft.com/en-us/azure/search/search-how-to-index-sharepoint-online)
-- ~~Page through list results (preview)~~ (https://learn.microsoft.com/en-us/azure/search/search-how-to-page-list-results)
-- ~~Indexer execution on Serverless and S3 HD (preview)~~ (https://learn.microsoft.com/en-us/azure/search/search-indexer-high-density-serverless-overview)
-- ~~Configure a search service~~ (https://learn.microsoft.com/en-us/azure/search/search-manage)
-- ~~moreLikeThis (preview)~~ (https://learn.microsoft.com/en-us/azure/search/search-more-like-this)
-- ~~Secure a search service~~ (https://learn.microsoft.com/en-us/azure/search/search-security-best-practices)
-- ~~What's Azure AI Search?~~ (https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search)
-- ~~Troubleshoot SharePoint permission filtering (preview)~~ (https://learn.microsoft.com/en-us/azure/search/troubleshoot-sharepoint-query-permission-filtering)
+- [What's new](https://learn.microsoft.com/en-us/azure/search/whats-new)
+  - Updated: 2026-11-25T08:00:00.000Z → 2026-12-17T08:00:00.000Z
+- [Plan and manage costs](https://learn.microsoft.com/en-us/azure/search/search-sku-manage-costs)
+  - Updated: 2026-12-11T08:00:00.000Z → 2026-12-15T08:00:00.000Z
+- [Pricing models and service tiers](https://learn.microsoft.com/en-us/azure/search/search-sku-tier)
+  - Updated: 2026-11-24T08:00:00.000Z → 2026-12-15T08:00:00.000Z
+- [Supported regions](https://learn.microsoft.com/en-us/azure/search/search-region-support)
+  - Updated: 2026-11-26T04:15:00.000Z → 2026-12-16T08:00:00.000Z
+- [Multi-tenancy](https://learn.microsoft.com/en-us/azure/search/search-modeling-multitenant-saas-applications)
+  - Updated: 2026-11-17T19:54:00.000Z → 2026-12-18T23:14:00.000Z
+- [Page through list results](https://learn.microsoft.com/en-us/azure/search/search-how-to-page-list-results)
+  - Updated: 2026-11-17T19:54:00.000Z → 2026-12-18T23:14:00.000Z
+- [What is document-level security?](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview)
+  - Updated: 2026-12-08T23:12:00.000Z → 2026-12-16T08:00:00.000Z
 
 ## Classified Pages
 
@@ -188,6 +117,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Custom Web API](https://learn.microsoft.com/en-us/azure/search/cognitive-search-custom-skill-web-api) | integrations | 0.85 | Provides configuration details for Custom Web API skills, including request/response schema, inputs/outputs mapping, and product-specific behavior for calling external APIs. |
 | [GenAI Prompt](https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-genai-prompt) | configuration | 0.85 | Documents parameters and request structure for the GenAI Prompt skill, including how it calls Azure OpenAI or Foundry-hosted models and handles outputs in enrichment pipelines. |
 | [Indexer execution on Serverless and S3 HD](https://learn.microsoft.com/en-us/azure/search/search-indexer-high-density-serverless-overview) | limits-quotas | 0.85 | Explicitly mentions daily runtime quotas and remaining capacity; likely includes numeric limits and tier-specific constraints for indexer execution. |
+| [Pricing models and service tiers](https://learn.microsoft.com/en-us/azure/search/search-sku-tier) | decision-making | 0.85 | Explicitly about selecting pricing models and service tiers. Such SKU-tier pages usually contain comparison tables, criteria for when to choose Dedicated vs Serverless, and guidance tied to workload patterns and capabilities. This is product-specific selection guidance with trade-offs, matching the decision-making sub-skill. |
 | [Sentiment (v2)](https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-sentiment) | configuration | 0.85 | Documents the numeric 0–1 sentiment scoring, configuration parameters, and output behavior for the v2 Sentiment skill in Foundry IQ enrichment pipelines. |
 | [Shaper](https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-shaper) | configuration | 0.85 | Describes how to reshape the in-memory enrichment tree, including complex type construction and mapping to search fields using Shaper skill configuration. |
 | [Stopwords](https://learn.microsoft.com/en-us/azure/search/reference-stopwords) | configuration | 0.85 | Provides the exact stopword lists used by Microsoft language analyzers; these are detailed, product-specific lexical configuration values. |
@@ -250,7 +180,6 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [OCR](https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-ocr) | configuration | 0.80 | Reference for OCR skill parameters, supported inputs, and output structure in Foundry IQ, beyond generic OCR concepts. |
 | [Overview](https://learn.microsoft.com/en-us/azure/search/cognitive-search-predefined-skills) | configuration | 0.80 | Skills reference with per-skill parameters, inputs, outputs, and configuration options for Foundry IQ enrichment, including product-specific settings and behaviors. |
 | [PII Detection](https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-pii-detection) | configuration | 0.80 | Explains configuration of PII Detection skill, including masking options, supported PII types, and integration with Azure Language models in Foundry Tools. |
-| [Pricing models and service tiers](https://learn.microsoft.com/en-us/azure/search/search-sku-tier) | decision-making | 0.80 | Explicitly about selecting pricing model and tier; likely contains comparison tables, thresholds, and scenario-based recommendations. |
 | [Pull SharePoint ACL permissions into an index](https://learn.microsoft.com/en-us/azure/search/search-indexer-sharepoint-access-control-lists) | security | 0.80 | Explains how Foundry IQ indexers ingest and store SharePoint ACL metadata and how it’s used for query-time permission filtering. Contains product-specific ACL handling and configuration details that go beyond generic security concepts. |
 | [Sample custom skill (indexing-time prompts)](https://learn.microsoft.com/en-us/azure/search/cognitive-search-create-custom-skill-example) | integrations | 0.80 | Walks through using the ChatCompletionCustomSkill sample and a Python Azure Function to call chat completion models during indexing. Includes specific configuration, function bindings, and skillset wiring unique to this integration. |
 | [Sentiment (v3)](https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-sentiment-v3) | configuration | 0.80 | Details sentiment labels, confidence scoring, and configuration for the v3 Sentiment skill in Foundry IQ enrichment pipelines. |
@@ -326,6 +255,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Create an indexer](https://learn.microsoft.com/en-us/azure/search/search-how-to-create-indexers) | configuration | 0.75 | Step-by-step indexer creation with source-specific configuration parameters, mappings, and options unique to Foundry IQ. |
 | [Define field mappings](https://learn.microsoft.com/en-us/azure/search/search-indexer-field-mappings) | configuration | 0.75 | Field mapping configuration is product-specific, with mapping syntax and rules for transforming source to target fields. |
 | [Index via portal wizard](https://learn.microsoft.com/en-us/azure/search/search-import-data-portal) | configuration | 0.75 | Wizard behavior and options (chunking, vectorization, AI enrichment) are product-specific and include configuration details for generated indexers and skills. |
+| [Multi-tenancy](https://learn.microsoft.com/en-us/azure/search/search-modeling-multitenant-saas-applications) | architecture-patterns | 0.75 | Focused on multitenant SaaS design patterns using Foundry IQ, including tenant isolation approaches and index-per-tenant vs shared-index patterns. This is product-specific architecture guidance about when to use particular patterns and their trade-offs, which fits architecture-patterns. |
 | [Schedule an indexer](https://learn.microsoft.com/en-us/azure/search/search-howto-schedule-indexers) | configuration | 0.75 | Describes schedule property syntax, allowed intervals, and behaviors for recurring and one-time runs; product-specific configuration details. |
 | [Search over blobs](https://learn.microsoft.com/en-us/azure/search/search-blob-storage-integration) | integrations | 0.75 | Describes deep integration at content layer, including how to extract text from blobs and configure indexers/skills for various blob types. |
 | [What is an analyzer?](https://learn.microsoft.com/en-us/azure/search/search-analyzers) | configuration | 0.75 | Analyzer assignment involves specific analyzer names, behaviors, and configuration options unique to Foundry IQ/Lucene integration. |
@@ -358,6 +288,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Use fuzzy search](https://learn.microsoft.com/en-us/azure/search/search-query-fuzzy) | configuration | 0.72 | Explains how to configure fuzzy search queries, including syntax, parameters, and behavior for ‘did you mean’ experiences. These details are specific to Azure AI Search’s fuzzy search implementation. |
 | [Use security filters](https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search) | security | 0.72 | Describes implementing security filters for document-level authorization; likely includes index schema patterns, filter query syntax, and identity mapping details specific to Foundry IQ. |
 | [Web](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-web) | configuration | 0.72 | Covers creating a Web Knowledge Source; likely includes specific configuration parameters, allowed values, and REST/SDK schemas for integrating Bing Search/Custom Search as grounding sources. |
+| [What is document-level security?](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) | security | 0.72 | The page describes product-specific document-level access control mechanisms (security filters, ACLs, RBAC scopes, SharePoint permissions, Purview sensitivity labels) for Foundry IQ (Azure AI Search). It focuses on how access is enforced at query time using these constructs, which are unique to this service’s security model. While the summary is high-level, the topic and described features indicate detailed, product-specific security configuration and behavior beyond generic concepts. |
 | [Work IQ (preview)](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-work-iq) | configuration | 0.72 | Describes creating a Work IQ knowledge source; expected to contain product-specific configuration fields, API payloads, and options unique to Work IQ integration in Foundry IQ. |
 | [Return a semantic answer](https://learn.microsoft.com/en-us/azure/search/semantic-answers) | configuration | 0.71 | Describes how to enable semantic ranking and answers, including request parameters, answer composition, and behavior. These semantic answer configuration details are product-specific. |
 | [ARM template](https://learn.microsoft.com/en-us/azure/search/search-get-started-arm) | deployment | 0.70 | ARM deployment quickstart will include resource types, properties, and constraints specific to Foundry IQ service deployment. |
@@ -398,12 +329,10 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Model relational data](https://learn.microsoft.com/en-us/azure/search/index-sql-relational-data) | best-practices | 0.70 | Provides guidance on denormalizing relational data for Foundry IQ; likely includes product-specific modeling patterns and pitfalls. |
 | [Monitoring data reference](https://learn.microsoft.com/en-us/azure/search/monitor-azure-cognitive-search-data-reference) | configuration | 0.70 | Provides reference for all monitoring data for the service, likely including metric names, dimensions, and log schemas—detailed configuration/reference information. |
 | [Multi-region deployment](https://learn.microsoft.com/en-us/azure/search/search-multi-region) | architecture-patterns | 0.70 | Describes multi-region solutions, data sync, and failover patterns specific to a single-region service; product-specific architecture guidance. |
-| [Multi-tenancy](https://learn.microsoft.com/en-us/azure/search/search-modeling-multitenant-saas-applications) | architecture-patterns | 0.70 | Discusses tenant isolation and multitenancy design patterns specific to Foundry IQ; architecture guidance beyond generic concepts. |
 | [Optimize costs with Serverless pricing](https://learn.microsoft.com/en-us/azure/search/serverless-cost-optimization) | best-practices | 0.70 | Cost optimization guidance for Serverless service will include product-specific recommendations, tuning parameters, and gotchas for compute and index storage. |
 | [Overview](https://learn.microsoft.com/en-us/azure/search/query-odata-filter-orderby-syntax) | integrations | 0.70 | Formal overview of OData expression usage ($filter, $orderby, $select) specifically as implemented in Foundry IQ (Azure AI Search), including product-specific syntax nuances and examples that go beyond generic OData knowledge. |
-| [Page through list results](https://learn.microsoft.com/en-us/azure/search/search-how-to-page-list-results) | integrations | 0.70 | Explains server-side paging and filtering by name prefix in 2026-10-01 REST API; includes API parameters and behavior unique to the product. |
 | [Plan and manage capacity](https://learn.microsoft.com/en-us/azure/search/search-capacity-planning) | decision-making | 0.70 | Capacity planning article for Dedicated vs Serverless; likely includes formulas, thresholds, and guidance for sizing resources and choosing models. |
-| [Plan and manage costs](https://learn.microsoft.com/en-us/azure/search/search-sku-manage-costs) | decision-making | 0.70 | Cost planning article describes billing models, billable events, and cost-control tips; likely includes quantified trade-offs between Dedicated and Serverless tiers. |
+| [Plan and manage costs](https://learn.microsoft.com/en-us/azure/search/search-sku-manage-costs) | decision-making | 0.70 | Cost-planning and billing model guidance for Dedicated vs Serverless pricing. These pages typically include billable event definitions, cost drivers, and scenario-based recommendations for choosing pricing models and controlling costs—information that helps decide between options and is specific to this product’s billing, thus fitting decision-making. |
 | [PowerShell](https://learn.microsoft.com/en-us/azure/search/search-manage-powershell) | configuration | 0.70 | PowerShell module usage includes cmdlet names, parameters, and scripts for scaling, key management, and system queries specific to the service. |
 | [Programmatic](https://learn.microsoft.com/en-us/azure/search/search-get-started-agentic-retrieval) | integrations | 0.70 | Uses REST/SDK workflows for knowledge bases; likely includes API versions, endpoints, and request/response schema details specific to Foundry IQ. |
 | [Programmatic](https://learn.microsoft.com/en-us/azure/search/search-get-started-vector) | integrations | 0.70 | Covers Search REST and SDK APIs for vector workloads and supported embedding models; likely includes endpoint paths, parameters, and model IDs specific to the product. |
@@ -412,14 +341,12 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Run or reset an indexer](https://learn.microsoft.com/en-us/azure/search/search-howto-run-reset-indexers) | limits-quotas | 0.70 | Covers indexer execution, duration, and likely includes constraints on runs, reset semantics, and capacity usage specific to Foundry IQ. |
 | [Secure a Foundry IQ service](https://learn.microsoft.com/en-us/azure/search/search-security-best-practices) | best-practices | 0.70 | Provides actionable guidance for network security, authentication, and data protection; likely includes product-specific recommendations, configuration examples, and gotchas for Foundry IQ. |
 | [Secure access to external data](https://learn.microsoft.com/en-us/azure/search/search-indexer-securing-resources) | security | 0.70 | Concept plus requirements for indexer access to VNet-protected resources; likely includes specific network security options and constraints for Foundry IQ indexers. |
-| [Supported regions](https://learn.microsoft.com/en-us/azure/search/search-region-support) | decision-making | 0.70 | Region support article includes which features are available per region; supports deployment and feature selection decisions with region matrices. |
 | [Terraform](https://learn.microsoft.com/en-us/azure/search/search-get-started-terraform) | deployment | 0.70 | Terraform quickstart will include azurerm resource definitions, arguments, and constraints specific to Foundry IQ. |
 | [Update or rebuild an index](https://learn.microsoft.com/en-us/azure/search/search-howto-reindex) | best-practices | 0.70 | Covers schema/content changes and incremental indexing; likely includes product-specific guidance on when to rebuild vs update and implications for embedding model changes. |
 | [Upgrade .NET client libraries](https://learn.microsoft.com/en-us/azure/search/search-dotnet-sdk-migration-version-11) | decision-making | 0.70 | A version-to-version SDK migration article for Azure AI Search .NET will contain specific API changes, renamed classes/methods, altered configuration patterns, and guidance on how to update existing code. These are detailed, product-specific upgrade paths and trade-offs (for example, how to replace older client types or options with new ones) that go beyond generic SDK usage and are not captured in general training data, fitting the migration/upgrade decision-making category. |
 | [Upgrade the REST API](https://learn.microsoft.com/en-us/azure/search/search-api-migration) | decision-making | 0.70 | Compares REST API versions, explains lifecycle, and guides migration steps. Provides concrete guidance on when and how to upgrade, which is decision-making about API version selection and migration. |
 | [Visualize resource logs](https://learn.microsoft.com/en-us/azure/search/search-monitor-logs-powerbi) | configuration | 0.70 | Describes how to route logs/metrics to Storage and connect Power BI using a provided template. Contains concrete configuration steps and parameters for this integration. |
 | [What is an indexer?](https://learn.microsoft.com/en-us/azure/search/search-indexer-overview) | configuration | 0.70 | Indexer overview for specific data sources includes product-specific properties, limits, and behaviors for crawling and mapping data. |
-| [What is document-level security?](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) | security | 0.70 | Overview of ACLs, RBAC scopes, SharePoint permissions, and Purview labels; expected to include product-specific mechanisms and configuration patterns for enforcing per-document access. |
 | [What is retrieval-augmented generation (RAG)?](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview) | architecture-patterns | 0.70 | Explains how Foundry IQ supports RAG using agentic retrieval and hybrid search, with product-specific patterns and guidance on addressing RAG implementation challenges. |
 | [Add spell check (preview)](https://learn.microsoft.com/en-us/azure/search/speller-how-to-add) | configuration | 0.69 | Describes how to attach spelling correction, including enabling the preview feature, specifying parameters, and understanding behavior. These configuration steps and constraints are specific to Azure AI Search. |
 | [Migrate semantic ranking code](https://learn.microsoft.com/en-us/azure/search/semantic-code-migration) | decision-making | 0.69 | Lists breaking changes and required code updates between preview and stable semantic ranker APIs, guiding developers on migration paths and choices between versions. |
@@ -438,6 +365,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Define a projection](https://learn.microsoft.com/en-us/azure/search/knowledge-store-projections-examples) | integrations | 0.65 | Covers syntax and examples for table, object, and file projections; this is product-specific configuration of how enrichment outputs integrate with Azure Storage, with concrete schema and parameter usage. |
 | [Delete documents](https://learn.microsoft.com/en-us/azure/search/search-how-to-delete-documents) | integrations | 0.65 | How-to for deleting documents via REST/SDKs likely includes specific API operations, payload formats, and constraints unique to Foundry IQ. |
 | [Import data](https://learn.microsoft.com/en-us/azure/search/search-how-to-load-search-index) | integrations | 0.65 | How-to for loading documents via REST/SDKs likely includes request payload shapes, API parameters, and product-specific indexing behaviors beyond generic knowledge. |
+| [Page through list results](https://learn.microsoft.com/en-us/azure/search/search-how-to-page-list-results) | integrations | 0.65 | Describes paging through list results using cursor pagination in a specific REST API version and preview SDKs. Such pages typically include API parameters, request/response fields, and usage patterns unique to this product’s list operations, aligning with integrations & coding patterns. |
 | [Sample shapes and projections](https://learn.microsoft.com/en-us/azure/search/knowledge-store-projection-example-long) | integrations | 0.65 | Detailed end-to-end example of shaping and projection for a rich skillset; includes concrete projection definitions and field mappings unique to Azure AI Search knowledge stores. |
 | [What is integrated vectorization?](https://learn.microsoft.com/en-us/azure/search/vector-search-integrated-vectorization) | architecture-patterns | 0.65 | Explains product-specific vectorization pipeline behavior, chunking strategies, and when to use integrated vs external embeddings with concrete guidance. |
 | [2 - Explore the code](https://learn.microsoft.com/en-us/azure/search/tutorial-csharp-search-query-integration) | integrations | 0.64 | Acts as a cheat sheet for C# integration: managed identity, search requests, suggestions, and document lookup. Likely includes concrete API/SDK parameters and patterns specific to Foundry IQ. |
@@ -486,6 +414,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Foundry IQ (Azure AI Search) feature terms of use](https://learn.microsoft.com/en-us/azure/search/search-feature-terms) | 0.30 | Feature terms of use are legal/compliance text, not technical configuration, limits, or decision guidance. |
 | [Preview terms](https://learn.microsoft.com/en-us/azure/search/search-preview-terms) | 0.30 | Preview terms are legal/usage terms, not technical expert knowledge like limits, configs, or troubleshooting mappings. |
 | [Process image files](https://learn.microsoft.com/en-us/azure/search/cognitive-search-concept-image-scenarios) | 0.30 | Describes how to use OCR and image analysis in Azure AI Search pipelines at a conceptual and scenario level. It does not appear to provide detailed configuration tables, limits, or error-code-based troubleshooting that would qualify as expert knowledge under the given categories. |
+| [Supported regions](https://learn.microsoft.com/en-us/azure/search/search-region-support) | 0.30 | Region support listings are largely availability matrices (which regions support which features). While useful, they are not one of the defined expert-knowledge sub-skill types (no limits, config parameters, error codes, or decision matrices for choosing technologies). |
 | [What is AI enrichment?](https://learn.microsoft.com/en-us/azure/search/cognitive-search-concept-intro) | 0.30 | High-level AI enrichment overview without detailed configuration tables, limits, or error codes; mostly conceptual. |
 | [What is a knowledge store?](https://learn.microsoft.com/en-us/azure/search/knowledge-store-concept-intro) | 0.30 | Conceptual introduction to knowledge stores and their relationship to knowledge sources/bases. Lacks detailed configuration parameters or limits; mainly explains what a knowledge store is. |
 | [What is data import?](https://learn.microsoft.com/en-us/azure/search/search-what-is-data-import) | 0.30 | Described as an article about push/pull data import models; sounds conceptual without detailed quotas, configs, or error codes. |
@@ -498,5 +427,5 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [What is hybrid search?](https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview) | 0.20 | Hybrid search overview focused on concepts and behavior, not on detailed configuration tables, limits, or error codes. |
 | [What is semantic ranking?](https://learn.microsoft.com/en-us/azure/search/semantic-search-overview) | 0.20 | Semantic ranking overview describes how Azure AI Search uses deep learning models to rerank results and improve relevance. The summary indicates a conceptual feature explanation, not specific limits, configuration parameters, or troubleshooting mappings, so it doesn't meet the expert-knowledge criteria. |
 | [What's Foundry IQ (Azure AI Search)?](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search) | 0.20 | High-level introduction to Foundry IQ (Azure AI Search) without detailed limits, configs, or product-specific patterns. |
-| [What's new](https://learn.microsoft.com/en-us/azure/search/whats-new) | 0.20 | What's New page is primarily release notes/announcements; summary shows no detailed limits, configs, or troubleshooting content. |
+| [What's new](https://learn.microsoft.com/en-us/azure/search/whats-new) | 0.20 | A 'what's new' changelog/announcements page; summary shows feature updates but no visible tables of limits, config parameters, error codes, or decision matrices. Primarily release notes and marketing-style capability descriptions rather than detailed expert guidance. |
 | [Training](https://learn.microsoft.com/en-us/azure/search/resource-training) | 0.10 | Page is about training modules and learning resources, which is meta-learning/marketing content rather than technical expert knowledge (no configuration parameters, limits, or error codes indicated). |

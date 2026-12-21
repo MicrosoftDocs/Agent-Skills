@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   decision-making: 'Cost and pricing guidance for Blob Storage: choosing tiers, account
     types, connectivity, migration tools, SFTP/BlobFuse options, and estimating transfer,
@@ -48,10 +48,10 @@ confusable_not_for: Not for Azure Files (use azure-files), Azure Queue Storage (
 - **Unclassified**: 108
 
 ### Incremental Update
-- **New Pages**: 18
-- **Updated Pages**: 13
-- **Unchanged**: 411
-- **Deleted Pages**: 9
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 441
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-blob-storage/azure-blob-storage.csv`
 
 ## Classification Statistics
@@ -70,67 +70,10 @@ confusable_not_for: Not for Azure Files (use azure-files), Azure Queue Storage (
 
 ## Changes
 
-### New Pages
-
-- [Data residency](https://learn.microsoft.com/en-us/azure/storage-mover/data-residency)
-- [Migrate from AWS S3 to Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage-mover/cloud-to-cloud-migration)
-- [Migrate from Google Cloud Storage to Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage-mover/google-migration)
-- [Migrate data from AWS S3 to Azure Blob using private connections](https://learn.microsoft.com/en-us/azure/storage-mover/migrations-requiring-private-connections)
-- [Migrate data from Azure Blob to Azure Blob Storage (same Microsoft Entra tenant)](https://learn.microsoft.com/en-us/azure/storage-mover/azure-to-azure-migration)
-- [Migrate data from Azure Blob to Azure Blob Storage (across Microsoft Entra tenants)](https://learn.microsoft.com/en-us/azure/storage-mover/azure-cross-tenant-blob-migration)
-- [Overview](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-overview)
-- [Create a blob access point](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-create)
-- [Connect privately (preview)](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-private-connectivity)
-- [Access data](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-access-data)
-- [Manage blob access points](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-manage)
-- [Authorize access](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-authorize)
-- [Data source requirements](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-data-sources)
-- [Limitations and known issues](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-known-issues)
-- [Troubleshoot](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-troubleshoot)
-- [Designing for scalability and performance with Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-designing-for-best-practices-blob)
-- [Latency in Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-latency)
-- [Session-based authentication (preview)](https://learn.microsoft.com/en-us/azure/storage/blobs/session-based-authentication)
-
 ### Updated Pages
 
-- [Azure roles for assignments](https://learn.microsoft.com/en-us/azure/storage-actions/storage-tasks/storage-task-authorization-roles-assign)
-  - Updated: 2026-10-22T08:00:00.000Z → 2026-12-01T23:16:00.000Z
-- [Planning for deployment](https://learn.microsoft.com/en-us/azure/storage-discovery/deployment-planning)
-  - Updated: 2026-10-22T22:11:00.000Z → 2026-11-17T20:56:00.000Z
-- [Management components](https://learn.microsoft.com/en-us/azure/storage-discovery/management-components)
-  - Updated: 2025-10-16T05:16:00.000Z → 2026-11-17T20:56:00.000Z
-- [Create a Storage Discovery workspace](https://learn.microsoft.com/en-us/azure/storage-discovery/create-workspace)
-  - Updated: 2026-10-22T22:11:00.000Z → 2026-11-17T20:56:00.000Z
-- [Bicep template for creating a workspace](https://learn.microsoft.com/en-us/azure/storage-discovery/create-workspace-bicep)
-  - Updated: 2025-10-16T05:16:00.000Z → 2026-11-17T20:56:00.000Z
-- [Analyze Blob capacity details](https://learn.microsoft.com/en-us/azure/storage-discovery/analyze-blob-capacity-details)
-  - Updated: 2026-10-22T22:11:00.000Z → 2026-11-17T20:56:00.000Z
-- [What is Azure Storage Mover?](https://learn.microsoft.com/en-us/azure/storage-mover/service-overview)
-  - Updated: 2026-05-05T22:14:00.000Z → 2026-11-18T12:44:00.000Z
-- [Migrate from on-premises NFS to Azure Files and Blob Storage (agentless)](https://learn.microsoft.com/en-us/azure/storage-mover/agentless-on-premises-nfs-migration)
-  - Updated: 2026-11-05T12:41:00.000Z → 2026-11-11T12:42:00.000Z
-- [Blob Storage feature support](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-feature-support-in-storage-accounts)
-  - Updated: 2026-08-18T17:35:00.000Z → 2026-11-17T19:39:00.000Z
-- [Advanced platform metrics](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-storage-advanced-platform-metrics)
-  - Updated: 2026-11-05T08:00:00.000Z → 2026-12-09T08:00:00.000Z
-- [Change feed](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-change-feed)
-  - Updated: 2026-03-24T17:13:00.000Z → 2026-12-07T07:10:00.000Z
-- [Performance checklist for developers](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-performance-checklist-developers)
-  - Updated: 2025-11-21T23:10:00.000Z → 2026-12-07T08:00:00.000Z
-- [Overview of validated partners](https://learn.microsoft.com/en-us/azure/storage/solution-integration/validated-partners/backup-archive-disaster-recovery/partner-overview)
-  - Updated: 2025-12-01T23:10:00.000Z → 2026-12-11T18:24:00.000Z
-
-### Deleted Pages
-
-- ~~Migrate across Microsoft Entra tenants from Azure Blob to Blob~~ (https://learn.microsoft.com/en-us/azure/storage-mover/azure-cross-tenant-blob-migration)
-- ~~Transfer from Azure Blob to Blob~~ (https://learn.microsoft.com/en-us/azure/storage-mover/azure-to-azure-migration)
-- ~~Migrate from Amazon S3 to Azure~~ (https://learn.microsoft.com/en-us/azure/storage-mover/cloud-to-cloud-migration)
-- ~~Migrate from Google S3 to Azure~~ (https://learn.microsoft.com/en-us/azure/storage-mover/google-migration)
-- ~~Migrate data using private connections~~ (https://learn.microsoft.com/en-us/azure/storage-mover/migrations-requiring-private-connections)
-- ~~Blob storage~~ (https://learn.microsoft.com/en-us/azure/storage/blobs/scalability-targets)
-- ~~Latency in Blob storage~~ (https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-latency)
-- ~~Optimize data partitions~~ (https://learn.microsoft.com/en-us/azure/storage/blobs/storage-performance-blob-partitions)
-- ~~Performance checklist~~ (https://learn.microsoft.com/en-us/azure/storage/blobs/storage-performance-checklist)
+- [Use with other Azure services](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-integrate-with-services-tutorials)
+  - Updated: 2024-11-18T08:00:00.000Z → 2026-12-16T18:12:00.000Z
 
 ## Classified Pages
 
@@ -576,10 +519,10 @@ confusable_not_for: Not for Azure Files (use azure-files), Azure Queue Storage (
 | [Overview of validated partners](https://learn.microsoft.com/en-us/azure/storage/solution-integration/validated-partners/backup-archive-disaster-recovery/partner-overview) | 0.10 | Partner overview/listing for archive, backup, and disaster recovery solutions with Azure Storage; no specific limits, configuration parameters, error codes, or decision matrices are provided, so it doesn't meet any sub-skill expert knowledge criteria. |
 | [Overview of validated partners](https://learn.microsoft.com/en-us/azure/storage/solution-integration/validated-partners/container-solutions/partner-overview) | 0.10 | Container solution partner overview; primarily a list of partners without deep technical configuration or troubleshooting content. |
 | [Overview of validated partners](https://learn.microsoft.com/en-us/azure/storage/solution-integration/validated-partners/primary-secondary-storage/partner-overview) | 0.10 | Partner overview listing NAS/SAN solution vendors and high-level positioning. No indication of numeric limits, configuration parameters, decision matrices, or troubleshooting details. |
-| [Use with other Azure services](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-integrate-with-services-tutorials) | 0.10 | Navigation page listing other tutorials; no technical details, limits, configuration parameters, or troubleshooting content. |
 | [What is Azure Blob Storage?](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-overview) | 0.10 | High-level overview of Azure Blob Storage; conceptual description of what blob storage is and typical use cases, without expert-level limits, configuration, or troubleshooting detail. |
 | [Blob rehydration overview](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-rehydrate-overview) | - | Summary indicates a conceptual overview of archive blob rehydration methods without specific limits, quotas, configuration tables, error codes, or decision matrices. |
 | [Introduction to Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction) | - | High-level introduction to Azure Blob Storage; conceptual overview without specific limits, configuration parameters, error codes, or decision matrices. |
 | [Management components](https://learn.microsoft.com/en-us/azure/storage-discovery/management-components) | - | The article discusses key concepts of Azure Storage Discovery and provides insights on capacity, transactions, and configurations. This is conceptual service description, not detailed configuration parameters, limits, or troubleshooting content, so it does not meet the expert-knowledge criteria. |
 | [Overview of validated partners](https://learn.microsoft.com/en-us/azure/storage/solution-integration/validated-partners/data-management/partner-overview) | - | Partner overview and marketing-style listing of data governance and migration partners; no product-specific limits, configurations, error codes, or decision matrices with technical criteria. |
 | [Planning for deployment](https://learn.microsoft.com/en-us/azure/storage-discovery/deployment-planning) | - | Described as considerations and best practices for deploying Storage Discovery, but the summary indicates a high-level overview of the service and its value. No indication of specific configuration values, limits, or detailed deployment matrices; likely conceptual guidance rather than expert, product-specific details. |
+| [Use with other Azure services](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-integrate-with-services-tutorials) | - | Page is a navigation hub linking to various tutorials; it does not itself contain configuration details, limits, error codes, or other expert-level technical content. |

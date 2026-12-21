@@ -47,13 +47,13 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Role-
 - **Total Pages**: 226
 - **Fetched**: 226
 - **Fetch Failed**: 0
-- **Classified**: 194
-- **Unclassified**: 32
+- **Classified**: 195
+- **Unclassified**: 31
 
 ### Incremental Update
-- **New Pages**: 7
-- **Updated Pages**: 6
-- **Unchanged**: 213
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 226
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-policy/azure-policy.csv`
 
@@ -63,40 +63,15 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Role-
 |------|-------|------------|
 | architecture-patterns | 1 | 0.4% |
 | best-practices | 4 | 1.8% |
-| configuration | 41 | 18.1% |
+| configuration | 42 | 18.6% |
 | decision-making | 4 | 1.8% |
 | deployment | 8 | 3.5% |
 | integrations | 26 | 11.5% |
 | security | 106 | 46.9% |
 | troubleshooting | 4 | 1.8% |
-| *(Unclassified)* | 32 | 14.2% |
+| *(Unclassified)* | 31 | 13.7% |
 
 ## Changes
-
-### New Pages
-
-- [Remediate security baselines](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/assign-security-baselines/remediate-security-baselines)
-- [Machine Inventory overview](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/overview)
-- [Enable Machine Inventory](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/enable-machine-inventory)
-- [View and query machine inventory](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/view-and-query-machine-inventory)
-- [Enable Microsoft Configuration Manager Connected Inventory](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/machine-inventory/configuration-manager-connected-inventory)
-- [Create and test policy definitions with Azure Copilot (preview)](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/author-policy-with-copilot)
-- [Assign Azure Baseline Security](https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/assign-absm)
-
-### Updated Pages
-
-- [Policy rule](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/definition-structure-policy-rule)
-  - Updated: 2026-10-27T17:14:00.000Z → 2026-11-24T12:47:00.000Z
-- [Deny action](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deny-action)
-  - Updated: 2025-03-04T08:00:00.000Z → 2026-12-04T18:14:00.000Z
-- [Assign a policy - Terraform](https://learn.microsoft.com/en-us/azure/governance/policy/assign-policy-terraform)
-  - Updated: 2025-04-04T22:04:00.000Z → 2026-12-03T23:27:00.000Z
-- [Apply MFA self-enforcement through Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/mfa-enforcement)
-  - Updated: 2026-07-06T17:11:00.000Z → 2026-12-08T06:14:00.000Z
-- [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies)
-  - Updated: 2026-10-27T08:00:00.000Z → 2026-11-23T08:00:00.000Z
-- [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies)
-  - Updated: 2026-10-27T08:00:00.000Z → 2026-11-23T08:00:00.000Z
 
 ## Classified Pages
 
@@ -181,6 +156,7 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Role-
 | [Author policies for array properties](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/author-policies-for-arrays) | configuration | 0.70 | Covers array parameters, language expressions, [*] alias evaluation, and append patterns with examples; detailed configuration and rule-writing patterns. |
 | [Azure Policy extension for VS Code](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/extension-for-vscode) | integrations | 0.70 | Explains installing and using the VS Code extension to look up aliases, review resources, and export/evaluate definitions; integration-specific configuration and behavior. |
 | [Azure Policy for Kubernetes](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/policy-for-kubernetes) | integrations | 0.70 | Explains integration with Gatekeeper/OPA, AKS/on-prem clusters, and how the add-on/extension governs cluster components; detailed integration pattern. |
+| [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies) | configuration | 0.70 | The page is a catalog of Azure Policy built-in definitions, each with specific names, categories, and links to source definitions. This is product-specific configuration knowledge (which built-in policies exist and how they are organized) that an LLM is unlikely to fully know from training. It’s not limits, troubleshooting, or architecture guidance, but rather detailed configuration options for Azure Policy. |
 | [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies) | configuration | 0.70 | The page is a catalog of Azure Policy built-in definitions, each with specific names, categories, and links to source definitions. This is product-specific configuration knowledge (which built-in policies exist and how they are organized) that an LLM is unlikely to fully know from training. It’s not limits, troubleshooting, or architecture guidance, but rather detailed configuration options for Azure Policy. |
 | [CIS Microsoft Azure Foundations Benchmark 1.1.0](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-azure-1-1-0) | security | 0.70 | Provides control-to-policy mappings for CIS Azure Foundations 1.1.0; specific security benchmark implementation details. |
 | [CIS Microsoft Azure Foundations Benchmark 1.1.0](https://learn.microsoft.com/en-us/azure/governance/policy/samples/cis-azure-1-1-0) | security | 0.70 | Provides control-to-policy mappings for CIS Azure Foundations 1.1.0; specific security benchmark implementation details. |
@@ -308,7 +284,6 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Role-
 | [Basics](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-basics) | 0.40 | Overview of Azure Policy effects and behavior; lacks detailed numeric thresholds, config tables, or error mappings. |
 | [Deny](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deny) | 0.35 | Deny effect description is conceptual; no specific configuration parameters or limits. |
 | [Audit](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-audit) | 0.30 | Describes audit effect behavior at a high level; no expert-only configuration or limits. |
-| [Built-in policies](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies) | 0.30 | This is an index of built-in policy definitions with links out to individual policies. The page itself mainly provides navigation and categorization (tags, regulatory compliance, etc.) without embedding the actual policy definitions, limits, or configuration tables. As a navigation list, it doesn’t contain the expert-level technical details required for any sub-skill type. |
 | [Compliance states](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/compliance-states) | 0.30 | Explains compliance states conceptually; no detailed configuration or numeric data indicated. |
 | [Deny action](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deny-action) | 0.30 | Describes the denyAction effect conceptually (currently only DELETE supported) but does not indicate detailed configuration parameters, limits, or troubleshooting mappings; primarily conceptual behavior of a single effect. |
 | [Index](https://learn.microsoft.com/en-us/azure/governance/policy/samples/) | 0.30 | Index/navigation page listing other documentation; no detailed limits, configs, or error mappings itself. |

@@ -1,9 +1,9 @@
 ---
 name: azure-virtual-network
-description: Expert knowledge for Azure Virtual Network development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when configuring VNet peering/DNS, public IP/SNAT, NSGs/service endpoints, IPv6/overlap, or VM throughput limits, and other Azure Virtual Network related development tasks. Not for Azure Virtual Network Manager (use azure-virtual-network-manager), Azure Virtual WAN (use azure-virtual-wan), Azure VPN Gateway (use azure-vpn-gateway), Azure ExpressRoute (use azure-expressroute).
+description: Expert knowledge for Azure Virtual Network development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when configuring VNet peering/DNS, AKS/VPN/Firewall integration, NSGs, service endpoints, or public IP upgrades, and other Azure Virtual Network related development tasks. Not for Azure Networking (use azure-networking), Azure Virtual Network Manager (use azure-virtual-network-manager), Azure Virtual WAN (use azure-virtual-wan), Azure VPN Gateway (use azure-vpn-gateway).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Virtual Network Skill
@@ -29,7 +29,7 @@ This skill requires **network access** to fetch documentation content:
 | Architecture & Design Patterns | L54-L61 | Designing Azure VNet architectures: IPv6-only peering for overlapping VNets, subnet extension for migrations, hybrid two-tier app layouts, and overall topology/connectivity planning. |
 | Limits & Quotas | L62-L69 | Network resource limits and behaviors for Azure VMs/VNets: accelerated networking support, public IP quotas, VM throughput caps, and Virtual Network scale/performance constraints. |
 | Security | L70-L79 | Securing Virtual Networks: network policies, encryption, service tags, service endpoint policies, and applying Azure Policy/security controls to VNets and Kubernetes traffic. |
-| Configuration | L80-L117 | Configuring Azure virtual networks: IPs, routing, peering, DNS, MTU, DHCP, public IP/SNAT, IPv4/IPv6 prefixes, monitoring, and network adapters/CNI for VMs and Kubernetes. |
+| Configuration | L80-L117 | Configuring Azure virtual networks: IPs, routing, peering, DNS, MTU, DHCP, public IPs, custom prefixes, monitoring, and integration with services like AKS, Firewall, VPN, and load balancers. |
 | Deployment | L118-L121 | Guidance for upgrading Azure Basic public IP addresses to Standard SKU, including requirements, steps, and considerations for network resources and downtime. |
 
 ### Best Practices
@@ -96,7 +96,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure Azure Firewall public IP associations | https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-firewall |
 | Configure public IP usage with Azure Load Balancer | https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-load-balancer |
 | Configure public IPs with Azure NAT Gateway for outbound SNAT | https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-nat-gateway |
-| Manage public IP addresses for Azure Virtual Machines | https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-vm |
+| Configure public IP addresses for Azure VMs | https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-vm |
 | Configure public IP addresses for Azure VPN gateways | https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-vpn-gateway |
 | Onboard and configure custom IPv6 address prefixes in Azure | https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/create-custom-ip-address-prefix-ipv6-portal |
 | Onboard and configure custom IPv4 address prefixes in Azure | https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/create-custom-ip-address-prefix-portal |

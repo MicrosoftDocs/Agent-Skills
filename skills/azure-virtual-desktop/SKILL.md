@@ -1,9 +1,9 @@
 ---
 name: azure-virtual-desktop
-description: Expert knowledge for Azure Virtual Desktop development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing host pools, FSLogix profiles, App Attach apps, Teams/Direct Stream, or WebRTC/MMR clients, and other Azure Virtual Desktop related development tasks. Not for Azure Virtual Machines (use azure-virtual-machines), Azure Dev Box (use azure-dev-box), Azure Lab Services (use azure-lab-services), Azure VMware Solution (use azure-vmware-solution).
+description: Expert knowledge for Azure Virtual Desktop development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring AVD host pools, autoscale, FSLogix profiles, Teams optimization, or Direct Stream/Multipath, and other Azure Virtual Desktop related development tasks. Not for Azure Virtual Machines (use azure-virtual-machines), Azure Dev Box (use azure-dev-box), Azure VMware Solution (use azure-vmware-solution).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Virtual Desktop Skill
@@ -30,7 +30,7 @@ This skill requires **network access** to fetch documentation content:
 | Architecture & Design Patterns | L83-L90 | Designing resilient AVD architectures, including DR strategies, FSLogix profile management, RDP Multipath connectivity, and automated scaling with Automation/Logic Apps. |
 | Limits & Quotas | L91-L96 | Guidance on bandwidth requirements and performance limits for Direct Stream and Microsoft Teams audio/video in Azure Virtual Desktop environments. |
 | Security | L97-L119 | Securing AVD access and sessions: identity/SSO, Conditional Access/MFA, RBAC, Kerberos/AD FS, device/clipboard/webcam redirection, watermarking, screen capture protection, and Purview forensic onboarding. |
-| Configuration | L120-L176 | Configuring AVD host pools, images, autoscale, networking, licensing, and RDP/Direct Stream features (App Attach, redirection, GPU, updates, connectivity, and monitoring). |
+| Configuration | L120-L176 | Configuring AVD session hosts, images, autoscale, networking, licensing, app attach, RDP/Direct Stream settings, and client/peripheral redirection for optimized deployments. |
 | Integrations & Coding Patterns | L177-L184 | Managing AVD via CLI/PowerShell, integrating WebRTC and multimedia redirection for video/calls, and using URI schemes to launch or control Remote Desktop clients |
 | Deployment | L185-L192 | Guides for deploying and migrating Azure Virtual Desktop: classic-to-AVD migration, hybrid/on-prem setups, region moves, and client/MMR extension deployment via Intune/Config Manager. |
 
@@ -153,14 +153,14 @@ This skill requires **network access** to fetch documentation content:
 | Configure DS Shortpath transport behavior in Azure Virtual Desktop | https://learn.microsoft.com/en-us/azure/virtual-desktop/rdp-shortpath |
 | Configure audio and video redirection over RDP for Azure Virtual Desktop | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-audio-video |
 | Configure camera and video capture redirection in Direct Stream | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-camera-webcam-video-capture |
-| Configure clipboard redirection over Direct Stream | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-clipboard |
-| Configure drive and storage redirection in Direct Stream | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-drives-storage |
+| Configure clipboard redirection for Direct Stream sessions | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-clipboard |
+| Configure drive and storage redirection over Direct Stream | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-drives-storage |
 | Configure RDP location redirection for AVD | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-location |
 | Configure MTP/PTP plug-and-play redirection in Direct Stream | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-plug-play-mtp-ptp |
-| Configure printer redirection over RDP | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-printers |
+| Configure printer redirection for Direct Stream environments | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-printers |
 | Configure scanner redirection over Direct Stream | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-scanners |
 | Configure serial and COM port redirection over RDP | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-serial-com-ports |
-| Configure USB redirection on Windows RDP clients | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-usb |
+| Configure USB device redirection on Windows via Direct Stream | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-usb |
 | Configure Direct Stream peripheral redirection settings | https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-remote-desktop-protocol |
 | Use advanced features of the Windows Remote Desktop client for AVD | https://learn.microsoft.com/en-us/azure/virtual-desktop/remote-desktop-client/client-features-windows-msrdc |
 | Connect to Azure Virtual Desktop using the Windows Remote Desktop client | https://learn.microsoft.com/en-us/azure/virtual-desktop/remote-desktop-client/connect-windows-cloud-services |

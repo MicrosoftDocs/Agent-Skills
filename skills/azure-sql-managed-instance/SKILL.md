@@ -1,9 +1,9 @@
 ---
 name: azure-sql-managed-instance
-description: Expert knowledge for Azure SQL Managed Instance development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring MI networking/VNET, failover groups/geo-replication, Kerberos auth, backups, or Managed Instance link, and other Azure SQL Managed Instance related development tasks. Not for Azure SQL Database (use azure-sql-database), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Virtual Machines (use azure-virtual-machines).
+description: Expert knowledge for Azure SQL Managed Instance development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring MI networking/endpoints, failover groups, geo-replication, backups/restore, or Managed Instance link, and other Azure SQL Managed Instance related development tasks. Not for Azure SQL Database (use azure-sql-database), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Virtual Machines (use azure-virtual-machines).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure SQL Managed Instance Skill
@@ -27,11 +27,11 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshooting | L36-L58 | Diagnosing and fixing Azure SQL Managed Instance issues: performance, connectivity, capacity, backups, geo-replication, security/ransomware, auth (Kerberos), and transaction log/memory errors. |
 | Best Practices | L59-L88 | Performance, HA/DR, security, ransomware resilience, monitoring, maintenance, and query tuning best practices for designing, operating, and troubleshooting Azure SQL Managed Instance. |
 | Decision Making | L89-L105 | Guidance for choosing Azure SQL MI vs other options, selecting tiers and subnet sizes, and planning/migrating from SQL Server, Db2, Oracle, and configuring DR/standby/link scenarios. |
-| Limits & Quotas | L106-L117 | Limits, quotas, and behaviors for SQL Managed Instance: resource caps, memory/OLTP limits, free tier constraints, backups/retention, maintenance windows, operation durations, and regional feature availability. |
-| Security | L118-L172 | Configuring authentication, encryption, auditing, network access, backup immutability, and Azure Policy for securing Azure SQL Managed Instance and related Azure SQL resources. |
-| Configuration | L173-L220 | Configuring and monitoring Azure SQL Managed Instance/Database: alerts, metrics/logs, backups/restore, maintenance windows, networking/endpoints, auditing, failover groups, and zone redundancy. |
-| Integrations & Coding Patterns | L221-L245 | Client connectivity, coding patterns, data import, automation, tracing, and Managed Instance link/HA setup for Azure SQL MI across .NET, Java, Python, Node, PHP, Go, Spark, and various networks. |
-| Deployment | L246-L258 | Deploying and managing Azure SQL Managed Instance and databases: scaling, start/stop for cost control, DR/replication, region/subnet moves, and required virtual network setup. |
+| Limits & Quotas | L106-L116 | Limits, quotas, and behaviors for SQL Managed Instance: resource caps, memory/OLTP limits, free tier constraints, backups/retention, maintenance windows, operation durations, and regional feature availability. |
+| Security | L117-L171 | Configuring authentication, encryption, auditing, network access, backup immutability, and Azure Policy for securing Azure SQL Managed Instance and related Azure SQL resources. |
+| Configuration | L172-L219 | Configuring and monitoring Azure SQL Managed Instance/Database: alerts, metrics/logs, backups/restore, maintenance windows, networking/endpoints, auditing, failover groups, and zone redundancy. |
+| Integrations & Coding Patterns | L220-L243 | Client connectivity, coding patterns, data import, automation, tracing, and Managed Instance link/HA setup for Azure SQL MI across .NET, Java, Python, Node, PHP, Go, Spark, and various networks. |
+| Deployment | L244-L257 | Deploying and scaling Managed Instance: region moves, subnet/vNet setup, feature availability, resource scaling, and data migration/replication via BACPAC and transactional replication. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -112,7 +112,6 @@ This skill requires **network access** to fetch documentation content:
 | Adopt In-memory OLTP and understand memory limits in SQL MI | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/in-memory-oltp-configure?view=azuresql |
 | Understand Azure SQL Managed Instance maintenance windows | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/maintenance-window-faq?view=azuresql |
 | Understand Azure SQL Managed Instance operation durations | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/management-operations-duration?view=azuresql |
-| Azure SQL Managed Instance feature availability by region | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql |
 | Understand Azure SQL Managed Instance resource limits | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/resource-limits?view=azuresql |
 
 ### Security
@@ -225,7 +224,6 @@ This skill requires **network access** to fetch documentation content:
 | Use Visual Studio .NET to query Azure SQL | https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-dotnet-visual-studio?view=azuresql |
 | Connect to Azure SQL using Go and go-mssqldb | https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-go?view=azuresql |
 | Connect Java applications to Azure SQL with JDBC | https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-java?view=azuresql |
-| Use Node.js to connect and query Azure SQL | https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-nodejs?view=azuresql |
 | Use PHP to connect and query Azure SQL | https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-php?view=azuresql |
 | Connect and query Azure SQL using Python | https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-python?view=azuresql |
 | Configure and use Spark connector with Azure SQL | https://learn.microsoft.com/en-us/azure/azure-sql/database/spark-connector?view=azuresql |
@@ -251,6 +249,7 @@ This skill requires **network access** to fetch documentation content:
 | Check Azure SQL Database feature availability by region | https://learn.microsoft.com/en-us/azure/azure-sql/database/region-availability?view=azuresql |
 | Scale Azure SQL Database and Managed Instance resources | https://learn.microsoft.com/en-us/azure/azure-sql/database/scale-resources?view=azuresql |
 | Move Azure SQL Managed Instance to another region | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/move-resources-across-regions?view=azuresql |
+| Check Azure SQL Managed Instance feature availability by region | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql |
 | Configure transactional replication between SQL Managed Instances | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/replication-between-two-instances-configure-tutorial?view=azuresql |
 | Set up replication between SQL Managed Instance and SQL Server | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/replication-two-instances-and-sql-server-configure-tutorial?view=azuresql |
 | Create a virtual network for Azure SQL Managed Instance deployment | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/virtual-network-subnet-create-arm-template?view=azuresql |

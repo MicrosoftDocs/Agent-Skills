@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   best-practices: Best practices for scaling, customizing models (brands, language,
     speech), using AI agents for real-time insights, and designing disaster recovery/failover
@@ -13,9 +13,9 @@ category_descriptions:
   configuration: 'Configuring Video Indexer: camera and live analysis setup, custom
     AI insights, OpenAI-based summarization, indexing options, speaker identities,
     regions, and monitoring/diagnostics.'
-  limits-quotas: Limits, quotas, formats, and behaviors for Video Indexer (recording
-    durations, event summaries, language support/capabilities) and how to view/manage
-    these constraints.
+  limits-quotas: Limits, quotas, formats, and language support for Video Indexer,
+    plus how recording durations and event summaries from live cameras are constrained
+    and managed.
   deployment: Deploying Azure AI Video Indexer via Arc extension or ARM templates,
     and creating/managing real-time extensions for live video processing and integration.
   integrations: Using Video Indexer APIs, widgets, and low-code tools to call the
@@ -29,14 +29,12 @@ skill_description: Expert knowledge for Azure AI Video Indexer development inclu
   integrations & coding patterns, and deployment. Use when configuring live camera
   analysis, custom insights, OpenAI summaries, APIs/widgets, or face redaction, and
   other Azure AI Video Indexer related development tasks. Not for Azure AI Vision
-  (use azure-ai-vision), Azure AI Custom Vision (use azure-custom-vision), Azure AI
-  Face (use azure-face), Azure AI Document Intelligence (use azure-document-intelligence).
+  (use azure-ai-vision), Azure AI Search (use azure-cognitive-search).
 use_when: Use when configuring live camera analysis, custom insights, OpenAI summaries,
   APIs/widgets, or face redaction, and other Azure AI Video Indexer related development
   tasks.
-confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Custom
-  Vision (use azure-custom-vision), Azure AI Face (use azure-face), Azure AI Document
-  Intelligence (use azure-document-intelligence).
+confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Search
+  (use azure-cognitive-search).
 ---
 # Azure AI Video Indexer Crawl Report
 
@@ -50,8 +48,8 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Cust
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 3
-- **Unchanged**: 80
+- **Updated Pages**: 1
+- **Unchanged**: 82
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-video-indexer/azure-video-indexer.csv`
 
@@ -73,18 +71,14 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Cust
 
 ### Updated Pages
 
-- [FAQ](https://learn.microsoft.com/en-us/azure/azure-video-indexer/faq)
-  - Updated: 2025-12-18T23:08:00.000Z → 2026-12-04T07:04:00.000Z
-- [Azure AI Video Indexer enabled by Azure Arc](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/)
-  - Updated: 2026-06-16T17:09:00Z → 2026-12-04T07:04:00Z
-- [Azure AI Video Indexer documentation](https://learn.microsoft.com/en-us/azure/azure-video-indexer/cloud/)
-  - Updated: 2026-06-16T17:09:00Z → 2026-12-04T07:04:00Z
+- [Support matrix and limitations](https://learn.microsoft.com/en-us/azure/azure-video-indexer/avi-support-matrix)
+  - Updated: 2026-07-13T22:11:00.000Z → 2026-12-17T18:02:00.000Z
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Support matrix and limitations](https://learn.microsoft.com/en-us/azure/azure-video-indexer/avi-support-matrix) | limits-quotas | 0.95 | Explicitly described as a support matrix and service limits article; such pages list exact file size/duration limits, supported formats, languages, and other numeric constraints that are not generally known from training data. |
+| [Support matrix and limitations](https://learn.microsoft.com/en-us/azure/azure-video-indexer/avi-support-matrix) | limits-quotas | 0.95 | The support matrix explicitly lists file size and duration limits, supported codecs and formats, language and OCR support, and other service constraints for Azure AI Video Indexer. These are product-specific numerical limits and capability matrices that an LLM wouldn't reliably know from training, matching the limits-quotas criteria. |
 | [Troubleshooting guide](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/azure-video-indexer-enabled-by-arc-troubleshooting) | troubleshooting | 0.86 | The page is explicitly a troubleshooting guide for Azure AI Video Indexer enabled by Arc, focused on connectivity, streaming, and encoding problems. Such content typically includes product-specific error symptoms, causes, and resolutions (for example, Arc connectivity checks, service-specific logs, and remediation steps) that go beyond generic debugging knowledge and are unique to this integration. |
 | [Connect Azure OpenAI](https://learn.microsoft.com/en-us/azure/azure-video-indexer/connect-azure-open-ai-task) | configuration | 0.80 | Explains creating/updating a Video Indexer account with an Azure OpenAI connection; this is configuration-focused and likely includes specific setting names, required fields, and constraints for wiring the two services together. |
 | [Firewall protected storage](https://learn.microsoft.com/en-us/azure/azure-video-indexer/storage-behind-firewall) | security | 0.78 | The page describes configuring Video Indexer with firewall-protected Azure Storage, including requirements like storage account type (Standard general-purpose v2) and use of user/system-assigned managed identities. These are product-specific security and access configuration details, matching the security sub-skill. |

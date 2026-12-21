@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   limits-quotas: 'Limits, timing, and billing rules for Azure Repos: ELM cutover/sync
     windows, Git repo size/usage quotas, and GitHub Advanced Security licensing in
@@ -45,13 +45,13 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 - **Total Pages**: 220
 - **Fetched**: 220
 - **Fetch Failed**: 0
-- **Classified**: 141
-- **Unclassified**: 79
+- **Classified**: 140
+- **Unclassified**: 80
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 12
-- **Unchanged**: 208
+- **Updated Pages**: 1
+- **Unchanged**: 219
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-repos/azure-repos.csv`
 
@@ -65,38 +65,16 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | decision-making | 6 | 2.7% |
 | integrations | 49 | 22.3% |
 | limits-quotas | 4 | 1.8% |
-| security | 26 | 11.8% |
+| security | 25 | 11.4% |
 | troubleshooting | 12 | 5.5% |
-| *(Unclassified)* | 79 | 35.9% |
+| *(Unclassified)* | 80 | 36.4% |
 
 ## Changes
 
 ### Updated Pages
 
-- [Secure repositories and pull requests](https://learn.microsoft.com/en-us/azure/devops/repos/git/secure-repositories-pull-requests?view=azure-devops)
-  - Updated: 2026-07-10T21:03:00.000Z → 2026-11-08T08:00:00.000Z
-- [Set branch policies](https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies?view=azure-devops)
-  - Updated: 2026-07-17T01:06:00.000Z → 2026-11-08T08:00:00.000Z
-- [Troubleshooting and FAQs](https://learn.microsoft.com/en-us/azure/devops/repos/git/copilot-code-reviews-faq?view=azure-devops)
-  - Updated: 2026-08-06T18:03:00.000Z → 2026-11-18T21:48:00.000Z
-- [1. Learn about Enterprise Live Migrations](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/overview?view=azure-devops)
-  - Updated: 2026-09-10T08:00:00.000Z → 2026-12-10T23:05:00.000Z
-- [2. Complete prerequisites](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/prerequisites?view=azure-devops)
-  - Updated: 2026-09-10T08:00:00.000Z → 2026-12-10T23:05:00.000Z
-- [5. Cutover to GitHub](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/cut-over-to-github?view=azure-devops)
-  - Updated: 2026-08-06T22:04:00.000Z → 2026-11-18T21:48:00.000Z
-- [6. Complete post-migration tasks](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/post-migration?view=azure-devops)
-  - Updated: 2026-09-11T00:04:00.000Z → 2026-11-18T21:48:00.000Z
-- [ELM CLI reference](https://learn.microsoft.com/en-us/azure/devops/repos/enterprise-live-migrations/elm-cli-reference?view=azure-devops)
-  - Updated: 2026-09-10T08:00:00.000Z → 2026-11-18T21:48:00.000Z
-- [Cross-platform compatibility](https://learn.microsoft.com/en-us/azure/devops/repos/git/os-compatibility?view=azure-devops)
-  - Updated: 2025-10-27T22:02:00.000Z → 2026-12-04T19:07:00.000Z
-- [Configure GitHub Advanced Security](https://learn.microsoft.com/en-us/azure/devops/repos/security/configure-github-advanced-security-features?view=azure-devops)
-  - Updated: 2026-11-06T08:00:00.000Z → 2026-12-09T08:00:00.000Z
-- [Copilot Autofix for code security alerts](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-autofix?view=azure-devops)
-  - Updated: 2026-11-06T08:00:00.000Z → 2026-12-01T19:06:00.000Z
-- [Billing for GitHub Advanced Security](https://learn.microsoft.com/en-us/azure/devops/repos/security/github-advanced-security-billing?view=azure-devops)
-  - Updated: 2026-11-06T08:00:00.000Z → 2026-11-30T08:00:00.000Z
+- [Import repo](https://learn.microsoft.com/en-us/azure/devops/repos/git/import-git-repository?view=azure-devops)
+  - Updated: 2026-02-25T14:06:00.000Z → 2026-12-16T14:04:00.000Z
 
 ## Classified Pages
 
@@ -216,7 +194,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Difference](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/difference-command?view=azure-devops) | integrations | 0.65 | tf difference command options and usage; product-specific CLI parameters for diff operations. |
 | [Help](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/help-command-team-foundation-version-control?view=azure-devops) | integrations | 0.65 | Documents tf help command usage and syntax, which is product-specific command behavior. |
 | [Ignore files](https://learn.microsoft.com/en-us/azure/devops/repos/git/ignore-files?view=azure-devops) | best-practices | 0.65 | Provides concrete guidance on excluding files using .gitignore and related mechanisms; product-specific recommendations and patterns for managing tracked vs untracked files. |
-| [Import repo](https://learn.microsoft.com/en-us/azure/devops/repos/git/import-git-repository?view=azure-devops) | security | 0.65 | Shows how to import repos using specific authentication methods (Entra tokens, PATs, etc.); product-specific security configuration guidance. |
 | [Labels](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/labels-command?view=azure-devops) | integrations | 0.65 | Documents tf labels command syntax and server interaction details. |
 | [LocalVersions](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/localversions-command?view=azure-devops) | integrations | 0.65 | CLI reference for tf localversions with TFVC-specific semantics. |
 | [Manage feature isolation](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/effective-feature-isolation-on-tfvc?view=azure-devops) | architecture-patterns | 0.65 | Explores a specific 'feature isolation' branching strategy in TFVC, including when and how to use it, which is a product-specific design pattern. |
@@ -309,6 +286,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | [Delete a Git branch](https://learn.microsoft.com/en-us/azure/devops/repos/git/delete-git-branch?view=azure-devops) | 0.20 | Task-focused how-to for deleting Git branches via portal, Visual Studio, or CLI; no product-specific limits, configs, error codes, or decision matrices beyond generic Git usage. |
 | [Develop an app](https://learn.microsoft.com/en-us/azure/devops/repos/tfvc/develop-your-app-team-foundation-version-control?view=azure-devops) | 0.20 | Aggregates resources on developing with TFVC; largely conceptual and navigational rather than detailed expert guidance. |
 | [Find a file](https://learn.microsoft.com/en-us/azure/devops/repos/git/find-a-file?view=azure-devops) | 0.20 | Explains how to find a file in a Git repo via the Azure DevOps UI. This is basic usage guidance without product-specific configuration parameters, limits, or troubleshooting details. |
+| [Import repo](https://learn.microsoft.com/en-us/azure/devops/repos/git/import-git-repository?view=azure-devops) | 0.20 | Primarily a how-to guide for importing Git repositories into Azure DevOps using various authentication methods. It doesn't list product-specific limits, quotas, configuration parameter tables, error-code-based troubleshooting, or decision matrices. The security mention (Entra tokens vs PATs) is high-level guidance without specific RBAC roles, scopes, or configuration values. |
 | [Move a repo to another project](https://learn.microsoft.com/en-us/azure/devops/repos/git/move-git-repos-between-team-projects?view=azure-devops) | 0.20 | Step-by-step guidance for moving Git repos between Azure DevOps projects; no product-specific limits, config tables, error-code mappings, or decision matrices. |
 | [Pull request templates](https://learn.microsoft.com/en-us/azure/devops/repos/git/pull-request-templates?view=azure-devops) | 0.20 | Primarily explains how to use pull request templates and why they’re useful. It’s a procedural/overview page without product-specific limits, configuration tables, error codes, or quantified best-practice guidance beyond generic PR description advice. |
 | [Review history](https://learn.microsoft.com/en-us/azure/devops/repos/git/review-history?view=azure-devops) | 0.20 | Page explains how to review Git history in Azure Repos/Visual Studio. It is a usage/tutorial-style guide without product-specific limits, configuration tables, error-code mappings, or specialized patterns beyond generic Git operations that an LLM would already know. |

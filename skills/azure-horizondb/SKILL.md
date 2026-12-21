@@ -1,9 +1,9 @@
 ---
 name: azure-horizondb
-description: Expert knowledge for Azure Horizondb development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building HorizonDB vector/graph search, pgvector/AGE tuning, AI pipelines, HA failover, or secure auth, and other Azure Horizondb related development tasks. Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Database (use azure-sql-database), Azure Table Storage (use azure-table-storage), Azure Blob Storage (use azure-blob-storage).
+description: Expert knowledge for Azure Horizondb development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building vector/hybrid search, pgvector/AGE graphs, AI pipelines, HA clusters, or semantic search apps, and other Azure Horizondb related development tasks. Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Database (use azure-sql-database), Azure Table Storage (use azure-table-storage), Azure Blob Storage (use azure-blob-storage).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Horizondb Skill
@@ -26,13 +26,13 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L37-L43 | Diagnosing and fixing HorizonDB issues: extension management errors, TLS/SSL connection failures, and transaction ID wraparound detection and resolution. |
 | Best Practices | L44-L56 | Best practices for data prep, vector/hybrid search, pgvector and Apache AGE tuning, Query Store config/usage, autovacuum tuning, and planned failover in Azure HorizonDB. |
-| Decision Making | L57-L62 | Guidance on choosing optimal vector index types for HorizonDB workloads and designing business continuity, backup, and disaster recovery strategies for HorizonDB deployments. |
-| Architecture & Design Patterns | L63-L71 | Patterns for building HorizonDB apps: graph-augmented RAG, hybrid BM25+vector search, durable SQL workflows, AI pipelines for AGE graphs, and HA/failover architectures. |
-| Limits & Quotas | L72-L80 | Maintenance windows, reader node limits, quota increase requests, and how HorizonDB compute SKUs affect limits and PostgreSQL defaults |
-| Security | L81-L99 | Securing HorizonDB: auth (SCRAM, Entra, users/roles), TLS/SSL, data-at-rest encryption, managed identities, deletion protection, and overall security best practices. |
-| Configuration | L100-L162 | Configuring HorizonDB clusters: AI models, backups/restore, extensions, logging/monitoring, networking/firewalls, and detailed PostgreSQL parameter tuning (performance, WAL, memory, replication). |
-| Integrations & Coding Patterns | L163-L181 | Patterns and SQL functions for integrating HorizonDB with AI tools (LangChain, orchestration), vector/BM25 search, embeddings, ranking, knowledge graphs, and Azure Storage data pipelines. |
-| Deployment | L182-L188 | Guides for deploying HorizonDB: building a semantic search app and migrating data from PostgreSQL and Oracle using dumps and Azure Database Migration Service. |
+| Decision Making | L57-L63 | Guidance on choosing vector indexes, planning HorizonDB disaster recovery/backup strategies, and optimizing costs with reserved capacity options and management. |
+| Architecture & Design Patterns | L64-L72 | Patterns for building HorizonDB apps: graph-augmented RAG, hybrid BM25+vector search, durable SQL workflows, AI pipelines for AGE graphs, and HA/failover architectures. |
+| Limits & Quotas | L73-L81 | Maintenance windows, reader node limits, quota increase requests, and how HorizonDB compute SKUs affect limits and PostgreSQL defaults |
+| Security | L82-L100 | Securing HorizonDB: auth (SCRAM, Entra, users/roles), TLS/SSL, data-at-rest encryption, managed identities, deletion protection, and overall security best practices. |
+| Configuration | L101-L164 | Configuring HorizonDB clusters: AI calls, backups/restore, networking/firewalls, extensions, logging/metrics, and detailed PostgreSQL parameter tuning (performance, WAL, replication). |
+| Integrations & Coding Patterns | L165-L183 | Patterns and SQL functions for integrating HorizonDB with AI tools (LangChain, orchestration), vector/BM25 search, embeddings, ranking, knowledge graphs, and Azure Storage data pipelines. |
+| Deployment | L184-L190 | Guides for deploying HorizonDB: building a semantic search app, migrating PostgreSQL/Oracle via DMS, and dumping/restoring PostgreSQL data into HorizonDB. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -59,6 +59,7 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Select the right vector index for HorizonDB workloads | https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-index-selection-guide |
 | Plan business continuity strategies with HorizonDB | https://learn.microsoft.com/en-us/azure/horizondb/backup-restore/concepts-business-continuity |
+| Choose and manage Azure HorizonDB reserved capacity | https://learn.microsoft.com/en-us/azure/horizondb/configure-maintain/concepts-reserved-pricing |
 
 ### Architecture & Design Patterns
 | Topic | URL |
@@ -100,6 +101,7 @@ This skill requires **network access** to fetch documentation content:
 ### Configuration
 | Topic | URL |
 |-------|-----|
+| Configure Azure API Management for HorizonDB azure_ai calls | https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-api-management |
 | Configure AI Model Management (AIMM) in HorizonDB | https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-model-management |
 | Migrate legacy azure_ai calls to the ai schema | https://learn.microsoft.com/en-us/azure/horizondb/ai/migrate-ai-schema |
 | Configure DiskANN vector indexes in HorizonDB | https://learn.microsoft.com/en-us/azure/horizondb/ai/vector-index-diskann |
@@ -185,4 +187,4 @@ This skill requires **network access** to fetch documentation content:
 | Build end-to-end semantic search app on HorizonDB | https://learn.microsoft.com/en-us/azure/horizondb/ai/build-semantic-search-app |
 | Dump and restore PostgreSQL databases to HorizonDB | https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-dump-restore |
 | Migrate Oracle data to Azure HorizonDB using DMS | https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-oracle-to-horizondb |
-| Migrate PostgreSQL workloads to Azure HorizonDB with DMS | https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-postgresql-using-database-migration-service |
+| Migrate PostgreSQL workloads to Azure HorizonDB using DMS | https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-postgresql-using-database-migration-service |

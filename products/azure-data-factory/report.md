@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: 'Configuring ADF: pipelines, activities, triggers, parameters, runtimes
     (Azure/Self-hosted/SSIS), connectors, formats, monitoring, fault tolerance, and
@@ -8,8 +8,8 @@ category_descriptions:
     cost/pricing and reserved capacity, migration/modernization of SSIS/Synapse/EDW,
     and upgrade readiness planning.
   security: 'Securing Data Factory: auth, roles, encryption, Key Vault, managed identities,
-    VNets/private endpoints, firewall/Policy configs, and secure access to SQL, Purview,
-    and SSIS IR.'
+    VNets/private endpoints, firewall/Policy configs, secure IR (Azure-SSIS/self-hosted)
+    and on-prem/SQL access.'
   integrations: Patterns for connecting ADF to many data sources (SAP, SaaS apps,
     DBs, files, Fabric), using mapping data flow functions, SSIS in ADF, templates,
     and SDK/API-based integration.
@@ -30,13 +30,12 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Data Factory development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  building ADF pipelines/triggers, SAP CDC, SSIS IR, Key Vault/MI security, or CI/CD
+  building ADF pipelines, triggers, runtimes, SAP CDC, mapping data flows, or CI/CD
   deployments, and other Azure Data Factory related development tasks. Not for Azure
   Synapse Analytics (use azure-synapse-analytics), Azure Databricks (use azure-databricks),
   Azure Stream Analytics (use azure-stream-analytics), Azure Data Explorer (use azure-data-explorer).
-use_when: Use when building ADF pipelines/triggers, SAP CDC, SSIS IR, Key Vault/MI
-  security, or CI/CD deployments, and other Azure Data Factory related development
-  tasks.
+use_when: Use when building ADF pipelines, triggers, runtimes, SAP CDC, mapping data
+  flows, or CI/CD deployments, and other Azure Data Factory related development tasks.
 confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics),
   Azure Databricks (use azure-databricks), Azure Stream Analytics (use azure-stream-analytics),
   Azure Data Explorer (use azure-data-explorer).
@@ -53,8 +52,8 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 42
-- **Unchanged**: 463
+- **Updated Pages**: 1
+- **Unchanged**: 504
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-data-factory/azure-data-factory.csv`
 
@@ -77,47 +76,8 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 
 ### Updated Pages
 
-- [Upgrade Azure Data Factory pipelines to Fabric](https://learn.microsoft.com/en-us/azure/data-factory/how-to-upgrade-your-azure-data-factory-pipelines-to-fabric-data-factory)
-  - Updated: 2026-09-22T17:11:00.000Z → 2026-12-09T08:00:00.000Z
-- [Create a data flow](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-create)
-  - Updated: 2026-04-28T06:29:00.000Z → 2026-12-11T12:42:00.000Z
-- [Transform data with mapping data flows](https://learn.microsoft.com/en-us/azure/data-factory/tutorial-data-flow)
-  - Updated: 2025-04-21T17:04:00.000Z → 2026-12-09T08:00:00.000Z
-- [Mapping data flow overview](https://learn.microsoft.com/en-us/azure/data-factory/concepts-data-flow-overview)
-  - Updated: 2026-04-28T06:29:00.000Z → 2026-12-10T08:00:00.000Z
-- [Expression language](https://learn.microsoft.com/en-us/azure/data-factory/data-transformation-functions)
-  - Updated: 2026-03-25T22:12:00.000Z → 2026-11-26T06:13:00.000Z
-- [Aggregate functions](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-aggregate-functions)
-  - Updated: 2026-02-27T23:17:00.000Z → 2026-11-26T06:13:00.000Z
-- [Array functions](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-array-functions)
-  - Updated: 2025-11-18T18:43:00.000Z → 2026-11-26T06:13:00.000Z
-- [Cached lookup functions](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-cached-lookup-functions)
-  - Updated: 2026-02-26T06:24:00.000Z → 2026-11-26T06:13:00.000Z
-- [Conversion functions](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-conversion-functions)
-  - Updated: 2026-08-05T17:12:00.000Z → 2026-11-26T06:13:00.000Z
-- [Map functions](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-map-functions)
-  - Updated: 2026-02-26T23:12:00.000Z → 2026-11-26T06:13:00.000Z
-- [Metafunctions](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-metafunctions)
-  - Updated: 2026-03-25T22:12:00.000Z → 2026-11-26T06:13:00.000Z
-- [Window functions](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-window-functions)
-  - Updated: 2026-03-25T22:12:00.000Z → 2026-11-26T06:13:00.000Z
-- [User defined functions](https://learn.microsoft.com/en-us/azure/data-factory/concepts-data-flow-udf)
-  - Updated: 2026-03-25T22:12:00.000Z → 2026-11-26T06:13:00.000Z
-- [Roles and permissions](https://learn.microsoft.com/en-us/azure/data-factory/concepts-roles-permissions)
-  - Updated: 2025-07-29T22:11:00.000Z → 2026-11-30T12:44:00.000Z
-- [Troubleshoot performance](https://learn.microsoft.com/en-us/azure/data-factory/copy-activity-performance-troubleshooting)
-  - Updated: 2025-02-13T08:00:00.000Z → 2026-12-07T08:00:00.000Z
-- [Transformation overview](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-transformation-overview)
-  - Updated: 2026-04-28T06:29:00.000Z → 2026-12-11T12:42:00.000Z
-- [Aggregate](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-aggregate)
-  - Updated: 2026-04-28T06:29:00.000Z → 2026-12-11T12:42:00.000Z
-- [Alter row](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-alter-row)
-  - Updated: 2026-04-28T06:29:00.000Z → 2026-12-11T12:42:00.000Z
-- [Assert](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-assert)
-  - Updated: 2026-04-28T06:29:00.000Z → 2026-12-11T12:42:00.000Z
-- [Conditional split](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-conditional-split)
-  - Updated: 2026-04-28T06:29:00.000Z → 2026-12-11T12:42:00.000Z
-- *...and 22 more*
+- [Secure your Azure Data Factory](https://learn.microsoft.com/en-us/azure/data-factory/secure-your-azure-data-factory)
+  - Updated: 2026-09-02T22:13:00.000Z → 2026-12-15T08:00:00.000Z
 
 ## Classified Pages
 
@@ -431,7 +391,7 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 | [Sample pre- and post-deployment script](https://learn.microsoft.com/en-us/azure/data-factory/continuous-integration-delivery-sample-script) | deployment | 0.70 | Sample shows pre/post deployment scripts for Data Factory CI/CD. It typically includes concrete script commands, parameters, and ordering tied to ADF’s ARM deployment behavior, which are product-specific deployment details. |
 | [Schedule Azure-SSIS integration runtime](https://learn.microsoft.com/en-us/azure/data-factory/how-to-schedule-azure-ssis-integration-runtime) | configuration | 0.70 | Scheduling Azure-SSIS IR uses specific pipeline triggers, activity configurations, and possibly time-based settings that are concrete configuration patterns for this service. |
 | [Script activity](https://learn.microsoft.com/en-us/azure/data-factory/transform-data-using-script) | integrations | 0.70 | Script activity documentation generally lists activity properties (script, scriptPath, parameters, timeout) and supported sources/targets, which are specific configuration and coding patterns for ADF/Synapse pipelines. |
-| [Secure your Azure Data Factory](https://learn.microsoft.com/en-us/azure/data-factory/secure-your-azure-data-factory) | security | 0.70 | The page focuses on securing Azure Data Factory with product-specific guidance across network security, identity and access management, data protection, logging, governance, and recovery. While the summary is high level, this type of article typically includes concrete Azure Data Factory security configurations (for example, specific RBAC roles, managed identity usage, private endpoints, key vault integration, and logging settings) that go beyond generic security concepts and are unique to the service. |
+| [Secure your Azure Data Factory](https://learn.microsoft.com/en-us/azure/data-factory/secure-your-azure-data-factory) | security | 0.70 | The page provides product-specific security guidance for Azure Data Factory, including concrete recommendations for network security, identity and access management, data protection, logging, governance, and recovery. It goes beyond generic security concepts by detailing how to apply Zero Trust principles with Data Factory-specific configurations and patterns, which qualifies as expert security knowledge rather than a high-level overview. |
 | [Select](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-select) | configuration | 0.70 | Select transformation documentation generally lists configuration options (column mapping, renaming, pattern selection, dropping columns) and UI behaviors specific to ADF/Synapse mapping data flows, which are concrete product configuration details. |
 | [Sort](https://learn.microsoft.com/en-us/azure/data-factory/data-flow-sort) | configuration | 0.70 | Sort transformation pages usually describe configuration parameters (sort keys, ascending/descending, stable sort, partitioning) and performance-related options specific to ADF/Synapse mapping data flows, which are concrete product configuration details. |
 | [Source control](https://learn.microsoft.com/en-us/azure/data-factory/source-control) | configuration | 0.70 | Source control setup for ADF typically includes product-specific configuration options (e.g., Git repo settings, collaboration branches, publish branches, feature flags like 'Use Git', and how UX authoring mode switches between live and Git). These are concrete, named settings and behaviors unique to ADF rather than generic Git concepts, fitting the configuration category. |

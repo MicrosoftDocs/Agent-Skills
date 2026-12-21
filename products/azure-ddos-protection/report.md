@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: Configuring Azure DDoS Protection policies, deployments, alerts,
     logging, monitoring schemas, and Azure Policy via portal, CLI, PowerShell, ARM,
@@ -7,6 +7,9 @@ category_descriptions:
   decision-making: Guidance on when to use custom DDoS policies, and how to compare
     Azure DDoS Protection tiers, features, and pricing to choose the right plan and
     settings.
+  security: Configuring and managing Azure DDoS IP/Network Protection (portal, CLI,
+    PowerShell), understanding limits/behavior, permissions, and security hardening
+    for DDoS deployments
   best-practices: Guidance on safe cost optimization, incident response planning,
     core configuration best practices, and how to run controlled DDoS simulation tests
     with Azure DDoS Protection.
@@ -19,17 +22,15 @@ category_descriptions:
   troubleshooting: 'Handling and investigating DDoS attacks: engaging Rapid Response,
     reading Defender for Cloud DDoS alerts, and analyzing DDoS Protection logs in
     Log Analytics for root cause and mitigation.'
-  security: Configuring and securing Azure DDoS IP/Network Protection using portal,
-    CLI, and PowerShell, including permissions setup and hardening best practices.
 skill_description: Expert knowledge for Azure DDoS Protection development including
   troubleshooting, best practices, decision making, architecture & design patterns,
-  security, configuration, and deployment. Use when configuring DDoS policies, NAT
-  Gateway StdV2 protection, alerts/logs, Rapid Response, or Log Analytics, and other
-  Azure DDoS Protection related development tasks. Not for Azure Firewall (use azure-firewall),
+  security, configuration, and deployment. Use when configuring DDoS policies, IP/Network
+  Protection, NAT Gateway StandardV2, alerts/logs, or Rapid Response, and other Azure
+  DDoS Protection related development tasks. Not for Azure Firewall (use azure-firewall),
   Azure Firewall Manager (use azure-firewall-manager), Azure Web Application Firewall
   (use azure-web-application-firewall), Azure Virtual Network (use azure-virtual-network).
-use_when: Use when configuring DDoS policies, NAT Gateway StdV2 protection, alerts/logs,
-  Rapid Response, or Log Analytics, and other Azure DDoS Protection related development
+use_when: Use when configuring DDoS policies, IP/Network Protection, NAT Gateway StandardV2,
+  alerts/logs, or Rapid Response, and other Azure DDoS Protection related development
   tasks.
 confusable_not_for: Not for Azure Firewall (use azure-firewall), Azure Firewall Manager
   (use azure-firewall-manager), Azure Web Application Firewall (use azure-web-application-firewall),
@@ -42,13 +43,13 @@ confusable_not_for: Not for Azure Firewall (use azure-firewall), Azure Firewall 
 - **Total Pages**: 40
 - **Fetched**: 40
 - **Fetch Failed**: 0
-- **Classified**: 32
-- **Unclassified**: 8
+- **Classified**: 33
+- **Unclassified**: 7
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 14
-- **Unchanged**: 24
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 39
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-ddos-protection/azure-ddos-protection.csv`
 
@@ -61,47 +62,16 @@ confusable_not_for: Not for Azure Firewall (use azure-firewall), Azure Firewall 
 | configuration | 13 | 32.5% |
 | decision-making | 3 | 7.5% |
 | deployment | 1 | 2.5% |
-| security | 7 | 17.5% |
+| security | 8 | 20.0% |
 | troubleshooting | 2 | 5.0% |
-| *(Unclassified)* | 8 | 20.0% |
+| *(Unclassified)* | 7 | 17.5% |
 
 ## Changes
 
-### New Pages
-
-- [DDoS protection for NAT Gateway StandardV2 (preview)](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-nat-gateway-standardv2)
-- [PowerShell](https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-custom-policy-powershell)
-
 ### Updated Pages
 
-- [What is Azure DDoS Protection?](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview)
-  - Updated: 2025-07-08T08:00:00.000Z → 2026-10-21T08:00:00.000Z
-- [Azure DDoS Protection features](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-features)
-  - Updated: 2026-07-22T22:29:00.000Z → 2026-11-18T06:23:00.000Z
-- [DDoS custom policy overview](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-custom-policy-overview)
-  - Updated: 2026-10-26T17:12:00.000Z → 2026-11-18T06:23:00.000Z
-- [Tier comparison](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-sku-comparison)
-  - Updated: 2026-03-17T08:00:00.000Z → 2026-11-17T23:13:00.000Z
 - [FAQ](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-faq)
-  - Updated: 2026-04-02T06:24:00.000Z → 2026-11-18T06:23:00.000Z
-- [Portal](https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-custom-policy-portal)
-  - Updated: 2026-10-26T17:12:00.000Z → 2026-11-18T06:23:00.000Z
-- [CLI](https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-custom-policy-cli)
-  - Updated: 2026-10-26T17:12:00.000Z → 2026-11-18T06:23:00.000Z
-- [ARM template](https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-custom-policy-template)
-  - Updated: 2026-07-22T22:29:00.000Z → 2026-11-18T06:23:00.000Z
-- [Reference architectures](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-reference-architectures)
-  - Updated: 2026-03-17T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [Configure metric alerts through portal](https://learn.microsoft.com/en-us/azure/ddos-protection/alerts)
-  - Updated: 2026-03-17T08:00:00.000Z → 2026-11-17T23:13:00.000Z
-- [Configure diagnostic logging alerts](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-diagnostic-alert-templates)
-  - Updated: 2026-10-30T05:22:00.000Z → 2026-11-17T23:13:00.000Z
-- [Monitor Azure DDoS Protection](https://learn.microsoft.com/en-us/azure/ddos-protection/monitor-ddos-protection)
-  - Updated: 2026-03-17T08:00:00.000Z → 2026-11-17T23:13:00.000Z
-- [Test with simulation partners](https://learn.microsoft.com/en-us/azure/ddos-protection/test-through-simulations)
-  - Updated: 2026-06-17T22:15:00.000Z → 2026-10-21T08:00:00.000Z
-- [Monitoring data reference](https://learn.microsoft.com/en-us/azure/ddos-protection/monitor-ddos-protection-reference)
-  - Updated: 2026-04-02T06:24:00.000Z → 2026-11-17T23:13:00.000Z
+  - Updated: 2026-11-18T06:23:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 
@@ -125,6 +95,7 @@ confusable_not_for: Not for Azure Firewall (use azure-firewall), Azure Firewall 
 | [Cost optimization principles](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-optimization-guide) | best-practices | 0.70 | Described as cost optimization principles with concrete strategies to balance security and cost; likely includes product-specific recommendations and trade-offs for configuring and using DDoS Protection, which are best-practices. |
 | [DDoS custom policy overview](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-custom-policy-overview) | decision-making | 0.70 | Explains how custom policy overrides adaptive thresholds and is useful for specific workload types (latency-sensitive, high-throughput, predictable spikes). This is product-specific guidance on when to choose custom policy vs default auto-tuning, fitting decision-making. Summary suggests scenario-based recommendations rather than just conceptual overview. |
 | [Engage DDoS Rapid Response (DRR)](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-rapid-response) | troubleshooting | 0.70 | Describes how to engage the DDoS Rapid Response team during active attacks and for post-attack analysis; operational guidance for handling incidents, which is part of troubleshooting/incident response for this service. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-faq) | security | 0.70 | The FAQ includes product-specific details about how Azure DDoS Protection operates, such as what traffic is monitored, how mitigation is triggered, interactions with other Azure networking features, and configuration/behavior nuances that aren't generic security knowledge. While it’s not a pure configuration reference, the content is security-focused and contains Azure-specific operational and behavioral guidance that an LLM is unlikely to know from training. |
 | [Inline L7 DDoS protection with Gateway Load Balancer and partner NVAs](https://learn.microsoft.com/en-us/azure/ddos-protection/inline-protection-glb) | architecture-patterns | 0.70 | Described as covering scenarios, architecture, deployment steps, and best practices for inline L7 protection using Gateway Load Balancer and partner NVAs; this is a product-specific architecture pattern for latency-sensitive workloads. |
 | [Monitoring data reference](https://learn.microsoft.com/en-us/azure/ddos-protection/monitor-ddos-protection-reference) | configuration | 0.70 | Monitoring data reference article; likely includes detailed schema for metrics/logs (including changes to DDoSMitigationReports vs DDoSMitigationFlowLogs). This is expert configuration/reference for monitoring settings and data structures. |
 | [PowerShell](https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-protection-powershell) | security | 0.70 | PowerShell quickstart necessarily includes specific cmdlet names, parameter names, and required values to create and link a DDoS protection plan to a virtual network. These are product-specific security configuration details beyond generic knowledge. |
@@ -144,7 +115,6 @@ confusable_not_for: Not for Azure Firewall (use azure-firewall), Azure Firewall 
 
 | TOC Title | Confidence | Reason |
 |-----------|------------|--------|
-| [FAQ](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-faq) | 0.40 | FAQ may contain some specifics, but summary is generic. Without evidence of error codes, limits, or config tables, treat as general Q&A rather than expert troubleshooting or configuration. |
 | [Switch tiers](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-switch-ddos-protection-tier) | 0.40 | Primarily a step-by-step portal guide for switching tiers; summary doesn’t indicate detailed limits, decision matrices, or configuration parameter tables. Likely procedural UI navigation rather than expert configuration or decision content. |
 | [View diagnostic logs in Log Analytics workspace](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-view-diagnostic-logs) | 0.40 | Tutorial for viewing DDoS logs in Log Analytics; focuses on how to access reports and logs, without detailed configuration parameters, limits, or troubleshooting mappings. |
 | [Terraform](https://learn.microsoft.com/en-us/azure/ddos-protection/manage-ddos-protection-terraform) | 0.30 | Terraform QuickStart tutorial; primarily step-by-step deployment/creation example rather than a comprehensive configuration reference with parameter tables or deployment constraints by tier. |

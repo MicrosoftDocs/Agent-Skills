@@ -55,8 +55,8 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 5
-- **Unchanged**: 477
+- **Updated Pages**: 0
+- **Unchanged**: 482
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-synapse-analytics/azure-synapse-analytics.csv`
 
@@ -76,19 +76,6 @@ confusable_not_for: Not for Azure Data Factory (use azure-data-factory), Azure D
 | *(Unclassified)* | 174 | 36.1% |
 
 ## Changes
-
-### Updated Pages
-
-- [Runtime for Apache Spark overview](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-version-support)
-  - Updated: 2026-09-03T05:24:00.000Z → 2026-11-09T23:13:00.000Z
-- [Azure Synapse Apache Spark 3.5 runtime (GA)](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/apache-spark-35-runtime)
-  - Updated: 2026-09-03T05:24:00.000Z → 2026-11-09T23:13:00.000Z
-- [Configure Synapse Link with managed virtual network](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-link/connect-synapse-link-sql-database-vnet)
-  - Updated: 2025-11-03T22:11:00.000Z → 2026-11-25T12:40:00.000Z
-- [Synapse notebook activity](https://learn.microsoft.com/en-us/azure/synapse-analytics/synapse-notebook-activity)
-  - Updated: 2026-02-21T06:13:00.000Z → 2026-11-23T12:43:00.000Z
-- [Microsoft Spark Utilities](https://learn.microsoft.com/en-us/azure/synapse-analytics/spark/microsoft-spark-utilities)
-  - Updated: 2024-01-25T18:05:00.000Z → 2026-11-24T06:03:00.000Z
 
 ## Classified Pages
 

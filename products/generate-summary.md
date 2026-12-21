@@ -1,7 +1,7 @@
 # Generation Summary
 
-**Generated**: 2026-12-15 05:10:00
-**Total Duration**: 68m 49s
+**Generated**: 2026-12-20 02:03:15
+**Total Duration**: 37m 49s
 
 ## Product Crawl Summary
 
@@ -9,228 +9,228 @@ Quick overview for reviewers. See individual product reports for details.
 
 | # | Product | Pages | Classified | New | Updated | Deleted | Status |
 |---|---------|-------|------------|-----|---------|---------|--------|
-| 1 | Azure AI Vision | 45 | 20 | 0 | 6 | 0 | OK |
+| 1 | Azure AI Vision | 45 | 20 | 0 | 0 | 0 | OK |
 | 2 | Azure Kubernetes Service Edge Essentials | 0 | 0 | 0 | 0 | 0 | OK |
-| 3 | Azure Artifact Signing | 14 | 9 | 0 | 2 | 0 | OK |
-| 4 | Azure Advisor | 33 | 23 | 0 | 1 | 0 | OK |
+| 3 | Azure Artifact Signing | 14 | 9 | 0 | 0 | 0 | OK |
+| 4 | Azure Advisor | 33 | 23 | 0 | 0 | 0 | OK |
 | 5 | Azure Analysis Services | 1 | 1 | 0 | 0 | 0 | OK |
 | 6 | Azure AI Anomaly Detector | 1 | 0 | 0 | 0 | 0 | OK |
-| 7 | Azure API Management | 279 | 224 | 0 | 11 | 1 | OK |
-| 8 | Azure App Configuration | 171 | 125 | 0 | 10 | 0 | OK |
-| 9 | Azure App Service | 251 | 149 | 6 | 15 | 0 | OK |
-| 10 | Azure App Testing | 85 | 64 | 8 | 0 | 1 | OK |
-| 11 | Azure Application Gateway | 201 | 145 | 9 | 15 | 1 | OK |
-| 12 | Azure Arc | 477 | 307 | 33 | 74 | 8 | OK |
+| 7 | Azure API Management | 279 | 224 | 0 | 1 | 0 | OK |
+| 8 | Azure App Configuration | 171 | 125 | 0 | 0 | 0 | OK |
+| 9 | Azure App Service | 251 | 146 | 0 | 15 | 0 | OK |
+| 10 | Azure App Testing | 84 | 63 | 0 | 0 | 1 | OK |
+| 11 | Azure Application Gateway | 201 | 145 | 0 | 7 | 0 | OK |
+| 12 | Azure Arc | 478 | 309 | 1 | 3 | 0 | OK |
 | 13 | Azure Artifacts | 74 | 54 | 0 | 0 | 0 | OK |
 | 14 | Azure Attestation | 33 | 22 | 0 | 0 | 0 | OK |
-| 15 | Azure Automation | 111 | 86 | 0 | 1 | 0 | OK |
-| 16 | Azure Backup | 424 | 259 | 5 | 39 | 0 | OK |
-| 17 | Azure Bastion | 41 | 25 | 1 | 1 | 0 | OK |
-| 18 | Azure Batch | 125 | 88 | 1 | 4 | 0 | OK |
-| 19 | Azure Blob Storage | 442 | 334 | 18 | 13 | 9 | OK |
-| 20 | Azure Blueprints | 43 | 29 | 0 | 1 | 0 | OK |
-| 21 | Azure Boards | 124 | 34 | 0 | 0 | 0 | OK |
-| 22 | Azure AI Bot Service | 65 | 49 | 0 | 0 | 1 | OK |
+| 15 | Azure Automation | 111 | 86 | 0 | 0 | 0 | OK |
+| 16 | Azure Backup | 425 | 260 | 1 | 4 | 0 | OK |
+| 17 | Azure Bastion | 41 | 25 | 0 | 1 | 0 | OK |
+| 18 | Azure Batch | 125 | 88 | 0 | 0 | 0 | OK |
+| 19 | Azure Blob Storage | 442 | 334 | 0 | 1 | 0 | OK |
+| 20 | Azure Blueprints | 43 | 29 | 0 | 0 | 0 | OK |
+| 21 | Azure Boards | 124 | 33 | 2 | 1 | 2 | OK |
+| 22 | Azure AI Bot Service | 65 | 49 | 0 | 0 | 0 | OK |
 | 23 | Azure Cache for Redis | 63 | 53 | 0 | 0 | 0 | OK |
-| 24 | Azure Cloud Services | 45 | 32 | 0 | 3 | 0 | OK |
-| 25 | Azure Cloud Shell | 18 | 8 | 0 | 2 | 0 | OK |
-| 26 | Azure AI Search | 327 | 289 | 28 | 280 | 16 | OK |
-| 27 | Azure Communication Services | 522 | 406 | 0 | 6 | 1 | OK |
-| 28 | Azure Container Apps | 237 | 133 | 2 | 10 | 0 | OK |
-| 29 | Azure Container Instances | 94 | 63 | 10 | 14 | 0 | OK |
-| 30 | Azure Container Registry | 133 | 95 | 4 | 12 | 0 | OK |
-| 31 | Azure Container Storage | 41 | 24 | 0 | 2 | 0 | OK |
-| 32 | Azure Cosmos DB | 739 | 546 | 17 | 24 | 1 | OK |
-| 33 | Cost Management | 286 | 143 | 12 | 96 | 0 | OK |
-| 34 | Azure AI Custom Vision | 23 | 17 | 0 | 1 | 0 | OK |
-| 35 | Azure CycleCloud | 125 | 99 | 1 | 3 | 0 | OK |
-| 36 | Azure Data Box | 79 | 51 | 0 | 2 | 0 | OK |
-| 37 | Azure Data Explorer | 199 | 108 | 2 | 2 | 2 | OK |
-| 38 | Azure Data Factory | 505 | 392 | 0 | 42 | 0 | OK |
+| 24 | Azure Cloud Services | 45 | 31 | 0 | 2 | 0 | OK |
+| 25 | Azure Cloud Shell | 18 | 8 | 0 | 3 | 0 | OK |
+| 26 | Azure AI Search | 327 | 288 | 0 | 7 | 0 | OK |
+| 27 | Azure Communication Services | 522 | 389 | 0 | 196 | 0 | OK |
+| 28 | Azure Container Apps | 237 | 133 | 0 | 1 | 0 | OK |
+| 29 | Azure Container Instances | 94 | 63 | 0 | 0 | 0 | OK |
+| 30 | Azure Container Registry | 133 | 95 | 0 | 0 | 0 | OK |
+| 31 | Azure Container Storage | 41 | 24 | 0 | 1 | 0 | OK |
+| 32 | Azure Cosmos DB | 739 | 546 | 1 | 6 | 1 | OK |
+| 33 | Cost Management | 286 | 142 | 0 | 13 | 0 | OK |
+| 34 | Azure AI Custom Vision | 23 | 18 | 0 | 1 | 0 | OK |
+| 35 | Azure CycleCloud | 125 | 99 | 0 | 0 | 0 | OK |
+| 36 | Azure Data Box | 79 | 51 | 0 | 0 | 0 | OK |
+| 37 | Azure Data Explorer | 199 | 108 | 0 | 0 | 0 | OK |
+| 38 | Azure Data Factory | 505 | 392 | 0 | 1 | 0 | OK |
 | 39 | Azure Data Science Virtual Machines | 25 | 18 | 0 | 0 | 0 | OK |
-| 40 | Azure Data Share | 26 | 15 | 1 | 25 | 0 | OK |
-| 41 | Azure Database Migration Service | 31 | 15 | 0 | 1 | 0 | OK |
-| 42 | Azure Database for MySQL | 171 | 118 | 3 | 7 | 0 | OK |
-| 43 | Azure Database for PostgreSQL | 369 | 238 | 7 | 90 | 0 | OK |
-| 44 | Azure Databricks | 6312 | 4295 | 369 | 2079 | 63 | OK |
-| 45 | Azure DDoS Protection | 40 | 32 | 2 | 14 | 0 | OK |
+| 40 | Azure Data Share | 26 | 15 | 0 | 0 | 0 | OK |
+| 41 | Azure Database Migration Service | 31 | 15 | 0 | 0 | 0 | OK |
+| 42 | Azure Database for MySQL | 171 | 118 | 0 | 0 | 0 | OK |
+| 43 | Azure Database for PostgreSQL | 372 | 241 | 3 | 5 | 0 | OK |
+| 44 | Azure Databricks | 6369 | 4334 | 81 | 716 | 24 | OK |
+| 45 | Azure DDoS Protection | 40 | 33 | 0 | 1 | 0 | OK |
 | 46 | Azure Dedicated HSM | 16 | 13 | 0 | 0 | 0 | OK |
-| 47 | Azure DevOps | 1022 | 256 | 11 | 14 | 0 | OK |
-| 48 | Azure Pipelines | 579 | 519 | 0 | 6 | 0 | OK |
-| 49 | Azure DevTest Labs | 97 | 62 | 0 | 1 | 0 | OK |
+| 47 | Azure DevOps | 1022 | 255 | 0 | 11 | 0 | OK |
+| 48 | Azure Pipelines | 579 | 519 | 0 | 1 | 0 | OK |
+| 49 | Azure DevTest Labs | 97 | 62 | 0 | 0 | 0 | OK |
 | 50 | Azure Digital Twins | 65 | 53 | 0 | 0 | 0 | OK |
-| 51 | Azure DNS | 80 | 30 | 2 | 0 | 0 | OK |
-| 52 | Azure DocumentDB | 165 | 120 | 43 | 32 | 4 | OK |
-| 53 | Azure Elastic SAN | 39 | 37 | 14 | 1 | 0 | OK |
-| 54 | Azure Event Grid | 266 | 178 | 0 | 2 | 0 | OK |
-| 55 | Azure Event Hubs | 116 | 73 | 2 | 1 | 1 | OK |
-| 56 | Azure ExpressRoute | 101 | 68 | 3 | 4 | 0 | OK |
-| 57 | Azure AI Face | 31 | 17 | 0 | 2 | 0 | OK |
-| 58 | Azure Files | 132 | 110 | 2 | 15 | 0 | OK |
-| 59 | Azure Firewall | 97 | 68 | 10 | 6 | 0 | OK |
+| 51 | Azure DNS | 80 | 30 | 0 | 0 | 0 | OK |
+| 52 | Azure DocumentDB | 165 | 120 | 0 | 5 | 0 | OK |
+| 53 | Azure Elastic SAN | 39 | 37 | 0 | 0 | 0 | OK |
+| 54 | Azure Event Grid | 266 | 178 | 0 | 1 | 0 | OK |
+| 55 | Azure Event Hubs | 116 | 73 | 0 | 0 | 0 | OK |
+| 56 | Azure ExpressRoute | 101 | 68 | 0 | 0 | 0 | OK |
+| 57 | Azure AI Face | 31 | 17 | 0 | 0 | 0 | OK |
+| 58 | Azure Files | 132 | 110 | 0 | 1 | 0 | OK |
+| 59 | Azure Firewall | 96 | 68 | 0 | 1 | 1 | OK |
 | 60 | Azure Firewall Manager | 27 | 11 | 0 | 0 | 0 | OK |
-| 61 | Azure Front Door | 105 | 71 | 2 | 18 | 0 | OK |
-| 62 | Azure Functions | 342 | 280 | 80 | 41 | 57 | OK |
-| 63 | Azure HDInsight | 426 | 337 | 0 | 2 | 0 | OK |
-| 64 | Azure Health Data Services | 202 | 150 | 0 | 4 | 0 | OK |
+| 61 | Azure Front Door | 104 | 69 | 1 | 8 | 2 | OK |
+| 62 | Azure Functions | 342 | 280 | 1 | 11 | 1 | OK |
+| 63 | Azure HDInsight | 426 | 337 | 0 | 0 | 0 | OK |
+| 64 | Azure Health Data Services | 202 | 150 | 0 | 6 | 0 | OK |
 | 65 | Azure AI Immersive Reader | 18 | 15 | 0 | 0 | 0 | OK |
 | 66 | Azure Information Protection | 20 | 15 | 0 | 0 | 0 | OK |
-| 67 | Azure IoT | 31 | 20 | 5 | 18 | 2 | OK |
-| 68 | Azure IoT Central | 91 | 57 | 0 | 1 | 0 | OK |
+| 67 | Azure IoT | 31 | 20 | 0 | 0 | 0 | OK |
+| 68 | Azure IoT Central | 91 | 56 | 0 | 1 | 0 | OK |
 | 69 | Azure IoT Edge | 99 | 72 | 0 | 0 | 0 | OK |
-| 70 | Azure IoT Hub | 203 | 134 | 11 | 24 | 1 | OK |
-| 71 | Azure IoT Operations | 181 | 149 | 33 | 49 | 1 | OK |
-| 72 | Azure Key Vault | 184 | 96 | 0 | 12 | 0 | OK |
-| 73 | Azure Kubernetes Service (AKS) | 717 | 533 | 39 | 87 | 15 | OK |
+| 70 | Azure IoT Hub | 203 | 133 | 0 | 1 | 0 | OK |
+| 71 | Azure IoT Operations | 181 | 150 | 0 | 1 | 0 | OK |
+| 72 | Azure Key Vault | 185 | 97 | 1 | 6 | 0 | OK |
+| 73 | Azure Kubernetes Service (AKS) | 718 | 532 | 1 | 9 | 0 | OK |
 | 74 | Azure Lab Services | 103 | 77 | 0 | 0 | 0 | OK |
 | 75 | Azure Lighthouse | 28 | 21 | 0 | 0 | 0 | OK |
-| 76 | Azure Load Balancer | 87 | 37 | 0 | 0 | 0 | OK |
-| 77 | Azure Local | 427 | 326 | 427 | 0 | 418 | OK |
-| 78 | Azure Logic Apps | 268 | 204 | 0 | 4 | 1 | OK |
-| 79 | Azure Machine Learning | 554 | 409 | 2 | 6 | 1 | OK |
-| 80 | Azure Managed Applications | 62 | 53 | 0 | 1 | 0 | OK |
-| 81 | Azure Managed Grafana | 46 | 34 | 1 | 2 | 0 | OK |
-| 82 | Azure Managed Lustre | 38 | 36 | 0 | 1 | 0 | OK |
-| 83 | Azure Managed Redis | 85 | 72 | 3 | 10 | 0 | OK |
-| 84 | Azure Maps | 147 | 112 | 0 | 1 | 1 | OK |
+| 76 | Azure Load Balancer | 87 | 37 | 0 | 1 | 0 | OK |
+| 77 | Azure Local | 427 | 322 | 0 | 16 | 0 | OK |
+| 78 | Azure Logic Apps | 278 | 218 | 10 | 13 | 0 | OK |
+| 79 | Azure Machine Learning | 554 | 409 | 0 | 1 | 0 | OK |
+| 80 | Azure Managed Applications | 62 | 53 | 0 | 0 | 0 | OK |
+| 81 | Azure Managed Grafana | 46 | 34 | 0 | 1 | 0 | OK |
+| 82 | Azure Managed Lustre | 35 | 32 | 4 | 5 | 7 | OK |
+| 83 | Azure Managed Redis | 85 | 72 | 0 | 2 | 0 | OK |
+| 84 | Azure Maps | 147 | 112 | 0 | 1 | 0 | OK |
 | 85 | Azure AI Metrics Advisor | 0 | 0 | 0 | 0 | 0 | OK |
-| 86 | Azure Migrate | 243 | 148 | 36 | 121 | 14 | OK |
-| 87 | Azure Monitor | 2439 | 1871 | 31 | 84 | 16 | OK |
-| 88 | Azure NAT Gateway | 25 | 15 | 0 | 6 | 0 | OK |
-| 89 | Azure NetApp Files | 239 | 165 | 4 | 9 | 0 | OK |
-| 90 | Azure Network Watcher | 70 | 35 | 4 | 8 | 0 | OK |
-| 91 | Azure Notification Hubs | 68 | 54 | 0 | 1 | 0 | OK |
+| 86 | Azure Migrate | 244 | 149 | 1 | 9 | 0 | OK |
+| 87 | Azure Monitor | 2445 | 1878 | 6 | 23 | 0 | OK |
+| 88 | Azure NAT Gateway | 25 | 15 | 0 | 0 | 0 | OK |
+| 89 | Azure NetApp Files | 247 | 169 | 8 | 3 | 0 | OK |
+| 90 | Azure Network Watcher | 70 | 35 | 0 | 0 | 0 | OK |
+| 91 | Azure Notification Hubs | 68 | 54 | 0 | 0 | 0 | OK |
 | 92 | Azure Open Datasets | 40 | 1 | 0 | 0 | 0 | OK |
 | 93 | Azure AI Personalizer | 0 | 0 | 0 | 0 | 0 | OK |
-| 94 | Azure Policy | 226 | 194 | 7 | 6 | 0 | OK |
+| 94 | Azure Policy | 226 | 195 | 0 | 0 | 0 | OK |
 | 95 | Azure Portal | 29 | 12 | 0 | 0 | 0 | OK |
-| 96 | Azure Private Link | 59 | 28 | 0 | 2 | 0 | OK |
-| 97 | Azure Quantum | 150 | 55 | 6 | 11 | 3 | OK |
-| 98 | Azure Queue Storage | 23 | 22 | 0 | 0 | 2 | OK |
+| 96 | Azure Private Link | 59 | 28 | 0 | 1 | 0 | OK |
+| 97 | Azure Quantum | 150 | 55 | 0 | 0 | 0 | OK |
+| 98 | Azure Queue Storage | 23 | 22 | 0 | 0 | 0 | OK |
 | 99 | Azure Role-based access control | 104 | 93 | 0 | 0 | 0 | OK |
-| 100 | Azure Red Hat OpenShift | 95 | 76 | 13 | 37 | 4 | OK |
-| 101 | Azure Relay | 28 | 12 | 1 | 0 | 0 | OK |
-| 102 | Azure Repos | 220 | 141 | 0 | 12 | 0 | OK |
-| 103 | Azure Resource Graph | 34 | 23 | 0 | 1 | 0 | OK |
-| 104 | Azure Resource Manager | 516 | 386 | 8 | 85 | 0 | OK |
-| 105 | SAP HANA on Azure Large Instances | 248 | 194 | 21 | 17 | 1 | OK |
-| 106 | Azure Service Bus | 131 | 93 | 0 | 3 | 0 | OK |
-| 107 | Azure Service Fabric | 406 | 330 | 0 | 7 | 0 | OK |
+| 100 | Azure Red Hat OpenShift | 95 | 76 | 0 | 0 | 0 | OK |
+| 101 | Azure Relay | 28 | 12 | 0 | 0 | 0 | OK |
+| 102 | Azure Repos | 220 | 140 | 0 | 1 | 0 | OK |
+| 103 | Azure Resource Graph | 34 | 23 | 0 | 0 | 0 | OK |
+| 104 | Azure Resource Manager | 516 | 383 | 0 | 21 | 0 | OK |
+| 105 | SAP HANA on Azure Large Instances | 248 | 194 | 0 | 0 | 0 | OK |
+| 106 | Azure Service Bus | 131 | 93 | 0 | 0 | 0 | OK |
+| 107 | Azure Service Fabric | 406 | 330 | 0 | 1 | 0 | OK |
 | 108 | Azure Service Health | 49 | 21 | 0 | 0 | 0 | OK |
-| 109 | Azure SignalR Service | 74 | 61 | 1 | 4 | 0 | OK |
-| 110 | Azure Site Recovery | 180 | 120 | 0 | 9 | 0 | OK |
-| 111 | Azure US Government | 39 | 30 | 0 | 2 | 0 | OK |
-| 112 | Azure Speech in Foundry Tools | 201 | 117 | 3 | 35 | 1 | OK |
+| 109 | Azure SignalR Service | 74 | 61 | 0 | 1 | 0 | OK |
+| 110 | Azure Site Recovery | 180 | 120 | 0 | 4 | 0 | OK |
+| 111 | Azure US Government | 39 | 30 | 0 | 1 | 0 | OK |
+| 112 | Azure Speech in Foundry Tools | 202 | 121 | 1 | 16 | 0 | OK |
 | 113 | Azure Spring Apps | 174 | 141 | 0 | 0 | 0 | OK |
-| 114 | Azure SQL Database | 385 | 260 | 4 | 31 | 1 | OK |
-| 115 | Azure SQL Managed Instance | 256 | 192 | 3 | 37 | 2 | OK |
-| 116 | SQL Server on Azure Virtual Machines | 129 | 100 | 0 | 5 | 1 | OK |
-| 117 | Azure Stack Edge | 235 | 146 | 0 | 4 | 0 | OK |
-| 118 | Azure Stream Analytics | 164 | 108 | 0 | 1 | 0 | OK |
-| 119 | Azure Synapse Analytics | 482 | 308 | 0 | 5 | 0 | OK |
-| 120 | Azure Table Storage | 14 | 11 | 0 | 0 | 2 | OK |
-| 121 | Azure Test Plans | 33 | 6 | 0 | 0 | 0 | OK |
-| 122 | Azure Traffic Manager | 46 | 26 | 0 | 2 | 0 | OK |
-| 123 | Azure Translator | 116 | 79 | 0 | 6 | 0 | OK |
-| 124 | Azure AI Video Indexer | 83 | 38 | 0 | 3 | 0 | OK |
-| 125 | Azure Virtual Desktop | 158 | 121 | 7 | 17 | 7 | OK |
-| 126 | Azure Virtual Machines | 927 | 665 | 46 | 109 | 3 | OK |
-| 127 | Azure Virtual Network | 134 | 60 | 2 | 6 | 0 | OK |
-| 128 | Azure Virtual WAN | 139 | 95 | 2 | 1 | 1 | OK |
-| 129 | Azure Virtual Machine Scale Sets | 96 | 74 | 0 | 30 | 0 | OK |
-| 130 | Azure VMware Solution | 144 | 105 | 1 | 11 | 1 | OK |
-| 131 | Azure VPN Gateway | 114 | 86 | 1 | 1 | 0 | OK |
-| 132 | Azure Web Application Firewall | 88 | 60 | 2 | 7 | 0 | OK |
+| 114 | Azure SQL Database | 385 | 260 | 0 | 3 | 0 | OK |
+| 115 | Azure SQL Managed Instance | 256 | 191 | 0 | 2 | 0 | OK |
+| 116 | SQL Server on Azure Virtual Machines | 129 | 100 | 0 | 1 | 0 | OK |
+| 117 | Azure Stack Edge | 235 | 146 | 0 | 0 | 0 | OK |
+| 118 | Azure Stream Analytics | 164 | 108 | 0 | 0 | 0 | OK |
+| 119 | Azure Synapse Analytics | 482 | 308 | 0 | 0 | 0 | OK |
+| 120 | Azure Table Storage | 14 | 11 | 0 | 0 | 0 | OK |
+| 121 | Azure Test Plans | 33 | 5 | 0 | 8 | 0 | OK |
+| 122 | Azure Traffic Manager | 46 | 26 | 0 | 0 | 0 | OK |
+| 123 | Azure Translator | 116 | 79 | 0 | 4 | 0 | OK |
+| 124 | Azure AI Video Indexer | 83 | 38 | 0 | 1 | 0 | OK |
+| 125 | Azure Virtual Desktop | 159 | 121 | 1 | 6 | 0 | OK |
+| 126 | Azure Virtual Machines | 927 | 663 | 0 | 14 | 0 | OK |
+| 127 | Azure Virtual Network | 134 | 60 | 0 | 1 | 0 | OK |
+| 128 | Azure Virtual WAN | 139 | 95 | 0 | 0 | 0 | OK |
+| 129 | Azure Virtual Machine Scale Sets | 97 | 75 | 1 | 0 | 0 | OK |
+| 130 | Azure VMware Solution | 144 | 105 | 0 | 3 | 0 | OK |
+| 131 | Azure VPN Gateway | 114 | 86 | 0 | 0 | 0 | OK |
+| 132 | Azure Web Application Firewall | 88 | 60 | 0 | 0 | 0 | OK |
 | 133 | Azure Web PubSub | 122 | 84 | 0 | 1 | 0 | OK |
-| 134 | Chaos Studio | 71 | 57 | 4 | 15 | 2 | OK |
-| 135 | Content Safety in Foundry Control Plane | 48 | 20 | 0 | 2 | 2 | OK |
-| 136 | Azure Content Understanding in Foundry Tools | 45 | 28 | 0 | 5 | 0 | OK |
+| 134 | Chaos Studio | 71 | 57 | 0 | 0 | 0 | OK |
+| 135 | Content Safety in Foundry Control Plane | 48 | 20 | 0 | 0 | 0 | OK |
+| 136 | Azure Content Understanding in Foundry Tools | 45 | 28 | 0 | 0 | 0 | OK |
 | 137 | Azure Data Manager for Agriculture | 26 | 18 | 0 | 0 | 0 | OK |
-| 138 | Azure AI Document Intelligence | 77 | 35 | 0 | 6 | 0 | OK |
+| 138 | Azure AI Document Intelligence | 77 | 35 | 0 | 0 | 0 | OK |
 | 139 | Microsoft Foundry Local | 23 | 15 | 0 | 0 | 0 | OK |
-| 140 | Azure AI Language | 180 | 82 | 0 | 13 | 0 | OK |
-| 141 | Microsoft Foundry | 960 | 785 | 134 | 341 | 27 | OK |
+| 140 | Azure AI Language | 180 | 82 | 0 | 0 | 0 | OK |
+| 141 | Microsoft Foundry | 962 | 783 | 4 | 56 | 2 | OK |
 | 142 | Microsoft Planetary Computer Pro | 46 | 35 | 0 | 0 | 0 | OK |
-| 143 | Azure Route Server | 34 | 22 | 1 | 0 | 0 | OK |
-| 144 | Azure Static Web Apps | 79 | 58 | 0 | 0 | 0 | OK |
+| 143 | Azure Route Server | 34 | 22 | 0 | 0 | 0 | OK |
+| 144 | Azure Static Web Apps | 79 | 57 | 0 | 1 | 0 | OK |
 | 145 | Azure Update Manager | 85 | 54 | 0 | 1 | 0 | OK |
 | 146 | Azure Virtual Network Manager | 51 | 36 | 0 | 0 | 0 | OK |
-| 147 | Azure Active Directory B2C | 289 | 255 | 0 | 6 | 0 | OK |
+| 147 | Azure Active Directory B2C | 289 | 255 | 0 | 0 | 0 | OK |
 | 148 | Azure Adaptive Cloud | 0 | 0 | 0 | 0 | 0 | OK |
-| 149 | Azure Anyscale On Azure | 14 | 7 | 0 | 2 | 0 | OK |
+| 149 | Azure Anyscale On Azure | 14 | 7 | 0 | 0 | 0 | OK |
 | 150 | Azure Api Center | 39 | 16 | 0 | 0 | 0 | OK |
-| 151 | Azure Application Network | 13 | 8 | 0 | 2 | 0 | OK |
-| 152 | Azure Fluid Relay | 25 | 16 | 0 | 0 | 0 | OK |
-| 153 | Azure Impact Reporting | 15 | 10 | 0 | 10 | 0 | OK |
-| 154 | Azure Large Instances | 10 | 3 | 0 | 1 | 0 | OK |
+| 151 | Azure Application Network | 13 | 8 | 0 | 0 | 0 | OK |
+| 152 | Azure Fluid Relay | 25 | 15 | 0 | 23 | 0 | OK |
+| 153 | Azure Impact Reporting | 15 | 10 | 0 | 0 | 0 | OK |
+| 154 | Azure Large Instances | 10 | 3 | 0 | 0 | 0 | OK |
 | 155 | Azure Baremetal Infrastructure | 0 | 0 | 0 | 0 | 0 | OK |
 | 156 | Azure Business Process Tracking | 6 | 1 | 0 | 0 | 0 | OK |
 | 157 | Azure Carbon Optimization | 11 | 5 | 0 | 0 | 0 | OK |
 | 158 | Azure Cloud Hsm | 21 | 14 | 0 | 0 | 0 | OK |
-| 159 | Azure Confidential Computing | 69 | 47 | 0 | 5 | 0 | OK |
-| 160 | Azure Confidential Ledger | 41 | 23 | 1 | 9 | 0 | OK |
-| 161 | Azure Connector Namespace | 7 | 1 | 0 | 3 | 0 | OK |
-| 162 | Azure Copilot | 37 | 16 | 1 | 5 | 0 | OK |
-| 163 | Azure Data Api Builder | 136 | 91 | 1 | 10 | 0 | OK |
-| 164 | Azure Defender For Cloud | 466 | 274 | 1 | 46 | 1 | OK |
-| 165 | Azure Defender For Iot | 180 | 121 | 0 | 1 | 0 | OK |
-| 166 | Azure Deployment Environments | 32 | 22 | 0 | 1 | 0 | OK |
-| 167 | Azure Dev Box | 65 | 45 | 0 | 2 | 0 | OK |
-| 168 | Azure Durable Task | 22 | 14 | 1 | 11 | 1 | OK |
+| 159 | Azure Confidential Computing | 69 | 47 | 0 | 0 | 0 | OK |
+| 160 | Azure Confidential Ledger | 41 | 23 | 0 | 0 | 0 | OK |
+| 161 | Azure Connector Namespace | 7 | 1 | 0 | 0 | 0 | OK |
+| 162 | Azure Copilot | 37 | 16 | 0 | 0 | 0 | OK |
+| 163 | Azure Data Api Builder | 136 | 91 | 0 | 3 | 0 | OK |
+| 164 | Azure Defender For Cloud | 465 | 272 | 1 | 3 | 2 | OK |
+| 165 | Azure Defender For Iot | 180 | 121 | 0 | 0 | 0 | OK |
+| 166 | Azure Deployment Environments | 32 | 22 | 0 | 0 | 0 | OK |
+| 167 | Azure Dev Box | 65 | 45 | 0 | 0 | 0 | OK |
+| 168 | Azure Durable Task | 22 | 14 | 0 | 0 | 0 | OK |
 | 169 | Azure Education Hub | 11 | 3 | 0 | 0 | 0 | OK |
-| 170 | Azure Enclave | 99 | 55 | 2 | 15 | 0 | OK |
-| 171 | Azure Energy Data Services | 64 | 42 | 0 | 2 | 0 | OK |
-| 172 | Azure Extended Zones | 18 | 4 | 0 | 2 | 0 | OK |
+| 170 | Azure Enclave | 99 | 54 | 1 | 2 | 1 | OK |
+| 171 | Azure Energy Data Services | 64 | 42 | 0 | 1 | 0 | OK |
+| 172 | Azure Extended Zones | 18 | 4 | 0 | 0 | 0 | OK |
 | 173 | Azure External Attack Surface Management | 22 | 10 | 0 | 0 | 0 | OK |
 | 174 | Azure Firmware Analysis | 18 | 14 | 0 | 0 | 0 | OK |
-| 175 | Microsoft Foundry Classic | 369 | 259 | 3 | 48 | 3 | OK |
-| 176 | Azure Health Bot | 77 | 43 | 1 | 1 | 2 | OK |
-| 177 | Azure Horizondb | 146 | 117 | 24 | 120 | 24 | OK |
-| 178 | Azure Import Export | 14 | 7 | 0 | 1 | 0 | OK |
+| 175 | Microsoft Foundry Classic | 369 | 258 | 0 | 9 | 0 | OK |
+| 176 | Azure Health Bot | 77 | 43 | 0 | 0 | 0 | OK |
+| 177 | Azure Horizondb | 148 | 119 | 2 | 1 | 0 | OK |
+| 178 | Azure Import Export | 14 | 7 | 0 | 0 | 0 | OK |
 | 179 | Azure Integration Environments | 4 | 0 | 0 | 0 | 0 | OK |
 | 180 | Azure Internet Peering | 23 | 1 | 0 | 0 | 0 | OK |
-| 181 | Azure Microsoft Discovery | 115 | 73 | 2 | 87 | 0 | OK |
+| 181 | Azure Microsoft Discovery | 126 | 76 | 11 | 12 | 0 | OK |
 | 182 | Azure Microsoft Opentelemetry | 5 | 1 | 0 | 0 | 0 | OK |
-| 183 | Azure Networking | 53 | 39 | 0 | 1 | 0 | OK |
-| 184 | Azure Nutanix | 6 | 1 | 1 | 1 | 0 | OK |
+| 183 | Azure Networking | 53 | 39 | 0 | 0 | 0 | OK |
+| 184 | Azure Nutanix | 6 | 1 | 0 | 0 | 0 | OK |
 | 185 | Azure Operator Insights | 0 | 0 | 0 | 0 | 0 | OK |
-| 186 | Azure Operator Nexus | 229 | 169 | 2 | 6 | 0 | OK |
-| 187 | Azure Operator Service Manager | 47 | 24 | 0 | 2 | 0 | OK |
-| 188 | Azure Oracle | 31 | 15 | 19 | 0 | 0 | OK |
-| 189 | Azure Osconfig | 32 | 17 | 2 | 1 | 2 | OK |
-| 190 | Azure Partner Solutions | 98 | 22 | 0 | 5 | 10 | OK |
+| 186 | Azure Operator Nexus | 230 | 171 | 1 | 3 | 0 | OK |
+| 187 | Azure Operator Service Manager | 47 | 24 | 0 | 0 | 0 | OK |
+| 188 | Azure Oracle | 31 | 15 | 0 | 0 | 0 | OK |
+| 189 | Azure Osconfig | 32 | 17 | 0 | 0 | 0 | OK |
+| 190 | Azure Partner Solutions | 98 | 22 | 0 | 0 | 0 | OK |
 | 191 | Azure Payment Hsm | 28 | 18 | 0 | 0 | 0 | OK |
-| 192 | Azure Peering Service | 10 | 1 | 0 | 1 | 0 | OK |
+| 192 | Azure Peering Service | 10 | 1 | 0 | 0 | 0 | OK |
 | 193 | Azure Quotas | 15 | 1 | 0 | 0 | 0 | OK |
-| 194 | Azure Reliability | 94 | 54 | 5 | 26 | 2 | OK |
-| 195 | Azure Resiliency | 43 | 16 | 19 | 6 | 12 | OK |
-| 196 | Azure Security | 129 | 64 | 5 | 8 | 3 | OK |
-| 197 | Azure Sentinel | 427 | 297 | 20 | 44 | 5 | OK |
+| 194 | Azure Reliability | 94 | 55 | 0 | 3 | 0 | OK |
+| 195 | Azure Resiliency | 43 | 16 | 0 | 0 | 0 | OK |
+| 196 | Azure Security | 129 | 65 | 0 | 18 | 0 | OK |
+| 197 | Azure Sentinel | 427 | 297 | 0 | 1 | 0 | OK |
 | 198 | Azure Service Connector | 60 | 40 | 0 | 0 | 0 | OK |
-| 199 | Azure Sre Agent | 128 | 76 | 4 | 13 | 0 | OK |
+| 199 | Azure Sre Agent | 128 | 76 | 0 | 0 | 0 | OK |
 
 ### Totals
 
 - **Products Processed**: 199 success, 0 failed
-- **Total Pages**: 36360
-- **Total Classified**: 24941
-- **Total New Pages**: 1685
-- **Total Updated Pages**: 4897
-- **Total Deleted Pages**: 761
+- **Total Pages**: 36461
+- **Total Classified**: 24976
+- **Total New Pages**: 145
+- **Total Updated Pages**: 1351
+- **Total Deleted Pages**: 44
 
 ### Classification by Type (All Products)
 
 | Type | Count |
 |------|-------|
-| architecture-patterns | 623 |
-| best-practices | 1433 |
-| configuration | 7987 |
-| decision-making | 1539 |
-| deployment | 1260 |
-| integrations | 5559 |
-| limits-quotas | 1229 |
-| security | 3528 |
-| troubleshooting | 1783 |
+| architecture-patterns | 620 |
+| best-practices | 1427 |
+| configuration | 7966 |
+| decision-making | 1555 |
+| deployment | 1254 |
+| integrations | 5579 |
+| limits-quotas | 1239 |
+| security | 3542 |
+| troubleshooting | 1794 |
 
 ---
 

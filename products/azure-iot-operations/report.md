@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   deployment: Deploying, upgrading, cloning, and managing Azure IoT Operations on
     Kubernetes/Arc (incl. gov/private networks), plus image mirroring, MCP/Dapr/WASM
@@ -48,14 +48,14 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Hub (use azure-
 - **Total Pages**: 181
 - **Fetched**: 181
 - **Fetch Failed**: 0
-- **Classified**: 149
-- **Unclassified**: 32
+- **Classified**: 150
+- **Unclassified**: 31
 
 ### Incremental Update
-- **New Pages**: 33
-- **Updated Pages**: 49
-- **Unchanged**: 99
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 180
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-iot-operations/azure-iot-operations.csv`
 
 ## Classification Statistics
@@ -70,82 +70,15 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Hub (use azure-
 | integrations | 30 | 16.6% |
 | limits-quotas | 5 | 2.8% |
 | security | 18 | 9.9% |
-| troubleshooting | 8 | 4.4% |
-| *(Unclassified)* | 32 | 17.7% |
+| troubleshooting | 9 | 5.0% |
+| *(Unclassified)* | 31 | 17.1% |
 
 ## Changes
 
-### New Pages
-
-- [Connect to SQL Server endpoints](https://learn.microsoft.com/en-us/azure/iot-operations/discover-manage-assets/howto-use-sql-server-connector)
-- [Overview of common patterns](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/dataflow-patterns/overview-dataflow-patterns)
-- [What is the inference connector?](https://learn.microsoft.com/en-us/azure/iot-operations/ai/inference-connector/overview-inference-connector)
-- [Deploy the inference connector](https://learn.microsoft.com/en-us/azure/iot-operations/ai/inference-connector/howto-deploy-inference-connector)
-- [Send inference requests over MQTT](https://learn.microsoft.com/en-us/azure/iot-operations/ai/inference-connector/howto-inference-connector-mqtt)
-- [Run inference in a data flow graph](https://learn.microsoft.com/en-us/azure/iot-operations/ai/inference-connector/howto-inference-connector-dataflow-graph)
-- [Run inference on camera images](https://learn.microsoft.com/en-us/azure/iot-operations/ai/inference-connector/howto-media-connector-inference)
-- [Call the inference connector from a WASM module](https://learn.microsoft.com/en-us/azure/iot-operations/ai/inference-connector/howto-inference-connector-webassembly-module)
-- [Troubleshoot the inference connector](https://learn.microsoft.com/en-us/azure/iot-operations/ai/inference-connector/troubleshoot-inference-connector)
-- [Configuration reference](https://learn.microsoft.com/en-us/azure/iot-operations/ai/inference-connector/reference-inference-connector-configuration)
-- [Command reference](https://learn.microsoft.com/en-us/azure/iot-operations/ai/inference-connector/reference-inference-connector-commands)
-- [Read and write files with the file store (preview)](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/howto-webassembly-file-store)
-- [Call services from WASM modules](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/howto-webassembly-command-invoker)
-- [Install Kubernetes MCP](https://learn.microsoft.com/en-us/azure/iot-operations/manage-model-context-protocol/howto-deploy-kubernetes-mcp)
-- [Configure MCP authorization](https://learn.microsoft.com/en-us/azure/iot-operations/manage-model-context-protocol/howto-configure-mcp-authorization)
-- [MCP tools overview](https://learn.microsoft.com/en-us/azure/iot-operations/manage-model-context-protocol/overview-mcp-tools)
-- [Connect to MCP](https://learn.microsoft.com/en-us/azure/iot-operations/manage-model-context-protocol/howto-connect-ai-agent)
-- [Query MQTT broker metadata](https://learn.microsoft.com/en-us/azure/iot-operations/manage-model-context-protocol/howto-query-broker-metadata)
-- [Expose MCP through Azure Relay](https://learn.microsoft.com/en-us/azure/iot-operations/manage-model-context-protocol/howto-deploy-mcp-relay)
-- [Troubleshoot MCP](https://learn.microsoft.com/en-us/azure/iot-operations/manage-model-context-protocol/troubleshoot-mcp)
-- *...and 13 more*
-
 ### Updated Pages
 
-- [Data flows vs. data flow graphs](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/overview-dataflow-comparison)
-  - Updated: 2026-07-30T16:45:00.000Z → 2026-11-11T17:56:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/howto-configure-dataflow-endpoint)
-  - Updated: 2026-09-03T08:00:00.000Z → 2026-11-11T17:56:00.000Z
-- [Map data](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/concept-dataflow-mapping)
-  - Updated: 2026-06-26T22:12:00.000Z → 2026-10-20T08:00:00.000Z
-- [Enrich data](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/concept-dataflow-enrich)
-  - Updated: 2026-05-18T08:00:00.000Z → 2026-10-20T08:00:00.000Z
-- [Schemas](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/concept-schema-registry)
-  - Updated: 2026-06-26T22:12:00.000Z → 2026-11-11T17:56:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/concept-dataflow-graphs)
-  - Updated: 2026-10-20T08:00:00.000Z → 2026-11-11T17:56:00.000Z
-- [Create a data flow graph](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/howto-create-dataflow-graph)
-  - Updated: 2026-07-31T19:23:00.000Z → 2026-11-11T17:56:00.000Z
-- [Use WASM transforms](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/howto-dataflow-graph-wasm)
-  - Updated: 2026-08-21T17:12:00.000Z → 2026-10-20T08:00:00.000Z
-- [Destination](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/howto-configure-dataflow-destination)
-  - Updated: 2026-06-23T08:00:00.000Z → 2026-11-11T17:56:00.000Z
-- [Developer guide](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/overview-iot-operations-development)
-  - Updated: 2026-03-09T17:11:00.000Z → 2026-11-11T17:56:00.000Z
-- [Understand WASM module capabilities](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/concepts-wasm-modules)
-  - Updated: 2026-06-02T20:30:00.000Z → 2026-11-11T17:56:00.000Z
-- [Configure graph definitions](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/howto-configure-wasm-graph-definitions)
-  - Updated: 2026-03-02T23:28:00.000Z → 2026-11-11T17:56:00.000Z
-- [Deploy modules and graphs](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/howto-deploy-wasm-graph-definitions)
-  - Updated: 2026-08-21T17:12:00.000Z → 2026-11-11T17:56:00.000Z
-- [AI inference with ONNX](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/howto-wasm-onnx-inference)
-  - Updated: 2026-06-02T18:53:00.000Z → 2026-11-11T17:56:00.000Z
-- [State store protocol](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/reference-state-store-protocol)
-  - Updated: 2025-07-31T17:19:00.000Z → 2026-11-11T17:56:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/iot-operations/manage-layered-network/overview-layered-network)
-  - Updated: 2026-04-16T06:12:00.000Z → 2026-11-19T23:26:00.000Z
-- [Understand asset and device management](https://learn.microsoft.com/en-us/azure/iot-operations/discover-manage-assets/overview-manage-assets)
-  - Updated: 2026-07-27T17:13:00.000Z → 2026-11-11T17:56:00.000Z
-- [Understand assets and devices](https://learn.microsoft.com/en-us/azure/iot-operations/discover-manage-assets/concept-assets-devices)
-  - Updated: 2026-08-25T17:51:00.000Z → 2026-11-17T20:56:00.000Z
-- [Use the operations experience UI](https://learn.microsoft.com/en-us/azure/iot-operations/discover-manage-assets/howto-use-operations-experience)
-  - Updated: 2025-11-05T18:14:00.000Z → 2026-11-11T17:56:00.000Z
-- [Create and manage connector template instances](https://learn.microsoft.com/en-us/azure/iot-operations/discover-manage-assets/howto-manage-connector-templates)
-  - Updated: 2026-07-31T19:23:00.000Z → 2026-11-11T17:56:00.000Z
-- *...and 29 more*
-
-### Deleted Pages
-
-- ~~Common use cases and patterns~~ (https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/dataflow-patterns/overview-dataflow-patterns)
+- [FAQ](https://learn.microsoft.com/en-us/azure/iot-operations/troubleshoot/iot-operations-faq)
+  - Updated: 2026-06-13T05:17:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 
@@ -238,6 +171,7 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Hub (use azure-
 | [Develop Dapr apps](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/howto-develop-dapr-apps) | integrations | 0.70 | Focuses on using Dapr SDK with MQTT broker pluggable components, which likely includes component names, configuration parameters, and code patterns specific to Azure IoT Operations. This is product-specific integration guidance rather than a generic tutorial. |
 | [Diagnostics](https://learn.microsoft.com/en-us/azure/iot-operations/deployment-plan/deployment-planning-diagnostics) | decision-making | 0.70 | Describes how to choose diagnostics configuration (metrics, logs, probes) before deployment. This is specific decision guidance about which diagnostics options to enable and how, tied to the Broker resource. |
 | [Enrich with external data](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/howto-dataflow-graphs-enrich) | integrations | 0.70 | Describes enrichment of messages in Azure IoT Operations data flow graphs using datasets from the state store and an expression language that references inputs by position. This implies detailed, product-specific configuration and expression syntax for enrichment transforms, which fits integrations & coding patterns rather than generic concepts. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/iot-operations/troubleshoot/iot-operations-faq) | troubleshooting | 0.70 | Although labeled as an FAQ, IoT service FAQs typically include product-specific error behaviors, constraints, and resolution steps (for example, clarifications on supported configurations, connectivity issues, and operational edge cases). This kind of content maps to troubleshooting guidance with symptom → explanation → resolution patterns that go beyond generic concepts. |
 | [Filter data](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/howto-dataflow-filter) | configuration | 0.70 | Explains filter rules, boolean expressions, and OR logic for dropping messages, which are specific configuration semantics for this product’s filter operation. |
 | [Fit and activate an approved model](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/dataflow-patterns/howto-adapt-models) | architecture-patterns | 0.70 | Describes a pattern where a supervisor application fits models (e.g., in NumPy), validates them, and persists approved coefficients in the state store for use by data flow graphs. This is a coordinated model lifecycle pattern specific to Azure IoT Operations. |
 | [Highly available edge apps](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/overview-edge-apps) | best-practices | 0.70 | Provides concrete guidance on creating highly available applications using the MQTT broker, including how to use session types, QoS, acknowledgments, retention, and shared subscriptions with this specific broker implementation. These are product-specific DO/DON'T style recommendations. |
@@ -308,7 +242,6 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Hub (use azure-
 | [Build Akri connectors with VS Code extension](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/howto-build-akri-connectors-vscode) | 0.40 | The page describes how to build, validate, debug, and publish Akri connectors using a VS Code extension. Based on the summary, it appears to be a tooling/tutorial guide rather than a reference of configuration parameters, limits, or detailed integration constraints. Without evidence of tables of settings, SDK parameters, or tier-specific deployment constraints, it doesn’t meet the expert-knowledge criteria. |
 | [Connect to Kafka endpoints](https://learn.microsoft.com/en-us/azure/iot-operations/discover-manage-assets/howto-connect-kafka) | 0.40 | Kafka source connection how-to; focuses on combining data flows and MQTT connector to ingest Kafka-compatible data. Summary suggests a scenario tutorial, not detailed config/limits/troubleshooting content. |
 | [Create a data flow](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/howto-create-dataflow) | 0.40 | Primarily a how-to for creating data flows; summary does not show detailed parameter tables, limits, or specialized troubleshooting/decision matrices beyond generic flow definition. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/iot-operations/troubleshoot/iot-operations-faq) | 0.40 | FAQ page; summary does not indicate presence of detailed error codes, configuration tables, or limits. Likely high-level Q&A rather than structured expert troubleshooting or configuration reference. |
 | [Test WASM modules](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/howto-test-wasm-modules) | 0.40 | Covers testing patterns (unit tests, output inspection, end-to-end tests) for WASM modules. While useful, it is likely procedural/testing guidance rather than a reference of product-specific configuration parameters, limits, or error-code mappings. It reads more like a tutorial than an expert-knowledge reference. |
 | [Bi-directional messaging with Event Grid](https://learn.microsoft.com/en-us/azure/iot-operations/connect-to-cloud/tutorial-mqtt-bridge) | 0.30 | Tutorial that uses default settings and no transformations; summary does not indicate detailed configuration tables, limits, or product-specific error handling. Likely a step-by-step example rather than expert reference material. |
 | [Build an event-driven app with Dapr](https://learn.microsoft.com/en-us/azure/iot-operations/develop-edge-apps/tutorial-event-driven-with-dapr) | 0.30 | Tutorial-style content on building an event-driven Dapr app that consumes and publishes MQTT data. While useful, it’s primarily a step-by-step example and doesn’t clearly indicate tables of configuration parameters, limits, or product-specific diagnostic details that qualify as expert knowledge under the defined categories. |

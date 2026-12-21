@@ -1,9 +1,9 @@
 ---
 name: azure-sql-virtual-machines
-description: Expert knowledge for SQL Server on Azure Virtual Machines development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring SQL Server VMs, Always On AG/FCI, SQL IaaS Agent, Key Vault/MI auth, or Blob backup setups, and other SQL Server on Azure Virtual Machines related development tasks. Not for Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance), Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Machine Scale Sets (use azure-vm-scalesets).
+description: Expert knowledge for SQL Server on Azure Virtual Machines development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring SQL Server VMs with AG/FCI, SQL IaaS Agent, Ultra Disk, Key Vault/EKM, or Entra auth, and other SQL Server on Azure Virtual Machines related development tasks. Not for Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance), Azure Virtual Machines (use azure-virtual-machines), Azure Data Science Virtual Machines (use azure-data-science-vm).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # SQL Server on Azure Virtual Machines Skill
@@ -32,7 +32,7 @@ This skill requires **network access** to fetch documentation content:
 | Security | L92-L101 | Securing SQL Server on Azure VMs: policies, TLS cert rotation, Key Vault/EKM, managed identities, Entra auth, Extended Security Updates, hardening guidance, and confidential VM deployment. |
 | Configuration | L102-L148 | Configuring SQL Server/SQL MI/SQL DB on Azure VMs: deployment, storage, clustering (AG/FCI), load balancers/listeners, backups, monitoring, and SQL IaaS Agent settings. |
 | Integrations & Coding Patterns | L149-L154 | Querying SQL performance telemetry with KQL and configuring backups from SQL Server on Azure VMs to Blob Storage, including setups that use managed identities. |
-| Deployment | L155-L171 | Deploying and migrating SQL Server VMs and Always On availability groups across subnets/regions, including prerequisites, cross-region configs, and disk/FCI migration. |
+| Deployment | L155-L171 | Deploying and migrating SQL Server on Azure VMs: Always On AG (single/multi-subnet, cross-region), FCI migration, region moves, Ultra Disk, and confidential VM deployment. |
 
 ### Troubleshooting
 | Topic | URL |

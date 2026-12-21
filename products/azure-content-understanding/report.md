@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure Speech in Foundry Tools (use azure-speech), Az
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 5
-- **Unchanged**: 40
+- **Updated Pages**: 0
+- **Unchanged**: 45
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-content-understanding/azure-content-understanding.csv`
 
@@ -70,19 +70,6 @@ confusable_not_for: Not for Azure Speech in Foundry Tools (use azure-speech), Az
 | *(Unclassified)* | 17 | 37.8% |
 
 ## Changes
-
-### Updated Pages
-
-- [What's new](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/whats-new)
-  - Updated: 2026-10-29T08:00:00.000Z → 2026-12-03T08:00:00.000Z
-- [Service quotas and limits](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/service-limits)
-  - Updated: 2026-10-21T17:17:00.000Z → 2026-12-09T23:09:00.000Z
-- [Language and region support](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/language-region-support)
-  - Updated: 2026-09-19T06:04:00.000Z → 2026-12-03T08:00:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/faq)
-  - Updated: 2026-10-19T22:12:00.000Z → 2026-11-17T19:54:00.000Z
-- [Best practices](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/best-practices)
-  - Updated: 2026-08-10T22:02:00.000Z → 2026-11-17T19:54:00.000Z
 
 ## Classified Pages
 

@@ -1,27 +1,27 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   architecture-patterns: 'Design patterns for Azure VMs: fleet allocation and capacity,
     low-latency placement, secure key release, and detailed HPC and Oracle app/database
     architectures (including cross-cloud and DR).'
-  configuration: 'Configuring Azure VMs and images: OS, disks, NVMe, networking, agents/extensions,
-    maintenance, monitoring, SSH/WinRM, Oracle workloads, and Azure Linux/Windows
-    VM tuning.'
-  decision-making: Guidance for planning and choosing Azure VM, disk, OS, GPU/HPC,
-    confidential, and Oracle/RHEL/Ubuntu options, including retirements, migrations,
-    costs, reservations, and performance/resiliency.
+  configuration: 'Configuring Azure VMs and images: OS, disks, networking, maintenance,
+    extensions, telemetry, NVMe/HPC/GPU, Oracle workloads, and Azure Linux/Windows
+    VM agent and runtime settings.'
+  decision-making: 'Planning and choosing Azure VM, disk, OS, and SKU options: migrations,
+    retirements, cost optimization, capacity, encryption, Linux/Windows images, Oracle/RHEL/AKS
+    support, and modernization paths.'
   security: 'Securing Azure VMs and Azure Linux: disk and host encryption, keys/Key
-    Vault, Trusted Launch, SELinux/ACL hardening, policies/RBAC, metadata protection,
-    TLS certs, and compliance controls.'
-  integrations: Scripts and REST/CLI/PowerShell patterns for VM backup/restore, maintenance/availability
-    monitoring, disk/image operations, networking, encryption, and integrating Linux/SQL/Oracle
-    workloads.
+    Vault, Trusted Launch, SELinux/ACL hardening, network/SSH controls, VM extensions,
+    RBAC/Policy, and image/gallery security.'
+  integrations: Automation-focused guides for integrating, managing, backing up, encrypting,
+    monitoring, and restoring Azure VMs via CLI, PowerShell, REST APIs, Resource Graph,
+    and templates.
   best-practices: Best practices for VM performance, cost, HA, disk usage, OS images,
     encryption, Linux/Windows tuning, HPC workloads, AKS node upgrades, and safe OS/package
     updates on Azure VMs.
-  troubleshooting: 'Diagnosing and fixing Azure VM issues: kernel, AKS nodes, disk/NVMe
-    performance, encryption, extensions, hibernation, networking/NSG, restore, Trusted
-    Launch, and image/maintenance problems.'
+  troubleshooting: 'Diagnosing and fixing Azure VM issues: kernel, hibernation, extensions,
+    disk encryption, networking/NSG, AKS nodes, Trusted Launch, Image Builder, and
+    performance/resiliency problems.'
   deployment: 'Guides for deploying and migrating Azure VMs/disks: storage/availability
     changes, cross-region moves, AKS/scale sets, WinRE, GPU/VDI, and CI/CD rollout
     patterns (blue‑green, rolling).'
@@ -30,17 +30,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Virtual Machines development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when choosing VM sizes, disks/NVMe, Trusted Launch, GPU/HPC or Oracle workloads,
-  or AKS node VMs, and other Azure Virtual Machines related development tasks. Not
-  for SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure
-  Virtual Machine Scale Sets (use azure-vm-scalesets), Azure Virtual Desktop (use
-  azure-virtual-desktop), Azure Red Hat OpenShift (use azure-redhat-openshift).
-use_when: Use when choosing VM sizes, disks/NVMe, Trusted Launch, GPU/HPC or Oracle
-  workloads, or AKS node VMs, and other Azure Virtual Machines related development
-  tasks.
-confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines),
-  Azure Virtual Machine Scale Sets (use azure-vm-scalesets), Azure Virtual Desktop
-  (use azure-virtual-desktop), Azure Red Hat OpenShift (use azure-redhat-openshift).
+  Use when choosing VM SKUs, configuring disks/GPU/HPC, securing with Trusted Launch/Key
+  Vault, or automating via CLI/REST, and other Azure Virtual Machines related development
+  tasks. Not for Azure Virtual Machine Scale Sets (use azure-vm-scalesets), SQL Server
+  on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Red Hat OpenShift
+  (use azure-redhat-openshift), Azure VMware Solution (use azure-vmware-solution).
+use_when: Use when choosing VM SKUs, configuring disks/GPU/HPC, securing with Trusted
+  Launch/Key Vault, or automating via CLI/REST, and other Azure Virtual Machines related
+  development tasks.
+confusable_not_for: Not for Azure Virtual Machine Scale Sets (use azure-vm-scalesets),
+  SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Red
+  Hat OpenShift (use azure-redhat-openshift), Azure VMware Solution (use azure-vmware-solution).
 ---
 # Azure Virtual Machines Crawl Report
 
@@ -49,14 +49,14 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 - **Total Pages**: 927
 - **Fetched**: 927
 - **Fetch Failed**: 0
-- **Classified**: 665
-- **Unclassified**: 262
+- **Classified**: 663
+- **Unclassified**: 264
 
 ### Incremental Update
-- **New Pages**: 46
-- **Updated Pages**: 109
-- **Unchanged**: 772
-- **Deleted Pages**: 3
+- **New Pages**: 0
+- **Updated Pages**: 14
+- **Unchanged**: 913
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-virtual-machines/azure-virtual-machines.csv`
 
 ## Classification Statistics
@@ -65,90 +65,47 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 |------|-------|------------|
 | architecture-patterns | 13 | 1.4% |
 | best-practices | 38 | 4.1% |
-| configuration | 146 | 15.7% |
-| decision-making | 80 | 8.6% |
+| configuration | 141 | 15.2% |
+| decision-making | 81 | 8.7% |
 | deployment | 24 | 2.6% |
-| integrations | 44 | 4.7% |
-| limits-quotas | 211 | 22.8% |
-| security | 76 | 8.2% |
+| integrations | 46 | 5.0% |
+| limits-quotas | 212 | 22.9% |
+| security | 75 | 8.1% |
 | troubleshooting | 33 | 3.6% |
-| *(Unclassified)* | 262 | 28.3% |
+| *(Unclassified)* | 264 | 28.5% |
 
 ## Changes
 
-### New Pages
-
-- [Security features](https://learn.microsoft.com/en-us/azure/azure-linux/azure-container-linux-security-features)
-- [Enable IPE in audit mode](https://learn.microsoft.com/en-us/azure/azure-linux/enable-integrity-policy-enforcement-audit-mode)
-- [Compliance overview](https://learn.microsoft.com/en-us/azure/azure-linux/compliance-overview)
-- [Inspect kernel hardening](https://learn.microsoft.com/en-us/azure/azure-linux/kernel-hardening)
-- [Build hardened software](https://learn.microsoft.com/en-us/azure/azure-linux/build-hardening)
-- [Configure SELinux security](https://learn.microsoft.com/en-us/azure/azure-linux/security-enhanced-linux-security)
-- [Secure the host network](https://learn.microsoft.com/en-us/azure/azure-linux/network-security)
-- [Use eBPF](https://learn.microsoft.com/en-us/azure/azure-linux/extended-berkeley-packet-filter)
-- [Manage identity and access](https://learn.microsoft.com/en-us/azure/azure-linux/identity-and-access)
-- [Protect disks and data](https://learn.microsoft.com/en-us/azure/azure-linux/disk-and-data-protection)
-- [Use system cryptographic libraries](https://learn.microsoft.com/en-us/azure/azure-linux/system-crypto)
-- [Configure security logging and auditing](https://learn.microsoft.com/en-us/azure/azure-linux/logging-and-auditing)
-- [Manage security updates](https://learn.microsoft.com/en-us/azure/azure-linux/manage-common-vulnerabilities-exposures)
-- [Secure language package managers](https://learn.microsoft.com/en-us/azure/azure-linux/language-package-managers)
-- [What's new in Azure Linux 4?](https://learn.microsoft.com/en-us/azure/azure-linux/whats-new-azure-linux-4)
-- [Package maintenance policies](https://learn.microsoft.com/en-us/azure/azure-linux/package-maintenance-policies)
-- [Identify an Azure Linux system and version](https://learn.microsoft.com/en-us/azure/azure-linux/identify-azure-linux-system)
-- [Create VM with Compute Templates in Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/create-virtual-machine-with-compute-templates)
-- [Create Adaptive Placement with Compute Templates](https://learn.microsoft.com/en-us/azure/virtual-machines/how-to-create-adaptive-placement-with-compute)
-- [CPU architectures and toolchain compatibility](https://learn.microsoft.com/en-us/azure/azure-linux/cpu-architectures-toolchains)
-- *...and 26 more*
-
 ### Updated Pages
 
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-linux/azure-container-linux-overview)
-  - Updated: 2026-09-12T06:07:00.000Z → 2026-11-23T08:00:00.000Z
-- [Use the Azure CLI](https://learn.microsoft.com/en-us/azure/azure-linux/quick-deploy-azure-container-linux-aks-cli)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-24T23:14:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-linux/azure-linux-vm-vmss-overview)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-19T18:17:00.000Z
-- [Create an Azure Linux VM](https://learn.microsoft.com/en-us/azure/azure-linux/create-vm-azure-linux-4-0)
-  - Updated: 2026-08-19T17:09:00.000Z → 2026-11-18T23:09:00.000Z
-- [Update an Azure Linux VM](https://learn.microsoft.com/en-us/azure/azure-linux/update-vm-azure-linux)
-  - Updated: 2026-08-19T17:09:00.000Z → 2026-11-18T23:09:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-linux/container-images-overview)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-18T23:09:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-linux/windows-subsystem-for-linux-overview)
-  - Updated: 2026-07-31T06:02:00.000Z → 2026-11-18T23:09:00.000Z
-- [Get started with Azure Linux on WSL](https://learn.microsoft.com/en-us/azure/azure-linux/get-started-windows-subsystem-for-linux)
-  - Updated: 2026-07-31T06:02:00.000Z → 2026-11-18T23:09:00.000Z
-- [Security overview](https://learn.microsoft.com/en-us/azure/azure-linux/security-overview)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-18T23:09:00.000Z
-- [Get started with system management](https://learn.microsoft.com/en-us/azure/azure-linux/get-started-system-management)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-18T23:09:00.000Z
-- [What is Azure Linux?](https://learn.microsoft.com/en-us/azure/azure-linux/azure-linux-overview)
-  - Updated: 2026-07-31T06:02:00.000Z → 2026-11-18T23:09:00.000Z
-- [Architecture overview](https://learn.microsoft.com/en-us/azure/azure-linux/architecture)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-18T23:09:00.000Z
-- [Release cadence and lifecycle](https://learn.microsoft.com/en-us/azure/azure-linux/release-cadence-lifecycle)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-18T23:09:00.000Z
-- [Supported Azure services](https://learn.microsoft.com/en-us/azure/azure-linux/supported-azure-services)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-18T23:09:00.000Z
-- [Get started with Azure Linux](https://learn.microsoft.com/en-us/azure/azure-linux/get-started-azure-linux)
-  - Updated: 2026-07-31T06:02:00.000Z → 2026-11-18T23:09:00.000Z
-- [Create an Azure Linux VM using the Azure portal](https://learn.microsoft.com/en-us/azure/azure-linux/quick-create-vm-portal)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-18T23:09:00.000Z
-- [Create a cluster with Azure Linux Container Host for AKS](https://learn.microsoft.com/en-us/azure/azure-linux/quick-create-azure-linux-aks)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-18T23:09:00.000Z
-- [Create a cluster with Azure Container Linux (ACL) for AKS](https://learn.microsoft.com/en-us/azure/azure-linux/quick-create-azure-container-linux-aks)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-18T23:09:00.000Z
-- [Overview of Azure Linux deployment options](https://learn.microsoft.com/en-us/azure/azure-linux/deployment-options)
-  - Updated: 2026-07-31T06:02:00.000Z → 2026-11-18T23:09:00.000Z
-- [Choose your deployment option](https://learn.microsoft.com/en-us/azure/azure-linux/get-started-aks)
-  - Updated: 2026-06-02T18:57:00.000Z → 2026-11-24T23:14:00.000Z
-- *...and 89 more*
-
-### Deleted Pages
-
-- ~~Manage CVEs~~ (https://learn.microsoft.com/en-us/azure/azure-linux/manage-cves)
-- ~~Pod sandboxing with AKS~~ (https://learn.microsoft.com/en-us/azure/azure-linux/pod-sandboxing-aks)
-- ~~What's new in Azure Linux 4.0?~~ (https://learn.microsoft.com/en-us/azure/azure-linux/whats-new-azure-linux-4)
+- [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nc-rtxpro6000-bse-v6-series-overview)
+  - Updated: 2026-09-01T22:03:00.000Z → 2026-12-15T23:18:00.000Z
+- [Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-cli-quickstart)
+  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
+- [Azure PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-powershell-quickstart)
+  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
+- [Key vault for Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-key-vault)
+  - Updated: 2024-08-22T17:37:00.000Z → 2026-12-16T18:05:00.000Z
+- [Disk encryption FAQ](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-faq)
+  - Updated: 2026-04-02T17:04:00.000Z → 2026-12-16T18:05:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview-aad)
+  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
+- [Disk encryption overview](https://learn.microsoft.com/en-us/azure/virtual-machines/disk-encryption-overview)
+  - Updated: 2026-10-29T17:04:00.000Z → 2026-12-16T18:05:00.000Z
+- [Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-cli-quickstart)
+  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
+- [Azure PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-powershell-quickstart)
+  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
+- [Azure portal](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-portal-quickstart)
+  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
+- [Disk encryption on an isolated network](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-isolated-network)
+  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
+- [Disk encryption FAQ](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-faq)
+  - Updated: 2026-04-02T17:04:00.000Z → 2026-12-16T18:05:00.000Z
+- [Upgrade from previous to current version](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-upgrade)
+  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview-aad)
+  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
 
 ## Classified Pages
 
@@ -165,7 +122,6 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Ebsv6 series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/ebsv6-series) | limits-quotas | 0.90 | The page explicitly states maximum remote disk performance (up to 800,000 IOPS and 12,500 MBps) and max vCPU/RAM, and typically includes per-size tables. These are exact numeric limits and quotas unique to this VM series. |
 | [FAQ on ephemeral OS disks](https://learn.microsoft.com/en-us/azure/virtual-machines/ephemeral-os-disks-faq) | limits-quotas | 0.90 | FAQ includes explicit numerical limits (e.g., max ephemeral OS disk size 2 TiB), non-resizability, and storage-dependency constraints; this matches the limits-quotas pattern with concrete values and product-specific behaviors. |
 | [General troubleshooting steps](https://learn.microsoft.com/en-us/azure/virtual-machines/extensions/troubleshoot) | troubleshooting | 0.90 | Explicit troubleshooting guide; these pages list specific extension error codes/messages, log locations, and resolution steps unique to Azure VM extensions. |
-| [Key vault for Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-key-vault) | security | 0.90 | Explicitly notes required Key Vault access policy option for ADE and other key vault settings; product-specific security configuration details. |
 | [Laosv5 series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/storage-optimized/laosv5-series) | limits-quotas | 0.90 | Describes exact per-vCPU memory and NVMe capacity, total max TB, and likely per-size tables; these are precise numeric limits/quotas for Laosv5 VMs. |
 | [Scalability targets for disks](https://learn.microsoft.com/en-us/azure/virtual-machines/disks-scalability-targets) | limits-quotas | 0.90 | Explicitly about scalability/performance targets: number of disks per VM, max IOPS/throughput, and related constraints—core numeric limits/quotas reference. |
 | [Troubleshoot outdated kernel versions](https://learn.microsoft.com/en-us/azure/azure-linux/troubleshoot-kernel-version) | troubleshooting | 0.90 | Focuses on diagnosing and fixing outdated kernel versions on node images, with guidance tied to AKS image release behavior; clear troubleshooting pattern. |
@@ -398,7 +354,6 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Soft delete a gallery](https://learn.microsoft.com/en-us/azure/virtual-machines/soft-delete-gallery) | configuration | 0.80 | The page details the Soft Delete feature for Azure Compute Gallery, including specific API versions (2024-03-03, 2026-03-03), customizable retention and grace periods, and rules about when soft-deleted images can be consumed. These are product-specific configuration options and behaviors with versioned capabilities, matching the configuration sub-skill. |
 | [Troubleshooting](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/cloud-init-troubleshooting) | troubleshooting | 0.80 | Explicit troubleshooting article for cloud-init provisioning failures; likely organized by symptoms and includes Azure-specific causes and resolutions. |
 | [Troubleshooting Guide](https://learn.microsoft.com/en-us/azure/virtual-machines/metadata-security-protocol/troubleshoot-guide) | troubleshooting | 0.80 | Explicitly a troubleshooting guide for MSP, likely organized around MSP-specific symptoms and resolutions. Such mappings (for MSP behavior on VMs/scale sets) are product-specific diagnostic knowledge not generally known from training. |
-| [Upgrade from previous to current version](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-upgrade) | configuration | 0.80 | Upgrading ADE on a disk requires Azure-specific procedures, including particular commands, disk states, and encryption configuration changes. The article focuses on how to perform this upgrade, which is detailed, product-specific configuration guidance not covered by generic encryption knowledge. It fits the configuration sub-skill due to its focus on concrete settings and steps. |
 | [Use PowerShell to find images](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/cli-ps-findimage) | configuration | 0.80 | Similar to 23 but with PowerShell; includes cmdlet names and parameter usage that are product-specific configuration details. |
 | [VM Image Builder template reference](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/image-builder-json) | configuration | 0.80 | Explains sections of Image Builder Bicep/ARM templates; likely includes parameter names, structures, and allowed values, which are configuration-specific. |
 | [VM watch Collectors Suite](https://learn.microsoft.com/en-us/azure/virtual-machines/vm-watch-collector-suite) | configuration | 0.80 | Lists collectors, checks, metrics, logs, and parameter configurations; detailed configuration reference. |
@@ -446,6 +401,7 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [NVv4 series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nvv4-series) | limits-quotas | 0.78 | Like other VM size-series docs, NVv4 pages normally provide numeric specs per size (vCPU, RAM, GPU partition sizes, disk limits, bandwidth). These are exact limits and hardware details per SKU, which align with limits-quotas expert knowledge. |
 | [NVv4 series retirement](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/lifecycle/retirement/nvv4-retirement) | decision-making | 0.78 | The retirement doc mentions a known resize error when moving to NVads_V710_v5 and a specific AFEC feature name to register, plus retirement dates and replacement recommendations. This is concrete, product-specific migration and choice guidance, fitting decision-making and including troubleshooting-like details but primarily focused on migration decisions. |
 | [Ncv3 Nc24rs retirement](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/lifecycle/retirement/ncv3-nc24rs-retirement) | decision-making | 0.78 | Retirement guidance includes a specific retirement date, recommended replacement SKUs, and migration instructions. It helps users decide which newer VM series to move to and when, providing concrete timelines and SKU-level recommendations, which aligns with decision-making (migration and upgrade paths). |
+| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nc-rtxpro6000-bse-v6-series-overview) | limits-quotas | 0.78 | Azure VM size overview pages for specific GPU families typically include detailed, product-specific numeric constraints (vCPU count, GPU model and count, RAM size, max data disks, max NICs, throughput caps, supported features). These hardware and capability limits are not generally known to LLMs from training and are expressed as exact numbers and units in tables, matching the limits-quotas criteria. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nv-family) | limits-quotas | 0.78 | NV family size pages list detailed per-SKU specifications (vCPU count, GPU model/count, memory, storage throughput, network bandwidth, etc.) that function as hard capacity limits for each VM size. These numeric constraints are not generally known to LLMs from training and match the limits-quotas pattern of tier-specific limits in tabular form. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/eb-family) | limits-quotas | 0.78 | Family-level VM size pages list all sizes in the family with their exact vCPU, RAM, and storage/network limits in tables. This is SKU-specific numeric capacity information used for planning and selection, fitting limits-quotas. |
 | [Protect VM IP with attestation-gated Secure Key Release](https://learn.microsoft.com/en-us/azure/virtual-machines/secure-key-release-pattern-trusted-launch) | architecture-patterns | 0.78 | Describes a concrete, product-specific protection pattern for sensitive assets on Azure VMs using Trusted Launch attestation and Azure Key Vault Secure Key Release, including when to use this pattern in cross-tenant publisher/consumer scenarios and how it mitigates specific threats. This is an architecture/design pattern unique to Azure VM + Key Vault capabilities rather than a generic concept. |
@@ -482,12 +438,11 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [HBv4 series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/high-performance-compute/hbv4-series) | limits-quotas | 0.75 | Includes precise numeric specs (up to 176 cores, 768 GB RAM, 2304 MB L3 cache, 5.7 TB/s bandwidth, etc.), representing concrete capacity limits and performance characteristics. |
 | [HX series](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/high-performance-compute/hx-series) | limits-quotas | 0.75 | Provides exact numeric specs (up to 176 cores, 1408 GB+ RAM, cache sizes, etc.), representing concrete capacity limits and performance characteristics for HX VMs. |
 | [Install VM watch](https://learn.microsoft.com/en-us/azure/virtual-machines/install-vm-watch) | configuration | 0.75 | Shows concrete code to install Application Health VM extension with VM watch settings; product-specific configuration parameters. |
+| [Key vault for Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-key-vault) | security | 0.75 | Article describes specific Azure Key Vault access policy options, required settings to enable Azure Disk Encryption, and configuration steps unique to this integration. These are product-specific security and access-control configurations. |
 | [Manage identity and access](https://learn.microsoft.com/en-us/azure/azure-linux/identity-and-access) | security | 0.75 | Details Azure Linux 4 identity and access management across Azure resource permissions, SSH, local accounts, and sudo policy; product-specific access control guidance. |
 | [Monitor scheduled events](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/scheduled-event-service) | integrations | 0.75 | Shows how to monitor scheduled events, likely including polling patterns and metadata fields; product-specific integration pattern. |
 | [NV series modernization guide](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/lifecycle/retirement/nv-series-modernization-guide) | decision-making | 0.75 | Gives concrete guidance on moving from NV/NV_Promo to NVsv3 and NVasv4 with product-specific recommendations on performance and cost, supporting migration decisions. |
-| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview-aad) | security | 0.75 | Prerequisite article detailing Microsoft Entra app and permission requirements for ADE on Linux; includes security-specific roles and app configurations. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/ng-family) | decision-making | 0.75 | NG family size pages usually list each SKU with exact GPU model, vCPU, RAM, storage, and bandwidth values, plus workload guidance (for example, cloud gaming vs remote desktop). This is expert, SKU-specific data used to choose between sizes, aligning with decision-making. |
-| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview-aad) | security | 0.75 | Details Microsoft Entra ID prerequisites and permissions for ADE on Windows IaaS VMs; product-specific security configuration. |
 | [PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machines/maintenance-configurations-powershell) | configuration | 0.75 | PowerShell configuration for Maintenance Configurations on dedicated hosts/isolated VMs; includes specific cmdlets and parameters. |
 | [PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machines/virtual-machine-scale-sets-maintenance-control-powershell) | configuration | 0.75 | PowerShell commands and parameters for Maintenance control; product-specific configuration surface. |
 | [Secure Boot UEFI Keys](https://learn.microsoft.com/en-us/azure/virtual-machines/trusted-launch-secure-boot-custom-uefi) | security | 0.75 | Explains modifying PK, KEK, DB, DBX for secure boot-capable VMs; highly product-specific security configuration with concrete key types and behavior. |
@@ -514,13 +469,11 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Author a custom remediation (Preview)](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/recovery-environment-for-vm/author-remediation) | integrations | 0.70 | Defines detection/repair/packaging contracts for custom remediations in WinRE, including invocation contract and illustrative PowerShell script. These are product-specific coding and packaging patterns for integrating custom scripts with Azure VM remote recovery. |
 | [Automatic extension upgrade](https://learn.microsoft.com/en-us/azure/virtual-machines/automatic-extension-upgrade) | configuration | 0.70 | Covers enabling and controlling automatic extension upgrades with Azure-specific behaviors and options; configuration-focused expert details. |
 | [Availability with Resource Graph](https://learn.microsoft.com/en-us/azure/virtual-machines/resource-graph-availability) | integrations | 0.70 | Describes VM health annotations in ARG, including table names and fields; product-specific KQL integration surface. |
-| [Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-cli-quickstart) | configuration | 0.70 | CLI quickstart with concrete commands and parameters for ADE on Linux VMs; includes product-specific flags and options that qualify as configuration details. |
-| [Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-cli-quickstart) | configuration | 0.70 | CLI quickstart with specific commands and parameters to configure ADE on Windows VMs; these are concrete configuration patterns. |
+| [Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-cli-quickstart) | integrations | 0.70 | Quickstart includes concrete Azure CLI commands and parameters specific to Azure Disk Encryption and VM creation (resource types, flags, and sequencing). These are product-specific integration/coding patterns rather than generic CLI usage. |
 | [Azure DevOps](https://learn.microsoft.com/en-us/previous-versions/azure/virtual-machines/linux/tutorial-azure-devops-blue-green-strategy) | deployment | 0.70 | Shows a specific CI/CD deployment strategy (blue-green) with Azure Pipelines and VMs; product-specific deployment pattern and configuration. |
 | [Azure Diagnostics Extension](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/extensions-diagnostics) | configuration | 0.70 | Diagnostics extension articles typically contain detailed configuration schemas, parameter tables, and data collection settings specific to Azure. |
 | [Azure HPC VM images](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/high-performance-compute/azure-hpc-vm-images) | configuration | 0.70 | HPC/AI VM images documentation usually lists specific image SKUs, publishers, versions, and preinstalled component versions, which are concrete configuration artifacts and parameters for launching InfiniBand and GPU-enabled VMs. |
-| [Azure PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-powershell-quickstart) | configuration | 0.70 | PowerShell quickstart showing exact cmdlets and parameters to configure ADE on Linux VMs; these are product-specific configuration patterns. |
-| [Azure PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-powershell-quickstart) | configuration | 0.70 | PowerShell quickstart showing ADE-specific cmdlets and parameters for Windows VMs; product-specific configuration details. |
+| [Azure PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-powershell-quickstart) | integrations | 0.70 | Quickstart provides Azure PowerShell cmdlets and parameter usage specific to Azure Disk Encryption and VM provisioning. The script patterns and exact cmdlet combinations are product-specific integration details. |
 | [Azure Resource Graph](https://learn.microsoft.com/en-us/azure/virtual-machines/scheduled-events-resource-graph) | integrations | 0.70 | Described as detailed information on configuring and using scheduled events in Azure Resource Graph, including querying events at scale. This likely includes ARG query patterns, resource types, and property schemas specific to scheduled events, which fits the integrations category with product-specific parameters and usage patterns. |
 | [Backup and disaster recovery for unmanaged disks](https://learn.microsoft.com/en-us/azure/virtual-machines/page-blobs-backup-and-disaster-recovery) | decision-making | 0.70 | Explains backup/DR options for unmanaged disks, built-in redundancy, and compares approaches; guides choice of strategy—decision-making for legacy disks. |
 | [Benchmark a disk](https://learn.microsoft.com/en-us/azure/virtual-machines/disks-benchmarks) | best-practices | 0.70 | Describes Azure-specific benchmarking process and likely recommended tools/parameters; practical guidance for performance validation on Azure disks. |
@@ -556,9 +509,8 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Deploy an Ultra Disk](https://learn.microsoft.com/en-us/azure/virtual-machines/disks-enable-ultra-ssd) | configuration | 0.70 | How-to article for checking Ultra Disk availability, deploying and attaching disks, configuring 512-byte sectors, and adjusting performance. These topics typically include specific configuration parameters (IOPS, throughput, sector size settings) and product-specific performance tuning values that qualify as expert configuration knowledge. |
 | [Direct share](https://learn.microsoft.com/en-us/azure/virtual-machines/share-gallery-direct) | security | 0.70 | Covers direct sharing with subscriptions/tenants; relies on RBAC and access configuration specifics, fitting security configuration patterns. |
 | [Disable MSP](https://learn.microsoft.com/en-us/azure/virtual-machines/metadata-security-protocol/other-examples/disable) | security | 0.70 | Explains how to turn off MSP using REST API and portal; concrete security configuration operations specific to this feature. |
-| [Disk encryption FAQ](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-faq) | troubleshooting | 0.70 | FAQ pages for Azure Disk Encryption typically include concrete, product-specific behaviors and edge cases (for example, how ADE interacts with specific Linux distros, key vault configurations, and extension states), often mapping symptoms or questions to specific causes and resolutions. These Q&A style diagnostics are not generic debugging advice and are unique to this service, fitting the troubleshooting category best. |
-| [Disk encryption FAQ](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-faq) | troubleshooting | 0.70 | The Windows ADE FAQ similarly contains service-specific questions and answers about behavior, limitations, and error scenarios (for example, BitLocker interactions, key vault and extension requirements, and OS/version-specific caveats). These map concrete symptoms or questions to causes and resolutions that are unique to Azure Disk Encryption on Windows VMs, aligning with the troubleshooting sub-skill. |
-| [Disk encryption on an isolated network](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-isolated-network) | troubleshooting | 0.70 | Covers troubleshooting and special configuration for ADE in isolated networks, including product-specific connectivity and diagnostic guidance. |
+| [Disk encryption on an isolated network](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-isolated-network) | troubleshooting | 0.70 | Explicitly described as troubleshooting tips for ADE on Linux VMs in isolated networks. Such content typically includes product-specific symptoms, causes, and resolutions (for example, network, key vault, or agent issues) that go beyond generic debugging knowledge. |
+| [Disk encryption overview](https://learn.microsoft.com/en-us/azure/virtual-machines/disk-encryption-overview) | decision-making | 0.70 | Compares Azure Disk Storage SSE, encryption at host, ADE, and confidential disk encryption with product-specific behaviors and constraints that guide which option to use for different scenarios. This is concrete, service-specific decision guidance rather than generic encryption theory. |
 | [Disk encryption sample scripts](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-sample-scripts) | integrations | 0.70 | Appendix of scripts with concrete command parameters and patterns for integrating ADE with automation; focuses on code/config patterns unique to ADE. |
 | [Disk encryption sample scripts](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-sample-scripts) | integrations | 0.70 | Appendix of Windows ADE scripts with concrete parameters and patterns for automation; focuses on integration and coding patterns. |
 | [Disk redundancy options](https://learn.microsoft.com/en-us/azure/virtual-machines/disks-redundancy) | decision-making | 0.70 | The page compares zone-redundant (ZRS) and locally redundant (LRS) storage specifically for Azure managed disks, including product-specific trade-offs (availability vs. write latency) and guidance on when to use each option. This is concrete decision-making guidance for a particular Azure service rather than a generic overview. |
@@ -625,6 +577,7 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/azure-vm-watch) | configuration | 0.70 | Explains VM watch behavior, health checks, and data model; Azure-specific monitoring configuration feature. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/ephemeral-os-disks) | best-practices | 0.70 | Describes product-specific behavior and constraints of ephemeral OS disks (local-only storage, reimage behavior, latency characteristics, suitability for stateless workloads) that guide how to safely use them; this is concrete, Azure-specific operational guidance rather than generic concepts. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview) | security | 0.70 | Security-focused configuration article for ADE on Linux, including specific Azure security components (Key Vault, identities, roles) and how to configure them; this is product-specific security setup knowledge. |
+| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview-aad) | security | 0.70 | Provides extra requirements and prerequisites for ADE with Microsoft Entra ID, which likely includes specific app registrations, permissions, and role assignments. These are product-specific security and identity configuration details not covered by generic security knowledge. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/metadata-security-protocol/overview) | security | 0.70 | The MSP overview includes product-specific security behavior for the Instance Metadata Service and WireServer, including special IPs (169.254.169.254, 168.63.129.16) and how MSP changes access semantics. These are concrete security configuration/behavior details unique to Azure VMs. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/fpga-accelerated/np-family) | decision-making | 0.70 | Contains specific retirement dates, affected NP-series SKUs, and guidance to plan modernization before deallocation; this is concrete lifecycle and migration decision guidance rather than generic overview. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/high-performance-compute/hb-family) | limits-quotas | 0.70 | HB VM size family pages typically include detailed per-size specs (vCPU count, RAM, NIC bandwidth, storage throughput) and sometimes constraints like supported features per size. These numeric, SKU-specific limits are not generally known to LLMs and fit limits-quotas. |
@@ -722,7 +675,6 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Azure Boost observability for NVMe disks](https://learn.microsoft.com/en-us/azure/virtual-machines/azure-boost-observability) | troubleshooting | 0.65 | The article describes a product-specific CLI tool with detailed disk performance metrics and identification data. Such content typically includes specific command names, flags, output fields, and guidance on interpreting metrics to investigate latency or I/O issues, mapping symptoms to diagnostic steps. This aligns best with troubleshooting, as it focuses on diagnosing and understanding disk performance problems using Azure-Boost-Observability. |
 | [Azure Resource Graph queries](https://learn.microsoft.com/en-us/azure/virtual-machines/resource-graph-samples) | integrations | 0.65 | Collection of Resource Graph sample queries for VM-related resources; contains product-specific query patterns, table names, and property usage that act as concrete integration patterns with Azure Resource Graph. |
 | [Azure Spot Plus VMs: Public Preview](https://learn.microsoft.com/en-us/azure/virtual-machines/spot-plus-public-preview-azure-compute-technical) | decision-making | 0.65 | Describes when to use the new Spot Plus tier versus standard Spot, focusing on runtime consistency, eviction signals, and billing protection—content aimed at helping users decide between tiers with product-specific trade-offs. |
-| [Azure portal](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-portal-quickstart) | configuration | 0.65 | Portal-based configuration steps for enabling ADE on Linux VMs, including specific setting names and options unique to this feature. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-portal-quickstart) | configuration | 0.65 | Portal configuration steps for enabling ADE on Windows VMs, including specific setting names and options unique to ADE. |
 | [Backup and disaster recovery for managed disks](https://learn.microsoft.com/en-us/azure/virtual-machines/backup-and-disaster-recovery-for-azure-iaas-disks) | decision-making | 0.65 | The article compares multiple backup and DR options for Azure managed disks, including built-in redundancy and scenario-based recommendations. It provides guidance on choosing between options for different failure types and scenarios, which aligns with decision-making rather than generic conceptual content. |
 | [Backup unmanaged disks](https://learn.microsoft.com/en-us/azure/virtual-machines/unmanaged-disks-incremental-snapshots) | deployment | 0.65 | Shows how to build a custom backup/recovery solution for unmanaged disks using incremental snapshots; DR/deployment pattern with product-specific steps. |
@@ -785,6 +737,7 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Unmanaged disks](https://learn.microsoft.com/en-us/azure/virtual-machines/expand-unmanaged-disks) | limits-quotas | 0.65 | Unmanaged disk expansion article that, like the managed-disk counterparts, includes concrete default and maximum disk sizes; also mentions retirement date but primary expert content is numeric disk limits. |
 | [Update an Azure Linux VM](https://learn.microsoft.com/en-us/azure/azure-linux/update-vm-azure-linux) | configuration | 0.65 | Explains Azure Linux–specific update mechanisms (image-based vs package-based) and how to apply them; likely includes product-specific commands and configuration choices for maintaining VM images. |
 | [Update image resources](https://learn.microsoft.com/en-us/azure/virtual-machines/update-image-resources) | configuration | 0.65 | Uses CLI/PowerShell to manage gallery resources; includes specific command parameters and resource properties, which are configuration-level details. |
+| [Upgrade from previous to current version](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-upgrade) | configuration | 0.65 | Described as instructions for upgrading ADE on a disk. Such guidance typically includes product-specific configuration steps, required parameters, and constraints for changing encryption state, which are detailed configuration patterns rather than generic how-to. |
 | [Use Azure Monitor](https://learn.microsoft.com/en-us/azure/virtual-machines/flash-azure-monitor) | configuration | 0.65 | Focuses on using the Azure Monitor VM availability metric, which likely includes metric names, dimensions, and specific configuration details for monitoring VM availability via Project Flash—product-specific reference-style configuration information. |
 | [Use eBPF](https://learn.microsoft.com/en-us/azure/azure-linux/extended-berkeley-packet-filter) | security | 0.65 | Shows how to inspect and tighten eBPF restrictions, use bpftool, and install build packages; product-specific security/observability configuration for eBPF. |
 | [VM usage](https://learn.microsoft.com/en-us/azure/virtual-machines/vm-usage) | decision-making | 0.65 | Deep dive into compute consumption details; likely includes field-level usage schema and guidance for interpreting usage for cost management. |
@@ -805,6 +758,8 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Configure Rolling deployment strategy](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/tutorial-devops-azure-pipelines-classic) | deployment | 0.60 | Shows how to set up a classic release pipeline using rolling deployment strategy to Linux VMs. Likely includes Azure Pipelines-specific deployment configuration (stages, health checks, batch sizes) that are product-specific deployment patterns. |
 | [Create a disk from a snapshot - CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/scripts/create-managed-disk-from-snapshot) | integrations | 0.60 | Provides concrete Azure CLI scripts for creating managed disks from snapshots, including variants for platform-managed vs customer-managed keys. This is code-focused integration with specific parameters and options unique to Azure managed disks. |
 | [DevOps task](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/image-builder-devops-task) | deployment | 0.60 | Describes a product-specific Azure DevOps task for Image Builder; likely includes task parameters and CI/CD integration details unique to this deployment method. |
+| [Disk encryption FAQ](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-faq) | troubleshooting | 0.60 | FAQ for ADE on Linux VMs usually contains concrete answers about specific behaviors, error conditions, and configuration nuances unique to the service. These are symptom/issue-focused and provide resolutions, fitting troubleshooting more than generic conceptual content. |
+| [Disk encryption FAQ](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-faq) | troubleshooting | 0.60 | FAQ for a specific service typically includes concrete behaviors, limitations, and resolutions for common issues (for example, specific error conditions or configuration gotchas) that go beyond conceptual overview, fitting a troubleshooting/edge-case pattern. |
 | [Export an image to a managed disk](https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disk-from-image-version) | configuration | 0.60 | Describes exporting image versions to managed disks with specific CLI/PowerShell parameters and resource settings, which are configuration details. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/virtual-machines/move-virtual-machines-regional-zonal-faq) | deployment | 0.60 | FAQ likely covers edge cases, unsupported scenarios, and constraints for the move operation, which are deployment-specific expert details. |
 | [Isolated sizes](https://learn.microsoft.com/en-us/azure/virtual-machines/isolation) | decision-making | 0.60 | Explains when to use isolated sizes, their hardware binding, and deprecation behavior, providing product-specific guidance for deciding on isolation versus standard sizes. |
@@ -932,8 +887,11 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Add a user on a VM](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/cloudinit-add-user) | 0.30 | How-to for adding a user with cloud-init; narrow example, not a general configuration or troubleshooting reference. |
 | [Architecture overview](https://learn.microsoft.com/en-us/azure/azure-linux/architecture) | 0.30 | Architecture overview describing layers and structure; no quantified thresholds, decision matrices, or product-specific configs. |
 | [Auto-shutdown a VM](https://learn.microsoft.com/en-us/azure/virtual-machines/auto-shutdown-vm) | 0.30 | How-to for enabling auto-shutdown; likely step-by-step UI/CLI without detailed config tables, limits, or product-specific parameters beyond generic scheduling. |
+| [Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-cli-quickstart) | 0.30 | CLI quickstart for creating and encrypting a Linux VM; primarily step-by-step tutorial. The summary only surfaces retirement date and high-level guidance, without detailed config tables, limits, or troubleshooting mappings. |
 | [Azure Linux on AKS](https://learn.microsoft.com/en-us/azure/azure-linux/faq-aks) | 0.30 | FAQ about AKS with Azure Linux likely contains high-level answers on pricing, GPU support, certifications, and upgrades, but not detailed error codes, config tables, or numeric limits per tier. |
+| [Azure PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-powershell-quickstart) | 0.30 | PowerShell quickstart for creating and encrypting a Linux VM; mainly procedural instructions. The visible content is retirement notice and general guidance, not detailed configuration parameters, limits, or error-resolution mappings. |
 | [Azure VM utilities - Linux](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/azure-virtual-machine-utilities) | 0.30 | Page is an introduction to the azure-vm-utils package and its purpose (consolidating device management tools and udev rules). The summary suggests a conceptual/introductory overview without explicit configuration parameter tables, numeric limits, or troubleshooting mappings. Therefore it does not clearly contain the kind of expert, product-specific configuration or troubleshooting content required for classification. |
+| [Azure portal](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-portal-quickstart) | 0.30 | Portal quickstart for creating and encrypting a Linux VM; focused on UI steps. The summary shows only retirement info and generic recommendations, lacking expert-level configuration, limits, or troubleshooting detail. |
 | [Boot diagnostics](https://learn.microsoft.com/en-us/azure/virtual-machines/boot-diagnostics) | 0.30 | High-level overview of boot diagnostics; summary doesn’t show config parameter tables, limits, or troubleshooting mappings. |
 | [CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/create-cli-complete) | 0.30 | Tutorial for creating a Linux environment with CLI; step-by-step resource creation, but not a catalog of configuration options or limits. |
 | [CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/proximity-placement-groups) | 0.30 | How-to for creating proximity placement groups; primarily conceptual and step-based without product-specific limits, configs, or decision matrices. |
@@ -979,9 +937,8 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/maintenance-and-updates) | 0.30 | Page is an overview of Azure VM maintenance and updates without detailed numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Content is primarily conceptual (what maintenance is, how Azure performs it) rather than expert configuration or troubleshooting guidance. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/maintenance-configurations) | 0.30 | Page describes the concept of Maintenance Configurations for Azure VMs and when they are useful, but available summary indicates no detailed configuration parameter tables, numeric thresholds, or error-code-based troubleshooting. It reads as a conceptual overview of controlling maintenance windows rather than a deep configuration, limits, or decision-making reference. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/compute-optimized/f-family) | 0.30 | This is a family overview listing F-series VM types conceptually; it doesn’t expose detailed per-size numeric limits or decision matrices, so it lacks the expert numeric or configuration detail required. |
-| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.30 | An overview of VM size families and concepts. It describes categories and general guidance but is not primarily a table of exact per-SKU limits or quotas, nor does it provide detailed configuration or decision matrices with quantified trade-offs. |
-| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.30 | Duplicate of the VM sizes overview page. It provides conceptual categorization and general guidance rather than detailed per-SKU numeric limits or configuration parameters, so it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/vm-applications) | 0.30 | High-level overview of VM Applications and their benefits; no detailed limits, configuration tables, error codes, or product-specific decision matrices. |
+| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview-aad) | 0.30 | Described as an overview/prerequisites article for Azure Disk Encryption with Entra ID. Based on summary, it is primarily conceptual and retirement/overview information, without clear indication of detailed configuration tables, limits, or error mappings. |
 | [Partner storage offerings Oracle on Azure VMs](https://learn.microsoft.com/en-us/azure/virtual-machines/workloads/oracle/oracle-third-party-storage) | 0.30 | The page is a high-level description of partner storage offerings for Oracle on Azure VMs and appears more like an overview/positioning document. There is no clear indication of detailed limits, configuration parameter tables, error codes, or decision matrices with quantified trade-offs. Without evidence of specific numeric limits, configuration settings, or troubleshooting mappings, it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Portal](https://learn.microsoft.com/en-us/azure/virtual-machines/disks-find-unattached-portal) | 0.30 | Task-focused how-to for finding and deleting unattached Azure disks via portal and scripts; no configuration tables, limits, quotas, error-code mappings, or product-specific decision matrices. Content is procedural rather than expert reference data. |
 | [Portal](https://learn.microsoft.com/en-us/azure/virtual-machines/spot-portal) | 0.30 | Primarily a how-to/tutorial for deploying Spot VMs via the Azure portal. The summary does not indicate presence of specific limits, quotas, error codes, or detailed configuration tables beyond standard deployment steps. |
@@ -1029,7 +986,6 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Create an image](https://learn.microsoft.com/en-us/azure/virtual-machines/image-version) | 0.20 | The page is a how-to guide for creating image definitions and versions in Azure Compute Gallery. It appears to be procedural/tutorial content without emphasis on numeric limits, quotas, configuration parameter matrices, or error-code-based troubleshooting. It does not clearly match any expert-knowledge sub-skill type defined (limits, configuration tables, decision matrices, etc.). |
 | [Create in the Azure portal](https://learn.microsoft.com/en-us/azure/azure-compute-fleet/quickstart-create-portal) | 0.20 | Step-by-step portal quickstart; no configuration tables, limits, or product-specific best-practice guidance. |
 | [Delete a VM and its resources](https://learn.microsoft.com/en-us/azure/virtual-machines/delete) | 0.20 | How-to page for deleting a VM and its attached resources; focuses on behavior and UI options, not on numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Does not meet any sub-skill expert-knowledge criteria. |
-| [Disk encryption overview](https://learn.microsoft.com/en-us/azure/virtual-machines/disk-encryption-overview) | 0.20 | This is an overview comparing managed disk encryption options (SSE, ADE, encryption at host, confidential disk encryption). The summary indicates conceptual comparison and high-level description of encryption types, without specific RBAC roles, configuration parameter tables, or detailed settings. It doesn’t meet the thresholds for security, configuration, or decision-making expert knowledge. |
 | [Estimated VM cost card in Portal (Preview)](https://learn.microsoft.com/en-us/azure/virtual-machines/estimated-vm-create-cost-card) | 0.20 | The page describes the preview cost estimation card in the Azure portal VM creation flow. From the summary, it appears to be a UI/feature overview without detailed limits, configuration tables, or quantified decision matrices beyond generic pricing estimation behavior. |
 | [Get started with Azure Linux](https://learn.microsoft.com/en-us/azure/azure-linux/get-started-azure-linux) | 0.20 | Acts as a navigation hub to quickstarts; no detailed limits, configs, or troubleshooting guidance. |
 | [Get started with WebLogic Server on Azure VMs](https://learn.microsoft.com/en-us/azure/virtual-machines/workloads/oracle/weblogic-server-azure-virtual-machine) | 0.20 | Quickstart for deploying WebLogic Server on Azure VMs is primarily a step-by-step tutorial using a marketplace offer. It focuses on basic deployment flow rather than enumerating configuration matrices, limits, or product-specific best-practice patterns with quantified impact. |
@@ -1047,12 +1003,13 @@ confusable_not_for: Not for SQL Server on Azure Virtual Machines (use azure-sql-
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/image-builder-overview) | 0.20 | Page is an overview of Azure VM Image Builder, describing what it is and high-level benefits. It does not include numeric limits, configuration parameter tables, error-code-based troubleshooting, or detailed decision matrices. Content is conceptual rather than expert-level reference data. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/managed-disks-overview) | 0.20 | High-level overview of Azure managed disks types and concepts; no detailed limits, configuration tables, or product-specific numeric constraints that meet the expert-knowledge criteria. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/scheduled-events-overview) | 0.20 | High-level overview of scheduled events for Azure VMs; summary indicates conceptual description of how they work and when they occur, but no evidence of detailed limits, configuration tables, error codes, or product-specific parameters. |
-| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nc-rtxpro6000-bse-v6-series-overview) | 0.20 | The page is an overview/FAQ for the NC_RTXPRO6000BSE_v6 VM size series. Based on the description, it focuses on general information and onboarding, not detailed numeric limits, configuration parameter tables, error codes, or decision matrices. Without evidence of specific quotas, configuration settings, or troubleshooting mappings, it doesn't meet any sub-skill detection criteria for expert knowledge. |
-| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | Described as an overview of VM sizes and families; based on the summary it focuses on conceptual categorization and general guidance without exposing detailed numeric limits, configuration tables, or decision matrices that would qualify as expert knowledge. |
-| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | Duplicate of the VM sizes overview page; as with index 2, the summary suggests conceptual description of size families and usage, not detailed numeric limits or product-specific configuration tables. |
-| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | An overview of VM size families and concepts without detailed per-SKU numeric limits or configuration tables. It’s primarily conceptual/navigation content, not expert-level limits or patterns. |
-| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | Duplicate of the VM sizes overview page; like index 4, it provides conceptual categorization rather than specific numeric limits or configuration parameters. |
-| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | The VM sizes overview is a conceptual and categorical description of size families and usage, without detailed numeric limits or configuration tables in the summary. It’s primarily high-level guidance that an LLM would already know, not expert, SKU-specific data. |
+| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | This is the same VM sizes overview page as index 7, providing general conceptual information about VM size families rather than detailed numeric limits or configuration parameters. It does not meet the expert-knowledge criteria. |
+| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | This is the same VM sizes overview page as index 7, providing general conceptual information about VM size families rather than detailed numeric limits or configuration parameters. It does not meet the expert-knowledge criteria. |
+| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | This is the same VM sizes overview page as index 7, providing general conceptual information about VM size families rather than detailed numeric limits or configuration parameters. It does not meet the expert-knowledge criteria. |
+| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | This is the same VM sizes overview page as index 7, providing general conceptual information about VM size families rather than detailed numeric limits or configuration parameters. It does not meet the expert-knowledge criteria. |
+| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | This is the same VM sizes overview page as index 7, providing general conceptual information about VM size families rather than detailed numeric limits or configuration parameters. It does not meet the expert-knowledge criteria. |
+| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | This is the same VM sizes overview page as index 7, providing general conceptual information about VM size families rather than detailed numeric limits or configuration parameters. It does not meet the expert-knowledge criteria. |
+| [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | This is the same VM sizes overview page as index 7, providing general conceptual information about VM size families rather than detailed numeric limits or configuration parameters. It does not meet the expert-knowledge criteria. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/overview) | 0.20 | This is the same VM sizes overview page as index 7, providing general conceptual information about VM size families rather than detailed numeric limits or configuration parameters. It does not meet the expert-knowledge criteria. |
 | [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/updates-maintenance-overview) | 0.20 | Content is described as an overview of guest updates and host maintenance options for Azure VMs. Based on the summary, it appears conceptual and high level, without specific numeric limits, configuration tables, error codes, or detailed decision matrices; therefore it doesn't meet the expert-knowledge criteria for any sub-skill type. |
 | [Portal](https://learn.microsoft.com/en-us/azure/virtual-machines/create-portal-availability-zone) | 0.20 | Step-by-step portal tutorial for creating zonal VMs; no specific limits, quotas, configuration parameter tables, error codes, or decision matrices. Content is procedural and conceptual, not expert reference data. |

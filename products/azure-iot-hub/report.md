@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   security: 'Securing IoT Hub, DPS, and Device Update: auth (Entra ID/RBAC, SAS, X.509),
     certificates/keys, TLS, IP/network controls, private endpoints, and security best
@@ -46,14 +46,14 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 - **Total Pages**: 203
 - **Fetched**: 203
 - **Fetch Failed**: 0
-- **Classified**: 134
-- **Unclassified**: 69
+- **Classified**: 133
+- **Unclassified**: 70
 
 ### Incremental Update
-- **New Pages**: 11
-- **Updated Pages**: 24
-- **Unchanged**: 168
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 202
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-iot-hub/azure-iot-hub.csv`
 
 ## Classification Statistics
@@ -62,78 +62,21 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 |------|-------|------------|
 | architecture-patterns | 3 | 1.5% |
 | best-practices | 6 | 3.0% |
-| configuration | 29 | 14.3% |
+| configuration | 28 | 13.8% |
 | decision-making | 10 | 4.9% |
 | deployment | 11 | 5.4% |
 | integrations | 22 | 10.8% |
 | limits-quotas | 4 | 2.0% |
 | security | 34 | 16.7% |
 | troubleshooting | 15 | 7.4% |
-| *(Unclassified)* | 69 | 34.0% |
+| *(Unclassified)* | 70 | 34.5% |
 
 ## Changes
 
-### New Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-overview)
-- [Get started](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-get-started)
-- [Configure an MQTT v5 hub](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-cloud-setup)
-- [Configure custom topics](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-custom-topics)
-- [MQTT v3.1.1 support (classic)](https://learn.microsoft.com/en-us/azure/iot-hub/iot-mqtt-connect-to-iot-hub)
-- [MQTT v5 support (preview)](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-capabilities)
-- [Connect a device using MQTT v5 (preview)](https://learn.microsoft.com/en-us/azure/iot-hub/mqtt-v5-device-setup)
-- [Monitor device connectivity health](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-monitor-device-connectivity-health)
-- [Update root certificate in national clouds](https://learn.microsoft.com/en-us/azure/iot-hub/update-root-certificate-national-clouds)
-- [Investigate with Azure MCP Server](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-troubleshoot-mcp)
-- [Prepare telemetry for agents and analytics](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-agent-ready-data)
-
 ### Updated Pages
 
-- [DPS terminology](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-service)
-  - Updated: 2025-08-07T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [TLS support](https://learn.microsoft.com/en-us/azure/iot-dps/tls-support)
-  - Updated: 2025-02-12T18:03:00.000Z → 2026-12-04T23:11:00.000Z
-- [Manage enrollments](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-manage-enrollments)
-  - Updated: 2025-08-11T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [Manage linked IoT hubs](https://learn.microsoft.com/en-us/azure/iot-dps/how-to-manage-linked-iot-hubs)
-  - Updated: 2026-07-29T22:37:00.000Z → 2026-11-10T06:18:00.000Z
-- [DPS FAQ](https://learn.microsoft.com/en-us/azure/iot-dps/dps-faq)
-  - Updated: 2026-05-21T19:52:00.000Z → 2026-11-24T18:15:00.000Z
-- [What's new?](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-what-is-new)
-  - Updated: 2026-10-06T17:12:00.000Z → 2026-11-17T20:56:00.000Z
-- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-faq)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-11-17T20:56:00.000Z
-- [Choose the right IoT Hub tier](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-scaling)
-  - Updated: 2025-03-20T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [Quotas and throttling](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-quotas-throttling)
-  - Updated: 2025-05-27T22:04:00.000Z → 2026-11-17T20:56:00.000Z
 - [Understand IoT Hub endpoints](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-endpoints)
-  - Updated: 2026-08-06T22:11:00.000Z → 2026-11-17T20:56:00.000Z
-- [Transport Layer Security (TLS) support](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-tls-support)
-  - Updated: 2026-07-29T22:37:00.000Z → 2026-11-10T06:18:00.000Z
-- [Perform manual failover](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-manual-failover)
-  - Updated: 2026-05-06T06:11:00.000Z → 2026-12-08T23:12:00.000Z
-- [Resource Manager template](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-sdks)
-  - Updated: 2026-09-22T08:00:00.000Z → 2026-11-11T06:19:00.000Z
-- [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/iot-hub/policy-reference)
-  - Updated: 2024-02-06T18:05:00.000Z → 2026-05-06T06:11:00.000Z
-- [Self-sign script for external CSR](https://learn.microsoft.com/en-us/azure/iot-hub/reference-self-sign-script)
-  - Updated: 2026-10-05T17:12:00.000Z → 2026-11-17T20:56:00.000Z
-- [Monitoring data reference](https://learn.microsoft.com/en-us/azure/iot-hub/monitor-iot-hub-reference)
-  - Updated: 2026-04-06T22:10:00.000Z → 2026-11-17T20:56:00.000Z
-- [IoT Service SDKs](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-sdks)
-  - Updated: 2026-09-22T08:00:00.000Z → 2026-11-11T06:19:00.000Z
-- [Route device-to-cloud messages to Azure services](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-messages-d2c)
-  - Updated: 2025-08-26T17:10:00.000Z → 2026-11-17T20:56:00.000Z
-- [Add queries to message routes](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-routing-query-syntax)
-  - Updated: 2025-05-27T22:04:00.000Z → 2026-11-17T20:56:00.000Z
-- [Create and read IoT Hub messages](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-messages-construct)
-  - Updated: 2026-08-06T22:11:00.000Z → 2026-11-17T20:56:00.000Z
-- *...and 4 more*
-
-### Deleted Pages
-
-- ~~MQTT support~~ (https://learn.microsoft.com/en-us/azure/iot-hub/iot-mqtt-connect-to-iot-hub)
+  - Updated: 2026-11-17T20:56:00.000Z → 2026-12-15T08:00:00.000Z
 
 ## Classified Pages
 
@@ -237,7 +180,6 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 | [Self-sign script for external CSR](https://learn.microsoft.com/en-us/azure/iot-hub/reference-self-sign-script) | security | 0.70 | The page provides a specific PowerShell script and OpenSSL usage to create a root CA and private key for test purposes in the Azure Device Registry context. This is concrete, product-related certificate handling guidance, fitting security-focused configuration rather than generic scripting. |
 | [Send cloud-to-device messages](https://learn.microsoft.com/en-us/azure/iot-hub/how-to-cloud-to-device-messaging) | integrations | 0.70 | Shows device and backend apps using IoT SDKs for C2D messaging; includes API usage and parameters specific to IoT Hub messaging queues. |
 | [TLS support](https://learn.microsoft.com/en-us/azure/iot-dps/tls-support) | best-practices | 0.70 | TLS support page focuses on secure usage of TLS with DPS, including protocol versions supported and product-specific guidance for using TLS 1.3 with DPS and IoT Hub. This is concrete, DPS-specific security and configuration advice rather than generic TLS theory, fitting best-practices more than pure security because it emphasizes recommended usage patterns. |
-| [Understand IoT Hub endpoints](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-endpoints) | configuration | 0.70 | An endpoints article for IoT Hub will list specific endpoint URIs, paths, and which features are available per tier. These are product-specific configuration details about how to connect devices and services, fitting the configuration category. |
 | [Understand file upload](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-file-upload) | configuration | 0.70 | Dev guide for file upload feature; includes behavior, endpoints, and constraints specific to IoT Hub file upload configuration and usage. |
 | [Understand job scheduling](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-jobs) | configuration | 0.70 | Dev guide for jobs; typically details job properties, scheduling parameters, and constraints for bulk operations—product-specific configuration semantics. |
 | [Understand non-telemetry event schemas](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-non-telemetry-event-schema) | configuration | 0.70 | Provides detailed schemas and property lists for IoT Hub non-telemetry events, which are concrete contract/config reference details not derivable from general training. |
@@ -338,6 +280,7 @@ confusable_not_for: Not for Azure IoT (use azure-iot), Azure IoT Central (use az
 | [TPM device sample](https://learn.microsoft.com/en-us/azure/iot-dps/quick-create-simulated-device-tpm) | 0.20 | Tutorial for provisioning a TPM simulated device; focused on example flow, not on limits, config matrices, or error mappings. |
 | [Terraform](https://learn.microsoft.com/en-us/azure/iot-dps/quick-setup-auto-provision-terraform) | 0.20 | Terraform quickstart; focuses on example configuration, not exhaustive configuration options or limits. |
 | [Tutorial - Route device messages to storage](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-routing) | 0.20 | Tutorial for configuring IoT Hub message routing using CLI and portal; appears to be a walkthrough without detailed limits, configuration matrices, or troubleshooting/error-code mappings. |
+| [Understand IoT Hub endpoints](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-endpoints) | 0.20 | Appears to be a conceptual description of IoT Hub device-facing and service-facing endpoints and tier availability, without specific numeric limits, configuration parameter tables, error codes, or decision matrices. |
 | [What's new?](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-what-is-new) | 0.20 | A 'What’s New' page is primarily release notes and conceptual feature summaries. It usually lacks detailed limits, configuration tables, or troubleshooting mappings, so it doesn’t meet any expert-knowledge criteria. |
 | [X.509 certificate sample](https://learn.microsoft.com/en-us/azure/iot-dps/quick-create-simulated-device-x509) | 0.20 | Tutorial for provisioning an X.509 simulated device; step-by-step example rather than reference-style expert details. |
 | [DPS terminology](https://learn.microsoft.com/en-us/azure/iot-dps/concepts-service) | 0.10 | Terminology/glossary article describing DPS concepts and provisioning flow without product-specific limits, configuration parameters, error codes, or decision matrices. |

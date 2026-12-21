@@ -27,7 +27,10 @@ skill_description: Expert knowledge for Azure Quantum development including trou
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, and integrations & coding patterns. Use when using Azure
   Quantum workspaces, QDK/Q#, OpenQASM/QIR jobs, IonQ/Quantinuum/Rigetti targets,
-  or hybrid workflows, and other Azure Quantum related development tasks.
+  or hybrid workflows, and other Azure Quantum related development tasks. Not for
+  Azure HDInsight (use azure-hdinsight), Azure Databricks (use azure-databricks),
+  Azure Synapse Analytics (use azure-synapse-analytics), Azure Machine Learning (use
+  azure-machine-learning).
 use_when: Use when using Azure Quantum workspaces, QDK/Q#, OpenQASM/QIR jobs, IonQ/Quantinuum/Rigetti
   targets, or hybrid workflows, and other Azure Quantum related development tasks.
 confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databricks
@@ -45,10 +48,10 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 - **Unclassified**: 95
 
 ### Incremental Update
-- **New Pages**: 6
-- **Updated Pages**: 11
-- **Unchanged**: 133
-- **Deleted Pages**: 3
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 150
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-quantum/azure-quantum.csv`
 
 ## Classification Statistics
@@ -66,46 +69,6 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | *(Unclassified)* | 95 | 63.3% |
 
 ## Changes
-
-### New Pages
-
-- [Install and update the QDK](https://learn.microsoft.com/en-us/azure/quantum/install-overview-qdk)
-- [QDK Python modules and extras](https://learn.microsoft.com/en-us/azure/quantum/qdk-python-package-reference)
-- [Test quantum programs](https://learn.microsoft.com/en-us/azure/quantum/test-quantum-code)
-- [Debug quantum programs](https://learn.microsoft.com/en-us/azure/quantum/debug-quantum-code)
-- [How to use Q# callables in Python](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-qsharp-callables-python)
-- [Q# language reference overview](https://learn.microsoft.com/en-us/azure/quantum/qsharp-language-reference)
-
-### Updated Pages
-
-- [Azure Quantum release notes](https://learn.microsoft.com/en-us/azure/quantum/release-notes)
-  - Updated: 2026-01-29T17:24:00.000Z → 2026-12-09T21:03:00.000Z
-- [Visual Studio Code agent mode](https://learn.microsoft.com/en-us/azure/quantum/qdk-vscode-agent-setup)
-  - Updated: 2026-07-31T20:03:00.000Z → 2026-11-13T17:03:00.000Z
-- [QDK language support overview](https://learn.microsoft.com/en-us/azure/quantum/qdk-language-support-overview)
-  - Updated: 2026-10-21T22:03:00.000Z → 2026-12-02T01:03:00.000Z
-- [Welcome to QDK for chemistry](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chemistry)
-  - Updated: 2026-01-25T16:59:00.000Z → 2026-11-13T17:03:00.000Z
-- [Self-consistent field calculations and active space selection](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chem-scf-active-space)
-  - Updated: 2026-01-25T16:59:00.000Z → 2026-11-13T17:03:00.000Z
-- [Build state preparation circuits with sparse isometry](https://learn.microsoft.com/en-us/azure/quantum/overview-qdk-chem-sparse-isometry)
-  - Updated: 2026-01-25T16:59:00.000Z → 2026-11-13T17:03:00.000Z
-- [Install QDK for chemistry](https://learn.microsoft.com/en-us/azure/quantum/install-qdk-chemistry)
-  - Updated: 2026-09-22T18:02:00.000Z → 2026-11-05T08:00:00.000Z
-- [How to use the molecule visualizer](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-molecule-visualizer)
-  - Updated: 2026-09-22T18:02:00.000Z → 2026-11-13T17:03:00.000Z
-- [Submit a job with the QDK Python package](https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-python)
-  - Updated: 2026-09-25T16:02:00.000Z → 2026-12-09T21:03:00.000Z
-- [QIR target profiles](https://learn.microsoft.com/en-us/azure/quantum/quantum-computing-target-profiles)
-  - Updated: 2026-07-02T16:03:00.000Z → 2026-12-08T17:04:00.000Z
-- [Visualize Q# circuit diagrams](https://learn.microsoft.com/en-us/azure/quantum/how-to-visualize-circuits)
-  - Updated: 2026-06-22T08:00:00.000Z → 2026-11-25T23:03:00.000Z
-
-### Deleted Pages
-
-- ~~Set up the QDK~~ (https://learn.microsoft.com/en-us/azure/quantum/install-overview-qdk)
-- ~~Update the QDK~~ (https://learn.microsoft.com/en-us/azure/quantum/install-update-qdk)
-- ~~Debug and test your Q# code~~ (https://learn.microsoft.com/en-us/azure/quantum/testing-debugging)
 
 ## Classified Pages
 

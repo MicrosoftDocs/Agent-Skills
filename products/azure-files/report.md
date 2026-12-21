@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   configuration: 'Configuring Azure Files and Azure File Sync: setup, tiering, endpoints,
     DNS, redundancy, NFS mounts, and monitoring/alerts via Azure Monitor metrics,
@@ -9,9 +9,9 @@ category_descriptions:
     Windows servers), and management/topology decisions.'
   deployment: Guides for deploying Azure File Sync and migrating on-prem/NAS SMB/NFS
     data to Azure Files using portal/PowerShell/CLI, Storage Mover, and Data Box.
-  best-practices: 'Best practices for Azure Files and File Sync: DR planning, server
-    lifecycle changes, cloud tiering, handling large directories, and tuning SMB/NFS
-    performance for workloads and Azure Virtual Desktop.'
+  best-practices: Best practices for Azure File Sync DR, server lifecycle and topology
+    changes, cloud tiering, and tuning Azure Files (SMB/NFS) performance for Linux,
+    VDI, and large directories.
   security: 'Securing Azure Files and File Sync: identity/Kerberos/AD auth, SMB/NFS
     permissions, encryption at rest/in transit, network/firewall rules, and secure
     access from Windows, Linux, macOS, and Cloud PCs.'
@@ -26,13 +26,14 @@ category_descriptions:
     best practices for FSLogix profiles.
 skill_description: Expert knowledge for Azure Files development including best practices,
   decision making, architecture & design patterns, limits & quotas, security, configuration,
-  integrations & coding patterns, and deployment. Use when using Azure Files/File
-  Sync, NFS/SMB shares, AVD FSLogix profiles, Storage Mover, or Data Box, and other
-  Azure Files related development tasks. Not for Azure Blob Storage (use azure-blob-storage),
-  Azure Queue Storage (use azure-queue-storage), Azure Table Storage (use azure-table-storage),
-  Azure NetApp Files (use azure-netapp-files).
-use_when: Use when using Azure Files/File Sync, NFS/SMB shares, AVD FSLogix profiles,
-  Storage Mover, or Data Box, and other Azure Files related development tasks.
+  integrations & coding patterns, and deployment. Use when configuring Azure Files/File
+  Sync, NFS/SMB mounts, DR tiering, VDI/FSLogix storage, or RAG over file shares,
+  and other Azure Files related development tasks. Not for Azure Blob Storage (use
+  azure-blob-storage), Azure Queue Storage (use azure-queue-storage), Azure Table
+  Storage (use azure-table-storage), Azure NetApp Files (use azure-netapp-files).
+use_when: Use when configuring Azure Files/File Sync, NFS/SMB mounts, DR tiering,
+  VDI/FSLogix storage, or RAG over file shares, and other Azure Files related development
+  tasks.
 confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Queue
   Storage (use azure-queue-storage), Azure Table Storage (use azure-table-storage),
   Azure NetApp Files (use azure-netapp-files).
@@ -48,9 +49,9 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 - **Unclassified**: 22
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 15
-- **Unchanged**: 115
+- **New Pages**: 0
+- **Updated Pages**: 1
+- **Unchanged**: 131
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-files/azure-files.csv`
 
@@ -70,43 +71,10 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 
 ## Changes
 
-### New Pages
-
-- [W365 Cloud PC](https://learn.microsoft.com/en-us/azure/storage/files/windows-365-cloud-pc-workloads)
-- [Microsoft Entra Kerberos for Linux clients](https://learn.microsoft.com/en-us/azure/storage/files/identity-kerberos-authentication-linux)
-
 ### Updated Pages
 
-- [Azure Files and Azure NetApp Files comparison](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-netapp-comparison)
-  - Updated: 2026-10-29T17:12:00.000Z → 2026-11-17T08:00:00.000Z
-- [Storage redundancy](https://learn.microsoft.com/en-us/azure/storage/files/files-redundancy)
-  - Updated: 2026-07-17T17:52:00.000Z → 2026-11-18T08:00:00.000Z
-- [Disaster recovery and failover](https://learn.microsoft.com/en-us/azure/storage/files/files-disaster-recovery)
-  - Updated: 2026-07-29T22:37:00.000Z → 2026-11-17T20:56:00.000Z
-- [Change the redundancy configuration](https://learn.microsoft.com/en-us/azure/storage/files/files-change-redundancy-configuration)
-  - Updated: 2026-09-15T08:00:00.000Z → 2026-11-17T08:00:00.000Z
-- [Understand billing](https://learn.microsoft.com/en-us/azure/storage/files/understanding-billing)
-  - Updated: 2026-10-26T08:00:00.000Z → 2026-11-17T08:00:00.000Z
-- [Change feed for Azure Files](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-change-feed)
-  - Updated: 2026-10-16T17:18:00.000Z → 2026-11-16T08:00:00.000Z
-- [Networking considerations for hybrid access](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-networking-overview)
-  - Updated: 2026-07-24T05:15:00.000Z → 2026-11-09T08:00:00.000Z
-- [Configure File Sync proxy and firewall settings](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-firewall-and-proxy)
-  - Updated: 2026-07-17T22:12:00.000Z → 2026-11-09T23:13:00.000Z
-- [Plan for an Azure Files deployment](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-planning)
-  - Updated: 2026-08-26T17:11:00.000Z → 2026-11-17T08:00:00.000Z
-- [NFS file shares](https://learn.microsoft.com/en-us/azure/storage/files/files-nfs-protocol)
-  - Updated: 2026-10-05T11:41:00.000Z → 2026-11-17T08:00:00.000Z
-- [What's new in Azure Files?](https://learn.microsoft.com/en-us/azure/storage/files/files-whats-new)
-  - Updated: 2026-10-27T08:00:00.000Z → 2026-11-18T08:00:00.000Z
-- [Create a classic file share](https://learn.microsoft.com/en-us/azure/storage/files/create-classic-file-share)
-  - Updated: 2026-10-27T11:43:00.000Z → 2026-11-17T08:00:00.000Z
-- [Create a file share (Microsoft.FileShares)](https://learn.microsoft.com/en-us/azure/storage/files/create-file-share)
-  - Updated: 2026-10-26T11:42:00.000Z → 2026-11-20T23:21:00.000Z
-- [Modify a file share](https://learn.microsoft.com/en-us/azure/storage/files/modify-file-share)
-  - Updated: 2026-10-30T05:22:00.000Z → 2026-11-26T08:00:00.000Z
-- [Mount NFS file share on Linux](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-how-to-mount-nfs-shares)
-  - Updated: 2026-10-26T11:42:00.000Z → 2026-11-25T18:21:00.000Z
+- [SMB performance](https://learn.microsoft.com/en-us/azure/storage/files/smb-performance)
+  - Updated: 2026-10-06T08:00:00.000Z → 2026-12-16T18:12:00.000Z
 
 ## Classified Pages
 
@@ -130,7 +98,6 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 | [Modify Azure File Sync topology](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-modify-sync-topology) | best-practices | 0.80 | The page explicitly provides recommendations and DO/DON'T guidance for common Azure File Sync topology changes (adding/removing sync groups, changing server/cloud endpoints, etc.) with emphasis on avoiding errors and data loss. These are product-specific best practices and gotchas tied to Azure File Sync behavior, not generic advice. |
 | [Modify a file share](https://learn.microsoft.com/en-us/azure/storage/files/modify-file-share) | limits-quotas | 0.80 | An article on modifying Azure file shares to change size, cost, and performance typically includes specific numeric limits (max share size, IOPS/throughput caps per tier, allowed quota ranges) and how these differ between Microsoft.Storage and Microsoft.FileShares. These are exact limits/quotas and constraints that qualify as expert knowledge. |
 | [NFS performance](https://learn.microsoft.com/en-us/azure/storage/files/nfs-performance) | best-practices | 0.80 | Describes specific Linux kernel parameters (read_ahead_kb) and mount options (nconnect) for Azure NFS shares, which are concrete, product-specific performance tuning practices. |
-| [SMB performance](https://learn.microsoft.com/en-us/azure/storage/files/smb-performance) | best-practices | 0.80 | Focuses on improving SMB performance with Azure-specific features like SMB Multichannel and metadata caching; these are concrete, product-specific tuning patterns and gotchas rather than generic advice. |
 | [W365 Cloud PC](https://learn.microsoft.com/en-us/azure/storage/files/windows-365-cloud-pc-workloads) | security | 0.80 | The page covers identity-based access from Entra-joined Windows 365 Cloud PCs to SMB Azure file shares, using Microsoft Entra Kerberos, Azure RBAC, and Windows ACLs. This is product-specific security configuration, likely including exact role names, identity setup steps, and access control patterns that qualify as expert security knowledge. |
 | [AD DS overview](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-identity-ad-ds-overview) | security | 0.78 | Page describes product-specific security/authentication behavior for Azure Files with on-premises AD DS, including how Kerberos-based SMB auth works, supported scenarios, and how NTFS/ACL permissions map between AD DS and Microsoft Entra ID. This is detailed, implementation-specific security guidance rather than a generic overview. |
 | [Azure Files FAQ](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-faq) | limits-quotas | 0.78 | Azure Files FAQ typically includes many product-specific numeric limits (maximum share size, IOPS/throughput caps, snapshot limits, directory/file count constraints, per-account limits), protocol-specific behaviors, and detailed answers about supported scenarios and constraints that aren't obvious from general training data. These are expressed as concrete numbers and constraints, fitting the limits-quotas category. |
@@ -144,6 +111,7 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 | [Enable authentication on macOS with Platform SSO](https://learn.microsoft.com/en-us/azure/storage/files/identity-kerberos-authentication-macos) | security | 0.78 | The article provides product-specific security configuration steps for enabling Microsoft Entra Kerberos authentication for Azure Files on macOS using Platform SSO, including precise settings, identity/realm mappings, and platform-specific configuration details that go beyond generic security concepts. |
 | [Microsoft Entra Kerberos for Linux clients](https://learn.microsoft.com/en-us/azure/storage/files/identity-kerberos-authentication-linux) | security | 0.78 | The page provides product-specific security configuration for using Microsoft Entra Kerberos cloud trust with Linux SMB clients, including detailed steps and parameters for Kerberos client setup, authentication flow with hybrid identities, and mounting Azure file shares without account keys. These are concrete, service-specific security settings rather than generic concepts. |
 | [Monitoring Azure File Sync data reference](https://learn.microsoft.com/en-us/azure/storage/file-sync/monitor-file-sync-reference) | configuration | 0.78 | A monitoring data reference for Azure File Sync will list specific metric names, dimensions, log categories, and possibly default retention or sampling details used by Azure Monitor. These are product-specific configuration/telemetry parameters (names, fields, and meanings) that qualify as expert knowledge and fit the configuration sub-skill type. |
+| [SMB performance](https://learn.microsoft.com/en-us/azure/storage/files/smb-performance) | best-practices | 0.78 | The article provides product-specific, actionable guidance to improve SMB performance on Azure premium file shares, including when and how to use SMB Multichannel, metadata caching, and other Azure Files–specific tuning recommendations. These are concrete DO/DO NOT patterns and configuration tips unique to Azure Files rather than generic performance advice, fitting the best-practices category. |
 | [Secure your Azure file shares](https://learn.microsoft.com/en-us/azure/storage/files/secure-files) | security | 0.78 | Security guidance with Azure Files–specific controls such as network restrictions, authentication options, encryption, recovery, and monitoring configurations that reference concrete features and settings. |
 | [Use Azure Files with multiple AD DS forests](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-identity-multiple-forests) | security | 0.78 | Multi-forest AD DS setup for Azure Files requires product-specific trust configurations, identity mappings, and step-by-step domain/forest settings that go beyond generic AD knowledge. The article provides detailed configuration guidance unique to Azure Files + on-prem AD DS multi-forest scenarios, fitting the security sub-skill. |
 | [Encryption in transit](https://learn.microsoft.com/en-us/azure/storage/files/files-encryption-in-transit) | security | 0.76 | Protocol-specific encryption settings for SMB, NFS, and FileREST, including where and how to require encryption in transit for Microsoft.FileShares, which are not generic security concepts. |

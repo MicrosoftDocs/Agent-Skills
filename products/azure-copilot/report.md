@@ -44,9 +44,9 @@ confusable_not_for: Not for Azure Portal (use azure-portal), Azure Machine Learn
 - **Unclassified**: 21
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 5
-- **Unchanged**: 31
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 37
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-copilot/azure-copilot.csv`
 
@@ -63,23 +63,6 @@ confusable_not_for: Not for Azure Portal (use azure-portal), Azure Machine Learn
 | *(Unclassified)* | 21 | 56.8% |
 
 ## Changes
-
-### New Pages
-
-- [Use the agentic chat experience](https://learn.microsoft.com/en-us/azure/copilot/use-agentic-chat)
-
-### Updated Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/copilot/agents)
-  - Updated: 2026-08-10T21:58:00.000Z → 2026-11-17T19:56:00.000Z
-- [Deployment](https://learn.microsoft.com/en-us/azure/copilot/deployment-agent)
-  - Updated: 2026-10-15T22:12:00.000Z → 2026-11-01T08:00:00.000Z
-- [Migration](https://learn.microsoft.com/en-us/azure/copilot/migration-agent)
-  - Updated: 2026-08-10T21:58:00.000Z → 2026-11-17T19:56:00.000Z
-- [Resiliency](https://learn.microsoft.com/en-us/azure/copilot/resiliency-agent)
-  - Updated: 2026-11-03T23:09:00.000Z → 2026-11-11T08:00:00.000Z
-- [Work with AKS clusters](https://learn.microsoft.com/en-us/azure/copilot/work-aks-clusters)
-  - Updated: 2025-11-18T16:11:00.000Z → 2026-11-26T08:00:00.000Z
 
 ## Classified Pages
 

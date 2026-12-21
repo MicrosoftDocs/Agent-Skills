@@ -54,10 +54,10 @@ confusable_not_for: Not for Azure Large Instances (use azure-large-instances), A
 - **Unclassified**: 54
 
 ### Incremental Update
-- **New Pages**: 21
-- **Updated Pages**: 17
-- **Unchanged**: 210
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 248
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sap/azure-sap.csv`
 
 ## Classification Statistics
@@ -76,71 +76,6 @@ confusable_not_for: Not for Azure Large Instances (use azure-large-instances), A
 | *(Unclassified)* | 54 | 21.8% |
 
 ## Changes
-
-### New Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/workload-virtual-instance-overview)
-- [Discovery and resource association](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/discovery-resource-association)
-- [Workload health observability](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/workload-health-observability)
-- [Configuration validation](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/configuration-validation)
-- [Azure Copilot Run SAP agent](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/run-sap-agent)
-- [Permissions and prerequisites](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/get-started-prerequisites-permissions)
-- [Onboard an SAP system to Azure Workload Center for SAP](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/onboard-sap-system-as-workload-virtual-instance)
-- [Manage an SAP workload (Preview)](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/manage-sap-workload)
-- [Get started with configuration validation](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/get-started-configuration-validation)
-- [Review configuration findings and recommendations](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/review-configuration-findings-recommendations)
-- [Set up configuration deviation notifications](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/setting-up-configuration-deviation-notifications)
-- [View configuration recommendations in Azure Advisor](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/view-advisor-recommendation)
-- [View health of Workload Virtual Instance](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/view-workload-virtual-instance-health)
-- [Manage and customize health](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/manage-customize-health)
-- [Get started](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/get-started-with-run-sap-agent)
-- [Retrieve and remediate configuration drift](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/retrieve-remediate-configuration-drift-with-run-sap)
-- [Perform impact analysis](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/perform-impact-analysis-with-azure-copilot-run-sap)
-- [Transparency FAQ for Azure Copilot Run SAP Agent](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/transparency-faq-run-sap-agent)
-- [FAQs](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/workload-virtual-instance-faq)
-- [Overview](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/azure-workloads-center-sap-overview)
-- *...and 1 more*
-
-### Updated Pages
-
-- [Get SAP installation media](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/get-sap-installation-media)
-  - Updated: 2026-03-13T22:12:00.000Z → 2026-11-17T19:39:00.000Z
-- [Install SAP software](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/install-software)
-  - Updated: 2026-02-02T08:00:00.000Z → 2026-11-17T19:39:00.000Z
-- [Register existing SAP system](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/register-existing-system)
-  - Updated: 2026-04-22T08:00:00.000Z → 2026-11-17T19:39:00.000Z
-- [Manage Virtual Instance for SAP solutions](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/manage-virtual-instance)
-  - Updated: 2026-04-22T08:00:00.000Z → 2026-11-17T19:39:00.000Z
-- [Start and stop SAP systems](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/start-stop-sap-systems)
-  - Updated: 2026-03-26T06:13:00.000Z → 2026-11-17T19:39:00.000Z
-- [Get quality checks and insights](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/get-quality-checks-insights)
-  - Updated: 2026-03-19T22:26:00.000Z → 2026-11-17T19:39:00.000Z
-- [View cost analysis for SAP system](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/view-cost-analysis)
-  - Updated: 2026-04-16T06:12:00.000Z → 2026-11-17T19:39:00.000Z
-- [Configure and monitor Backup for SAP system](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/acss-backup-integration)
-  - Updated: 2026-04-09T22:25:00.000Z → 2026-11-17T19:39:00.000Z
-- [Monitor SAP system in Azure portal](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/monitor-portal)
-  - Updated: 2026-03-31T22:19:00.000Z → 2026-11-17T19:39:00.000Z
-- [Supported platforms and features](https://learn.microsoft.com/en-us/azure/sap/automation/supportability)
-  - Updated: 2026-04-02T22:11:00.000Z → 2026-11-09T17:22:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/faq)
-  - Updated: 2026-03-16T17:13:00.000Z → 2026-12-01T18:19:00.000Z
-- [Start and stop SAP system - Azure CLI](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/quick-stop-start-sap-cli)
-  - Updated: 2026-04-22T06:17:00.000Z → 2026-11-17T19:39:00.000Z
-- [Manage resources with Azure RBAC](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/manage-with-azure-rbac)
-  - Updated: 2026-04-08T22:12:00.000Z → 2026-11-06T08:00:00.000Z
-- [Prepare network for deployment](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/prepare-network)
-  - Updated: 2026-04-22T08:00:00.000Z → 2026-11-17T19:39:00.000Z
-- [Deploy S/4HANA infrastructure](https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/deploy-s4hana)
-  - Updated: 2026-04-22T08:00:00.000Z → 2026-11-17T19:39:00.000Z
-- [Configure custom disk sizing](https://learn.microsoft.com/en-us/azure/sap/automation/configure-extra-disks)
-  - Updated: 2026-04-15T22:11:00.000Z → 2026-11-09T17:22:00.000Z
-- [Release notes](https://learn.microsoft.com/en-us/azure/sap/business-process-solutions/release-notes)
-  - Updated: 2026-09-22T11:41:00.000Z → 2026-11-19T18:12:00.000Z
-
-### Deleted Pages
-
-- ~~Overview~~ (https://learn.microsoft.com/en-us/azure/sap/center-sap-solutions/overview)
 
 ## Classified Pages
 

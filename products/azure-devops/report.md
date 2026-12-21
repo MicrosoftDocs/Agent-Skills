@@ -1,18 +1,18 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  configuration: 'Configuring Azure DevOps/Server: managed pools (images, scaling,
-    networking), notifications, auditing, work items/Boards, Analytics/OData, dashboards,
-    backups, services, SQL, and server admin settings.'
-  security: 'Managing Azure DevOps and Server security: identities, auth, permissions,
-    groups, roles, access levels, auditing, reports, and secure configuration of services,
-    pipelines, repos, and analytics.'
-  troubleshooting: Troubleshooting connectivity, performance, permissions, notifications,
-    analytics, wikis, and Managed DevOps Pools/MCP Server issues in Azure DevOps and
-    Azure DevOps Server.
-  limits-quotas: Limits, quotas, and naming rules for orgs/projects/work items, retention/recovery
-    behavior, dashboard/wiki/notification constraints, VM SKUs, ARM size limits, and
-    Analytics data availability.
+  configuration: 'Configuring Azure DevOps/Server: managed pools, networking, scaling,
+    notifications, auditing, work item/process customization, dashboards/Analytics,
+    backups, SQL, services, and admin console settings.'
+  security: 'Managing Azure DevOps security: identities, auth, org/project permissions,
+    groups/roles, audits, reports, server service accounts, SSL, and access control
+    for repos, pipelines, boards, analytics.'
+  troubleshooting: 'Diagnosing and fixing Azure DevOps issues: Managed DevOps Pools,
+    MCP servers, performance, notifications/email, connectivity/allowlists, permissions,
+    wiki restore, Analytics/Power BI, upgrades, and common FAQs.'
+  limits-quotas: Limits, quotas, and naming rules for orgs/projects, work items, wikis,
+    dashboards, analytics, pipelines, and managed pools, plus retention, recovery,
+    and notification behaviors.
   best-practices: 'Guidance on optimizing Azure DevOps performance, analytics, and
     reporting: pools, permissions, OData/Power BI queries, flow metrics, caches, and
     on-prem data cleanup.'
@@ -31,12 +31,12 @@ category_descriptions:
 skill_description: Expert knowledge for Azure DevOps development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  managing DevOps pools, Boards/work items, Analytics/OData, Power BI reports, or
-  Azure DevOps Server, and other Azure DevOps related development tasks. Not for Azure
-  Boards (use azure-boards), Azure Pipelines (use azure-pipelines), Azure Repos (use
-  azure-repos), Azure Test Plans (use azure-test-plans).
-use_when: Use when managing DevOps pools, Boards/work items, Analytics/OData, Power
-  BI reports, or Azure DevOps Server, and other Azure DevOps related development tasks.
+  managing DevOps pools, org/project setup, permissions, Analytics/OData, or Power
+  BI reporting, and other Azure DevOps related development tasks. Not for Azure Boards
+  (use azure-boards), Azure Pipelines (use azure-pipelines), Azure Repos (use azure-repos),
+  Azure Test Plans (use azure-test-plans).
+use_when: Use when managing DevOps pools, org/project setup, permissions, Analytics/OData,
+  or Power BI reporting, and other Azure DevOps related development tasks.
 confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (use
   azure-pipelines), Azure Repos (use azure-repos), Azure Test Plans (use azure-test-plans).
 ---
@@ -47,13 +47,13 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 - **Total Pages**: 1022
 - **Fetched**: 1022
 - **Fetch Failed**: 0
-- **Classified**: 256
-- **Unclassified**: 766
+- **Classified**: 255
+- **Unclassified**: 767
 
 ### Incremental Update
-- **New Pages**: 11
-- **Updated Pages**: 14
-- **Unchanged**: 997
+- **New Pages**: 0
+- **Updated Pages**: 11
+- **Unchanged**: 1011
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-devops/azure-devops.csv`
 
@@ -63,61 +63,41 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 |------|-------|------------|
 | architecture-patterns | 7 | 0.7% |
 | best-practices | 12 | 1.2% |
-| configuration | 74 | 7.2% |
-| decision-making | 15 | 1.5% |
+| configuration | 75 | 7.3% |
+| decision-making | 14 | 1.4% |
 | deployment | 29 | 2.8% |
 | integrations | 41 | 4.0% |
 | limits-quotas | 12 | 1.2% |
-| security | 52 | 5.1% |
+| security | 51 | 5.0% |
 | troubleshooting | 14 | 1.4% |
-| *(Unclassified)* | 766 | 75.0% |
+| *(Unclassified)* | 767 | 75.0% |
 
 ## Changes
 
-### New Pages
-
-- [December 8](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/sprint-283-update)
-- [November 17](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/sprint-282-update)
-- [December 8](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/boards/sprint-283-update)
-- [November 17](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/boards/sprint-282-update)
-- [December 8](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/repos/sprint-283-update)
-- [November 17](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/repos/sprint-282-update)
-- [December 8](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/general/sprint-283-update)
-- [November 17](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/general/sprint-282-update)
-- [December 8](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/ghazdo/sprint-283-update)
-- [November 17](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/ghazdo/sprint-282-update)
-- [December 8](https://learn.microsoft.com/en-us/azure/devops/release-notes/2026/wiki/sprint-283-update)
-
 ### Updated Pages
 
-- [Add & edit wiki pages](https://learn.microsoft.com/en-us/azure/devops/project/wiki/add-edit-wiki?view=azure-devops)
-  - Updated: 2026-08-20T08:00:00.000Z → 2026-12-04T08:00:00.000Z
-- [Remote MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops)
-  - Updated: 2026-09-21T22:04:00.000Z → 2026-11-24T19:06:00.000Z
-- [Azure Pipelines >>](https://learn.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops)
-  - Updated: 2026-11-03T19:17:00Z → 2026-12-03T16:05:00Z
-- [Overview](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview?view=azure-devops)
-  - Updated: 2026-03-05T22:02:00.000Z → 2026-11-30T19:06:00.000Z
-- [Configure networking](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-networking?view=azure-devops)
-  - Updated: 2026-08-31T20:49:00.000Z → 2026-11-30T19:06:00.000Z
-- [Configure images](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-images?view=azure-devops)
-  - Updated: 2026-09-11T08:00:00.000Z → 2026-11-24T23:06:00.000Z
-- [Configure security settings](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-security?view=azure-devops)
-  - Updated: 2026-09-23T22:05:00.000Z → 2026-11-30T08:00:00.000Z
-- [Public projects retirement](https://learn.microsoft.com/en-us/azure/devops/organizations/projects/public-projects-retirement?view=azure-devops)
-  - Updated: 2026-05-01T01:05:00.000Z → 2026-11-18T21:48:00.000Z
-- [Create audit streaming](https://learn.microsoft.com/en-us/azure/devops/organizations/audit/auditing-streaming?view=azure-devops)
-  - Updated: 2026-08-21T22:05:00.000Z → 2026-11-09T08:00:00.000Z
 - [Frequently asked questions](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/faq?view=azure-devops)
-  - Updated: 2026-09-21T18:03:00.000Z → 2026-11-30T19:06:00.000Z
-- [Released features](https://learn.microsoft.com/en-us/azure/devops/release-notes/features-timeline-released)
-  - Updated: 2026-10-27T08:00:00.000Z → 2026-12-01T08:00:00.000Z
-- [RTW Release Notes](https://learn.microsoft.com/en-us/azure/devops/server/release-notes/azuredevopsserver?view=azure-devops)
-  - Updated: 2026-10-13T08:00:00.000Z → 2026-12-08T08:00:00.000Z
-- [SHA-256 Values](https://learn.microsoft.com/en-us/azure/devops/server/release-notes/azuredevopsserver-sha?view=azure-devops)
-  - Updated: 2026-10-27T17:57:00.000Z → 2026-12-09T03:01:00.000Z
-- [Data location (cloud)](https://learn.microsoft.com/en-us/azure/devops/organizations/security/data-location?view=azure-devops)
-  - Updated: 2026-03-17T16:05:00.000Z → 2026-11-21T01:05:00.000Z
+  - Updated: 2026-11-30T19:06:00.000Z → 2026-12-17T23:06:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/devops/mcp-server/mcp-server-overview?view=azure-devops)
+  - Updated: 2026-08-12T22:03:00.000Z → 2026-12-17T19:04:00.000Z
+- [Remote MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops)
+  - Updated: 2026-11-24T19:06:00.000Z → 2026-12-17T08:00:00.000Z
+- [Troubleshoot remote MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server-troubleshooting?view=azure-devops)
+  - Updated: 2026-07-31T08:00:00.000Z → 2026-12-17T19:04:00.000Z
+- [Prerequisites](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/prerequisites?view=azure-devops)
+  - Updated: 2026-09-04T18:04:00.000Z → 2026-12-17T08:00:00.000Z
+- [Configure pool settings](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-pool-settings?view=azure-devops)
+  - Updated: 2026-09-24T08:00:00.000Z → 2026-12-18T14:05:00.000Z
+- [Configure additional storage](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-storage?view=azure-devops)
+  - Updated: 2026-07-06T20:58:00.000Z → 2026-12-18T14:05:00.000Z
+- [Configure images](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-images?view=azure-devops)
+  - Updated: 2026-11-24T23:06:00.000Z → 2026-12-17T08:00:00.000Z
+- [Configure provisioning scripts](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-provisioning-scripts?view=azure-devops)
+  - Updated: 2026-09-30T08:00:00.000Z → 2026-12-17T08:00:00.000Z
+- [Configure security settings](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-security?view=azure-devops)
+  - Updated: 2026-11-30T08:00:00.000Z → 2026-12-17T08:00:00.000Z
+- [Support lifecycle and servicing](https://learn.microsoft.com/en-us/azure/devops/server/install/servicing?view=azure-devops-server)
+  - Updated: 2025-10-30T22:08:00.000Z → 2026-12-17T18:19:00.000Z
 
 ## Classified Pages
 
@@ -127,10 +107,13 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [Link and Param](https://learn.microsoft.com/en-us/previous-versions/azure/devops/reference/xml/link-param-xml-elements-reference?view=tfs-2017) | configuration | 0.90 | Detailed XML reference for Link and Param elements, including where they can appear in the form definition, is product-specific configuration with concrete element names and structure. |
 | [ProcessConfiguration XML reference](https://learn.microsoft.com/en-us/azure/devops/reference/xml/process-configuration-xml-element?view=azure-devops-server) | configuration | 0.90 | Explicit XML syntax and usage for ProcessConfiguration elements (fields, columns, mappings) is a structured configuration reference with element/attribute names and allowed values. |
 | [Set Analytics permissions (Security)](https://learn.microsoft.com/en-us/azure/devops/report/powerbi/analytics-security?view=azure-devops) | security | 0.90 | Explains View analytics permission, default assignments to Contributors with Basic access, and Stakeholder restrictions; includes specific permission names and security handling. |
-| [Troubleshoot remote MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server-troubleshooting?view=azure-devops) | troubleshooting | 0.90 | Explicitly a troubleshooting guide for the remote MCP Server; likely organized by common issues such as authentication failures, connection errors, tool resolution, and Copilot integration problems, with specific error messages and resolution steps. |
-| [Frequently asked questions](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/faq?view=azure-devops) | limits-quotas | 0.86 | FAQ content for Managed DevOps Pools explicitly focuses on quotas, VM SKUs, regions, and pricing. This type of page typically lists concrete numerical limits (for example, max number of pools per org, max concurrent jobs per pool, supported VM sizes per region, and any tier-specific constraints). Those product-specific limits and quotas are not generally known from training data and match the limits-quotas criteria: exact values, SKU- and region-specific constraints, and plan-related quotas. |
+| [Troubleshoot remote MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server-troubleshooting?view=azure-devops) | troubleshooting | 0.90 | Explicitly a troubleshooting guide; likely contains specific error messages, authentication failures, connection errors, tool resolution problems, and Copilot integration issues mapped to causes and resolutions. |
+| [Frequently asked questions](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/faq?view=azure-devops) | limits-quotas | 0.86 | FAQ includes specific numerical quotas, supported VM SKUs, region availability, and pricing-related constraints for Managed DevOps Pools, which are product-specific limits not generally known to an LLM. |
 | [Troubleshooting](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/troubleshooting?view=azure-devops) | troubleshooting | 0.86 | Troubleshooting article specifically for Managed DevOps Pools; likely organized by concrete symptoms and includes product-specific error messages, causes, and resolutions that go beyond generic debugging knowledge. |
 | [Access via Microsoft Entra](https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/faq-azure-access?view=azure-devops) | security | 0.85 | Page covers detailed, product-specific guidance on Azure DevOps access through Microsoft Entra ID, including supported/unsupported authentication methods and directory/group behavior, which maps directly to security configuration and identity management. |
+| [Configure additional storage](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-storage?view=azure-devops) | configuration | 0.85 | Covers attaching empty data disks at pool or pipeline level; likely includes disk size options, constraints, and demand syntax—detailed configuration parameters unique to Managed DevOps Pools. |
+| [Configure images](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-images?view=azure-devops) | configuration | 0.85 | Explains using marketplace images, custom Azure Compute Gallery images, and Azure Pipelines images (Gen1 vs Gen2); likely includes image identifiers, requirements, and product-specific image selection details. |
+| [Configure security settings](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-security?view=azure-devops) | security | 0.85 | Security configuration article; likely details RBAC roles, permission scopes, and pool-specific security settings, which are product-specific security configurations. |
 | [Connect using Advanced Functions](https://learn.microsoft.com/en-us/azure/devops/report/powerbi/data-connector-functions?view=azure-devops) | integrations | 0.85 | Documents specific Power Query M functions (e.g., VSTS.AccountContents) with arguments and behavior unique to the Azure DevOps connector, matching integration/config parameter criteria. |
 | [Import, export, & manage work item types](https://learn.microsoft.com/en-us/azure/devops/reference/witadmin/witadmin-import-export-manage-wits?view=azure-devops) | configuration | 0.85 | Provides specific witadmin commands and parameters for managing work item types; this is a configuration/command reference unique to Azure DevOps. |
 | [Manage work item fields](https://learn.microsoft.com/en-us/azure/devops/reference/witadmin/manage-work-item-fields?view=azure-devops) | configuration | 0.85 | Details witadmin commands and field attributes for listing, deleting, and modifying work item fields; clearly a configuration reference with product-specific parameters. |
@@ -146,7 +129,8 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [Change organization image](https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/change-organization-image?view=azure-devops) | limits-quotas | 0.80 | Explicitly states maximum image size (2560 x 1024) and display size (200 x 200); these are concrete numeric constraints that qualify as limits-quotas. |
 | [Compare with Azure Virtual Machine Scale Set agents](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/migrate-from-scale-set-agents?view=azure-devops) | decision-making | 0.80 | Explicit comparison between Managed DevOps Pools and VM Scale Set agents; helps decide which to use, with service-specific trade-offs and migration considerations. |
 | [Configure identity](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-identity?view=azure-devops) | security | 0.80 | Covers user-assigned managed identities for this service; includes identity configuration patterns and scopes unique to Managed DevOps Pools. |
-| [Configure security settings](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-security?view=azure-devops) | security | 0.80 | Security configuration for Managed DevOps Pools will include specific RBAC roles, permissions, and security setting names/values for pools and agents. This matches the security category because it focuses on product-specific security settings rather than generic security concepts. |
+| [Configure pool settings](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-pool-settings?view=azure-devops) | configuration | 0.80 | Describes how to configure basic settings of a Managed DevOps Pools instance; likely includes specific setting names, allowed values, and behavior, which are product-specific configuration details. |
+| [Configure provisioning scripts](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-provisioning-scripts?view=azure-devops) | configuration | 0.80 | Describes how to run PowerShell/Bash scripts before job assignment, using managed identity and Azure Blob Storage; likely includes script location formats, identity requirements, and preview feature constraints. |
 | [Default Git repository and branch permissions](https://learn.microsoft.com/en-us/azure/devops/organizations/security/default-git-permissions?view=azure-devops) | security | 0.80 | Contains a detailed table of default permissions per built-in security group for Git repositories and branches; product-specific RBAC defaults that are not generic knowledge. |
 | [Default TFVC permissions](https://learn.microsoft.com/en-us/azure/devops/organizations/security/default-tfvc-permissions?view=azure-devops) | security | 0.80 | Provides a table of default TFVC permissions per group and notes product-specific constraints (e.g., TFVC repos cannot be deleted or renamed); concrete security and behavior details. |
 | [Failed tests](https://learn.microsoft.com/en-us/azure/devops/report/powerbi/sample-test-analytics-failed-tests?view=azure-devops) | integrations | 0.80 | Shows exact OData queries and fields to retrieve failed tests per pipeline run, which is detailed, product-specific integration guidance. |
@@ -177,7 +161,6 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [Wiki file structure](https://learn.microsoft.com/en-us/azure/devops/project/wiki/wiki-file-structure?view=azure-devops) | configuration | 0.80 | Details wiki Git repo conventions including .order files and folder layout; these are product-specific configuration/structure rules not generally known. |
 | [About permissions, access, & security groups](https://learn.microsoft.com/en-us/azure/devops/organizations/security/about-permissions?view=azure-devops) | security | 0.78 | Page describes Azure DevOps permissions, inheritance, security groups, and roles with product-specific constructs and default behaviors. It focuses on how permissions are structured and applied in this service, which is security-configuration knowledge not generally known from training. |
 | [Configuration by outcome matrix](https://learn.microsoft.com/en-us/azure/devops/report/powerbi/sample-test-plans-configuration-by-outcome?view=azure-devops) | integrations | 0.78 | Provides specific OData queries and schema usage to build configuration-by-outcome matrices, enabling release decisions per configuration, which is product-specific integration knowledge. |
-| [Configure provisioning scripts](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-provisioning-scripts?view=azure-devops) | configuration | 0.78 | The page describes product-specific configuration for provisioning scripts in Managed DevOps Pools, including how scripts are sourced from Azure Blob Storage via the pool’s managed identity, when they run in the image lifecycle, and how to use them to set environment variables or install dependencies. It focuses on concrete configuration behavior and parameters for this Azure DevOps feature rather than generic scripting guidance, fitting the configuration sub-skill. |
 | [Duration](https://learn.microsoft.com/en-us/azure/devops/report/powerbi/sample-pipelines-duration?view=azure-devops) | integrations | 0.78 | Shows exact OData queries and fields to compute pipeline run duration from Analytics, which is a concrete integration pattern beyond generic BI usage. |
 | [Duration trend](https://learn.microsoft.com/en-us/azure/devops/report/powerbi/sample-pipelines-duration-trend?view=azure-devops) | integrations | 0.78 | Provides detailed OData query examples and column mappings to build daily duration trend charts, which are specific to Azure DevOps Analytics schema. |
 | [Lead/Cycle time](https://learn.microsoft.com/en-us/azure/devops/report/powerbi/sample-boards-leadcycletime?view=azure-devops) | integrations | 0.78 | Contains specific OData queries, entities, and field selections for computing lead and cycle time from Azure DevOps Analytics, which are detailed integration patterns not generally known. |
@@ -204,9 +187,7 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [Collation requirements](https://learn.microsoft.com/en-us/azure/devops/server/install/sql-server/collation-requirements?view=azure-devops-server) | configuration | 0.75 | Details required/compatible collation settings for Database Engine and Analysis Services and their immutability; product-specific configuration constraints. |
 | [Collection upgrade failures](https://learn.microsoft.com/en-us/azure/devops/server/troubleshooting/collection-upgrade-failure?view=azure-devops-server) | troubleshooting | 0.75 | Explicit troubleshooting article for upgrade failures; will map symptoms and errors to causes and solutions, possibly with error codes and rerun procedures. |
 | [Configure an SMTP server](https://learn.microsoft.com/en-us/azure/devops/server/admin/setup-customize-alerts?view=azure-devops-server) | configuration | 0.75 | Provides SMTP server configuration for alerts and feedback, including product-specific email behavior; concrete configuration parameters. |
-| [Configure images](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-images?view=azure-devops) | configuration | 0.75 | Image configuration for Managed DevOps Pools involves selecting marketplace images, Azure Compute Gallery images, and specific Azure Pipelines image SKUs (Gen1 vs Gen2) with product-specific options and constraints. These are concrete configuration choices and parameters, not just conceptual content. |
 | [Configure networking](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-networking?view=azure-devops) | configuration | 0.75 | Networking configuration for Managed DevOps Pools will include product-specific settings such as required subnets, NSG rules, service tags, and possibly parameter names/values for attaching pools to virtual networks. This is configuration-focused expert knowledge rather than generic networking guidance. |
-| [Configure pool settings](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-pool-settings?view=azure-devops) | configuration | 0.75 | A page focused on configuring pool settings is likely to enumerate specific settings, parameter names, allowed values, and defaults for Managed DevOps Pools, which are product-specific configuration details. |
 | [Configure with Azure SQL and VMs](https://learn.microsoft.com/en-us/azure/devops/server/install/install-azure-sql?view=azure-devops-server) | deployment | 0.75 | Provides steps and extra requirements for using Azure SQL instead of on-prem SQL; product-specific deployment topology with unique constraints. |
 | [Enable or install Analytics](https://learn.microsoft.com/en-us/azure/devops/report/dashboards/analytics-extension?view=azure-devops-server) | configuration | 0.75 | Describes enabling Analytics per project collection, version-specific behavior, and extension deprecation; product-specific configuration and deployment requirements. |
 | [Enable subscription logging for troubleshooting](https://learn.microsoft.com/en-us/azure/devops/organizations/notifications/use-subscription-logging?view=azure-devops) | troubleshooting | 0.75 | Explicit troubleshooting article; describes enabling subscription logging, diagnostic logs, and specific limits (up to 25 logs or one hour). |
@@ -215,6 +196,7 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [Manage Analytics views](https://learn.microsoft.com/en-us/azure/devops/report/powerbi/analytics-views-manage?view=azure-devops) | configuration | 0.75 | Describes viewing, editing, and deleting Analytics views and their limitations; product-specific configuration and management behaviors. |
 | [Manage permissions for specific tasks](https://learn.microsoft.com/en-us/azure/devops/organizations/security/restrict-access?view=azure-devops) | security | 0.75 | Provides concrete guidance for granting or restricting access to specific Azure DevOps features beyond built-in groups, including how to configure permissions for groups of users. This is detailed, product-specific access control configuration. |
 | [On-premises XML process model](https://learn.microsoft.com/en-us/azure/devops/reference/on-premises-xml-process-model?view=azure-devops-server) | configuration | 0.75 | Details customizing work tracking via XML (WIT definitions, process configuration, categories, fields); product-specific configuration model not generally known. |
+| [Prerequisites](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/prerequisites?view=azure-devops) | configuration | 0.75 | Prerequisites for Managed DevOps Pools typically include detailed Azure permissions, role assignments, resource provider registrations, and org-level settings—product-specific configuration steps that qualify as expert knowledge. |
 | [Query aggregate data](https://learn.microsoft.com/en-us/azure/devops/report/extend-analytics/aggregated-data-analytics?view=azure-devops) | integrations | 0.75 | Explains concrete use of $count and the OData $apply aggregation extension for Azure DevOps Analytics, including grouped, filtered, computed results. These are product-specific query/aggregation patterns, fitting integrations & coding patterns. |
 | [Query trend data](https://learn.microsoft.com/en-us/azure/devops/report/extend-analytics/querying-for-trend-data?view=azure-devops) | integrations | 0.75 | Describes how to query WorkItemSnapshot and WorkItemBoardSnapshot entity sets and apply OData aggregation extensions for trend analysis. Uses Azure DevOps-specific entities and query patterns, aligning with integrations & coding patterns. |
 | [Rebuild the client cache](https://learn.microsoft.com/en-us/azure/devops/server/admin/rebuild-client-cache?view=azure-devops-server) | configuration | 0.75 | Uses the witadmin rebuildcache command; this is a product-specific command-line configuration/maintenance operation with exact syntax and options. |
@@ -249,7 +231,6 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [Client compatibility](https://learn.microsoft.com/en-us/azure/devops/server/compatibility?view=azure-devops) | deployment | 0.70 | Describes compatibility between server versions, clients, browsers, and build agents; effectively a support matrix of which versions work together, a deployment constraint. |
 | [Configure a Test Results Trend widget](https://learn.microsoft.com/en-us/azure/devops/report/dashboards/configure-test-results-trend?view=azure-devops) | configuration | 0.70 | Widget-specific configuration article for Analytics Test Results Trend; includes parameters, filters, and options unique to Azure DevOps test analytics. |
 | [Configure a backup schedule](https://learn.microsoft.com/en-us/azure/devops/server/admin/backup/config-backup-sched-plan?view=azure-devops-server) | configuration | 0.70 | Backup schedule/plan article for Azure DevOps Server Scheduled Backups tool will list specific backup plan options, schedule parameters, and configuration fields unique to this product, which are configuration details beyond generic backup concepts. |
-| [Configure additional storage](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-storage?view=azure-devops) | configuration | 0.70 | Describes how to attach data disks to pool agents, including pool-level vs pipeline-level demands and VM/storage configuration details that are specific to Managed DevOps Pools. |
 | [Configure advanced settings](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/configure-advanced-settings?view=azure-devops) | configuration | 0.70 | An 'advanced settings' configuration article typically documents specific settings, options, and possibly parameter names and allowed values for Managed DevOps Pools. This aligns with the configuration sub-skill type, as it likely contains product-specific configuration details beyond basic tutorial content. |
 | [Configure charts for work items](https://learn.microsoft.com/en-us/azure/devops/report/dashboards/configure-chart-work-items-widget?view=azure-devops) | configuration | 0.70 | Widget-specific configuration article; describes parameters and options for the Chart for Work Items widget, which are product-specific configuration details. |
 | [Connect using the OData feed](https://learn.microsoft.com/en-us/azure/devops/report/powerbi/access-analytics-power-bi?view=azure-devops) | integrations | 0.70 | Describes using the OData feed with Azure DevOps Analytics, including behavior like always pulling all data and client-side filtering, which is specific to this integration. |
@@ -289,7 +270,7 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [Project & organization-scoped queries](https://learn.microsoft.com/en-us/azure/devops/report/extend-analytics/account-scoped-queries?view=azure-devops) | integrations | 0.70 | Explains constructing project- and organization-scoped OData queries; includes scope parameters and patterns specific to Azure DevOps Analytics. |
 | [Provide help text, hyperlinks, or web content](https://learn.microsoft.com/en-us/azure/devops/reference/xml/provide-help-text-hyperlinks-web-content-form?view=azure-devops-server) | configuration | 0.70 | Page is about specific form controls for Azure DevOps work item forms (tooltip, text, hyperlink, HTML/web content). This usually includes control/element names, attributes, and usage constraints that are product-specific configuration details. |
 | [Query tools](https://learn.microsoft.com/en-us/azure/devops/report/analytics/analytics-query-tools?view=azure-devops) | decision-making | 0.70 | The page provides a task-based comparison of different tools (web browser, Power BI, etc.) for querying Azure DevOps Analytics, with guidance on which tool to use for which reporting scenario. This is product-specific decision guidance rather than a generic overview, fitting the decision-making category. |
-| [Remote MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops) | configuration | 0.70 | Remote MCP server setup for AI assistants is likely to include endpoint URLs, required headers, transport parameters, and other product-specific configuration details that go beyond generic knowledge. This fits configuration because it focuses on how to connect via streamable HTTP transport with concrete settings rather than conceptual overview. |
+| [Remote MCP Server](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops) | configuration | 0.70 | A setup article for the remote MCP Server is likely to include endpoint URLs, required headers, transport parameters (streamable HTTP), and possibly auth-related configuration values that are product-specific and not generally known to LLMs. |
 | [Request change in permissions](https://learn.microsoft.com/en-us/azure/devops/organizations/security/request-changes-permissions?view=azure-devops) | security | 0.70 | Page is a concrete, product-specific guide for resolving insufficient-permission messages by mapping specific tasks and error conditions to required Azure DevOps roles/permissions and the process to request elevation. This is detailed security/permission configuration behavior rather than generic concepts. |
 | [Requirements](https://learn.microsoft.com/en-us/azure/devops/server/requirements?view=azure-devops-server) | deployment | 0.70 | Details supported OS, SQL versions, and hardware requirements for install/upgrade; these are product-specific deployment constraints and matrices. |
 | [Restore a deleted wiki](https://learn.microsoft.com/en-us/azure/devops/project/wiki/restore-deleted-wiki?view=azure-devops) | troubleshooting | 0.70 | Page provides a concrete recovery procedure for accidentally deleted wikis, including product-specific behavior (wikis as Git repos, deletion via REST API, 30-day recycle bin retention) and step-by-step actions to diagnose and restore the deleted resource, which aligns with symptom → cause → resolution troubleshooting guidance. |
@@ -339,7 +320,6 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [OData batch support](https://learn.microsoft.com/en-us/azure/devops/report/extend-analytics/odata-batch?view=azure-devops) | best-practices | 0.65 | Describes how to use OData batch with Azure DevOps Analytics, including constraints and recommended patterns for large requests, which are product-specific usage best practices. |
 | [Pre-production](https://learn.microsoft.com/en-us/azure/devops/server/upgrade/pre-production?view=azure-devops-server) | deployment | 0.65 | Guides setting up and executing a pre-production upgrade to validate process and catch issues; product-specific deployment/upgrade practice. |
 | [Pre-upgrade](https://learn.microsoft.com/en-us/azure/devops/server/upgrade/pre-upgrade?view=azure-devops-server) | deployment | 0.65 | Describes using TfsPreUpgrade tool to reduce upgrade time from TFS 2013 to 2015; product-specific pre-upgrade deployment optimization. |
-| [Prerequisites](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/prerequisites?view=azure-devops) | security | 0.65 | Prerequisites page for Managed DevOps Pools typically includes specific Azure and Azure DevOps permissions, roles, and scopes (referencing 'Verify Azure permissions'), which are product-specific security configuration details. |
 | [Provisioned versus published wikis](https://learn.microsoft.com/en-us/azure/devops/project/wiki/provisioned-vs-published-wiki?view=azure-devops) | decision-making | 0.65 | Compares provisioned vs published-as-code wikis with product-specific behavioral differences (content management, sequencing, versioning). Helps decide which wiki type to use; this is service-specific decision guidance. |
 | [Reliability](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/reliability-managed-devops-pools?view=azure-devops) | architecture-patterns | 0.65 | Covers reliability and cross-region DR architecture for this service; includes product-specific resilience patterns and options. |
 | [Rename a project](https://learn.microsoft.com/en-us/azure/devops/organizations/projects/rename-project?view=azure-devops) | limits-quotas | 0.65 | Includes a specific numeric threshold for email notifications (notifications sent only when user count is less than 1,000), which is a concrete service limit/behavior not derivable from general knowledge. |
@@ -373,7 +353,6 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [Refresh data caches on clients](https://learn.microsoft.com/en-us/azure/devops/server/admin/backup/refresh-data-caches?view=azure-devops-server) | best-practices | 0.60 | Explains specific maintenance operations that require cache refresh and how to avoid workspace errors; these are product-specific gotchas and operational recommendations. |
 | [Refresh data, add last refresh date](https://learn.microsoft.com/en-us/azure/devops/report/powerbi/add-last-refresh-time?view=azure-devops) | best-practices | 0.60 | Describes concrete steps and expressions to surface last refresh time depending on data source (Analytics view vs OData), which are practical, product-specific reporting patterns. |
 | [Split project collection](https://learn.microsoft.com/en-us/azure/devops/server/admin/split-team-project-collection?view=azure-devops-server) | deployment | 0.60 | Operational guide for splitting collections, including steps and constraints; product-specific reconfiguration of deployment topology. |
-| [Support lifecycle and servicing](https://learn.microsoft.com/en-us/azure/devops/server/install/servicing?view=azure-devops-server) | decision-making | 0.60 | Lifecycle and servicing article will include version-specific support dates, patching cadence, and upgrade guidance, which inform decisions about when to upgrade or patch. |
 | [Unpublish a code wiki](https://learn.microsoft.com/en-us/azure/devops/project/wiki/publish-repo-to-wiki?view=azure-devops) | configuration | 0.60 | Same content as index 4: product-specific behavior for publishing Markdown from Git repos as wikis and managing multiple wikis per project. |
 | [Unsubscribe from default notification](https://learn.microsoft.com/en-us/azure/devops/organizations/notifications/unsubscribe-default-notification?view=azure-devops) | configuration | 0.60 | Covers managing default/built-in subscriptions; product-specific notification configuration behavior. |
 | [View notification statistics for your organization](https://learn.microsoft.com/en-us/azure/devops/organizations/notifications/view-organization-notification-statistics?view=azure-devops) | configuration | 0.60 | Product-specific statistics (top 10 subscriptions, event initiators) and how admins should use them; configuration/monitoring behavior unique to service. |
@@ -1008,7 +987,7 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [October 4](https://learn.microsoft.com/en-us/azure/devops/release-notes/2023/pipelines/sprint-228-update) | 0.20 | Sprint 228 Azure Pipelines release notes; marketing/announcement style updates rather than structured expert guidance. |
 | [Open a service, page, or setting](https://learn.microsoft.com/en-us/azure/devops/project/navigation/go-to-service-page?view=azure-devops) | 0.20 | Navigation how-to for accessing application areas; no expert-level configuration, limits, or troubleshooting. |
 | [Overview](https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview?view=azure-devops) | 0.20 | Managed DevOps Pools overview page; description emphasizes capabilities and benefits, not specific configuration parameters, limits, or decision matrices with quantified trade-offs. |
-| [Overview](https://learn.microsoft.com/en-us/azure/devops/mcp-server/mcp-server-overview?view=azure-devops) | 0.20 | Overview of the Azure DevOps MCP Server and its capabilities; no evidence of numeric limits, configuration parameter tables, error-code-based troubleshooting, or other detailed expert-only content. |
+| [Overview](https://learn.microsoft.com/en-us/azure/devops/mcp-server/mcp-server-overview?view=azure-devops) | 0.20 | Overview of Azure DevOps MCP Server and capabilities; from the summary it appears conceptual/marketing without specific limits, configs, error codes, or decision matrices. |
 | [Process templates](https://learn.microsoft.com/en-us/azure/devops/reference/process-templates/?view=azure-devops) | 0.20 | High-level overview of Azure DevOps process templates and models; no detailed configuration tables, limits, or product-specific numeric thresholds. Primarily conceptual and navigational. |
 | [Project summary](https://learn.microsoft.com/en-us/azure/devops/organizations/projects/project-vision-status?view=azure-devops) | 0.20 | Explains the project summary page and its uses; largely conceptual and UI usage guidance without expert-level configuration, limits, or security details. |
 | [Quick reference](https://learn.microsoft.com/en-us/azure/devops/server/admin/admin-quick-ref?view=azure-devops-server) | 0.20 | Quick-reference index of admin tasks; primarily navigation without detailed limits, configs, or error mappings. |
@@ -1060,6 +1039,7 @@ confusable_not_for: Not for Azure Boards (use azure-boards), Azure Pipelines (us
 | [September 8](https://learn.microsoft.com/en-us/azure/devops/release-notes/2021/repos/sprint-192-update) | 0.20 | Sprint 192 Azure Repos release notes are historical change notes, not organized around limits, configuration options, or error-resolution mappings. |
 | [Set user preferences](https://learn.microsoft.com/en-us/azure/devops/organizations/settings/set-your-preferences?view=azure-devops) | 0.20 | How-to for changing profile preferences; mostly UI steps without detailed config parameter tables or numeric constraints. |
 | [Settings >>](https://learn.microsoft.com/en-us/azure/devops/organizations/?view=azure-devops) | 0.20 | Settings & Usage documentation hub; likely links to configuration details but this page itself is a navigation/overview, not a parameter reference. |
+| [Support lifecycle and servicing](https://learn.microsoft.com/en-us/azure/devops/server/install/servicing?view=azure-devops-server) | 0.20 | Lifecycle and servicing overview without specific limits, configuration parameters, error codes, or decision matrices; primarily policy/marketing-style information rather than detailed technical expert knowledge. |
 | [Update 1 Release Notes](https://learn.microsoft.com/en-us/azure/devops/server/release-notes/azuredevops2019u1?view=azure-devops) | 0.20 | Release notes for Azure DevOps Server 2019 Update 1; summary shows only generic release and upgrade info without detailed technical guidance that matches any sub-skill type. |
 | [Update 1 Release Notes](https://learn.microsoft.com/en-us/azure/devops/server/release-notes/azuredevops2020u1?view=azure-devops) | 0.20 | Release notes for Azure DevOps Server 2020 Update 1; summary indicates generic release information and upgrade support, not detailed limits, configuration, or troubleshooting content. |
 | [View/configure sprint burndown](https://learn.microsoft.com/en-us/azure/devops/report/dashboards/configure-sprint-burndown?view=azure-devops) | 0.20 | Explains how to configure and monitor sprint burndown charts and references other configuration pages. From the summary it appears to be a usage guide without detailed configuration tables, limits, or product-specific error/security details. |

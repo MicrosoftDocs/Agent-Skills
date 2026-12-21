@@ -1,9 +1,9 @@
 ---
 name: azure-resource-manager
-description: Expert knowledge for Azure Resource Manager development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when authoring Bicep/ARM templates, running what-if, using CLI/PowerShell, CI/CD deployments, or Key Vault secrets, and other Azure Resource Manager related development tasks. Not for Azure Policy (use azure-policy), Azure Resource Graph (use azure-resource-graph), Azure Portal (use azure-portal), Azure Role-based access control (use azure-rbac).
+description: Expert knowledge for Azure Resource Manager development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when authoring Bicep/ARM templates, using CLI/PowerShell/REST, deploying via CI/CD, or securing with Key Vault/RBAC, and other Azure Resource Manager related development tasks. Not for Azure Policy (use azure-policy), Azure Resource Graph (use azure-resource-graph), Azure Portal (use azure-portal), Azure Networking (use azure-networking).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Resource Manager Skill
@@ -25,14 +25,14 @@ This skill requires **network access** to fetch documentation content:
 | Category | Lines | Description |
 |----------|-------|-------------|
 | Troubleshooting | L37-L138 | Diagnosing and fixing Bicep/ARM deployment issues: compiler diagnostics (BCP codes), decorator/type errors, template/resource name/scope problems, policy/quota/SKU/location failures, and installation/MCP server troubles. |
-| Best Practices | L139-L196 | Best practices for authoring, validating, and maintaining Bicep/ARM templates and deployment scripts, including lint rules, locations, versions, resource scoping, what-if, and governance tagging. |
+| Best Practices | L139-L196 | Best practices for authoring, validating, and maintaining Bicep/ARM templates and deployment scripts, including linting, locations, IDs, types, dependencies, stacks, and governance tagging. |
 | Decision Making | L197-L210 | Guidance on migration and relocation decisions: moving from classic/ASM to ARM/Bicep, blueprint-to-stack migration, regional move planning, resource move/tag support, and relocation strategies. |
 | Architecture & Design Patterns | L211-L219 | Bicep template design patterns: structuring configs, parameters, names, shared variables, and handling optional resources/transient failures for robust ARM deployments. |
 | Limits & Quotas | L220-L246 | ARM/Bicep limits on resources, parameters, outputs, tags, naming, deployment history, quotas, throttling, subscription/RG caps, and template spec/network move constraints. |
 | Security | L247-L279 | Securing ARM and Bicep deployments: cross-tenant auth, private endpoints/VNets, secret handling (Key Vault, parameters, outputs), RBAC, locks, Private Link, policy/regulatory mapping, and TLS support. |
-| Configuration | L280-L349 | Configuring and using Bicep/ARM templates: scopes, functions, linter, deployments, custom providers, tags, policy, portal Form view UI, monitoring, and ARM provider/feature management. |
-| Integrations & Coding Patterns | L350-L406 | Using Bicep/ARM functions, operators, and patterns, plus CLI/PowerShell/Python/REST integrations, to programmatically deploy, query, tag, and manage Azure resources and Kubernetes. |
-| Deployment | L407-L457 | Deploying and moving Azure resources with ARM/Bicep: CI/CD pipelines, GitHub/Azure Pipelines, what-if/drift, regional/subscription relocation, and template-based deployment practices. |
+| Configuration | L280-L346 | Configuring and deploying Azure resources with Bicep and ARM templates: scopes, dependencies, linter, extensions, tags, policy, portal Form view, custom providers, monitoring, and governance. |
+| Integrations & Coding Patterns | L347-L406 | Using Bicep/ARM template functions and operators, CLI/PowerShell/Python/REST integrations, Resource Graph, and Key Vault to programmatically deploy, query, and manage Azure resources. |
+| Deployment | L407-L454 | Deploying and moving Azure resources with ARM/Bicep: CI/CD pipelines, GitHub/Azure Pipelines, what-if/drift, regional/subscription relocation, and template-based deployment practices. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -139,7 +139,7 @@ This skill requires **network access** to fetch documentation content:
 ### Best Practices
 | Topic | URL |
 |-------|-----|
-| Apply Bicep development best practices for ARM templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/best-practices |
+| Apply development best practices for Bicep files | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/best-practices |
 | Use conditional resource deployment in Bicep safely | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/conditional-resource-deployment |
 | Use ARM preflight validation to catch deployment errors early | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-preflight |
 | Develop and test deployment scripts in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-script-develop |
@@ -287,9 +287,6 @@ This skill requires **network access** to fetch documentation content:
 | Set Bicep compiler version requirements in config | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-config-version |
 | Evaluate Bicep expressions with the console REPL | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-console |
 | Configure and use Bicep extensions for external resources | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-extension |
-| Use built-in Bicep functions in templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions |
-| Configure functions in Bicep parameters files | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-parameters-file |
-| Use resource functions in Bicep deployments | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-resource |
 | Configure and use imports and namespaces in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-import |
 | Configure child resource names and types in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/child-resource-name-type |
 | Configure Bicep deployments at management group scope | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-to-management-group |
@@ -312,7 +309,6 @@ This skill requires **network access** to fetch documentation content:
 | Configure scope for Bicep extension resources | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/scope-extension-resources |
 | Create and manage template specs with Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/template-specs |
 | Define and apply user-defined types in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/user-defined-data-types |
-| Create and use user-defined functions in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/user-defined-functions |
 | Configure cache custom resources for Azure Custom Providers | https://learn.microsoft.com/en-us/azure/azure-resource-manager/custom-providers/proxy-cache-resource-endpoint-reference |
 | Configure proxy custom resources for Azure Custom Providers | https://learn.microsoft.com/en-us/azure/azure-resource-manager/custom-providers/proxy-resource-endpoint-reference |
 | Track long-running Azure operations via ARM async status | https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/async-operations |
@@ -339,6 +335,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure TenantSelector for tenant-scope deployments | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/form-view-microsoft-common-tenantselector |
 | Configure BladeInvokeControl element in Form view | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/form-view-microsoft-solutions-bladeinvokecontrol |
 | Author Azure portal Form view JSON definitions | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/form-view-overview |
+| Configure and use linked ARM templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/linked-templates |
 | Configure scope for ARM extension resources | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/scope-extension-resources |
 | Use ARM template functions in scoped deployments | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/scope-functions |
 | Author ARM templates reusable across Azure clouds | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/template-cloud-consistency |
@@ -352,19 +349,22 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Use Bicep CLI and Azure CLI commands | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-cli |
 | Use Bicep CLI JSON-RPC for programmatic tooling | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-cli-jsonrpc |
-| Use Bicep any() to bypass type checking | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-any |
-| Use Azure Bicep array functions in templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-array |
-| Manipulate CIDR IP ranges in Bicep templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-cidr |
-| Work with date functions in Bicep files | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-date |
-| Retrieve deployment metadata with Bicep functions | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-deployment |
-| Use Bicep file functions to load external content | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-files |
-| Control Bicep deployment flow with fail() | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-flow-control |
-| Use lambda expressions and functions in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-lambda |
-| Apply logical functions and bool() in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-logical |
+| Use built-in Bicep functions in ARM templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions |
+| Apply Bicep any() for type casting | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-any |
+| Work with array functions in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-array |
+| Manipulate CIDR IP ranges in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-cidr |
+| Use date functions in Bicep templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-date |
+| Retrieve deployment info with Bicep functions | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-deployment |
+| Load external file content in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-files |
+| Control Bicep execution flow with fail() | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-flow-control |
+| Use lambda functions and expressions in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-lambda |
+| Convert values with Bicep logical functions | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-logical |
 | Use numeric functions and operators in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-numeric |
-| Work with object functions in Bicep templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-object |
-| Get deployment scope values using Bicep functions | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-scope |
-| Use Azure Bicep string functions in templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-string |
+| Handle object values with Bicep functions | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-object |
+| Use functions in Bicep parameters files | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-parameters-file |
+| Access resource values with Bicep functions | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-resource |
+| Get deployment scope values in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-scope |
+| Manipulate strings with Bicep string functions | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-string |
 | Deploy Kubernetes resources to AKS using Bicep extension | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-kubernetes-extension |
 | Integrate AI agents using the Bicep MCP server | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-mcp-server |
 | Pass Key Vault secrets as parameters in Bicep deployments | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/key-vault-parameter |
@@ -446,12 +446,9 @@ This skill requires **network access** to fetch documentation content:
 | Relocate Azure Network Security Groups via templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/relocation/relocation-virtual-network-nsg |
 | Configure Azure Pipelines CI/CD for ARM templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/add-template-to-azure-pipelines |
 | Create and deploy ARM projects in Visual Studio | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/create-visual-studio-deployment-project |
-| Deploy ARM templates with Azure CLI | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-cli |
 | Deploy ARM templates from Azure Cloud Shell | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-cloud-shell |
 | Deploy ARM templates using GitHub Actions | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-github-actions |
 | Deploy ARM templates using Azure portal | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-portal |
-| Deploy ARM templates with Azure PowerShell | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-powershell |
 | Use Deploy to Azure button for remote templates | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-to-azure-button |
 | Deploy ARM templates to one or many resource groups | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-to-resource-group |
 | Understand complete mode deletion behavior in ARM | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deployment-complete-mode-deletion |
-| Use linked and nested ARM templates for modular deployments | https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/linked-templates |

@@ -1,9 +1,9 @@
 ---
 name: azure-app-service
-description: Expert knowledge for Azure App Service development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using deployment slots, VNet integration, managed identity auth, custom containers, or ASE-based apps, and other Azure App Service related development tasks. Not for Azure Functions (use azure-functions), Azure Container Apps (use azure-container-apps), Azure Spring Apps (use azure-spring-apps), Azure Static Web Apps (use azure-static-web-apps).
+description: Expert knowledge for Azure App Service development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using deployment slots, VNet integration, custom domains/TLS, managed identities, or ASE-based scaling, and other Azure App Service related development tasks. Not for Azure Functions (use azure-functions), Azure Container Apps (use azure-container-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Static Web Apps (use azure-static-web-apps).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure App Service Skill
@@ -26,13 +26,13 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L37-L43 | Diagnosing and fixing App Service issues using built-in diagnostics, logs, Azure Monitor, site status, and guidance for common WordPress-specific problems. |
 | Best Practices | L44-L54 | Best practices for App Service deployments, handling inbound/outbound and TLS IP changes, minimizing maintenance downtime, and using Traffic Manager for high availability and failover. |
-| Decision Making | L55-L72 | Guides for choosing App Service tiers, plans, auth, networking, domains, and migration paths (Windows→Linux, ASE vs multitenant, Docker Compose, VNet, Managed Instance). |
-| Architecture & Design Patterns | L73-L78 | Patterns for scaling App Service apps: geo-distributed deployments with App Service Environments and designing RAG chatbots using Foundry on App Service. |
-| Limits & Quotas | L79-L83 | App Service resource limits (CPU, memory, connections), quota types, how they’re measured/monitored, and how to use metrics to detect and avoid hitting plan or app quotas. |
-| Security | L84-L132 | Securing App Service apps: auth (Entra, social, OIDC, MCP), certificates/TLS, managed identities, firewall/VNet/private endpoints, storage/SQL/Graph access, and policy/compliance settings. |
-| Configuration | L133-L181 | Configuring App Service apps: runtimes, containers, networking/VNet, certificates, scaling, storage, domains, health checks, environment variables, and platform-specific app settings. |
-| Integrations & Coding Patterns | L182-L196 | Patterns for integrating App Service apps with APM, TLS/SSL certs, Application Gateway, managed connectors, OpenAI/Phi-4 chatbots, OpenTelemetry sidecars, and WebJobs event bindings. |
-| Deployment | L197-L220 | Deploying and scaling App Service apps: CI/CD setup (GitHub Actions, Azure Pipelines, CLI/PowerShell), slots, ZIP/Git/FTP deploy, custom containers, ASE/tiers, DNS, and patching. |
+| Decision Making | L55-L71 | Guidance for architectural and migration decisions: choosing App Service tiers, plans, auth and networking options, ASE vs multitenant, Windows–Linux moves, Docker Compose/sidecars, and custom domains. |
+| Architecture & Design Patterns | L72-L77 | Patterns for scaling App Service apps: geo-distributed deployments with App Service Environments and designing RAG chatbots using Foundry on App Service. |
+| Limits & Quotas | L78-L82 | App Service resource limits (CPU, memory, connections), quota types, how they’re measured/monitored, and how to use metrics to detect and avoid hitting plan or app quotas. |
+| Security | L83-L131 | Securing App Service apps: auth (Entra, social, OpenID, MCP), certificates/TLS, managed identities, network/IP/VNet/Firewall, storage/SQL/Graph access, and security best practices/compliance. |
+| Configuration | L132-L180 | Configuring App Service apps and environments: runtime behavior, containers, networking/VNet, scaling, certificates, domains, storage, health checks, and platform-specific app settings. |
+| Integrations & Coding Patterns | L181-L195 | Patterns for integrating App Service apps with APM, TLS/SSL certs, Application Gateway, managed connectors, OpenAI/Phi-4 chatbots, OpenTelemetry sidecars, and WebJobs event bindings. |
+| Deployment | L196-L217 | Deploying and scaling App Service apps: CI/CD setup (GitHub Actions, Azure Pipelines, CLI/PowerShell), slots, ZIP/Git/FTP deploy, custom containers, ASE/tiers, DNS, and patching. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -61,13 +61,12 @@ This skill requires **network access** to fetch documentation content:
 | Plan migration of App Service apps from Windows to Linux | https://learn.microsoft.com/en-us/azure/app-service/app-service-migration-windows-linux |
 | Choose between ASE v3 and multitenant App Service | https://learn.microsoft.com/en-us/azure/app-service/environment/ase-multi-tenant-comparison |
 | Choose the right authentication option for App Service | https://learn.microsoft.com/en-us/azure/app-service/identity-scenarios |
-| Migrate App Service VNet integration from gateway to regional | https://learn.microsoft.com/en-us/azure/app-service/migrate-gateway-based-vnet-integration |
+| Decide and migrate from gateway to regional VNet integration | https://learn.microsoft.com/en-us/azure/app-service/migrate-gateway-based-vnet-integration |
 | Decide and plan migration from Docker Compose to sidecars | https://learn.microsoft.com/en-us/azure/app-service/migrate-sidecar-multi-container-apps |
 | Choose appropriate networking features for Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/networking-features |
 | Choose and configure App Gateway with App Service | https://learn.microsoft.com/en-us/azure/app-service/overview-app-gateway-integration |
 | Plan and manage custom domains for App Service | https://learn.microsoft.com/en-us/azure/app-service/overview-custom-domains |
 | Choose and scale Azure App Service plans | https://learn.microsoft.com/en-us/azure/app-service/overview-hosting-plans |
-| Decide when to use App Service Managed Instance | https://learn.microsoft.com/en-us/azure/app-service/overview-managed-instance |
 | Choose secure connectivity options for Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/tutorial-connect-overview |
 
 ### Architecture & Design Patterns
@@ -85,7 +84,6 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Set up IP and VNet access restrictions for App Service | https://learn.microsoft.com/en-us/azure/app-service/app-service-ip-restrictions |
-| Configure Key Vault references in App Service settings | https://learn.microsoft.com/en-us/azure/app-service/app-service-key-vault-references |
 | Handle App Service Managed Certificate changes and validation | https://learn.microsoft.com/en-us/azure/app-service/app-service-managed-certificate-changes-july-2025 |
 | Configure TLS mutual authentication for App Service | https://learn.microsoft.com/en-us/azure/app-service/app-service-web-configure-tls-mutual-auth |
 | Configure Entra auth for Foundry OpenAPI tools on App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-authentication-ai-foundry-openapi-tool |
@@ -115,6 +113,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure App Service built-in authentication and authorization | https://learn.microsoft.com/en-us/azure/app-service/overview-authentication-authorization |
 | Configure managed identities for Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity |
 | Secure Azure App Service with Private Endpoints | https://learn.microsoft.com/en-us/azure/app-service/overview-private-endpoint |
+| Apply security best practices to Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/overview-security |
 | Configure TLS/SSL and certificates in Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/overview-tls |
 | Prevent dangling subdomain takeovers in Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/reference-dangling-subdomain-prevention |
 | Secure .NET App Service access to Microsoft Graph with managed identity | https://learn.microsoft.com/en-us/azure/app-service/scenario-secure-app-access-microsoft-graph-as-app |
@@ -135,11 +134,12 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Configure Azure App Service App Configuration references | https://learn.microsoft.com/en-us/azure/app-service/app-service-configuration-references |
 | Configure Hybrid Connections for Azure App Service apps | https://learn.microsoft.com/en-us/azure/app-service/app-service-hybrid-connections |
+| Configure Key Vault references in Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/app-service-key-vault-references |
 | Manage App Service authentication API and runtime versions | https://learn.microsoft.com/en-us/azure/app-service/configure-authentication-api-version |
 | Configure App Service authentication using file-based settings | https://learn.microsoft.com/en-us/azure/app-service/configure-authentication-file-based |
 | Configure common settings for Azure App Service apps | https://learn.microsoft.com/en-us/azure/app-service/configure-common |
 | Mount Azure Storage file shares in App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-connect-to-azure-storage |
-| Configure custom containers on Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-custom-container |
+| Configure custom containers for Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-custom-container |
 | Configure Traffic Manager with App Service custom domains | https://learn.microsoft.com/en-us/azure/app-service/configure-domain-traffic-manager |
 | Configure custom error pages in Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-error-pages |
 | Configure gateway-required VNet integration for App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-gateway-required-vnet-integration |
@@ -153,12 +153,11 @@ This skill requires **network access** to fetch documentation content:
 | Configure Node.js apps on Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-language-nodejs |
 | Configure PHP apps on Azure App Service Linux | https://learn.microsoft.com/en-us/azure/app-service/configure-language-php |
 | Configure Python runtime behavior on Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-language-python |
-| Configure Managed Instance settings for Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-managed-instance |
+| Configure Managed Instance settings for App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-managed-instance |
 | Configure built-in MCP for Azure App Service APIs | https://learn.microsoft.com/en-us/azure/app-service/configure-mcp-built-in |
 | Configure sidecars for Azure App Service on Linux | https://learn.microsoft.com/en-us/azure/app-service/configure-sidecar |
 | Configure and manage Azure App Service certificates | https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-app-service-certificate |
 | Configure TLS/SSL certificate bindings in App Service | https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-bindings |
-| Enable Azure App Service virtual network integration | https://learn.microsoft.com/en-us/azure/app-service/configure-vnet-integration-enable |
 | Configure routing for App Service regional VNet integration | https://learn.microsoft.com/en-us/azure/app-service/configure-vnet-integration-routing |
 | Configure zone redundancy for Azure App Service plans | https://learn.microsoft.com/en-us/azure/app-service/configure-zone-redundancy |
 | Configure clusterSettings for App Service Environment | https://learn.microsoft.com/en-us/azure/app-service/environment/app-service-app-service-environment-custom-settings |
@@ -210,11 +209,9 @@ This skill requires **network access** to fetch documentation content:
 | Run Azure App Service apps directly from ZIP packages | https://learn.microsoft.com/en-us/azure/app-service/deploy-run-package |
 | Configure deployment slots and staging for App Service | https://learn.microsoft.com/en-us/azure/app-service/deploy-staging-slots |
 | Deploy ZIP and file packages to Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/deploy-zip |
-| Scale Azure App Service Environment to Isolated v4 | https://learn.microsoft.com/en-us/azure/app-service/environment/app-service-configure-isolated-v4-tier |
 | Provision App Service Environment v3 using Terraform | https://learn.microsoft.com/en-us/azure/app-service/environment/creation-terraform |
 | Migrate active DNS domains to Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/manage-custom-dns-migrate-domain |
 | Scale up Azure App Service plans and capacities | https://learn.microsoft.com/en-us/azure/app-service/manage-scale-up |
 | Manage OS and runtime patching for Azure App Service | https://learn.microsoft.com/en-us/azure/app-service/overview-patch-os-runtime |
-| Deploy Windows web apps with Managed Instance | https://learn.microsoft.com/en-us/azure/app-service/quickstart-managed-instance |
 | Automate App Service deployment with Azure CLI scripts | https://learn.microsoft.com/en-us/azure/app-service/samples-cli |
 | Automate App Service deployment using PowerShell | https://learn.microsoft.com/en-us/azure/app-service/samples-powershell |

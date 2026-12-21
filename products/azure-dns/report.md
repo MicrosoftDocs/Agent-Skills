@@ -46,9 +46,9 @@ confusable_not_for: Not for Azure Traffic Manager (use azure-traffic-manager), A
 - **Unclassified**: 50
 
 ### Incremental Update
-- **New Pages**: 2
+- **New Pages**: 0
 - **Updated Pages**: 0
-- **Unchanged**: 78
+- **Unchanged**: 80
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-dns/azure-dns.csv`
 
@@ -66,11 +66,6 @@ confusable_not_for: Not for Azure Traffic Manager (use azure-traffic-manager), A
 | *(Unclassified)* | 50 | 62.5% |
 
 ## Changes
-
-### New Pages
-
-- [Create Traffic Manager linked records - Bicep](https://learn.microsoft.com/en-us/azure/dns/quickstart-traffic-manager-linked-records-bicep)
-- [Create Traffic Manager linked records - ARM Template](https://learn.microsoft.com/en-us/azure/dns/quickstart-traffic-manager-linked-records-template)
 
 ## Classified Pages
 

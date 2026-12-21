@@ -3,7 +3,7 @@ name: azure-repos
 description: Expert knowledge for Azure Repos development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when managing Git/TFVC repos, branch/PR policies, Copilot/CodeQL scans, TFVC migrations, or auth/permissions, and other Azure Repos related development tasks. Not for Azure DevOps (use azure-devops), Azure Pipelines (use azure-pipelines), Azure Boards (use azure-boards), Azure Test Plans (use azure-test-plans).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Repos Skill
@@ -29,9 +29,9 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L68-L77 | Guidance on choosing Git vs TFVC, local vs server workspaces, and planning migrations from TFVC/SVN/Azure DevOps to Git or GitHub, including handling large files. |
 | Architecture & Design Patterns | L78-L86 | Designing and choosing TFVC branching structures/strategies, planning strategic branches, implementing feature isolation, and managing branches for DevOps workflows in Azure Repos. |
 | Limits & Quotas | L87-L94 | Limits, timing, and billing rules for Azure Repos: ELM cutover/sync windows, Git repo size/usage quotas, and GitHub Advanced Security licensing in Azure DevOps. |
-| Security | L95-L124 | Securing Azure Repos and TFVC with auth methods (PAT/SSH/Entra/credential managers), permissions, branch policies/locks, and GitHub Advanced Security scanning and dependency/secret management. |
-| Configuration | L125-L155 | Configuring Azure Repos/TFVC behavior: branch and PR policies, notifications, status checks, Copilot reviews, Git/TFVC settings, check‑in policies, workspaces, proxies, and security scanning. |
-| Integrations & Coding Patterns | L156-L207 | Integrating Azure Repos with tools (CLI, Azure Functions, Slack/Teams, scanners) and automating workflows, plus detailed TFVC/tf.exe command usage for version control tasks. |
+| Security | L95-L123 | Securing Azure Repos and TFVC with auth methods (PAT/SSH/Entra/credential managers), permissions, branch policies/locks, and GitHub Advanced Security scanning and dependency/secret management. |
+| Configuration | L124-L154 | Configuring Azure Repos/TFVC behavior: branch and PR policies, notifications, status checks, Copilot reviews, Git/TFVC settings, check‑in policies, workspaces, proxies, and security scanning. |
+| Integrations & Coding Patterns | L155-L206 | Integrating Azure Repos with tools (CLI, Azure Functions, Slack/Teams, scanners) and automating workflows, plus detailed TFVC/tf.exe command usage for version control tasks. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -102,7 +102,6 @@ This skill requires **network access** to fetch documentation content:
 | Clone Azure Repos Git repositories with secure authentication | https://learn.microsoft.com/en-us/azure/devops/repos/git/clone?view=azure-devops |
 | Secure Azure Repos SSH keys with passphrases | https://learn.microsoft.com/en-us/azure/devops/repos/git/gcm-ssh-passphrase?view=azure-devops |
 | Authenticate Go install with Azure Repos Git | https://learn.microsoft.com/en-us/azure/devops/repos/git/go-install?view=azure-devops |
-| Securely import external Git repositories into Azure Repos | https://learn.microsoft.com/en-us/azure/devops/repos/git/import-git-repository?view=azure-devops |
 | Lock Azure Repos Git branches to prevent updates | https://learn.microsoft.com/en-us/azure/devops/repos/git/lock-branches?view=azure-devops |
 | Enforce branch folder structure and secure auth in Azure Repos | https://learn.microsoft.com/en-us/azure/devops/repos/git/require-branch-folders?view=azure-devops |
 | Secure Azure Repos with permissions and policies | https://learn.microsoft.com/en-us/azure/devops/repos/git/secure-repositories-pull-requests?view=azure-devops |

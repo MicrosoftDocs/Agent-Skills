@@ -1,27 +1,27 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  integrations: 'Patterns and examples for wiring Functions to external systems: configuring
-    triggers/bindings for data stores, messaging, AI/agents, MCP/Dapr, HTTP/APIs,
-    and language-specific integration code.'
+  integrations: Patterns and tutorials for wiring Functions to external systems—storage,
+    databases, messaging, AI/agents, MCP, Dapr, SignalR/Web PubSub—and configuring
+    triggers, bindings, and language-specific integration code.
   security: 'Securing Functions apps: encryption at rest, storage and access keys,
     secrets handling, private endpoints/VNets, App Service security, managed identity
     for SQL, and hosting secure remote MCP servers.'
-  configuration: 'Configuring Azure Functions apps: triggers/bindings, app/host settings,
-    plans and networking, local/dev tooling, monitoring/telemetry, and hosted skills/MCP
-    integration.'
-  decision-making: Guidance on choosing Functions hosting, scale, runtime, language,
-    networking, AI/integration options, and detailed migration paths between plans,
-    versions, and platforms like AWS Lambda.
+  configuration: 'Configuring Azure Functions apps: app settings, plans, host.json,
+    bindings/triggers (Cosmos DB, Kafka, SQL, Event Hubs), monitoring/telemetry, MCP
+    tools, containers, networking, and local/dev setup.'
+  decision-making: Guidance on choosing Functions hosting, runtime, networking, AI/integration
+    options, estimating costs, and planning migrations between plans, versions, languages,
+    and from AWS Lambda.
   deployment: 'Deploying and updating Azure Functions: provisioning hosts, CI/CD (GitHub/Azure
     Pipelines), containers/Kubernetes, Flex/zone redundancy, migrations, and language-specific
     build/deploy guides.'
   troubleshooting: Diagnosing and fixing Azure Functions errors (AZFD/AZFW codes),
     storage/config/runtime issues, extension/package problems, networking, and language-specific
     (Node.js/Python) troubleshooting.
-  best-practices: Guidance on performance, reliability, error handling, retries, DI,
-    idempotency, event processing, and language-specific (Node.js/Python/.NET) optimization
-    patterns for Azure Functions
+  best-practices: Best practices for performance, reliability, error handling, retries,
+    DI, idempotency, event processing, and HttpClient/Node.js/Python optimization
+    in Azure Functions.
   limits-quotas: Scaling limits, concurrency settings, target-based trigger scaling,
     and supported languages/versions for Azure Functions runtime and hosting.
   architecture-patterns: Guidance on building event-driven workflows using Azure Functions
@@ -30,14 +30,14 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Functions development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  wiring triggers/bindings, securing with managed identity/VNet, choosing plans, CI/CD
-  deploying, or scaling limits, and other Azure Functions related development tasks.
-  Not for Azure App Service (use azure-app-service), Azure Logic Apps (use azure-logic-apps),
+  wiring Functions to Cosmos/Kafka/SQL, using triggers/bindings, managed identity,
+  containers, or CI/CD, and other Azure Functions related development tasks. Not for
+  Azure App Service (use azure-app-service), Azure Logic Apps (use azure-logic-apps),
   Azure Container Apps (use azure-container-apps), Azure Kubernetes Service (AKS)
   (use azure-kubernetes-service).
-use_when: Use when wiring triggers/bindings, securing with managed identity/VNet,
-  choosing plans, CI/CD deploying, or scaling limits, and other Azure Functions related
-  development tasks.
+use_when: Use when wiring Functions to Cosmos/Kafka/SQL, using triggers/bindings,
+  managed identity, containers, or CI/CD, and other Azure Functions related development
+  tasks.
 confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Logic
   Apps (use azure-logic-apps), Azure Container Apps (use azure-container-apps), Azure
   Kubernetes Service (AKS) (use azure-kubernetes-service).
@@ -53,10 +53,10 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 - **Unclassified**: 62
 
 ### Incremental Update
-- **New Pages**: 80
-- **Updated Pages**: 41
-- **Unchanged**: 221
-- **Deleted Pages**: 57
+- **New Pages**: 1
+- **Updated Pages**: 11
+- **Unchanged**: 330
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-functions/azure-functions.csv`
 
 ## Classification Statistics
@@ -65,10 +65,10 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 |------|-------|------------|
 | architecture-patterns | 1 | 0.3% |
 | best-practices | 15 | 4.4% |
-| configuration | 55 | 16.1% |
-| decision-making | 23 | 6.7% |
+| configuration | 54 | 15.8% |
+| decision-making | 22 | 6.4% |
 | deployment | 25 | 7.3% |
-| integrations | 112 | 32.7% |
+| integrations | 114 | 33.3% |
 | limits-quotas | 4 | 1.2% |
 | security | 9 | 2.6% |
 | troubleshooting | 36 | 10.5% |
@@ -78,95 +78,36 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 
 ### New Pages
 
-- [Quickstart: Develop Python functions with VS Code](https://learn.microsoft.com/en-us/azure/azure-functions/how-to-create-function-vs-code?pivots=programming-language-python)
-- [Quickstart: Azure Cosmos DB](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-cosmos-db-vs-code)
-- [Quickstart: Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-azure-sql-vs-code)
-- [Tutorial: Connect to a virtual Network](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-vnet)
-- [Tutorial: Visual Studio with API Management (C#)](https://learn.microsoft.com/en-us/azure/azure-functions/openapi-apim-integrate-visual-studio)
-- [Tutorial: Functions with Logic Apps](https://learn.microsoft.com/en-us/azure/azure-functions/functions-twitter-email)
-- [Tutorial: Low-latency Blob trigger using Event Grid](https://learn.microsoft.com/en-us/azure/azure-functions/functions-event-grid-blob-trigger)
-- [Tutorial: Process images with FFmpeg on a mounted share](https://learn.microsoft.com/en-us/azure/azure-functions/tutorial-ffmpeg-processing-azure-files)
-- [Tutorial: Java with Azure Cosmos DB and Event Hubs](https://learn.microsoft.com/en-us/azure/azure-functions/functions-event-hub-cosmos-db)
-- [Azure Functions skills for coding agents](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills)
-- [Quickstart: Microsoft Agent Framework](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-agent-framework)
-- [Quickstart: GitHub Copilot SDK](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-copilot-sdk)
-- [Quickstart: Durable Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-agent-framework-durable)
-- [Tutorial: Custom remote MCP](https://learn.microsoft.com/en-us/azure/azure-functions/functions-mcp-tutorial)
-- [Self-hosted MCP servers](https://learn.microsoft.com/en-us/azure/azure-functions/self-hosted-mcp-servers)
-- [Quickstart: Canvas](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-canvas)
-- [Quickstart: AI coding assistant](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-ai-coding-assistant)
-- [Quickstart: Scalable web API](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-azure-developer-cli)
-- [Quickstart: Process file uploads](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-blob-storage-events)
-- [Quickstart: Event-driven AI-enabled app](https://learn.microsoft.com/en-us/azure/azure-functions/scenario-hosted-skills)
-- *...and 60 more*
+- [Hosted skills](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills)
 
 ### Updated Pages
 
-- [General best practices](https://learn.microsoft.com/en-us/azure/azure-functions/functions-best-practices)
-  - Updated: 2026-09-15T08:00:00.000Z → 2026-11-09T08:00:00.000Z
 - [Storage considerations](https://learn.microsoft.com/en-us/azure/azure-functions/storage-considerations)
-  - Updated: 2026-09-16T17:11:00.000Z → 2026-11-09T08:00:00.000Z
-- [Event-driven scaling](https://learn.microsoft.com/en-us/azure/azure-functions/event-driven-scaling)
-  - Updated: 2026-09-23T11:43:00.000Z → 2026-11-18T18:21:00.000Z
-- [Target-based scaling](https://learn.microsoft.com/en-us/azure/azure-functions/functions-target-based-scaling)
-  - Updated: 2025-11-18T18:43:00.000Z → 2026-11-17T19:39:00.000Z
-- [Managed connectors](https://learn.microsoft.com/en-us/azure/azure-functions/functions-connectors-overview)
-  - Updated: 2026-09-24T08:00:00.000Z → 2026-11-17T19:39:00.000Z
-- [Scenarios](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-scenarios)
-  - Updated: 2026-11-07T06:11:00.000Z → 2026-11-17T23:13:00.000Z
-- [Get started](https://learn.microsoft.com/en-us/azure/azure-functions/functions-get-started)
-  - Updated: 2026-06-03T05:14:00.000Z → 2026-11-10T06:18:00.000Z
-- [Hosting plan options](https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale)
-  - Updated: 2026-09-16T08:00:00.000Z → 2026-11-17T19:39:00.000Z
-- [Supported languages](https://learn.microsoft.com/en-us/azure/azure-functions/supported-languages)
-  - Updated: 2026-10-22T05:12:00.000Z → 2026-11-24T23:14:00.000Z
-- [Isolated worker model](https://learn.microsoft.com/en-us/azure/azure-functions/dotnet-isolated-process-guide)
-  - Updated: 2026-09-14T08:00:00.000Z → 2026-11-10T08:00:00.000Z
-- [Execution mode comparison](https://learn.microsoft.com/en-us/azure/azure-functions/dotnet-isolated-in-process-differences)
-  - Updated: 2026-09-09T22:11:00.000Z → 2026-11-09T23:13:00.000Z
+  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-02T08:00:00.000Z
+- [Functions overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview)
+  - Updated: 2026-09-21T22:12:00.000Z → 2026-12-14T08:00:00.000Z
+- [Scenarios](https://learn.microsoft.com/en-us/azure/azure-functions/functions-scenarios)
+  - Updated: 2026-09-18T05:11:00.000Z → 2026-12-14T08:00:00.000Z
+- [AI-enabled functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-ai-enabled-apps)
+  - Updated: 2026-09-23T22:40:00.000Z → 2026-12-14T08:00:00.000Z
 - [Developer reference guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
-  - Updated: 2026-07-23T22:13:00.000Z → 2026-11-09T08:00:00.000Z
-- [Dynamic workflows overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-dynamic-workflows)
-  - Updated: 2026-09-03T22:14:00.000Z → 2026-11-10T06:18:00.000Z
-- [Reference](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-reference)
-  - Updated: 2026-10-14T08:00:00.000Z → 2026-11-10T06:18:00.000Z
-- [Deployment options](https://learn.microsoft.com/en-us/azure/azure-functions/functions-deployment-technologies)
-  - Updated: 2026-09-16T17:11:00.000Z → 2026-11-17T19:39:00.000Z
-- [Continuous deployment](https://learn.microsoft.com/en-us/azure/azure-functions/functions-continuous-deployment)
-  - Updated: 2026-09-16T17:11:00.000Z → 2026-11-17T19:39:00.000Z
-- [Recover a Flex Consumption deployment](https://learn.microsoft.com/en-us/azure/azure-functions/functions-rollback-deployments)
-  - Updated: 2026-07-02T22:11:00.000Z → 2026-11-09T08:00:00.000Z
-- [Work with containers](https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-custom-container)
-  - Updated: 2026-08-20T08:00:00.000Z → 2026-11-09T08:00:00.000Z
-- [Create functions in containers](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-container-registry)
-  - Updated: 2025-07-01T17:29:00.000Z → 2026-11-09T08:00:00.000Z
-- [Build and deploy using Azure Pipelines](https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-azure-devops)
-  - Updated: 2025-09-29T22:15:00.000Z → 2026-11-09T23:13:00.000Z
-- *...and 21 more*
+  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-16T08:00:00.000Z
+- [Triggers and bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings)
+  - Updated: 2026-10-12T08:00:00.000Z → 2026-12-14T08:00:00.000Z
+- [Developer reference guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python)
+  - Updated: 2026-09-10T08:00:00.000Z → 2026-12-14T08:00:00.000Z
+- [Package management](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
+  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-16T08:00:00.000Z
+- [Managing dependencies](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
+  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-16T08:00:00.000Z
+- [Flex Consumption plan](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan)
+  - Updated: 2026-11-17T08:00:00.000Z → 2026-12-16T08:00:00.000Z
+- [Migrate from AWS Lambda](https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-aws-lambda-to-azure-functions)
+  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-16T08:00:00.000Z
 
 ### Deleted Pages
 
-- ~~Scalable web API~~ (https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-azure-developer-cli)
-- ~~Azure SQL Database~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-azure-sql-vs-code)
-- ~~Azure Cosmos DB~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-cosmos-db-vs-code)
-- ~~Command line~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-cli)
-- ~~Visual Studio~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs)
-- ~~Visual Studio Code~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-vs-code)
-- ~~Microsoft Agent Framework quickstart~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-agent-framework)
-- ~~Durable Functions quickstart~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-agent-framework-durable)
-- ~~GitHub Copilot SDK quickstart~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings-copilot-sdk)
-- ~~Trigger (Preview)~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-connector-trigger)
-- ~~Error handling and function retries~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-error-pages)
-- ~~Bicep~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-bicep)
-- ~~ARM template~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-resource-manager)
-- ~~Terraform~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-terraform)
-- ~~Gradle~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-java-gradle)
-- ~~Quarkus~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-quarkus)
-- ~~Eclipse~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-maven-eclipse)
-- ~~IntelliJ IDEA~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-maven-intellij)
-- ~~Kotlin using IntelliJ~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-maven-kotlin-intellij)
-- ~~Establish private site access~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-private-site-access)
-- *...and 37 more*
+- ~~What are hosted skills?~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills)
 
 ## Classified Pages
 
@@ -246,20 +187,23 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | [Trigger](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-documentdb-trigger) | integrations | 0.80 | Trigger reference with configuration guidance and attribute parameters for monitoring change streams; integration-specific details. |
 | [Trigger](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-openai-assistant-trigger) | integrations | 0.80 | Documents the Azure OpenAI assistant trigger, including binding attributes, parameter names, and how requests from assistants map into function execution. This is a code-focused integration pattern between Functions and Azure OpenAI Assistants APIs with product-specific trigger configuration. |
 | [AZFW0110](https://learn.microsoft.com/en-us/azure/azure-functions/errors-diagnostics/msbuild-sdk-rules/azfw0110) | troubleshooting | 0.78 | The page documents a specific Azure Functions MSBuild SDK rule (AZFW0110), explains the deprecation of the FunctionsEnableWorkerIndexing property, and provides product-specific guidance on how to fix the build warning/error. This is organized as a concrete symptom (rule ID and message) → cause (deprecated setting) → resolution (updated configuration), which matches the troubleshooting pattern and contains expert, product-specific details not generally known. |
-| [Developer reference guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python) | configuration | 0.78 | Python developer reference pages for Azure Functions typically include detailed, product-specific configuration such as function.json bindings, host.json settings, supported Python versions, worker process settings, and environment variables with specific names and allowed values. These are configuration parameters and patterns unique to Azure Functions’ Python worker that go beyond generic knowledge, fitting the configuration sub-skill. |
+| [Developer reference guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python) | configuration | 0.78 | Python developer reference pages for Azure Functions typically include product-specific bindings, trigger configuration details, function.json settings, supported Python versions, worker behavior, and environment configuration parameters unique to Azure Functions. These are concrete configuration options and coding patterns (for example, binding directions, data types, and specific setting names) that go beyond generic Python or serverless knowledge and qualify as expert, product-specific configuration guidance. |
 | [Flex Consumption update strategies](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-site-updates) | deployment | 0.78 | Page describes the SiteUpdateStrategy configuration for Azure Functions Flex Consumption, including how different strategy values affect downtime and in-progress executions during deployments. This is product-specific deployment behavior and configuration that an LLM is unlikely to know from training, and it directly governs zero-downtime deployment patterns for this specific plan. |
 | [Input](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-openai-embeddings-input) | integrations | 0.78 | Binding reference pages for Azure Functions typically include binding-specific configuration parameters (attribute properties, function.json schema fields, required values, and constraints) for the Azure OpenAI embeddings input binding. These are product-specific integration details—such as parameter names, types, and how the binding interacts with Azure OpenAI—that go beyond generic SDK usage and qualify as expert integration knowledge. |
 | [Input](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-signalr-service-input) | integrations | 0.78 | SignalRConnectionInfo input binding documentation includes binding properties (hubName, userId, idToken, connection string setting) and token behavior details. These are concrete, product-specific integration settings and patterns. |
 | [Manage connections](https://learn.microsoft.com/en-us/azure/azure-functions/manage-connections) | configuration | 0.78 | The page is a primary reference for how Azure Functions connects to remote services, with product-specific guidance by connection type and authentication method (for example, managed identities vs. connection strings, how to define and use specific connection settings, and how Functions runtime interprets them). This is configuration-focused (connection settings, binding configuration, and auth options) rather than generic integration tutorials, and includes detailed, product-specific patterns that go beyond conceptual knowledge. |
+| [Managing dependencies](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node) | integrations | 0.78 | This is the same Azure Functions Node.js developer reference URL as index 0. As a language-specific reference, it likely contains detailed SDK usage, binding configuration parameters, and product-specific coding patterns for triggers and inputs/outputs, which qualify as expert integration knowledge rather than just conceptual overview. |
 | [Monitoring data reference](https://learn.microsoft.com/en-us/azure/azure-functions/monitor-functions-reference) | configuration | 0.78 | The page is a monitoring data reference for Azure Functions, detailing which metrics, logs, and dimensions are emitted and how they map into Azure Monitor/Application Insights. This is product-specific reference material (tables of fields, categories, and meanings) that an LLM is unlikely to fully know from training. It focuses on configuration/interpretation of monitoring data rather than generic concepts, but does not primarily describe limits/quotas, troubleshooting flows, or architecture patterns. |
 | [Notification Hubs](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-notification-hubs) | integrations | 0.78 | Binding reference pages for Functions typically include binding attribute names, configuration properties, and parameter schemas specific to Notification Hubs, which are product-specific integration details not derivable from general training. |
 | [Output](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cosmosdb-v2-output) | configuration | 0.78 | An output binding reference for Cosmos DB in Functions 2.x+ will document binding configuration properties, parameter names, and usage patterns (e.g., partition keys, create vs upsert). These are product-specific configuration details and code patterns. |
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-signalr-service) | integrations | 0.78 | Binding reference for SignalR Service includes binding types, configuration properties, and function.json/attribute details specific to this integration. |
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-storage-queue) | integrations | 0.78 | Queue storage trigger/binding reference normally lists binding configuration properties (e.g., connection, queueName, data types) and behavior details, which are concrete integration parameters unique to Azure Functions. |
+| [Package management](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node) | integrations | 0.78 | Developer reference pages for a specific language and SDK typically include product-specific code patterns, binding configuration schemas, trigger/parameter names, and runtime behaviors that go beyond generic knowledge. This Node.js reference is likely to document @azure/functions programming model details (e.g., function.json binding properties, trigger-specific attributes, context object structure, supported configuration values) that are unique to Azure Functions and not fully captured in general training data, fitting the integrations & coding patterns sub-skill. |
 | [PowerShell](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-powershell) | configuration | 0.78 | PowerShell developer reference pages for Azure Functions typically include detailed, product-specific configuration such as function.json schema, binding names and types, supported trigger/ binding parameters, environment variables, and host/runtime settings. These are expressed as specific parameter names, allowed values, and code patterns unique to Azure Functions PowerShell, which fits the configuration sub-skill definition. |
 | [Quota information](https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale) | decision-making | 0.78 | The page compares Azure Functions hosting plans (Consumption, Flex Consumption, Premium, Dedicated) and how they scale. It provides plan-specific capabilities and constraints, and helps users decide which plan to use and when to migrate (e.g., from legacy Consumption to Flex Consumption). While the summary is high-level, the full article typically includes comparison tables, criteria, and trade-offs for different scenarios, which aligns with the decision-making sub-skill. |
 | [Register binding extensions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-register) | configuration | 0.78 | Page describes how to register non-native binding extensions for Azure Functions, including product-specific configuration patterns (e.g., extension bundles vs. NuGet packages, where and how to declare bindings). This is concrete, implementation-specific configuration knowledge that goes beyond generic concepts and is unlikely to be fully known from training. |
 | [Reliable event processing](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reliable-event-processing) | best-practices | 0.78 | The article focuses on concrete, product-specific guidance for using Azure Functions with Event Hubs triggers: how to manage checkpoints to avoid event loss, error-handling strategies, and circuit breaker patterns tailored to Functions/Event Hubs behavior. These are actionable DO/DON'T recommendations and patterns specific to this integration, going beyond generic event-processing theory. |
+| [Storage considerations](https://learn.microsoft.com/en-us/azure/azure-functions/storage-considerations) | configuration | 0.78 | The page describes product-specific storage requirements for Azure Functions, including how the default storage account is used by different services and how guidance changes by hosting plan. This is configuration-focused expert knowledge about required storage setup and behavior that isn't just conceptual and is specific to Azure Functions. |
 | [Store output](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-openai-embeddingsstore-output) | integrations | 0.78 | Output binding reference pages for Azure Functions generally document the exact configuration schema, binding properties, and parameter names needed to connect to a semantic document store via the Azure OpenAI embeddings store output binding. These product-specific integration and configuration details (binding settings, function.json fields, constraints) are not generic knowledge and therefore count as expert integration knowledge. |
 | [Trigger](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cosmosdb-v2-trigger) | configuration | 0.78 | Binding reference pages for Azure Functions triggers typically include detailed configuration tables (e.g., connection, leaseCollectionName, maxItemsPerInvocation, preferredLocations) with allowed values, defaults, and behavior notes specific to the Cosmos DB trigger and Functions runtime versions. These are product-specific settings that go beyond generic knowledge and match the configuration sub-skill criteria. |
 | [Work with OpenTelemetry](https://learn.microsoft.com/en-us/azure/azure-functions/opentelemetry-howto) | configuration | 0.78 | How-to article focused on configuring Azure Functions to emit logs and traces via OpenTelemetry. Likely includes product-specific settings (e.g., host.json/app settings, exporter configuration, connection strings, environment variables) and concrete configuration patterns unique to Azure Functions + OpenTelemetry, which qualify as configuration expert knowledge rather than generic concepts. |
@@ -299,7 +243,7 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | [Premium plan](https://learn.microsoft.com/en-us/azure/azure-functions/functions-premium-plan) | configuration | 0.72 | Page describes Premium (ElasticPremium/EP SKUs) hosting details and configuration options such as virtual network integration, cold-start behavior, and execution duration specifics for Azure Functions. These are product-specific configuration details and plan/SKU behaviors that go beyond generic knowledge, fitting the configuration sub-skill best. |
 | [Trigger](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-storage-queue-trigger) | integrations | 0.72 | Queue trigger binding docs typically include binding configuration tables (e.g., queueName, connection, maxDequeueCount, visibilityTimeout) with allowed values/defaults and sometimes scale-related settings. These are product-specific integration parameters that qualify as expert knowledge under integrations. |
 | [Handle binding errors](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-error-pages) | troubleshooting | 0.71 | Same page as index 3; provides binding-specific retry behaviors and links to detailed error pages, which are expert troubleshooting and behavior details unique to Azure Functions. |
-| [AI-enabled functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-ai-enabled-apps) | decision-making | 0.70 | Compares multiple AI integration options (hosted skills, MCP tools, agentic workflows, Foundry agents, AI frameworks) with a selection table to help decide which approach to use based on how work starts and how components consume it; this is product-specific decision guidance beyond generic knowledge. |
+| [AI-enabled functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-ai-enabled-apps) | decision-making | 0.70 | Surveys and compares multiple AI-related integration options (hosted skills, MCP tools, agentic workflows, Foundry agents, frameworks) and includes a table to choose an integration based on how work starts and is consumed, which is product-specific decision guidance. |
 | [API Management integration (portal)](https://learn.microsoft.com/en-us/azure/azure-functions/functions-openapi-definition) | integrations | 0.70 | Shows how to integrate Functions with API Management to generate OpenAPI definitions, including configuration of integration and definition generation, which are product-specific integration patterns. |
 | [AZF0001](https://learn.microsoft.com/en-us/azure/azure-functions/errors-diagnostics/sdk-rules/azf0001) | best-practices | 0.70 | Code analysis rule provides a concrete DO/DON'T pattern (avoid async void) with Functions-specific implications, representing product-specific best practice. |
 | [Aspire integration](https://learn.microsoft.com/en-us/azure/azure-functions/aspire-integration) | integrations | 0.70 | Aspire integration content is inherently about wiring Azure Functions into an Aspire AppHost, with product-specific configuration, APIs, and orchestration patterns; this fits integrations & coding patterns and likely contains details not broadly known from training. |
@@ -323,11 +267,10 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | [Deployment slots](https://learn.microsoft.com/en-us/azure/azure-functions/functions-deployment-slots) | deployment | 0.70 | Explains deployment slots availability per hosting option and how they are used for staging and production swaps; includes plan-dependent slot counts and behaviors, which are deployment-specific constraints. |
 | [Designing for identical input](https://learn.microsoft.com/en-us/azure/azure-functions/functions-idempotent) | best-practices | 0.70 | Guidance on building idempotent Functions with product-specific patterns for handling duplicate messages/events; actionable best practices beyond generic theory. |
 | [Developer guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-developer-guide) | configuration | 0.70 | Developer guide for hosted skills likely includes YAML front matter fields, host.json settings, model access configuration, and tool binding details specific to Azure Functions hosted skills. These are product-specific configuration parameters and file structures that qualify as expert configuration knowledge. |
-| [Developer reference guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node) | best-practices | 0.70 | Developer reference for @azure/functions with programming models, triggers, bindings, and best practices. Contains product-specific code patterns, configuration options, and gotchas unique to Node.js Functions. |
 | [Encrypt site data](https://learn.microsoft.com/en-us/azure/azure-functions/configure-encrypt-at-rest-using-cmk) | security | 0.70 | Describes using Azure Storage and Key Vault to encrypt application data when running from a deployment package, which is a product-specific security configuration scenario. |
 | [Execution mode comparison](https://learn.microsoft.com/en-us/azure/azure-functions/dotnet-isolated-in-process-differences) | decision-making | 0.70 | Compares two execution models with feature and behavior differences, including support timelines (end-of-support date) and migration guidance. This is product-specific decision content on which model to use. |
 | [Extension bundles](https://learn.microsoft.com/en-us/azure/azure-functions/extension-bundles) | configuration | 0.70 | Extension bundles article typically includes bundle IDs, version ranges, and host.json configuration schema that are concrete parameters and defaults unique to Azure Functions. |
-| [Flex Consumption plan](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan) | decision-making | 0.70 | Hosting plan overview with recommendations and trade-offs versus other plans; likely includes guidance on when to choose Flex Consumption, with plan capabilities and constraints relevant to decision-making. |
+| [Flex Consumption plan](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan) | decision-making | 0.70 | A hosting plan reference for Flex Consumption is likely to include concrete guidance on when to choose this plan versus other Azure Functions plans, with details such as memory size options, scale-out characteristics, networking capabilities, and possibly cost/behavior trade-offs. These specifics help with tier/plan selection and capacity planning, matching the decision-making sub-skill. The summary mentions instance memory size selection and scale features, indicating plan-specific technical criteria rather than just marketing. |
 | [Functions 1.x (legacy)](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cosmosdb) | integrations | 0.70 | Legacy binding reference for Functions v1, including version-specific behavior and configuration for Cosmos DB triggers/bindings. These integration details (binding attributes, JSON config, limitations) are specialized and version-specific, fitting integrations. |
 | [Functions in Kubernetes](https://learn.microsoft.com/en-us/azure/azure-functions/functions-kubernetes-keda) | deployment | 0.70 | Describes running Functions on Kubernetes with KEDA, including event-driven autoscaling behavior and support model, which are specific deployment patterns for this product. |
 | [Go](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-go) | integrations | 0.70 | Language-specific developer reference pages for Azure Functions typically include binding attribute names, trigger configuration schemas, supported parameter types, and SDK-specific patterns that are unique to the Go worker and not broadly known. These are concrete integration and coding patterns rather than just conceptual guidance. |
@@ -343,10 +286,9 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | [Local runtime/tools (func.exe)](https://learn.microsoft.com/en-us/azure/azure-functions/functions-core-tools-reference) | configuration | 0.70 | A tools reference page for func/Core Tools typically includes detailed command options, flags, environment variables, and configuration parameters with defaults and constraints, which qualify as product-specific configuration expert knowledge. |
 | [Manage a function app](https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-azure-function-app-settings) | configuration | 0.70 | Page explains detailed function app settings (connection strings, environment variables, app-level behaviors) that control execution context and scaling. These are product-specific configuration options and patterns beyond generic knowledge. |
 | [Manage on-premises resources](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hybrid-powershell) | integrations | 0.70 | Describes configuring Hybrid Connections in Azure Relay for PowerShell functions to manage on-prem resources, involving specific integration configuration steps. |
-| [Managing dependencies](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node) | configuration | 0.70 | Duplicate of the Node.js developer reference; same product-specific configuration and binding details apply. |
 | [Memory profiling](https://learn.microsoft.com/en-us/azure/azure-functions/python-memory-profiler-reference) | best-practices | 0.70 | Provides step-by-step use of memory-profiler with Functions, including configuration and usage patterns specific to this environment, which are actionable performance best practices. |
 | [Migrate Consumption plan apps to Flex Consumption](https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-plan-consumption-to-flex) | deployment | 0.70 | Focused on migrating apps between hosting plans, including Linux retirement dates and plan-specific constraints. Migration guidance between Consumption and Flex plans is product-specific deployment knowledge, likely including requirements and constraints unique to these plans. |
-| [Migrate from AWS Lambda](https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-aws-lambda-to-azure-functions) | decision-making | 0.70 | Explicit migration guidance and comparison between AWS Lambda and Azure Functions; will include trade-offs, mapping of features, and scenario-based recommendations for migration decisions. |
+| [Migrate from AWS Lambda](https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-aws-lambda-to-azure-functions) | decision-making | 0.70 | The page provides migration guidance and comparisons between AWS Lambda and Azure Functions, including product-specific considerations and recommendations for how to move workloads and optimize them on Azure. This goes beyond generic concepts and helps with concrete technology selection and migration decisions, fitting the decision-making sub-skill. |
 | [Migrate v1.x to v4.x](https://learn.microsoft.com/en-us/azure/azure-functions/migrate-version-1-version-4) | decision-making | 0.70 | Detailed migration path from v1.x to v4.x with language-specific considerations and required changes; supports upgrade decisions and planning. |
 | [Migrate v3.x to v4.x](https://learn.microsoft.com/en-us/azure/azure-functions/migrate-version-3-version-4) | decision-making | 0.70 | Runtime-version migration guidance with concrete steps, compatibility notes, and likely configuration changes; helps decide and plan upgrade paths between versions. |
 | [Networking FAQ](https://learn.microsoft.com/en-us/azure/azure-functions/functions-networking-faq) | troubleshooting | 0.70 | FAQ is organized around specific networking symptoms and scenarios (for example, Functions not reaching storage, private endpoint access issues, VNet integration behavior) and provides product-specific causes and resolutions. It maps concrete problems to Azure Functions networking features and required configurations, which is troubleshooting-style expert knowledge rather than generic concepts. |
@@ -361,7 +303,6 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-documentdb) | integrations | 0.70 | Binding overview with trigger/input/output behavior and considerations for the DocumentDB extension; product-specific integration details. |
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-event-grid) | integrations | 0.70 | Event Grid bindings reference content describes trigger/output binding properties, event schema handling, and configuration parameters (topic endpoint, key, event types). These are specific integration settings and patterns for Azure Functions, which aligns with the integrations sub-skill. |
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-http-webhook) | integrations | 0.70 | HTTP trigger/binding reference pages define binding properties (methods, authLevel, route templates) and response configuration, which are specific integration and configuration parameters for Azure Functions HTTP endpoints, aligning with the integrations sub-skill. |
-| [Package management](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node) | configuration | 0.70 | Developer reference for Node.js Functions with programming models, triggers, bindings, and best practices. Likely includes detailed binding configuration, parameter names, and allowed values that are product-specific. |
 | [Preactions in Start/Stop VMs](https://learn.microsoft.com/en-us/azure/azure-functions/start-stop-v2/actions) | integrations | 0.70 | Shows how to integrate Logic Apps pre-actions via HTTP triggers into Start/Stop schedules, including specific Logic Apps Designer configuration and request parameters. |
 | [Project diagnostics](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-doctor) | troubleshooting | 0.70 | Doctor skill checks code, configuration, packaging, and supply-chain risks; documentation will describe specific checks and how they surface issues in local workspaces. |
 | [Publish](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-dapr-output-publish) | integrations | 0.70 | The Dapr Publish output binding page describes how to configure topic, pub/sub component, and binding attributes in Azure Functions. These are specific integration settings and coding patterns, not generic pub/sub concepts. |
@@ -387,7 +328,6 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | [Set the runtime version](https://learn.microsoft.com/en-us/azure/azure-functions/set-runtime-version) | configuration | 0.70 | Explains how to target or pin specific Azure Functions runtime versions via configuration settings, including supported major versions and app configuration parameters. |
 | [State](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-dapr-input-state) | integrations | 0.70 | The Dapr State input binding page will list binding configuration properties (store name, key, data type) and attribute usage in Azure Functions, which are detailed integration settings unique to this product combination. |
 | [State](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-dapr-output-state) | integrations | 0.70 | The Dapr State output binding page explains how to configure and use the output binding, including binding properties (store, key, consistency options) and function signatures. These are product-specific integration and configuration patterns. |
-| [Storage considerations](https://learn.microsoft.com/en-us/azure/azure-functions/storage-considerations) | decision-making | 0.70 | Storage considerations article for Azure Functions that explains how different hosting plans use Azure Storage, with plan-specific guidance and constraints for the default storage account and encryption; this is concrete, product-specific configuration and planning guidance. |
 | [Timer](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer) | configuration | 0.70 | Timer trigger reference includes CRON expression formats, schedule configuration details, and binding-specific settings unique to Azure Functions, which are product-specific configuration parameters rather than generic concepts. |
 | [Tool trigger](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-mcp-tool-trigger) | integrations | 0.70 | MCP tool trigger docs typically include Azure Functions–specific trigger/attribute names, binding configuration parameters, and request/response schemas unique to the MCP integration. These are concrete integration details (parameter names, expected values, wiring patterns) that go beyond generic knowledge and fit the integrations & coding patterns category. |
 | [Topic](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-dapr-trigger-topic) | integrations | 0.70 | Dapr topic trigger documentation describes how to bind Functions to pub/sub topics, including trigger attributes, topic names, and configuration fields. These are specific integration parameters and patterns, not just conceptual guidance. |
@@ -417,6 +357,7 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | [Common references](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-common) | configuration | 0.65 | Common reference skill supplies runtime, language, trigger, and binding context; likely includes structured reference data and parameters used by other skills. |
 | [Custom handlers](https://learn.microsoft.com/en-us/azure/azure-functions/functions-custom-handlers) | integrations | 0.65 | Custom handler documentation typically contains HTTP contract details, required configuration fields in host.json/functions.json, and handler process settings that are specific to Azure Functions. These are product-specific integration patterns and configuration parameters beyond generic concepts. |
 | [Develop and debug locally](https://learn.microsoft.com/en-us/azure/azure-functions/functions-develop-local) | configuration | 0.65 | Contains product-specific local runtime configuration details (Core Tools/CLI versions, host.json/local.settings.json usage, storage and emulator settings) that go beyond generic knowledge and enumerate concrete parameters and behaviors. |
+| [Developer reference guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node) | best-practices | 0.65 | Language-specific developer reference for JavaScript/TypeScript with @azure/functions, including programming model details and best practices that are unique to Azure Functions Node.js, such as versioning constraints (v3 vs v4) and product-specific coding guidance. |
 | [HTTP streams (TypeScript/JavaScript)](https://learn.microsoft.com/en-us/azure/azure-functions/node-http-stream) | integrations | 0.65 | Describes how to enable and use HTTP streaming in Node.js Azure Functions, including configuration and code patterns for streaming large data and OpenAI responses, which are product- and runtime-specific integration patterns. |
 | [Health status](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-health-status) | configuration | 0.65 | Health-status skill aggregates metrics, telemetry, Resource Health, and activity; documentation will specify which signals, APIs, and configuration are used to assess health. |
 | [Hosted-skills migration](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-hosted-skills-migrate) | decision-making | 0.65 | Hosted-skills-migrate skill converts local automation into hosted skills; documentation will guide when and how to migrate, including constraints and supported scenarios. |
@@ -472,6 +413,7 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | [Feedback](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-feedback) | 0.40 | Feedback skill turns findings into GitHub issues/PRs; mostly workflow/UX description rather than deep product configuration, limits, or troubleshooting content. |
 | [Help](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-help) | 0.40 | Help skill is a meta-discovery tool to choose other skills; content is primarily navigational and descriptive, not deep technical reference. |
 | [Hosted Skill bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-bindings) | 0.40 | Explains Hosted Skill bindings usage from Python; likely a usage guide without detailed config parameter tables, limits, or error-code-based troubleshooting. |
+| [Hosted skills](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills) | 0.40 | Explains what hosted skills are and basic behavior; summary does not show detailed configuration tables, limits, or troubleshooting content. |
 | [Isolated worker model](https://learn.microsoft.com/en-us/azure/azure-functions/dotnet-isolated-process-guide) | 0.40 | Introductory guide to .NET isolated worker model; mostly conceptual overview and links to other content, without detailed configuration tables or limits in the summary. |
 | [Managed connectors](https://learn.microsoft.com/en-us/azure/azure-functions/functions-connectors-overview) | 0.40 | Overview of managed connectors and how Functions integrates with Azure Connector Namespace; primarily conceptual integration description without detailed configuration tables or limits. |
 | [Manually run a non HTTP-triggered function](https://learn.microsoft.com/en-us/azure/azure-functions/functions-manually-run-non-http) | 0.40 | Shows how to manually invoke non-HTTP triggers via HTTP; largely procedural without detailed config tables, limits, or error mappings. |
@@ -482,7 +424,6 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | [Quickstart: Quarkus](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-first-quarkus) | 0.40 | Quarkus + Azure Functions tutorial; while it uses Quarkus Funqy, the summary suggests a basic walkthrough rather than detailed configuration tables or limits. |
 | [Quickstart: Visual Studio](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-your-first-function-visual-studio) | 0.40 | Visual Studio quickstart for C# isolated worker functions; focuses on basic creation and publishing, not on detailed isolated-worker configuration or error diagnostics. |
 | [Runtime v1.x legacy reference](https://learn.microsoft.com/en-us/azure/azure-functions/functions-runtime-1x-legacy) | 0.40 | Legacy runtime overview preserving historical information and links; likely conceptual and archival rather than containing current configuration tables, limits, or troubleshooting matrices needed for expert skill classification. |
-| [Triggers and bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings) | 0.40 | High-level conceptual overview of triggers and bindings; explains what they are but not detailed binding configuration tables, limits, or error codes. |
 | [Tutorial: OpenTelemetry distributed tracing](https://learn.microsoft.com/en-us/azure/azure-functions/monitor-functions-opentelemetry-distributed-tracing) | 0.40 | Tutorial-style OpenTelemetry tracing walkthrough; likely shows example configuration but not organized reference tables of parameters, limits, or product-specific troubleshooting mappings. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/azure-functions/functions-integrate-storage-queue-output-binding) | 0.30 | Tutorial-style integration of Storage queue output binding; mostly step-by-step usage without detailed binding parameter tables or product-specific constraints. |
 | [Developer guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference) | 0.30 | Described as general guidance and conceptual reference across all languages; likely high-level concepts rather than detailed limits, configs, or error mappings. |
@@ -513,9 +454,9 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | [Get started](https://learn.microsoft.com/en-us/azure/azure-functions/functions-get-started) | 0.20 | High-level getting-started/navigation page that routes to other content; no specific limits, configs, error codes, or product-unique patterns. |
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-connector) | 0.20 | From the summary, this is primarily an overview of the Connector Extension for Azure Functions, explaining what it is and what services it can connect to. It doesn’t show specific configuration tables, parameter defaults, or SDK/API details; it’s mostly conceptual and descriptive, so it doesn’t meet the expert-knowledge criteria for any sub-skill type. |
 | [Setup](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-setup) | 0.20 | Appears to be a conceptual/overview page for the azure-functions-setup skill, describing purpose and preview status rather than listing concrete configuration parameters, limits, or troubleshooting details. |
+| [Triggers and bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings) | 0.20 | Describes high-level concepts of triggers and bindings; summary does not indicate detailed configuration tables, limits, or error-based troubleshooting. |
 | [Tutorial: Image classification with PyTorch](https://learn.microsoft.com/en-us/azure/azure-functions/machine-learning-pytorch) | 0.20 | Local PyTorch deployment tutorial; focuses on example model usage, not on Azure-specific limits, configuration matrices, or error-code mappings. |
 | [Tutorial: Machine learning with TensorFlow](https://learn.microsoft.com/en-us/azure/azure-functions/functions-machine-learning-tensorflow) | 0.20 | Local tutorial using TensorFlow with Azure Functions; generic ML + Functions pattern without product-specific limits, config tables, or troubleshooting details. |
 | [Update](https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-update) | 0.20 | Describes the azure-functions-update skill at a high level (guides migrations) without visible detailed migration matrices, configuration values, or error-resolution mappings. |
-| [What are hosted skills?](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills) | 0.20 | High-level introduction to Azure Functions hosted skills and agent.md; summary suggests conceptual overview and getting-started guidance without specific limits, configs, error codes, or decision matrices. |
-| [Functions overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview) | 0.10 | High-level overview of Azure Functions; describes what the service is and general concepts without specific limits, configuration tables, error codes, or product-specific best-practice details. |
-| [Scenarios](https://learn.microsoft.com/en-us/azure/azure-functions/functions-scenarios) | 0.10 | Scenario listing for Azure Functions that describes common use cases; does not include numeric limits, configuration parameters, or detailed troubleshooting or decision matrices. |
+| [Functions overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview) | 0.10 | High-level Azure Functions overview without specific limits, configs, error codes, or decision matrices. |
+| [Scenarios](https://learn.microsoft.com/en-us/azure/azure-functions/functions-scenarios) | 0.10 | Scenario descriptions for Azure Functions usage; no product-specific numeric limits, configs, or troubleshooting details. |

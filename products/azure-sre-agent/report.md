@@ -52,9 +52,9 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Service Hea
 - **Unclassified**: 52
 
 ### Incremental Update
-- **New Pages**: 4
-- **Updated Pages**: 13
-- **Unchanged**: 111
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 128
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sre-agent/azure-sre-agent.csv`
 
@@ -74,42 +74,6 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Service Hea
 | *(Unclassified)* | 52 | 40.6% |
 
 ## Changes
-
-### New Pages
-
-- [Chat in Teams (preview)](https://learn.microsoft.com/en-us/azure/sre-agent/teams-integration)
-- [Set up Teams integration (preview)](https://learn.microsoft.com/en-us/azure/sre-agent/set-up-teams-integration)
-- [Set up Microsoft Entra Agent ID (preview)](https://learn.microsoft.com/en-us/azure/sre-agent/set-up-entra-agent-id)
-- [Start with the SRE Azure CLI extension](https://learn.microsoft.com/en-us/azure/sre-agent/get-started-cli)
-
-### Updated Pages
-
-- [Data privacy and residency](https://learn.microsoft.com/en-us/azure/sre-agent/data-privacy)
-  - Updated: 2026-10-13T05:17:00.000Z → 2026-11-17T20:56:00.000Z
-- [Send notifications](https://learn.microsoft.com/en-us/azure/sre-agent/send-notifications)
-  - Updated: 2026-10-28T08:00:00.000Z → 2026-11-13T08:00:00.000Z
-- [Set up Teams connector](https://learn.microsoft.com/en-us/azure/sre-agent/set-up-teams-connector)
-  - Updated: 2026-10-28T08:00:00.000Z → 2026-11-10T08:00:00.000Z
-- [Manage permissions](https://learn.microsoft.com/en-us/azure/sre-agent/manage-permissions)
-  - Updated: 2026-10-29T22:11:00.000Z → 2026-11-17T20:56:00.000Z
-- [Connect a notification or work-tracking service](https://learn.microsoft.com/en-us/azure/sre-agent/connect-notification-service)
-  - Updated: 2026-10-28T08:00:00.000Z → 2026-11-09T08:00:00.000Z
-- [Create and set up](https://learn.microsoft.com/en-us/azure/sre-agent/create-and-set-up)
-  - Updated: 2026-08-25T22:15:00.000Z → 2026-11-17T20:56:00.000Z
-- [Complete setup](https://learn.microsoft.com/en-us/azure/sre-agent/complete-setup)
-  - Updated: 2026-09-25T22:14:00.000Z → 2026-11-17T20:56:00.000Z
-- [User roles and permissions](https://learn.microsoft.com/en-us/azure/sre-agent/user-roles)
-  - Updated: 2026-08-25T02:03:00.000Z → 2026-11-17T20:56:00.000Z
-- [Agent permissions](https://learn.microsoft.com/en-us/azure/sre-agent/permissions)
-  - Updated: 2026-03-27T15:55:00.000Z → 2026-11-17T20:56:00.000Z
-- [Agent identity](https://learn.microsoft.com/en-us/azure/sre-agent/agent-identity)
-  - Updated: 2026-10-28T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [Connectors](https://learn.microsoft.com/en-us/azure/sre-agent/connectors)
-  - Updated: 2026-10-28T08:00:00.000Z → 2026-11-13T08:00:00.000Z
-- [Subagents](https://learn.microsoft.com/en-us/azure/sre-agent/sub-agents)
-  - Updated: 2026-03-27T15:55:00.000Z → 2026-11-17T20:56:00.000Z
-- [Threads](https://learn.microsoft.com/en-us/azure/sre-agent/threads)
-  - Updated: 2026-10-30T22:14:00.000Z → 2026-11-13T08:00:00.000Z
 
 ## Classified Pages
 

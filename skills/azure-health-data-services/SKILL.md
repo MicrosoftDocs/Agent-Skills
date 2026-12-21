@@ -1,9 +1,9 @@
 ---
 name: azure-health-data-services
-description: Expert knowledge for Azure Health Data Services development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using FHIR/DICOM APIs, bulk import/export, de-identification, Synapse integration, or SMART on FHIR, and other Azure Health Data Services related development tasks. Not for Azure Health Bot (use azure-health-bot), Azure Data Manager for Agriculture (use azure-data-manager-for-agri), Azure Energy Data Services (use azure-energy-data-services).
+description: Expert knowledge for Azure Health Data Services development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using FHIR/DICOM APIs, bulk import/export, de-identification, event workflows, or Synapse/Data Lake integrations, and other Azure Health Data Services related development tasks. Not for Azure Health Bot (use azure-health-bot), Azure Data Manager for Agriculture (use azure-data-manager-for-agri), Azure Energy Data Services (use azure-energy-data-services).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Health Data Services Skill
@@ -29,9 +29,9 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L55-L60 | Guidance for planning and executing migrations from Azure API for FHIR to Azure Health Data Services, including architecture, data, and operational considerations. |
 | Architecture & Design Patterns | L61-L68 | BCDR planning, reliable de-identification deployments, and reference architectures for integrating DICOM service with Azure Data Lake and digital pathology workflows. |
 | Limits & Quotas | L69-L77 | Autoscaling, capacity, DR behavior, deprecation impacts, de-identification language/locale support, and DICOM service requirements, quotas, and limits. |
-| Security | L78-L118 | Configuring auth, RBAC, policies, keys, network/Private Link, SMART on FHIR, and client/identity setup for secure access to FHIR, DICOM, and de-identification in Azure Health Data Services. |
-| Configuration | L119-L167 | Configuring Azure FHIR and DICOM services: CORS, logging, storage, bulk import/export, de-identification, profiles, search, history, events, and interoperability operations (CARIN, Da Vinci, etc.). |
-| Integrations & Coding Patterns | L168-L204 | Patterns and code samples for calling FHIR/DICOM APIs, bulk import/export, search and updates, de-identification, event workflows, and integrating with Synapse, Logic Apps, and other Azure services. |
+| Security | L78-L118 | Configuring auth, RBAC, keys, policies, network/Private Link, SMART on FHIR, and Entra/identity setup for secure access to FHIR, DICOM, and de-identification services. |
+| Configuration | L119-L166 | Configuring Azure FHIR/DICOM services: CORS, logging, profiles, search, history, bulk import/export, de-identification, CARIN/Da Vinci tests, and event/audit settings. |
+| Integrations & Coding Patterns | L167-L204 | Patterns and examples for calling FHIR/DICOM APIs, bulk import/export, search and update, de-identification, event workflows, and integrating with tools like Synapse, Data Lake, Logic Apps, and SDKs. |
 | Deployment | L205-L221 | Deploying and moving FHIR, DICOM, de-identification services and workspaces using ARM, Bicep, portal, CLI, PowerShell, plus checking regional availability. |
 
 ### Troubleshooting
@@ -110,7 +110,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure customer-managed keys for FHIR encryption | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/configure-customer-managed-keys |
 | Configure secure FHIR export to Azure Storage | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/configure-export-data |
 | Configure multiple identity providers for FHIR service | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/configure-identity-providers |
-| Configure SMART on FHIR security for AHDS FHIR | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/smart-on-fhir |
+| Configure SMART on FHIR security in Azure Health Data Services | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/smart-on-fhir |
 | Obtain access tokens for FHIR and DICOM services | https://learn.microsoft.com/en-us/azure/healthcare-apis/get-access-token |
 | Configure network access security for Health Data Services | https://learn.microsoft.com/en-us/azure/healthcare-apis/network-access-security |
 | Register Entra client app for Azure Health Data Services | https://learn.microsoft.com/en-us/azure/healthcare-apis/register-application |
@@ -152,12 +152,11 @@ This skill requires **network access** to fetch documentation content:
 | Configure FHIR $import storage and permissions | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/configure-import-data |
 | Configure $convert-data templates in Azure FHIR | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/convert-data-configuration |
 | Configure de-identified FHIR data export | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/deidentified-export |
-| Run bulk $export operations on FHIR data | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/export-data |
 | Use $docref to fetch patient DocumentReferences | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-docref |
 | Use $expand to resolve FHIR ValueSets | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-expand |
 | Configure and query FHIR diagnostic logs | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-service-diagnostic-logs |
 | Configure FHIR versioning policy and history retention | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-versioning-policy-and-history-management |
-| Define and manage custom FHIR search parameters | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/how-to-do-custom-search |
+| Define and manage custom FHIR search parameters in Azure | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/how-to-do-custom-search |
 | Use Patient-everything operation in FHIR service | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/patient-everything |
 | Use $purge-history to delete FHIR resource history | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/purge-history |
 | Configure selectable search parameters in Azure FHIR | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/selectable-search-parameters |
@@ -195,9 +194,10 @@ This skill requires **network access** to fetch documentation content:
 | Set up Azure FHIR for Da Vinci Drug Formulary | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/davinci-drug-formulary-tutorial |
 | Configure Azure FHIR for Da Vinci PDex compliance | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/davinci-pdex-tutorial |
 | Implement Da Vinci Plan Net on Azure FHIR | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/davinci-plan-net |
+| Use FHIR bulk $export with Azure Data Lake Storage | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/export-data |
 | Use FHIR bulk delete operations in Azure Health Data Services | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-bulk-delete |
 | Use $bulk-update for FHIR data at scale | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/fhir-bulk-update |
-| Import NDJSON FHIR data into Azure Health Data Services | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/import-data |
+| High-throughput FHIR data import into Azure FHIR service | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/import-data |
 | Use FHIR search examples in Azure Health Data Services | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/search-samples |
 | Access Azure Health Data Services APIs with cURL | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/using-curl |
 | Access Azure Health Data Services using VS Code REST Client | https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/using-rest-client |

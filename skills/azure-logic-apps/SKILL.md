@@ -1,9 +1,9 @@
 ---
 name: azure-logic-apps
-description: Expert knowledge for Azure Logic Apps development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Logic Apps with SAP/B2B EDI, Azure/OpenAI, private endpoints, DevOps deployments, or DR designs, and other Azure Logic Apps related development tasks. Not for Azure Functions (use azure-functions), Azure App Service (use azure-app-service), Azure Service Bus (use azure-service-bus), Azure Event Grid (use azure-event-grid).
+description: Expert knowledge for Azure Logic Apps development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building B2B/EDI flows, Service Bus/SQL integrations, private endpoint-secured workflows, or BizTalk migrations, and other Azure Logic Apps related development tasks. Not for Azure Functions (use azure-functions), Azure App Service (use azure-app-service), Azure Service Bus (use azure-service-bus), Azure Event Grid (use azure-event-grid).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Logic Apps Skill
@@ -25,14 +25,14 @@ This skill requires **network access** to fetch documentation content:
 | Category | Lines | Description |
 |----------|-------|-------------|
 | Troubleshooting | L37-L52 | Diagnosing and fixing Logic Apps failures, throttling, and test errors, plus B2B (EDIFACT/X12) acknowledgment codes, metrics, alerts, and error-handling patterns. |
-| Best Practices | L53-L59 | Best practices for Logic Apps: error/exception handling patterns, using control functions and rulesets efficiently, advanced rule operations, and handling non‑Unicode text encodings. |
-| Decision Making | L60-L71 | Guidance on when and how to use Logic Apps vs other platforms, choose Standard vs Consumption, estimate and manage costs, and plan BizTalk/Power Automate migrations and B2B disaster recovery. |
-| Architecture & Design Patterns | L72-L84 | Patterns and architectures for Logic Apps: batching, API calling, DR/multi-region design, ordered messaging, rules engine behavior, and multi-agent/prompt-chaining workflows. |
-| Limits & Quotas | L85-L93 | Limits, quotas, and workarounds for Logic Apps: message size and chunking, pagination, SQL result size/timeouts, inline JavaScript limits, and full platform limit/config references. |
-| Security | L94-L110 | Securing Logic Apps: identities, auth (OAuth, Entra, Easy Auth), private endpoints/storage, certificates, cross-tenant/connector blocking, Defender for Cloud, and Azure Policy governance. |
-| Configuration | L111-L147 | Configuring Logic Apps behavior: schedules, connections, telemetry, B2B/EDI settings, workflow JSON, branching/scopes, storage, redundancy, monitoring, and local code/function execution. |
-| Integrations & Coding Patterns | L148-L255 | Patterns and SDKs for integrating Logic Apps with AI agents, Azure/OpenAI, SAP, IBM, storage, messaging, B2B/EDI, and for building, testing, and coding workflows in C#/Python. |
-| Deployment | L256-L275 | Deploying Logic Apps (Standard & Consumption) with DevOps, ARM/Bicep, VS Code, migration tools, deployment slots, and hybrid infrastructure across regions/subscriptions. |
+| Best Practices | L53-L60 | Best practices for Logic Apps workflows: validating migrated flows, optimizing rules with control functions, advanced ruleset operations, and handling non‑Unicode text encodings. |
+| Decision Making | L61-L74 | Guidance on when and how to use Logic Apps vs other platforms, cost planning, disaster recovery, and migration from BizTalk Server or Power Automate, including use of the Migration Agent. |
+| Architecture & Design Patterns | L75-L95 | Patterns for architecting Logic Apps: resource replication, DR, rules engine, and advanced Service Bus/API designs (batching, ordering, scaling, long-running and agent-loop workflows). |
+| Limits & Quotas | L96-L104 | Limits, quotas, and workarounds for Logic Apps: message size and chunking, pagination, SQL result size/timeouts, inline JavaScript limits, and full platform limit/config references. |
+| Security | L105-L121 | Securing Logic Apps: identities, auth (OAuth, Entra, Easy Auth), private endpoints/storage, certificates, cross-tenant/connector blocking, Defender for Cloud, and Azure Policy governance. |
+| Configuration | L122-L159 | Configuring Logic Apps behavior: triggers, connections, telemetry, B2B (EDI/AS2/X12), workflow JSON/schema, monitoring/logging, on-prem access, Service Bus/SQL, redundancy, and testing. |
+| Integrations & Coding Patterns | L160-L269 | Integrating Logic Apps with external systems, AI agents, storage, messaging, SAP/B2B, and databases, plus SDK-based workflow coding, custom connectors, XML/EDI transforms, and automated testing. |
+| Deployment | L270-L289 | Deploying Logic Apps (Standard & Consumption) using ARM/Bicep, DevOps/Deployment Center, migration tools, slots, and cross-subscription/region moves, including VS Code-based workflows. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -53,6 +53,7 @@ This skill requires **network access** to fetch documentation content:
 ### Best Practices
 | Topic | URL |
 |-------|-----|
+| Validate migrated Logic Apps workflows against source behavior | https://learn.microsoft.com/en-us/azure/logic-apps/migration/migration-agent-validation-stage |
 | Optimize Logic Apps rules with control functions | https://learn.microsoft.com/en-us/azure/logic-apps/rules-engine/add-rules-control-functions |
 | Perform advanced operations on Logic Apps rulesets | https://learn.microsoft.com/en-us/azure/logic-apps/rules-engine/perform-advanced-ruleset-tasks |
 | Handle non-Unicode encodings in Logic Apps workflows | https://learn.microsoft.com/en-us/azure/logic-apps/support-non-unicode-character-encoding |
@@ -61,10 +62,12 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Choose between Logic Apps Automation and other platforms | https://learn.microsoft.com/en-us/azure/logic-apps/automation/compare-automation-services |
-| Plan BizTalk to Azure Logic Apps migration with Migration Agent | https://learn.microsoft.com/en-us/azure/logic-apps/biztalk-server-migration-approaches |
+| Plan BizTalk Server to Logic Apps migration strategy | https://learn.microsoft.com/en-us/azure/logic-apps/biztalk-server-migration-approaches |
 | Decide when to migrate BizTalk Server to Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/biztalk-server-migration-overview |
 | Plan disaster recovery for Logic Apps B2B workloads | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-b2b-business-continuity |
 | Plan Logic Apps costs and pricing models | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-pricing |
+| Use Migration Agent discovery to catalog integration artifacts | https://learn.microsoft.com/en-us/azure/logic-apps/migration/migration-agent-discovery-stage |
+| Create migration plans with Logic Apps Migration Agent | https://learn.microsoft.com/en-us/azure/logic-apps/migration/migration-agent-planning-stage |
 | Plan and manage Azure Logic Apps costs | https://learn.microsoft.com/en-us/azure/logic-apps/plan-manage-costs |
 | Decide when to migrate Power Automate flows to Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/power-automate-migration |
 | Choose between Standard and Consumption Azure Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/single-tenant-overview-compare |
@@ -77,6 +80,14 @@ This skill requires **network access** to fetch documentation content:
 | Choose patterns to call web and REST APIs from Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-create-api-app |
 | Design multi-region disaster recovery for Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/multi-region-disaster-recovery |
 | Understand Logic Apps Rules Engine execution behavior | https://learn.microsoft.com/en-us/azure/logic-apps/rules-engine/rules-engine-optimization |
+| Choose Logic Apps patterns for Service Bus workloads | https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/overview |
+| Process Service Bus messages in parallel with Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-01-process-messages-parallel |
+| Pace Service Bus message release using Logic Apps Batch | https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-02-batch-trigger |
+| Limit concurrent Service Bus processing runs in Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-03-limit-concurrent-runs |
+| Handle large Service Bus messages with claim-check patterns | https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-04-large-messages |
+| Maintain strict per-key message order with Service Bus sessions | https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-05-strict-order |
+| Design Logic Apps for long-running Service Bus work and redelivery | https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/pattern-06-peek-lock-long-running |
+| Select scaling designs for Service Bus Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/scaling-standard |
 | Use sequential convoy pattern for ordered Service Bus messages | https://learn.microsoft.com/en-us/azure/logic-apps/send-related-messages-sequential-convoy |
 | Implement handoff agent loop patterns with shared context | https://learn.microsoft.com/en-us/azure/logic-apps/set-up-handoff-agent-workflow |
 | Implement prompt-chaining agent loop workflows in Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/set-up-prompt-chain-agent-workflow |
@@ -115,8 +126,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure recurring schedules for Logic Apps triggers | https://learn.microsoft.com/en-us/azure/logic-apps/concepts-schedule-automated-recurring-tasks-workflows |
 | Configure Logic Apps connections to on-premises data sources | https://learn.microsoft.com/en-us/azure/logic-apps/connect-on-premises-data-sources |
 | Create Kusto queries for Logic Apps monitoring data | https://learn.microsoft.com/en-us/azure/logic-apps/create-monitoring-tracking-queries |
-| Configure and run local .NET functions in Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/create-run-custom-code-functions |
-| Configure app and host settings for Standard Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/edit-app-settings-host-settings |
+| Configure app and host settings for Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/edit-app-settings-host-settings |
 | Configure enhanced telemetry for Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/enable-enhanced-telemetry-standard-workflows |
 | Install and configure on-premises data gateway for Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/install-on-premises-data-gateway-workflows |
 | Author and extend Logic Apps JSON workflow definitions | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-author-definitions |
@@ -131,13 +141,15 @@ This skill requires **network access** to fetch documentation content:
 | Add and manage schemas for Logic Apps workflows | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-schemas |
 | Configure X12 message settings in Logic Apps agreements | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-x12-message-settings |
 | Schema reference for Logic Apps triggers and actions | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-workflow-actions-triggers |
-| Extend Logic Apps Migration Agent with custom parsers | https://learn.microsoft.com/en-us/azure/logic-apps/migration/migration-agent-extend |
+| Convert integration artifacts into Logic Apps workflows | https://learn.microsoft.com/en-us/azure/logic-apps/migration/migration-agent-conversion-stage |
 | Reference for monitoring data and logs in Azure Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/monitor-logic-apps-reference |
 | Configure Azure Monitor logging for B2B Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/monitor-track-b2b-messages-consumption |
 | Configure B2B transaction monitoring in Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/monitor-track-b2b-transactions-standard |
 | Configure diagnostic logging for Logic Apps with Azure Monitor | https://learn.microsoft.com/en-us/azure/logic-apps/monitor-workflows-collect-diagnostic-data |
 | Configure Parse Document and Chunk Text actions in Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/parse-document-chunk-text |
 | Create Logic Apps via Azure CLI sample script | https://learn.microsoft.com/en-us/azure/logic-apps/sample-logic-apps-cli-script |
+| Configure Service Bus trigger listener settings in Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/service-bus-listener-settings |
+| Understand Service Bus triggers and settlement in Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/scalability-patterns/messaging-patterns/service-bus-triggers |
 | Configure SQL storage for hybrid Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/set-up-sql-database-storage-standard |
 | Configure zone redundancy for Azure Logic Apps workflows | https://learn.microsoft.com/en-us/azure/logic-apps/set-up-zone-redundancy-availability-zones |
 | Configure mock outputs for Azure Logic Apps testing | https://learn.microsoft.com/en-us/azure/logic-apps/testing-framework/test-logic-apps-mock-data-static-results |
@@ -190,12 +202,13 @@ This skill requires **network access** to fetch documentation content:
 | Configure Azure OpenAI prompt templates in Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/connectors/create-chat-completions-prompt-template |
 | Access Microsoft Dataverse from Logic Apps workflows | https://learn.microsoft.com/en-us/azure/logic-apps/connectors/dataverse |
 | Configure IBM Informix connector for Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/connectors/informix |
-| Integrate HL7 and MLLP with Azure Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/connectors/integrate-healthcare-systems |
+| Use HL7 and MLLP connectors in Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/connectors/integrate-healthcare-systems |
 | Configure SAP connectivity for Logic Apps workflows | https://learn.microsoft.com/en-us/azure/logic-apps/connectors/sap |
 | Build SAP integration workflows with Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/connectors/sap-create-example-scenario-workflows |
 | Generate SAP IDoc and BAPI schemas via Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/connectors/sap-generate-schemas-for-artifacts |
 | Build custom built-in connectors for Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/create-custom-built-in-connector-standard |
 | Expose Logic Apps as MCP servers for AI agents | https://learn.microsoft.com/en-us/azure/logic-apps/create-model-context-protocol-server-standard |
+| Create and run local .NET functions in Logic Apps Standard | https://learn.microsoft.com/en-us/azure/logic-apps/create-run-custom-code-functions |
 | Use Workflow Definition Language expression functions | https://learn.microsoft.com/en-us/azure/logic-apps/expression-functions-reference |
 | Host and call web or REST APIs from Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-custom-api-host-deploy-call |
 | Use data operation code samples in Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-data-operations-code-samples |
@@ -209,8 +222,9 @@ This skill requires **network access** to fetch documentation content:
 | Compose XML documents from JSON in Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-xml-compose |
 | Parse XML with schemas in Standard workflows | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-xml-parse |
 | Validate XML messages in B2B Logic Apps | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-enterprise-integration-xml-validation |
+| Extend Logic Apps Migration Agent with custom platform parsers | https://learn.microsoft.com/en-us/azure/logic-apps/migration/migration-agent-extend |
 | Implement fact creators and retrievers for Logic Apps rules | https://learn.microsoft.com/en-us/azure/logic-apps/rules-engine/build-fact-creators-retrievers |
-| Build Azure Logic Apps Rules Engine projects in VS Code | https://learn.microsoft.com/en-us/azure/logic-apps/rules-engine/create-rules-engine-project |
+| Integrate Logic Apps Standard workflows with Rules Engine projects | https://learn.microsoft.com/en-us/azure/logic-apps/rules-engine/create-rules-engine-project |
 | Use AgentToolContext for AI agent workflows | https://learn.microsoft.com/en-us/azure/logic-apps/standard-sdk/agent-tool-context-class-definition |
 | Build C# code-first workflows with Logic Apps SDK | https://learn.microsoft.com/en-us/azure/logic-apps/standard-sdk/create-workflows-with-csharp |
 | Chain Logic Apps workflow operations fluently | https://learn.microsoft.com/en-us/azure/logic-apps/standard-sdk/i-chainable-node-class-definition |
@@ -265,7 +279,7 @@ This skill requires **network access** to fetch documentation content:
 | Automate Logic Apps deployment with ARM templates | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-azure-resource-manager-templates-overview |
 | Create ARM templates for Logic Apps Consumption workflows | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-create-azure-resource-manager-templates |
 | Deploy ARM templates for Logic Apps Consumption workflows | https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-deploy-azure-resource-manager-templates |
-| Deploy migrated Logic Apps with Migration Agent | https://learn.microsoft.com/en-us/azure/logic-apps/migration/migration-agent-deployment-stage |
+| Deploy migrated Logic Apps workflows using Migration Agent | https://learn.microsoft.com/en-us/azure/logic-apps/migration/migration-agent-deployment-stage |
 | Move Logic Apps across subscriptions, groups, and regions | https://learn.microsoft.com/en-us/azure/logic-apps/move-logic-app-resources |
 | Deploy Logic Apps Consumption workflows with ARM templates | https://learn.microsoft.com/en-us/azure/logic-apps/quickstart-create-deploy-azure-resource-manager-template |
 | Deploy Logic Apps Consumption workflows using Bicep | https://learn.microsoft.com/en-us/azure/logic-apps/quickstart-create-deploy-bicep |

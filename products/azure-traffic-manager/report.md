@@ -46,8 +46,8 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 44
+- **Updated Pages**: 0
+- **Unchanged**: 46
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-traffic-manager/azure-traffic-manager.csv`
 
@@ -65,13 +65,6 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | *(Unclassified)* | 20 | 43.5% |
 
 ## Changes
-
-### Updated Pages
-
-- [Traffic View](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-traffic-view-overview)
-  - Updated: 2025-02-12T05:33:00.000Z → 2026-11-25T18:21:00.000Z
-- [FAQs](https://learn.microsoft.com/en-us/azure/traffic-manager/traffic-manager-faqs)
-  - Updated: 2026-10-05T08:00:00.000Z → 2026-11-06T08:00:00.000Z
 
 ## Classified Pages
 

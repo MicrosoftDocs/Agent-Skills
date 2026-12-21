@@ -1,12 +1,12 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   governance: 'Designing and enforcing Azure governance: AI/ML and data platform policies,
     NIST-aligned AI risk controls, landing zone guardrails, compliance, cost management,
     and policy tooling at scale.'
-  operations: 'Operating, monitoring, and governing Azure estates and AI workloads:
-    lifecycle standards, reliability, security, resiliency, and unified data/landing
-    zone operations.'
+  operations: 'Operating, monitoring, and governing Azure AI and cloud estates: lifecycle
+    standards, workload management, reliability, resiliency, security, and unified
+    data product operations.'
   organization: 'Guidance on organizing people and teams for Azure and AI adoption:
     roles, governance, security, DevOps, cloud strategy, and AI Centers of Excellence.'
   adoption-patterns: 'Designing and running AI workloads on Azure infrastructure:
@@ -15,9 +15,9 @@ category_descriptions:
   readiness: 'Designing and operating Azure landing zones: network, identity, subscriptions,
     management groups, security, DevOps/automation, multitenant setups, and adapting
     landing zones for AI, migration, and compliance.'
-  security: 'Security guidance for Azure adoption: Zero Trust, landing zone hardening,
-    AI workload protection, networking/encryption, RBAC, DevOps tool security, and
-    ongoing governance/operations.'
+  security: 'Designing and operating secure Azure environments: Zero Trust, landing
+    zones, AI workload protection, networking, encryption/keys, RBAC, DevOps tool
+    security, and ongoing security governance.'
   planning: 'Planning Azure AI and data adoption: org structure, unified data platforms,
     migration readiness, workload discovery, and prioritizing modernization and cloud
     capabilities.'
@@ -30,12 +30,12 @@ category_descriptions:
 skill_description: Expert guidance for planning and executing cloud adoption using
   Azure Cloud Adoption Framework. Covers strategy, planning, readiness & landing zones,
   adoption patterns, governance, security, operations & management, organization &
-  teams, and adoption scenarios. Use when designing Azure landing zones, Zero Trust
-  security, Arc-enabled Kubernetes, SAP/Oracle estates, or AI/ML platforms, and other
-  Azure Cloud Adoption Framework related development tasks.
-use_when: Use when designing Azure landing zones, Zero Trust security, Arc-enabled
-  Kubernetes, SAP/Oracle estates, or AI/ML platforms, and other Azure Cloud Adoption
-  Framework related development tasks.
+  teams, and adoption scenarios. Use when designing Azure landing zones, AI/ML data
+  platforms, Arc/Kubernetes estates, SAP/Oracle workloads, or AVD, and other Azure
+  Cloud Adoption Framework related development tasks.
+use_when: Use when designing Azure landing zones, AI/ML data platforms, Arc/Kubernetes
+  estates, SAP/Oracle workloads, or AVD, and other Azure Cloud Adoption Framework
+  related development tasks.
 ---
 # Azure Cloud Adoption Framework Crawl Report
 
@@ -48,10 +48,10 @@ use_when: Use when designing Azure landing zones, Zero Trust security, Arc-enabl
 - **Unclassified**: 9
 
 ### Incremental Update
-- **New Pages**: 26
-- **Updated Pages**: 10
-- **Unchanged**: 137
-- **Deleted Pages**: 59
+- **New Pages**: 0
+- **Updated Pages**: 2
+- **Unchanged**: 171
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cloud-adoption-framework/azure-cloud-adoption-framework.csv`
 
 ## Classification Statistics
@@ -71,76 +71,12 @@ use_when: Use when designing Azure landing zones, Zero Trust security, Arc-enabl
 
 ## Changes
 
-### New Pages
-
-- [Azure landing zone regions (deprecated)](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/considerations/regions)
-- [Abbreviations](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-abbreviations)
-- [Platform monitoring](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/platform/monitoring)
-- [Regulatory compliance](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/landing-zone-multinational)
-- [Adoption strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/azure-adoption-strategy)
-- [1. Operating model](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/plan/azure-adoption-planning)
-- [2. Responsibilities](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/plan/azure-adoption-planning)
-- [3. Skilling](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/plan/azure-adoption-planning)
-- [4. Support](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/plan/azure-adoption-planning)
-- [Region selection](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/architecture/region-planning-expansion)
-- [Naming convention](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming)
-- [Tagging strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-tagging)
-- [Operating Azure](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/ready-cloud-operations)
-- [Administering Azure](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/administer)
-- [Monitoring Azure](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor)
-- [Protecting Azure](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/protect)
-- [Agents](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/executive-strategy)
-- [Cloud-native](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/cloud-native/plan-cloud-native-solutions)
-- [Migration](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migration/readiness-discovery-inventory)
-- [Modernization](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/modernize/prepare-organization-cloud-modernization)
-- *...and 6 more*
-
 ### Updated Pages
 
-- [ISV considerations for Azure landing zone](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/isv-landing-zone)
-  - Updated: 2025-12-18T08:00:00.000Z → 2026-12-01T19:49:00.000Z
+- [Monitoring Azure](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor)
+  - Updated: 2026-12-11T21:28:00.000Z → 2026-12-16T14:21:00.000Z
 - [3. Strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/strategy)
-  - Updated: 2024-11-18T18:02:00.000Z → 2026-12-09T19:05:00.000Z
-- [What is the Cloud Adoption Framework?](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/overview)
-  - Updated: 2026-09-04T18:06:00.000Z → 2026-12-01T20:57:00.000Z
-- [What's new](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/whats-new)
-  - Updated: 2026-10-31T01:04:00.000Z → 2026-12-01T01:03:00.000Z
-- [2. Define your strategy team](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/define-your-team)
-  - Updated: 2026-03-02T23:08:00.000Z → 2026-12-01T01:03:00.000Z
-- [Resiliency](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/inform/resiliency)
-  - Updated: 2026-03-02T23:08:00.000Z → 2026-12-01T01:03:00.000Z
-- [Security](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/inform/security)
-  - Updated: 2026-03-02T23:08:00.000Z → 2026-12-01T01:03:00.000Z
-- [Sustainability](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/inform/sustainability)
-  - Updated: 2026-04-13T18:03:00.000Z → 2026-12-01T01:03:00.000Z
-- [Management groups](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/resource-org-management-groups)
-  - Updated: 2025-12-19T08:00:00.000Z → 2026-12-03T20:42:00.000Z
-- [Management](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/infrastructure/management)
-  - Updated: 2026-06-02T18:12:00.000Z → 2026-12-01T20:22:00.000Z
-
-### Deleted Pages
-
-- ~~Agents~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/)
-- ~~Process to build agents~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/build-secure-process)
-- ~~Business plan~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/business-strategy-plan)
-- ~~Data architecture~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/data-architecture-plan)
-- ~~2. Govern & secure agents~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/governance-security-across-organization)
-- ~~4. Manage agents~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/integrate-manage-operate)
-- ~~Organizational readiness~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/organization-people-readiness-plan)
-- ~~Single or multiple agents?~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/single-agent-multiple-agents)
-- ~~Technology plan~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/technology-solutions-plan-strategy)
-- ~~2. Build~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/cloud-native/build-cloud-native-solutions)
-- ~~3. Deploy~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/cloud-native/deploy-cloud-native-solutions)
-- ~~4. Optimize~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/cloud-native/optimize-cloud-native-solutions)
-- ~~1. Plan~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/cloud-native/plan-cloud-native-solutions)
-- ~~Data governance~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/data/data-governance-unified-data-platform)
-- ~~Data platform~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/data/executive-strategy-unified-data-platform)
-- ~~2. Administer Azure~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/administer)
-- ~~3. Monitor Azure~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/monitor)
-- ~~4. Protect Azure~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/protect)
-- ~~1. Ready operations~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/ready-cloud-operations)
-- ~~5. Decommission~~ (https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migrate/decommission-source-workload)
-- *...and 39 more*
+  - Updated: 2026-12-09T19:05:00.000Z → 2026-12-16T16:38:00.000Z
 
 ## Classified Pages
 
@@ -228,7 +164,6 @@ use_when: Use when designing Azure landing zones, Zero Trust security, Arc-enabl
 | [Limit cross-tenant private endpoint connections](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/limit-cross-tenant-private-endpoint-connections) | security | 0.80 | Provides specific configuration options to block or limit cross-tenant private endpoint connections to prevent data leakage and meet compliance goals. This is deep network security posture guidance (security). |
 | [Manage AI](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/manage) | operations | 0.80 | Offers operational process guidance for managing AI workloads across their lifecycle, including deployment governance and monitoring—this is operations & management rather than planning or readiness. |
 | [Microsoft customer agreement](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/azure-billing-microsoft-customer-agreement) | readiness | 0.80 | Explains MCA-based billing and its impact on subscription and digital estate administration; part of landing zone billing and tenant design. |
-| [Monitoring Azure](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor) | operations | 0.80 | Explicitly about planning, configuring, and optimizing monitoring across Azure, other clouds, on-premises, and edge. Monitoring strategy and implementation details are core operations guidance per the operations sub-skill definition. |
 | [Naming convention](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming) | readiness | 0.80 | Offers prescriptive guidance and examples for naming Azure resources to support clarity and compliance. This is foundational environment setup and best practices for landing zones, aligning with readiness. |
 | [Operational compliance](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/management-operational-compliance) | readiness | 0.80 | Details how to design and automate operational compliance in landing zones (e.g., monitoring for configuration drift, using specific Azure tools and automation patterns), which are concrete governance/operations design patterns embedded in the readiness/landing zone context. |
 | [Overview](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/azure-billing-microsoft-entra-tenant) | readiness | 0.80 | Covers a critical landing zone design area: aligning billing offers with Microsoft Entra tenants across deployments; part of subscription and tenant design. |
@@ -249,7 +184,6 @@ use_when: Use when designing Azure landing zones, Zero Trust security, Arc-enabl
 | [1. Organizational readiness](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/organizational-readiness) | organization | 0.78 | The article focuses on organizational readiness for AI agents: ownership models, workforce preparation, financial management, and use-case prioritization. This aligns with the organization sub-skill (team structures, roles, operating model, change management). It goes beyond generic concepts by providing concrete guidance on how to structure responsibilities and readiness specifically for AI agents, which is not broadly known and is scenario-specific expert guidance. |
 | [1. Planning](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/data/planning-unified-data-platform) | planning | 0.78 | Focuses on establishing data ownership, operating models, and prioritization of data product investments across an enterprise. This is detailed planning guidance for a unified data platform (organizational model, accountability, investment prioritization), aligning with digital estate and capability planning rather than pure strategy or governance. |
 | [2. Teams and roles](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/teams-roles) | organization | 0.78 | Details specific security roles, responsibilities, and how they integrate into the cloud lifecycle—organizational operating model guidance for security, beyond generic role descriptions. |
-| [3. Strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/strategy) | security | 0.78 | The page describes how to integrate security into cloud adoption strategy, including example strategy documentation and concrete security considerations across adoption and operations. It focuses on security methodology and strategic integration (security posture, responsibilities, and practices) rather than generic business strategy, aligning best with the security sub-skill type. |
 | [6. Adopt](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/adopt) | security | 0.78 | Focuses on establishing robust security mechanisms during workload implementation and migration, with consistent secure build practices—security execution patterns for adoption. |
 | [7. Govern](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/govern) | security | 0.78 | Connects business priorities to security architecture, standards, and policies, and describes security governance teams and posture improvement—security governance methodology. |
 | [8. Manage](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/manage) | security | 0.78 | Provides guidance for ongoing security posture management, incident preparedness, and integrating security into daily operations—security operations patterns at scale. |
@@ -258,6 +192,7 @@ use_when: Use when designing Azure landing zones, Zero Trust security, Arc-enabl
 | [Expand your landing zone](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/considerations/) | readiness | 0.78 | Series focused on expanding an initial landing zone to enterprise requirements using refactoring and IaC; contains concrete patterns for evolving landing zone architecture—expert readiness evolution guidance. |
 | [Keep Azure landing zone up to date](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/keep-azure-landing-zone-up-to-date) | readiness | 0.78 | Provides detailed, prescriptive practices for keeping deployed landing zones current (handling drift, feature updates, security posture) which are implementation-specific readiness/landing zone lifecycle details not easily inferred from general training data. |
 | [Migration](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migration/readiness-discovery-inventory) | planning | 0.78 | Covers creating workload inventories, prioritizing assets for migration, and using Azure Migrate and other tools to assess infrastructure and applications. This is migration planning and digital estate assessment, aligning with the planning sub-skill. |
+| [Monitoring Azure](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor) | operations | 0.78 | The article goes beyond conceptual monitoring overviews and provides concrete guidance on planning, configuring, and optimizing monitoring across Azure, other clouds, on-premises, and edge. It describes how to design an operations baseline, integrate multiple monitoring data sources, and continuously manage performance, health, and security signals at scale—matching the operations sub-skill (monitoring and alerting strategy, optimization). These are implementation-level practices and patterns that are not generic LLM knowledge. |
 | [Overview](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/considerations/security-considerations-overview) | security | 0.78 | Summarizes critical security areas (access, agents, workstations, scanning) for DevOps platforms used to deploy landing zones; this is expert DevOps security posture guidance. |
 | [Plan for inbound and outbound internet connectivity](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/plan-for-inbound-and-outbound-internet-connectivity) | readiness | 0.78 | Details recommended models for inbound/outbound internet connectivity for Azure environments, which is part of network and landing zone design (readiness). |
 | [Plan for traffic inspection](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/plan-for-traffic-inspection) | readiness | 0.78 | Page is in the CAF Ready section and focuses on how to plan and implement network traffic inspection within Azure virtual networks using specific Azure services and patterns. This is detailed landing zone and network foundation guidance (inspection points, tooling choices, integration with IaaS/SaaS/OT), which fits readiness (environment preparation and network topology decisions). The content goes beyond generic concepts and includes concrete best practices and Azure-specific implementation considerations that qualify as expert knowledge. |
@@ -284,6 +219,7 @@ use_when: Use when designing Azure landing zones, Zero Trust security, Arc-enabl
 | [Modernization](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/modernize/prepare-organization-cloud-modernization) | planning | 0.74 | Guides decision makers on identifying modernization opportunities, evaluating business cases, addressing skills gaps, and prioritizing investments. This is adoption planning and skills readiness rather than execution, fitting the planning sub-skill. |
 | [Track costs](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/track-costs) | governance | 0.74 | Provides concrete mechanisms and implementation approaches to track costs using Azure constructs (tags, management groups, billing scopes), which is expert cost-governance practice rather than high-level finance concepts. |
 | [3. Data governance](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/data/data-governance-unified-data-platform) | governance | 0.72 | The article provides guidance for establishing organization-wide data governance requirements and applying them consistently across data domains in a unified data platform. This fits the governance sub-skill (governance disciplines, policy/compliance alignment, resource consistency). It contains prescriptive, expert guidance on structuring and enforcing data governance across heterogeneous data locations, which is more specific than high-level conceptual overviews. |
+| [3. Strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/strategy) | security | 0.72 | The page focuses on embedding security into cloud adoption strategy, including concrete guidance and an example strategy document. It goes beyond generic concepts to provide prescriptive security-aligned strategy content, aligning with the security sub-skill (security methodology integrated with strategy) rather than pure business strategy or governance. |
 | [Operating Azure](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/ready-cloud-operations) | operations | 0.72 | Focused on readying Azure cloud operations with concrete guidance on preventing configuration drift, improving deployments via infrastructure as code, and managing change. This is operations baseline and management guidance rather than conceptual only, aligning with the operations sub-skill. |
 | [2. Define your strategy team](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/define-your-team) | organization | 0.70 | Guidance on defining a cloud strategy team, roles, and responsibilities to align cloud adoption with business goals. This is organizational alignment and operating model content, matching the organization sub-skill. |
 | [3. Prepare your organization](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/prepare-organizational-alignment) | organization | 0.70 | Focuses on aligning leadership, strategies, and operating models, including stakeholder involvement and buy-in—this is organizational change and alignment guidance, fitting the organization sub-skill with specific practices rather than high-level marketing content. |

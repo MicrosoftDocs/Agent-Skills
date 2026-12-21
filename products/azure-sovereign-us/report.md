@@ -1,11 +1,11 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   decision-making: Guidance for choosing Azure Government vs global, meeting FedRAMP/NERC/DOD
     requirements, using Gov Marketplace and CSP resellers, and planning secure public
     sector workloads.
-  security: 'Security and compliance for Azure Government: FedRAMP/DoD scope, TIC,
-    IL5 isolation, secure configuration, identity/Entra integration, and implementing
+  security: 'Security and compliance for Azure US Gov: FedRAMP/DoD scope, IL5 isolation,
+    TIC, secure configuration, identity/auth design, resource naming, and workload
     security controls.'
   architecture-patterns: Guidance on applying Secure Azure Computing Architecture
     (SACA) patterns to design compliant, secure, and resilient solutions in Azure
@@ -21,17 +21,16 @@ category_descriptions:
     US regions.'
 skill_description: Expert knowledge for Azure US Government development including
   decision making, architecture & design patterns, security, configuration, integrations
-  & coding patterns, and deployment. Use when choosing Azure Gov vs global, meeting
-  FedRAMP/DoD IL5, using SACA patterns, Gov Marketplace, or sovereign APIs, and other
-  Azure US Government related development tasks. Not for Azure Local (use azure-local),
-  Azure Extended Zones (use azure-extended-zones), Azure Networking (use azure-networking),
-  Azure Virtual Network (use azure-virtual-network).
-use_when: Use when choosing Azure Gov vs global, meeting FedRAMP/DoD IL5, using SACA
-  patterns, Gov Marketplace, or sovereign APIs, and other Azure US Government related
+  & coding patterns, and deployment. Use when deploying IL5 workloads, using Gov Marketplace/CSP,
+  SACA patterns, DISA CAP baselines, or sovereign Storage APIs, and other Azure US
+  Government related development tasks. Not for Azure Networking (use azure-networking),
+  Azure Security (use azure-security), Azure Policy (use azure-policy), Azure Portal
+  (use azure-portal).
+use_when: Use when deploying IL5 workloads, using Gov Marketplace/CSP, SACA patterns,
+  DISA CAP baselines, or sovereign Storage APIs, and other Azure US Government related
   development tasks.
-confusable_not_for: Not for Azure Local (use azure-local), Azure Extended Zones (use
-  azure-extended-zones), Azure Networking (use azure-networking), Azure Virtual Network
-  (use azure-virtual-network).
+confusable_not_for: Not for Azure Networking (use azure-networking), Azure Security
+  (use azure-security), Azure Policy (use azure-policy), Azure Portal (use azure-portal).
 ---
 # Azure US Government Crawl Report
 
@@ -45,8 +44,8 @@ confusable_not_for: Not for Azure Local (use azure-local), Azure Extended Zones 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 37
+- **Updated Pages**: 1
+- **Unchanged**: 38
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sovereign-us/azure-sovereign-us.csv`
 
@@ -66,10 +65,8 @@ confusable_not_for: Not for Azure Local (use azure-local), Azure Extended Zones 
 
 ### Updated Pages
 
-- [What is Azure Government?](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-welcome)
-  - Updated: 2026-05-19T05:18:00.000Z → 2026-11-25T23:11:00.000Z
-- [Azure Government product General Availability](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-product-roadmap)
-  - Updated: 2026-11-05T08:00:00.000Z → 2026-12-03T08:00:00.000Z
+- [Cloud services by audit scope](https://learn.microsoft.com/en-us/azure/azure-government/compliance/azure-services-in-fedramp-auditscope)
+  - Updated: 2026-09-21T08:00:00.000Z → 2026-12-17T08:00:00.000Z
 
 ## Classified Pages
 
@@ -79,7 +76,7 @@ confusable_not_for: Not for Azure Local (use azure-local), Azure Extended Zones 
 | [Compare Azure Government and global Azure](https://learn.microsoft.com/en-us/azure/azure-government/compare-azure-government-global-azure) | decision-making | 0.75 | Provides feature and compliance differences between Azure Government and global Azure, including environment-specific capabilities and constraints to guide cloud selection decisions. |
 | [Deploy with Azure Pipelines](https://learn.microsoft.com/en-us/azure/azure-government/connect-with-azure-pipelines) | deployment | 0.75 | How-to for configuring Azure Pipelines to deploy to Azure Government App Service, including environment-specific endpoints and constraints for CI/CD. |
 | [Authorized reseller list](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-csp-list) | decision-making | 0.70 | Provides authoritative list of authorized CSPs and resellers for Azure Government, used to select appropriate partners—data not inferable from training alone. |
-| [Cloud services by audit scope](https://learn.microsoft.com/en-us/azure/azure-government/compliance/azure-services-in-fedramp-auditscope) | security | 0.70 | Page details which Azure, Azure Government, and related Microsoft cloud environments hold specific FedRAMP/DoD authorizations and which regions/offerings are in audit scope. These are product- and region-specific compliance details (security posture and authorization scope) that change over time and are not inferable from general training data, fitting the security sub-skill. |
+| [Cloud services by audit scope](https://learn.microsoft.com/en-us/azure/azure-government/compliance/azure-services-in-fedramp-auditscope) | security | 0.70 | The page details specific FedRAMP and DoD authorization scopes for Azure Commercial, Azure Government, and Azure Government Secret, including which environments and regions are covered. These compliance mappings and scopes are product- and regulator-specific information that an LLM is unlikely to know exhaustively from training, and they are directly related to security/compliance configuration and planning. |
 | [Considerations for naming Azure resources](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-concept-naming-resources) | security | 0.70 | Provides concrete guidance on avoiding sensitive data in resource names, with examples tied to specific Azure services and compliance boundaries—product-specific security practice. |
 | [Identity](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-plan-identity) | security | 0.70 | Provides planning guidance on using Microsoft Entra Public vs Government tenants and identity placement for Azure Government applications—product-specific identity/security configuration decisions. |
 | [Integrate Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-aad-auth-qs) | security | 0.70 | Quickstart for integrating Microsoft Entra authentication in Azure Government with environment-specific exceptions and configuration details. |

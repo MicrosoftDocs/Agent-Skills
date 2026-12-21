@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   workload-patterns: 'Designing, operating, and governing AI, HPC, mission-critical,
     and SaaS workloads on Azure: architecture patterns, platforms, data, MLOps/DevOps,
@@ -10,9 +10,9 @@ category_descriptions:
   design-principles: 'Design principles for Azure workloads: cost, reliability, performance,
     security/zero trust, ops excellence, sustainability, mission-critical, AI, SaaS,
     HPC, and capacity resilience.'
-  recommendations: Guidance on cost, operations, performance, reliability, and security
-    best practices in Azure workloads, including optimization, monitoring, automation,
-    DR, CI/CD, and sustainable cloud usage.
+  recommendations: Guidance on cost optimization, operational excellence, performance,
+    reliability, and security best practices for architecting and running Azure workloads
+    sustainably.
   checklists: Checklists to review Azure workloads for cost, operations, performance,
     reliability, and security best practices and identify gaps against Well-Architected
     guidance.
@@ -25,12 +25,12 @@ category_descriptions:
 skill_description: Expert guidance for designing, assessing, and optimizing Azure
   workloads using Azure Well Architected. Covers design review checklists, recommendations,
   design principles, tradeoffs, service guides, workload patterns, and assessment
-  questions. Use when designing AI/HPC or mission-critical workloads, AVD/AVS setups,
-  DR/CI/CD pipelines, or Azure compute/data services, and other Azure Well Architected
+  questions. Use when architecting AI/HPC or mission-critical SaaS, assessing WAF
+  pillars, or optimizing Azure compute/data services, and other Azure Well Architected
   related development tasks.
-use_when: Use when designing AI/HPC or mission-critical workloads, AVD/AVS setups,
-  DR/CI/CD pipelines, or Azure compute/data services, and other Azure Well Architected
-  related development tasks.
+use_when: Use when architecting AI/HPC or mission-critical SaaS, assessing WAF pillars,
+  or optimizing Azure compute/data services, and other Azure Well Architected related
+  development tasks.
 ---
 # Azure Well Architected Crawl Report
 
@@ -43,9 +43,9 @@ use_when: Use when designing AI/HPC or mission-critical workloads, AVD/AVS setup
 - **Unclassified**: 39
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 8
-- **Unchanged**: 206
+- **New Pages**: 0
+- **Updated Pages**: 2
+- **Unchanged**: 214
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-well-architected/azure-well-architected.csv`
 
@@ -64,29 +64,12 @@ use_when: Use when designing AI/HPC or mission-critical workloads, AVD/AVS setup
 
 ## Changes
 
-### New Pages
-
-- [Azure HorizonDB](https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-horizondb)
-- [Azure Monitor health models](https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-monitor-health-models)
-
 ### Updated Pages
 
 - [What's new](https://learn.microsoft.com/en-us/azure/well-architected/whats-new)
-  - Updated: 2026-10-09T08:00:00.000Z → 2026-11-09T08:00:00.000Z
-- [SE:07 Encryption](https://learn.microsoft.com/en-us/azure/well-architected/security/encryption)
-  - Updated: 2025-10-27T22:02:00.000Z → 2026-11-23T18:02:00.000Z
-- [Mission-critical](https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/)
-  - Updated: 2026-05-28T17:04:00Z → 2026-11-27T18:02:00Z
-- [Quick links](https://learn.microsoft.com/en-us/azure/well-architected/service-guides/)
-  - Updated: 2026-10-01T22:02:00Z → 2026-11-25T23:06:00Z
-- [Azure Application Gateway](https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-application-gateway)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-02T23:04:00.000Z
-- [Azure Local](https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-local)
-  - Updated: 2026-09-08T17:05:00.000Z → 2026-11-06T08:00:00.000Z
-- [Health modeling](https://learn.microsoft.com/en-us/azure/well-architected/design-guides/health-modeling)
-  - Updated: 2026-11-05T23:07:00.000Z → 2026-11-09T08:00:00.000Z
-- [Design principles](https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/mission-critical-design-principles)
-  - Updated: 2026-05-27T08:00:00.000Z → 2026-12-14T18:03:00.000Z
+  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-11T08:00:00.000Z
+- [Data partitioning](https://learn.microsoft.com/en-us/azure/well-architected/design-guides/partition-data)
+  - Updated: 2026-03-16T22:07:00.000Z → 2026-12-17T23:07:00.000Z
 
 ## Classified Pages
 
@@ -208,6 +191,7 @@ use_when: Use when designing AI/HPC or mission-critical workloads, AVD/AVS setup
 | [CO:09 Flow costs](https://learn.microsoft.com/en-us/azure/well-architected/cost-optimization/optimize-flow-costs) | recommendations | 0.78 | The page is explicitly tied to a Cost Optimization checklist recommendation and provides detailed guidance on how to optimize the cost of each workload flow. This aligns with the 'recommendations' definition: it is the how-to behind a checklist item, with implementation-focused, prescriptive steps rather than just high-level principles. |
 | [Compute](https://learn.microsoft.com/en-us/azure/well-architected/saas/compute) | workload-patterns | 0.78 | Describes compute hosting models, isolation, scaling, and SLA implications specifically for SaaS architectures. |
 | [Data](https://learn.microsoft.com/en-us/azure/well-architected/saas/data) | workload-patterns | 0.78 | Gives SaaS-focused data integrity, confidentiality, and performance guidance, including multi-tenant data design considerations. |
+| [Data partitioning](https://learn.microsoft.com/en-us/azure/well-architected/design-guides/partition-data) | recommendations | 0.78 | The page provides detailed, implementation-focused guidance on designing and applying data partitioning strategies (sharding approaches, key selection, handling hotspots, rebalancing, operational considerations) to improve reliability, scalability, and performance in distributed data stores. It goes beyond generic concepts with concrete patterns and tradeoffs for partition schemes, which are not simple high-level principles or checklists. While it is reliability-focused and not tied to checklist IDs, the depth and specificity of the partitioning strategies qualify as expert implementation recommendations aligned with the reliability pillar. |
 | [Design principles](https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/mission-critical-design-principles) | design-principles | 0.78 | The page defines five named design principles specific to mission-critical workloads, explains why each principle matters, and discusses their impact and trade-offs across critical design areas. This aligns with WAF pillar-oriented design guidance rather than generic concepts, matching the design-principles sub-skill. |
 | [DevOps practices](https://learn.microsoft.com/en-us/azure/well-architected/saas/devops) | workload-patterns | 0.78 | Details SaaS-specific DevOps patterns like tenant onboarding/offboarding and safe deployment across many customer instances. |
 | [Identity and access management](https://learn.microsoft.com/en-us/azure/well-architected/saas/identity-access) | workload-patterns | 0.78 | Covers SaaS-specific IAM patterns (customer vs operator identity, tenant isolation) that are more detailed than generic identity guidance. |
@@ -235,7 +219,6 @@ use_when: Use when designing AI/HPC or mission-critical workloads, AVD/AVS setup
 | [Architecture pattern](https://learn.microsoft.com/en-us/azure/well-architected/ai/architecture-pattern) | workload-patterns | 0.70 | The article provides architectural patterns and baseline reference architectures specifically for AI workloads on Azure, describing core components, interactions, and best practices for secure and scalable AI systems. This is domain-specific (AI workloads) application of WAF guidance, matching workload-patterns rather than generic service docs or single-pillar guidance. |
 | [Continuous integration](https://learn.microsoft.com/en-us/azure/well-architected/design-guides/release-engineering-continuous-integration) | recommendations | 0.70 | Goes beyond conceptual CI overview to give prescriptive guidance on using CI in release engineering, source control, and test integration. This is detailed implementation-oriented content for a practice that supports WAF pillars (reliability, operability), fitting the recommendations category rather than principles or checklists. |
 | [Cost Optimization](https://learn.microsoft.com/en-us/azure/well-architected/sustainability/sustainability-cost-optimization-recommendations) | recommendations | 0.70 | Examines sustainability via the Cost Optimization pillar and provides design-focused cost guidance as a proxy for sustainability. This maps design areas to concrete cost/sustainability actions, which is detailed recommendation-level expert guidance. |
-| [Data partitioning](https://learn.microsoft.com/en-us/azure/well-architected/design-guides/partition-data) | recommendations | 0.70 | Provides concrete design recommendations for data partitioning in distributed systems to improve reliability and scalability. Although the summary doesn't show checklist IDs, this design-guide content typically contains detailed, prescriptive guidance (how to partition, patterns, tradeoffs within reliability) rather than just principles, aligning best with WAF recommendations. |
 | [Data platform](https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/mission-critical-data-platform) | workload-patterns | 0.70 | Gives detailed, mission-critical-focused guidance on selecting and configuring Azure data platforms considering consistency, operability, multi-region, and cost. This is domain-specific data architecture guidance for mission-critical workloads, aligning with workload-patterns. |
 | [Deployment and testing](https://learn.microsoft.com/en-us/azure/well-architected/mission-critical/mission-critical-deployment-testing) | workload-patterns | 0.70 | Provides mission-critical-specific CI/CD, deployment, and testing strategies to minimize downtime and failures, clearly tailored to this workload domain. |
 | [Design methodology](https://learn.microsoft.com/en-us/azure/well-architected/ai/design-methodology) | workload-patterns | 0.70 | AI-domain-specific design methodology and processes, extending WAF with AI-specific principles and decisions. |
@@ -306,10 +289,10 @@ use_when: Use when designing AI/HPC or mission-critical workloads, AVD/AVS setup
 | [What is the Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/what-is-well-architected-framework) | 0.20 | High-level overview of the Azure Well-Architected Framework and its pillars; conceptual and introductory without pillar-specific named principles, checklist IDs, or detailed implementation guidance. |
 | [Microsoft Fabric](https://learn.microsoft.com/en-us/azure/well-architected/microsoft-fabric/) | 0.10 | This is a landing/overview page for Microsoft Fabric Well-Architected documentation, describing applying the five pillars in general. It does not indicate numbered checklist items, pillar-specific principles with rationale, or detailed implementation guidance. It’s primarily conceptual/navigation content, so it doesn’t meet the expert-knowledge criteria for any sub-skill type. |
 | [Quick links](https://learn.microsoft.com/en-us/azure/well-architected/security/) | 0.10 | Security quick links page is primarily navigation to other resources; it does not itself present checklists, recommendations, or detailed security design principles. |
-| [What's new](https://learn.microsoft.com/en-us/azure/well-architected/whats-new) | 0.10 | A 'what's new' changelog/navigation page summarizing recent updates. It doesn't provide WAF-specific principles, checklists, recommendations, tradeoffs, service guidance, workload patterns, or assessment content itself. |
 | [Cost Optimization](https://learn.microsoft.com/en-us/azure/well-architected/microsoft-fabric/cost-optimization) | - | Cost considerations page is framed as a practical framework for estimating and optimizing costs; summary suggests conceptual and strategic guidance rather than WAF checklist items or detailed implementation recommendations. |
 | [Get started](https://learn.microsoft.com/en-us/azure/well-architected/microsoft-fabric/overview) | - | High-level overview of Microsoft Fabric workloads and architectural considerations; summary indicates conceptual guidance without checklist IDs, implementation steps, or service-specific WAF mappings. |
 | [Operational Excellence](https://learn.microsoft.com/en-us/azure/well-architected/microsoft-fabric/operational-excellence) | - | Operational excellence article provides general guidance on team readiness, deployment, monitoring, incident response, and testing; summary indicates broad best practices, not WAF-specific checklists, recommendations, or tradeoff analysis. |
 | [Performance Efficiency](https://learn.microsoft.com/en-us/azure/well-architected/microsoft-fabric/performance-efficiency) | - | Performance efficiency page offers best practices on capacity planning, monitoring, testing, tuning, and scaling; summary reflects conceptual performance guidance without explicit WAF checklist IDs or detailed service configuration instructions. |
 | [Reliability](https://learn.microsoft.com/en-us/azure/well-architected/microsoft-fabric/reliability) | - | Described as an overview of reliability considerations; summary focuses on thinking about constraints, redundancy, scaling, monitoring, and disaster preparation in general terms, not detailed checklist-based or implementation-specific guidance. |
 | [Security](https://learn.microsoft.com/en-us/azure/well-architected/microsoft-fabric/security) | - | Security article is characterized as practical and actionable but at an overview level; summary mentions built-in Fabric features (workspaces, identities, managed VNets, CMK) without indicating detailed configuration steps or checklist ID references. |
+| [What's new](https://learn.microsoft.com/en-us/azure/well-architected/whats-new) | - | This is a 'what's new' changelog/navigation page listing recent updates and links to other content. It does not itself contain WAF principles, checklists, recommendations, tradeoff analysis, service-specific guidance, workload patterns, or assessment questions. |

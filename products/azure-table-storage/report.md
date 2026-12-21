@@ -39,7 +39,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure Blob St
 - **New Pages**: 0
 - **Updated Pages**: 0
 - **Unchanged**: 14
-- **Deleted Pages**: 2
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-table-storage/azure-table-storage.csv`
 
 ## Classification Statistics
@@ -53,11 +53,6 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure Blob St
 | *(Unclassified)* | 3 | 21.4% |
 
 ## Changes
-
-### Deleted Pages
-
-- ~~Table storage~~ (https://learn.microsoft.com/en-us/azure/storage/tables/scalability-targets)
-- ~~Performance and scalability checklist~~ (https://learn.microsoft.com/en-us/azure/storage/tables/storage-performance-checklist)
 
 ## Classified Pages
 

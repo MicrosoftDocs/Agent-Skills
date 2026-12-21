@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   integrations: Patterns and code samples for integrating Azure Maps via Web/REST
     SDKs, migrating from Bing/Google, rendering and styling data (layers, drawing,
@@ -50,7 +50,7 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 - **New Pages**: 0
 - **Updated Pages**: 1
 - **Unchanged**: 146
-- **Deleted Pages**: 1
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-maps/azure-maps.csv`
 
 ## Classification Statistics
@@ -70,12 +70,8 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 
 ### Updated Pages
 
-- [Weather service FAQ](https://learn.microsoft.com/en-us/azure/azure-maps/weather-services-faq)
-  - Updated: 2026-09-30T17:21:00.000Z → 2026-11-29T06:11:00.000Z
-
-### Deleted Pages
-
-- ~~Azure Maps Event Grid integration~~ (https://learn.microsoft.com/en-us/azure/azure-maps/azure-maps-event-grid-integration)
+- [Map control](https://learn.microsoft.com/en-us/azure/azure-maps/release-notes-map-control)
+  - Updated: 2026-07-01T08:00:00.000Z → 2026-12-15T08:00:00.000Z
 
 ## Classified Pages
 
@@ -222,7 +218,7 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Drawing Tools module](https://learn.microsoft.com/en-us/azure/azure-maps/release-notes-drawing-tools-module) | 0.20 | This is a release notes page for the Azure Maps Drawing Tools Module. It mainly describes feature additions and changes, not product-specific limits, configuration parameters, troubleshooting mappings, or decision criteria that match any sub-skill type. |
 | [Geocoding in Azure Maps Power BI Visual](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-geocode) | 0.20 | Page appears to explain how geocoding works in the Azure Maps Power BI visual and how to use the Location field with address data. From the summary, it does not indicate specific numeric limits, configuration parameter tables, error-code-based troubleshooting, or other product-specific expert details as defined in the sub-skill types. It is primarily conceptual/feature-usage guidance rather than expert-knowledge reference content. |
 | [Geographic coverage](https://learn.microsoft.com/en-us/azure/azure-maps/geographic-coverage) | 0.20 | Described as providing links to geographic coverage information. Likely a navigation/overview page pointing to external coverage details rather than containing concrete limits, configuration parameters, or decision matrices itself. Does not clearly match any expert-knowledge sub-skill type from the summary. |
-| [Map control](https://learn.microsoft.com/en-us/azure/azure-maps/release-notes-map-control) | 0.20 | Release notes typically list new features and changes without structured limits, configuration tables, error codes, or decision matrices. This page is a change log for the Azure Maps Web SDK Map Control, not a technical reference with expert-only details as defined by the sub-skill types. |
+| [Map control](https://learn.microsoft.com/en-us/azure/azure-maps/release-notes-map-control) | 0.20 | Release notes list features and changes over time but do not focus on limits, configuration matrices, error codes, or other structured expert knowledge types defined. They are primarily change logs rather than actionable technical reference content. |
 | [Maps API](https://learn.microsoft.com/en-us/azure/azure-maps/rest-api-azure-maps) | 0.20 | Page is a link/navigation overview of Azure Maps REST APIs without detailed limits, configuration parameters, or error-code-based troubleshooting; primarily conceptual and catalog-style content. |
 | [Multiple routes by mode of travel](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-prioritized-routes) | 0.20 | Tutorial for multiple travel modes; appears as example usage without detailed configuration matrices or limits. |
 | [On-object interaction](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-on-object-interaction) | 0.20 | On-object interaction article describes UI formatting interactions; no indication of detailed configuration parameters or expert constraints. |

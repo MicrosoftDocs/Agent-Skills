@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  security: 'Configuring Azure SQL security: authentication (Entra, managed identities,
-    MFA), network/firewall, auditing, encryption/TDE, threat/vuln protection, backup
-    immutability, and compliance policies.'
+  security: 'Securing Azure SQL: auth (Entra, MFA, managed identities), network/firewall,
+    auditing & threat detection, TDE & Key Vault CMK, backup immutability, compliance,
+    and best‑practice hardening.'
   decision-making: 'Guidance for planning Azure SQL deployments: pricing models (DTU/vCore/serverless/Reservations),
     Hyperscale choices and migrations, disaster recovery, security, automation, and
     migration paths from SQL Server and legacy features.'
@@ -22,7 +22,7 @@ category_descriptions:
   architecture-patterns: Patterns for scaling, sharding, geo-replication, DR/BC, multitenancy,
     caching, elastic queries, and Hyperscale architecture design in Azure SQL Database.
   deployment: 'Deploying and migrating Azure SQL: CI/CD with GitHub Actions, Terraform
-    provisioning, scaling tiers/Hyperscale, zone redundancy, cross-region moves, and
+    provisioning, scaling tiers/pools, Hyperscale setup, region moves, and checking
     regional feature availability.'
   limits-quotas: 'Limits and quotas for Azure SQL: free tier usage, DTU/vCore resource
     caps, serverless billing rules, maintenance windows, and backup/restore and long-term
@@ -30,17 +30,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure SQL Database development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  configuring Hyperscale, geo‑replication/DR, elastic pools/sharding, serverless pricing,
-  or CI/CD deployments, and other Azure SQL Database related development tasks. Not
-  for Azure SQL Managed Instance (use azure-sql-managed-instance), SQL Server on Azure
-  Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos DB (use azure-cosmos-db),
-  Azure Synapse Analytics (use azure-synapse-analytics).
-use_when: Use when configuring Hyperscale, geo‑replication/DR, elastic pools/sharding,
-  serverless pricing, or CI/CD deployments, and other Azure SQL Database related development
+  using Hyperscale, geo‑replication/DR, elastic pools/sharding, serverless tiers,
+  or CI/CD/Terraform deployments, and other Azure SQL Database related development
+  tasks. Not for Azure SQL Managed Instance (use azure-sql-managed-instance), SQL
+  Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos
+  DB (use azure-cosmos-db), Azure Data Factory (use azure-data-factory).
+use_when: Use when using Hyperscale, geo‑replication/DR, elastic pools/sharding, serverless
+  tiers, or CI/CD/Terraform deployments, and other Azure SQL Database related development
   tasks.
 confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-instance),
   SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos
-  DB (use azure-cosmos-db), Azure Synapse Analytics (use azure-synapse-analytics).
+  DB (use azure-cosmos-db), Azure Data Factory (use azure-data-factory).
 ---
 # Azure SQL Database Crawl Report
 
@@ -53,10 +53,10 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 - **Unclassified**: 125
 
 ### Incremental Update
-- **New Pages**: 4
-- **Updated Pages**: 31
-- **Unchanged**: 350
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 3
+- **Unchanged**: 382
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sql-database/azure-sql-database.csv`
 
 ## Classification Statistics
@@ -76,60 +76,14 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 
 ## Changes
 
-### New Pages
-
-- [Build apps with Azure SQL Dev Hub and AI coding agents](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-dev-hub?view=azuresql)
-- [Query sample data](https://learn.microsoft.com/en-us/azure/azure-sql/database/free-tier-sample?view=azuresql)
-- [Build with Azure SQL Database container](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-database-container-quickstart?view=azuresql)
-- [Improve performance by using a cache](https://learn.microsoft.com/en-us/azure/azure-sql/database/how-to-cache?view=azuresql)
-
 ### Updated Pages
 
-- [What is Azure SQL?](https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-iaas-vs-paas-what-is-overview?view=azuresql)
-  - Updated: 2026-03-11T08:00:00.000Z → 2026-11-16T08:00:00.000Z
-- [Feature comparison](https://learn.microsoft.com/en-us/azure/azure-sql/database/features-comparison?view=azuresql)
-  - Updated: 2026-09-30T08:00:00.000Z → 2026-10-30T08:00:00.000Z
-- [Dynamic data masking](https://learn.microsoft.com/en-us/azure/azure-sql/database/dynamic-data-masking-overview?view=azuresql)
-  - Updated: 2026-11-03T08:00:00.000Z → 2026-11-25T08:00:00.000Z
-- [Transparent data encryption (TDE) in Azure SQL](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-tde-overview?view=azuresql)
-  - Updated: 2026-10-08T17:40:00.000Z → 2026-11-17T19:49:00.000Z
-- [Bring Your Own Key (BYOK)](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-byok-overview?view=azuresql)
-  - Updated: 2026-10-06T08:00:00.000Z → 2026-10-14T08:00:00.000Z
-- [Cross-tenant CMK](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-byok-cross-tenant?view=azuresql)
-  - Updated: 2025-07-02T17:39:00.000Z → 2026-11-17T19:49:00.000Z
-- [Step 0 - Protect](https://learn.microsoft.com/en-us/azure/azure-sql/database/ransomware-recovery-protect?view=azuresql)
-  - Updated: 2026-11-02T18:37:00.000Z → 2026-11-06T08:00:00.000Z
-- [Step 6 - Harden](https://learn.microsoft.com/en-us/azure/azure-sql/database/ransomware-recovery-harden?view=azuresql)
-  - Updated: 2026-11-02T18:37:00.000Z → 2026-11-06T08:00:00.000Z
-- [Long-term backup retention](https://learn.microsoft.com/en-us/azure/azure-sql/database/long-term-retention-overview?view=azuresql)
-  - Updated: 2026-10-23T22:37:00.000Z → 2026-11-06T08:00:00.000Z
-- [Application development overview](https://learn.microsoft.com/en-us/azure/azure-sql/database/develop-overview?view=azuresql)
-  - Updated: 2026-05-26T08:00:00.000Z → 2026-12-07T23:39:00.000Z
-- [Documentation](https://learn.microsoft.com/en-us/azure/azure-sql/database/?view=azuresql)
-  - Updated: 2026-10-21T17:40:00Z → 2026-11-18T23:32:00Z
-- [What's new?](https://learn.microsoft.com/en-us/azure/azure-sql/database/doc-changes-updates-release-notes-whats-new?view=azuresql)
-  - Updated: 2026-10-29T08:00:00.000Z → 2026-12-10T08:00:00.000Z
-- [Upgrade to Hyperscale](https://learn.microsoft.com/en-us/azure/azure-sql/database/free-tier-upgrade-to-hyperscale?view=azuresql)
-  - Updated: 2026-11-02T18:37:00.000Z → 2026-12-03T18:37:00.000Z
-- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/azure-sql/database/free-tier-faq?view=azuresql)
-  - Updated: 2026-11-06T18:38:00.000Z → 2026-11-18T23:32:00.000Z
-- [Replicas](https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale-replicas?view=azuresql)
-  - Updated: 2025-10-17T08:00:00.000Z → 2026-11-16T08:00:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/azure-sql/database/service-tier-hyperscale-frequently-asked-questions-faq?view=azuresql)
-  - Updated: 2026-10-19T17:38:00.000Z → 2026-11-18T23:32:00.000Z
-- [Quickstarts](https://learn.microsoft.com/en-us/azure/azure-sql/database/quickstart-content-reference-guide?view=azuresql)
-  - Updated: 2026-01-27T18:35:00.000Z → 2026-11-18T23:32:00.000Z
-- [Azure portal, PowerShell, Az CLI](https://learn.microsoft.com/en-us/azure/azure-sql/database/single-database-create-quickstart?view=azuresql)
-  - Updated: 2026-01-23T08:00:00.000Z → 2026-11-10T18:36:00.000Z
-- [Connectivity architecture](https://learn.microsoft.com/en-us/azure/azure-sql/database/connectivity-architecture?view=azuresql)
-  - Updated: 2026-02-26T23:41:00.000Z → 2026-11-24T18:40:00.000Z
-- [Connect and query](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-content-reference-guide?view=azuresql)
-  - Updated: 2026-09-29T17:41:00.000Z → 2026-11-10T18:36:00.000Z
-- *...and 11 more*
-
-### Deleted Pages
-
-- ~~Azure SQL decision tree~~ (https://learn.microsoft.com/en-us/azure/azure-sql/azure-sql-decision-tree?view=azuresql)
+- [Node.js](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-nodejs?view=azuresql)
+  - Updated: 2025-06-17T22:32:00.000Z → 2026-12-08T08:00:00.000Z
+- [Migrate a Node.js application](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-passwordless-migration-nodejs?view=azuresql)
+  - Updated: 2025-08-06T17:40:00.000Z → 2026-12-08T08:00:00.000Z
+- [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql)
+  - Updated: 2026-11-02T08:00:00.000Z → 2026-12-16T23:38:00.000Z
 
 ## Classified Pages
 
@@ -237,7 +191,7 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 | [Azure Hybrid Benefit](https://learn.microsoft.com/en-us/azure/azure-sql/azure-hybrid-benefit?view=azuresql) | decision-making | 0.70 | Describes Azure Hybrid Benefit discounts and how to allocate existing licenses; contains product-specific cost decision guidance beyond generic concepts. |
 | [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/azure-sql/database/policy-reference?view=azuresql) | security | 0.70 | Lists specific Azure Policy definition names, effects, and scopes for Azure SQL Database and Managed Instance, which are product-specific security/compliance configurations. |
 | [Azure SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/region-availability?view=azuresql) | deployment | 0.70 | Centralized matrix of which Azure SQL Database features are available in which Azure regions; region-by-feature support tables are product-specific deployment constraints that an LLM wouldn't reliably know. |
-| [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql) | deployment | 0.70 | A region-by-region feature availability matrix is highly product-specific and changes over time. It’s used for deployment and planning decisions (which capabilities are available where), and represents expert knowledge not reliably known from training. |
+| [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql) | deployment | 0.70 | The page is a centralized matrix of which Azure SQL Managed Instance features are available in which Azure regions. This region-by-feature support information is product-specific, not generally known, and directly affects deployment and planning decisions (where you can deploy instances that rely on certain features). While it doesn’t list numeric limits, it provides expert, SKU/region-specific availability constraints that best align with deployment-focused guidance. |
 | [Backup immutability for LTR backups](https://learn.microsoft.com/en-us/azure/azure-sql/database/backup-immutability?view=azuresql) | security | 0.70 | Describes WORM immutability semantics for Azure SQL LTR backups and how they protect against deletion/modification, which is product-specific security/compliance configuration. |
 | [Best practices](https://learn.microsoft.com/en-us/azure/azure-sql/database/security-best-practice?view=azuresql) | best-practices | 0.70 | A security playbook for Azure SQL Database and Managed Instance will contain concrete, product-specific recommendations (for example, which features to enable, how to configure them, and in what combinations) that go beyond generic security advice and qualify as expert best-practices content. |
 | [Configure Hyperscale named replicas](https://learn.microsoft.com/en-us/azure/azure-sql/database/hyperscale-named-replica-configure?view=azuresql) | configuration | 0.70 | How-to article with product-specific T-SQL/portal configuration for Hyperscale named replicas (permissions, replica properties, and management operations). Contains concrete configuration patterns unique to Hyperscale named replicas rather than just conceptual description. |
@@ -287,7 +241,6 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 | [Microsoft Entra authentication overview](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-overview?view=azuresql) | security | 0.70 | In-depth overview of Entra authentication for Azure SQL typically includes product-specific security details such as login types, contained users, token/connection string parameters, and required roles/permissions, which qualify as expert security configuration knowledge. |
 | [Microsoft Entra guest users and set as a Microsoft Entra admin](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-aad-guest-users?view=azuresql) | security | 0.70 | Page describes how to create and configure Microsoft Entra guest users and set them as Entra admins for Azure SQL and related services, which is product-specific identity and access configuration (security sub-skill). |
 | [Migrate a .NET application](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-passwordless-migration?view=azuresql) | security | 0.70 | Page is a concrete migration guide for .NET apps to use passwordless connections with Azure SQL. It likely includes product-specific authentication configuration (e.g., connection string formats, Azure AD / managed identity setup, specific parameters and code patterns) that go beyond generic security concepts, fitting the security sub-skill. |
-| [Migrate a Node.js application](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-passwordless-migration-nodejs?view=azuresql) | security | 0.70 | Similar to index 0 but for Node.js, this is a concrete migration guide to passwordless connections with Azure SQL. It likely contains Node.js-specific authentication configuration, library usage, and parameter details for Azure AD / managed identity, which are product-specific security configurations. |
 | [Migrate to Azure SQL](https://learn.microsoft.com/en-us/azure/azure-sql/migration-guides/?view=azuresql) | decision-making | 0.70 | Landing page for Azure SQL migration guides that aggregates scenario-based guidance and likely includes comparisons between Azure SQL Database, Managed Instance, and SQL Server on Azure VMs, helping users decide migration paths and options. This is migration/selection-focused content rather than generic overview. |
 | [Network Security Perimeter](https://learn.microsoft.com/en-us/azure/azure-sql/database/network-security-perimeter?view=azuresql) | security | 0.70 | Network security perimeter content for Azure SQL Database is product-specific security configuration. It likely includes perimeter rules, allowed/blocked traffic patterns, and possibly resource-scoped settings unique to this preview feature, which go beyond generic security concepts. |
 | [Ports - ADO.NET](https://learn.microsoft.com/en-us/azure/azure-sql/database/adonet-v12-develop-direct-route-ports?view=azuresql) | configuration | 0.70 | Explains connection behavior for ADO.NET 4.5+ and ports beyond 1433; includes product-specific connectivity configuration details and behavior. |
@@ -328,6 +281,7 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 | [Create and configure](https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-manage?view=azuresql) | configuration | 0.68 | The article focuses on creating and configuring a database watcher, which implies product-specific configuration steps and options (watcher properties, enablement settings, and operational parameters) rather than just a conceptual overview. These configuration details (specific setting names and how to set them in the Azure portal) are not generic knowledge and qualify as expert, product-specific configuration guidance. |
 | [Database level CMK](https://learn.microsoft.com/en-us/azure/azure-sql/database/transparent-data-encryption-byok-database-level-overview?view=azuresql) | security | 0.68 | Page provides product-specific security configuration details for Transparent Data Encryption using customer-managed keys at the database level, including which Azure SQL offerings support this capability and how it integrates with Azure Key Vault. This is concrete, implementation-focused security guidance rather than a generic conceptual overview. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-faq?view=azuresql) | troubleshooting | 0.68 | FAQ pages for preview monitoring features typically include product-specific error messages, behavioral quirks, and targeted resolutions (for example, why data isn’t appearing, supported regions/limitations, and how to interpret watcher output). These symptom→cause→solution details are not generic SQL knowledge and qualify as troubleshooting-focused expert knowledge. |
+| [Migrate a Node.js application](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-passwordless-migration-nodejs?view=azuresql) | security | 0.68 | The page provides product-specific guidance for configuring passwordless authentication from a Node.js app to Azure SQL Database, including concrete connection patterns and security-focused configuration details that go beyond generic concepts. |
 | [Migrating SQL Server Workloads FAQ](https://learn.microsoft.com/en-us/azure/azure-sql/migration-guides/modernization?view=azuresql) | decision-making | 0.68 | FAQ content for migrating SQL Server to Azure SQL typically includes scenario-based guidance, comparisons between Azure SQL Database, Managed Instance, and SQL Server on Azure VM, and recommendations for modernization paths. This goes beyond feature descriptions and helps choose between services and approaches, fitting the decision-making sub-skill. While the summary doesn't show numeric thresholds, migration FAQs on Microsoft Learn usually contain concrete criteria and trade-offs for selecting options. |
 | [.NET with SqlClient](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-dotnet-quickstart?view=azuresql) | integrations | 0.65 | Uses Microsoft.Data.SqlClient with Azure SQL and passwordless auth; includes connection string keywords and auth configuration specific to Azure SQL integration. |
 | [Active geo-replication](https://learn.microsoft.com/en-us/azure/azure-sql/database/active-geo-replication-configure-portal?view=azuresql) | configuration | 0.65 | Details configuration of active geo-replication and failover via portal/CLI, including specific settings and options unique to Azure SQL. |
@@ -476,6 +430,7 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 | [Monitoring and tuning in SQL Database](https://learn.microsoft.com/en-us/azure/azure-sql/database/monitor-tune-overview?view=azuresql) | 0.20 | Described as an overview of monitoring and performance tuning capabilities and methodology; overviews generally lack specific limits, configuration tables, or error-code-based troubleshooting. It’s primarily conceptual guidance rather than detailed expert knowledge. |
 | [Move sharded data](https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-scale-configure-deploy-split-and-merge?view=azuresql) | 0.20 | The summary indicates this is a deployment/how-to page for the split-merge tool with a lifecycle note about Cloud Services (Classic). From the available text, there are no specific configuration parameter tables, limits, error codes, or decision matrices. It appears to be procedural guidance rather than detailed expert configuration, limits, or troubleshooting content. |
 | [Multi-model features](https://learn.microsoft.com/en-us/azure/azure-sql/multi-model-features?view=azuresql) | 0.20 | Explains multi-model capabilities conceptually (relational, graph, JSON, XML, spatial, key-value) without product-specific limits, configuration parameters, or decision matrices. |
+| [Node.js](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-nodejs?view=azuresql) | 0.20 | Quickstart tutorial showing how to connect and query Azure SQL using Node.js; focuses on basic SDK usage and sample code without product-specific configuration tables, limits, error codes, or specialized patterns beyond what an LLM would already know. |
 | [Query editor (Classic)](https://learn.microsoft.com/en-us/azure/azure-sql/database/query-editor-classic?view=azuresql) | 0.20 | Appears to be a high-level description of the classic Azure portal query editor experience; no clear indication of detailed configuration tables, limits, or troubleshooting mappings. |
 | [Request quota increases](https://learn.microsoft.com/en-us/azure/azure-sql/database/quota-increase-request?view=azuresql) | 0.20 | Page focuses on the process for submitting a support request to increase quotas, not on listing specific numeric limits, tier-specific quotas, or timeout values. It lacks detailed configuration parameters, decision matrices, or error-code-based troubleshooting, so none of the expert-knowledge sub-skill types apply. |
 | [Ruby](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-ruby?view=azuresql) | 0.20 | Quickstart tutorial showing how to connect and query Azure SQL using Ruby; primarily step-by-step code sample without product-specific configuration tables, limits, or detailed integration parameter references beyond generic connection usage. |
@@ -517,7 +472,6 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 | [Import a database from a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
 | [Load data with BCP](https://learn.microsoft.com/en-us/azure/azure-sql/load-from-csv-with-bcp?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
 | [Log diagnostic telemetry](https://learn.microsoft.com/en-us/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
-| [Node.js](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-nodejs?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
 | [PHP](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-php?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
 | [Query sample data](https://learn.microsoft.com/en-us/azure/azure-sql/database/free-tier-sample?view=azuresql) | - | Tutorial focused on learning SQL with sample data and building a simple app; does not indicate detailed limits, configuration matrices, or troubleshooting content. |
 | [Quickstarts](https://learn.microsoft.com/en-us/azure/azure-sql/database/quickstart-content-reference-guide?view=azuresql) | - | Quickstart content reference is a navigational index of other quickstarts, not a technical page with detailed limits, configs, or troubleshooting mappings. |

@@ -1,9 +1,9 @@
 ---
 name: azure-vm-scalesets
-description: Expert knowledge for Azure Virtual Machine Scale Sets development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring autoscale, instance mix/standby pools, zone-aware placement, disk encryption, or VMSS APIs, and other Azure Virtual Machine Scale Sets related development tasks. Not for Azure Virtual Machines (use azure-virtual-machines), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Container Instances (use azure-container-instances).
+description: Expert knowledge for Azure Virtual Machine Scale Sets development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring autoscale, zone-aware placement, standby pools, Spot mix, or VMSS upgrades via CLI/PowerShell/API, and other Azure Virtual Machine Scale Sets related development tasks. Not for Azure Virtual Machines (use azure-virtual-machines), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure App Service (use azure-app-service), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Virtual Machine Scale Sets Skill
@@ -30,9 +30,9 @@ This skill requires **network access** to fetch documentation content:
 | Architecture & Design Patterns | L68-L72 | Designing VM scale sets for high availability and low latency using automatic zone balancing and proximity placement groups for optimal placement and resilience. |
 | Limits & Quotas | L73-L81 | Limits, quotas, and behaviors for VM scale sets, including standby pool sizing/states, Spot instance constraints, placement group limits, and supported configurations. |
 | Security | L82-L93 | Encrypting VMSS disks with ARM/CLI/PowerShell, configuring Key Vault and disk encryption extensions, applying security policies, and setting RBAC for VMSS standby pools. |
-| Configuration | L94-L133 | Configuring VM scale sets: templates, images, networking, zones, upgrades, autoscale, instance mix/protection, health/repairs, maintenance, and CLI/PowerShell/API management. |
-| Integrations & Coding Patterns | L134-L139 | Using standby pool events with Log Analytics for monitoring, and configuring VM Scale Sets with Azure DSC extension for automated configuration management. |
-| Deployment | L140-L145 | Creating VM scale sets from gallery images, migrating flexible sets to zonal deployments, and deploying/updating applications on existing scale sets |
+| Configuration | L94-L134 | Configuring VM scale sets: templates, images, networking, disks, zones, health/repairs, upgrades, autoscale, metrics, instance mix/protection, and CLI/PowerShell/API management. |
+| Integrations & Coding Patterns | L135-L140 | Using standby pool events with Log Analytics for monitoring, and configuring VM Scale Sets with Azure DSC extension for automated configuration management. |
+| Deployment | L141-L146 | Creating VM scale sets from gallery images, migrating flexible sets to zonal deployments, and deploying/updating applications on existing scale sets |
 
 ### Troubleshooting
 | Topic | URL |
@@ -95,6 +95,7 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Alert on Automatic Instance Repairs ServiceState changes | https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/alert-rules-automatic-repairs-service-state |
+| Configure Azure Monitor Agent for flexible scale sets | https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/flexible-virtual-machine-scale-sets-monitor-azure-monitor-agent |
 | Define VM scale set configuration with ARM templates | https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/flexible-virtual-machine-scale-sets-rest-api |
 | Configure instance mix for Azure VM scale sets | https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/instance-mix-create |
 | Update instance mix settings on Azure VM scale sets | https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/instance-mix-update |

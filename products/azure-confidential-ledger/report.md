@@ -49,9 +49,9 @@ confusable_not_for: Not for Azure Confidential Computing (use azure-confidential
 - **Unclassified**: 18
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 9
-- **Unchanged**: 31
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 41
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-confidential-ledger/azure-confidential-ledger.csv`
 
@@ -70,31 +70,6 @@ confusable_not_for: Not for Azure Confidential Computing (use azure-confidential
 | *(Unclassified)* | 18 | 43.9% |
 
 ## Changes
-
-### New Pages
-
-- [Verify transparent statements](https://learn.microsoft.com/en-us/azure/confidential-ledger/microsoft-signing-transparency-verify-transparent-statements)
-
-### Updated Pages
-
-- [About Azure confidential ledger](https://learn.microsoft.com/en-us/azure/confidential-ledger/overview)
-  - Updated: 2026-10-19T22:33:00.000Z → 2026-11-24T08:00:00.000Z
-- [Limits](https://learn.microsoft.com/en-us/azure/confidential-ledger/limits)
-  - Updated: 2026-11-05T00:34:00.000Z → 2026-11-25T00:33:00.000Z
-- [Write transaction receipts](https://learn.microsoft.com/en-us/azure/confidential-ledger/write-transaction-receipts)
-  - Updated: 2026-10-19T22:33:00.000Z → 2026-11-25T00:33:00.000Z
-- [User defined functions (UDFs)](https://learn.microsoft.com/en-us/azure/confidential-ledger/user-defined-functions)
-  - Updated: 2026-10-19T22:33:00.000Z → 2026-11-24T08:00:00.000Z
-- [User defined endpoints (UDEs)](https://learn.microsoft.com/en-us/azure/confidential-ledger/user-defined-endpoints)
-  - Updated: 2026-10-19T22:33:00.000Z → 2026-11-24T08:00:00.000Z
-- [Secure Confidential Computing Ledger](https://learn.microsoft.com/en-us/azure/confidential-ledger/secure-confidential-ledger)
-  - Updated: 2026-10-16T08:00:00.000Z → 2026-11-25T00:33:00.000Z
-- [Authenticate ledger nodes](https://learn.microsoft.com/en-us/azure/confidential-ledger/authenticate-ledger-nodes)
-  - Updated: 2026-04-01T22:14:00.000Z → 2026-11-25T00:33:00.000Z
-- [Establish trust on Azure confidential ledger](https://learn.microsoft.com/en-us/azure/confidential-ledger/verify-node-quotes)
-  - Updated: 2024-08-07T16:44:00.000Z → 2026-11-25T00:33:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/confidential-ledger/faq)
-  - Updated: 2026-10-19T22:33:00.000Z → 2026-11-25T00:33:00.000Z
 
 ## Classified Pages
 

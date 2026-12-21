@@ -1,9 +1,9 @@
 ---
 name: azure-databricks
-description: Expert knowledge for Azure Databricks development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Unity Catalog, Lakeflow/Lakebase, Delta Lake/SQL, AI agents/Genie, or model serving endpoints, and other Azure Databricks related development tasks. Not for Azure Synapse Analytics (use azure-synapse-analytics), Azure HDInsight (use azure-hdinsight), Azure Machine Learning (use azure-machine-learning), Azure Data Factory (use azure-data-factory).
+description: Expert knowledge for Azure Databricks development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Unity Catalog, Lakeflow/Lakebase, AI Runtime/agents, Delta Lake/Spark, or model serving APIs, and other Azure Databricks related development tasks. Not for Azure Synapse Analytics (use azure-synapse-analytics), Azure HDInsight (use azure-hdinsight), Azure Machine Learning (use azure-machine-learning), Azure Data Factory (use azure-data-factory).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Databricks Skill
@@ -24,21 +24,20 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Location | Description |
 |----------|----------|-------------|
-| Troubleshooting | L37-L212 | Diagnosing and fixing Azure Databricks issues: audit logs, agents and guardrails, connectors and Lakeflow pipelines, Spark/SQL errors, model serving, Unity Catalog, and cluster/job performance. |
-| Best Practices | L213-L432 | Best-practice patterns for Databricks: cost, compute, governance, networking, ingestion, streaming, Delta/Lakehouse design, AI/RAG/agents, ML/serving, Lakeflow/Lakebase, and performance tuning. |
-| Decision Making | [decision-making.md](decision-making.md) | Guides for choosing and migrating Databricks runtimes, compute, AI/ML/agent options, data governance, connectors, and lakehouse/Lakebase patterns, with cost and performance tradeoffs. |
-| Architecture & Design Patterns | [architecture-patterns.md](architecture-patterns.md) | Architectural blueprints and design patterns for Databricks: DR/HA, networking, governance, Lakeflow/CDC, data modeling, apps/agents, serving, and secure hybrid connectivity. |
-| Limits & Quotas | [limits-quotas.md](limits-quotas.md) | Quotas, limits, and constraints for Azure Databricks compute, AI/Genie, Unity Catalog, Lakeflow pipelines/connectors, Lakebase, SQL, RBAC, and recovery behavior across services. |
-| Security | [security.md](security.md) | Identity, access control, encryption, networking, compliance, and connector auth for securely governing data, AI, Lakeflow, Lakebase, and apps in Azure Databricks. |
-| Configuration | [configuration.md](configuration.md) | Configuring Azure Databricks and Unity Catalog: account/workspace settings, security, networking, cost controls, compute/serverless, AI/agents, Lakeflow/Lakebase, connectors, SQL/Delta options, and CLI/bundles. |
-| Integrations & Coding Patterns | [integrations.md](integrations.md) | Patterns and APIs for integrating Azure Databricks with external data systems, AI/ML tools, agents, Lakeflow/AI Runtime, and SQL/PySpark functions, plus partner and BI/ETL connectors. |
-| Deployment | [deployment.md](deployment.md) | Deploying and managing Azure Databricks workspaces, apps, agents, ML/AI endpoints, Lakeflow/Lakewatch pipelines, and CI/CD (ARM/CLI/Terraform/Bundles), plus networking, regions, and release details. |
+| Troubleshooting | L37-L213 | Diagnosing and fixing Azure Databricks issues: Spark/SQL errors, connectors and Lakeflow pipelines, model serving, DR, guardrails, artifacts, CLI/IDE, and performance/availability problems. |
+| Best Practices | L214-L437 | Best-practice guidance for performance, cost, reliability, governance, security, streaming, RAG/agents, Lakeflow, Lakebase, and model serving across all Azure Databricks features. |
+| Decision Making | [decision-making.md](decision-making.md) | Guides for making architecture and migration decisions in Azure Databricks: choosing runtimes, compute, AI/agents, Unity Catalog, Lakeflow/Lakebase, connectors, costs, and upgrade/migration paths. |
+| Architecture & Design Patterns | [architecture-patterns.md](architecture-patterns.md) | Architectural patterns for Databricks: DR/HA, networking & security, governance, Lakeflow/Lakebase design, CDC & streaming, AI/BI modeling, agents, feature serving, and intelligent document pipelines. |
+| Limits & Quotas | [limits-quotas.md](limits-quotas.md) | Limits, quotas, and constraints for Azure Databricks compute, AI/ML, connectors, Lakeflow pipelines, Lakebase, Unity Catalog, RBAC, and SQL features, plus related budgeting and capacity settings. |
+| Security | [security.md](security.md) | Identity, access control, encryption, networking, compliance, and connector auth for securing Azure Databricks, Unity Catalog, Lakeflow, Apps, AI/agents, and external data sources. |
+| Configuration | [configuration.md](configuration.md) | Configuring Azure Databricks and Unity Catalog across account, workspace, compute, networking, security, AI/ML, Lakeflow, Lakebase, Marketplace, and CLI—plus system tables and telemetry for governance and cost. |
+| Integrations & Coding Patterns | [integrations.md](integrations.md) | Patterns and APIs for integrating Databricks with external data systems, BI/ML tools, agents, Lakehouse Federation, Lakeflow, AI Runtime, and detailed PySpark/SQL function references. |
+| Deployment | [deployment.md](deployment.md) | Deploying and managing Azure Databricks workspaces, apps, agents, pipelines, and models to production using ARM/CLI/Portal/Terraform/Bundles, plus CI/CD, scaling, networking, and mobile/Genie deployment. |
 
 ### Troubleshooting
 | Topic | URL |
 |-------|-----|
-| Reference Azure Databricks diagnostic audit log events | https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/audit-logs |
-| Operate and troubleshoot managed disaster recovery replication and failover in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/admin/managed-disaster-recovery/manage-failover |
+| Operate and troubleshoot Azure Databricks managed DR | https://learn.microsoft.com/en-us/azure/databricks/admin/managed-disaster-recovery/manage-failover |
 | Handle long-running tasks with Supervisor Agent continuation | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-bricks/multi-agent-supervisor-long-running-tasks |
 | Troubleshoot custom code agent deployments on Databricks | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/debug-agent |
 | Monitor Genie Agents activity with audit logs | https://learn.microsoft.com/en-us/azure/databricks/ai-bi/admin/audit |
@@ -47,8 +46,6 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot Azure Databricks Artifact Registry issues | https://learn.microsoft.com/en-us/azure/databricks/artifact-registry/troubleshooting |
 | Troubleshoot classic compute termination error codes | https://learn.microsoft.com/en-us/azure/databricks/compute/troubleshooting/cluster-error-codes |
 | Debug Spark applications using Databricks Spark UI | https://learn.microsoft.com/en-us/azure/databricks/compute/troubleshooting/debugging-spark-ui |
-| Troubleshoot Kafka streaming on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/connect/streaming/kafka/faq |
-| Monitor Databricks dashboard usage with audit logs | https://learn.microsoft.com/en-us/azure/databricks/dashboards/monitor-usage |
 | Test and monitor Unity Gateway guardrails | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/service-policies/test-and-monitor |
 | Troubleshoot common Databricks CLI issues | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/troubleshooting |
 | Diagnose and fix Databricks Connect for Python issues | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-connect/python/troubleshooting |
@@ -84,7 +81,6 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot WKB_PARSE_ERROR in Databricks | https://learn.microsoft.com/en-us/azure/databricks/error-messages/wkb-parse-error-error-class |
 | Troubleshoot WKT_PARSE_ERROR in Databricks | https://learn.microsoft.com/en-us/azure/databricks/error-messages/wkt-parse-error-error-class |
 | Troubleshoot common Genie Agent issues | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/troubleshooting |
-| Resolve common Genie cost and budget issues | https://learn.microsoft.com/en-us/azure/databricks/genie/genie-cost-budgets-faq |
 | Troubleshoot Azure Databricks Auto Loader issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/auto-loader/faq |
 | Monitor and troubleshoot Auto Loader pipelines | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/auto-loader/observability |
 | Troubleshoot 1Password Event Logs connector errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/1password-event-logs-troubleshoot |
@@ -97,6 +93,7 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot Anthropic Lakeflow connector issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/anthropic-troubleshoot |
 | Troubleshoot Anysphere Audit Logs connector problems | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/anysphere-audit-logs-troubleshoot |
 | Troubleshoot Anysphere Organization connector issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/anysphere-organization-troubleshoot |
+| Troubleshoot Appfigures connector HTTP and auth errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/appfigures-troubleshoot |
 | Resolve Asana connector sign-in and rate limit errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/asana-troubleshoot |
 | Troubleshoot Atlassian Audit Logs connector issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/atlassian-audit-logs-troubleshoot |
 | Troubleshoot Azure DevOps connector ingestion errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/azure-devops-troubleshoot |
@@ -142,7 +139,7 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot common Pendo connector ingestion issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/pendo-troubleshoot |
 | Troubleshoot Databricks PostgreSQL ingestion issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/postgresql-troubleshoot |
 | Resolve Productboard connector auth, access, and rate-limit errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/productboard-troubleshoot |
-| Troubleshoot query-based connectors in Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/query-based-troubleshoot |
+| Troubleshoot Lakeflow Connect query-based connectors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/query-based-troubleshoot |
 | Troubleshoot QuickBooks connector and API fault errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/quickbooks-troubleshoot |
 | Troubleshoot Databricks RabbitMQ ingestion connector | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/rabbitmq-troubleshoot |
 | Troubleshoot common Reddit Ads connector errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/reddit-ads-troubleshoot |
@@ -156,6 +153,7 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot Databricks SharePoint ingestion errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sharepoint-troubleshoot |
 | Troubleshoot Shopify Lakeflow connector errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/shopify-troubleshoot |
 | Troubleshoot Smartsheet Lakeflow connector problems | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/smartsheet-troubleshoot |
+| Troubleshoot Snyk Audit Logs connector issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/snyk-audit-logs-troubleshoot |
 | Resolve common SQL Server connector issues in Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sql-server-faq |
 | Troubleshoot Databricks SQL Server ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sql-server-troubleshoot |
 | Troubleshoot Square Lakeflow connector authentication and limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/square-troubleshoot |
@@ -164,6 +162,7 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot TeamDesk Lakeflow connector issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/teamdesk-troubleshoot |
 | Troubleshoot TikTok Ads Lakeflow connector errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/tiktok-ads-troubleshoot |
 | Resolve common Lakeflow Connect ingestion pipeline issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/troubleshoot |
+| Diagnose and fix Twilio Lakeflow connector errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/twilio-troubleshoot |
 | Fix UNITY_CATALOG_INITIALIZATION_FAILED in Databricks pipelines | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/uc-initialization-troubleshoot |
 | Troubleshoot Databricks Veeva Vault connector errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/veeva-vault-troubleshoot |
 | Troubleshoot Verkada Lakeflow connector issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/verkada-troubleshoot |
@@ -174,25 +173,24 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot Workday Reports ingestion issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/workday-reports-troubleshoot |
 | Troubleshoot Databricks Workiva ingestion errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/workiva-troubleshoot |
 | Resolve Xero connector auth and rate-limit errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/xero-troubleshoot |
+| Troubleshoot Azure Databricks YouTube Analytics connector errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/youtube-analytics-troubleshoot |
 | Troubleshoot Zendesk Support connector ingestion issues | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zendesk-support-troubleshoot |
 | Troubleshoot Zip connector auth and rate-limit errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zip-troubleshoot |
 | Troubleshoot Zoho Books connector auth and rate limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zoho-books-troubleshoot |
 | Troubleshoot Databricks Zoho CRM connector errors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zoho-crm-troubleshoot |
 | Interpret Zerobus Ingest error codes and handle failures | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-errors |
 | Diagnose and improve Lakeflow Jobs performance | https://learn.microsoft.com/en-us/azure/databricks/jobs/diagnose-job-performance |
-| Use Lakeflow Jobs health scores to diagnose issues | https://learn.microsoft.com/en-us/azure/databricks/jobs/jobs-health |
 | Troubleshoot and repair failed Lakeflow job runs | https://learn.microsoft.com/en-us/azure/databricks/jobs/repair-job-failures |
-| Investigate and resolve Lakewatch system errors | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/system-health/system-errors |
-| Resolve high initialization times in pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/fix-high-init |
+| Diagnose and resolve Lakewatch system errors | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/system-health/system-errors |
+| Diagnose and reduce Lakeflow pipeline initialization time | https://learn.microsoft.com/en-us/azure/databricks/ldp/fix-high-init |
 | Recover Lakeflow pipelines from checkpoint failures | https://learn.microsoft.com/en-us/azure/databricks/ldp/recover-streaming |
 | Debug and inspect Feature Views in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/explore-feature-views |
 | Troubleshoot Databricks Feature Store and limits | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/troubleshooting-and-limitations |
-| Troubleshoot Databricks Model Serving endpoint failures | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-debug |
-| Diagnose deployment failures for served entities | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-deployment-failures |
+| Troubleshoot Azure Databricks model serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-debug |
+| Resolve Databricks model serving deployment failures | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-deployment-failures |
 | Use Genie Code to diagnose serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-genie-code |
+| Validate and troubleshoot models before serving deployment | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-pre-deployment-validation |
 | Fix slow responses and HTTP 429 on endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-slow-requests |
-| Resolve Databricks Model Serving timeout issues | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-timeouts |
-| Monitor and diagnose Databricks serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/monitor-diagnose-endpoints |
 | Troubleshoot Lakebase logical replication issues | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/logical-replication-manage |
 | Resolve Lakebase migration assessment failures | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/migration-assessment-checks |
 | Troubleshoot common Azure Databricks OpenSharing errors | https://learn.microsoft.com/en-us/azure/databricks/opensharing/troubleshooting |
@@ -202,19 +200,22 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot Azure Databricks Partner Connect issues | https://learn.microsoft.com/en-us/azure/databricks/partner-connect/troubleshoot |
 | Troubleshoot Databricks publishing and connections to Power BI | https://learn.microsoft.com/en-us/azure/databricks/partners/bi/power-bi/troubleshooting |
 | Troubleshoot Azure Databricks Git folder errors | https://learn.microsoft.com/en-us/azure/databricks/repos/errors-troubleshooting |
+| Open Azure support requests from Databricks workspaces | https://learn.microsoft.com/en-us/azure/databricks/resources/contact-azure-support |
 | Diagnose browser connectivity issues to Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/resources/network-diagnostic |
+| Submit Databricks support cases with in-product diagnostics | https://learn.microsoft.com/en-us/azure/databricks/resources/submit-support-case-in-product |
 | Detect and repair Delta table issues with FSCK REPAIR TABLE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-fsck |
+| Handle overflow behavior for Databricks try_sum | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_sum |
 | Handle INVALID_UTF8_STRING errors in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/validate_utf8 |
 | Monitor and troubleshoot materialized view refreshes | https://learn.microsoft.com/en-us/azure/databricks/sql/mv-st/materialized-monitor |
 | Use query history to diagnose performance issues | https://learn.microsoft.com/en-us/azure/databricks/sql/user/queries/query-history |
 | Analyze query profiles to find bottlenecks | https://learn.microsoft.com/en-us/azure/databricks/sql/user/queries/query-profile |
-| Troubleshoot and roll back Unity Catalog table conversions | https://learn.microsoft.com/en-us/azure/databricks/tables/convert-to-managed-rollback |
+| Troubleshoot and roll back SET MANAGED conversions | https://learn.microsoft.com/en-us/azure/databricks/tables/convert-to-managed-rollback |
 
 ### Best Practices
 | Topic | URL |
 |-------|-----|
-| Tag Azure Databricks resources for cost attribution | https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/usage-detail-tags |
 | Use default Databricks compute policy families | https://learn.microsoft.com/en-us/azure/databricks/admin/clusters/policy-families |
+| Monitor Lakeflow job cost and performance via system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/jobs-cost |
 | Apply identity best practices in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/best-practices |
 | Apply best practices for Databricks serverless workspaces | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace/serverless-workspaces-best-practices |
 | Synthetically generate agent evaluation sets | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-evaluation/synthesize-evaluation-set |
@@ -226,8 +227,9 @@ This skill requires **network access** to fetch documentation content:
 | Build Databricks unstructured RAG data pipelines | https://learn.microsoft.com/en-us/azure/databricks/agents/tutorials/ai-cookbook/quality-data-pipeline-rag |
 | Improve RAG application quality via key tuning knobs | https://learn.microsoft.com/en-us/azure/databricks/agents/tutorials/ai-cookbook/quality-overview |
 | Optimize RAG chain components for better responses | https://learn.microsoft.com/en-us/azure/databricks/agents/tutorials/ai-cookbook/quality-rag-chain |
+| Operate Unity Gateway budgets and limit increases at scale | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/operate-budgets |
 | Tune Databricks AI Search performance and scaling | https://learn.microsoft.com/en-us/azure/databricks/ai-search/best-practices |
-| Improve Databricks AI Search retrieval quality | https://learn.microsoft.com/en-us/azure/databricks/ai-search/retrieval-quality |
+| Improve Databricks AI Search retrieval quality for RAG and search | https://learn.microsoft.com/en-us/azure/databricks/ai-search/retrieval-quality |
 | Identify and clean up unused Databricks AI Search endpoints | https://learn.microsoft.com/en-us/azure/databricks/ai-search/unused-endpoints |
 | Migrate Databricks library installs from init scripts | https://learn.microsoft.com/en-us/azure/databricks/archive/compute/libraries-init-scripts |
 | Apply best practices for Databricks compute policies | https://learn.microsoft.com/en-us/azure/databricks/archive/compute/policies-best-practices |
@@ -243,7 +245,7 @@ This skill requires **network access** to fetch documentation content:
 | Apply Databricks-specific Power BI performance best practices | https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/power-bi |
 | Use AI-generated comments for Unity Catalog documentation | https://learn.microsoft.com/en-us/azure/databricks/comments/ai-comments |
 | Apply best practices for Databricks classic compute | https://learn.microsoft.com/en-us/azure/databricks/compute/cluster-config-best-practices |
-| Use flexible node types to improve compute reliability | https://learn.microsoft.com/en-us/azure/databricks/compute/flexible-node-types |
+| Use flexible node types for reliable Databricks compute | https://learn.microsoft.com/en-us/azure/databricks/compute/flexible-node-types |
 | Apply best practices for Databricks pools | https://learn.microsoft.com/en-us/azure/databricks/compute/pool-best-practices |
 | Apply best practices for Azure Databricks serverless compute | https://learn.microsoft.com/en-us/azure/databricks/compute/serverless/best-practices |
 | Use DataFrame caching effectively on serverless compute | https://learn.microsoft.com/en-us/azure/databricks/compute/serverless/dataframe-cache |
@@ -251,7 +253,7 @@ This skill requires **network access** to fetch documentation content:
 | Tune SQL warehouse settings for BI workloads | https://learn.microsoft.com/en-us/azure/databricks/compute/sql-warehouse/bi-workload-settings |
 | Control large interactive queries with Query Watchdog | https://learn.microsoft.com/en-us/azure/databricks/compute/troubleshooting/query-watchdog |
 | Apply Azure Databricks data engineering best practices | https://learn.microsoft.com/en-us/azure/databricks/data-engineering/best-practices |
-| Apply observability best practices in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/data-engineering/observability-best-practices |
+| Observability best practices for Azure Databricks streaming | https://learn.microsoft.com/en-us/azure/databricks/data-engineering/observability-best-practices |
 | Best practices for designing Unity Catalog ABAC policies | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/best-practices |
 | Use common ABAC patterns for row filtering and masking | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/common-patterns |
 | Implement dynamic access control with mapping tables | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/mapping-tables |
@@ -263,9 +265,9 @@ This skill requires **network access** to fetch documentation content:
 | Work with legacy Hive metastore objects in Databricks | https://learn.microsoft.com/en-us/azure/databricks/database-objects/hive-metastore |
 | Apply safe usage patterns for DBFS root | https://learn.microsoft.com/en-us/azure/databricks/dbfs/dbfs-root |
 | Follow DBFS and Unity Catalog usage best practices | https://learn.microsoft.com/en-us/azure/databricks/dbfs/unity-catalog |
-| Apply Delta Lake best practices on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/delta/best-practices |
+| Follow Databricks Delta Lake usage best practices | https://learn.microsoft.com/en-us/azure/databricks/delta/best-practices |
 | Handle Delta Lake limitations on Amazon S3 safely | https://learn.microsoft.com/en-us/azure/databricks/delta/s3-limitations |
-| Define job tasks correctly in Databricks bundles | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/bundles/job-task-types |
+| Use Delta Lake selective overwrite options effectively | https://learn.microsoft.com/en-us/azure/databricks/delta/selective-overwrite |
 | View Databricks policy families via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/policy-families-commands |
 | Apply security and performance best practices for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/best-practices |
 | Advanced configuration and usage of Databricks Connect | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-connect/advanced |
@@ -279,18 +281,20 @@ This skill requires **network access** to fetch documentation content:
 | Curate effective Genie Agents for accurate answers | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/best-practices |
 | Test and monitor Genie Agent accuracy at scale | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/monitor |
 | Prompting best practices for Genie Code responses | https://learn.microsoft.com/en-us/azure/databricks/genie-code/tips |
+| Implement cost monitoring for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/cost-monitoring/ |
 | Apply Auto Loader best practices for reliable ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/auto-loader/best-practices |
 | Configure Auto Loader for production workloads | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/auto-loader/production |
 | Use automatic type widening in Databricks Auto Loader | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/auto-loader/type-widening |
 | Use Auto Loader with Unity Catalog securely | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/auto-loader/unity-catalog |
 | Apply common COPY INTO data loading patterns | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/copy-into/examples |
-| Incrementally clone Parquet and Iceberg tables to Delta | https://learn.microsoft.com/en-us/azure/databricks/ingestion/data-migration/clone-parquet |
+| Apply common patterns to managed ingestion pipelines | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/common-patterns |
 | Apply Confluence connector behaviors and FAQs | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/confluence-faq |
 | Safely perform full refreshes of Lakeflow target tables | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/full-refresh |
 | Use Databricks ingestion gateway event logs | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/gateway-event-logs |
 | Configure Jira ingestion pipeline with filters and deletes | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/jira-pipeline |
 | Use Marketo connector effectively in Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/marketo-faq |
 | Apply MySQL column selection rules in CDC pipelines | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/mysql-column-selection |
+| Repair Lakeflow Connect target tables without full refresh | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/repair |
 | Optimize incremental ingestion of Salesforce formula fields | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/salesforce-formula-fields |
 | Configure smart closure for Databricks CDC pipelines | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/smart-closure |
 | Use Zerobus acknowledgment callbacks for async handling | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-callbacks |
@@ -306,12 +310,11 @@ This skill requires **network access** to fetch documentation content:
 | Apply operational excellence best practices in Databricks | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/operational-excellence/best-practices |
 | Optimize Databricks performance and efficiency | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/performance-efficiency/best-practices |
 | Implement reliability best practices on Databricks | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/reliability/best-practices |
-| Author and configure Lakewatch scheduled rules | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/detections/scheduled-detection-rules |
-| Implement Lakewatch streaming detection rules | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/detections/streaming-detection-rules |
 | Investigate threats with Genie in Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/genie/ |
 | Use Genie investigations to triage Lakewatch alerts | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/investigations/ |
 | Build and refine Genie Code document processing pipelines | https://learn.microsoft.com/en-us/azure/databricks/large-language-models/genie-code-document-processing |
 | Optimize pipeline clusters with enhanced autoscaling | https://learn.microsoft.com/en-us/azure/databricks/ldp/auto-scaling |
+| Apply Lakeflow pipeline best practices in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/ldp/best-practices/ |
 | Apply processing guarantees in Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/best-practices/processing-guarantees |
 | Production readiness checklist for Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/best-practices/production-readiness |
 | Implement core Lakeflow pipeline build and run tasks | https://learn.microsoft.com/en-us/azure/databricks/ldp/build-pipelines |
@@ -324,8 +327,9 @@ This skill requires **network access** to fetch documentation content:
 | Infer and evolve JSON schemas with from_json in pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/from-json-schema-evolution |
 | Perform full refreshes of streaming tables safely | https://learn.microsoft.com/en-us/azure/databricks/ldp/full-refresh-st |
 | Delete and vacuum records in Delta Lake tables | https://learn.microsoft.com/en-us/azure/databricks/ldp/gdpr |
+| Design incremental refresh for Databricks materialized views | https://learn.microsoft.com/en-us/azure/databricks/ldp/incremental-refresh |
 | Load data into Lakeflow pipelines from supported sources | https://learn.microsoft.com/en-us/azure/databricks/ldp/load |
-| Apply watermarks for stateful Lakeflow streaming | https://learn.microsoft.com/en-us/azure/databricks/ldp/stateful-processing |
+| Use watermarks for efficient Lakeflow stateful streams | https://learn.microsoft.com/en-us/azure/databricks/ldp/stateful-processing |
 | Write unit tests for Lakeflow pipeline logic | https://learn.microsoft.com/en-us/azure/databricks/ldp/unit-testing |
 | Use Genie Code with AI Runtime for deep learning | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/ai-runtime/develop-workloads/coding-agents/genie-code |
 | Optimize AI Runtime training performance and resiliency | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/ai-runtime/guides/performance-and-resiliency |
@@ -335,9 +339,9 @@ This skill requires **network access** to fetch documentation content:
 | Implement point-in-time correct feature joins | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/time-series |
 | Benchmark Databricks LLM endpoints for latency and throughput | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/prov-throughput-run-benchmark |
 | Prepare large datasets for distributed training on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/load-data/ddl-data |
-| Use express deployments to speed endpoint updates | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/express-deployments |
-| Validate models before Databricks serving deployment | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-pre-deployment-validation |
-| Optimize Databricks Model Serving for production | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/production-optimization |
+| Reduce cost of Databricks model serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-reduce-cost |
+| Monitor health and quality of Databricks Model Serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/monitor-diagnose-endpoints |
+| Optimize Azure Databricks model serving for production | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/production-optimization |
 | Tune and scale Ray clusters on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/ray/scale-ray |
 | Apply deep learning best practices on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/train-model/dl-best-practices |
 | Validate migrated tables with Genie Migrate Data Validation | https://learn.microsoft.com/en-us/azure/databricks/migration/genie-migrate/validate |
@@ -345,30 +349,31 @@ This skill requires **network access** to fetch documentation content:
 | Implement agent observability and quality on Databricks | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/agent-observability-and-quality |
 | Align MLflow LLM judges with human feedback | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/align-judges |
 | Create guidelines-based LLM judges in MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/concepts/judges/guidelines |
-| Evaluate and improve Databricks RAG agents with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/evaluate-app |
 | Evaluate multi-turn conversations with MLflow judges | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/evaluate-conversations |
-| Collect human feedback and build MLflow datasets | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/human-feedback/ |
-| Enable experts to label MLflow traces with Review App | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/human-feedback/expert-feedback/label-existing-traces |
+| Capture human feedback on MLflow agent traces | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/human-feedback/ |
+| Annotate MLflow traces with developer feedback | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/human-feedback/dev-annotations |
+| Use MLflow Review App to label existing traces | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/human-feedback/expert-feedback/label-existing-traces |
 | Evaluate and compare MLflow prompt versions | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/prompt-version-mgmt/prompt-registry/evaluate-prompts |
 | Enrich MLflow traces with tags, context, and feedback | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/enrich-traces |
 | Use MLflow traces to observe and debug agents | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/observe-with-traces/ |
 | Use MLflow Issue Detection to monitor traces | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/observe-with-traces/analyze-traces |
-| Optimize multiple chained prompts with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tutorials/examples/multi-prompt-optimization |
 | Apply software engineering practices to Databricks notebooks | https://learn.microsoft.com/en-us/azure/databricks/notebooks/best-practices |
 | Run Databricks notebooks safely and efficiently | https://learn.microsoft.com/en-us/azure/databricks/notebooks/run-notebook |
 | Configure Lakebase autoscaling for Postgres workloads | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/autoscaling |
-| Detect and remediate issues with Lakebase Insights | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/observability-ai-insights |
+| Tune Lakebase Search for recall, latency, and cost | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/lakebase-search-optimization |
 | Monitor Lakebase Postgres queries with pg_stat_statements | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/pg-stat-statements |
 | Tune Lakebase Postgres planner statistics and autovacuum | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/postgres-statistics |
 | Safely customize Lakebase synced tables in Postgres | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/synced-tables-customize |
 | Handle Lakebase Terraform state and drift | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/terraform-state-and-drift |
 | Optimize OpenSharing to reduce cross-region egress costs | https://learn.microsoft.com/en-us/azure/databricks/opensharing/manage-egress |
-| Apply optimization recommendations on Databricks | https://learn.microsoft.com/en-us/azure/databricks/optimizations/ |
+| Apply Databricks performance optimization recommendations | https://learn.microsoft.com/en-us/azure/databricks/optimizations/ |
 | Optimize Azure Databricks performance with disk caching | https://learn.microsoft.com/en-us/azure/databricks/optimizations/disk-cache |
 | Use dynamic file pruning to optimize Delta joins | https://learn.microsoft.com/en-us/azure/databricks/optimizations/dynamic-file-pruning |
+| Migrate from deprecated full-text indexes to search optimization | https://learn.microsoft.com/en-us/azure/databricks/optimizations/full-text-search-indexes |
 | Manage isolation levels and write conflicts for Delta tables | https://learn.microsoft.com/en-us/azure/databricks/optimizations/isolation/ |
-| Use row-level concurrency for Delta Lake writes | https://learn.microsoft.com/en-us/azure/databricks/optimizations/isolation/row-level-concurrency |
+| Use row-level concurrency to reduce Delta write conflicts | https://learn.microsoft.com/en-us/azure/databricks/optimizations/isolation/row-level-concurrency |
 | Optimize Delta Lake MERGE with low shuffle merge | https://learn.microsoft.com/en-us/azure/databricks/optimizations/low-shuffle-merge |
+| Use predictive optimization for managed tables | https://learn.microsoft.com/en-us/azure/databricks/optimizations/predictive-optimization |
 | Optimize interval and range joins on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/optimizations/range-join |
 | Use Spark UI to optimize Databricks cost and performance | https://learn.microsoft.com/en-us/azure/databricks/optimizations/spark-ui-guide/ |
 | Analyze Spark jobs timeline for Databricks performance | https://learn.microsoft.com/en-us/azure/databricks/optimizations/spark-ui-guide/jobs-timeline |
@@ -386,46 +391,46 @@ This skill requires **network access** to fetch documentation content:
 | Optimize Azure Databricks Lakehouse Federation performance | https://learn.microsoft.com/en-us/azure/databricks/query-federation/performance-recommendations |
 | Encrypt traffic between Azure Databricks cluster worker nodes | https://learn.microsoft.com/en-us/azure/databricks/security/keys/encrypt-otw |
 | Apply custom DNS best practices for VNet-injected Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/network/classic/custom-dns |
-| Apply best practices for Unity Catalog secrets organization and rotation | https://learn.microsoft.com/en-us/azure/databricks/security/secrets/best-practices |
+| Apply best practices for Unity Catalog secrets | https://learn.microsoft.com/en-us/azure/databricks/security/secrets/best-practices |
 | Use SIGNAL and RESIGNAL in Databricks SQL handlers | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/control-flow/signal-stmt |
 | Optimize Delta and Iceberg tables with OPTIMIZE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-optimize |
-| Reorganize Delta tables with REORG TABLE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-reorg-table |
+| Optimize Delta Lake tables with REORG TABLE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-reorg-table |
+| Maintain Delta and Iceberg tables using VACUUM | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-vacuum |
 | Estimate distinct counts with approx_count_distinct | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/approx_count_distinct |
 | Use session_user instead of deprecated current_user | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/current_user |
-| Apply partitioning and liquid clustering in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-partition |
+| Use partitions and liquid clustering in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-partition |
+| Collect table statistics with ANALYZE TABLE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-analyze-compute-statistics |
 | Use OFFSET and LIMIT for pagination in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-offset |
 | Use REPLACE WHERE flows for targeted recomputes | https://learn.microsoft.com/en-us/azure/databricks/sql/mv-st/flows-replace-where |
 | Author effective SQL patterns for Databricks alerts | https://learn.microsoft.com/en-us/azure/databricks/sql/user/alerts/query-patterns |
-| Apply Databricks query performance insights | https://learn.microsoft.com/en-us/azure/databricks/sql/user/queries/performance-insights |
+| Apply Databricks SQL query performance insights and tuning | https://learn.microsoft.com/en-us/azure/databricks/sql/user/queries/performance-insights |
 | Optimize Databricks SQL with RELY constraints | https://learn.microsoft.com/en-us/azure/databricks/sql/user/queries/query-optimization-constraints |
 | Manage schema evolution in Databricks transformWithState state store | https://learn.microsoft.com/en-us/azure/databricks/stateful-applications/schema-evolution |
-| Enable asynchronous progress tracking in Databricks streaming | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/async-progress-checking |
+| Reduce latency with Databricks asynchronous progress tracking | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/async-progress-checking |
 | Manage Structured Streaming checkpoints correctly | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/checkpoints |
 | Run multiple Structured Streaming queries per cluster | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/multiple-streams |
 | Run Databricks Structured Streaming in production | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/production |
-| Optimize and monitor Databricks real-time streaming queries | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/real-time/performance |
-| Use rolling windows for real-time aggregations in Databricks | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/rolling-window |
-| Use on-demand state repartitioning in Databricks streaming | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/state-repartitioning |
-| Optimize and manage stateful Structured Streaming queries | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/stateful-streaming |
+| Optimize and monitor Databricks real-time mode performance | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/real-time/performance |
+| Use rolling windows for Databricks real-time aggregations | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/rolling-window |
+| Manage stateful Structured Streaming on Databricks | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/stateful-streaming |
 | Optimize stateless Structured Streaming queries | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/stateless-streaming |
-| Apply watermarks for Databricks streaming state control | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/watermarks |
-| Use automatic upgrades for Unity Catalog tables | https://learn.microsoft.com/en-us/azure/databricks/tables/automatic-upgrades |
-| Use data skipping statistics for faster Databricks queries | https://learn.microsoft.com/en-us/azure/databricks/tables/data-skipping |
-| Optimize partition discovery for external tables | https://learn.microsoft.com/en-us/azure/databricks/tables/external-partition-discovery |
-| Use deletion vectors for fast row changes | https://learn.microsoft.com/en-us/azure/databricks/tables/features/deletion-vectors |
+| Apply watermarks for Databricks stateful streaming | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/watermarks |
+| Enable and use automatic table upgrades | https://learn.microsoft.com/en-us/azure/databricks/tables/automatic-upgrades |
+| Use data skipping statistics for Delta and Iceberg | https://learn.microsoft.com/en-us/azure/databricks/tables/data-skipping |
+| Optimize external table partition discovery | https://learn.microsoft.com/en-us/azure/databricks/tables/external-partition-discovery |
 | Optimize VARIANT performance with shredding | https://learn.microsoft.com/en-us/azure/databricks/tables/features/variant-shredding |
-| Manage Delta and Iceberg table history and time travel | https://learn.microsoft.com/en-us/azure/databricks/tables/history |
-| Clone Delta and Iceberg tables on Databricks | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/clone |
-| Enrich Databricks tables with comments and metadata | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/custom-metadata |
-| Optimize Delta and Iceberg table layout with Databricks | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/optimize |
+| Use Unity Catalog managed tables effectively | https://learn.microsoft.com/en-us/azure/databricks/tables/managed |
+| Enrich Databricks tables with comments and tags | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/custom-metadata |
+| Optimize Delta and Iceberg table file layout | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/optimize |
 | Use OPTIMIZE EXTENDED for Databricks table layout | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/optimize-extended |
-| Vacuum Delta and Iceberg tables on Databricks | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/vacuum |
+| Vacuum unused data files for Delta and Iceberg | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/vacuum |
 | Interpret table size and reclaim storage in Databricks | https://learn.microsoft.com/en-us/azure/databricks/tables/size |
-| Control Delta and Iceberg data file sizes | https://learn.microsoft.com/en-us/azure/databricks/tables/tune-file-size |
+| Control data file size for Databricks tables | https://learn.microsoft.com/en-us/azure/databricks/tables/tune-file-size |
+| Coordinate schema evolution for Databricks Delta tables | https://learn.microsoft.com/en-us/azure/databricks/tables/update-schema |
 | Design Delta Lake data models on Databricks | https://learn.microsoft.com/en-us/azure/databricks/transform/data-modeling |
 | Implement joins for batch and streaming in Databricks | https://learn.microsoft.com/en-us/azure/databricks/transform/join |
 | Optimize join performance on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/transform/optimize-joins |
 | Define session-scoped Scala and Java UDFs | https://learn.microsoft.com/en-us/azure/databricks/udf/scala |
-| Access task context inside Databricks UDFs | https://learn.microsoft.com/en-us/azure/databricks/udf/udf-task-context |
+| Use task context safely in Databricks UDFs | https://learn.microsoft.com/en-us/azure/databricks/udf/udf-task-context |
 | Scale Unity Gateway model inference throughput safely | https://learn.microsoft.com/en-us/azure/databricks/unity-gateway/scaling-throughput |
 | Download internet data into Azure Databricks volumes | https://learn.microsoft.com/en-us/azure/databricks/volumes/download-internet-files |

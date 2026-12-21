@@ -40,8 +40,8 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 11
+- **Updated Pages**: 0
+- **Unchanged**: 13
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-application-network/azure-application-network.csv`
 
@@ -57,13 +57,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | *(Unclassified)* | 5 | 38.5% |
 
 ## Changes
-
-### Updated Pages
-
-- [Create an Azure Kubernetes Application Network](https://learn.microsoft.com/en-us/azure/application-network/get-started)
-  - Updated: 2026-11-04T07:04:00.000Z → 2026-11-24T23:14:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/application-network/security)
-  - Updated: 2026-11-04T23:06:00.000Z → 2026-11-24T23:14:00.000Z
 
 ## Classified Pages
 

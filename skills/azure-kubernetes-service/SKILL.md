@@ -1,9 +1,9 @@
 ---
 name: azure-kubernetes-service
-description: Expert knowledge for Azure Kubernetes Service (AKS) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring AKS with Entra/RBAC, Istio/ACR, GPUs, Fleet Manager, or AI/LLM tools like KAITO and Ray, and other Azure Kubernetes Service (AKS) related development tasks. Not for Azure Container Apps (use azure-container-apps), Azure Container Instances (use azure-container-instances), Azure Red Hat OpenShift (use azure-redhat-openshift), Azure Virtual Machine Scale Sets (use azure-vm-scalesets).
+description: Expert knowledge for Azure Kubernetes Service (AKS) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring AKS with Entra/RBAC, Fleet, GPUs, KEDA/Kueue autoscaling, or AI/LLM tools like KAITO/Ray, and other Azure Kubernetes Service (AKS) related development tasks. Not for Azure Container Apps (use azure-container-apps), Azure Container Instances (use azure-container-instances), Azure Red Hat OpenShift (use azure-redhat-openshift).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Kubernetes Service (AKS) Skill
@@ -24,13 +24,13 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Location | Description |
 |----------|----------|-------------|
-| Troubleshooting | L37-L63 | Troubleshooting AKS clusters, networking, storage, upgrades, fleet, Windows/GPU nodes, and add-ons using logs, metrics, events, diagnostics tools, and support options. |
+| Troubleshooting | L37-L63 | Diagnosing and fixing AKS cluster issues: networking, DNS, GPU, encryption, upgrades, Windows nodes, Fleet, CLI/desktop tools, logs, events, and add-ons like OSM and Inspektor Gadget. |
 | Best Practices | L64-L121 | AKS production best practices: upgrades, reliability, performance, cost, security, networking, storage/backup, multi-tenancy, GPUs, MLOps, and workload/cluster isolation and resiliency. |
 | Decision Making | L122-L185 | Guidance for AKS design and migration decisions: cluster upgrades, networking, scaling, OS/node images, GPU/LLM choices, cost optimization, compliance, and comparisons with other platforms/services. |
 | Architecture & Design Patterns | L186-L214 | AKS architecture patterns for HA/DR, multi-region and multi-cluster networking, PCI/GPU design, node/pod networking, GitOps/Fleet migration, and resilient stateful app deployments. |
 | Limits & Quotas | L215-L242 | AKS platform limits, quotas, SLAs, and scaling behavior for versions, networking, GPUs, Istio/KEDA, node pools, load balancers, identities, and Fleet Manager APIs. |
-| Security | L243-L327 | Securing AKS clusters: identity & access (Entra, RBAC, managed identities), network & API protection, encryption & certificates, CIS/regulatory hardening, PCI controls, and secure integrations (Istio, ACR, OpenAI, Fleet). |
-| Configuration | [configuration.md](configuration.md) | Configuring AKS clusters and node pools: networking, storage, GPUs, autoscaling, security, extensions, app routing, databases, and multi-cluster/Fleet settings and policies. |
+| Security | L243-L329 | Securing AKS clusters: identity & access (Entra, RBAC, managed identities), network & API hardening, encryption & certificates, policies & PCI compliance, and secure node/workload configuration. |
+| Configuration | [configuration.md](configuration.md) | Configuring AKS and Fleet clusters: networking, storage, GPUs, autoscaling, security, node pools, extensions, ingress, encryption, and monitoring for AI, data, and app workloads. |
 | Integrations & Coding Patterns | [integrations.md](integrations.md) | Patterns and code to integrate AKS workloads with AI/LLM tools (KAITO, Ray, AI Manager), storage, security (Key Vault, CSI), observability, autoscaling (KEDA, Kueue), and dev tools like VS Code and Telepresence. |
 | Deployment | [deployment.md](deployment.md) | Deploying and migrating AKS clusters and apps: CI/CD, GitOps, Terraform/Bicep/CLI, add-ons (Istio, KEDA, OSM, Dapr), storage/Lustre, Wasm/serverless, upgrades, multi-cluster rollout strategies. |
 
@@ -51,7 +51,7 @@ This skill requires **network access** to fetch documentation content:
 | Collect and view kubelet logs from AKS nodes | https://learn.microsoft.com/en-us/azure/aks/kubelet-logs |
 | Abort and inspect AKS long-running operations | https://learn.microsoft.com/en-us/azure/aks/manage-abort-operations |
 | Diagnose and fix common Open Service Mesh add-on issues on AKS | https://learn.microsoft.com/en-us/azure/aks/open-service-mesh-troubleshoot |
-| Use AKS security bulletins for vulnerability mitigation and fixes | https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview |
+| Use AKS security bulletins for vulnerability mitigation | https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview |
 | Troubleshoot Container Network Insights Agent issues on AKS | https://learn.microsoft.com/en-us/azure/aks/troubleshoot-container-network-insights-agent |
 | Troubleshoot SNAT port exhaustion for AKS load balancers | https://learn.microsoft.com/en-us/azure/aks/troubleshoot-source-network-address-translation |
 | Troubleshoot UDP packet drops in AKS clusters | https://learn.microsoft.com/en-us/azure/aks/troubleshoot-udp-packet-drops |
@@ -249,7 +249,7 @@ This skill requires **network access** to fetch documentation content:
 | Use Microsoft Entra ID to secure AI Manager endpoints | https://learn.microsoft.com/en-us/azure/aks/ai-manager/connect-to-endpoint-entra-id |
 | Assign Azure roles for AI Manager access control | https://learn.microsoft.com/en-us/azure/aks/ai-manager/grant-access |
 | Configure RBAC permissions for AKS Desktop projects | https://learn.microsoft.com/en-us/azure/aks/aks-desktop-permissions |
-| Reference AKS service permissions and roles | https://learn.microsoft.com/en-us/azure/aks/aks-service-permissions |
+| Configure AKS service identities and permissions | https://learn.microsoft.com/en-us/azure/aks/aks-service-permissions |
 | Configure AKS API server authorized IP ranges | https://learn.microsoft.com/en-us/azure/aks/api-server-authorized-ip-ranges |
 | Configure AKS API server authorized IP ranges with service tags | https://learn.microsoft.com/en-us/azure/aks/api-server-service-tags |
 | Use customer-managed keys for AKS managed disk encryption | https://learn.microsoft.com/en-us/azure/aks/azure-disk-customer-managed-keys |
@@ -264,6 +264,8 @@ This skill requires **network access** to fetch documentation content:
 | Understand access and identity scenarios in AKS | https://learn.microsoft.com/en-us/azure/aks/concepts-identity |
 | Restrict kubeconfig access using Azure RBAC in AKS | https://learn.microsoft.com/en-us/azure/aks/control-kubeconfig-access |
 | Configure identity-based access to Key Vault via AKS CSI driver | https://learn.microsoft.com/en-us/azure/aks/csi-secrets-store-identity-access |
+| Enable cluster-level FIPS mode for Azure AKS | https://learn.microsoft.com/en-us/azure/aks/enable-fips-cluster |
+| Configure FIPS-compliant node pools in Azure AKS | https://learn.microsoft.com/en-us/azure/aks/enable-fips-nodes |
 | Enable host-based encryption for AKS node data | https://learn.microsoft.com/en-us/azure/aks/enable-host-encryption |
 | Configure Entra ID authorization for AKS Kubernetes API | https://learn.microsoft.com/en-us/azure/aks/entra-id-authorization |
 | Enable Entra ID authentication for AKS control plane | https://learn.microsoft.com/en-us/azure/aks/entra-id-control-plane-authentication |

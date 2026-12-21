@@ -3,7 +3,7 @@ name: azure-iot-hub
 description: Expert knowledge for Azure IoT Hub development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using DPS provisioning, MQTT/AMQP device connections, twins/methods/C2D, routing to Cosmos DB, or Device Update, and other Azure IoT Hub related development tasks. Not for Azure IoT (use azure-iot), Azure IoT Central (use azure-iot-central), Azure IoT Edge (use azure-iot-edge), Azure IoT Operations (use azure-iot-operations).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure IoT Hub Skill
@@ -30,9 +30,9 @@ This skill requires **network access** to fetch documentation content:
 | Architecture & Design Patterns | L80-L86 | Design patterns for DPS lifecycle/HA/DR, VNet connectivity, secure device streams, and reliably persisting ordered IoT Hub events with Cosmos DB. |
 | Limits & Quotas | L87-L94 | IoT Hub and related services limits: quotas, throttling, DPS constraints, Device Update caps, supported protocols, and required network ports for connectivity. |
 | Security | L95-L132 | Securing IoT Hub, DPS, and Device Update: auth (Entra ID/RBAC, SAS, X.509), certificates/keys, TLS, IP/network controls, private endpoints, and security best practices/compliance. |
-| Configuration | L133-L165 | Configuring IoT Hub, DPS, MQTT v5, device/module twins, jobs, messaging, routing, enrichments, file upload, Device Update manifests, IPs, endpoints, and monitoring settings. |
-| Integrations & Coding Patterns | L166-L191 | Patterns and code samples for provisioning devices with DPS and connecting to IoT Hub over MQTT/HTTPS/AMQP, plus using SDKs for twins, direct methods, C2D messages, file upload, jobs, and device update. |
-| Deployment | L192-L205 | Deploying and updating IoT devices and IoT Hub: Device Update setup/agents, delta/image/package updates, failover, platform support, migrations, and job scheduling. |
+| Configuration | L133-L164 | Configuring IoT Hub, DPS, MQTT v5, device/module twins, jobs, messaging, routing, enrichments, file upload, Device Update manifests, IPs, endpoints, and monitoring settings. |
+| Integrations & Coding Patterns | L165-L190 | Patterns and code samples for provisioning devices with DPS and connecting to IoT Hub over MQTT/HTTPS/AMQP, plus using SDKs for twins, direct methods, C2D messages, file upload, jobs, and device update. |
+| Deployment | L191-L204 | Deploying and updating IoT devices and IoT Hub: Device Update setup/agents, delta/image/package updates, failover, platform support, migrations, and job scheduling. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -146,7 +146,6 @@ This skill requires **network access** to fetch documentation content:
 | Handle customer data requests for IoT Hub devices | https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-customer-data-requests |
 | Understand and configure Azure IoT Hub device twins | https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-device-twins |
 | Configure and use IoT Hub direct methods | https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-direct-methods |
-| Configure and use IoT Hub device and service endpoints | https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-endpoints |
 | Use IoT Hub file upload for large device data | https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-file-upload |
 | Configure and manage Azure IoT Hub jobs for device fleets | https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-jobs |
 | Configure cloud-to-device messaging in IoT Hub | https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-messages-c2d |

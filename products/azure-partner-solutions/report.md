@@ -41,9 +41,9 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Migrate (use 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 5
-- **Unchanged**: 93
-- **Deleted Pages**: 10
+- **Updated Pages**: 0
+- **Unchanged**: 98
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-partner-solutions/azure-partner-solutions.csv`
 
 ## Classification Statistics
@@ -58,32 +58,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Migrate (use 
 | *(Unclassified)* | 76 | 77.6% |
 
 ## Changes
-
-### Updated Pages
-
-- [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/faq)
-  - Updated: 2026-09-02T17:21:00.000Z → 2026-11-26T06:13:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/partner-solutions/qumulo/faq)
-  - Updated: 2026-07-20T22:11:00.000Z → 2026-11-26T06:13:00.000Z
-- [Partner services](https://learn.microsoft.com/en-us/azure/partner-solutions/partners)
-  - Updated: 2026-10-12T08:00:00.000Z → 2026-11-17T20:56:00.000Z
-- [Everpure Cloud](https://learn.microsoft.com/en-us/azure/partner-solutions/pure-storage/)
-  - Updated: 2026-08-27T17:12:00Z → 2026-11-26T06:13:00Z
-- [Qumulo](https://learn.microsoft.com/en-us/azure/partner-solutions/qumulo/)
-  - Updated: 2026-05-26T17:19:00Z → 2026-11-26T06:13:00Z
-
-### Deleted Pages
-
-- ~~Arize AI~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/)
-- ~~Create a resource~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/create)
-- ~~FAQ~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/faq)
-- ~~Manage a resource~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/manage)
-- ~~What is Arize AI?~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/arize-ai/overview)
-- ~~LambdaTest - HyperExecute~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/)
-- ~~Create a resource~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/create)
-- ~~FAQ~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/faq)
-- ~~Manage your resource~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/manage)
-- ~~What is LambdaTest - HyperExecute?~~ (https://learn.microsoft.com/en-us/azure/partner-solutions/lambda-test/overview)
 
 ## Classified Pages
 

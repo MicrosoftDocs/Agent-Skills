@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   deployment: Deploying and migrating Azure resources into Enclave workloads using
     catalog templates, Bicep/ARM, CLI, including AVD, App Service, VPN/ExpressRoute,
@@ -10,9 +10,9 @@ category_descriptions:
   architecture-patterns: 'Architectural patterns for Azure Enclave apps: DMZ-based
     public access, planning AVD/AKS topologies, and designing hybrid setups with Azure
     Local.'
-  security: RBAC, identities, encryption, guardrails, and policies to secure Azure
-    Enclave resources (SQL, Storage, AKS, ACR, Cosmos DB, Key Vault, App Service,
-    Service Bus) and set up governance/monitoring.
+  security: 'Securing Azure Enclave: RBAC, approvals, identities, encryption, guardrails,
+    and security policies for AKS, App Service, SQL, Storage, Key Vault, Cosmos DB,
+    ACR, PostgreSQL, Service Bus, and monitoring.'
   best-practices: Design, security, and operational best practices for Azure Enclave,
     including secure architecture patterns and how to manage and harden admin VMs.
   decision-making: Guidance on designing and planning disaster recovery, backup, and
@@ -24,14 +24,14 @@ category_descriptions:
     steps.
 skill_description: Expert knowledge for Azure Enclave development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
-  security, configuration, and deployment. Use when deploying enclave workloads, configuring
-  communities/endpoints, securing AKS/SQL/Storage, or fixing attestation issues, and
-  other Azure Enclave related development tasks. Not for Azure Confidential Computing
-  (use azure-confidential-computing), Azure Attestation (use azure-attestation), Azure
+  security, configuration, and deployment. Use when deploying AVD/App Service, configuring
+  enclave communities/endpoints, or securing AKS/SQL/Storage workloads, and other
+  Azure Enclave related development tasks. Not for Azure Confidential Computing (use
+  azure-confidential-computing), Azure Attestation (use azure-attestation), Azure
   Dedicated HSM (use azure-dedicated-hsm), Azure Cloud Hsm (use azure-cloud-hsm).
-use_when: Use when deploying enclave workloads, configuring communities/endpoints,
-  securing AKS/SQL/Storage, or fixing attestation issues, and other Azure Enclave
-  related development tasks.
+use_when: Use when deploying AVD/App Service, configuring enclave communities/endpoints,
+  or securing AKS/SQL/Storage workloads, and other Azure Enclave related development
+  tasks.
 confusable_not_for: Not for Azure Confidential Computing (use azure-confidential-computing),
   Azure Attestation (use azure-attestation), Azure Dedicated HSM (use azure-dedicated-hsm),
   Azure Cloud Hsm (use azure-cloud-hsm).
@@ -43,14 +43,14 @@ confusable_not_for: Not for Azure Confidential Computing (use azure-confidential
 - **Total Pages**: 99
 - **Fetched**: 99
 - **Fetch Failed**: 0
-- **Classified**: 55
-- **Unclassified**: 44
+- **Classified**: 54
+- **Unclassified**: 45
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 15
-- **Unchanged**: 82
-- **Deleted Pages**: 0
+- **New Pages**: 1
+- **Updated Pages**: 2
+- **Unchanged**: 96
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-enclave/azure-enclave.csv`
 
 ## Classification Statistics
@@ -59,53 +59,30 @@ confusable_not_for: Not for Azure Confidential Computing (use azure-confidential
 |------|-------|------------|
 | architecture-patterns | 3 | 3.0% |
 | best-practices | 2 | 2.0% |
-| configuration | 16 | 16.2% |
+| configuration | 15 | 15.2% |
 | decision-making | 1 | 1.0% |
-| deployment | 11 | 11.1% |
+| deployment | 10 | 10.1% |
 | limits-quotas | 2 | 2.0% |
-| security | 19 | 19.2% |
+| security | 20 | 20.2% |
 | troubleshooting | 1 | 1.0% |
-| *(Unclassified)* | 44 | 44.4% |
+| *(Unclassified)* | 45 | 45.5% |
 
 ## Changes
 
 ### New Pages
 
-- [Create a service catalog resource](https://learn.microsoft.com/en-us/azure/enclave/create-service-catalog-portal)
-- [Managed resources in community and enclave resource groups](https://learn.microsoft.com/en-us/azure/enclave/managed-resources-community-enclave)
+- [Deploy Enclave Management quickstart from the service catalog](https://learn.microsoft.com/en-us/azure/enclave/deploy-enclave-management-service-catalog)
 
 ### Updated Pages
 
-- [Create Domain Name Service forwarder](https://learn.microsoft.com/en-us/azure/enclave/create-domain-name-service-forwarder)
-  - Updated: 2026-10-29T05:12:00.000Z → 2026-11-30T23:13:00.000Z
-- [Create new Enclave Subnet](https://learn.microsoft.com/en-us/azure/enclave/create-new-enclave-subnet)
-  - Updated: 2026-08-13T05:11:00.000Z → 2026-11-30T23:13:00.000Z
-- [Deploy App Service Web App from the service catalog](https://learn.microsoft.com/en-us/azure/enclave/deploy-app-service-web-app-service-catalog)
-  - Updated: 2026-10-17T05:12:00.000Z → 2026-12-11T18:24:00.000Z
-- [Deploy service catalog Template from Azure CLI](https://learn.microsoft.com/en-us/azure/enclave/deploy-template-service-catalog-azure-cli)
-  - Updated: 2026-10-29T22:11:00.000Z → 2026-12-10T23:13:00.000Z
-- [What is Azure Enclave?](https://learn.microsoft.com/en-us/azure/enclave/what-azure-enclave)
-  - Updated: 2026-09-02T08:00:00.000Z → 2026-12-10T06:18:00.000Z
-- [Why use Azure Enclave?](https://learn.microsoft.com/en-us/azure/enclave/why-azure-enclave)
-  - Updated: 2026-10-01T22:10:00.000Z → 2026-12-01T08:00:00.000Z
-- [Azure Enclave FAQs](https://learn.microsoft.com/en-us/azure/enclave/azure-enclave-faq)
-  - Updated: 2026-09-22T17:11:00.000Z → 2026-12-10T06:18:00.000Z
-- [Get started with Azure Enclave](https://learn.microsoft.com/en-us/azure/enclave/onboard)
-  - Updated: 2026-09-22T17:11:00.000Z → 2026-12-10T06:18:00.000Z
-- [Create an enclave](https://learn.microsoft.com/en-us/azure/enclave/create-enclave-portal)
-  - Updated: 2026-09-10T08:00:00.000Z → 2026-11-30T23:13:00.000Z
-- [What is an enclave?](https://learn.microsoft.com/en-us/azure/enclave/what-enclave)
-  - Updated: 2026-08-04T08:00:00.000Z → 2026-11-30T23:13:00.000Z
-- [What is the service catalog?](https://learn.microsoft.com/en-us/azure/enclave/what-service-catalog)
-  - Updated: 2026-08-15T05:12:00.000Z → 2026-12-10T23:13:00.000Z
 - [List of service catalog Templates](https://learn.microsoft.com/en-us/azure/enclave/list-service-catalog-templates)
-  - Updated: 2026-07-01T12:55:00.000Z → 2026-12-10T23:13:00.000Z
-- [Best practices](https://learn.microsoft.com/en-us/azure/enclave/best-practices)
-  - Updated: 2026-09-16T08:00:00.000Z → 2026-12-01T08:00:00.000Z
-- [Understand Domain Name Service](https://learn.microsoft.com/en-us/azure/enclave/understand-domain-name-service)
-  - Updated: 2026-08-07T17:22:00.000Z → 2026-11-30T23:13:00.000Z
-- [Use the service catalog to create Azure resources inside a workload](https://learn.microsoft.com/en-us/azure/enclave/1-4-use-service-catalog-create-azure-resources-workloads)
-  - Updated: 2026-08-10T22:12:00.000Z → 2026-12-10T23:13:00.000Z
+  - Updated: 2026-12-10T23:13:00.000Z → 2026-12-17T12:41:00.000Z
+- [Understand approvals](https://learn.microsoft.com/en-us/azure/enclave/understand-approvals)
+  - Updated: 2026-07-01T12:55:00.000Z → 2026-12-16T23:17:00.000Z
+
+### Deleted Pages
+
+- ~~Deploy Workload Quickstart from the service catalog~~ (https://learn.microsoft.com/en-us/azure/enclave/deploy-workload-quickstart-service-catalog)
 
 ## Classified Pages
 
@@ -146,10 +123,10 @@ confusable_not_for: Not for Azure Confidential Computing (use azure-confidential
 | [Just-in-time access](https://learn.microsoft.com/en-us/azure/enclave/just-in-time-access) | security | 0.70 | The page describes configuring just-in-time access to Azure Enclave scopes using Microsoft Entra PIM and Azure RBAC. This involves product-specific security configuration: role assignments, scopes, and PIM settings for Enclave resources, which are detailed security patterns rather than generic concepts. |
 | [Maintenance mode](https://learn.microsoft.com/en-us/azure/enclave/maintenance-mode) | configuration | 0.70 | Describes specific maintenance modes (General vs Advanced) and how they control changes to Enclave-managed resources, which is a product-specific configuration model. |
 | [Understand Domain Name Service](https://learn.microsoft.com/en-us/azure/enclave/understand-domain-name-service) | configuration | 0.70 | Details how enclaves use Azure-provided DNS by default and how to configure custom DNS servers; product-specific DNS configuration behavior and options constitute expert configuration knowledge. |
-| [Understand approvals](https://learn.microsoft.com/en-us/azure/enclave/understand-approvals) | configuration | 0.70 | Describes the Approvals feature, request queuing, and approver role; contains product-specific governance workflow and role behavior not generally known. |
 | [Understand creation and deletion logic](https://learn.microsoft.com/en-us/azure/enclave/create-and-delete-logic) | configuration | 0.70 | The page explains conditions, dependencies, and locks that must be satisfied before creating or deleting enclave resources and resource groups. These are detailed, product-specific operational and configuration rules not covered by generic Azure knowledge. |
 | [Use the service catalog to create Azure resources inside a workload](https://learn.microsoft.com/en-us/azure/enclave/1-4-use-service-catalog-create-azure-resources-workloads) | deployment | 0.70 | Tutorial for deploying resources via service catalog within Enclave workloads; likely includes Enclave-specific deployment steps, constraints, and alignment with policy guardrails that go beyond generic ARM/Bicep deployment knowledge. |
 | [Observability](https://learn.microsoft.com/en-us/azure/enclave/observability) | configuration | 0.68 | Observability article describes specific logging destinations (Log Analytics, storage accounts), how they affect diagnostic settings and flow logs, and preparation of the NetworkWatcherRG resource group. This is product-specific configuration knowledge (what destinations are supported, how they interact) that goes beyond generic monitoring concepts, fitting the configuration category best. |
+| [Understand approvals](https://learn.microsoft.com/en-us/azure/enclave/understand-approvals) | security | 0.68 | The page describes the Approvals feature specific to Azure Enclave, including the Enclave Approver Role and how approvals gate critical infrastructure changes. This is product-specific governance and access control behavior that goes beyond generic RBAC knowledge, qualifying as security-focused expert configuration guidance. |
 | [Manage approvals](https://learn.microsoft.com/en-us/azure/enclave/manage-approvals) | configuration | 0.66 | Managing approvals article describes how users with the Enclave Approver Role review, approve, and reject requests, including role-specific capabilities and workflow behavior. These are product-specific operational and configuration details for the approvals feature, best mapped to configuration. |
 | [Azure Enclave and Azure Local integration](https://learn.microsoft.com/en-us/azure/enclave/azure-local-integration) | architecture-patterns | 0.65 | Describes how to integrate Enclave with Azure Local for hybrid/disconnected scenarios, including network connection patterns and when to use each service, which is product-specific architectural guidance. |
 | [Create an enclave endpoint and connection](https://learn.microsoft.com/en-us/azure/enclave/1-5-create-enclave-endpoint-connections) | configuration | 0.65 | Creating enclave and community endpoint resources involves defining how inbound and outbound traffic is allowed, which typically includes endpoint configuration parameters (types of endpoints, allowed destinations, connection properties). These are product-specific settings that govern connectivity and are best categorized as configuration. |
@@ -163,7 +140,6 @@ confusable_not_for: Not for Azure Confidential Computing (use azure-confidential
 | [Disaster recovery planning](https://learn.microsoft.com/en-us/azure/enclave/disaster-recovery-planning) | decision-making | 0.60 | Provides Enclave-specific DR planning considerations (multi-region design, traffic routing, service capabilities) to guide architecture and recovery decisions for different scenarios. |
 | [Host a publicly accessible application in an Azure Enclave](https://learn.microsoft.com/en-us/azure/enclave/1-7-host-publicly-accessible-application-azure-enclave) | architecture-patterns | 0.60 | Describes a specific enclave architecture pattern: hosting a web app inside an enclave and exposing it via a separate DMZ enclave using Application Gateway, WAF, public IP, enclave endpoints, and enclave connections. This is a product-specific design pattern for secure public exposure of enclave workloads, which is expert architectural guidance beyond generic web app patterns. |
 | [Install application on a Remote App Virtual Machine](https://learn.microsoft.com/en-us/azure/enclave/application-deployment-using-remote-app-vm) | deployment | 0.60 | Covers using a specific VM service catalog template and scripting model to deploy apps on RemoteApp VMs in Enclave, which is a product-specific deployment pattern. |
-| [List of service catalog Templates](https://learn.microsoft.com/en-us/azure/enclave/list-service-catalog-templates) | deployment | 0.60 | Maps service catalog templates to deployment guidance; likely includes template-specific deployment constraints and requirements that are product-specific and not generally known. |
 | [Shared responsibility model](https://learn.microsoft.com/en-us/azure/enclave/shared-responsibility-model) | security | 0.60 | A shared responsibility model page for Azure Enclave will detail which security and configuration tasks are handled by the platform versus the customer, including Enclave-specific boundaries and obligations. While conceptual, this division of responsibilities is product-specific security guidance that informs how to securely operate workloads within Enclave. |
 | [What are approvals?](https://learn.microsoft.com/en-us/azure/enclave/what-approvals) | security | 0.60 | Approvals for critical infrastructure changes are a governance and security control. Such a page typically details how to configure approvals, roles involved, and enforcement behavior. That is product-specific security/governance configuration beyond generic concepts, fitting the security sub-skill best. |
 
@@ -182,7 +158,6 @@ confusable_not_for: Not for Azure Confidential Computing (use azure-confidential
 | [Deploy Azure Cosmos DB from the service catalog](https://learn.microsoft.com/en-us/azure/enclave/deploy-azure-cosmos-db-service-catalog) | 0.40 | Cosmos DB deployment quickstart; demo-focused and unlikely to include detailed Enclave-specific configuration or limits beyond standard Cosmos DB usage. |
 | [Deploy Azure Kubernetes Service (AKS) workload](https://learn.microsoft.com/en-us/azure/enclave/2-4-deploy-kubernetes-workload) | 0.40 | Tutorial-style deployment of AKS in an enclave; likely step-by-step portal/template usage without detailed config tables, limits, or product-specific gotchas beyond generic AKS knowledge. |
 | [Deploy Azure SQL from the service catalog](https://learn.microsoft.com/en-us/azure/enclave/deploy-azure-sql-service-catalog) | 0.40 | Azure SQL deployment quickstart; sample/demo instructions without detailed configuration matrices or quotas. |
-| [Deploy Workload Quickstart from the service catalog](https://learn.microsoft.com/en-us/azure/enclave/deploy-workload-quickstart-service-catalog) | 0.40 | Quickstart for deploying a workload template; primarily step-by-step portal usage without detailed configuration matrices or limits beyond generic ARM template deployment. |
 | [Deploy a Storage Account from the service catalog](https://learn.microsoft.com/en-us/azure/enclave/deploy-storage-account-service-catalog) | 0.40 | Storage account deployment quickstart; generic deployment steps without detailed Enclave-specific configuration parameters or limits. |
 | [Deploy an Admin Virtual Machine from the service catalog](https://learn.microsoft.com/en-us/azure/enclave/deploy-admin-vm-service-catalog) | 0.40 | Admin VM/jumpbox deployment template article; mostly sample deployment instructions, explicitly not representing best practices, and unlikely to contain detailed Enclave-specific limits or config matrices. |
 | [Monitor your enclaves](https://learn.microsoft.com/en-us/azure/enclave/1-6-monitor-your-enclaves) | 0.40 | Tutorial on monitoring enclaves using existing Azure Monitor and service monitoring capabilities. The summary suggests high-level guidance on using standard monitoring features, not detailed product-specific configuration tables, limits, or troubleshooting mappings, so it does not clearly qualify as expert knowledge. |
@@ -209,7 +184,9 @@ confusable_not_for: Not for Azure Confidential Computing (use azure-confidential
 | [What is the service catalog?](https://learn.microsoft.com/en-us/azure/enclave/what-service-catalog) | 0.30 | Explains what the service catalog is and how it manages template specs; summary suggests conceptual description rather than detailed configuration parameters or limits. |
 | [Azure Enclave Pricing](https://learn.microsoft.com/en-us/azure/enclave/azure-enclave-pricing) | 0.20 | Pricing guidance reference; summary indicates conceptual cost explanation and pointer to calculator, not detailed tier matrices or constraints. |
 | [Create a community](https://learn.microsoft.com/en-us/azure/enclave/create-community-portal) | 0.20 | How-to guide for creating a community in Azure Enclave via the portal; appears to be a basic step-by-step UI tutorial without detailed limits, configuration parameter tables, security role specifics, or troubleshooting/error-code content. |
+| [Deploy Enclave Management quickstart from the service catalog](https://learn.microsoft.com/en-us/azure/enclave/deploy-enclave-management-service-catalog) | 0.20 | The page is a guided deployment article for the Enclave Management template from the service catalog. Based on the summary, it appears to be a step-by-step portal deployment guide without detailed tier matrices, constraints, or configuration parameter tables, so it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Learn Azure Enclave](https://learn.microsoft.com/en-us/azure/enclave/azure-enclave-learn) | 0.20 | Introductory learning page for core concepts; primarily conceptual orientation content. |
+| [List of service catalog Templates](https://learn.microsoft.com/en-us/azure/enclave/list-service-catalog-templates) | 0.20 | Page is a catalog/index that maps service catalog templates to their deployment guidance. It does not itself contain specific limits, configuration parameters, error codes, or decision matrices; those details are in the linked guidance pages, so this page lacks standalone expert knowledge per the defined criteria. |
 | [What is Azure Enclave?](https://learn.microsoft.com/en-us/azure/enclave/what-azure-enclave) | 0.20 | High-level product overview of Azure Enclave; no specific limits, configs, error codes, or detailed patterns beyond general concepts. |
 | [What is a community?](https://learn.microsoft.com/en-us/azure/enclave/what-community) | 0.20 | Conceptual ‘what is a community’ page; no indication of numeric limits or configuration tables. |
 | [What is an enclave?](https://learn.microsoft.com/en-us/azure/enclave/what-enclave) | 0.20 | Conceptual definition of an enclave and its role; no detailed configuration tables, limits, or troubleshooting content indicated. |

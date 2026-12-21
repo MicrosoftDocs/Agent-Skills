@@ -42,8 +42,8 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Cust
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 29
+- **Updated Pages**: 0
+- **Unchanged**: 31
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-face/azure-face.csv`
 
@@ -60,13 +60,6 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Cust
 | *(Unclassified)* | 14 | 45.2% |
 
 ## Changes
-
-### Updated Pages
-
-- [Azure Face documentation](https://learn.microsoft.com/en-us/azure/ai-services/face/face-index)
-  - Updated: 2026-10-19T22:12:00Z → 2026-11-12T04:04:00Z
-- [What's new](https://learn.microsoft.com/en-us/azure/ai-services/face/whats-new-face)
-  - Updated: 2026-04-10T22:08:00.000Z → 2026-12-04T08:00:00.000Z
 
 ## Classified Pages
 

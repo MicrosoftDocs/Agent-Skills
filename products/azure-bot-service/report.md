@@ -46,7 +46,7 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Funct
 - **New Pages**: 0
 - **Updated Pages**: 0
 - **Unchanged**: 65
-- **Deleted Pages**: 1
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-bot-service/azure-bot-service.csv`
 
 ## Classification Statistics
@@ -63,10 +63,6 @@ confusable_not_for: Not for Azure Health Bot (use azure-health-bot), Azure Funct
 | *(Unclassified)* | 16 | 24.6% |
 
 ## Changes
-
-### Deleted Pages
-
-- ~~Reliability guidance~~ (https://learn.microsoft.com/en-us/azure/bot-service/bot-service-reliability-guidance?view=azure-bot-service-4.0)
 
 ## Classified Pages
 

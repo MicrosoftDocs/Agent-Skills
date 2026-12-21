@@ -45,7 +45,10 @@
 | Convert SCOM management packs into Azure Monitor DCRs | https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/convert-management-packs-into-data-collection-rules |
 | Mirror Azure Monitor Logs into Microsoft Fabric | https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/monitor-cross-domain-fabric |
 | Query Azure Monitor resources with Resource Graph | https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/resource-graph-samples |
-| Ingest external health signals into Azure Monitor models | https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/health-report-ingestion |
+| Operate Azure Monitor health models via CLI and PowerShell | https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/cli |
+| Manage data annotations in Azure Monitor health models | https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/data-annotations |
+| Submit external health signals with Health Report Ingestion API | https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/health-report-ingestion |
+| Use Az.CloudHealth PowerShell to manage health models | https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/quickstart-powershell |
 | Authenticate and call Azure Monitor Logs API | https://learn.microsoft.com/en-us/azure/azure-monitor/logs/api/access-api |
 | Format Azure Monitor Logs query API requests | https://learn.microsoft.com/en-us/azure/azure-monitor/logs/api/request-format |
 | Correlate Azure Data Explorer and Resource Graph with logs | https://learn.microsoft.com/en-us/azure/azure-monitor/logs/azure-monitor-data-explorer-proxy |

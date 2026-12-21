@@ -1,9 +1,9 @@
 ---
 name: azure-signalr-service
-description: Expert knowledge for Azure SignalR Service development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring SignalR modes, auth/network access, scaling multi-region hubs, autoscale, or REST/Event Grid APIs, and other Azure SignalR Service related development tasks. Not for Azure Web PubSub (use azure-web-pubsub), Azure Service Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs).
+description: Expert knowledge for Azure SignalR Service development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building ASP.NET Core SignalR apps with Azure SignalR modes, upstream endpoints, Event Grid, or management REST APIs, and other Azure SignalR Service related development tasks. Not for Azure Web PubSub (use azure-web-pubsub), Azure Service Bus (use azure-service-bus), Azure Event Hubs (use azure-event-hubs), Azure Relay (use azure-relay).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure SignalR Service Skill
@@ -29,7 +29,7 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L52-L56 | Guidance on choosing the right SignalR Service mode (Default/Serverless/Classic) and configuring availability zones/zone redundancy for high availability and resilience. |
 | Architecture & Design Patterns | L57-L63 | Patterns for scaling and sharding SignalR, designing resilient multi-region topologies, and architecting high-availability, high-throughput ASP.NET Core SignalR apps with Azure SignalR. |
 | Limits & Quotas | L64-L70 | Message/connection billing rules, capacity planning, throughput limits, and how to scale Azure SignalR instances within quota and performance constraints. |
-| Security | L71-L92 | Securing Azure SignalR: auth (keys, Entra ID, managed identities, custom client auth), RBAC, cross-tenant access, network/private endpoints, NSGs, firewall, key rotation, and Azure Policy compliance. |
+| Security | L71-L92 | Securing Azure SignalR: auth methods, Entra ID/RBAC, managed identities, key rotation, network/private endpoints, NSGs, firewall, Key Vault, and Azure Policy compliance. |
 | Configuration | L93-L104 | Configuring SignalR apps: connection strings, upstream and negotiation endpoints, custom domains, monitoring/metrics, Functions bindings, and using the local emulator for serverless development. |
 | Integrations & Coding Patterns | L105-L121 | Patterns for connecting servers/clients, using management SDK, API Management/App Gateway, and calling SignalR data-plane REST APIs and Event Grid integrations. |
 | Deployment | L122-L132 | Deploying and managing Azure SignalR via CLI, ARM/Bicep templates, autoscale setup, regional moves, and end-to-end web app deployment (incl. GitHub auth) |
@@ -71,7 +71,7 @@ This skill requires **network access** to fetch documentation content:
 ### Security
 | Topic | URL |
 |-------|-----|
-| Disable access key auth and enforce Entra ID for SignalR | https://learn.microsoft.com/en-us/azure/azure-signalr/howto-disable-local-auth |
+| Secure Azure SignalR by disabling access key auth | https://learn.microsoft.com/en-us/azure/azure-signalr/howto-disable-local-auth |
 | Configure network access control for Azure SignalR | https://learn.microsoft.com/en-us/azure/azure-signalr/howto-network-access-control |
 | Secure Azure SignalR with private endpoints | https://learn.microsoft.com/en-us/azure/azure-signalr/howto-private-endpoints |
 | Use Azure SignalR service tags in NSGs | https://learn.microsoft.com/en-us/azure/azure-signalr/howto-service-tags |

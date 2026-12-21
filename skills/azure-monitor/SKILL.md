@@ -1,9 +1,9 @@
 ---
 name: azure-monitor
-description: Expert knowledge for Azure Monitor development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring agents/DCRs, alerts/autoscale, Application Insights, Container Insights, or managed Prometheus, and other Azure Monitor related development tasks. Not for Azure Network Watcher (use azure-network-watcher), Azure Service Health (use azure-service-health), Azure Defender For Cloud (use azure-defender-for-cloud), Azure Security (use azure-security).
+description: Expert knowledge for Azure Monitor development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Log Analytics, Application Insights, Container/VM monitoring, alerts/autoscale, or Prometheus, and other Azure Monitor related development tasks. Not for Azure Network Watcher (use azure-network-watcher), Azure Service Health (use azure-service-health), Azure Defender For Cloud (use azure-defender-for-cloud), Azure Managed Grafana (use azure-managed-grafana).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Monitor Skill
@@ -28,10 +28,10 @@ This skill requires **network access** to fetch documentation content:
 | Best Practices | L116-L154 | Best practices for configuring, scaling, and optimizing Azure Monitor alerts, metrics, logs, autoscale, Kubernetes/VM monitoring, Prometheus, and cost/performance across clouds. |
 | Decision Making | L155-L193 | Guides for choosing Azure Monitor agents, alerts, ingestion/topology, costs, and migration paths (MMA/WAD/SCOM/Splunk/Prometheus/SDKs) plus workspace, tables, and visualization decisions. |
 | Architecture & Design Patterns | L194-L199 | Designing end-to-end Azure Monitor architectures, including enterprise-scale layouts, data flows, and secure network topologies using Private Link for monitoring traffic. |
-| Limits & Quotas | L200-L228 | Limits, quotas, performance, and scale behavior for Azure Monitor: ingestion caps, retention, alerts, queries, workbooks, Container Insights, and managed Prometheus across regions and resources. |
-| Security | L229-L294 | Securing Azure Monitor: auth, RBAC, network/perimeter, TLS, PII/redaction, private link, secure ingestion (OTLP, APIs, ITSM, Grafana), and querying/auditing security logs from many Azure services. |
-| Configuration | [configuration.md](configuration.md) | Configuring Azure Monitor data collection and telemetry: agents, DCRs, pipelines, alerts, autoscale, workbooks, and resource‑specific logs/metrics across VMs, AKS, apps, and many Azure services. |
-| Integrations & Coding Patterns | [integrations.md](integrations.md) | Patterns and code for integrating Azure Monitor with apps and tools: agents, REST/CLI, webhooks, ITSM, Prometheus/Grafana, OpenTelemetry, and KQL query examples for many log tables. |
+| Limits & Quotas | L200-L227 | Limits, quotas, performance, and scale behavior for Azure Monitor: ingestion caps, retention, alerts, queries, workbooks, Container Insights, and managed Prometheus across regions and resources. |
+| Security | L228-L293 | Securing Azure Monitor: auth, RBAC, network/perimeter, TLS, PII/redaction, private link, secure ingestion (OTLP, APIs, ITSM, Grafana), and querying/auditing security logs from many Azure services. |
+| Configuration | [configuration.md](configuration.md) | Configuring Azure Monitor data collection, agents, alerts, pipelines, workbooks, and resource-specific logs/metrics schemas across VMs, Kubernetes, apps, and many Azure/third‑party services. |
+| Integrations & Coding Patterns | [integrations.md](integrations.md) | Patterns and code for integrating Azure Monitor: agents, REST/OTLP/Prometheus APIs, alerts/webhooks/ITSM, App Insights SDKs, Grafana/Power BI/Excel, and KQL query examples for many log tables. |
 | Deployment | [deployment.md](deployment.md) | Deploying and migrating Azure Monitor agents, health models, and pipelines; configuring profilers, Snapshot Debugger, VM insights, and cross-region log replication across Azure and hybrid environments. |
 
 ### Troubleshooting
@@ -213,7 +213,6 @@ This skill requires **network access** to fetch documentation content:
 | Plan Prometheus scraping performance and scale in Azure Monitor | https://learn.microsoft.com/en-us/azure/azure-monitor/containers/prometheus-metrics-scrape-scale |
 | Check supported resources and regions for metrics export | https://learn.microsoft.com/en-us/azure/azure-monitor/data-collection/metrics-export-reference |
 | Size Azure Monitor pipeline for high-throughput ingestion | https://learn.microsoft.com/en-us/azure/azure-monitor/data-collection/pipeline-sizing |
-| Review supported resources and regions for logs export | https://learn.microsoft.com/en-us/azure/azure-monitor/data-collection/platform-logs-reference |
 | Review Azure Monitor service limits and quotas | https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/service-limits |
 | Understand caching behavior in Logs Query API | https://learn.microsoft.com/en-us/azure/azure-monitor/logs/api/cache |
 | Use cross-workspace query limits in Azure Monitor | https://learn.microsoft.com/en-us/azure/azure-monitor/logs/api/cross-workspace-queries |

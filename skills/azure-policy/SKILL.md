@@ -29,9 +29,9 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L52-L59 | Guidance on planning migrations from DSC/Automanage to Machine Configuration/Azure Policy and choosing recommended policy definitions for managing and securing VMs. |
 | Architecture & Design Patterns | L60-L64 | Designing Azure Policy-as-Code workflows, integrating with CI/CD, GitOps, and approvals, and structuring policy repos, environments, and automation for scalable governance. |
 | Security | L65-L174 | Using Azure Policy for security baselines, guest/machine configuration, and mapping built‑in policies to regulatory/compliance frameworks (CIS, NIST, FedRAMP, PCI, ISO, HIPAA, etc.) across clouds. |
-| Configuration | L175-L219 | Designing, assigning, and managing Azure Policy and Machine Configuration: JSON structures, effects, guest config packages, inventory, compliance, remediation, and programmatic policy operations. |
-| Integrations & Coding Patterns | L220-L249 | Patterns and integrations for using Azure Policy: authoring reusable definitions (effects, operators, fields, parameters, tags), grouping into initiatives, Terraform-based assignment, Kubernetes/Gatekeeper, VS Code aliases, deployIfNotExists, and querying/compliance via Resource Graph/Event Grid. |
-| Deployment | L250-L260 | How to deploy and assign Machine Configuration packages via ARM/Bicep/Terraform/REST, publish them to storage, export policy for policy-as-code, and enforce Azure Policy in DevOps pipelines |
+| Configuration | L175-L220 | Designing, assigning, and managing Azure Policy and Machine Configuration: JSON structures, effects, guest config packages, inventory, compliance, remediation, and programmatic policy operations. |
+| Integrations & Coding Patterns | L221-L250 | Patterns and integrations for using Azure Policy: authoring reusable definitions (effects, operators, fields, parameters, tags), grouping into initiatives, Terraform-based assignment, Kubernetes/Gatekeeper, VS Code aliases, deployIfNotExists, and querying/compliance via Resource Graph/Event Grid. |
+| Deployment | L251-L261 | How to deploy and assign Machine Configuration packages via ARM/Bicep/Terraform/REST, publish them to storage, export policy for policy-as-code, and enforce Azure Policy in DevOps pipelines |
 
 ### Troubleshooting
 | Topic | URL |
@@ -211,6 +211,7 @@ This skill requires **network access** to fetch documentation content:
 | Use requestContext().identity in Azure Policy rules | https://learn.microsoft.com/en-us/azure/governance/policy/how-to/using-request-context-identity |
 | Use built-in guest configuration packages in Azure Policy | https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-packages |
 | Map Azure Policy guest configuration packages and modules | https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-packages |
+| Browse and use Azure built-in policy definitions | https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies |
 | Browse and use Azure built-in policy definitions | https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies |
 | Author custom Azure Policy definitions | https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/create-custom-policy-definition |
 | Disallow specific Azure resource types with policy | https://learn.microsoft.com/en-us/azure/governance/policy/tutorials/disallowed-resources |

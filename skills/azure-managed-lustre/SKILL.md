@@ -1,14 +1,14 @@
 ---
 name: azure-managed-lustre
-description: Expert knowledge for Azure Managed Lustre development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when mounting AML via CSI, integrating with Blob/AzCopy, tuning HPC I/O, setting quotas, or securing CMK/NSGs, and other Azure Managed Lustre related development tasks. Not for Azure NetApp Files (use azure-netapp-files), Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Network (use azure-virtual-network), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
+description: Expert knowledge for Azure Managed Lustre development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when deploying AML CSI on AKS, tuning Lustre perf, using Blob/AzCopy HSM, setting quotas, or planning failover, and other Azure Managed Lustre related development tasks. Not for Azure NetApp Files (use azure-netapp-files), Azure Elastic SAN (use azure-elastic-san), Azure Blob Storage (use azure-blob-storage), Azure Virtual Machines (use azure-virtual-machines).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Managed Lustre Skill
 
-This skill provides expert guidance for Azure Managed Lustre. Covers troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. It combines local quick-reference content with remote documentation fetching capabilities.
+This skill provides expert guidance for Azure Managed Lustre. Covers troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. It combines local quick-reference content with remote documentation fetching capabilities.
 
 ## How to Use This Skill
 
@@ -24,19 +24,20 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L36-L41 | Diagnosing and resolving Azure Managed Lustre cluster deployment failures and performance issues, including common error causes, metrics analysis, and tuning/optimization steps. |
-| Best Practices | L42-L47 | Guidance on tuning Azure Managed Lustre performance via optimal file/directory layout, client striping, and network setup (NICs, throughput, latency, and scaling). |
-| Decision Making | L48-L52 | Guidance on using MLPerf Storage benchmarks to estimate performance needs and choose appropriate Azure Managed Lustre configurations and capacity. |
-| Architecture & Design Patterns | L53-L59 | Architectural patterns for Azure Managed Lustre: regional redundancy/failover, tiered checkpoint design, and AKS networking/CSI driver integration. |
+| Troubleshooting | L37-L42 | Diagnosing deployment and performance issues for Azure Managed Lustre, including provisioning failures, configuration problems, throughput/latency bottlenecks, and tuning for optimal IO. |
+| Best Practices | L43-L48 | Guidance on tuning Azure Managed Lustre performance via optimal file/directory layout, client striping, and network setup (NICs, throughput, latency, and scaling). |
+| Decision Making | L49-L53 | Guidance on using MLPerf Storage benchmarks to estimate performance needs and choose appropriate Azure Managed Lustre configurations and capacity. |
+| Architecture & Design Patterns | L54-L59 | Architectural patterns for Azure Managed Lustre: regional redundancy/failover, tiered checkpoint design, and AKS networking/CSI driver integration. |
 | Limits & Quotas | L60-L64 | Configuring and managing user, group, and project storage quotas in Azure Managed Lustre, including setup steps, commands, and best practices for capacity control. |
-| Security | L65-L75 | Securing Azure Managed Lustre: boot security, firewalls/NSGs, CMK encryption, root squash access controls, CSI image integrity, and virtual network encryption configuration. |
-| Configuration | L76-L89 | Configuring Azure Managed Lustre/CSI: prerequisites, client install/upgrade, auto-mounts, ARM parameters, scaling capacity/throughput, and setting up monitoring, metrics, and alerts. |
-| Integrations & Coding Patterns | L90-L102 | Integrating Azure Managed Lustre with Blob, Linux clients, Terraform, and AKS; using the CSI driver for static/dynamic mounts; and importing, exporting, migrating, and restoring data via Blob/AzCopy |
+| Security | L65-L75 | Securing Azure Managed Lustre: image signature verification, Secure Boot, firewall/NSG config, CMK encryption, root squash access control, and virtual network encryption. |
+| Configuration | L76-L87 | Configuring Azure Managed Lustre: prerequisites, Linux client install/upgrade, fstab auto-mounts, ARM templates, scaling capacity/throughput, and monitoring/alerts with Azure Monitor. |
+| Integrations & Coding Patterns | L88-L98 | Using Azure Managed Lustre with Blob and Linux: mounting clients, Terraform provisioning, importing/exporting/migrating POSIX data via Blob/AzCopy, and restoring data with Lustre HSM commands. |
+| Deployment | L99-L103 | Deploying, upgrading, and uninstalling the Azure Managed Lustre CSI driver on AKS clusters, including setup steps, configuration, and lifecycle management. |
 
 ### Troubleshooting
 | Topic | URL |
 |-------|-----|
-| Troubleshoot Azure Managed Lustre cluster deployment issues | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/troubleshoot-deployment |
+| Troubleshoot Azure Managed Lustre deployment issues | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/troubleshoot-deployment |
 | Diagnose and fix Azure Managed Lustre performance issues | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/troubleshoot-performance |
 
 ### Best Practices
@@ -55,7 +56,6 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Design regional redundancy and failover recovery for Azure Managed Lustre | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/amlfs-region-recovery |
 | Design tiered checkpoint architecture with Azure Managed Lustre | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/tiered-checkpoints |
-| Plan AKS networking for Azure Lustre CSI Driver | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-network-planning |
 
 ### Limits & Quotas
 | Topic | URL |
@@ -65,12 +65,12 @@ This skill requires **network access** to fetch documentation content:
 ### Security
 | Topic | URL |
 |-------|-----|
+| Verify Azure Lustre CSI image signatures | https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-image-security |
 | Configure Secure Boot for Azure Managed Lustre clients | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/client-secure-boot |
 | Use Azure Firewall with Azure Managed Lustre in hub-spoke networks | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/configure-firewall |
 | Configure NSG rules for Azure Managed Lustre | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/configure-network-security-group |
 | Use customer-managed keys to encrypt Azure Managed Lustre data | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/customer-managed-encryption-keys |
 | Configure root squash security settings for Azure Managed Lustre | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/root-squash-configure-settings |
-| Verify Azure Lustre CSI Driver container image integrity | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-image-security |
 | Enable and validate virtual network encryption for Azure Managed Lustre | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/vnet-encryption |
 
 ### Configuration
@@ -80,12 +80,10 @@ This skill requires **network access** to fetch documentation content:
 | Configure fstab for automatic Azure Managed Lustre mounts | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/automount-clients-fstab |
 | Install Azure Managed Lustre client packages on Linux | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/client-install |
 | Upgrade Azure Managed Lustre client software safely | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/client-upgrade |
-| Define ARM template parameters for Azure Managed Lustre | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/create-file-system-resource-manager |
+| Define ARM templates for Azure Managed Lustre | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/create-file-system-resource-manager |
 | Expand Azure Managed Lustre capacity and throughput | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/expand-file-system-portal |
 | Configure monitoring and alerts for Azure Managed Lustre with Azure Monitor | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/monitor-file-system |
 | Reference metrics and logs for Azure Managed Lustre monitoring | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/monitor-file-system-reference |
-| Install Azure Lustre CSI Driver on AKS clusters | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-install |
-| Upgrade or uninstall Azure Lustre CSI Driver | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-upgrade |
 
 ### Integrations & Coding Patterns
 | Topic | URL |
@@ -96,7 +94,10 @@ This skill requires **network access** to fetch documentation content:
 | Export Azure Managed Lustre data to Blob Storage | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/export-data |
 | Import data from Blob to Azure Managed Lustre | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/import-data |
 | Migrate POSIX data to Azure Managed Lustre via AzCopy and Blob | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/migrate-data-from-linux |
-| Restore Blob data into Azure Managed Lustre | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/restore-data |
-| Configure dynamic provisioning with Azure Lustre CSI | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-dynamic-provisioning |
-| Mount Azure Managed Lustre in AKS via CSI static provisioning | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-static-provisioning |
-| Use Azure Lustre CSI Driver with AKS workloads | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-csi-driver-kubernetes |
+| Restore Blob data with Lustre HSM commands | https://learn.microsoft.com/en-us/azure/azure-managed-lustre/restore-data |
+
+### Deployment
+| Topic | URL |
+|-------|-----|
+| Deploy Azure Managed Lustre CSI driver on AKS | https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-install |
+| Upgrade or uninstall Azure Lustre CSI driver | https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-uninstall |

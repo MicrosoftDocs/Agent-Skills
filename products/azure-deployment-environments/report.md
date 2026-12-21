@@ -54,8 +54,8 @@ confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure D
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 31
+- **Updated Pages**: 0
+- **Unchanged**: 32
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-deployment-environments/azure-deployment-environments.csv`
 
@@ -75,11 +75,6 @@ confusable_not_for: Not for Azure DevTest Labs (use azure-devtest-labs), Azure D
 | *(Unclassified)* | 10 | 31.2% |
 
 ## Changes
-
-### Updated Pages
-
-- [Azure Deployment Environments retirement guide](https://learn.microsoft.com/en-us/azure/deployment-environments/deployment-environments-retirement-guide)
-  - Updated: 2026-09-14T17:12:00.000Z → 2026-11-30T23:13:00.000Z
 
 ## Classified Pages
 

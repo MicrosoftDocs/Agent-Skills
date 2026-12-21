@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
-  security: 'Securing Azure Pipelines: auth for agents and service connections, secrets/Key
-    Vault, permissions and approvals, artifact/repo protection, policy/compliance
-    checks, and secure YAML practices.'
+  security: 'Securing Azure Pipelines: auth for agents and ARM, secrets/Key Vault,
+    permissions and approvals, secure variables/templates, artifact/repo protection,
+    and automation of security settings.'
   configuration: 'Configuring Azure Pipelines: agents, triggers, environments, variables,
     jobs/stages, YAML schema, and detailed setup for built-in tasks, artifacts, deployments,
     and test/analytics behavior.'
@@ -31,15 +31,15 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Pipelines development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  configuring YAML pipelines, GitHub-hosted agents, service connections, Key Vault
-  secrets, or web app/Kubernetes deployments, and other Azure Pipelines related development
-  tasks. Not for Azure DevOps (use azure-devops), Azure Test Plans (use azure-test-plans),
-  Azure Boards (use azure-boards), Azure Repos (use azure-repos).
-use_when: Use when configuring YAML pipelines, GitHub-hosted agents, service connections,
-  Key Vault secrets, or web app/Kubernetes deployments, and other Azure Pipelines
-  related development tasks.
-confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Test Plans (use
-  azure-test-plans), Azure Boards (use azure-boards), Azure Repos (use azure-repos).
+  configuring YAML pipelines, hosted agents, Key Vault secrets, Kubernetes/web app
+  deploys, or GitHub migration, and other Azure Pipelines related development tasks.
+  Not for Azure DevOps (use azure-devops), Azure Boards (use azure-boards), Azure
+  Repos (use azure-repos), Azure Test Plans (use azure-test-plans).
+use_when: Use when configuring YAML pipelines, hosted agents, Key Vault secrets, Kubernetes/web
+  app deploys, or GitHub migration, and other Azure Pipelines related development
+  tasks.
+confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use azure-boards),
+  Azure Repos (use azure-repos), Azure Test Plans (use azure-test-plans).
 ---
 # Azure Pipelines Crawl Report
 
@@ -53,8 +53,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Test Plans (u
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 6
-- **Unchanged**: 573
+- **Updated Pages**: 1
+- **Unchanged**: 578
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-pipelines/azure-pipelines.csv`
 
@@ -77,18 +77,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Test Plans (u
 
 ### Updated Pages
 
-- [About agents & agent pools](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops)
-  - Updated: 2026-08-18T08:00:00.000Z → 2026-11-13T08:00:00.000Z
-- [Microsoft-hosted agents](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/hosted?view=azure-devops)
-  - Updated: 2026-10-06T08:00:00.000Z → 2026-11-09T08:00:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/github-hosted-faq?view=azure-devops)
-  - Updated: 2026-08-17T17:49:00.000Z → 2026-11-10T19:02:00.000Z
-- [Node.js runners](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/nodejs-runners?view=azure-devops)
-  - Updated: 2026-09-14T22:04:00.000Z → 2026-11-18T21:48:00.000Z
-- [Task types & usage](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/tasks?view=azure-devops)
-  - Updated: 2026-10-28T08:00:00.000Z → 2026-11-13T08:00:00.000Z
-- [resources.webhooks.webhook](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/resources-webhooks-webhook?view=azure-pipelines)
-  - Updated: 2026-09-23T08:00:00.000Z → 2026-11-27T08:00:00.000Z
+- [Manage variable groups](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/variable-groups?view=azure-devops)
+  - Updated: 2025-07-15T16:57:00.000Z → 2026-12-14T08:00:00.000Z
 
 ## Classified Pages
 
@@ -532,7 +522,7 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Test Plans (u
 | [Historical graph for agent pools](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/pool-consumption-report?view=azure-devops) | limits-quotas | 0.70 | Historical pool consumption report is used to diagnose concurrency and online-agent limits; underlying page typically documents specific concurrency limits and thresholds. |
 | [IaaS architecture](https://learn.microsoft.com/en-us/azure/devops/pipelines/architectures/devops-pipelines-iaas-vms-architecture?view=azure-devops) | architecture-patterns | 0.70 | Describes CI/CD architecture for deploying to Azure Virtual Machines using Azure Pipelines; product-specific deployment and environment patterns. |
 | [Kubernetes resource](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/environments-kubernetes?view=azure-devops) | configuration | 0.70 | Explains how to connect Kubernetes clusters as environment resources and manage their status/traceability—product-specific environment configuration. |
-| [Manage variable groups](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/variable-groups?view=azure-devops) | security | 0.70 | Covers variable groups as protected resources, including approvals, checks, and pipeline permissions—product-specific security and access control configuration. |
+| [Manage variable groups](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/variable-groups?view=azure-devops) | security | 0.70 | The page goes beyond a conceptual overview and includes product-specific details on securing variable groups: how secret variables are treated as protected resources, how to apply approvals, checks, and pipeline permissions, and how access differs between secret and non-secret variables. These are Azure DevOps–specific security and access control behaviors that an LLM is unlikely to know from training and map best to the security sub-skill type. |
 | [Migrate Classic pipelines to YAML](https://learn.microsoft.com/en-us/azure/devops/pipelines/release/from-classic-pipelines?view=azure-devops) | decision-making | 0.70 | Migration guidance from Classic to YAML; includes which pipeline types can be exported, limitations (e.g., release pipelines), and likely decision points on how to restructure pipelines. |
 | [Migrate from Jenkins](https://learn.microsoft.com/en-us/azure/devops/pipelines/migrate/from-jenkins?view=azure-devops) | decision-making | 0.70 | Migration guide comparing Jenkins and Azure Pipelines; likely includes mapping of concepts, configuration differences, and recommendations for when/how to move workloads. |
 | [Migrate from Travis](https://learn.microsoft.com/en-us/azure/devops/pipelines/migrate/from-travis?view=azure-devops) | deployment | 0.70 | Page provides concrete, product-specific mapping from .travis.yml to azure-pipelines.yml (e.g., how Travis language, matrix, build, test, and deployment settings translate to Azure Pipelines syntax and features). This is expert, migration-focused deployment knowledge that includes detailed configuration patterns unique to Azure Pipelines and not just generic CI/CD concepts. |

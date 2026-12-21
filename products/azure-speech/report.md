@@ -1,41 +1,40 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
+  configuration: 'Configuring Azure Speech/Voice Live behavior: SDK/CLI inputs, logging,
+    containers, SSML, pronunciation, avatars, Live Interpreter, and event/config references
+    for streaming, TTS, and diarization.'
   deployment: Deploying and running Azure Speech services (STT, TTS, language ID)
     via containers, Kubernetes/Helm, and batch APIs, including custom models and on-premises
     setups.
-  configuration: 'Configuring Azure Speech behavior: audio I/O, logging, containers,
-    SSML, pronunciation, avatars, batch TTS, language ID/diarization, Voice Live options,
-    and API event/config references.'
-  best-practices: 'Best practices for Azure Speech/Voice: preparing audio/video data,
-    improving transcription and synthesis accuracy/latency, managing SDK behavior/resources,
-    and collecting training data for custom voice/avatars.'
+  best-practices: Best practices for audio/video data prep, custom voice/avatars,
+    latency and memory tuning, accuracy features (phrase lists, keywords, LID), reliability,
+    and evaluation of Azure Speech and Voice Live.
   security: 'Securing Azure AI Speech: auth (Entra, RBAC), network isolation (VNet,
     Private Link, sovereign clouds), encryption/BYOK/BYOS, compliance/consent, and
     secure custom/voice/avatar model integration.'
-  integrations: Patterns and APIs for integrating Azure Speech (STT, TTS, translation,
-    avatars, personal voice) with apps, telephony, Voice Live, OpenAI chat, REST/SDK,
-    and automation tools.
+  integrations: Patterns and APIs for integrating Azure Speech (STT, TTS, avatars,
+    translation) with Voice Live, telephony/SIP, OpenAI chat, MCP, Power Automate,
+    and SDK/REST clients.
   decision-making: Guidance on choosing Azure/MAI speech/voice APIs, fast transcription
     options, telephony vs voice agents, and step‑by‑step migrations between Speech
     REST and custom voice services.
-  limits-quotas: Quotas, regions, and lifecycle limits for Azure Speech models/endpoints,
-    plus language/voice availability, multichannel transcription setup, and Partner/custom
-    voice constraints.
-  troubleshooting: Diagnosing and fixing common Azure Speech issues in Foundry (TTS/STT
-    errors, SDK and container problems, deployment failures, and how to collect session/transcription
-    IDs for support).
+  troubleshooting: Diagnosing and fixing Azure Speech-to-text, SDK, and container
+    errors, including session/transcription ID lookup, common failure patterns, and
+    step‑by‑step troubleshooting in Foundry Tools.
+  limits-quotas: Limits, quotas, regions, and lifecycle rules for Azure Speech text-to-speech,
+    custom/partner voices, multichannel transcription, and language/voice availability.
 skill_description: Expert knowledge for Azure Speech in Foundry Tools development
   including troubleshooting, best practices, decision making, limits & quotas, security,
-  configuration, integrations & coding patterns, and deployment. Use when using STT/TTS
-  containers, SSML and pronunciation, avatars/personal voice, Voice Live, or batch
-  speech APIs, and other Azure Speech in Foundry Tools related development tasks.
+  configuration, integrations & coding patterns, and deployment. Use when using Speech
+  STT/TTS, Voice Live avatars/interpreter, SSML/containers, telephony/SIP, or custom
+  voice models, and other Azure Speech in Foundry Tools related development tasks.
   Not for Azure Content Understanding in Foundry Tools (use azure-content-understanding),
   Azure AI Language (use azure-language-service), Azure Translator (use azure-translator),
   Azure AI Bot Service (use azure-bot-service).
-use_when: Use when using STT/TTS containers, SSML and pronunciation, avatars/personal
-  voice, Voice Live, or batch speech APIs, and other Azure Speech in Foundry Tools
-  related development tasks.
+use_when: Use when using Speech STT/TTS, Voice Live avatars/interpreter, SSML/containers,
+  telephony/SIP, or custom voice models, and other Azure Speech in Foundry Tools related
+  development tasks.
 confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use azure-content-understanding),
   Azure AI Language (use azure-language-service), Azure Translator (use azure-translator),
   Azure AI Bot Service (use azure-bot-service).
@@ -44,88 +43,73 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 
 ## Summary
 
-- **Total Pages**: 201
-- **Fetched**: 201
+- **Total Pages**: 202
+- **Fetched**: 202
 - **Fetch Failed**: 0
-- **Classified**: 117
-- **Unclassified**: 84
+- **Classified**: 121
+- **Unclassified**: 81
 
 ### Incremental Update
-- **New Pages**: 3
-- **Updated Pages**: 35
-- **Unchanged**: 163
-- **Deleted Pages**: 1
+- **New Pages**: 1
+- **Updated Pages**: 16
+- **Unchanged**: 185
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-speech/azure-speech.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| best-practices | 15 | 7.5% |
-| configuration | 33 | 16.4% |
-| decision-making | 14 | 7.0% |
+| best-practices | 15 | 7.4% |
+| configuration | 36 | 17.8% |
+| decision-making | 14 | 6.9% |
 | deployment | 7 | 3.5% |
-| integrations | 28 | 13.9% |
-| limits-quotas | 7 | 3.5% |
+| integrations | 26 | 12.9% |
+| limits-quotas | 8 | 4.0% |
 | security | 10 | 5.0% |
-| troubleshooting | 3 | 1.5% |
-| *(Unclassified)* | 84 | 41.8% |
+| troubleshooting | 5 | 2.5% |
+| *(Unclassified)* | 81 | 40.1% |
 
 ## Changes
 
 ### New Pages
 
-- [How to use Live Interpreter](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-use-live-interpreter)
-- [Transcribe audio](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription)
-- [Partner voices (preview)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/partner-voices)
+- [Azure Transcribe Streaming](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/azure-transcribe-streaming-speech-sdk)
 
 ### Updated Pages
 
-- [Real-time synthesis](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/real-time-synthesis-avatar)
-  - Updated: 2026-03-31T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Text to speech FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/faq-tts)
-  - Updated: 2026-10-08T11:04:00.000Z → 2026-11-30T23:13:00.000Z
-- [Speech translation overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation)
-  - Updated: 2026-10-14T22:16:00.000Z → 2026-11-10T15:04:00.000Z
-- [How to recognize and translate speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-translate-speech)
-  - Updated: 2026-11-06T17:07:00.000Z → 2026-11-12T04:04:00.000Z
-- [Voice Live overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live)
-  - Updated: 2026-10-26T08:00:00.000Z → 2026-11-19T08:00:00.000Z
-- [Voice Live language support](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-language-support)
-  - Updated: 2026-09-24T11:04:00.000Z → 2026-12-01T08:00:00.000Z
-- [What's new](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes)
-  - Updated: 2026-05-22T08:00:00.000Z → 2026-11-30T23:13:00.000Z
 - [Language and voice support](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support)
-  - Updated: 2026-11-01T11:04:00.000Z → 2026-11-30T23:13:00.000Z
+  - Updated: 2026-11-30T23:13:00.000Z → 2026-12-11T08:00:00.000Z
 - [Region support](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/regions)
-  - Updated: 2026-10-28T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-- [Quotas and limits](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-services-quotas-and-limits)
-  - Updated: 2026-10-02T08:00:00.000Z → 2026-12-08T18:10:00.000Z
+  - Updated: 2026-12-15T08:00:00.000Z → 2026-12-18T18:11:00.000Z
 - [Speech tools documentation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/index-speech-tools)
-  - Updated: 2026-06-05T22:11:00Z → 2026-11-30T23:13:00Z
+  - Updated: 2026-11-30T23:13:00Z → 2026-12-16T01:08:00Z
 - [Speech to text documentation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/index-speech-to-text)
-  - Updated: 2026-11-02T23:19:00Z → 2026-11-30T23:13:00Z
-- [Get speech recognition results](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-speech-recognition-results)
-  - Updated: 2026-02-25T08:00:00.000Z → 2026-11-05T08:00:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe-2-streaming)
-  - Updated: 2026-10-07T18:53:00.000Z → 2026-11-30T23:13:00.000Z
-- [Fast transcription API](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create)
-  - Updated: 2026-10-19T22:12:00.000Z → 2026-11-20T08:00:00.000Z
-- [Use Azure LLM Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech)
-  - Updated: 2026-10-29T22:16:00.000Z → 2026-11-24T08:00:00.000Z
-- [MAI-Transcribe API](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe)
-  - Updated: 2026-09-24T17:05:00.000Z → 2026-12-03T18:08:00.000Z
-- [How to use Voice Live](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to)
-  - Updated: 2026-10-27T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [How to customize Voice Live input and output](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to-customize)
-  - Updated: 2026-07-01T06:04:00.000Z → 2026-12-09T08:00:00.000Z
-- [Use Voice Live with hosted agents](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-hosted-agent-integration)
-  - Updated: 2026-06-02T19:00:00.000Z → 2026-12-08T08:00:00.000Z
-- *...and 15 more*
-
-### Deleted Pages
-
-- ~~Transcribe audio (preview)~~ (https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription)
+  - Updated: 2026-11-30T23:13:00Z → 2026-12-17T23:12:00Z
+- [How to recognize speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech)
+  - Updated: 2026-11-01T11:04:00.000Z → 2026-12-17T23:12:00.000Z
+- [Language identification](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification)
+  - Updated: 2026-11-04T08:00:00.000Z → 2026-12-17T23:12:00.000Z
+- [Using phrase list to improve recognition](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/improve-accuracy-phrase-list)
+  - Updated: 2026-11-01T11:04:00.000Z → 2026-12-17T23:12:00.000Z
+- [Speech to text FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/faq-stt)
+  - Updated: 2026-11-30T23:13:00.000Z → 2026-12-16T01:08:00.000Z
+- [Text to speech documentation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/index-text-to-speech)
+  - Updated: 2026-11-30T23:13:00Z → 2026-12-16T01:08:00Z
+- [Transcribe audio](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription)
+  - Updated: 2026-12-14T18:04:00.000Z → 2026-12-18T18:11:00.000Z
+- [Voice Live FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-faq)
+  - Updated: 2026-12-08T07:04:00.000Z → 2026-12-18T18:11:00.000Z
+- [Text to speech FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/faq-tts)
+  - Updated: 2026-11-30T23:13:00.000Z → 2026-12-16T01:08:00.000Z
+- [How to use Live Interpreter](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-use-live-interpreter)
+  - Updated: 2026-11-12T04:04:00.000Z → 2026-12-15T23:09:00.000Z
+- [Voice Live language support](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-language-support)
+  - Updated: 2026-12-01T08:00:00.000Z → 2026-12-18T18:11:00.000Z
+- [Known issues](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/known-issues)
+  - Updated: 2025-10-31T08:00:00.000Z → 2026-12-17T23:12:00.000Z
+- [Containers FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-faq)
+  - Updated: 2026-11-30T23:13:00.000Z → 2026-12-16T01:08:00.000Z
 
 ## Classified Pages
 
@@ -140,6 +124,7 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [2025-10-01](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-api-reference-2025-10-01) | integrations | 0.88 | Reference for a particular Voice Live API version including advanced features (avatar streaming, animation data, audio processing) with concrete event and model definitions. This is detailed, versioned API/SDK-style information used for integrations. |
 | [2026-04-10](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-api-reference-2026-04-10) | configuration | 0.88 | Same structure as index 7 but for a different version. A full API reference necessarily includes detailed event schemas and configuration parameters that qualify as expert configuration knowledge. |
 | [2026-07-15](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-api-reference-2026-07-15) | configuration | 0.88 | A complete API reference for events, models, and configuration options. Such references contain exhaustive parameter lists, default values, and constraints for JSON events and models, which are product-specific expert configuration details. |
+| [Known issues](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/known-issues) | troubleshooting | 0.86 | The page is a product-specific known issues list for Azure Speech in Foundry Tools, organized around concrete problems and their resolutions. It likely includes specific error symptoms, causes, and steps to fix or work around them, which matches the troubleshooting pattern and provides expert operational knowledge beyond generic debugging advice. |
 | [Lower speech synthesis latency](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency) | best-practices | 0.85 | Explicitly a best-practices article for lowering latency, including SDK properties, streaming, pre-connection, and code patterns with product-specific behavior and metrics. |
 | [Speech containers with Kubernetes and Helm](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-howto-on-premises) | deployment | 0.85 | Shows defining container images in Helm charts and deploying to Kubernetes clusters; product-specific on-premises deployment pattern. |
 | [Troubleshoot the Speech SDK](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/troubleshooting) | troubleshooting | 0.85 | Dedicated troubleshooting guide for the Speech SDK with concrete symptom-to-solution guidance and likely includes specific error codes/messages and product-specific diagnostic steps that go beyond generic debugging knowledge. |
@@ -148,7 +133,7 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [From Speech to text v3.0 to v3.1](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/migrate-v3-0-to-v3-1) | decision-making | 0.80 | Similar migration guide with concrete API differences and required code changes, supporting version selection and upgrade paths. |
 | [Function calling in Voice Live](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-function-calling) | integrations | 0.80 | Shows how to wire Voice Live with backend tools using the VoiceLive Python SDK, including event handling and function-calling parameters; these are product-specific integration patterns and code-level details. |
 | [How to use compressed input audio](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-use-codec-compressed-audio-input-streams) | configuration | 0.80 | Details supported compressed formats via GStreamer and default streaming format (WAV 16/8 kHz, 16-bit mono); includes product-specific format constraints and defaults. |
-| [Known issues](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/known-issues) | troubleshooting | 0.80 | A known-issues page that lists specific problems and steps to resolve them; typically organized by symptom with product-specific causes and fixes, matching troubleshooting criteria. |
+| [Language and voice support](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support) | limits-quotas | 0.80 | Page is primarily tables of which locales and voices are supported for each Speech feature and region. These capability matrices are effectively product-specific limits (which languages are allowed) that an LLM wouldn't reliably know from training. |
 | [Log audio and transcriptions](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/logging-audio-transcription) | configuration | 0.80 | Explains how to enable, access, and delete audio/transcription logs and their constraints; product-specific logging configuration and behavior. |
 | [Microphone array recommendations](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-sdk-microphone) | best-practices | 0.80 | Provides detailed guidelines on microphone geometry, component selection, and architecture tailored to MAS/Speech SDK; product-specific hardware design best practices. |
 | [Prepare training data](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-voice-training-data) | best-practices | 0.80 | Covers data types and requirements for professional voice fine-tuning; likely includes concrete recommendations and constraints on recordings and scripts specific to this service. |
@@ -158,13 +143,13 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [How to use Voice Live](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to) | integrations | 0.78 | A 'how to use' page for a realtime WebSocket API that explicitly says it is a reference for event message properties specific to Voice Live. This implies detailed event names, JSON fields, and product-specific parameters that LLMs wouldn't know from training, fitting the integrations & coding patterns category. |
 | [Speech to text REST API](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text) | integrations | 0.78 | REST API reference-style page for Azure Speech to text with version-specific details, endpoints, and parameters for fast, batch, enhanced, translation, and custom speech scenarios. This is product-specific integration knowledge (HTTP endpoints, request/response schemas, model management operations) that goes beyond generic LLM training, fitting the integrations sub-skill. |
 | [Use Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-configure-azure-ad-auth) | security | 0.78 | Page describes product-specific Microsoft Entra (Azure AD) authentication setup for the Speech service/Foundry Tools using the Speech SDK, including how to configure the resource and create the SDK configuration object with Entra tokens. This is concrete security configuration (auth method selection, token usage, SDK config) rather than generic concepts, matching the security sub-skill. |
-| [Transcribe audio](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription) | integrations | 0.76 | Explains how to run transcription sessions with MAI Transcribe, Azure speech to text, and OpenAI models, including data zone processing, diarization, and timestamps. This implies model-specific parameters, event contracts, and options that are unique to Voice Live transcription, fitting integrations/configuration patterns. |
 | [Configure OpenSSL for Linux](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-configure-openssl-linux) | configuration | 0.75 | Provides concrete commands, expected outputs, and directory/certificate layout requirements for OpenSSL with Speech SDK on Linux—product- and platform-specific configuration details beyond generic SSL knowledge. |
 | [Enable VNet service endpoint](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-service-vnet-service-endpoint) | security | 0.75 | Describes configuring Speech with VNet service endpoints; likely includes specific network configuration steps, scopes, and security-related settings unique to this service. |
-| [How to use Live Interpreter](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-use-live-interpreter) | integrations | 0.75 | Live Interpreter configuration and sample code per SDK language implies detailed, product-specific configuration parameters, options, and code patterns for real-time speech-to-speech translation, matching the integrations sub-skill definition. |
 | [Pronunciation with SSML](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation) | configuration | 0.75 | Details SSML elements for phonemes, custom lexicons, and math pronunciation; these are specific configuration constructs for Azure Speech. |
+| [Region support](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/regions) | limits-quotas | 0.75 | Contains region identifiers and which capabilities are available per region/endpoint. These region support matrices are product-specific constraints that function like limits and aren't generally known from training. |
 | [SSML document structure and events](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-structure) | configuration | 0.75 | Focuses on SSML document structure and event tags like bookmark/viseme; these are concrete markup elements and attributes that act as configuration for the service. |
 | [Select a specific microphone input device](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-select-audio-input-devices) | configuration | 0.75 | Describes obtaining device IDs and using AudioConfig with constraints (friendly name vs ID); includes specific API usage patterns and gotchas unique to this SDK. |
+| [Voice Live language support](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-language-support) | configuration | 0.75 | A language support page for Voice Live API will contain precise lists of supported languages/locales and how to configure them (e.g., specific language codes, region codes, and parameter values). These are product-specific configuration details and enumerations that qualify as expert knowledge under configuration. |
 | [Language identification containers](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-lid) | configuration | 0.74 | Language identification container docs for Speech Service typically include container image names, required environment variables (like billing and auth settings), and command-line/docker run parameters with specific allowed values and defaults. These are product-specific configuration details not inferable from general training data, fitting the configuration sub-skill type. |
 | [SDK 1.48.2 CRL compatibility update](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/migrate-to-sdk-1-48-2) | best-practices | 0.74 | Page describes a specific CRL caching compatibility issue for Azure AI Speech SDK versions prior to 1.48.2 on Linux and Android, tied to an industry-wide CRL partitioning change and a hard effective date (July 1, 2026). It provides concrete, product-specific guidance on what actions to take (upgrade paths / configuration changes) to avoid service disruption, which qualifies as best-practices. It is not just conceptual; it documents a precise behavior and mitigation unique to this SDK and timeframe. |
 | [Voice Live via SIP](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-sip) | integrations | 0.74 | A SIP connectivity guide for Voice Live API will typically include product-specific SIP trunk and SBC configuration details (URIs, headers, webhook signing behavior, event flows, and call control parameters) that go beyond generic telephony knowledge. These integration details are unique to this service and qualify as expert knowledge for integrations & coding patterns. |
@@ -172,6 +157,7 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [Bring your own model with Voice Live](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-bring-your-own-model) | security | 0.70 | BYOM guidance mentions managed identity and manual role assignment for the Voice Live resource, which implies specific RBAC roles/permissions and authentication configuration—product-specific security configuration details. |
 | [Configure language ID and diarization](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/configure-language-identification-diarization) | configuration | 0.70 | Described as a configuration guide for language identification and speaker diarization across multiple Azure Speech workloads, with SDK and REST examples. This implies product-specific request/response properties and configuration parameters for different transcription modes, which are detailed settings rather than conceptual guidance. |
 | [Configure the datastore](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/spx-data-store-configuration) | configuration | 0.70 | Describes Speech CLI datastore behavior and lookup order (current directory, ./spx/data, built-in datastore) and how settings are stored; this is product-specific configuration knowledge not generally known. |
+| [Containers FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-faq) | troubleshooting | 0.70 | FAQ for Speech service containers includes product-specific error scenarios, configuration nuances, and operational constraints that go beyond generic container usage. It provides symptom-to-cause guidance and container-specific behaviors that an LLM is unlikely to know from training, fitting the troubleshooting category best among the available types. |
 | [Control and monitor connection status](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-control-connections) | configuration | 0.70 | Describes product-specific connection control behavior and APIs (Connection class, events, patterns) for Speech SDK, which are not generic knowledge and map to concrete configuration/usage patterns rather than concepts. |
 | [Custom speech model lifecycle](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-speech-model-and-endpoint-lifecycle) | limits-quotas | 0.70 | Explicitly mentions a concrete lifecycle constraint: endpoints used by F0 Speech resources are deleted after seven days. This is a product-specific numeric limit that affects usage and is unlikely to be known without documentation. |
 | [Custom speech to text containers](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-cstt) | deployment | 0.70 | Describes deploying custom STT containers using models from the custom speech portal; product-specific deployment pattern. |
@@ -187,13 +173,14 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [Handle voice interruptions in chat history](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-auto-truncation) | best-practices | 0.70 | Provides a concrete pattern for truncating conversation text to match interrupted audio, including how to update session context; this is a product-specific best practice for a common edge case. |
 | [How to add proactive messages](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-proactive-messages) | integrations | 0.70 | Shows how to integrate proactive messages into the Voice Live session event loop, including how to trigger pregenerated or LLM-generated messages; this is a product-specific interaction pattern. |
 | [How to recognize and translate speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-translate-speech) | integrations | 0.70 | A 'how to translate speech' article that covers object construction and supported audio formats is likely to include SDK/REST parameters, allowed values, and format constraints specific to Azure Speech, which fits the integrations & coding patterns sub-skill. |
+| [How to recognize speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech) | configuration | 0.70 | Described as a how-to covering object construction, supported audio input formats, and configuration options. This implies product-specific configuration parameters and supported formats that qualify as expert configuration knowledge. |
 | [How to record video samples](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/custom-avatar-record-video-samples) | best-practices | 0.70 | Recording environment, lighting, and data requirements for avatar training are product-specific, prescriptive guidelines (DO/DON'T style). These are concrete best practices unique to Azure custom text-to-speech avatars, not generic theory. |
+| [How to use Live Interpreter](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-use-live-interpreter) | configuration | 0.70 | The article is described as providing Live Interpreter configuration and sample code for each Speech SDK language, which implies product-specific configuration parameters, option names, and required values for real-time speech-to-speech translation. That matches the configuration sub-skill (settings and parameters) with integration aspects, but configuration is primary. |
 | [How to use post-processing](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-post-processing) | configuration | 0.70 | Focused on configuring post-processing options, which typically involves specific setting names, parameters, and allowed values. These product-specific configuration details are expert knowledge. |
 | [How to use the audio input stream](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-use-audio-input-streams) | configuration | 0.70 | Explains requirements and limitations of audio input streams and how to use them; likely includes specific stream configuration options and constraints unique to the SDK. |
 | [Human-labeled transcripts with audio](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-speech-human-labeled-transcriptions) | best-practices | 0.70 | Guidelines for word-by-word transcription quality and representativeness are product-specific best practices for this service’s training/evaluation pipeline. |
 | [Improve tool calling and latency wait times](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-interim-response) | configuration | 0.70 | Page describes the `interim_response` session configuration for Voice Live, including specific configuration parameter names and modes (agent vs model). This is product-specific configuration detail that an LLM is unlikely to infer from general training data, fitting the configuration sub-skill. |
 | [Install and run speech containers](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-howto) | deployment | 0.70 | How-to for downloading, installing, and running Speech containers; includes product-specific deployment requirements. |
-| [Language and voice support](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support) | limits-quotas | 0.70 | Described as tables summarizing language and locale support per feature and region/endpoint. This is expert, product-specific capability data (which locales/voices are supported where) that LLMs won’t know from training. While not numeric quotas, it’s closest to limits-quotas because it enumerates precise support constraints per feature/locale/region. |
 | [MAI-Transcribe-2-Streaming using Azure Speech SDK](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe-2-streaming-speech-sdk) | integrations | 0.70 | Using MAI-Transcribe-2-Streaming with the Speech SDK will involve SDK-specific configuration (recognizer setup, model identifiers, options) that are concrete integration patterns and parameters unique to this service. |
 | [MAI-Transcribe-2-Streaming using Realtime API](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe-2-streaming-realtime) | integrations | 0.70 | How-to for using MAI-Transcribe-2-Streaming with the Realtime API will include request/response schema, endpoint paths, parameters, and possibly headers specific to this model and API, which are product-specific integration details. |
 | [Migrate from retired intent recognition](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/migrate-intent-recognition) | decision-making | 0.70 | Describes retirement of Speech intent recognition and how to choose and migrate to Azure Language or Azure OpenAI, including impact on existing Speech features—service selection and migration decisions. |
@@ -203,13 +190,13 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [Power automate batch transcription](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/power-automate-batch-transcription) | integrations | 0.70 | Describes using the Foundry Tools for Batch Speech to text connector in Power Automate/Power Apps/Logic Apps, which typically involves connector-specific parameters, triggers, and actions. This is an integration pattern between Speech batch transcription and Power Platform with product-specific configuration details. |
 | [Real-time speech to text containers](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-stt) | deployment | 0.70 | Covers how to download, install, and run speech-to-text containers on-premises, including container-specific deployment steps and constraints; this is product-specific deployment guidance beyond generic Docker usage. |
 | [Recommendations and guidelines](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/keyword-recognition-guidelines) | best-practices | 0.70 | Recommendations and guidelines on choosing and tuning keywords and UX with keyword verification; product-specific DO/DON'T style guidance beyond generic theory. |
-| [Region support](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/regions) | limits-quotas | 0.70 | Provides specific region identifiers and endpoint mappings for SDK and REST APIs. This is product-specific availability and endpoint data that changes over time and isn’t generally known to LLMs. Best fit is limits-quotas as it defines concrete regional support constraints. |
 | [SSML overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup) | configuration | 0.70 | Describes using SSML to control pitch, pronunciation, rate, and volume; SSML elements and attributes for Azure Speech are configuration parameters unique to the product. |
 | [SSML phonetic sets](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-ssml-phonetic-sets) | integrations | 0.70 | Page lists Speech-service-specific phonetic/IPA suprasegmental sets and how to reference them via SSML attributes. These are product-specific syntax/values that function as configuration/integration details for the Speech API, not general phonetics knowledge. |
 | [Set up BYOS Speech resource](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/bring-your-own-storage-speech-resource) | security | 0.70 | Explains how to associate a customer-owned storage account with a Speech resource for data artifacts; BYOS wiring and required settings are product-specific security/compliance configuration. |
 | [Sovereign Clouds](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/sovereign-clouds) | security | 0.70 | Sovereign cloud pages typically document cloud-specific endpoints, authentication authorities, and compliance/region constraints that differ from global Azure. These are product- and cloud-specific security and configuration details that an LLM is unlikely to know generically, and they focus on auth and data residency behavior unique to sovereign clouds. |
 | [Structured text phonetic pronunciation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/customize-pronunciation) | configuration | 0.70 | Describes using the Universal Phone Set in a structured text data file, which implies product-specific pronunciation configuration formats and phoneme labels that are not general knowledge. |
 | [Telephony Integration](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/call-center-telephony-integration) | integrations | 0.70 | Telephony integration with SIP/RTP, SBC, and continuous recognition; product-specific integration pattern and requirements for real-time scenarios. |
+| [Text to speech FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/faq-tts) | limits-quotas | 0.70 | FAQ pages for Azure Speech TTS typically include concrete, product-specific details such as supported regions, model availability, pricing-tier behaviors, request rate limits, audio length constraints, and other numeric or policy limits that are not inferable from general training data. These align with limits-quotas expert knowledge rather than generic conceptual info. |
 | [Text to speech REST API](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech) | integrations | 0.70 | REST API reference for text to speech includes concrete HTTP endpoints, headers, query parameters, and request/response schemas, plus authorization options and region-specific voice listing calls. These are product-specific API/parameter details that fit integrations & coding patterns and represent expert knowledge. |
 | [Text to speech containers](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-ntts) | deployment | 0.70 | Covers downloading, installing, and running TTS containers; likely includes container image names, required settings, and deployment-specific constraints. |
 | [Track memory usage](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-track-speech-sdk-memory-usage) | best-practices | 0.70 | Discusses memory management tooling, object logging, and object limits specific to Speech SDK; these are product-specific best practices and gotchas. |
@@ -217,13 +204,13 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [Use Azure LLM Speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech) | configuration | 0.70 | Explains using Azure LLM Speech via enhanced mode on the fast transcription endpoint, which implies specific request configuration parameters and behaviors (multilingual support, prompt-tuning, GPU-accelerated inference). This is product-specific configuration and usage guidance for a particular model/endpoint combination. |
 | [Use BYOS Speech resource for Speech to text](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/bring-your-own-storage-speech-resource-speech-to-text) | configuration | 0.70 | Explains how a BYOS-enabled Speech resource binds to a storage account across multiple STT scenarios, with product-specific setup and usage patterns that go beyond generic storage concepts. |
 | [Use customer-managed keys](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-encryption-of-data-at-rest) | security | 0.70 | Details Speech service–specific encryption behavior and CMK usage for data at rest, including how Microsoft-managed and customer-managed keys apply—product-specific security configuration. |
-| [Using phrase list to improve recognition](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/improve-accuracy-phrase-list) | best-practices | 0.70 | The page gives product-specific guidance on when and how to use phrase lists with Azure Speech (runtime recognition feature, endpoint-level behavior, compatibility with base/custom endpoints, and non-support for batch transcription). These are concrete, service-specific usage details and gotchas rather than generic concepts, fitting best-practices. |
-| [Voice Live language support](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-language-support) | configuration | 0.70 | Language support and configuration for Voice Live API typically involves specific configuration parameters (locale codes, default values, supported/unsupported options). Such details form expert configuration knowledge beyond a simple conceptual list of languages. |
+| [Using phrase list to improve recognition](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/improve-accuracy-phrase-list) | best-practices | 0.70 | The page describes how phrase lists behave as a runtime recognition feature at the endpoint level, including product-specific constraints (works with base/custom endpoints, not batch transcription) and guidance on when/how to use them. This is actionable, service-specific behavior rather than generic speech concepts, fitting best-practices. |
 | [Voice Live telephony integration](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-telephony) | decision-making | 0.70 | Provides guidance on when to use Foundry voice agents with native telephony versus existing Voice Live telephony accelerator solutions, and describes migration to Foundry agents. This is service-selection and migration guidance with scenario-based recommendations, aligning with decision-making. |
 | [How to build a voice agent](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-agent-integration) | integrations | 0.68 | Page is a how-to for wiring Voice Live to Foundry Agent Service, likely including product-specific API/connection parameters, event flows, and configuration details unique to this integration rather than just conceptual guidance. |
 | [How to evaluate Voice Live agents (preview)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-evaluate) | best-practices | 0.68 | Describes an evaluation harness, its modes, and how it measures conversational quality using Foundry evaluators. This kind of article typically includes concrete steps, configuration, and product-specific recommendations for assessing agents, which are actionable best practices unique to Voice Live. |
 | [Quickstart](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/quickstarts/get-started-text-to-speech-avatar) | configuration | 0.68 | Quickstart likely includes product-specific configuration options and parameters for text-to-speech avatar (for example, model/voice/avatar IDs, resolution, format, or other settings) that go beyond generic SDK usage. These are concrete configuration details unique to the Speech avatar feature, fitting the configuration sub-skill. |
 | [Speech to text REST API for short audio](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text-short) | integrations | 0.68 | REST reference-style page for Speech to text short audio typically includes endpoint URLs, required headers, query parameters, authentication token exchange details, and request/response schemas that are specific to this Azure service. These are product-specific API integration details that go beyond generic SDK usage, fitting the integrations category. |
+| [Transcribe audio](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription) | integrations | 0.68 | How-to page for Voice Live standalone transcription using OpenAI SDK with MAI Transcribe, Azure Speech to text, and OpenAI transcription models. Likely includes product-specific WebSocket event contracts, model selection parameters, and configuration details for diarization and timestamps, which are integration-focused and not just generic SDK usage. |
 | [Voice and sound with SSML](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice) | integrations | 0.68 | The page describes concrete SSML elements and attributes (voice, style, role, rate, pitch, volume, inserting audio) specific to Azure Speech text-to-speech behavior. These are product-specific markup and configuration patterns for integrating with the Speech service, beyond generic TTS concepts. |
 | [Azure OpenAI speech to speech chat](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/openai-speech) | integrations | 0.65 | How-to for wiring Speech recognition and synthesis with Azure OpenAI; likely includes SDK/endpoint parameters and integration-specific patterns beyond a simple tutorial. |
 | [Configure output options](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/spx-output-options) | configuration | 0.65 | Explains Speech CLI output options (stdout vs files) and related commands; represents product-specific configuration behavior and options. |
@@ -234,17 +221,18 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [From Speech to text v3.1 to v3.2](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/migrate-v3-1-to-v3-2) | decision-making | 0.65 | Migration guides enumerate version-specific behavior changes, deprecated/renamed fields, and required code updates, often with tables mapping old to new APIs and guidance on when/how to upgrade. This is expert, product-specific decision and migration guidance that helps choose and move between API versions. |
 | [Generate a REST API client library](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/swagger-documentation) | integrations | 0.65 | Explains using Speech service Swagger specs to generate SDKs and which REST APIs are covered; includes product-specific API surface and integration details. |
 | [How to back up and recover speech customization resources](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/resiliency-and-recovery-plan) | best-practices | 0.65 | Provides concrete guidance tied to Speech regions, resource keys, and custom assets (models, voices) for resiliency and recovery—product-specific operational best practices rather than generic DR theory. |
-| [How to recognize speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech) | integrations | 0.65 | How-to guide for using Azure Speech real-time recognition, including supported audio formats and configuration options. Likely contains SDK/REST parameters, specific config names, and allowed values, which are product-specific integration details. |
 | [How to synthesize speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis) | integrations | 0.65 | How-to guide mentions object construction, design patterns, supported audio formats, and custom configuration options, which typically include SDK-specific parameters and patterns unique to this service. |
+| [Language identification](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification) | best-practices | 0.65 | Covers when to use language identification, its latency impact, and guidance like only enabling it when needed. These are product-specific behavioral details and usage recommendations beyond generic concepts. |
 | [Part 1: Locate audio files in storage](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription-audio-data) | best-practices | 0.65 | Describes how to structure and expose audio files for batch transcription, including specifics like using Azure Blob Storage containers, using public URIs, and the constraint that URIs requiring authentication or interactive scripts are not supported. These are product-specific gotchas and actionable recommendations about where and how to host audio, fitting best-practices. |
 | [Part 2: Add user consent](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/personal-voice-create-consent) | security | 0.65 | Page focuses on explicit user consent requirements for voice talent, including specific statements and verification steps; this is product-specific security/compliance guidance about how to legally and securely use personal voice. |
 | [Part 3: Add training datasets](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/professional-voice-create-training-set) | configuration | 0.65 | Focuses on uploading training datasets and meeting data requirements; these are concrete data/config constraints for the service. |
 | [Part 6: Deploy a model](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-speech-deploy-model) | deployment | 0.65 | Covers when deployment is required vs batch transcription not needing an endpoint and mentions endpoint reuse/update; this is product-specific deployment behavior beyond generic how-to. |
 | [Partner voices (preview)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/partner-voices) | limits-quotas | 0.65 | Contains preview-specific constraints and deprecation behavior (not for production use, may be deprecated without notice). While not heavily numeric, these are product-specific usage limits and lifecycle constraints that qualify as expert knowledge about service availability and restrictions. |
 | [Real-time synthesis](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/real-time-synthesis-avatar) | integrations | 0.65 | Real-time synthesis for text-to-speech avatar is likely to include product-specific API/SDK parameters (for Voice Live, streaming, connection setup, latency-related options) and configuration details unique to this feature, which qualify as integration patterns rather than just a conceptual overview. |
+| [Speech to text FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/faq-stt) | troubleshooting | 0.65 | FAQ pages for a specific capability typically include concrete answers about error conditions, configuration nuances, and service-specific behaviors that aren't obvious from general knowledge. While the summary is generic, an STT FAQ for Azure Speech is likely to contain expert troubleshooting details such as error messages, limits, and configuration gotchas, so it best fits troubleshooting. |
 | [Use batch synthesis for text to speech](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-synthesis) | deployment | 0.65 | Covers asynchronous batch synthesis for long audio, including retirement/migration from Long Audio API and constraints like >10-minute audio, which are product-specific deployment/usage details. |
 | [Voice Live overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live) | decision-making | 0.65 | An API overview that explicitly includes pricing and model choice guidance is likely to contain comparison or selection criteria across models/tiers, helping users decide which Voice Live option to use. This aligns with decision-making (service/tier selection and trade-offs), assuming concrete criteria are present. |
-| [Language identification](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification) | best-practices | 0.60 | Describes when to use language identification, its latency impact, and guidance to include it only as needed. This is product-specific usage guidance and performance trade-off advice, fitting best-practices with expert recommendations. |
+| [Azure Transcribe Streaming](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/azure-transcribe-streaming-speech-sdk) | configuration | 0.60 | Describes using a specific preview feature with the Speech SDK, likely including model selection, streaming parameters, and capability constraints. These are product-specific configuration and usage details not generally known from training. |
 | [MAI-Transcribe API](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe) | decision-making | 0.60 | Details specific MAI-Transcribe model variants (2 vs 2.5), supported language counts, and supported workloads (video captioning, meetings, clinical notes, call centers, accessibility, etc.). This helps users decide which model to use for which scenario, with product-specific capabilities and constraints, fitting decision-making. |
 | [Part 4: Use personal voice in your application](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/personal-voice-how-to-use) | integrations | 0.60 | Covers using speakerProfileId for text-to-speech across many languages/locales; likely includes API/SDK usage patterns and parameters for integrating personal voice into applications, which fits product-specific integration patterns. |
 | [Voice Live with Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-agents-quickstart) | integrations | 0.60 | Quickstart for wiring Voice Live to Foundry Agent Service likely includes concrete connection parameters, endpoints, and configuration steps specific to this integration, which are expert integration patterns. |
@@ -254,7 +242,6 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | TOC Title | Confidence | Reason |
 |-----------|------------|--------|
 | [Real-time diarization quickstart](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-stt-diarization) | 0.50 | Quickstart for diarization; mostly example app usage, not configuration matrices or quotas per the summary. |
-| [Containers FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-faq) | 0.40 | FAQ pages can contain expert troubleshooting or limits, but the summary suggests mixed general and technical questions without clear indication of detailed error-code mappings, numeric limits, or configuration tables. Insufficient evidence to classify as expert knowledge under the defined sub-skill types. |
 | [Create a custom video avatar](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/custom-avatar-create) | 0.40 | High-level how-to for creating a custom avatar; from the summary it appears to be a basic workflow/overview without detailed configuration tables, limits, or product-specific troubleshooting. |
 | [Display text format training data](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-speech-display-text-format) | 0.40 | Primarily an explanation of display text format and supported locales; summary doesn’t show concrete config parameters or limits. |
 | [Get speech recognition results](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-speech-recognition-results) | 0.40 | A how-to on getting recognition results. Summary suggests usage guidance, likely sample code, but no explicit mention of config tables, limits, or error-code-based troubleshooting. Without clear evidence of expert-only parameters or constraints, it doesn’t meet the expert-knowledge criteria. |
@@ -286,13 +273,11 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [Post-call transcription and analytics quickstart](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/call-center-quickstart) | 0.30 | Cross-service quickstart for post-call analytics; mainly a tutorial flow without detailed configuration option tables or error mappings. |
 | [Run batch operations](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/spx-batch-operations) | 0.30 | Batch operations article is described at a high level; summary does not indicate detailed config tables, limits, or error mappings. |
 | [Speech CLI quickstart](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/spx-basics) | 0.30 | Quickstart showing basic CLI usage; appears tutorial-like without structured config tables, limits, or error mappings. |
-| [Speech to text FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/faq-stt) | 0.30 | FAQ pages can contain expert details, but the summary suggests general Q&A about speech-to-text without clear evidence of specific limits, error codes, or configuration tables from the provided text. |
 | [Speech to text quickstart](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-speech-to-text) | 0.30 | Quickstart for real-time speech-to-text in Foundry; likely step-by-step tutorial without structured configuration or limits tables. |
 | [Speech translation quickstart](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-speech-translation) | 0.30 | Quickstart for speech translation; primarily step-by-step sample usage, not a configuration or limits reference. |
 | [Text to speech quickstart](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-text-to-speech) | 0.30 | Quickstart likely shows basic usage; summary doesn’t indicate detailed configuration matrices or constraints beyond generic SDK usage. |
 | [Training and testing datasets](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-speech-test-and-train) | 0.30 | Describes dataset types and considerations at a conceptual level; no concrete limits, configs, or product-specific edge cases indicated. |
 | [Use batch synthesis for avatar](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/batch-synthesis-avatar) | 0.30 | Describes batch synthesis avatar API conceptually and use cases. The summary does not indicate presence of numeric limits, detailed configuration parameters, or troubleshooting content. |
-| [Voice Live FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-faq) | 0.30 | A general FAQ page; the summary only indicates common questions and support options. Without explicit mention of error codes, configuration tables, or limits, it is likely high-level Q&A rather than detailed expert troubleshooting or configuration content. |
 | [Voice Live via WebRTC](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-webrtc) | 0.30 | Content is primarily an overview of using Voice Live API with a WebRTC endpoint and a conceptual comparison of WebRTC vs WebSocket. The summary doesn’t show product-specific configuration tables, parameters, or constraints; it’s mostly general guidance on transport choice, so it doesn’t meet the expert-knowledge criteria for any sub-skill type. |
 | [Voice Live with Agent Service (classic)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-agents-quickstart-classic) | 0.30 | Quickstart for using Voice Live with Agent Service (classic) appears to be a step-by-step tutorial without detailed configuration tables, limits, or troubleshooting mappings. It is primarily procedural and not focused on expert-only configuration, limits, or decision matrices. |
 | [Voice sync for avatar](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/voice-sync-for-avatar) | 0.30 | Described as an introduction to voice sync for avatar; likely conceptual explanation of what it is rather than detailed configuration tables, limits, or troubleshooting content. |
@@ -318,22 +303,22 @@ confusable_not_for: Not for Azure Content Understanding in Foundry Tools (use az
 | [Speech Studio](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-studio-overview) | 0.20 | High-level overview of Speech Studio; no detailed configuration tables, limits, or product-specific patterns. |
 | [Speech containers overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-overview) | 0.20 | Overview of Speech service containers and their use cases; no indication of specific limits, configuration tables, error codes, or product-specific settings beyond general conceptual guidance. |
 | [Speech in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-features-foundry) | 0.20 | Describes which Speech features are exposed in Foundry portal; appears as a feature overview, not detailed config or limits. |
+| [Speech to text documentation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/index-speech-to-text) | 0.20 | Overview/index page for Speech-to-Text documentation; summary is conceptual and does not indicate detailed limits, configs, or troubleshooting content. |
 | [Speech to text overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text) | 0.20 | Overview of speech-to-text modes (real-time, fast, batch). No indication of numeric limits, configuration tables, or error-code-based troubleshooting. |
+| [Speech tools documentation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/index-speech-tools) | 0.20 | High-level index/navigation page for Speech tools documentation without detailed configuration, limits, or error information. |
 | [Standard avatars](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/standard-avatars) | 0.20 | Page is primarily a catalog/list of available standard text-to-speech avatars with preview images and styles; it does not expose numeric limits, configuration parameter tables, error codes, or decision matrices. It’s reference content but not in any of the specified expert-knowledge categories (limits, configuration, security, etc.). |
-| [Text to speech FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/faq-tts) | 0.20 | FAQ pages often mix conceptual and usage questions; the summary does not indicate specific limits, error codes, or configuration tables. Without clear evidence of detailed numeric limits, error mappings, or config parameters, it doesn’t meet the expert-knowledge criteria. |
 | [Text to speech overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech) | 0.20 | Overview of text to speech benefits and capabilities; no detailed limits, configs, or troubleshooting content indicated. |
 | [Use the Microsoft Audio Stack (MAS)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/audio-processing-speech-sdk) | 0.20 | Summary indicates a conceptual overview of the DSP-based audio processing pipeline with no mention of specific configuration parameters, limits, error codes, or detailed settings. It describes capabilities and references other overviews, but doesn't surface product-specific numeric limits, configuration tables, or troubleshooting details. |
 | [Video translation overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/video-translation-overview) | 0.20 | High-level overview of video translation capabilities and use cases; no indication of numeric limits, configuration tables, error codes, or detailed settings. |
+| [Voice Live FAQ](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-faq) | 0.20 | FAQ page description is generic and likely covers common questions without detailed limits tables, configuration parameters, or error-code-based troubleshooting. Insufficient evidence from the summary that it contains the kind of specific numerical limits, config tables, or error mappings required for expert-knowledge classification. |
 | [Voice Live with Foundry models](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-quickstart) | 0.20 | Quickstart for using Voice Live API; appears to be a step-by-step getting started guide without detailed configuration parameter tables, limits, or troubleshooting mappings. |
 | [Audio processing](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/audio-processing-overview) | 0.10 | High-level overview of Microsoft Audio Stack pipelines and capabilities without specific limits, configuration parameters, error codes, or decision matrices. |
 | [Custom text to speech avatar overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/what-is-custom-text-to-speech-avatar) | 0.10 | Conceptual overview of custom text to speech avatar and access eligibility; does not list numeric limits, configuration tables, or troubleshooting details. |
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/call-center-overview) | 0.10 | Described as an overview of Foundry Tools for Call Center with example scenarios and capabilities. This is conceptual/marketing-style content without indication of numeric limits, configuration tables, error codes, or decision matrices. |
 | [Overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-learning-overview) | 0.10 | High-level overview of language learning scenarios; no product-specific configuration, limits, or troubleshooting mappings. |
 | [Speech service overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview) | 0.10 | High-level overview of Azure Speech capabilities in Foundry Tools without specific limits, configs, error codes, or decision matrices. |
-| [Speech to text documentation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/index-speech-to-text) | 0.10 | High-level overview of speech-to-text capabilities and scenarios. No indication of numeric limits, configuration tables, or troubleshooting mappings; primarily conceptual/marketing description. |
-| [Speech tools documentation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/index-speech-tools) | 0.10 | An index/landing page for Speech tools documentation. Summary is purely navigational/overview without detailed limits, configs, error codes, or decision matrices. |
 | [Speech translation overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation) | 0.10 | Described explicitly as an overview of speech translation capabilities and benefits. Overviews are excluded and typically lack the detailed limits, config tables, or error mappings required for expert-knowledge classification. |
 | [Text to speech avatar overview](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/what-is-text-to-speech-avatar) | 0.10 | High-level feature overview of Text to speech avatar without specific limits, configuration parameters, error codes, or decision matrices. |
-| [Text to speech documentation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/index-text-to-speech) | 0.10 | Index/landing page for Text-to-Speech documentation; serves as a conceptual/marketing overview without detailed limits, configs, or troubleshooting content in the summary. |
+| [Text to speech documentation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/index-text-to-speech) | 0.10 | This is an index/overview page for Text-to-Speech documentation, describing the capability at a high level without indicating specific limits, configurations, or troubleshooting details. It appears to be navigation/marketing-style content rather than expert knowledge. |
 | [Transcription models from OpenAI](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/transcribe-overview) | 0.10 | High-level overview of OpenAI transcription models and where they are available; no specific limits, configuration tables, error codes, or decision matrices with quantified trade-offs. |
 | [Audio concepts](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/concepts/audio-concepts) | - | Conceptual overview of audio concepts (sampling, formats, codecs) without product-specific limits, configuration values, or troubleshooting details. |

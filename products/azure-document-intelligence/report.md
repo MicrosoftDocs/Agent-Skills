@@ -49,8 +49,8 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 6
-- **Unchanged**: 71
+- **Updated Pages**: 0
+- **Unchanged**: 77
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-document-intelligence/azure-document-intelligence.csv`
 
@@ -69,21 +69,6 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | *(Unclassified)* | 42 | 54.5% |
 
 ## Changes
-
-### Updated Pages
-
-- [Get started with Document Intelligence Studio](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-studio?view=doc-intel-4.0.0)
-  - Updated: 2026-04-29T08:00:00.000Z → 2026-12-03T08:00:00.000Z
-- [What is Azure Document Intelligence in Foundry Tools?](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview?view=doc-intel-4.0.0)
-  - Updated: 2026-09-08T08:00:00.000Z → 2026-12-10T08:00:00.000Z
-- [What's new](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/whats-new?view=doc-intel-4.0.0)
-  - Updated: 2026-06-11T08:00:00.000Z → 2026-12-11T23:13:00.000Z
-- [Document Intelligence Studio](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/studio-overview?view=doc-intel-4.0.0)
-  - Updated: 2026-04-09T08:00:00.000Z → 2026-12-03T08:00:00.000Z
-- [Service limits and billing](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/service-limits?view=doc-intel-4.0.0)
-  - Updated: 2026-09-09T06:10:00.000Z → 2026-12-09T23:09:00.000Z
-- [Frequently asked questions (FAQ)](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/faq?view=doc-intel-4.0.0)
-  - Updated: 2026-10-19T22:12:00.000Z → 2026-11-17T19:54:00.000Z
 
 ## Classified Pages
 

@@ -55,8 +55,8 @@ confusable_not_for: Not for Azure Data Explorer (use azure-data-explorer), Azure
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 163
+- **Updated Pages**: 0
+- **Unchanged**: 164
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-stream-analytics/azure-stream-analytics.csv`
 
@@ -76,11 +76,6 @@ confusable_not_for: Not for Azure Data Explorer (use azure-data-explorer), Azure
 | *(Unclassified)* | 56 | 34.1% |
 
 ## Changes
-
-### Updated Pages
-
-- [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/stream-analytics/policy-reference)
-  - Updated: 2024-02-06T18:05:00.000Z → 2025-08-06T05:10:00.000Z
 
 ## Classified Pages
 

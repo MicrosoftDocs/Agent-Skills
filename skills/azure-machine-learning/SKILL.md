@@ -1,9 +1,9 @@
 ---
 name: azure-machine-learning
-description: Expert knowledge for Azure Machine Learning development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using AutoML, online endpoints, Prompt Flow, vector stores, or Model Catalog workloads, and other Azure Machine Learning related development tasks. Not for Azure Databricks (use azure-databricks), Azure Synapse Analytics (use azure-synapse-analytics), Azure HDInsight (use azure-hdinsight), Azure Data Science Virtual Machines (use azure-data-science-vm).
+description: Expert knowledge for Azure Machine Learning development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when running AutoML jobs, online endpoints, Prompt Flow/RAG tools, vector stores, or CI/CD MLOps deployments, and other Azure Machine Learning related development tasks. Not for Azure Databricks (use azure-databricks), Azure HDInsight (use azure-hdinsight), Azure Data Science Virtual Machines (use azure-data-science-vm), Azure Synapse Analytics (use azure-synapse-analytics).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Machine Learning Skill
@@ -32,7 +32,7 @@ This skill requires **network access** to fetch documentation content:
 | Security | L124-L173 | Securing Azure ML: encryption, keys, identity/RBAC, secrets, network isolation/VNets, private endpoints, policy/compliance, and secure access to compute, storage, endpoints, and Model Catalog. |
 | Configuration | L174-L407 | How to configure Azure ML components, AutoML jobs, compute, networking, datastores, deployments, monitoring, feature stores, and CLI/YAML schemas for end‑to‑end ML workflows. |
 | Integrations & Coding Patterns | L408-L450 | Integrating Azure ML with data platforms, REST/MLflow APIs, Spark, Databricks/Synapse/Fabric, and building/debugging prompt flow/RAG tools and deployments. |
-| Deployment | L451-L480 | Deploying and operationalizing models, pipelines, and prompt flow (online/batch, serverless, custom containers, CI/CD, MLOps, blue‑green, RAG, Hugging Face, ONNX, MLflow) on Azure ML |
+| Deployment | L451-L480 | Deploying and operationalizing models, pipelines, and prompt flow (online/batch, serverless, CI/CD, MLOps/GenAIOps) across Azure ML, including blue-green rollouts and multi-workspace scenarios. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -475,6 +475,6 @@ This skill requires **network access** to fetch documentation content:
 | Operationalize training pipelines on AML batch endpoints | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-use-batch-training-pipeline?view=azureml-api-2 |
 | Build RAG pipelines with Azure ML and prompt flow | https://learn.microsoft.com/en-us/azure/machine-learning/how-to-use-pipelines-prompt-flow?view=azureml-api-2 |
 | Set up and deploy prompt flow in Azure ML | https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/get-started-prompt-flow?view=azureml-api-2 |
-| Deploy migrated Agent Framework workflows to Azure | https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-deploy-migrated-agent-framework-workflow?view=azureml-api-2 |
+| Deploy migrated Agent Framework workflows to Azure Container Apps | https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-deploy-migrated-agent-framework-workflow?view=azureml-api-2 |
 | Deploy prompt flow to Azure ML online endpoints | https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-deploy-to-code?view=azureml-api-2 |
 | Set up GenAIOps pipelines with prompt flow and Azure DevOps | https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-end-to-end-azure-devops-with-prompt-flow?view=azureml-api-2 |

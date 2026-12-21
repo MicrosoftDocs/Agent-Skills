@@ -34,8 +34,8 @@ confusable_not_for: Not for Azure Carbon Optimization (use azure-carbon-optimiza
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 10
-- **Unchanged**: 5
+- **Updated Pages**: 0
+- **Unchanged**: 15
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-impact-reporting/azure-impact-reporting.csv`
 
@@ -49,29 +49,6 @@ confusable_not_for: Not for Azure Carbon Optimization (use azure-carbon-optimiza
 | *(Unclassified)* | 5 | 33.3% |
 
 ## Changes
-
-### Updated Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-impact-reporting/overview)
-  - Updated: 2025-10-20T22:03:00.000Z → 2026-11-19T23:01:00.000Z
-- [Report a resource impact](https://learn.microsoft.com/en-us/azure/azure-impact-reporting/report-impact)
-  - Updated: 2025-10-20T22:03:00.000Z → 2026-11-18T08:00:00.000Z
-- [View reported impacts](https://learn.microsoft.com/en-us/azure/azure-impact-reporting/view-impact-insights)
-  - Updated: 2026-05-26T22:10:00.000Z → 2026-11-18T08:00:00.000Z
-- [Report impacts by using a logic app](https://learn.microsoft.com/en-us/azure/azure-impact-reporting/creating-logic-app)
-  - Updated: 2025-10-20T22:03:00.000Z → 2026-11-19T23:01:00.000Z
-- [View allowed impact categories](https://learn.microsoft.com/en-us/azure/azure-impact-reporting/view-impact-categories)
-  - Updated: 2025-10-20T22:03:00.000Z → 2026-11-19T23:01:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/azure-impact-reporting/azure-monitor-connector)
-  - Updated: 2025-10-20T22:03:00.000Z → 2026-11-19T23:01:00.000Z
-- [Create an impact connector for Azure Monitor alerts](https://learn.microsoft.com/en-us/azure/azure-impact-reporting/create-azure-monitor-connector)
-  - Updated: 2025-10-20T22:03:00.000Z → 2026-11-19T08:00:00.000Z
-- [Troubleshoot impact connectors for Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-impact-reporting/connectors-troubleshooting-guide)
-  - Updated: 2025-10-20T22:03:00.000Z → 2026-11-19T08:00:00.000Z
-- [FAQ for impact connectors](https://learn.microsoft.com/en-us/azure/azure-impact-reporting/connectors-faq)
-  - Updated: 2025-10-20T22:03:00.000Z → 2026-11-19T23:01:00.000Z
-- [FAQ for Azure Impact Reporting](https://learn.microsoft.com/en-us/azure/azure-impact-reporting/faq)
-  - Updated: 2025-10-20T22:03:00.000Z → 2026-11-19T23:01:00.000Z
 
 ## Classified Pages
 

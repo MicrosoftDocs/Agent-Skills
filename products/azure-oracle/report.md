@@ -44,9 +44,9 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 - **Unclassified**: 16
 
 ### Incremental Update
-- **New Pages**: 19
+- **New Pages**: 0
 - **Updated Pages**: 0
-- **Unchanged**: 12
+- **Unchanged**: 31
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-oracle/azure-oracle.csv`
 
@@ -63,28 +63,6 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | *(Unclassified)* | 16 | 51.6% |
 
 ## Changes
-
-### New Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/oracle/overview)
-- [Discovery and resource association](https://learn.microsoft.com/en-us/azure/oracle/discovery-resource-association)
-- [Workload health observability](https://learn.microsoft.com/en-us/azure/oracle/workload-health-observability)
-- [Azure Copilot Run Oracle Agent](https://learn.microsoft.com/en-us/azure/oracle/run-oracle-agent)
-- [Configuration validation](https://learn.microsoft.com/en-us/azure/oracle/configuration-validation)
-- [Permissions and prerequisites](https://learn.microsoft.com/en-us/azure/oracle/get-started-prerequisites-permissions)
-- [Enroll an Oracle system](https://learn.microsoft.com/en-us/azure/oracle/enroll-oracle-system)
-- [Manage an Oracle workload (Preview)](https://learn.microsoft.com/en-us/azure/oracle/manage-oracle-workload-virtual)
-- [Get started with Run Oracle Agent](https://learn.microsoft.com/en-us/azure/oracle/run-oracle-agent-get-started)
-- [Get started with configuration validation](https://learn.microsoft.com/en-us/azure/oracle/configuration-validation-get-started)
-- [Review configuration findings and manage checks](https://learn.microsoft.com/en-us/azure/oracle/review-configuration-findings)
-- [Configuration deviation notifications](https://learn.microsoft.com/en-us/azure/oracle/configuration-deviation-notifications)
-- [View Advisor recommendations](https://learn.microsoft.com/en-us/azure/oracle/advisor-recommendations)
-- [View health of a WVI](https://learn.microsoft.com/en-us/azure/oracle/view-workload-health)
-- [Manage and customize health](https://learn.microsoft.com/en-us/azure/oracle/manage-workload-health)
-- [Investigate configuration deviations](https://learn.microsoft.com/en-us/azure/oracle/investigate-configuration-deviations)
-- [Perform impact analysis](https://learn.microsoft.com/en-us/azure/oracle/impact-analysis)
-- [Supported resources](https://learn.microsoft.com/en-us/azure/oracle/supported-resources)
-- [FAQ](https://learn.microsoft.com/en-us/azure/oracle/faq)
 
 ## Classified Pages
 

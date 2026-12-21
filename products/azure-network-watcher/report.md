@@ -46,9 +46,9 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Networking 
 - **Unclassified**: 35
 
 ### Incremental Update
-- **New Pages**: 4
-- **Updated Pages**: 8
-- **Unchanged**: 58
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 70
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-network-watcher/azure-network-watcher.csv`
 
@@ -66,32 +66,6 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Networking 
 | *(Unclassified)* | 35 | 50.0% |
 
 ## Changes
-
-### New Pages
-
-- [Get Rule Recommendations in Traffic Analytics](https://learn.microsoft.com/en-us/azure/network-watcher/traffic-analytics-rule-recommendation)
-- [Packet capture insights overview](https://learn.microsoft.com/en-us/azure/network-watcher/packet-capture-insights-overview)
-- [Packet capture insights how-to](https://learn.microsoft.com/en-us/azure/network-watcher/packet-capture-insights-how-to)
-- [Responsible AI FAQ](https://learn.microsoft.com/en-us/azure/network-watcher/responsible-ai-faq)
-
-### Updated Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/network-watcher/connection-troubleshoot-overview)
-  - Updated: 2026-04-08T17:12:00.000Z → 2026-11-17T19:39:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/network-watcher/vnet-flow-logs-overview)
-  - Updated: 2026-11-03T12:41:00.000Z → 2026-12-07T12:40:00.000Z
-- [VNet flow logs filtering](https://learn.microsoft.com/en-us/azure/network-watcher/vnet-flow-logs-filtering)
-  - Updated: 2026-03-24T17:13:00.000Z → 2026-11-26T18:12:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/network-watcher/frequently-asked-questions)
-  - Updated: 2026-09-14T17:12:00.000Z → 2026-11-26T06:13:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-overview)
-  - Updated: 2026-02-25T08:00:00.000Z → 2026-11-17T19:39:00.000Z
-- [Azure portal](https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-create-using-portal)
-  - Updated: 2026-02-25T08:00:00.000Z → 2026-11-17T19:39:00.000Z
-- [Topology](https://learn.microsoft.com/en-us/azure/network-watcher/network-insights-topology)
-  - Updated: 2025-11-18T17:01:00.000Z → 2026-11-17T19:39:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/network-watcher/packet-capture-overview)
-  - Updated: 2026-10-27T17:14:00.000Z → 2026-11-18T12:44:00.000Z
 
 ## Classified Pages
 

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   security: Configuring customer-managed key (CMK) encryption for Azure Container
     Storage using Elastic SAN volumes, including setup steps and security considerations.
@@ -49,8 +49,8 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 39
+- **Updated Pages**: 1
+- **Unchanged**: 40
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-container-storage/azure-container-storage.csv`
 
@@ -72,10 +72,8 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 
 ### Updated Pages
 
-- [Use distributed accelerator for cloud storage with BlobFuse2](https://learn.microsoft.com/en-us/azure/storage/container-storage/use-distributed-accelerator-for-cloud-storage-blobfuse2)
-  - Updated: 2026-11-06T23:12:00.000Z → 2026-11-09T06:14:00.000Z
 - [Release notes for Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-release-notes)
-  - Updated: 2026-11-06T23:12:00.000Z → 2026-12-03T23:27:00.000Z
+  - Updated: 2026-12-03T23:27:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 
@@ -124,6 +122,6 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | [Remove Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/remove-container-storage-version-1) | 0.35 | Removal steps for v1; procedural cleanup without structured configuration, limits, or troubleshooting mappings. |
 | [What is distributed accelerator for cloud storage? (preview)](https://learn.microsoft.com/en-us/azure/storage/container-storage/distributed-accelerator-for-cloud-storage-overview) | 0.30 | Conceptual overview of DACS; summary indicates high-level description of caching behavior but no specific limits, config parameters, or troubleshooting matrices. |
 | [Frequently asked questions](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-faq) | 0.20 | FAQ likely contains general Q&A; summary is high-level and does not show specific limits, configuration parameters, or error codes. |
+| [Release notes for Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-release-notes) | 0.20 | Release notes typically list version changes, fixes, and new features but not structured limits, configuration matrices, error-code mappings, or decision criteria as defined by the sub-skill types. The description suggests general release information without specific numeric limits, configuration tables, or troubleshooting mappings. |
 | [What is Azure Container Storage (version 1.x.x)?](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-introduction-version-1) | 0.20 | Introduction/overview for version 1.x.x; conceptual description without detailed limits, configs, or decision matrices. |
 | [What is Azure Container Storage?](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-introduction) | 0.20 | Introductory overview of Azure Container Storage capabilities without detailed limits, configuration tables, or product-specific decision/troubleshooting content. |
-| [Release notes for Azure Container Storage](https://learn.microsoft.com/en-us/azure/storage/container-storage/container-storage-release-notes) | - | Release notes typically list version changes, bug fixes, and new features but not structured limits, configuration matrices, or troubleshooting mappings. The summary indicates only general information about minor vs patch releases, with no evidence of specific limits, config parameters, or error codes, so it doesn't meet the expert-knowledge criteria for any sub-skill type. |

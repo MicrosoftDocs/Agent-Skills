@@ -50,10 +50,10 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 - **Unclassified**: 44
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 1
-- **Unchanged**: 136
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 139
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-virtual-wan/azure-virtual-wan.csv`
 
 ## Classification Statistics
@@ -72,20 +72,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | *(Unclassified)* | 44 | 31.7% |
 
 ## Changes
-
-### New Pages
-
-- [Configure customer-controlled maintenance](https://learn.microsoft.com/en-us/azure/virtual-wan/customer-controlled-maintenance)
-- [Deploy multiple third-party solutions in a Virtual WAN hub](https://learn.microsoft.com/en-us/azure/virtual-wan/deploy-multiple-network-virtual-appliance)
-
-### Updated Pages
-
-- [Virtual hub routing preference](https://learn.microsoft.com/en-us/azure/virtual-wan/about-virtual-hub-routing-preference)
-  - Updated: 2026-03-24T17:13:00.000Z → 2026-11-17T19:39:00.000Z
-
-### Deleted Pages
-
-- ~~Configure customer-controlled gateway maintenance~~ (https://learn.microsoft.com/en-us/azure/virtual-wan/customer-controlled-gateway-maintenance)
 
 ## Classified Pages
 

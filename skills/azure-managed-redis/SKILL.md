@@ -1,9 +1,9 @@
 ---
 name: azure-managed-redis
-description: Expert knowledge for Azure Managed Redis development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, integrations & coding patterns, and deployment. Use when using Azure Managed Redis clusters, Entra ID auth, Private Link, geo-replication, or migration from legacy Redis, and other Azure Managed Redis related development tasks. Not for Azure Cache for Redis (use azure-cache-redis).
+description: Expert knowledge for Azure Managed Redis development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, integrations & coding patterns, and deployment. Use when using Entra ID auth, clustering/sharding, Private Link networking, geo-replication, or tier selection, and other Azure Managed Redis related development tasks. Not for Azure Cache for Redis (use azure-cache-redis).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Managed Redis Skill
@@ -31,7 +31,7 @@ This skill requires **network access** to fetch documentation content:
 | Security | L88-L98 | Securing Azure Managed Redis: ACLs, Entra ID auth, firewall rules, disk encryption CMKs, TLS config, security best practices, and Azure Policy compliance. |
 | Configuration | L99-L114 | Configuring Azure Managed Redis instances: settings, persistence, networking (Private Link), maintenance windows, monitoring, metrics/logs, alerts, Grafana, PowerShell, and Azure CLI management. |
 | Integrations & Coding Patterns | L115-L127 | Client integration patterns for Azure Managed Redis: language SDKs (.NET, Go, Node, Python), Entra ID auth, ASP.NET caching, data import/export, tools, and semantic routing. |
-| Deployment | L128-L138 | Deploying and scaling Managed Redis, setting up geo-replication, and migrating from Azure Cache for Redis or Redis Enterprise using portal, CLI, ARM, and Bicep tools. |
+| Deployment | L128-L138 | Deploying and scaling Managed Redis, configuring geo-replication, and performing migrations from Azure Cache for Redis or Redis Enterprise using portal, CLI, ARM, and Bicep. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -132,7 +132,7 @@ This skill requires **network access** to fetch documentation content:
 | Scale Azure Managed Redis instances using portal and CLI | https://learn.microsoft.com/en-us/azure/redis/how-to-scale |
 | Execute self-service migration to Azure Managed Redis | https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-basic-standard-premium-self-service |
 | Use built-in tooling to migrate Azure Cache for Redis to Azure Managed Redis | https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-basic-standard-premium-with-tooling |
-| Execute migration from Redis Enterprise to Managed Redis | https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-self-service |
+| Execute migration from Redis Enterprise to Azure Managed Redis | https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-self-service |
 | Use Azure tooling to migrate Redis Enterprise to Managed Redis | https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-with-tooling |
 | Provision Azure Managed Redis with ARM templates | https://learn.microsoft.com/en-us/azure/redis/redis-cache-arm-provision |
 | Deploy Azure Managed Redis using Bicep | https://learn.microsoft.com/en-us/azure/redis/redis-cache-bicep-provision |

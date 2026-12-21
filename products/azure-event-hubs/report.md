@@ -50,10 +50,10 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Not
 - **Unclassified**: 43
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 1
-- **Unchanged**: 113
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 116
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-event-hubs/azure-event-hubs.csv`
 
 ## Classification Statistics
@@ -72,20 +72,6 @@ confusable_not_for: Not for Azure Service Bus (use azure-service-bus), Azure Not
 | *(Unclassified)* | 43 | 37.1% |
 
 ## Changes
-
-### New Pages
-
-- [Partitioned DNS](https://learn.microsoft.com/en-us/azure/event-hubs/partitioned-dns)
-- [Azure Event Hubs troubleshooting guide](https://learn.microsoft.com/en-us/azure/event-hubs/troubleshooting-guide)
-
-### Updated Pages
-
-- [Azure Policy built-ins](https://learn.microsoft.com/en-us/azure/event-hubs/policy-reference)
-  - Updated: 2024-02-06T08:00:00.000Z → 2025-08-06T05:10:00.000Z
-
-### Deleted Pages
-
-- ~~Troubleshoot connectivity issues~~ (https://learn.microsoft.com/en-us/azure/event-hubs/troubleshooting-guide)
 
 ## Classified Pages
 

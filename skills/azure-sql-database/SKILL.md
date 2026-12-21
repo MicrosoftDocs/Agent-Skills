@@ -1,9 +1,9 @@
 ---
 name: azure-sql-database
-description: Expert knowledge for Azure SQL Database development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Hyperscale, geo‑replication/DR, elastic pools/sharding, serverless pricing, or CI/CD deployments, and other Azure SQL Database related development tasks. Not for Azure SQL Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos DB (use azure-cosmos-db), Azure Synapse Analytics (use azure-synapse-analytics).
+description: Expert knowledge for Azure SQL Database development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Hyperscale, geo‑replication/DR, elastic pools/sharding, serverless tiers, or CI/CD/Terraform deployments, and other Azure SQL Database related development tasks. Not for Azure SQL Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos DB (use azure-cosmos-db), Azure Data Factory (use azure-data-factory).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure SQL Database Skill
@@ -29,10 +29,10 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L88-L114 | Guidance for planning Azure SQL deployments: pricing models (DTU/vCore/serverless/Reservations), Hyperscale choices and migrations, disaster recovery, security, automation, and migration paths from SQL Server and legacy features. |
 | Architecture & Design Patterns | L115-L130 | Patterns for scaling, sharding, geo-replication, DR/BC, multitenancy, caching, elastic queries, and Hyperscale architecture design in Azure SQL Database. |
 | Limits & Quotas | L131-L147 | Limits and quotas for Azure SQL: free tier usage, DTU/vCore resource caps, serverless billing rules, maintenance windows, and backup/restore and long-term retention constraints. |
-| Security | L148-L216 | Configuring Azure SQL security: authentication (Entra, managed identities, MFA), network/firewall, auditing, encryption/TDE, threat/vuln protection, backup immutability, and compliance policies. |
+| Security | L148-L216 | Securing Azure SQL: auth (Entra, MFA, managed identities), network/firewall, auditing & threat detection, TDE & Key Vault CMK, backup immutability, compliance, and best‑practice hardening. |
 | Configuration | L217-L289 | Configuring Azure SQL behavior: monitoring, backups, security (encryption, TLS, audit), scaling, geo-replication/failover, maintenance windows, elastic jobs/pools, and CLI/PowerShell setup tasks. |
 | Integrations & Coding Patterns | L290-L319 | Connecting to Azure SQL from various languages/tools, managing auditing, sharding, geo-replication, scaling, and automating operations via PowerShell, CLI, REST, Spark, and Stream Analytics. |
-| Deployment | L320-L331 | Deploying and migrating Azure SQL: CI/CD with GitHub Actions, Terraform provisioning, scaling tiers/Hyperscale, zone redundancy, cross-region moves, and regional feature availability. |
+| Deployment | L320-L331 | Deploying and migrating Azure SQL: CI/CD with GitHub Actions, Terraform provisioning, scaling tiers/pools, Hyperscale setup, region moves, and checking regional feature availability. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -174,7 +174,7 @@ This skill requires **network access** to fetch documentation content:
 | Create Azure SQL logical server with user-assigned managed identity | https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-azure-ad-user-assigned-managed-identity-create-server?view=azuresql |
 | Configure managed identities for Azure SQL authentication | https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-azure-ad-user-assigned-managed-identity?view=azuresql |
 | Connect to Azure SQL using Microsoft Entra authentication | https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-microsoft-entra-connect-to-azure-sql?view=azuresql |
-| Migrate Node.js apps to passwordless Azure SQL auth | https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-passwordless-migration-nodejs?view=azuresql |
+| Implement passwordless Node.js connections to Azure SQL | https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-passwordless-migration-nodejs?view=azuresql |
 | Migrate Python apps to passwordless Azure SQL authentication | https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-passwordless-migration-python?view=azuresql |
 | Migrate .NET apps to passwordless Azure SQL auth | https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-passwordless-migration?view=azuresql |
 | Use backup immutability for long-term retention in Azure SQL | https://learn.microsoft.com/en-us/azure/azure-sql/database/backup-immutability?view=azuresql |

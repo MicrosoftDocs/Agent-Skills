@@ -1,12 +1,12 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   integrations: SDK and tooling patterns for integrating apps, data pipelines, and
     AI with Cosmos DB (NoSQL, Mongo, Cassandra, Gremlin, PostgreSQL), including bulk
     ops, change feed, Kafka, Spark, and vector search.
-  security: 'Securing Cosmos DB across APIs: identity/RBAC, keys & encryption, network
-    isolation (VNet, Private Link, firewalls, TLS), auditing, ransomware protection,
-    and policy/governance best practices.'
+  security: 'Securing Cosmos DB across all APIs: identity/RBAC, keys and encryption,
+    network isolation (firewall, Private Link, TLS), auditing, ransomware protection,
+    and Azure Policy governance.'
   architecture-patterns: Patterns and reference architectures for AI agents, change
     feed, analytics, multi-region HA, SaaS/multi-tenant design, microservices, and
     vector/AI search on Cosmos DB and Cosmos DB for PostgreSQL.
@@ -34,14 +34,14 @@ skill_description: Expert knowledge for Azure Cosmos DB development including tr
   using Cosmos DB APIs (SQL, Mongo, Cassandra, Gremlin, PostgreSQL), change feed,
   multi-region HA, or vector search, and other Azure Cosmos DB related development
   tasks. Not for Azure DocumentDB (use azure-documentdb), Azure Table Storage (use
-  azure-table-storage), Azure SQL Database (use azure-sql-database), Azure Data Explorer
-  (use azure-data-explorer).
+  azure-table-storage), Azure SQL Database (use azure-sql-database), Azure Blob Storage
+  (use azure-blob-storage).
 use_when: Use when using Cosmos DB APIs (SQL, Mongo, Cassandra, Gremlin, PostgreSQL),
   change feed, multi-region HA, or vector search, and other Azure Cosmos DB related
   development tasks.
 confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table Storage
-  (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure Data
-  Explorer (use azure-data-explorer).
+  (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure Blob
+  Storage (use azure-blob-storage).
 ---
 # Azure Cosmos DB Crawl Report
 
@@ -54,9 +54,9 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 - **Unclassified**: 193
 
 ### Incremental Update
-- **New Pages**: 17
-- **Updated Pages**: 24
-- **Unchanged**: 698
+- **New Pages**: 1
+- **Updated Pages**: 6
+- **Unchanged**: 732
 - **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cosmos-db/azure-cosmos-db.csv`
 
@@ -79,71 +79,26 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 
 ### New Pages
 
-- [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-overview)
-- [Step 0 - Protect](https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-protect)
-- [Step 1 - Detect](https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-detect)
-- [Step 2 - Contain](https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-contain)
-- [Step 3 - Assess](https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-assess)
-- [Step 4 - Restore](https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-restore)
-- [Step 5 - Validate](https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-validate)
-- [Step 6 - Harden](https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-harden)
-- [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/hosted-mcp-server)
-- [Enable and connect](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/hosted-mcp-server-setup)
-- [Microsoft Embedding 1](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/microsoft-embedding-1)
-- [Embedding generation (preview)](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/generate-embedding)
-- [Best practices for Go SDK v1](https://learn.microsoft.com/en-us/azure/cosmos-db/best-practices-go)
-- [Improve efficiency of reads by using a cache](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-cache)
-- [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/shell/)
-- [Account dashboard (preview)](https://learn.microsoft.com/en-us/azure/cosmos-db/vscode-extension/account-dashboard)
-- [Data Modeler (preview)](https://learn.microsoft.com/en-us/azure/cosmos-db/vscode-extension/data-modeler)
+- [Semantic Reranker](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-reranker)
 
 ### Updated Pages
 
-- [Throughput buckets overview](https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-buckets)
-  - Updated: 2026-05-15T17:12:00.000Z → 2026-11-17T19:52:00.000Z
-- [Throughput buckets FAQ](https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-buckets-faq)
-  - Updated: 2026-04-27T13:06:00.000Z → 2026-11-17T19:52:00.000Z
-- [.NET](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-dotnet-vector-index-query)
-  - Updated: 2026-04-27T13:06:00.000Z → 2026-11-17T19:52:00.000Z
-- [JavaScript](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-javascript-vector-index-query)
-  - Updated: 2026-04-27T13:06:00.000Z → 2026-11-17T19:52:00.000Z
-- [Python](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-python-vector-index-query)
-  - Updated: 2026-04-27T13:06:00.000Z → 2026-11-17T19:52:00.000Z
-- [Java](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-java-vector-index-query)
-  - Updated: 2026-04-27T13:06:00.000Z → 2026-11-17T19:52:00.000Z
-- [Use with a Rust app](https://learn.microsoft.com/en-us/azure/cosmos-db/quickstart-rust)
-  - Updated: 2026-06-15T22:16:00.000Z → 2026-11-17T19:52:00.000Z
-- [Semantic Reranker (preview)](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-reranker)
-  - Updated: 2026-07-31T12:07:00.000Z → 2026-11-17T19:52:00.000Z
-- [Full text search overview](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/full-text-search)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-11-17T08:00:00.000Z
-- [Full text search FAQ](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/full-text-search-faq)
-  - Updated: 2026-04-27T13:06:00.000Z → 2026-11-17T19:52:00.000Z
-- [Get started with LangChain JS/TS](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/langchain-javascript-get-started)
-  - Updated: 2026-06-18T12:08:00.000Z → 2026-11-17T19:52:00.000Z
-- [Partial document update FAQ](https://learn.microsoft.com/en-us/azure/cosmos-db/partial-document-update-faq)
-  - Updated: 2026-06-04T17:12:00.000Z → 2026-12-01T12:05:00.000Z
-- [Throughput control](https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-control-spark)
-  - Updated: 2026-10-21T22:14:00.000Z → 2026-11-17T19:52:00.000Z
-- [Release notes](https://learn.microsoft.com/en-us/azure/cosmos-db/emulator-release-notes)
-  - Updated: 2026-04-27T13:06:00.000Z → 2026-12-11T08:00:00.000Z
-- [Table](https://learn.microsoft.com/en-us/azure/cosmos-db/table/)
-  - Updated: 2026-04-27T13:06:00Z → 2026-12-01T12:05:00Z
-- [Azure Backup for Cosmos DB](https://learn.microsoft.com/en-us/azure/cosmos-db/long-term-retention-backup-introduction)
-  - Updated: 2026-06-02T20:21:00.000Z → 2026-11-20T22:05:00.000Z
-- [Installation guide](https://learn.microsoft.com/en-us/azure/cosmos-db/shell/install)
-  - Updated: 2026-10-29T12:08:00.000Z → 2026-11-17T19:52:00.000Z
-- [Get started](https://learn.microsoft.com/en-us/azure/cosmos-db/shell/get-started)
-  - Updated: 2026-10-29T12:08:00.000Z → 2026-11-17T19:52:00.000Z
-- [Command reference](https://learn.microsoft.com/en-us/azure/cosmos-db/shell/command-reference)
-  - Updated: 2026-10-29T12:08:00.000Z → 2026-11-17T19:52:00.000Z
-- [Visual Studio Code extension](https://learn.microsoft.com/en-us/azure/cosmos-db/shell/visual-studio-code)
-  - Updated: 2026-10-29T12:08:00.000Z → 2026-11-17T19:52:00.000Z
-- *...and 4 more*
+- [Security overview](https://learn.microsoft.com/en-us/azure/cosmos-db/security)
+  - Updated: 2026-04-27T13:06:00.000Z → 2026-12-18T17:07:00.000Z
+- [Emulator](https://learn.microsoft.com/en-us/azure/cosmos-db/emulator)
+  - Updated: 2026-09-01T17:24:00.000Z → 2026-12-17T22:06:00.000Z
+- [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/security)
+  - Updated: 2026-06-02T20:21:00.000Z → 2026-12-18T17:07:00.000Z
+- [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/security)
+  - Updated: 2026-06-02T20:21:00.000Z → 2026-12-15T08:00:00.000Z
+- [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/security)
+  - Updated: 2026-06-02T20:21:00.000Z → 2026-12-18T17:07:00.000Z
+- [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/table/security)
+  - Updated: 2026-04-29T08:00:00.000Z → 2026-12-15T08:00:00.000Z
 
 ### Deleted Pages
 
-- ~~Overview (preview)~~ (https://learn.microsoft.com/en-us/azure/cosmos-db/shell/)
+- ~~Semantic Reranker (preview)~~ (https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-reranker)
 
 ## Classified Pages
 
@@ -343,8 +298,8 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 | [Configure per-partition automatic failover](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-per-partition-automatic-failover) | configuration | 0.72 | Provides step-by-step, product-specific configuration details for enabling PPAF on Cosmos DB accounts. This is focused on how to configure a specific feature rather than just conceptual description, matching the configuration sub-skill. |
 | [Improve efficiency of reads by using a cache](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-cache) | integrations | 0.72 | The article goes beyond conceptual caching advice and implements multiple cache patterns (cache-aside, write-through, etc.) specifically for Azure Cosmos DB using Azure Managed Redis. It uses the azure-cosmos SDK and redis-py with concrete, product-specific code patterns and configuration details for this integration, which qualifies as expert integration knowledge rather than generic caching guidance. |
 | [Monitor with diagnostic logs](https://learn.microsoft.com/en-us/azure/cosmos-db/monitor-resource-logs) | configuration | 0.72 | Describes diagnostic settings, log categories, and data plane log content; this involves specific configuration options and log schema details unique to Cosmos DB. |
-| [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/security) | security | 0.72 | Security-focused article with product-specific guidance on securing Azure Cosmos DB for Apache Cassandra, likely including concrete configuration steps (networking, auth, roles) that go beyond generic security concepts. |
-| [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/security) | security | 0.72 | The page focuses on securing Azure Cosmos DB for MongoDB, likely including product-specific security configurations such as required network settings, authentication/authorization options, and possibly RBAC roles or other Azure-specific security parameters. This is concrete, implementation-focused security guidance rather than generic concepts. |
+| [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/security) | security | 0.72 | Security-focused guidance for Azure Cosmos DB Cassandra, likely including product-specific security configurations (networking, data protection, RBAC/roles, and authentication settings) that go beyond generic concepts and require expert knowledge of this service. |
+| [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/security) | security | 0.72 | Security-focused guidance for Azure Cosmos DB for MongoDB deployments. While the summary is high-level, this type of page typically includes product-specific security configurations (networking options, RBAC roles, key/secret handling, recommended settings) that go beyond generic security concepts and are unique to Cosmos DB’s MongoDB API. |
 | [Social media apps](https://learn.microsoft.com/en-us/azure/cosmos-db/social-media-apps) | architecture-patterns | 0.72 | Design-pattern page for social media apps on Cosmos DB; likely includes product-specific modeling and architecture guidance (feeds, followers, denormalization, partitioning, query patterns) tailored to this service, which constitutes expert, product-specific architecture knowledge beyond generic social network concepts. |
 | [Sync Java SDK v2](https://learn.microsoft.com/en-us/azure/cosmos-db/performance-tips-java) | configuration | 0.72 | Similar to the async article, this focuses on performance via client configuration options for a specific SDK version, which are concrete configuration parameters and recommended values. |
 | [Throughput control](https://learn.microsoft.com/en-us/azure/cosmos-db/throughput-control-spark) | best-practices | 0.72 | The article explicitly focuses on when to use server-side throughput buckets versus client-side throughput control for bulk data movement with the Cosmos DB Spark connector. It provides product-specific recommendations (prefer buckets where supported), guidance tied to connector behavior, and likely includes configuration examples and edge-case considerations for RU consumption control. This is concrete, scenario-based guidance unique to Cosmos DB Spark throughput management, aligning with best-practices rather than generic architecture or limits content. |
@@ -501,9 +456,9 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 | [Scale an API for Apache Cassandra account](https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/scale-account-throughput) | decision-making | 0.70 | Described as covering 'options available to scale' and their 'advantages and disadvantages', which is explicit decision guidance. Cosmos DB Cassandra scaling options (per-partition throughput, autoscale behavior, account-level vs table-level scaling) are product-specific and typically include trade-offs and scenario-based recommendations that go beyond generic knowledge. |
 | [Scale cluster](https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/howto-scale-grow) | configuration | 0.70 | Cluster configuration docs usually list specific scaling parameters (vCores, memory, disk) and HA toggles/constraints unique to this service. |
 | [Secure your deployment](https://learn.microsoft.com/en-us/azure/managed-instance-apache-cassandra/secure-managed-instance-apache-cassandra) | security | 0.70 | The article focuses on securing Azure Managed Instance for Apache Cassandra and is described as providing security recommendations and best practices specific to this service. These are product-specific security configurations and guidance (for example, around networking, identity, and data protection) that go beyond generic security concepts, fitting the 'security' sub-skill. It is not just a conceptual overview but a prescriptive best-practices style security guide. |
-| [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/security) | security | 0.70 | Security-focused page for Azure Cosmos DB for Apache Gremlin that likely includes product-specific security configurations (for example, RBAC roles, keys, network restrictions, and authentication options) beyond generic security concepts, matching the security sub-skill criteria. |
-| [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/table/security) | security | 0.70 | Security fundamentals page for this service will describe specific security features, configuration options, and possibly network/security settings unique to Cosmos DB for Table. |
-| [Security overview](https://learn.microsoft.com/en-us/azure/cosmos-db/security) | security | 0.70 | Security guidance for Cosmos DB for NoSQL; full article is likely to include product-specific security features and recommendations beyond generic security concepts. |
+| [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/security) | security | 0.70 | Security-focused page for Azure Cosmos DB for Apache Gremlin that likely includes product-specific security configurations (for example, RBAC roles, keys, networking controls, and access patterns) beyond generic security concepts. While the summary is truncated, Cosmos DB security docs typically enumerate concrete settings such as role names, key management options, and network restrictions, which qualify as expert, product-specific security knowledge. |
+| [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/table/security) | security | 0.70 | Security-focused page for Azure Cosmos DB Table API likely includes product-specific details such as key management, RBAC role names, network security options (private endpoints, firewall rules), and authentication/authorization configuration unique to this service. These concrete settings and role definitions go beyond generic security concepts and qualify as expert, product-specific security knowledge. |
+| [Security overview](https://learn.microsoft.com/en-us/azure/cosmos-db/security) | security | 0.70 | The page focuses on securing Azure Cosmos DB for NoSQL with product-specific guidance on account, data, and networking security. While the summary is high-level, this type of article typically includes concrete Azure Cosmos DB security configurations such as specific RBAC roles, key/connection string usage patterns, network isolation options (private endpoints, firewall rules), and other service-specific security settings that go beyond generic security concepts. |
 | [Serverless overview](https://learn.microsoft.com/en-us/azure/cosmos-db/serverless) | decision-making | 0.70 | Compares serverless and provisioned modes with scenario-based recommendations and billing/performance trade-offs to guide capacity-mode selection. |
 | [Set up CI/CD with Azure Pipelines](https://learn.microsoft.com/en-us/azure/cosmos-db/tutorial-setup-ci-cd) | deployment | 0.70 | The page describes a product-specific CI/CD setup using the Azure Cosmos DB emulator build task in Azure DevOps, including constraints tied to specific hosted agent images (Windows 2016 removal and use of windows-2019 where the emulator is pre-installed). These environment and platform-specific details are not generally known and directly affect deployment pipeline configuration, fitting the deployment sub-skill. |
 | [Set up private access](https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/tutorial-private-access) | security | 0.70 | Tutorial uses Azure CLI to configure VNet, private endpoints, and possibly NSG rules specific to Cosmos DB for PostgreSQL, which are concrete security/network settings. |
@@ -814,7 +769,6 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 | [Product updates](https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/product-updates) | 0.30 | Product updates/release notes; mostly feature announcements and dates, not structured config, limits, or troubleshooting content. |
 | [Python](https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/quickstart-python) | 0.30 | Quickstart for Python client is primarily step-by-step setup and basic usage; unlikely to contain configuration matrices or product-specific constraints beyond generic SDK usage. |
 | [Queries for Azure Resource Graph](https://learn.microsoft.com/en-us/azure/cosmos-db/resource-graph-samples) | 0.30 | Page provides sample Azure Resource Graph queries for Cosmos DB inventory and evaluation. It’s primarily example queries, not limits, configuration tables, error-code troubleshooting, or decision matrices with quantified trade-offs. While useful, it doesn’t match any expert-knowledge sub-skill definitions focused on numeric limits, config parameters, or troubleshooting mappings. |
-| [Semantic Reranker (preview)](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-reranker) | 0.30 | Semantic reranker overview focuses on the concept of reranking and general usage with Azure Cosmos DB and Azure Data AI SDK. The summary does not indicate specific error codes, limits, configuration tables, or product-unique thresholds; it appears more conceptual/tutorial in nature. |
 | [Semantic cache](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-cache) | 0.30 | Explains semantic cache conceptually; summary doesn’t show concrete Cosmos DB configuration parameters, limits, or error mappings. |
 | [Shared responsibility model](https://learn.microsoft.com/en-us/azure/managed-instance-apache-cassandra/shared-responsibility-model) | 0.30 | Shared responsibility model content is typically conceptual (who does what) without product-specific numeric limits or configuration tables. |
 | [Store and manage Spring Data](https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/access-data-spring-data-app) | 0.30 | A step-by-step tutorial on using Spring Data with Cosmos DB for Apache Cassandra to create a sample app. This is primarily integration/how-to content without indication of detailed configuration tables, limits, or troubleshooting mappings; LLMs generally know how such tutorials are structured. |
@@ -857,6 +811,7 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 | [Quickstart](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/full-text-search-quickstart) | 0.20 | Quickstart focuses on creating a database/container and running a sample full-text search query. It appears to be a step-by-step tutorial without detailed configuration tables, limits, quotas, error codes, or product-specific best-practice guidance. No expert-only numeric limits, RBAC details, or decision matrices are evident from the summary. |
 | [Release notes](https://learn.microsoft.com/en-us/azure/cosmos-db/emulator-release-notes) | 0.20 | Release notes pages typically list version changes, bug fixes, and download links but do not provide stable, reusable expert knowledge such as limits, configuration matrices, or troubleshooting mappings. The summary indicates only cadence and a latest version reference, without technical details that fit any sub-skill type. |
 | [Retrieval-augmented generation (RAG)](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/rag) | 0.20 | RAG with Cosmos DB page is described as explaining how RAG works conceptually with vector search. The summary does not mention specific configuration parameters, limits, error codes, or decision tables; it is primarily architectural/conceptual guidance that an LLM is likely to know in general form. |
+| [Semantic Reranker](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-reranker) | 0.20 | Page appears to describe how to use a semantic reranker with Azure Cosmos DB and the Azure Data AI SDK. From the summary, it focuses on conceptual usage and high-level integration flow, without visible tables of configuration parameters, numeric limits, error-code mappings, or product-specific settings. Lacking concrete expert-only details, it doesn't meet any sub-skill detection criteria. |
 | [Solution accelerators](https://learn.microsoft.com/en-us/azure/cosmos-db/solutions) | 0.20 | High-level best practices and solution accelerators for AI with Cosmos DB and Azure OpenAI; summary suggests conceptual/marketing-style guidance without concrete configuration values, limits, or detailed patterns. |
 | [Task recipes](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/agent-kit/usage) | 0.20 | Usage guidance for prompts and validation; focuses on how to use the kit conceptually, not on specific configuration values, limits, or error-resolution mappings. |
 | [Use Data Explorer](https://learn.microsoft.com/en-us/azure/cosmos-db/data-explorer) | 0.20 | Primarily an overview of the Data Explorer UI and its advantages; likely focuses on navigation and conceptual capabilities rather than detailed configuration parameters, limits, or troubleshooting specifics. |
@@ -889,7 +844,7 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 | [Why use for AI apps?](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/why-cosmos-ai) | 0.10 | High-level justification and benefits of using Azure Cosmos DB for AI apps; no specific limits, configs, error codes, or decision matrices with quantified criteria. |
 | [Choose your model](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/) | 0.05 | Landing documentation page for Cosmos DB MongoDB API; primarily navigational/overview content. |
 | [Bicep](https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/quickstart-create-bicep) | - | Quickstart for creating an Azure Cosmos DB for PostgreSQL cluster using Bicep; primarily a step-by-step provisioning tutorial without detailed configuration parameter tables, limits, error-code troubleshooting, or product-specific best practices beyond generic deployment steps. |
-| [Emulator](https://learn.microsoft.com/en-us/azure/cosmos-db/emulator) | - | Based on the summary, the page is a conceptual overview of the Azure Cosmos DB emulator for local/Docker development, without mention of specific numeric limits, configuration parameter tables, error codes, or detailed troubleshooting/decision matrices. It does not expose product-specific expert details beyond what a trained LLM would already know. |
+| [Emulator](https://learn.microsoft.com/en-us/azure/cosmos-db/emulator) | - | From the summary, this appears to be a conceptual/usage overview of the Azure Cosmos DB emulator for local and Docker-based development, without mention of specific numeric limits, configuration parameter tables, error codes, or other detailed expert-only data. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/faq) | - | FAQ page appears to be high-level guidance and product positioning (Cosmos DB for Cassandra vs other options) without clear evidence of numeric limits, configuration tables, error-code mappings, or other detailed expert-only content. |
 | [Part 6 - Perform CRUD operations](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/tutorial-develop-nodejs-part-6) | - | Primarily a step-by-step tutorial for CRUD in an Angular/Node app; does not expose product-specific limits, configuration tables, error codes, or unique Cosmos DB MongoDB API behaviors beyond standard MongoDB CRUD patterns. |
 | [Vector indexing and search](https://learn.microsoft.com/en-us/azure/cosmos-db/vector-search) | - | From the summary, this appears to be a conceptual/feature overview of integrated vector store and vector search in Azure Cosmos DB for NoSQL. There’s no evidence of specific limits, configuration tables, error codes, or decision matrices with quantified trade-offs. Without detailed numeric constraints, configuration parameters, or troubleshooting mappings, it doesn’t meet any sub-skill detection criteria. |

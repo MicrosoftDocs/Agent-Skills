@@ -1,9 +1,9 @@
 ---
 name: azure-front-door
-description: Expert knowledge for Azure Front Door development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring domains/routing, TLS/WAF, caching rules, DevOps/Bicep deployments, or video/live streaming delivery, and other Azure Front Door related development tasks. Not for Azure Application Gateway (use azure-application-gateway), Azure Load Balancer (use azure-load-balancer), Azure Traffic Manager (use azure-traffic-manager), Azure Web Application Firewall (use azure-web-application-firewall).
+description: Expert knowledge for Azure Front Door development including best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring domains/HTTPS, rules engine, Private Link origins, streaming workloads, or CLI/PowerShell automation, and other Azure Front Door related development tasks. Not for Azure Application Gateway (use azure-application-gateway), Azure Load Balancer (use azure-load-balancer), Azure Traffic Manager (use azure-traffic-manager), Azure Web Application Firewall (use azure-web-application-firewall).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Front Door Skill
@@ -24,14 +24,14 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Best Practices | L36-L43 | Best practices for configuring Front Door, tuning caching, designing rules engine patterns, and optimizing video-on-demand and live streaming delivery performance. |
+| Best Practices | L36-L43 | Best practices for configuring Front Door, tuning caching and rules engine, and optimizing performance for video-on-demand and live streaming workloads. |
 | Decision Making | L44-L55 | Guidance on Front Door pricing and billing, comparing Standard/Premium/CDN tiers, and planning or executing migrations and upgrades from Classic or between tiers. |
 | Architecture & Design Patterns | L56-L64 | Patterns for architecting Front Door: traffic acceleration, failover with Traffic Manager, blob-backed static sites, reliable blob uploads, and unicast routing design. |
 | Limits & Quotas | L65-L73 | POP locations/regions, POP code mapping, Front Door feature and routing limits, composite quotas, and subscription-level bandwidth throttling behavior. |
-| Security | L74-L92 | Securing Front Door with TLS/HTTPS, cipher and key exchange policies, JWT and mutual TLS auth, origin protection (Private Link, managed identity), security headers, and log scrubbing. |
-| Configuration | L93-L120 | Configuring Front Door behavior: domains, routing, rules, headers, caching, compression, health probes, gRPC, Private Link integrations, and monitoring/logging. |
-| Integrations & Coding Patterns | L121-L127 | Using Azure CLI/PowerShell to create and manage Front Door profiles, configure delivery rules, and migrate between Front Door tiers programmatically. |
-| Deployment | L128-L137 | Deploying and migrating Azure Front Door: onboarding apex domains, using Bicep/Terraform/PowerShell, and updating DevOps pipelines for Standard/Premium and classic migrations. |
+| Security | L74-L91 | Securing Front Door with TLS/cipher policies, JWT and mutual TLS auth, security headers, origin protection (Private Link, managed identities), and log scrubbing best practices. |
+| Configuration | L92-L118 | Configuring Azure Front Door behavior: domains/HTTPS, headers, rules (rewrite, caching, compression), health probes, gRPC, Private Link integrations, metrics/logs, and classic-to-Standard/Premium mapping. |
+| Integrations & Coding Patterns | L119-L125 | Using Azure CLI/PowerShell to create and manage Front Door profiles, configure delivery rules, and migrate between Front Door tiers programmatically. |
+| Deployment | L126-L135 | Guides for deploying and migrating Azure Front Door: onboarding apex domains, using Bicep/Terraform/PowerShell, upgrading SKUs, and updating DevOps pipelines after migration. |
 
 ### Best Practices
 | Topic | URL |
@@ -76,16 +76,15 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Validate Entra JWTs with Front Door authentication policy | https://learn.microsoft.com/en-us/azure/frontdoor/authentication-policy |
 | Disable weak DHE cipher suites in Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/diffie-hellman-ciphers |
-| Configure end-to-end TLS encryption for Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/end-to-end-tls |
+| Configure TLS versions and cipher suites for Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/end-to-end-tls |
 | Add security headers with Azure Front Door Rules Engine | https://learn.microsoft.com/en-us/azure/frontdoor/front-door-security-headers |
-| Use Front Door managed identity to access Key Vault certificates | https://learn.microsoft.com/en-us/azure/frontdoor/managed-identity |
-| Configure mutual TLS client auth in Front Door Premium | https://learn.microsoft.com/en-us/azure/frontdoor/mutual-tls |
+| Use managed identities for Azure Front Door to access Key Vault certificates | https://learn.microsoft.com/en-us/azure/frontdoor/managed-identity |
+| Set up mutual TLS authentication in Azure Front Door Premium | https://learn.microsoft.com/en-us/azure/frontdoor/mutual-tls |
 | Configure Front Door origin auth with managed identities | https://learn.microsoft.com/en-us/azure/frontdoor/origin-authentication-with-managed-identities |
 | Restrict origin traffic to Azure Front Door only | https://learn.microsoft.com/en-us/azure/frontdoor/origin-security |
 | Secure Front Door origins using Private Link | https://learn.microsoft.com/en-us/azure/frontdoor/private-link |
 | Apply security best practices to Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/secure-front-door |
 | Configure Azure Front Door log scrubbing for sensitive data | https://learn.microsoft.com/en-us/azure/frontdoor/sensitive-data-protection |
-| Configure HTTPS and certificates for Front Door domains | https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-configure-https-custom-domain |
 | Secure Azure Front Door to App Service with Private Link | https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-enable-private-link-web-app |
 | Configure TLS key exchange policies in Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy |
 | Set Azure Front Door TLS policies for custom domains | https://learn.microsoft.com/en-us/azure/frontdoor/tls-policy |
@@ -93,10 +92,9 @@ This skill requires **network access** to fetch documentation content:
 ### Configuration
 | Topic | URL |
 |-------|-----|
-| Configure apex domains with Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/apex-domain |
+| Configure apex domains for Azure Front Door profiles | https://learn.microsoft.com/en-us/azure/frontdoor/apex-domain |
 | Configure CORS behavior for Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/cross-origin-resource-sharing |
-| Configure custom domains in Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/domain |
-| Configure and manage Azure Front Door Edge Actions | https://learn.microsoft.com/en-us/azure/frontdoor/edge-actions |
+| Configure custom domains and HTTPS in Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/domain |
 | Understand HTTP header protocol support in Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/front-door-http-headers-protocol |
 | Configure Azure Front Door rule set actions | https://learn.microsoft.com/en-us/azure/frontdoor/front-door-rules-engine-actions |
 | Configure URL rewrite rules in Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/front-door-url-rewrite |
@@ -128,7 +126,7 @@ This skill requires **network access** to fetch documentation content:
 ### Deployment
 | Topic | URL |
 |-------|-----|
-| Onboard apex domains to Azure Front Door profiles | https://learn.microsoft.com/en-us/azure/frontdoor/apex-domain-onboard |
+| Onboard root or apex domains to Azure Front Door | https://learn.microsoft.com/en-us/azure/frontdoor/apex-domain-onboard |
 | Deploy Azure Front Door using Bicep templates | https://learn.microsoft.com/en-us/azure/frontdoor/create-front-door-bicep |
 | Provision Azure Front Door with Terraform configuration | https://learn.microsoft.com/en-us/azure/frontdoor/create-front-door-terraform |
 | Execute Azure Front Door classic to Standard/Premium migration | https://learn.microsoft.com/en-us/azure/frontdoor/migrate-tier |

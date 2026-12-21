@@ -53,10 +53,10 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 - **Unclassified**: 19
 
 ### Incremental Update
-- **New Pages**: 13
-- **Updated Pages**: 37
-- **Unchanged**: 45
-- **Deleted Pages**: 4
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 95
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-redhat-openshift/azure-redhat-openshift.csv`
 
 ## Classification Statistics
@@ -75,73 +75,6 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | *(Unclassified)* | 19 | 20.0% |
 
 ## Changes
-
-### New Pages
-
-- [Service definition](https://learn.microsoft.com/en-us/azure/openshift/openshift-hosted-service-definition)
-- [Support lifecycle](https://learn.microsoft.com/en-us/azure/openshift/support-lifecycle-hosted)
-- [Review required managed identities and role assignments](https://learn.microsoft.com/en-us/azure/openshift/concepts-managed-identities)
-- [Create a default cluster](https://learn.microsoft.com/en-us/azure/openshift/quickstart-create-default-hosted-cluster)
-- [Connect to a cluster quickly](https://learn.microsoft.com/en-us/azure/openshift/connect-hosted-control-planes-cluster)
-- [Pull immutable images from a mirror](https://learn.microsoft.com/en-us/azure/openshift/howto-configure-cluster-immutable-images)
-- [Pull images from Azure Container Registry](https://learn.microsoft.com/en-us/azure/openshift/howto-configure-acr-managed-identity)
-- [Overview of OADP](https://learn.microsoft.com/en-us/azure/openshift/overview-openshift-data-protection)
-- [Set up OADP](https://learn.microsoft.com/en-us/azure/openshift/set-up-openshift-data-protection)
-- [Back up applications](https://learn.microsoft.com/en-us/azure/openshift/back-up-applications-hosted)
-- [Restore applications](https://learn.microsoft.com/en-us/azure/openshift/restore-applications-hosted)
-- [Access workload metrics in the web console](https://learn.microsoft.com/en-us/azure/openshift/howto-access-workload-metrics)
-- [Forward metrics to Azure Monitor](https://learn.microsoft.com/en-us/azure/openshift/howto-forward-metrics-azure-monitor)
-
-### Updated Pages
-
-- [Use Azure Key Vault secrets](https://learn.microsoft.com/en-us/azure/openshift/howto-use-key-vault-secrets)
-  - Updated: 2025-07-18T22:10:00.000Z → 2026-11-17T20:30:00.000Z
-- [Configure Resource Health alerts](https://learn.microsoft.com/en-us/azure/openshift/howto-monitor-alerts)
-  - Updated: 2025-02-25T18:01:00.000Z → 2026-11-17T20:30:00.000Z
-- [Configure Prometheus persistence](https://learn.microsoft.com/en-us/azure/openshift/howto-prometheus-persistence)
-  - Updated: 2026-04-06T08:00:00.000Z → 2026-11-17T20:30:00.000Z
-- [Overview of egress lockdown](https://learn.microsoft.com/en-us/azure/openshift/concepts-egress-lockdown)
-  - Updated: 2026-05-20T22:09:00.000Z → 2026-11-17T20:30:00.000Z
-- [Frequently asked questions](https://learn.microsoft.com/en-us/azure/openshift/openshift-faq)
-  - Updated: 2026-11-06T23:08:00.000Z → 2026-11-17T20:30:00.000Z
-- [Troubleshooting](https://learn.microsoft.com/en-us/azure/openshift/troubleshoot)
-  - Updated: 2025-08-07T22:06:00.000Z → 2026-11-17T20:30:00.000Z
-- [Segregate worker nodes into subnets](https://learn.microsoft.com/en-us/azure/openshift/howto-segregate-machinesets)
-  - Updated: 2025-07-18T22:10:00.000Z → 2026-11-17T20:30:00.000Z
-- [Manually update cluster certificates](https://learn.microsoft.com/en-us/azure/openshift/howto-update-certificates)
-  - Updated: 2025-09-09T22:14:00.000Z → 2026-11-17T20:30:00.000Z
-- [Use Admin Kubeconfig](https://learn.microsoft.com/en-us/azure/openshift/howto-kubeconfig)
-  - Updated: 2025-07-18T22:10:00.000Z → 2026-11-17T20:30:00.000Z
-- [Reconcile federated identity credentials](https://learn.microsoft.com/en-us/azure/openshift/howto-reconcile-federated-identity-credentials)
-  - Updated: 2026-03-11T17:18:00.000Z → 2026-11-17T20:30:00.000Z
-- [Configure an Azure File StorageClass](https://learn.microsoft.com/en-us/azure/openshift/howto-configure-azure-file-storageclass)
-  - Updated: 2025-08-22T22:10:00.000Z → 2026-11-17T20:30:00.000Z
-- [Configure multiple IPs per cluster load balancer](https://learn.microsoft.com/en-us/azure/openshift/howto-multiple-ips)
-  - Updated: 2025-02-25T18:01:00.000Z → 2026-11-17T20:30:00.000Z
-- [Configure DNS forwarding](https://learn.microsoft.com/en-us/azure/openshift/dns-forwarding)
-  - Updated: 2025-02-25T18:01:00.000Z → 2026-11-17T20:30:00.000Z
-- [Migrate from OpenShift SDN to OVN-Kubernetes](https://learn.microsoft.com/en-us/azure/openshift/howto-sdn-to-ovn)
-  - Updated: 2025-02-25T18:01:00.000Z → 2026-11-17T20:30:00.000Z
-- [Create an Azure Files storage class](https://learn.microsoft.com/en-us/azure/openshift/howto-create-a-storageclass)
-  - Updated: 2026-06-29T22:17:00.000Z → 2026-11-17T20:30:00.000Z
-- [Create a restore of a cluster application with Velero](https://learn.microsoft.com/en-us/azure/openshift/howto-create-a-restore)
-  - Updated: 2025-07-26T05:07:00.000Z → 2026-11-17T20:30:00.000Z
-- [Enable FIPS on a cluster](https://learn.microsoft.com/en-us/azure/openshift/howto-enable-fips-openshift)
-  - Updated: 2025-06-16T22:02:00.000Z → 2026-11-17T20:30:00.000Z
-- [Bring your own Network Security Group](https://learn.microsoft.com/en-us/azure/openshift/howto-bring-nsg)
-  - Updated: 2025-07-18T22:10:00.000Z → 2026-11-17T20:30:00.000Z
-- [About Azure Red Hat OpenShift](https://learn.microsoft.com/en-us/azure/openshift/intro-openshift)
-  - Updated: 2026-09-15T16:59:00.000Z → 2026-11-17T20:30:00.000Z
-- [What's new with Azure Red Hat OpenShift?](https://learn.microsoft.com/en-us/azure/openshift/azure-redhat-openshift-release-notes)
-  - Updated: 2026-11-04T08:00:00.000Z → 2026-11-17T20:30:00.000Z
-- *...and 17 more*
-
-### Deleted Pages
-
-- ~~Required managed identities and role assignments~~ (https://learn.microsoft.com/en-us/azure/openshift/concepts-managed-identities)
-- ~~Connect to a cluster~~ (https://learn.microsoft.com/en-us/azure/openshift/connect-hosted-control-planes-cluster)
-- ~~Configure the cluster to pull immutable images from a mirror~~ (https://learn.microsoft.com/en-us/azure/openshift/howto-configure-cluster-immutable-images)
-- ~~Quickstart - Create a default cluster~~ (https://learn.microsoft.com/en-us/azure/openshift/quickstart-create-default-hosted-cluster)
 
 ## Classified Pages
 

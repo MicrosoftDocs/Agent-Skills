@@ -80,7 +80,6 @@
 | Configure and deploy a Valkey cluster on AKS | https://learn.microsoft.com/en-us/azure/aks/deploy-valkey-cluster |
 | Customize AKS egress using outbound type settings | https://learn.microsoft.com/en-us/azure/aks/egress-outboundtype |
 | Configure AKS egress with user-defined routes | https://learn.microsoft.com/en-us/azure/aks/egress-udr |
-| Enable FIPS-compliant node pools in AKS | https://learn.microsoft.com/en-us/azure/aks/enable-fips-nodes |
 | Enable full caching for AKS ephemeral OS disks | https://learn.microsoft.com/en-us/azure/aks/full-cache-ephemeral-os-disk |
 | Use and migrate to Gen2 VMs in AKS node pools | https://learn.microsoft.com/en-us/azure/aks/generation-2-vms |
 | Create infrastructure for highly available GitHub Actions on AKS with Azure Files | https://learn.microsoft.com/en-us/azure/aks/github-actions-azure-files-create-infrastructure |
@@ -108,11 +107,11 @@
 | Manage AKS Kubernetes resources through Azure portal UI | https://learn.microsoft.com/en-us/azure/aks/kubernetes-portal |
 | Use Public Standard Load Balancer with AKS | https://learn.microsoft.com/en-us/azure/aks/load-balancer-standard |
 | Configure LocalDNS behavior for AKS clusters | https://learn.microsoft.com/en-us/azure/aks/localdns-custom |
-| Configure and manage SSH access on AKS nodes | https://learn.microsoft.com/en-us/azure/aks/manage-ssh-node-access |
+| Configure SSH access and keys for AKS nodes | https://learn.microsoft.com/en-us/azure/aks/manage-ssh-node-access |
 | Configure dynamic GPU resource allocation on AKS | https://learn.microsoft.com/en-us/azure/aks/managed-dra-for-gpus |
 | Use managed namespaces to isolate AKS workloads | https://learn.microsoft.com/en-us/azure/aks/managed-namespaces |
 | Enable managed DRANET support for RDMA workloads on AKS | https://learn.microsoft.com/en-us/azure/aks/managed-support-for-dranet |
-| Configure mixed-strategy MIG GPU node pools in AKS | https://learn.microsoft.com/en-us/azure/aks/mixed-gpu-multi-instance |
+| Configure mixed MIG GPU node pools in AKS | https://learn.microsoft.com/en-us/azure/aks/mixed-gpu-multi-instance |
 | Configure monitoring for MongoDB clusters on AKS with PMM | https://learn.microsoft.com/en-us/azure/aks/monitor-aks-mongodb |
 | Reference monitoring data schema for Azure AKS | https://learn.microsoft.com/en-us/azure/aks/monitor-aks-reference |
 | Configure GPU metrics monitoring in AKS | https://learn.microsoft.com/en-us/azure/aks/monitor-gpu-metrics |
@@ -153,7 +152,6 @@
 | Use Kubernetes node pool labels effectively in AKS | https://learn.microsoft.com/en-us/azure/aks/use-labels |
 | Configure Metrics Server VPA on AKS clusters | https://learn.microsoft.com/en-us/azure/aks/use-metrics-server-vertical-pod-autoscaler |
 | Configure node auto-provisioning in Azure Kubernetes Service | https://learn.microsoft.com/en-us/azure/aks/use-node-auto-provisioning |
-| Assign and manage node public IPs in AKS | https://learn.microsoft.com/en-us/azure/aks/use-node-public-ips |
 | Configure node taints for workload scheduling in AKS | https://learn.microsoft.com/en-us/azure/aks/use-node-taints |
 | Configure AKS clusters to use NVIDIA GPUs | https://learn.microsoft.com/en-us/azure/aks/use-nvidia-gpu |
 | Deploy and configure pod sandboxing with Kata on AKS | https://learn.microsoft.com/en-us/azure/aks/use-pod-sandboxing |
@@ -172,7 +170,6 @@
 | Create AKS Windows node pools using containerd runtime | https://learn.microsoft.com/en-us/azure/aks/windows-containerd |
 | Configure AKS cluster with Entra Workload ID | https://learn.microsoft.com/en-us/azure/aks/workload-identity-deploy-cluster |
 | Access the Kubernetes API of an Azure Kubernetes Fleet hub cluster | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/access-fleet-hub-cluster-kubernetes-api |
-| Configure annotation-based placement in Fleet Manager | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-annotation-based |
 | Configure eviction and disruption budgets in Fleet Manager | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-eviction-disruption |
 | Manage Fleet Manager placement snapshots effectively | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-snapshots |
 | Configure cross-cluster networking profiles for Fleet Manager | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-configure-use-cross-cluster-networking |

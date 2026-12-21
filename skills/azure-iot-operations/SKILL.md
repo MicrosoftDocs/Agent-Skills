@@ -3,7 +3,7 @@ name: azure-iot-operations
 description: Expert knowledge for Azure IoT Operations development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when deploying IoT Ops on Arc/Kubernetes, building MQTT/OPC UA graphs, configuring connectors, or securing TLS/RBAC, and other Azure IoT Operations related development tasks. Not for Azure IoT (use azure-iot), Azure IoT Hub (use azure-iot-hub), Azure IoT Edge (use azure-iot-edge), Azure Defender For Iot (use azure-defender-for-iot).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure IoT Operations Skill
@@ -24,15 +24,15 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L37-L48 | Diagnosing and fixing Azure IoT Operations issues: connector/inference errors, WASM debugging, private connectivity, MCP deployment, health codes, known issues, and troubleshooting tools. |
-| Best Practices | L49-L56 | Best practices for production-ready Azure IoT edge: deployment guidelines, high availability MQTT broker design, persistent state store usage, and OPC UA server health monitoring. |
-| Decision Making | L57-L67 | Guidance on sizing and architecting Azure IoT Operations, choosing data flow vs graphs, MQTT broker diagnostics/persistence/buffering, and OPC UA asset discovery strategies. |
-| Architecture & Design Patterns | L68-L92 | Patterns for building IoT data flow graphs and pipelines: routing, aggregation, prediction, alarms, media inference, OPC UA, networking, and unified namespace design. |
-| Limits & Quotas | L93-L101 | Planning resource usage, storage, and data retention, handling large files and media storage, and understanding MQTT broker feature/packet limits in Azure IoT Operations. |
-| Security | L102-L123 | Securing Azure IoT Operations: certificates, TLS, MQTT/OPC UA authz/authn, MCP access control, RBAC, network policies, private connectivity, secrets, and image integrity. |
-| Configuration | L124-L166 | Configuring IoT Operations runtime: data flow graphs, endpoints, buffering, MQTT/OPC UA/media connectors, schema registry, observability, metrics, and health/status reporting. |
-| Integrations & Coding Patterns | L167-L200 | Patterns and code to integrate Azure IoT Operations with MQTT, WASM, ML/ONNX, state stores, OPC UA, HTTP/REST, SQL/SSE, OpenTelemetry, Fabric RTI, and MCP tools for data flows and actions |
-| Deployment | L201-L220 | Deploying, upgrading, cloning, and managing Azure IoT Operations on Kubernetes/Arc (incl. gov/private networks), plus image mirroring, MCP/Dapr/WASM deployment, and cleanup/licensing. |
+| Troubleshooting | L37-L49 | Diagnosing and fixing Azure IoT Operations issues: connector/inference errors, WASM debugging, private connectivity, MCP deployment, health codes, known issues, and troubleshooting tools. |
+| Best Practices | L50-L57 | Best practices for production-ready Azure IoT edge: deployment guidelines, high availability MQTT broker design, persistent state store usage, and OPC UA server health monitoring. |
+| Decision Making | L58-L68 | Guidance on sizing and architecting Azure IoT Operations, choosing data flow vs graphs, MQTT broker diagnostics/persistence/buffering, and OPC UA asset discovery strategies. |
+| Architecture & Design Patterns | L69-L93 | Patterns for building IoT data flow graphs and pipelines: routing, aggregation, prediction, alarms, media inference, OPC UA, networking, and unified namespace design. |
+| Limits & Quotas | L94-L102 | Planning resource usage, storage, and data retention, handling large files and media storage, and understanding MQTT broker feature/packet limits in Azure IoT Operations. |
+| Security | L103-L124 | Securing Azure IoT Operations: certificates, TLS, MQTT/OPC UA authz/authn, MCP access control, RBAC, network policies, private connectivity, secrets, and image integrity. |
+| Configuration | L125-L167 | Configuring IoT Operations runtime: data flow graphs, endpoints, buffering, MQTT/OPC UA/media connectors, schema registry, observability, metrics, and health/status reporting. |
+| Integrations & Coding Patterns | L168-L201 | Patterns and code to integrate Azure IoT Operations with MQTT, WASM, ML/ONNX, state stores, OPC UA, HTTP/REST, SQL/SSE, OpenTelemetry, Fabric RTI, and MCP tools for data flows and actions |
+| Deployment | L202-L221 | Deploying, upgrading, cloning, and managing Azure IoT Operations on Kubernetes/Arc (incl. gov/private networks), plus image mirroring, MCP/Dapr/WASM deployment, and cleanup/licensing. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -42,6 +42,7 @@ This skill requires **network access** to fetch documentation content:
 | Troubleshoot private connectivity issues in Azure IoT Operations | https://learn.microsoft.com/en-us/azure/iot-operations/manage-layered-network/howto-troubleshoot-private-connectivity |
 | Troubleshoot MCP deployment and connection issues | https://learn.microsoft.com/en-us/azure/iot-operations/manage-model-context-protocol/troubleshoot-mcp |
 | Interpret Azure IoT Operations health reason codes | https://learn.microsoft.com/en-us/azure/iot-operations/reference/health-status-reason-codes |
+| Resolve common Azure IoT Operations issues | https://learn.microsoft.com/en-us/azure/iot-operations/troubleshoot/iot-operations-faq |
 | Handle known issues in Azure IoT Operations | https://learn.microsoft.com/en-us/azure/iot-operations/troubleshoot/known-issues |
 | Use tools to troubleshoot Azure IoT Operations | https://learn.microsoft.com/en-us/azure/iot-operations/troubleshoot/tips-tools |
 | Diagnose and resolve Azure IoT Operations issues | https://learn.microsoft.com/en-us/azure/iot-operations/troubleshoot/troubleshoot |

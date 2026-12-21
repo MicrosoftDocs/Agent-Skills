@@ -52,9 +52,9 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 - **Unclassified**: 28
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 1
-- **Unchanged**: 112
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 114
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-vpn-gateway/azure-vpn-gateway.csv`
 
@@ -74,15 +74,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | *(Unclassified)* | 28 | 24.6% |
 
 ## Changes
-
-### New Pages
-
-- [Modern Authentication for Azure VPN Client](https://learn.microsoft.com/en-us/azure/vpn-gateway/modern-authentication-methods-for-azure-vpn-client)
-
-### Updated Pages
-
-- [Custom traffic selectors](https://learn.microsoft.com/en-us/azure/vpn-gateway/custom-traffic-selectors)
-  - Updated: 2025-06-25T17:56:00.000Z → 2026-12-02T06:11:00.000Z
 
 ## Classified Pages
 

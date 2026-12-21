@@ -1,9 +1,9 @@
 ---
 name: azure-reliability
-description: Expert knowledge for Azure Reliability development including best practices, decision making, architecture & design patterns, and limits & quotas. Use when choosing regions/AZs, region pairs, HA network/storage/DNS, ARM deployments, or Queue/Web PubSub limits, and other Azure Reliability related development tasks. Not for Azure Resiliency (use azure-resiliency), Azure Monitor (use azure-monitor), Azure Service Health (use azure-service-health), Azure Site Recovery (use azure-site-recovery).
+description: Expert knowledge for Azure Reliability development including best practices, decision making, architecture & design patterns, and limits & quotas. Use when designing region-paired HA, zone-resilient networks/storage, Key Vault/HSM, ARM deployments, or Web PubSub apps, and other Azure Reliability related development tasks. Not for Azure Resiliency (use azure-resiliency), Azure Monitor (use azure-monitor), Azure Service Health (use azure-service-health), Azure Site Recovery (use azure-site-recovery).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Reliability Skill
@@ -24,10 +24,10 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Best Practices | L32-L73 | Patterns and guidance to design, configure, and harden Azure services for high availability, fault tolerance, and recovery across compute, data, networking, and monitoring workloads. |
-| Decision Making | L74-L81 | Guidance on choosing Azure regions and services for reliability: region types/geographies, availability zones, multiregion services, and using region pairs for geo-redundancy and disaster recovery. |
-| Architecture & Design Patterns | L82-L95 | Patterns and guidance for designing highly available, zone-resilient Azure architectures (network, storage, DNS, IoT, automation, migrations) and robust ARM deployment strategies. |
-| Limits & Quotas | L96-L100 | Guidance on Azure Queue Storage message size limits and designing reliable, scalable Azure Web PubSub apps under service quotas and constraints |
+| Best Practices | L32-L72 | Patterns and guidance to design, configure, and harden Azure services for high availability, fault tolerance, and recovery across compute, data, networking, and monitoring workloads. |
+| Decision Making | L73-L82 | Guidance on choosing Azure regions/services for resilience, using region pairs and multiregion features, and designing highly available Key Vault and Managed HSM deployments. |
+| Architecture & Design Patterns | L83-L96 | Patterns and guidance for designing highly available, zone-resilient Azure architectures (network, storage, DNS, IoT, automation, migrations) and robust ARM deployment strategies. |
+| Limits & Quotas | L97-L101 | Guidance on Azure Queue Storage message size limits and designing reliable, scalable Azure Web PubSub apps under service quotas and constraints |
 
 ### Best Practices
 | Topic | URL |
@@ -53,7 +53,6 @@ This skill requires **network access** to fetch documentation content:
 | Configure high availability for Azure DocumentDB | https://learn.microsoft.com/en-us/azure/reliability/reliability-documentdb |
 | Implement resilient event routing with Azure Event Grid | https://learn.microsoft.com/en-us/azure/reliability/reliability-event-grid |
 | Design resilient event ingestion with Azure Event Hubs | https://learn.microsoft.com/en-us/azure/reliability/reliability-event-hubs |
-| Implement reliability patterns for Foundry IQ search | https://learn.microsoft.com/en-us/azure/reliability/reliability-foundry-iq |
 | Design reliable and resilient Azure Functions workloads | https://learn.microsoft.com/en-us/azure/reliability/reliability-functions |
 | Design resilient deployments on Azure HorizonDB | https://learn.microsoft.com/en-us/azure/reliability/reliability-horizondb |
 | Design resilient architectures with Azure Load Balancer | https://learn.microsoft.com/en-us/azure/reliability/reliability-load-balancer |
@@ -78,6 +77,8 @@ This skill requires **network access** to fetch documentation content:
 | Choose Azure regions by geography and availability zones | https://learn.microsoft.com/en-us/azure/reliability/regions-list |
 | Choose Azure services with built-in multiregion support | https://learn.microsoft.com/en-us/azure/reliability/regions-multiregion-support |
 | Use Azure region pairs for geo-redundancy and DR | https://learn.microsoft.com/en-us/azure/reliability/regions-paired |
+| Design resilient deployments for Azure Key Vault | https://learn.microsoft.com/en-us/azure/reliability/reliability-key-vault |
+| Plan resilient architecture for Key Vault Managed HSM | https://learn.microsoft.com/en-us/azure/reliability/reliability-managed-hsm |
 
 ### Architecture & Design Patterns
 | Topic | URL |

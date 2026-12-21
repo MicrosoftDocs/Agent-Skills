@@ -1,9 +1,9 @@
 ---
 name: azure-functions
-description: Expert knowledge for Azure Functions development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when wiring triggers/bindings, securing with managed identity/VNet, choosing plans, CI/CD deploying, or scaling limits, and other Azure Functions related development tasks. Not for Azure App Service (use azure-app-service), Azure Logic Apps (use azure-logic-apps), Azure Container Apps (use azure-container-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
+description: Expert knowledge for Azure Functions development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when wiring Functions to Cosmos/Kafka/SQL, using triggers/bindings, managed identity, containers, or CI/CD, and other Azure Functions related development tasks. Not for Azure App Service (use azure-app-service), Azure Logic Apps (use azure-logic-apps), Azure Container Apps (use azure-container-apps), Azure Kubernetes Service (AKS) (use azure-kubernetes-service).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Functions Skill
@@ -25,13 +25,13 @@ This skill requires **network access** to fetch documentation content:
 | Category | Lines | Description |
 |----------|-------|-------------|
 | Troubleshooting | L37-L76 | Diagnosing and fixing Azure Functions errors (AZFD/AZFW codes), storage/config/runtime issues, extension/package problems, networking, and language-specific (Node.js/Python) troubleshooting. |
-| Best Practices | L77-L95 | Guidance on performance, reliability, error handling, retries, DI, idempotency, event processing, and language-specific (Node.js/Python/.NET) optimization patterns for Azure Functions |
-| Decision Making | L96-L122 | Guidance on choosing Functions hosting, scale, runtime, language, networking, AI/integration options, and detailed migration paths between plans, versions, and platforms like AWS Lambda. |
-| Architecture & Design Patterns | L123-L127 | Guidance on building event-driven workflows using Azure Functions “skills,” including orchestration patterns, integration with other services, and best practices for modular, scalable designs. |
-| Limits & Quotas | L128-L135 | Scaling limits, concurrency settings, target-based trigger scaling, and supported languages/versions for Azure Functions runtime and hosting. |
-| Security | L136-L148 | Securing Functions apps: encryption at rest, storage and access keys, secrets handling, private endpoints/VNets, App Service security, managed identity for SQL, and hosting secure remote MCP servers. |
-| Configuration | L149-L207 | Configuring Azure Functions apps: triggers/bindings, app/host settings, plans and networking, local/dev tooling, monitoring/telemetry, and hosted skills/MCP integration. |
-| Integrations & Coding Patterns | L208-L323 | Patterns and examples for wiring Functions to external systems: configuring triggers/bindings for data stores, messaging, AI/agents, MCP/Dapr, HTTP/APIs, and language-specific integration code. |
+| Best Practices | L77-L95 | Best practices for performance, reliability, error handling, retries, DI, idempotency, event processing, and HttpClient/Node.js/Python optimization in Azure Functions. |
+| Decision Making | L96-L121 | Guidance on choosing Functions hosting, runtime, networking, AI/integration options, estimating costs, and planning migrations between plans, versions, languages, and from AWS Lambda. |
+| Architecture & Design Patterns | L122-L126 | Guidance on building event-driven workflows using Azure Functions “skills,” including orchestration patterns, integration with other services, and best practices for modular, scalable designs. |
+| Limits & Quotas | L127-L134 | Scaling limits, concurrency settings, target-based trigger scaling, and supported languages/versions for Azure Functions runtime and hosting. |
+| Security | L135-L147 | Securing Functions apps: encryption at rest, storage and access keys, secrets handling, private endpoints/VNets, App Service security, managed identity for SQL, and hosting secure remote MCP servers. |
+| Configuration | L148-L205 | Configuring Azure Functions apps: app settings, plans, host.json, bindings/triggers (Cosmos DB, Kafka, SQL, Event Hubs), monitoring/telemetry, MCP tools, containers, networking, and local/dev setup. |
+| Integrations & Coding Patterns | L206-L323 | Patterns and tutorials for wiring Functions to external systems—storage, databases, messaging, AI/agents, MCP, Dapr, SignalR/Web PubSub—and configuring triggers, bindings, and language-specific integration code. |
 | Deployment | L324-L351 | Deploying and updating Azure Functions: provisioning hosts, CI/CD (GitHub/Azure Pipelines), containers/Kubernetes, Flex/zone redundancy, migrations, and language-specific build/deploy guides. |
 
 ### Troubleshooting
@@ -85,7 +85,7 @@ This skill requires **network access** to fetch documentation content:
 | Use Event Grid-based blob triggers for low-latency Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-event-grid-blob-trigger |
 | Evaluate Azure Functions hosted skills with Vally | https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-evaluation |
 | Design idempotent Azure Functions for duplicate events | https://learn.microsoft.com/en-us/azure/azure-functions/functions-idempotent |
-| Develop Azure Functions with Node.js and TypeScript | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
+| Apply Node.js patterns for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
 | Implement reliable event processing with Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reliable-event-processing |
 | Use Azure Functions best-practices review skill | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-best-practices |
 | Optimize Node.js Azure Functions performance and scaling | https://learn.microsoft.com/en-us/azure/azure-functions/node-scale-performance |
@@ -100,7 +100,7 @@ This skill requires **network access** to fetch documentation content:
 | Understand Linux container options for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/container-concepts |
 | Choose and use Azure Functions Dedicated hosting | https://learn.microsoft.com/en-us/azure/azure-functions/dedicated-plan |
 | Compare .NET in-process vs isolated Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/dotnet-isolated-in-process-differences |
-| Select Azure Functions Flex Consumption hosting | https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan |
+| Choose and configure Azure Functions Flex Consumption hosting | https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan |
 | Select Azure integration and automation platforms | https://learn.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs |
 | Estimate and compare Azure Functions consumption plan costs | https://learn.microsoft.com/en-us/azure/azure-functions/functions-consumption-costs |
 | Choose Azure Container Apps hosting for Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting |
@@ -118,7 +118,6 @@ This skill requires **network access** to fetch documentation content:
 | Migrate Azure Functions apps from v1 to v4 | https://learn.microsoft.com/en-us/azure/azure-functions/migrate-version-1-version-4 |
 | Migrate Azure Functions apps from v3 to v4 | https://learn.microsoft.com/en-us/azure/azure-functions/migrate-version-3-version-4 |
 | Plan migration from AWS Lambda to Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-aws-lambda-to-azure-functions |
-| Plan and configure Azure Functions storage usage | https://learn.microsoft.com/en-us/azure/azure-functions/storage-considerations |
 
 ### Architecture & Design Patterns
 | Topic | URL |
@@ -181,10 +180,8 @@ This skill requires **network access** to fetch documentation content:
 | Configure Azure Functions app settings and behavior | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-azure-function-app-settings |
 | Configure NAT gateway outbound IP for Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-how-to-use-nat-gateway |
 | Configure Azure Functions Elastic Premium plan options | https://learn.microsoft.com/en-us/azure/azure-functions/functions-premium-plan |
-| Develop Azure Functions with Node.js triggers and bindings | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
-| Develop Azure Functions with Node.js triggers and bindings | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
 | Configure and code Azure Functions using PowerShell | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-powershell |
-| Configure and code Python-based Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python |
+| Configure and use Python in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python |
 | Use Azure Functions skills to assist coding agents | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills |
 | Reference shared Azure Functions runtime context | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-common |
 | Create and authorize Functions connector namespaces | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-connector-create |
@@ -201,6 +198,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure self-hosted remote MCP servers on Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/self-hosted-mcp-servers |
 | Configure Azure Functions runtime version pinning | https://learn.microsoft.com/en-us/azure/azure-functions/set-runtime-version |
 | Manage and monitor VMs with Start/Stop VMs v2 | https://learn.microsoft.com/en-us/azure/azure-functions/start-stop-v2/manage |
+| Configure Azure Functions default storage usage | https://learn.microsoft.com/en-us/azure/azure-functions/storage-considerations |
 | Configure and use streaming logs for Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/streaming-logs |
 | Process images with FFmpeg on Azure Files in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/tutorial-ffmpeg-processing-azure-files |
 | Update language runtime versions for Azure Functions apps | https://learn.microsoft.com/en-us/azure/azure-functions/update-language-versions |
@@ -313,6 +311,8 @@ This skill requires **network access** to fetch documentation content:
 | Expose Azure Functions as APIs via API Management | https://learn.microsoft.com/en-us/azure/azure-functions/functions-openapi-definition |
 | Develop Azure Functions using the Go worker SDK | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-go |
 | Use Java-specific patterns in Azure Functions | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-java |
+| Implement Azure Functions in Node.js with triggers and bindings | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
+| Implement Azure Functions in Node.js with triggers and bindings | https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node |
 | Publish connector MCP tools for hosted skills | https://learn.microsoft.com/en-us/azure/azure-functions/functions-skills-reference/azure-functions-connector-mcp |
 | Integrate Azure Functions with Logic Apps workflows | https://learn.microsoft.com/en-us/azure/azure-functions/functions-twitter-email |
 | Stream HTTP requests and responses in Node.js Functions | https://learn.microsoft.com/en-us/azure/azure-functions/node-http-stream |

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-20'
 category_descriptions:
   integrations: 'Client integration patterns for Azure Managed Redis: language SDKs
     (.NET, Go, Node, Python), Entra ID auth, ASP.NET caching, data import/export,
@@ -21,18 +21,18 @@ category_descriptions:
     Grafana, PowerShell, and Azure CLI management.'
   security: 'Securing Azure Managed Redis: ACLs, Entra ID auth, firewall rules, disk
     encryption CMKs, TLS config, security best practices, and Azure Policy compliance.'
-  deployment: Deploying and scaling Managed Redis, setting up geo-replication, and
-    migrating from Azure Cache for Redis or Redis Enterprise using portal, CLI, ARM,
-    and Bicep tools.
+  deployment: Deploying and scaling Managed Redis, configuring geo-replication, and
+    performing migrations from Azure Cache for Redis or Redis Enterprise using portal,
+    CLI, ARM, and Bicep.
 skill_description: Expert knowledge for Azure Managed Redis development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  using Azure Managed Redis clusters, Entra ID auth, Private Link, geo-replication,
-  or migration from legacy Redis, and other Azure Managed Redis related development
-  tasks. Not for Azure Cache for Redis (use azure-cache-redis).
-use_when: Use when using Azure Managed Redis clusters, Entra ID auth, Private Link,
-  geo-replication, or migration from legacy Redis, and other Azure Managed Redis related
-  development tasks.
+  using Entra ID auth, clustering/sharding, Private Link networking, geo-replication,
+  or tier selection, and other Azure Managed Redis related development tasks. Not
+  for Azure Cache for Redis (use azure-cache-redis).
+use_when: Use when using Entra ID auth, clustering/sharding, Private Link networking,
+  geo-replication, or tier selection, and other Azure Managed Redis related development
+  tasks.
 confusable_not_for: Not for Azure Cache for Redis (use azure-cache-redis).
 ---
 # Azure Managed Redis Crawl Report
@@ -46,9 +46,9 @@ confusable_not_for: Not for Azure Cache for Redis (use azure-cache-redis).
 - **Unclassified**: 13
 
 ### Incremental Update
-- **New Pages**: 3
-- **Updated Pages**: 10
-- **Unchanged**: 72
+- **New Pages**: 0
+- **Updated Pages**: 2
+- **Unchanged**: 83
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-managed-redis/azure-managed-redis.csv`
 
@@ -68,34 +68,12 @@ confusable_not_for: Not for Azure Cache for Redis (use azure-cache-redis).
 
 ## Changes
 
-### New Pages
-
-- [Configure IP firewall rules](https://learn.microsoft.com/en-us/azure/redis/firewall-rules)
-- [Azure Managed Redis Agent Kit](https://learn.microsoft.com/en-us/azure/redis/agent-kit)
-- [Migration using the migration agent skill](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-basic-standard-premium-with-agent-skill)
-
 ### Updated Pages
 
-- [Custom data access permissions](https://learn.microsoft.com/en-us/azure/redis/configure-access-permissions)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-12-03T12:04:00.000Z
-- [Upgrade to a new version](https://learn.microsoft.com/en-us/azure/redis/how-to-upgrade)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-11-17T19:52:00.000Z
-- [Set up active geo-replication](https://learn.microsoft.com/en-us/azure/redis/how-to-active-geo-replication)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-11-09T08:00:00.000Z
-- [Explore migration options](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-basic-standard-premium-options)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-11-18T19:08:00.000Z
-- [Migration using tooling](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-basic-standard-premium-with-tooling)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-11-18T19:08:00.000Z
-- [What's new](https://learn.microsoft.com/en-us/azure/redis/whats-new)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-11-18T19:08:00.000Z
-- [.NET app](https://learn.microsoft.com/en-us/azure/redis/dotnet)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-12-03T12:04:00.000Z
-- [About Azure Managed Redis](https://learn.microsoft.com/en-us/azure/redis/overview)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-11-17T19:52:00.000Z
-- [Redis modules](https://learn.microsoft.com/en-us/azure/redis/redis-modules)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-11-17T19:52:00.000Z
-- [Enable Redis keyspace notifications](https://learn.microsoft.com/en-us/azure/redis/enable-redis-keyspace-notifications)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-11-09T08:00:00.000Z
+- [Self-service migration](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-self-service)
+  - Updated: 2026-08-18T17:12:00.000Z → 2026-12-17T12:04:00.000Z
+- [Migration using tooling](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-with-tooling)
+  - Updated: 2026-10-08T22:18:00.000Z → 2026-12-17T12:04:00.000Z
 
 ## Classified Pages
 
@@ -134,10 +112,8 @@ confusable_not_for: Not for Azure Cache for Redis (use azure-cache-redis).
 | [Memory management best practice](https://learn.microsoft.com/en-us/azure/redis/best-practices-memory-management) | best-practices | 0.75 | Memory management best-practices will include product-specific behaviors, configuration options, and edge cases. |
 | [Migration using the migration agent skill](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-basic-standard-premium-with-agent-skill) | decision-making | 0.75 | The migration agent skill helps assess the source cache, choose an Azure Managed Redis SKU, decide whether to copy data, and approve migration. This is explicit decision-making guidance with SKU selection and migration planning tailored to the product. |
 | [Performance testing best practice](https://learn.microsoft.com/en-us/azure/redis/best-practices-performance) | best-practices | 0.75 | Performance testing article includes detailed tool usage, parameters, and patterns tailored to Azure Managed Redis. |
-| [Self-service migration](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-self-service) | deployment | 0.75 | Provides step-by-step execution instructions and timing guidance for migration, which is a deployment/migration pattern specific to Azure Managed Redis. |
 | [Server load management best practice](https://learn.microsoft.com/en-us/azure/redis/best-practices-server-load) | best-practices | 0.75 | Server load best-practices include specific metrics, thresholds, and monitoring patterns unique to this service. |
 | [Using TLS with a managed cache](https://learn.microsoft.com/en-us/azure/redis/tls-configuration) | security | 0.75 | TLS configuration article specifies supported protocol versions and likely includes cipher suites and connection requirements. |
-| [Migration using tooling](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-with-tooling) | deployment | 0.72 | Page describes a specific, product-defined migration path from Azure Cache for Redis Enterprise to Azure Managed Redis using built-in tooling, including how hostnames, access keys, and client reconnections behave post-migration. This is a concrete, product-specific deployment/migration procedure rather than a generic tutorial, and contains details about how the platform rewires the existing instance to the new Managed Redis resource. |
 | [ASP.NET app](https://learn.microsoft.com/en-us/azure/redis/aspnet) | integrations | 0.70 | Contains concrete code patterns and auth configuration for ASP.NET Core with Azure Managed Redis and DefaultAzureCredential. |
 | [Azure Redis FAQ](https://learn.microsoft.com/en-us/azure/redis/faq) | best-practices | 0.70 | FAQ on patterns and best practices for Azure Managed Redis and Azure Cache for Redis will include product-specific recommendations, usage patterns, and edge cases, qualifying as expert best-practices content. |
 | [Connect to cache using Private Link](https://learn.microsoft.com/en-us/azure/redis/private-link) | configuration | 0.70 | Private Link articles typically include Azure-specific configuration steps, required settings, and constraints (subnet, DNS, endpoint properties) that are product-specific and not generally known. This goes beyond a conceptual overview into concrete configuration for private endpoints. |
@@ -153,6 +129,7 @@ confusable_not_for: Not for Azure Cache for Redis (use azure-cache-redis).
 | [Manage data with client tools](https://learn.microsoft.com/en-us/azure/redis/how-to-redis-access-data) | integrations | 0.70 | Client tool usage articles for Azure Managed Redis usually include connection strings, authentication options, and tool-specific commands tailored to the service, which are concrete integration patterns. |
 | [Migrate to Azure Managed Redis from other caches](https://learn.microsoft.com/en-us/azure/redis/migrate/migration-guide) | decision-making | 0.70 | This guide outlines multiple approaches to migrate from other environments to Azure Managed Redis, providing comparative guidance and criteria for choosing an approach. |
 | [Migration using tooling](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-basic-standard-premium-with-tooling) | deployment | 0.70 | Details automated endpoint migration, DNS hostname switching, and validation steps for moving to Azure Managed Redis. These are product-specific deployment/migration mechanics and constraints rather than generic tutorials. |
+| [Migration using tooling](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-with-tooling) | deployment | 0.70 | Describes built-in Azure migration tooling that transforms an Azure Cache for Redis Enterprise instance into Azure Managed Redis, preserving hostname and access keys and detailing client reconnection behavior and validation steps. This is product-specific migration/deployment behavior and constraints that an LLM is unlikely to know from training, best aligned with the deployment sub-skill. |
 | [Monitor Cache for Redis](https://learn.microsoft.com/en-us/azure/redis/monitor-cache) | configuration | 0.70 | Monitoring article will list specific metrics, log categories, and Azure Monitor configuration options for this service. |
 | [Monitor using diagnostic settings](https://learn.microsoft.com/en-us/azure/redis/monitor-diagnostic-settings) | configuration | 0.70 | Diagnostic settings article includes resource log categories, destinations, and configuration parameters specific to Azure Managed Redis. |
 | [Node.js app](https://learn.microsoft.com/en-us/azure/redis/nodejs-get-started) | integrations | 0.70 | Shows TypeScript client setup and Entra ID auth specifics for Azure Managed Redis. |
@@ -161,6 +138,7 @@ confusable_not_for: Not for Azure Cache for Redis (use azure-cache-redis).
 | [Scheduled maintenance](https://learn.microsoft.com/en-us/azure/redis/scheduled-maintenance) | configuration | 0.70 | Scheduling maintenance windows involves specific configuration options (time ranges, recurrence, constraints) for Azure Managed Redis patching behavior, which are product-specific settings beyond generic concepts. |
 | [Security controls by Azure Policy](https://learn.microsoft.com/en-us/azure/redis/security-controls-policy) | security | 0.70 | Regulatory compliance controls in Azure Policy list specific built-in policy definitions, control IDs, and mappings for Azure Cache for Redis. These are product-specific security/compliance settings that qualify as expert knowledge. |
 | [Self-service migration](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-basic-standard-premium-self-service) | deployment | 0.70 | Step-by-step migration execution with timing guidance (off-business hours, connectivity blips) is a deployment-oriented pattern specific to this service’s maintenance behavior. |
+| [Self-service migration](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-self-service) | deployment | 0.70 | Step-by-step migration execution guidance for a specific product-to-product transition, including timing considerations (off-business hours) and operational behavior (connectivity blip similar to maintenance). This is concrete, product-specific migration/deployment knowledge that goes beyond generic concepts, fitting decision-making/deployment patterns; among the given types, deployment is the closest match. |
 | [Troubleshooting FAQs](https://learn.microsoft.com/en-us/azure/redis/monitor-troubleshoot-faq) | troubleshooting | 0.70 | Monitoring/troubleshooting FAQs typically list specific error codes, metrics, and diagnostic approaches for Azure Managed Redis, providing product-specific troubleshooting knowledge. |
 | [Using Azure Functions to create a write-behind cache](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-cache) | integrations | 0.70 | Describes using Azure Functions triggers/bindings with Azure Managed Redis/Azure Cache for Redis; such docs include binding configuration parameters and connection settings unique to this integration. |
 | [Azure Managed Redis architecture](https://learn.microsoft.com/en-us/azure/redis/architecture) | architecture-patterns | 0.65 | Architecture article contains product-specific design details and patterns not generally known from generic Redis knowledge. |

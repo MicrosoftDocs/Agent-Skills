@@ -1,9 +1,9 @@
 ---
 name: microsoft-foundry-classic
-description: Expert knowledge for Microsoft Foundry Classic (aka Azure AI Foundry classic) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Foundry hubs/agents, using model router, Azure OpenAI APIs, RAG/search integrations, or RBAC/Private Link, and other Microsoft Foundry Classic related development tasks. Not for Microsoft Foundry (use microsoft-foundry), Microsoft Foundry Local (use microsoft-foundry-local), Content Safety in Foundry Control Plane (use azure-content-safety), Azure Speech in Foundry Tools (use azure-speech).
+description: Expert knowledge for Microsoft Foundry Classic (aka Azure AI Foundry classic) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Foundry agents, Azure OpenAI deployments, RAG/tool integrations, secure hubs, or CI/CD pipelines, and other Microsoft Foundry Classic related development tasks. Not for Microsoft Foundry (use microsoft-foundry), Microsoft Foundry Local (use microsoft-foundry-local), Azure Speech in Foundry Tools (use azure-speech), Azure Content Understanding in Foundry Tools (use azure-content-understanding).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-20"
   generator: "docs2skills/1.0.0"
 ---
 # Microsoft Foundry Classic Skill
@@ -26,13 +26,13 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L37-L47 | Diagnosing and fixing Foundry issues: data loss recovery, compute sessions, deployments/monitoring, private endpoints, Azure OpenAI fine-tuning, Risks & Safety, and classic portal known problems. |
 | Best Practices | L48-L64 | Designing safe, efficient Azure OpenAI/Foundry apps: system messages, safety templates, fine-tuning (incl. vision/reasoning), latency/throughput, token budgets, and chat app evaluation. |
-| Decision Making | L65-L93 | Guidance on choosing Foundry/Azure OpenAI models, regions, deployment and billing options, sizing PTU, and planning migrations, lifecycle, DR, and cost management for agents and hubs. |
+| Decision Making | L65-L93 | Model and deployment selection, cost and billing planning, migration paths, lifecycle/DR strategy, and sizing/config decisions for Foundry and Azure OpenAI workloads. |
 | Architecture & Design Patterns | L94-L98 | Designing multi-agent architectures, configuring Foundry Agent Service for resilience, and understanding model router behavior, failover, and disaster recovery strategies. |
-| Limits & Quotas | L99-L115 | Quotas, rate limits, and regional availability for Foundry Agents, Models, Claude, and Azure OpenAI, plus how to manage, request, and increase deployment and throughput quotas. |
-| Security | L116-L161 | Security, privacy, and compliance for Foundry: RBAC/Entra auth, keys, networks/Private Link, Azure Policy guardrails, content filters/PII, and secure use of tools and models. |
-| Configuration | L162-L213 | Configuring, hosting, monitoring, and tracing Foundry agents/models and Azure OpenAI: infra setup, storage/network, evaluators, compute, SDKs, quotas, logging, and cross-project access. |
-| Integrations & Coding Patterns | L214-L309 | Integrating Foundry agents and models with external tools and data: search indexes, Bing/SharePoint, files, MCP/OpenAPI/Azure Functions, RAG patterns, fine-tuning, realtime audio, and Azure OpenAI APIs. |
-| Deployment | L310-L330 | Deploying Foundry hubs, models, prompt flows, and agents to Azure (CLI/Bicep/Terraform/serverless/managed compute), handling outages, upgrades, regions, and CI/CD integration. |
+| Limits & Quotas | L99-L115 | Quotas, rate limits, regions, and throughput for Foundry agents, models (Claude, Azure OpenAI), deployments, batch jobs, and how to manage, increase, or request these limits. |
+| Security | L116-L160 | Security, privacy, and compliance for Foundry: RBAC/Entra auth, keys, networks/Private Link, Azure Policy guardrails, content filters/PII, and secure use of tools and models. |
+| Configuration | L161-L213 | Configuring, deploying, monitoring, and evaluating Foundry agents and models, Azure OpenAI, storage, networking, tracing, and cross-project/hub resources for production AI apps. |
+| Integrations & Coding Patterns | L214-L309 | Patterns and code for integrating Foundry/ Azure OpenAI agents and models with tools, search indexes, external services, SDKs, RAG data sources, function calling, realtime audio, and fine-tuning APIs. |
+| Deployment | L310-L329 | Deploying Foundry hubs, models, prompt flows, and agents to Azure (CLI/Bicep/Terraform/serverless/managed compute), handling outages, upgrades, regions, and CI/CD integration. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -82,8 +82,8 @@ This skill requires **network access** to fetch documentation content:
 | Migrate hub-based projects to Foundry classic projects | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/migrate-project |
 | Decide and plan migration from Prompt Flow to Agent Framework | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/prompt-flow-migration-overview |
 | Select Foundry models for Azure Government deployments | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/azure-government |
-| Plan migrations using Foundry model retirement schedule | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/model-retirement-schedule |
-| Plan around Foundry model lifecycle and retirements | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/model-retirements |
+| Use Foundry model retirement schedule for migration planning | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/model-retirement-schedule |
+| Plan migrations using Foundry model lifecycle policy | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/model-retirements |
 | Evaluate 2024 Azure OpenAI provisioned throughput updates | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/provisioned-migration |
 | Choose billing options for Foundry PTU deployments | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/provisioned-throughput-billing |
 | Decide how to use your data with Azure OpenAI | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/use-your-data |
@@ -103,7 +103,7 @@ This skill requires **network access** to fetch documentation content:
 | Evaluate Foundry classic rate limits and region support | https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/evaluation-regions-limits-virtual-network |
 | Compare Claude model capabilities, quotas, and regions in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/claude-models |
 | Understand Claude model quotas and rate limits in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/claude-models-quotas-limits |
-| Reference quotas and limits for Foundry Models | https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/quotas-limits |
+| Reference Foundry Models quotas, limits, and timeouts | https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/quotas-limits |
 | Manage and request quotas for Microsoft Foundry hub resources | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/hub-quota |
 | Manage and increase model deployment quotas in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/quota |
 | Understand Foundry provisioned throughput limits and quotas | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/concepts/provisioned-throughput |
@@ -156,7 +156,6 @@ This skill requires **network access** to fetch documentation content:
 | Configure Azure RBAC for Azure OpenAI access | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/role-based-access-control |
 | Configure custom block lists for Azure OpenAI content filtering | https://learn.microsoft.com/en-us/azure/foundry-classic/openai/how-to/use-blocklists |
 | Configure data privacy and security for Claude in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/responsible-ai/claude-models/data-privacy |
-| Apply copyright commitment mitigations for Azure OpenAI in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/responsible-ai/openai/customer-copyright-commitment |
 | Understand data privacy and security for Azure Foundry models | https://learn.microsoft.com/en-us/azure/foundry-classic/responsible-ai/openai/data-privacy |
 
 ### Configuration
@@ -186,6 +185,7 @@ This skill requires **network access** to fetch documentation content:
 | Add and configure connections in Foundry projects | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/connections-add |
 | Configure and manage Foundry compute instances | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-manage-compute |
 | Configure and manage prompt flow compute sessions in Foundry classic | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-manage-compute-session |
+| Configure Terraform providers for Microsoft Foundry (classic) | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-resource-terraform |
 | Add and manage data in Foundry hub-based projects | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/data-add |
 | Configure cross-project access to serverless model APIs | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/deploy-models-serverless-connect |
 | Create a Foundry hub via Azure ML SDK and CLI | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/develop/create-hub-project-sdk |
@@ -219,9 +219,9 @@ This skill requires **network access** to fetch documentation content:
 | Integrate Azure Functions as tools with Foundry Agent Service | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/azure-functions |
 | Integrate Foundry agents with Azure Functions via queues | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/azure-functions-samples |
 | Use Bing Search grounding tool with code samples | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-code-samples |
-| Configure Custom Bing Search grounding for agents | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-custom-search |
+| Configure Custom Bing Search grounding for Foundry classic agents | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-custom-search |
 | Use Bing Custom Search grounding in Foundry classic agents | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-custom-search-samples |
-| Ground Foundry agents with Bing Search results | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-grounding |
+| Integrate Bing Search grounding in Foundry classic agents | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/bing-grounding |
 | Automate website tasks with Foundry Browser Automation tool | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/browser-automation-samples |
 | Run Python code with Foundry Code Interpreter tool | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/code-interpreter |
 | Use Computer Use tool with Azure AI Projects SDK | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/how-to/tools-classic/computer-use-samples |
@@ -316,7 +316,6 @@ This skill requires **network access** to fetch documentation content:
 | Recover Foundry Agent Service after Azure outages | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/agent-service-platform-disaster-recovery |
 | Deploy a Microsoft Foundry hub using Bicep | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-azure-ai-hub-template |
 | Provision a Foundry hub and project with Terraform | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-hub-terraform |
-| Automate Microsoft Foundry classic deployment with Terraform | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-resource-terraform |
 | Deploy models with managed compute in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/deploy-models-managed |
 | Deploy Hugging Face Hub models to Foundry managed endpoints | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/deploy-models-managed-hugging-face |
 | Deploy Foundry Models to managed pay-as-you-go compute | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/deploy-models-managed-pay-go |
