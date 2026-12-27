@@ -49,8 +49,8 @@ confusable_not_for: Not for Azure Health Data Services (use azure-health-data-se
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 63
+- **Updated Pages**: 0
+- **Unchanged**: 64
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-energy-data-services/azure-energy-data-services.csv`
 
@@ -68,11 +68,6 @@ confusable_not_for: Not for Azure Health Data Services (use azure-health-data-se
 | *(Unclassified)* | 22 | 34.4% |
 
 ## Changes
-
-### Updated Pages
-
-- [Change tier for seismic workloads](https://learn.microsoft.com/en-us/azure/energy-data-services/tutorial-seismic-change-tier)
-  - Updated: 2026-04-13T06:11:00.000Z → 2026-12-15T06:10:00.000Z
 
 ## Classified Pages
 

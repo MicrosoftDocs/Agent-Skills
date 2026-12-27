@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-27'
 category_descriptions:
   decision-making: Guidance on sizing, HA/BCDR, storage choices, version policy, and
     planning/executing low-downtime migrations and upgrades for Azure Database for
@@ -20,8 +20,8 @@ category_descriptions:
     and CLI errors, performance (CPU/memory/queries), capacity, corruption, replicas,
     and using logs/self-heal tools.'
   limits-quotas: 'Limits, quotas, and performance caps for MySQL Flexible Server:
-    max connections/cores/IOPS, storage IOPS behavior, quota increase requests, restart/stop
-    limits, and delete/restore time limits.'
+    feature restrictions, storage IOPS behavior, quota increase process, deletion/restore
+    windows, and stop/restart duration limits.'
   security: 'Network, auth, and encryption security for Azure MySQL: private/public
     access, firewalls, TLS, cert rotation, audit logging, CMK/data-at-rest encryption,
     Entra auth, and secure user/migration setup'
@@ -31,17 +31,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Database for MySQL development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when using MySQL Flexible Server HA/replicas, VNet/firewalls, backups/geo-restore,
-  Entra auth/TLS, or app integrations, and other Azure Database for MySQL related
-  development tasks. Not for Azure SQL Database (use azure-sql-database), Azure SQL
-  Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines
-  (use azure-sql-virtual-machines), Azure Database for PostgreSQL (use azure-database-postgresql).
-use_when: Use when using MySQL Flexible Server HA/replicas, VNet/firewalls, backups/geo-restore,
-  Entra auth/TLS, or app integrations, and other Azure Database for MySQL related
-  development tasks.
-confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure SQL
-  Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines
-  (use azure-sql-virtual-machines), Azure Database for PostgreSQL (use azure-database-postgresql).
+  Use when using MySQL Flexible Server HA/replicas, VNet/firewall, backups/restore,
+  Entra auth, or CI/CD deployments, and other Azure Database for MySQL related development
+  tasks. Not for Azure Database for PostgreSQL (use azure-database-postgresql), Azure
+  SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance),
+  SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
+use_when: Use when using MySQL Flexible Server HA/replicas, VNet/firewall, backups/restore,
+  Entra auth, or CI/CD deployments, and other Azure Database for MySQL related development
+  tasks.
+confusable_not_for: Not for Azure Database for PostgreSQL (use azure-database-postgresql),
+  Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance),
+  SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
 ---
 # Azure Database for MySQL Crawl Report
 
@@ -55,8 +55,8 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 171
+- **Updated Pages**: 1
+- **Unchanged**: 170
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-database-mysql/azure-database-mysql.csv`
 
@@ -77,11 +77,15 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 
 ## Changes
 
+### Updated Pages
+
+- [Limitations](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-limitations)
+  - Updated: 2025-11-10T12:03:00.000Z → 2026-12-22T12:04:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Limitations](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-limitations) | limits-quotas | 0.90 | Explicitly about limitations; such pages typically list numeric limits (connections, engines, features) that are product- and tier-specific. |
 | [Troubleshoot CLI errors](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-troubleshoot-cli-errors) | troubleshooting | 0.86 | Page focuses on diagnosing and resolving Azure CLI issues specific to Azure Database for MySQL Flexible Server, likely including concrete error messages, causes, and resolutions that are product-specific and not purely conceptual. |
 | [Root certificate change](https://learn.microsoft.com/en-us/azure/mysql/security/security-tls-root-certificate-rotation) | security | 0.82 | Certificate rotation article explicitly mentions a concrete schedule (e.g., deadline date), specific root certificate names, and required actions (install all three certs during transition, remove old cert after). These are time-bound, product-specific security/compliance details that LLMs won't know from training. |
 | [Storage IOPS](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage-iops) | limits-quotas | 0.82 | Storage IOPS article for a specific service usually includes IOPS per GB, max IOPS per tier, and throughput caps—numeric limits and ranges. |
@@ -89,6 +93,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Change server parameters](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/scripts/sample-cli-change-server-parameters) | configuration | 0.80 | Script lists all server parameters and allowable values and changes specific ones (max_connections, time_zone), which are product-specific configuration details. |
 | [Create databases and users](https://learn.microsoft.com/en-us/azure/mysql/security/security-how-to-create-users) | security | 0.80 | A 'How to create users' security article for Azure Database for MySQL typically includes product-specific SQL statements, required privileges, and possibly role/permission guidance for Azure-managed MySQL, which are concrete security configuration details (user creation patterns, admin vs regular users) that fit the security sub-skill. |
 | [Data encryption](https://learn.microsoft.com/en-us/azure/mysql/security/security-customer-managed-key) | security | 0.80 | Data encryption with CMK page describes how keys in Key Vault integrate with Azure Database for MySQL, including required Key Vault properties, access policies, and encryption behavior. These are product-specific security and compliance configuration details. |
+| [Limitations](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-limitations) | limits-quotas | 0.80 | A 'limitations' page for a specific Azure database service typically enumerates concrete constraints such as maximum connections, unsupported storage engines, feature gaps, and behavioral limits that differ from upstream MySQL. These product-specific limits are not generally known from training data and qualify as expert knowledge, even if they may not all be expressed as numeric quotas. |
 | [Resolve capacity errors](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/resolve-capacity-errors) | troubleshooting | 0.80 | Page is explicitly about resolving capacity errors when deploying or scaling Azure Database for MySQL Flexible Server. Such content typically maps specific capacity error messages/codes to causes and remediation steps, which is product-specific troubleshooting knowledge beyond generic debugging advice. |
 | [Restart, stop, start a server](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/scripts/sample-cli-restart-stop-start) | limits-quotas | 0.80 | States that when you stop the server it can remain stopped for a maximum of 30 consecutive days before auto-start, which is a precise time limit/constraint. |
 | [Troubleshoot common errors](https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-troubleshoot-common-errors) | troubleshooting | 0.80 | Explicit troubleshooting article for common errors when migrating to or developing on Azure Database for MySQL Flexible Server, mapping issues to causes and fixes. |

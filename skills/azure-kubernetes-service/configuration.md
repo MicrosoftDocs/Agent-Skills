@@ -72,6 +72,7 @@
 | Configure OS and kubelet settings for AKS nodes | https://learn.microsoft.com/en-us/azure/aks/custom-node-configuration |
 | Configure custom node parameters for AKS node pools | https://learn.microsoft.com/en-us/azure/aks/custom-node-configuration-reference |
 | Customize resource configuration for AKS managed add-ons | https://learn.microsoft.com/en-us/azure/aks/customize-resource-configuration |
+| Configure Dapr extension on AKS and Arc clusters | https://learn.microsoft.com/en-us/azure/aks/dapr |
 | Configure Dapr extension settings on AKS and Arc | https://learn.microsoft.com/en-us/azure/aks/dapr-settings |
 | Delete AKS node pools and understand side effects | https://learn.microsoft.com/en-us/azure/aks/delete-node-pool |
 | Deploy and manage AKS cluster extensions with Azure CLI | https://learn.microsoft.com/en-us/azure/aks/deploy-extensions-az-cli |
@@ -145,6 +146,7 @@
 | Run AKS node pools on Azure Dedicated Hosts | https://learn.microsoft.com/en-us/azure/aks/use-azure-dedicated-hosts |
 | Configure custom CNI plugins for Azure Kubernetes Service | https://learn.microsoft.com/en-us/azure/aks/use-byo-cni |
 | Assign capacity reservation groups to AKS node pools | https://learn.microsoft.com/en-us/azure/aks/use-capacity-reservation-groups |
+| Configure AKS node pools with Confidential GPUs | https://learn.microsoft.com/en-us/azure/aks/use-confidential-gpus |
 | Add confidential VM node pools for sensitive workloads in AKS | https://learn.microsoft.com/en-us/azure/aks/use-cvm |
 | Use eTags for concurrency control in AKS APIs | https://learn.microsoft.com/en-us/azure/aks/use-etags |
 | Configure Grace-Blackwell GPU scheduling and networking on AKS | https://learn.microsoft.com/en-us/azure/aks/use-grace-blackwell-series-gpus |
@@ -170,6 +172,7 @@
 | Create AKS Windows node pools using containerd runtime | https://learn.microsoft.com/en-us/azure/aks/windows-containerd |
 | Configure AKS cluster with Entra Workload ID | https://learn.microsoft.com/en-us/azure/aks/workload-identity-deploy-cluster |
 | Access the Kubernetes API of an Azure Kubernetes Fleet hub cluster | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/access-fleet-hub-cluster-kubernetes-api |
+| Configure applyStrategy to manage placement drift in Fleet Manager | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-drift |
 | Configure eviction and disruption budgets in Fleet Manager | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-eviction-disruption |
 | Manage Fleet Manager placement snapshots effectively | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-snapshots |
 | Configure cross-cluster networking profiles for Fleet Manager | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-configure-use-cross-cluster-networking |
@@ -184,4 +187,4 @@
 | Configure multi-cluster L4 load balancing with Fleet | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/l4-load-balancing |
 | Use envelope objects for safe Fleet resource propagation | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/quickstart-envelope-reserved-resources |
 | Configure approval gates in Fleet Manager update strategies | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/update-strategies-gates-approvals |
-| Configure taints and tolerations for Fleet resource propagation | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/use-taints-tolerations |
+| Configure taints and tolerations in Azure Kubernetes Fleet | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/use-taints-tolerations |

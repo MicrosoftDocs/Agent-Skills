@@ -38,8 +38,8 @@ confusable_not_for: Not for Azure Portal (use azure-portal), Azure Virtual Machi
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 3
-- **Unchanged**: 15
+- **Updated Pages**: 0
+- **Unchanged**: 18
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cloud-shell/azure-cloud-shell.csv`
 
@@ -55,15 +55,6 @@ confusable_not_for: Not for Azure Portal (use azure-portal), Azure Virtual Machi
 | *(Unclassified)* | 10 | 55.6% |
 
 ## Changes
-
-### Updated Pages
-
-- [Release notes](https://learn.microsoft.com/en-us/azure/cloud-shell/release-notes)
-  - Updated: 2026-10-30T22:14:00.000Z → 2026-12-17T08:00:00.000Z
-- [Deploy using quickstart templates](https://learn.microsoft.com/en-us/azure/cloud-shell/vnet/deployment)
-  - Updated: 2026-10-28T08:00:00.000Z → 2026-12-17T08:00:00.000Z
-- [Troubleshoot Azure Cloud Shell in a virtual network](https://learn.microsoft.com/en-us/azure/cloud-shell/vnet/troubleshooting)
-  - Updated: 2026-11-10T18:11:00.000Z → 2026-12-18T18:13:00.000Z
 
 ## Classified Pages
 

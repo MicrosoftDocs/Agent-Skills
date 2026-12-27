@@ -1,9 +1,9 @@
 ---
 name: azure-sentinel
-description: Expert knowledge for Azure Sentinel development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Sentinel data connectors, ASIM/KQL analytics, playbooks/Logic Apps, UEBA/SAP, or data lake setups, and other Azure Sentinel related development tasks. Not for Azure Defender For Cloud (use azure-defender-for-cloud), Azure Security (use azure-security), Azure External Attack Surface Management (use azure-external-attack-surface-management), Azure Network Watcher (use azure-network-watcher).
+description: Expert knowledge for Azure Sentinel development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring data connectors, ASIM/AMA/DCR ingestion, analytics rules, playbooks/Logic Apps, or Sentinel data lake, and other Azure Sentinel related development tasks. Not for Azure Defender For Cloud (use azure-defender-for-cloud), Azure Security (use azure-security), Azure External Attack Surface Management (use azure-external-attack-surface-management), Azure Network Watcher (use azure-network-watcher).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Sentinel Skill
@@ -25,14 +25,14 @@ This skill requires **network access** to fetch documentation content:
 | Category | Lines | Description |
 |----------|-------|-------------|
 | Troubleshooting | L37-L51 | Diagnosing and fixing ingestion, connector, KQL, notebook, MCP, solution, and analytics rule errors, plus monitoring and resolving rule execution and migration issues in Microsoft Sentinel. |
-| Best Practices | L52-L75 | Best practices for Sentinel SOC operations: workspace/data design, automation/playbooks, analytics tuning, threat hunting, UEBA/anomalies, watchlists, solution quality, and incident/task management. |
-| Decision Making | L76-L117 | Guidance on Sentinel cost planning/optimization, data tiers, connectors, XDR integration, and detailed migration paths from legacy SIEMs (Splunk, QRadar, ArcSight) and MMA to AMA. |
-| Architecture & Design Patterns | L118-L129 | Designing Microsoft Sentinel architectures: workspace/tenant layouts, SIEM patterns, BCDR/resiliency, data lake/graph designs, and coexisting with or migrating from other SIEMs. |
-| Limits & Quotas | L130-L142 | Limits, quotas, and pricing for Sentinel data lake, rules, search jobs, watchlists, ASIM, and service removal, plus how to avoid ingestion/size issues and work within usage constraints. |
-| Security | L143-L165 | Configuring Sentinel security: playbook auth/permissions, RBAC and roles, data lake/graph access, SAP security integration, MSSP IP protection, storage connector hardening, and MCP/Copilot security. |
-| Configuration | L166-L306 | Configuring Microsoft Sentinel: data connectors, ASIM schemas, analytics/incident rules, automation/playbooks, data lake, UEBA, SAP, health/auditing, and solution-specific monitoring setups. |
-| Integrations & Coding Patterns | L307-L354 | Integrating Sentinel with clouds, TIPs, Purview, MCP, and REST/Logic Apps; building playbooks, connectors, ASIM/KQL/graph queries, and automations to move, enrich, and analyze security data. |
-| Deployment | L355-L368 | Deploying and customizing Sentinel content (rules, automation, notebooks, SAP/BTP, data lake), CI/CD and ARM-based deployments, cloud availability, and publishing solutions/agents. |
+| Best Practices | L52-L73 | Best practices for Sentinel SOC operations: workspace/data design, automation/playbooks, analytics tuning, threat hunting, UEBA/anomalies, watchlists, solution quality, and incident/task management. |
+| Decision Making | L74-L114 | Guidance for cost planning/optimization, connector and rule choices, and migration decisions from legacy SIEMs and tools into Microsoft Sentinel and ISOC. |
+| Architecture & Design Patterns | L115-L126 | Designing Microsoft Sentinel architectures: workspace/tenant layouts, SIEM patterns, BCDR/resiliency, data lake/graph designs, and coexisting with or migrating from other SIEMs. |
+| Limits & Quotas | L127-L139 | Limits, quotas, and pricing for Sentinel data lake, rules, search jobs, watchlists, ASIM, and service removal, plus how to avoid ingestion/size issues and work within usage constraints. |
+| Security | L140-L162 | Configuring Sentinel security: playbook auth/permissions, RBAC and roles, data lake/graph access, SAP security integration, MSSP IP protection, storage connector hardening, and MCP/Copilot security. |
+| Configuration | L163-L304 | Configuring Microsoft Sentinel: data connectors, ingestion/normalization (ASIM, AMA, DCR), analytics/incident rules, playbooks/automation, data lake, SAP/Cloud apps, UEBA, health/audit, and solutions. |
+| Integrations & Coding Patterns | L305-L352 | Integrating Sentinel with clouds, TIPs, Purview, MCP, and REST/Logic Apps; building playbooks, connectors, ASIM/KQL/graph queries, and automations to move, enrich, and analyze security data. |
+| Deployment | L353-L366 | Deploying and customizing Sentinel content (rules, automation, notebooks, SAP/BTP, data lake), CI/CD and ARM-based deployments, cloud availability, and publishing solutions/agents. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -68,8 +68,6 @@ This skill requires **network access** to fetch documentation content:
 | Apply operational best practices for Microsoft Sentinel SOCs | https://learn.microsoft.com/en-us/azure/sentinel/ops-guide |
 | Manage deprecated Microsoft Sentinel solutions lifecycle | https://learn.microsoft.com/en-us/azure/sentinel/sentinel-solution-deprecation |
 | Use customizable anomaly detection to find threats | https://learn.microsoft.com/en-us/azure/sentinel/soc-ml-anomalies |
-| Apply SOC optimization recommendations in Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/soc-optimization/soc-optimization-access |
-| Reference for Sentinel SOC optimization recommendation types | https://learn.microsoft.com/en-us/azure/sentinel/soc-optimization/soc-optimization-reference |
 | Apply Microsoft Sentinel watchlists effectively | https://learn.microsoft.com/en-us/azure/sentinel/watchlists |
 | Manage incident tasks in Sentinel investigations | https://learn.microsoft.com/en-us/azure/sentinel/work-with-tasks |
 
@@ -110,10 +108,9 @@ This skill requires **network access** to fetch documentation content:
 | Prioritize Microsoft Sentinel data connectors strategically | https://learn.microsoft.com/en-us/azure/sentinel/prioritize-data-connectors |
 | Migrate from Sentinel SAP agent to agentless connector | https://learn.microsoft.com/en-us/azure/sentinel/sap/sap-agent-migrate |
 | Use SIEM migration tool for Sentinel detections | https://learn.microsoft.com/en-us/azure/sentinel/siem-migration |
-| Prepare existing Sentinel deployments for ISOC transition | https://learn.microsoft.com/en-us/azure/sentinel/transition-existing-sentinel-deployment |
+| Prepare Sentinel deployments to transition into ISOC | https://learn.microsoft.com/en-us/azure/sentinel/transition-existing-sentinel-deployment |
 | Transition MSSP-managed Sentinel deployments to ISOC | https://learn.microsoft.com/en-us/azure/sentinel/transition-mssp-deployments |
-| Optimize and stop duplicate Defender XDR data ingestion | https://learn.microsoft.com/en-us/azure/sentinel/transition-optimize-xdr-ingestion |
-| Use SOC optimization to plan ISOC migration | https://learn.microsoft.com/en-us/azure/sentinel/transition-soc-optimization-recommendations |
+| Use Sentinel SOC optimization and rule migration to ISOC | https://learn.microsoft.com/en-us/azure/sentinel/transition-soc-optimization-recommendations |
 
 ### Architecture & Design Patterns
 | Topic | URL |
@@ -219,7 +216,7 @@ This skill requires **network access** to fetch documentation content:
 | Enable auditing and health monitoring for Sentinel resources | https://learn.microsoft.com/en-us/azure/sentinel/enable-monitoring |
 | Reference Microsoft Sentinel entity types and identifiers | https://learn.microsoft.com/en-us/azure/sentinel/entities-reference |
 | Review Fusion-detected multistage attack scenarios in Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/fusion-scenario-reference |
-| Configure and interpret Sentinel auditing and health monitoring | https://learn.microsoft.com/en-us/azure/sentinel/health-audit |
+| Configure health and audit monitoring in Microsoft Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/health-audit |
 | Use SentinelHealth table for SIEM health monitoring | https://learn.microsoft.com/en-us/azure/sentinel/health-table-reference |
 | Bulk import threat intelligence indicators into Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/indicators-bulk-file-import |
 | Configure push-based codeless connectors for Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/isv/create-push-codeless-connector |
@@ -235,13 +232,13 @@ This skill requires **network access** to fetch documentation content:
 | Build and configure Sentinel workbooks for solutions | https://learn.microsoft.com/en-us/azure/sentinel/isv/sentinel-workbook-creation |
 | Manage template versions for Sentinel analytics rules | https://learn.microsoft.com/en-us/azure/sentinel/manage-analytics-rule-templates |
 | Manage Sentinel data tiers and retention in Defender portal | https://learn.microsoft.com/en-us/azure/sentinel/manage-data-overview |
-| Configure table tiers and retention for Sentinel and Defender | https://learn.microsoft.com/en-us/azure/sentinel/manage-table-tiers-retention |
-| Configure ISOC table tiers, retention, and billing | https://learn.microsoft.com/en-us/azure/sentinel/manage-table-tiers-retention-isoc |
+| Configure Sentinel table tiers and retention settings | https://learn.microsoft.com/en-us/azure/sentinel/manage-table-tiers-retention |
+| Configure ISOC data ingestion, retention, and tiers | https://learn.microsoft.com/en-us/azure/sentinel/manage-table-tiers-retention-isoc |
 | Configure entity mappings in Sentinel analytics rules | https://learn.microsoft.com/en-us/azure/sentinel/map-data-fields-to-entities |
 | Use Microsoft Purview Information Protection audit record types in Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/microsoft-purview-record-types-activities |
 | Configure Defender alert grouping to match Sentinel incidents | https://learn.microsoft.com/en-us/azure/sentinel/migrate-sentinel-incident-creation-rules-alert-grouping |
 | Audit and monitor Sentinel analytics rule health | https://learn.microsoft.com/en-us/azure/sentinel/monitor-analytics-rule-integrity |
-| Monitor Sentinel automation rules and playbook health | https://learn.microsoft.com/en-us/azure/sentinel/monitor-automation-health |
+| Monitor automation rules and playbook health in Microsoft Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/monitor-automation-health |
 | Configure and interpret Microsoft Sentinel connector health monitoring | https://learn.microsoft.com/en-us/azure/sentinel/monitor-data-connector-health |
 | Onboard and manage multiple Sentinel tenants via Lighthouse | https://learn.microsoft.com/en-us/azure/sentinel/multiple-tenants-service-providers |
 | Configure multi-workspace incident views in Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/multiple-workspace-view |
@@ -289,10 +286,11 @@ This skill requires **network access** to fetch documentation content:
 | Configure custom event details in Sentinel alerts | https://learn.microsoft.com/en-us/azure/sentinel/surface-custom-details-in-alerts |
 | Configure threat intelligence feed integrations in Sentinel | https://learn.microsoft.com/en-us/azure/sentinel/threat-intelligence-integration |
 | Configure filter and split transformations for Sentinel data | https://learn.microsoft.com/en-us/azure/sentinel/transformation-filter-split |
-| Update Sentinel queries to use Advanced Hunting tables | https://learn.microsoft.com/en-us/azure/sentinel/transition-advanced-hunting-tables |
+| Update Sentinel queries to use Defender Advanced Hunting tables | https://learn.microsoft.com/en-us/azure/sentinel/transition-advanced-hunting-tables |
 | Manually convert Sentinel analytics rules to Defender custom detections | https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections |
 | Tune alerts from migrated custom detections in Defender | https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections-alert-tuning |
 | Automatically migrate Sentinel analytics rules to custom detections | https://learn.microsoft.com/en-us/azure/sentinel/transition-custom-detections-automatic |
+| Configure Sentinel to stop duplicate Defender XDR ingestion | https://learn.microsoft.com/en-us/azure/sentinel/transition-optimize-xdr-ingestion |
 | Configure UEBA to use Microsoft Defender XDR data | https://learn.microsoft.com/en-us/azure/sentinel/transition-ueba-to-xdr-data |
 | Reference UEBA entity enrichments and data sources | https://learn.microsoft.com/en-us/azure/sentinel/ueba-reference |
 | Configure Custom Logs via AMA for specific applications | https://learn.microsoft.com/en-us/azure/sentinel/unified-connector-custom-device |

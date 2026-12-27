@@ -1,9 +1,9 @@
 ---
 name: azure-application-gateway
-description: Expert knowledge for Azure Application Gateway development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring App Gateway listeners/TLS, AKS ingress/AGIC, WAF/JWT auth, Private Link, or autoscaling/capacity, and other Azure Application Gateway related development tasks. Not for Azure Front Door (use azure-front-door), Azure Load Balancer (use azure-load-balancer), Azure Virtual Network (use azure-virtual-network), Azure Web Application Firewall (use azure-web-application-firewall).
+description: Expert knowledge for Azure Application Gateway development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring App Gateway/AGIC for AKS ingress, WAF/TLS, Private Link, IPv6, autoscaling, or v2 capacity, and other Azure Application Gateway related development tasks. Not for Azure Load Balancer (use azure-load-balancer), Azure Front Door (use azure-front-door), Azure Web Application Firewall (use azure-web-application-firewall), Azure Virtual Network (use azure-virtual-network).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Application Gateway Skill
@@ -29,8 +29,8 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L53-L66 | Guidance on choosing App Gateway tiers/networking, estimating costs, and planning/migrating between V1/V2, classic/ARM VMs, AGIC, ingress-nginx, and App Gateway for Containers. |
 | Architecture & Design Patterns | L67-L75 | Designing advanced load balancing, ingress, and gateway patterns (multi-team, private, inference) with Azure Application Gateway and Application Gateway for Containers. |
 | Limits & Quotas | L76-L81 | Autoscaling, zone redundancy, multi-site hosting setup, and FAQs on Application Gateway v2 behaviors, limits, and capacity constraints |
-| Security | L82-L123 | Configuring TLS/SSL, certificates, mTLS, JWT/OIDC auth, WAF, HSTS, private access, and Key Vault integration to secure Azure Application Gateway and its container/Ingress variants. |
-| Configuration | L124-L191 | Configuring Application Gateway and App Gateway for Containers: listeners, routing, probes, health, TLS/mTLS, header/URL rewrite, session affinity, IPv4/IPv6, Private Link, monitoring, and AKS ingress. |
+| Security | L82-L123 | Configuring TLS/SSL, certificates, mTLS, JWT/OIDC auth, WAF, HSTS, and private access controls to secure Azure Application Gateway and App Gateway for Containers. |
+| Configuration | L124-L191 | Configuring Application Gateway and App Gateway for Containers: listeners, routing, probes, headers/URL rewrite, TLS/mTLS, IPv4/IPv6, Private Link, monitoring, session affinity, and AKS ingress. |
 | Integrations & Coding Patterns | L192-L204 | Patterns and scripts for integrating App Gateway with AKS/containers, MCP, vLLM, Key Vault, Istio, Prometheus/Grafana, Sentinel/Defender, header rewrites, mirroring, and autoscaling via metrics. |
 | Deployment | L205-L216 | Deploying and scaling Application Gateway and AGIC: portal/ARM/PowerShell setup, IPv6 frontends, AKS add-on enable/disable, migrations, and Helm-based upgrades. |
 
@@ -100,7 +100,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure end-to-end TLS with Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-end-to-end-tls-gateway-api |
 | Configure end-to-end TLS with Application Gateway for Containers Ingress | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-end-to-end-tls-ingress-api |
 | Enable frontend mTLS on Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-frontend-mtls-gateway-api |
-| Configure JWT AuthPolicy for Application Gateway routes | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-jwt-validation-gateway-api |
+| Configure JWT auth policies for App Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-jwt-validation-gateway-api |
 | Configure SSL offloading using Ingress API for Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-ssl-offloading-ingress-api |
 | Test and configure Web Application Firewall on Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-waf-gateway-api |
 | Configure JWT validation with AuthPolicy in Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/jwt-validation |
@@ -152,7 +152,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure multi-site hosting on Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-multiple-site-hosting-gateway-api |
 | Configure multi-site hosting using Ingress API for Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-multiple-site-hosting-ingress-api |
 | Set up path, header, and query string routing in Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-path-header-query-string-routing-gateway-api |
-| Set up private ingress with Application Gateway | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-private-ingress-gateway-api |
+| Set up private ingress on Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-private-ingress-gateway-api |
 | Configure SSL offloading using Gateway API | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-ssl-offloading-gateway-api |
 | Configure traffic splitting and weighted routing in Application Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-traffic-splitting-gateway-api |
 | Configure URL redirect rules with Gateway API for App Gateway for Containers | https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-url-redirect-gateway-api |

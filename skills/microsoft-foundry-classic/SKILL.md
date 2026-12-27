@@ -1,9 +1,9 @@
 ---
 name: microsoft-foundry-classic
-description: Expert knowledge for Microsoft Foundry Classic (aka Azure AI Foundry classic) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Foundry agents, Azure OpenAI deployments, RAG/tool integrations, secure hubs, or CI/CD pipelines, and other Microsoft Foundry Classic related development tasks. Not for Microsoft Foundry (use microsoft-foundry), Microsoft Foundry Local (use microsoft-foundry-local), Azure Speech in Foundry Tools (use azure-speech), Azure Content Understanding in Foundry Tools (use azure-content-understanding).
+description: Expert knowledge for Microsoft Foundry Classic (aka Azure AI Foundry classic) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when building Foundry agents, model routing, RAG/tool integrations, Azure OpenAI deployments, or DR failover, and other Microsoft Foundry Classic related development tasks. Not for Microsoft Foundry (use microsoft-foundry), Microsoft Foundry Local (use microsoft-foundry-local), Content Safety in Foundry Control Plane (use azure-content-safety), Azure Speech in Foundry Tools (use azure-speech).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Microsoft Foundry Classic Skill
@@ -28,11 +28,11 @@ This skill requires **network access** to fetch documentation content:
 | Best Practices | L48-L64 | Designing safe, efficient Azure OpenAI/Foundry apps: system messages, safety templates, fine-tuning (incl. vision/reasoning), latency/throughput, token budgets, and chat app evaluation. |
 | Decision Making | L65-L93 | Model and deployment selection, cost and billing planning, migration paths, lifecycle/DR strategy, and sizing/config decisions for Foundry and Azure OpenAI workloads. |
 | Architecture & Design Patterns | L94-L98 | Designing multi-agent architectures, configuring Foundry Agent Service for resilience, and understanding model router behavior, failover, and disaster recovery strategies. |
-| Limits & Quotas | L99-L115 | Quotas, rate limits, regions, and throughput for Foundry agents, models (Claude, Azure OpenAI), deployments, batch jobs, and how to manage, increase, or request these limits. |
+| Limits & Quotas | L99-L115 | Quotas, rate limits, regions, and throughput for Foundry agents, models (incl. Claude), and Azure OpenAI—plus how to monitor, manage, and request quota increases. |
 | Security | L116-L160 | Security, privacy, and compliance for Foundry: RBAC/Entra auth, keys, networks/Private Link, Azure Policy guardrails, content filters/PII, and secure use of tools and models. |
 | Configuration | L161-L213 | Configuring, deploying, monitoring, and evaluating Foundry agents and models, Azure OpenAI, storage, networking, tracing, and cross-project/hub resources for production AI apps. |
 | Integrations & Coding Patterns | L214-L309 | Patterns and code for integrating Foundry/ Azure OpenAI agents and models with tools, search indexes, external services, SDKs, RAG data sources, function calling, realtime audio, and fine-tuning APIs. |
-| Deployment | L310-L329 | Deploying Foundry hubs, models, prompt flows, and agents to Azure (CLI/Bicep/Terraform/serverless/managed compute), handling outages, upgrades, regions, and CI/CD integration. |
+| Deployment | L310-L329 | Deploying Foundry hubs, models, agents, and prompt flows on Azure (CLI/Bicep/Terraform), choosing compute/endpoint options, handling outages, upgrades, and region feature availability. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -102,7 +102,7 @@ This skill requires **network access** to fetch documentation content:
 | Review quotas and limits for Foundry Agent Service | https://learn.microsoft.com/en-us/azure/foundry-classic/agents/quotas-limits |
 | Evaluate Foundry classic rate limits and region support | https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/evaluation-regions-limits-virtual-network |
 | Compare Claude model capabilities, quotas, and regions in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/claude-models |
-| Understand Claude model quotas and rate limits in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/claude-models-quotas-limits |
+| Understand Claude quotas and rate limits in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/claude-models-quotas-limits |
 | Reference Foundry Models quotas, limits, and timeouts | https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/quotas-limits |
 | Manage and request quotas for Microsoft Foundry hub resources | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/hub-quota |
 | Manage and increase model deployment quotas in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/quota |
@@ -318,7 +318,7 @@ This skill requires **network access** to fetch documentation content:
 | Provision a Foundry hub and project with Terraform | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/create-hub-terraform |
 | Deploy models with managed compute in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/deploy-models-managed |
 | Deploy Hugging Face Hub models to Foundry managed endpoints | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/deploy-models-managed-hugging-face |
-| Deploy Foundry Models to managed pay-as-you-go compute | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/deploy-models-managed-pay-go |
+| Deploy Foundry models to managed compute with pay-as-you-go | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/deploy-models-managed-pay-go |
 | Deploy models as serverless APIs in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/deploy-models-serverless |
 | Run Foundry evaluations in GitHub Actions pipelines | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/evaluation-github-action |
 | Deploy fine-tuned models with managed compute in Foundry | https://learn.microsoft.com/en-us/azure/foundry-classic/how-to/fine-tune-managed-compute |

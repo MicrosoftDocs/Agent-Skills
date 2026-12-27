@@ -3,7 +3,7 @@ name: azure-resiliency
 description: Expert knowledge for Azure Resiliency development including limits & quotas, security, configuration, and deployment. Use when running AZ down drills, Recovery Orchestration Plans, backup/replication policies, RBAC, or IRM billing, and other Azure Resiliency related development tasks. Not for Azure Reliability (use azure-reliability), Azure Site Recovery (use azure-site-recovery), Azure Backup (use azure-backup), Azure Service Health (use azure-service-health).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Resiliency Skill
@@ -27,7 +27,7 @@ This skill requires **network access** to fetch documentation content:
 | Limits & Quotas | L32-L36 | Details on how Infrastructure Resiliency Manager billing works, what usage charges apply, and how limits or quotas affect cost and resource consumption. |
 | Security | L37-L44 | RBAC roles, identity and scope for recovery plans, and how to use and tune Azure Resiliency security levels to protect workloads and meet resiliency requirements. |
 | Configuration | L45-L53 | Configuring backup/replication policies, managing vault lifecycle, and setting up/executing Recovery Orchestration Plans for app failover and reprotection. |
-| Deployment | L54-L62 | Designing, running, and analyzing Availability Zone Down Drills, configuring zone failover with Recovery Orchestration Plans, and using the resiliency support matrix for workload coverage. |
+| Deployment | L54-L61 | Designing, running, and analyzing Availability Zone Down Drills, configuring zone failover with Recovery Orchestration Plans, and using the resiliency support matrix for workload coverage. |
 
 ### Limits & Quotas
 | Topic | URL |
@@ -58,5 +58,4 @@ This skill requires **network access** to fetch documentation content:
 | Run and analyze Zone Down Drill executions | https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drill-execute |
 | Use Availability Zone Down Drills for resilience validation | https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drills-about |
 | Availability Zone Down Drills regional support and limitations | https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drills-support-matrix |
-| Configure Azure Recovery Orchestration Plan for zone failover | https://learn.microsoft.com/en-us/azure/resiliency/recovery-orchestration-plan-about |
 | Use Resiliency support matrix for workload coverage | https://learn.microsoft.com/en-us/azure/resiliency/resiliency-support-matrix |

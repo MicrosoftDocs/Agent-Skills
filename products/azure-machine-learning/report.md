@@ -53,8 +53,8 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure HDIns
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 553
+- **Updated Pages**: 0
+- **Unchanged**: 554
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-machine-learning/azure-machine-learning.csv`
 
@@ -74,11 +74,6 @@ confusable_not_for: Not for Azure Databricks (use azure-databricks), Azure HDIns
 | *(Unclassified)* | 145 | 26.2% |
 
 ## Changes
-
-### Updated Pages
-
-- [Deploy and cut over](https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-deploy-migrated-agent-framework-workflow?view=azureml-api-2)
-  - Updated: 2026-11-22T15:03:00.000Z → 2026-12-15T08:00:00.000Z
 
 ## Classified Pages
 

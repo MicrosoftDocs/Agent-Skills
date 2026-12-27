@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   best-practices: Best practices for scaling, customizing models (brands, language,
     speech), using AI agents for real-time insights, and designing disaster recovery/failover
@@ -71,8 +71,8 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Sear
 
 ### Updated Pages
 
-- [Support matrix and limitations](https://learn.microsoft.com/en-us/azure/azure-video-indexer/avi-support-matrix)
-  - Updated: 2026-07-13T22:11:00.000Z → 2026-12-17T18:02:00.000Z
+- [Start on Azure Arc](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/azure-video-indexer-enabled-by-arc-quickstart)
+  - Updated: 2026-09-22T17:04:00.000Z → 2026-12-22T18:03:00.000Z
 
 ## Classified Pages
 
@@ -149,7 +149,6 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Sear
 | [Mark areas of interest](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/live-area-interest) | 0.30 | From the summary, this appears to be a scenario/tutorial on defining Areas of Interest in live footage and viewing counters, without mention of specific configuration tables, limits, error codes, or product-specific numeric thresholds. Likely general usage guidance rather than expert configuration, limits, or troubleshooting details. |
 | [Release notes](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/release-notes) | 0.30 | Release notes primarily list features, fixes, and known issues over time. While they may contain some technical details, they are not organized as limits, configuration references, troubleshooting mappings, or decision guidance per the defined sub-skill types, and typically serve as change logs rather than reusable expert patterns. |
 | [Search your content](https://learn.microsoft.com/en-us/azure/azure-video-indexer/video-indexer-search) | 0.30 | UI-based search how-to; no indication of config tables, limits, or error mappings. |
-| [Start on Azure Arc](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/azure-video-indexer-enabled-by-arc-quickstart) | 0.30 | Quickstart for deploying the Azure AI Video Indexer extension on Azure Arc-enabled Kubernetes. From the summary, it appears to be a procedural tutorial without detailed configuration matrices, limits, or product-specific deployment constraints; likely standard step-by-step instructions rather than expert-only reference content. |
 | [Switch tenants](https://learn.microsoft.com/en-us/azure/azure-video-indexer/switch-tenants-portal) | 0.30 | Explains how to switch tenants in the portal; mostly UI navigation without detailed configuration parameters, limits, or troubleshooting mappings. |
 | [Translate transcripts](https://learn.microsoft.com/en-us/azure/azure-video-indexer/transcription-translation-lid-insight) | 0.30 | Appears to be a conceptual/how-to description of transcription, translation, and language identification features without explicit numeric limits, configuration tables, or product-specific error/diagnostic details. |
 | [Upload and index media](https://learn.microsoft.com/en-us/azure/azure-video-indexer/upload-index-media) | 0.30 | Appears to be a how-to/tutorial for uploading and indexing media via the Azure AI Video Indexer portal with advanced settings, but no evidence of detailed limits, configuration parameter tables, error-code-based troubleshooting, or other product-specific expert data as defined in the sub-skill types. |
@@ -158,6 +157,7 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Sear
 | [Connect to other AI models](https://learn.microsoft.com/en-us/azure/azure-video-indexer/generative_ai_with_vi) | 0.20 | Describes supported generative AI models and general ways to add AI capabilities, but summary suggests a conceptual overview rather than detailed configuration tables, limits, or error-resolution content. |
 | [Insights overview](https://learn.microsoft.com/en-us/azure/azure-video-indexer/insights-overview) | 0.20 | Insights overview with links; conceptual description of insight types without detailed configs. |
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/live-analysis) | 0.20 | Overview of real-time analysis capabilities and scenarios. The summary indicates descriptive content about features, not detailed configuration parameters, limits, or troubleshooting mappings. |
+| [Start on Azure Arc](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/azure-video-indexer-enabled-by-arc-quickstart) | 0.20 | Quickstart-style deployment guide for Azure AI Video Indexer on Azure Arc. Based on the summary, it focuses on portal/script steps to deploy the extension, without mention of numeric limits, detailed configuration parameter tables, RBAC role lists, error codes, or decision matrices. It appears to be a procedural tutorial rather than expert-knowledge reference content. |
 | [View closed captions](https://learn.microsoft.com/en-us/azure/azure-video-indexer/view-closed-captions) | 0.20 | How-to UI usage for viewing captions; no product-specific limits, configs, or error mappings. |
 | [What is VI enabled by Azure Arc?](https://learn.microsoft.com/en-us/azure/azure-video-indexer/arc/azure-video-indexer-enabled-by-arc-overview) | 0.20 | High-level overview of Azure AI Video Indexer enabled by Arc; no specific limits, configuration tables, error codes, or product-specific numeric thresholds. |
 | [Create prompts](https://learn.microsoft.com/en-us/azure/azure-video-indexer/prompt-overview) | 0.10 | Conceptual overview of using LLM prompts with Video Indexer; describes capabilities and scenarios but not detailed configuration options, limits, or troubleshooting mappings. |

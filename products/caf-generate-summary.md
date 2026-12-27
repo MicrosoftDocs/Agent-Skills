@@ -1,7 +1,7 @@
 # Generation Summary
 
-**Generated**: 2026-12-20 02:02:35
-**Total Duration**: 0m 11s
+**Generated**: 2026-12-27 02:02:19
+**Total Duration**: 0m 6s
 
 ## Product Crawl Summary
 
@@ -9,7 +9,7 @@ Quick overview for reviewers. See individual product reports for details.
 
 | # | Product | Pages | Classified | New | Updated | Deleted | Status |
 |---|---------|-------|------------|-----|---------|---------|--------|
-| 1 | Azure Cloud Adoption Framework | 173 | 164 | 0 | 2 | 0 | OK |
+| 1 | Azure Cloud Adoption Framework | 173 | 164 | 0 | 0 | 0 | OK |
 
 ### Totals
 
@@ -17,7 +17,7 @@ Quick overview for reviewers. See individual product reports for details.
 - **Total Pages**: 173
 - **Total Classified**: 164
 - **Total New Pages**: 0
-- **Total Updated Pages**: 2
+- **Total Updated Pages**: 0
 - **Total Deleted Pages**: 0
 
 ### Classification by Type (All Products)

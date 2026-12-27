@@ -43,8 +43,8 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Application
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 45
+- **Updated Pages**: 0
+- **Unchanged**: 46
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-managed-grafana/azure-managed-grafana.csv`
 
@@ -61,11 +61,6 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Application
 | *(Unclassified)* | 12 | 26.1% |
 
 ## Changes
-
-### Updated Pages
-
-- [Set up private access](https://learn.microsoft.com/en-us/azure/managed-grafana/how-to-set-up-private-access)
-  - Updated: 2025-12-10T23:18:00.000Z → 2026-12-16T06:11:00.000Z
 
 ## Classified Pages
 

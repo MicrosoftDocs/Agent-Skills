@@ -7,8 +7,7 @@
 ### Security
 | Topic | URL |
 |-------|-----|
-| Administer and revoke Databricks personal access tokens | https://learn.microsoft.com/en-us/azure/databricks/admin/access-control/tokens |
-| Understand Azure Databricks audit log events | https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/audit-logs |
+| Administer and revoke Azure Databricks PATs | https://learn.microsoft.com/en-us/azure/databricks/admin/access-control/tokens |
 | Configure Databricks budget roles and ACL permissions | https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/budget-permissions |
 | Enable admin protection for no isolation shared clusters | https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/no-isolation-shared |
 | Manage permissions for governed tags in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/admin/governed-tags/manage-permissions |
@@ -22,14 +21,14 @@
 | Control identity attributes with Databricks Attribute Control List | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/identity-attributes/attribute-control-list |
 | Create and manage Azure Databricks account groups | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/manage-groups |
 | Manage Azure Databricks service principal identities | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/manage-service-principals |
-| Configure SCIM-based user and group provisioning to Databricks | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/scim/ |
+| Configure SCIM user and group provisioning from Entra ID | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/scim/ |
 | Configure SCIM provisioning from Entra ID to Databricks | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/scim/aad |
 | Use service principals for secure Databricks automation | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/service-principals |
 | Administer Azure Databricks user accounts and access | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users |
 | Administer legacy workspace-local groups in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/workspace-local-groups |
 | Enforce user isolation cluster types in Databricks workspaces | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/enforce-user-isolation |
 | Control port forwarding to Azure Databricks serverless compute | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/port-forwarding-serverless |
-| Restrict Azure Databricks workspace admin capabilities | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/restrict-workspace-admins |
+| Restrict Azure Databricks workspace admin permissions | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace-settings/restrict-workspace-admins |
 | Configure Azure Databricks personnel workspace access | https://learn.microsoft.com/en-us/azure/databricks/admin/workspace/workspace-access |
 | Manage access control for Databricks agent stores | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/store-permissions |
 | Configure authentication for Databricks app-based agents | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/agent-authentication |
@@ -77,7 +76,6 @@
 | Manage Unity Catalog external locations and file access | https://learn.microsoft.com/en-us/azure/databricks/connect/unity-catalog/cloud-storage/manage-external-locations |
 | Administer Unity Catalog storage credentials securely | https://learn.microsoft.com/en-us/azure/databricks/connect/unity-catalog/cloud-storage/manage-storage-credentials |
 | Connect Unity Catalog to AWS S3 external locations | https://learn.microsoft.com/en-us/azure/databricks/connect/unity-catalog/cloud-storage/s3/s3-external-location-manual |
-| Configure Databricks dashboard filters and data access | https://learn.microsoft.com/en-us/azure/databricks/dashboards/manage/filters/ |
 | Implement basic embedded Databricks dashboards with access control | https://learn.microsoft.com/en-us/azure/databricks/dashboards/share/embedding/basic |
 | Securely configure external dashboard embedding in Databricks | https://learn.microsoft.com/en-us/azure/databricks/dashboards/share/embedding/external-embed |
 | Configure AI guardrail service policies with ABAC | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/ai-guardrails |
@@ -112,8 +110,8 @@
 | Configure Unity Gateway AI guardrail policies | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/service-policies/ |
 | Apply built-in AI safety guardrails | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/service-policies/built-in-guardrails |
 | Detect and handle sensitive data in AI traffic | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/service-policies/detect-sensitive-data |
-| Understand trust and data protection for Databricks AI | https://learn.microsoft.com/en-us/azure/databricks/databricks-ai/databricks-ai-trust |
-| Configure partner-powered AI model usage in Databricks | https://learn.microsoft.com/en-us/azure/databricks/databricks-ai/partner-powered |
+| Apply and manage tags on Unity Catalog objects | https://learn.microsoft.com/en-us/azure/databricks/database-objects/tags |
+| Configure partner-powered AI models in Databricks | https://learn.microsoft.com/en-us/azure/databricks/databricks-ai/partner-powered |
 | Disable DBFS root and mounts for secure Databricks access | https://learn.microsoft.com/en-us/azure/databricks/dbfs/disable-dbfs-root-mounts |
 | Configure CLI and API authorization for Databricks | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/ |
 | Manually generate Microsoft Entra tokens for Databricks APIs | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/aad-token-manual |
@@ -131,7 +129,7 @@
 | Use IdP tokens with Databricks OAuth exchange | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/oauth-federation-exchange |
 | Configure OAuth federation policy for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/oauth-federation-policy |
 | Enable workload identity federation in Databricks CI/CD | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/oauth-federation-provider |
-| Configure OAuth M2M and OBO for Databricks service principals | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/oauth-m2m |
+| Configure OAuth M2M and OBO for Azure Databricks service principals | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/oauth-m2m |
 | Set up OAuth user authorization for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/oauth-u2m |
 | Configure AWS IAM workload identity for Databricks | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/provider-aws-iam |
 | Configure OAuth federation for Azure DevOps with Databricks | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/provider-azure-devops |
@@ -190,27 +188,28 @@
 | Configure logging and audit monitoring for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/monitor |
 | Manage user permissions for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/permissions |
 | Manage Databricks secrets as app resources | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/secrets |
-| Use code security scanning for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/security-scanning |
+| Use Databricks Apps code security scanning | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/security-scanning |
 | Grant Unity Catalog table access to Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/tables |
 | Configure Unity Catalog volume access for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/uc-volumes |
-| Migrate Databricks Terraform identities to IAM v2 | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/terraform/migrate-to-iam-v2 |
 | Authenticate VS Code Databricks IDE extension securely | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/vscode-ext/authentication |
 | Configure Unity Catalog external data access security | https://learn.microsoft.com/en-us/azure/databricks/external-access/admin |
 | Configure Unity Catalog credential vending for external engines | https://learn.microsoft.com/en-us/azure/databricks/external-access/credential-vending |
 | Enforce ABAC, row filters, and masks from external engines | https://learn.microsoft.com/en-us/azure/databricks/external-access/cross-engine-abac |
 | Secure external access to streaming tables and materialized views | https://learn.microsoft.com/en-us/azure/databricks/external-access/external-for-pipelines |
 | Expose Unity Catalog tags to external engines securely | https://learn.microsoft.com/en-us/azure/databricks/external-access/tag-exchange |
+| Configure and secure embedded Genie Agents in apps | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/embed |
+| Control Genie Code web search and compliance settings | https://learn.microsoft.com/en-us/azure/databricks/genie-code/web-search |
 | Manage account-only user access and permissions in Genie One | https://learn.microsoft.com/en-us/azure/databricks/genie-one/account-only-user-access |
 | Administer Genie One availability and data governance | https://learn.microsoft.com/en-us/azure/databricks/genie-one/admin-guide |
 | Configure MCP connectors and access control for Genie One | https://learn.microsoft.com/en-us/azure/databricks/genie-one/external-sources |
-| Govern Azure Data Lake Storage access with Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/cloud-object-storage/ |
+| Govern Azure Data Lake access with Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/cloud-object-storage/ |
 | Connect ADLS to Unity Catalog using managed identity | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/cloud-object-storage/azure |
-| Configure Unity Catalog privileges, row filters, and column masks | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-access-control/ |
-| Implement ABAC policies to protect sensitive employee data | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-access-control/lab |
-| Configure single sign-on and MFA for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/infra-setup/activate-sso |
+| Configure Unity Catalog access and fine-grained controls | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-access-control/ |
+| Protect sensitive data with Unity Catalog ABAC policies | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-access-control/lab |
+| Configure SSO for Azure Databricks account and workspaces | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/infra-setup/activate-sso |
 | Create Databricks account groups for access control | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/infra-setup/add-groups |
-| Use Databricks Security Reference Architecture for regulated Azure environments | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/infra-setup/create-workspaces/azure/sra |
-| Assign Unity Catalog metastore admin group in Databricks | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/infra-setup/metastore-admins/set-admin-group |
+| Deploy Databricks Security Reference Architecture on Azure | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/infra-setup/create-workspaces/azure/sra |
+| Assign Unity Catalog metastore admin group | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/infra-setup/metastore-admins/set-admin-group |
 | Transfer Unity Catalog object ownership to groups | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/infra-setup/metastore-admins/uc-assets-ownership |
 | Configure secure ADLS access for Databricks ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/copy-into/configure-data-access |
 | Generate temporary ADLS credentials for Databricks ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/copy-into/generate-temporary-credentials |
@@ -265,8 +264,7 @@
 | Configure OpenAI authentication for Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/openai-source-setup |
 | Create secure Oracle Eloqua connection in Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/oracle-eloqua-connection |
 | Configure Oracle Eloqua app authentication | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/oracle-eloqua-source-setup |
-| Create secure Oracle connection in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/oracle-integrated-connection |
-| Grant Oracle replication user privileges for Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/oracle-privileges |
+| Set Oracle replication user privileges for Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/oracle-privileges |
 | Create secure Outlook connection in Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/outlook-connection |
 | Configure OAuth M2M auth for Outlook ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/outlook-source-setup |
 | Create secure PagerDuty connection in Catalog Explorer | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/pagerduty-connection |
@@ -305,6 +303,7 @@
 | Configure Square authentication for Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/square-source-setup |
 | Obtain and configure Strac API key authentication | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/strac-source-setup |
 | Configure SurveyMonkey OAuth for Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/surveymonkey-source-setup |
+| Create secure TikTok Ads connections in Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/tiktok-ads-connection |
 | Configure TikTok Ads OAuth U2M for Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/tiktok-ads-source-setup |
 | Configure TLS certificate validation for Lakeflow connectors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/tls-server-certificate-validation |
 | Configure Twilio authentication for Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/twilio-source-setup |
@@ -341,14 +340,14 @@
 | Use Databricks security, compliance, and privacy best practices | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/security-compliance-and-privacy/best-practices |
 | Understand Lakewatch access control via Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/admin/access-control/ |
 | Lakewatch access control model and hierarchy | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/admin/access-control/access-control-model |
-| Lakewatch roles and Unity Catalog privileges matrix | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/admin/access-control/role-capability-matrix |
-| Implement least-privilege Lakewatch access control | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/admin/access-control/set-up-access-control |
+| Lakewatch roles and Unity Catalog privileges | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/admin/access-control/role-capability-matrix |
+| Set up least-privilege access control for Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/admin/access-control/set-up-access-control |
 | Configure Unity Catalog permissions for AI Functions | https://learn.microsoft.com/en-us/azure/databricks/large-language-models/ai-functions-uc-permissions |
 | Configure identities and permissions for Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/privileges |
 | Configure Unity Catalog security for Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/unity-catalog |
 | Configure authentication for third-party online stores | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/fs-authentication |
 | Configure legacy Feature Store access control | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/workspace-feature-store/access-control |
-| Compliance and security profiles for Foundation Model APIs | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/compliance |
+| Understand Foundation Model APIs compliance options | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/compliance |
 | Control access with foundation model UC permissions | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/model-uc-permissions |
 | Understand data protection for Databricks Model Serving | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-data-protection |
 | Manage identities and permissions for Model Serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-permissions |
@@ -356,11 +355,11 @@
 | Query route-optimized endpoints with endpoint-scoped OAuth tokens | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/query-route-optimization |
 | Configure secrets and credentials for Model Serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/store-env-variable-model-serving |
 | Configure Databricks Marketplace provider roles | https://learn.microsoft.com/en-us/azure/databricks/marketplace/become-provider |
-| Govern and redact MLflow traces in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/govern-redact |
+| Govern and redact MLflow traces with Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/govern-redact |
 | Manage notebook sharing and permissions in Databricks | https://learn.microsoft.com/en-us/azure/databricks/notebooks/notebooks-collaborate |
 | Configure authentication for Lakebase Postgres access | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/authentication |
 | Configure customer-managed keys for Lakebase data | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/customer-managed-keys |
-| Configure Lakebase data protection features | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/data-protection |
+| Configure Lakebase Postgres data protection features | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/data-protection |
 | Securely connect Databricks Apps to Lakebase Postgres | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/databricks-apps |
 | Enable HIPAA compliance for Lakebase projects | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/enable-hipaa-compliance |
 | Grant Lakebase project permissions programmatically | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/grant-permissions-programmatically |
@@ -379,7 +378,9 @@
 | Create OpenSharing recipients in Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/opensharing/create-recipient |
 | Enable OIDC federation for OpenSharing recipients | https://learn.microsoft.com/en-us/azure/databricks/opensharing/create-recipient-oidc-fed |
 | Grant and revoke access to OpenSharing shares | https://learn.microsoft.com/en-us/azure/databricks/opensharing/grant-access |
+| Use bearer-token credential files to read OpenSharing data | https://learn.microsoft.com/en-us/azure/databricks/opensharing/read-data-open |
 | Configure recipient firewalls for SecureConnect data access | https://learn.microsoft.com/en-us/azure/databricks/opensharing/secureconnect-recipient |
+| Configure OpenSharing security and permissions in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/opensharing/set-up |
 | Use M2M OIDC federation for OpenSharing Python clients | https://learn.microsoft.com/en-us/azure/databricks/opensharing/sharing-over-oidc-m2m |
 | Access OpenSharing data via U2M OIDC federation | https://learn.microsoft.com/en-us/azure/databricks/opensharing/sharing-over-oidc-u2m |
 | Administer Partner Connect workspace integrations | https://learn.microsoft.com/en-us/azure/databricks/partner-connect/admin |
@@ -400,7 +401,7 @@
 | Manage access control lists for Databricks objects | https://learn.microsoft.com/en-us/azure/databricks/security/auth/access-control/ |
 | Assign roles and access to Databricks service principals | https://learn.microsoft.com/en-us/azure/databricks/security/auth/access-control/service-principal-acl |
 | Control permissions for Databricks personal access tokens | https://learn.microsoft.com/en-us/azure/databricks/security/auth/api-access-permissions |
-| Configure compromised credential protection in Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/auth/compromised-credential-protection |
+| Use Databricks compromised credential protection | https://learn.microsoft.com/en-us/azure/databricks/security/auth/compromised-credential-protection |
 | Understand default workspace permissions in Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/auth/default-permissions |
 | Configure just-in-time user provisioning in Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/auth/jit |
 | Use RBAC roles to control Databricks permissions and ownership | https://learn.microsoft.com/en-us/azure/databricks/security/auth/rbac/ |
@@ -428,23 +429,28 @@
 | Manage account-level context-based ingress for Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/network/front-end/manage-ingress-account |
 | Configure workspace context-based ingress policies in Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/network/front-end/manage-ingress-workspace |
 | Allow SaaS partner platforms via Databricks ingress policies | https://learn.microsoft.com/en-us/azure/databricks/security/network/front-end/partner-platforms |
+| Use Azure Application Gateway for secure on-prem HTTP(S) access | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/azure-app-gateway |
+| Allowlist Databricks serverless outbound IPs for on-prem access | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/outbound-ips |
+| Secure Databricks serverless access via Private Link service | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/private-link-service |
+| Connect Databricks serverless to on-prem via SSH reverse tunnel | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/reverse-ssh |
 | Control serverless egress traffic in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/network-policies |
-| Configure C5 compliance controls in Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/c5 |
-| Apply Canada Protected B controls to Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/cccs-medium-protected-b |
+| Configure C5 compliance controls for Azure Databricks workspaces | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/c5 |
+| Enable CCCS Protected B compliance for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/cccs-medium-protected-b |
 | Configure enhanced security and compliance for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/enhanced-security-compliance |
 | Set up enhanced security monitoring in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/enhanced-security-monitoring |
-| Configure FedRAMP Class D controls on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/fedramp-high-azure |
+| Configure FedRAMP Class D compliance on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/fedramp-high-azure |
 | Use Azure Databricks in Azure Government with compliance controls | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/gov-cloud |
-| Implement HIPAA controls and PHI handling in Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/hipaa |
-| Configure HITRUST compliance controls in Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/hitrust |
-| Apply IRAP compliance controls to Databricks workspaces | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/irap |
-| Configure ISMAP compliance profile for Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/ismap |
-| Use K-FSI compliance controls in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/k-fsi |
-| Configure PCI DSS v4.0 controls on Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/pci |
+| Set up HIPAA-compliant Azure Databricks workspaces | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/hipaa |
+| Configure HITRUST compliance controls in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/hitrust |
+| Enable IRAP-compliant security profile for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/irap |
+| Apply ISMAP compliance controls to Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/ismap |
+| Configure Korean FSI compliance for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/k-fsi |
+| Set up PCI DSS v4.0-compliant Azure Databricks workspaces | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/pci |
 | Enable and use Databricks compliance security profile | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/security-profile |
-| Apply TISAX compliance controls in Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/tisax |
-| Configure UK Cyber Essentials Plus controls in Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/uk-cyber-essentials-plus |
-| Configure Azure Key Vault-backed Unity Catalog secrets | https://learn.microsoft.com/en-us/azure/databricks/security/secrets/external-secrets |
+| Configure TISAX compliance controls in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/tisax |
+| Enable UK Cyber Essentials Plus compliance on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/privacy/uk-cyber-essentials-plus |
+| Use Azure Key Vault-backed secrets with Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/security/secrets/external-secrets |
+| Manage Unity Catalog secrets securely in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/secrets/unity-catalog-secrets |
 | Manage workspace secret scopes and permissions | https://learn.microsoft.com/en-us/azure/databricks/security/secrets/workspace-secret-scopes |
 | Decrypt AES-encrypted data in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/aes_decrypt |
 | Encrypt data with AES in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/aes_encrypt |
@@ -519,5 +525,6 @@
 | Govern Structured Streaming workloads with Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/unity-catalog |
 | Manage Unity Catalog metric view permissions and access | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/manage |
 | Use Databricks model output watermarking securely | https://learn.microsoft.com/en-us/azure/databricks/unity-gateway/model-watermarking |
+| Control access to Databricks FILE column contents | https://learn.microsoft.com/en-us/azure/databricks/unstructured/file-access |
 | Create Unity Catalog dynamic views for fine-grained access | https://learn.microsoft.com/en-us/azure/databricks/views/dynamic |
 | Configure Unity Catalog volume privileges and permissions | https://learn.microsoft.com/en-us/azure/databricks/volumes/privileges |

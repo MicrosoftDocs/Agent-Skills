@@ -1,9 +1,9 @@
 ---
 name: azure-cosmos-db
-description: Expert knowledge for Azure Cosmos DB development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Cosmos DB APIs (SQL, Mongo, Cassandra, Gremlin, PostgreSQL), change feed, multi-region HA, or vector search, and other Azure Cosmos DB related development tasks. Not for Azure DocumentDB (use azure-documentdb), Azure Table Storage (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure Blob Storage (use azure-blob-storage).
+description: Expert knowledge for Azure Cosmos DB development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Cosmos DB APIs (NoSQL, Mongo, Cassandra, Gremlin, PostgreSQL), change feed, multi-region HA, bulk ops, or vector search, and other Azure Cosmos DB related development tasks. Not for Azure Table Storage (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance), Azure Data Explorer (use azure-data-explorer).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Cosmos DB Skill
@@ -25,12 +25,12 @@ This skill requires **network access** to fetch documentation content:
 | Category | Location | Description |
 |----------|----------|-------------|
 | Troubleshooting | L37-L91 | Diagnosing and fixing Cosmos DB issues: API-specific errors (SQL, Mongo, Cassandra, Gremlin, PostgreSQL), SDK timeouts/403/404/429, performance, connectivity, CMK, backup, and ransomware. |
-| Best Practices | L92-L147 | Performance, cost, resiliency, and SDK tuning guidance for Cosmos DB (NoSQL, MongoDB, Cassandra, PostgreSQL), including partitioning, RU optimization, change feed, disaster recovery, and vector search. |
-| Decision Making | L148-L198 | Guides for choosing Cosmos DB deployment, scaling, consistency, backup, pricing, and migration options across SQL, MongoDB, Cassandra, Table, and PostgreSQL APIs. |
-| Architecture & Design Patterns | L199-L224 | Patterns and reference architectures for AI agents, change feed, analytics, multi-region HA, SaaS/multi-tenant design, microservices, and vector/AI search on Cosmos DB and Cosmos DB for PostgreSQL. |
-| Limits & Quotas | L225-L260 | Limits, quotas, and behaviors for Cosmos DB throughput, partitions, backup/restore, serverless, APIs (Core, Cassandra, Gremlin, Table), and PostgreSQL, plus related configuration and optimization. |
-| Security | L261-L331 | Securing Cosmos DB across all APIs: identity/RBAC, keys and encryption, network isolation (firewall, Private Link, TLS), auditing, ransomware protection, and Azure Policy governance. |
-| Configuration | L332-L463 | Configuring Cosmos DB and its APIs: throughput, indexing, backup/restore, fleets, emulators, monitoring/alerts, SDK tuning, PostgreSQL/Cassandra settings, and feature support. |
+| Best Practices | L92-L148 | Best practices for performance, cost, resiliency, partitioning, SDK usage, consistency, change feed, and workload tuning across Cosmos DB APIs (NoSQL, MongoDB, Cassandra, PostgreSQL). |
+| Decision Making | L149-L198 | Guides for choosing Cosmos DB deployment, scaling, consistency, backup, pricing, and migration options across SQL, MongoDB, Cassandra, Table, and PostgreSQL APIs. |
+| Architecture & Design Patterns | L199-L225 | Patterns for AI agents, change feed, analytics, multi-region and HA design, SaaS/multi-tenant, microservices, bulk ops, and real-time apps on Cosmos DB (Core, Gremlin, PostgreSQL). |
+| Limits & Quotas | L226-L261 | Limits, quotas, and behaviors for Cosmos DB throughput, partitions, backup/restore, serverless, APIs (Core, Cassandra, Gremlin, Table), and PostgreSQL, plus related configuration and optimization. |
+| Security | L262-L332 | Securing Cosmos DB across all APIs: identity/RBAC, keys and encryption, network isolation (firewall, Private Link, TLS), auditing, ransomware protection, and Azure Policy governance. |
+| Configuration | L333-L464 | Configuring Cosmos DB and its APIs: throughput, indexing, consistency, backup/restore, fleets, emulators, monitoring/alerts, SDK tuning, and PostgreSQL/Cassandra/MongoDB feature and performance settings. |
 | Integrations & Coding Patterns | [integrations.md](integrations.md) | SDK and tooling patterns for integrating apps, data pipelines, and AI with Cosmos DB (NoSQL, Mongo, Cassandra, Gremlin, PostgreSQL), including bulk ops, change feed, Kafka, Spark, and vector search. |
 | Deployment | [deployment.md](deployment.md) | Deploying and managing Cosmos DB (NoSQL, Cassandra, MongoDB, PostgreSQL, Table) with Bicep/ARM/Terraform, app deployments, bulk import/migration, restores, upgrades, and maintenance. |
 
@@ -117,6 +117,7 @@ This skill requires **network access** to fetch documentation content:
 | Use hierarchical partition keys for scalable Cosmos DB data | https://learn.microsoft.com/en-us/azure/cosmos-db/hierarchical-partition-keys |
 | Enable autoscale throughput for Cosmos DB resources | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-provision-autoscale-throughput |
 | Use shared database throughput safely in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-provision-database-throughput |
+| Optimize in-partition and cross-partition queries in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-query-container |
 | Monitor Azure Cosmos DB change feed processor progress | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-use-change-feed-estimator |
 | Model and partition real-world data in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/model-partition-example |
 | Redistribute throughput across Cosmos DB MongoDB partitions | https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/distribute-throughput-across-partitions |
@@ -156,7 +157,6 @@ This skill requires **network access** to fetch documentation content:
 | Decide when to use Cosmos DB dedicated gateway | https://learn.microsoft.com/en-us/azure/cosmos-db/dedicated-gateway |
 | Estimate Azure Cosmos DB RU/s and costs | https://learn.microsoft.com/en-us/azure/cosmos-db/estimate-ru-with-capacity-planner |
 | Manage multitenant throughput with Cosmos DB fleet pools | https://learn.microsoft.com/en-us/azure/cosmos-db/fleet-pools |
-| Use global secondary indexes in Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/global-secondary-indexes |
 | Choose Cosmos DB manual vs autoscale throughput | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-choose-offer |
 | Migrate from Cosmos DB .NET bulk executor to SDK v3 bulk support | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-migrate-from-bulk-executor-library |
 | Migrate from Java bulk executor to Cosmos DB Java V4 bulk support | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-migrate-from-bulk-executor-library-java |
@@ -205,6 +205,7 @@ This skill requires **network access** to fetch documentation content:
 | Use Cosmos DB change feed for real-time analytics | https://learn.microsoft.com/en-us/azure/cosmos-db/changefeed-ecommerce-solution |
 | Design agent memory patterns with Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/agentic-memories |
 | Design AI knowledge graphs with Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/cosmos-ai-graph |
+| Design data access with Cosmos DB global secondary indexes | https://learn.microsoft.com/en-us/azure/cosmos-db/global-secondary-indexes |
 | Supply chain traceability solution with Cosmos DB Gremlin | https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/solution-supply-chain-traceability |
 | Configure multiple Azure Functions triggers for Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-create-multiple-cosmos-db-triggers |
 | Design Azure Cosmos DB multi-region write strategies | https://learn.microsoft.com/en-us/azure/cosmos-db/multi-region-writes |
@@ -353,7 +354,7 @@ This skill requires **network access** to fetch documentation content:
 | Understand Gremlin feature support in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/support |
 | Configure and use distributed transactions in Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-and-use-distributed-transactions |
 | Configure Azure Functions trigger for Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-cosmos-db-trigger |
-| Configure global secondary indexes in Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-global-secondary-indexes |
+| Configure and query global secondary indexes in Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-global-secondary-indexes |
 | Configure Cosmos DB integrated cache and gateway | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-integrated-cache |
 | Configure per-partition automatic failover for Cosmos DB | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-per-partition-automatic-failover |
 | Create and configure Cosmos DB fleets and fleetspaces | https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-create-fleet |

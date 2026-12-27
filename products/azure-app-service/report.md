@@ -54,8 +54,8 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure Contain
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 15
-- **Unchanged**: 236
+- **Updated Pages**: 0
+- **Unchanged**: 251
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-app-service/azure-app-service.csv`
 
@@ -75,39 +75,6 @@ confusable_not_for: Not for Azure Functions (use azure-functions), Azure Contain
 | *(Unclassified)* | 105 | 41.8% |
 
 ## Changes
-
-### Updated Pages
-
-- [Use secrets from Key Vault](https://learn.microsoft.com/en-us/azure/app-service/app-service-key-vault-references)
-  - Updated: 2026-04-27T17:22:00.000Z → 2026-12-17T06:22:00.000Z
-- [Configure a Managed Instance](https://learn.microsoft.com/en-us/azure/app-service/configure-managed-instance)
-  - Updated: 2026-08-18T22:40:00.000Z → 2026-12-14T08:00:00.000Z
-- [Deploy using ARM template](https://learn.microsoft.com/en-us/azure/app-service/quickstart-arm-template)
-  - Updated: 2025-09-24T17:11:00.000Z → 2026-12-15T06:10:00.000Z
-- [Use Terraform](https://learn.microsoft.com/en-us/azure/app-service/provision-resource-terraform)
-  - Updated: 2025-06-05T05:17:00.000Z → 2026-12-15T06:10:00.000Z
-- [About App Service Environments](https://learn.microsoft.com/en-us/azure/app-service/environment/overview)
-  - Updated: 2026-10-05T08:00:00.000Z → 2026-12-18T23:11:00.000Z
-- [Managed Instance overview](https://learn.microsoft.com/en-us/azure/app-service/overview-managed-instance)
-  - Updated: 2026-09-14T17:12:00.000Z → 2026-12-16T18:12:00.000Z
-- [Quickstart](https://learn.microsoft.com/en-us/azure/app-service/quickstart-dotnetcore)
-  - Updated: 2025-12-17T12:14:00.000Z → 2026-12-15T06:10:00.000Z
-- [Migrate to Managed Instance](https://learn.microsoft.com/en-us/azure/app-service/quickstart-managed-instance)
-  - Updated: 2026-09-14T17:12:00.000Z → 2026-12-14T08:00:00.000Z
-- [Quickstart](https://learn.microsoft.com/en-us/azure/app-service/quickstart-java)
-  - Updated: 2025-06-27T17:46:00.000Z → 2026-11-25T06:12:00.000Z
-- [Quickstart](https://learn.microsoft.com/en-us/azure/app-service/quickstart-php)
-  - Updated: 2026-12-12T06:13:00.000Z → 2026-12-15T06:10:00.000Z
-- [Configure Isolated v4 tier](https://learn.microsoft.com/en-us/azure/app-service/environment/app-service-configure-isolated-v4-tier)
-  - Updated: 2026-07-10T08:00:00.000Z → 2026-12-18T23:11:00.000Z
-- [Secure your Azure App Service deployment](https://learn.microsoft.com/en-us/azure/app-service/overview-security)
-  - Updated: 2026-09-03T22:14:00.000Z → 2026-12-15T08:00:00.000Z
-- [Enable virtual network integration](https://learn.microsoft.com/en-us/azure/app-service/configure-vnet-integration-enable)
-  - Updated: 2026-10-07T05:11:00.000Z → 2026-12-16T08:00:00.000Z
-- [Migrate from gateway-based integration](https://learn.microsoft.com/en-us/azure/app-service/migrate-gateway-based-vnet-integration)
-  - Updated: 2026-01-30T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- [Configure custom container](https://learn.microsoft.com/en-us/azure/app-service/configure-custom-container)
-  - Updated: 2026-10-12T17:20:00.000Z → 2026-12-18T08:00:00.000Z
 
 ## Classified Pages
 

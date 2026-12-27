@@ -30,7 +30,8 @@ skill_description: Expert knowledge for Azure Microsoft Discovery development in
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
   Use when configuring Discovery workspaces, shared sessions, supercomputers, REST/SDK
   job runs, or observability logs, and other Azure Microsoft Discovery related development
-  tasks.
+  tasks. Not for Azure Portal (use azure-portal), Azure Resource Graph (use azure-resource-graph),
+  Azure Monitor (use azure-monitor), Azure Cost Management (use azure-cost-management).
 use_when: Use when configuring Discovery workspaces, shared sessions, supercomputers,
   REST/SDK job runs, or observability logs, and other Azure Microsoft Discovery related
   development tasks.
@@ -49,9 +50,9 @@ confusable_not_for: Not for Azure Portal (use azure-portal), Azure Resource Grap
 - **Unclassified**: 50
 
 ### Incremental Update
-- **New Pages**: 11
-- **Updated Pages**: 12
-- **Unchanged**: 103
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 126
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-microsoft-discovery/azure-microsoft-discovery.csv`
 
@@ -71,47 +72,6 @@ confusable_not_for: Not for Azure Portal (use azure-portal), Azure Resource Grap
 | *(Unclassified)* | 50 | 39.7% |
 
 ## Changes
-
-### New Pages
-
-- [Install the Microsoft Discovery app and start your first session](https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/quickstart)
-- [Agents and tools in the app](https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/concept-agents-tools)
-- [Create an agent in the app](https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/how-to-create-agent)
-- [Projects, sessions, and files in the app](https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/concept-projects-sessions-files)
-- [Start and manage sessions in the app](https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/how-to-manage-sessions)
-- [Work with files in a session](https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/how-to-work-with-files)
-- [Visualize data in a session](https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/how-to-visualize-data)
-- [Create and connect tools in the app](https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/how-to-create-tools)
-- [Bookshelf and document indexing in the app](https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/concept-bookshelf)
-- [Create a bookshelf and index documents in the app](https://learn.microsoft.com/en-us/azure/microsoft-discovery/app/how-to-index-documents)
-- [Model deployment types and data residency](https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-model-deployment-data-residency)
-
-### Updated Pages
-
-- [Microsoft Discovery & the Microsoft Discovery app](https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-discovery-and-discovery-app)
-  - Updated: 2026-12-04T08:00:00.000Z → 2026-12-16T12:42:00.000Z
-- [Deploy infrastructure (portal or Bicep)](https://learn.microsoft.com/en-us/azure/microsoft-discovery/quickstart-infrastructure)
-  - Updated: 2026-12-04T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Deploy across regions](https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-deploy-across-regions)
-  - Updated: 2026-11-17T08:00:00.000Z → 2026-12-16T12:42:00.000Z
-- [Security and compliance overview](https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-security-overview)
-  - Updated: 2026-11-18T08:00:00.000Z → 2026-12-16T12:42:00.000Z
-- [Data flows and threat model](https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-data-flows-threat-model)
-  - Updated: 2026-12-04T08:00:00.000Z → 2026-12-16T12:42:00.000Z
-- [SIG-based security and compliance FAQ](https://learn.microsoft.com/en-us/azure/microsoft-discovery/faq-security-compliance-sig)
-  - Updated: 2026-11-10T17:43:00.000Z → 2026-12-16T12:42:00.000Z
-- [Delete Discovery resources](https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-delete-discovery-resources)
-  - Updated: 2026-12-04T08:00:00.000Z → 2026-12-16T23:17:00.000Z
-- [Known issues](https://learn.microsoft.com/en-us/azure/microsoft-discovery/known-issues)
-  - Updated: 2026-12-10T23:13:00.000Z → 2026-12-17T23:16:00.000Z
-- [Architecture decisions](https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-deployment-decisions)
-  - Updated: 2026-12-10T23:13:00.000Z → 2026-12-16T12:42:00.000Z
-- [Quota and capacity requirements](https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-quota-reservation)
-  - Updated: 2026-12-04T08:00:00.000Z → 2026-12-16T12:42:00.000Z
-- [Role assignments](https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-role-assignments)
-  - Updated: 2026-11-18T08:00:00.000Z → 2026-12-16T06:11:00.000Z
-- [Manage workspaces](https://learn.microsoft.com/en-us/azure/microsoft-discovery/how-to-manage-workspaces)
-  - Updated: 2026-11-18T06:23:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 

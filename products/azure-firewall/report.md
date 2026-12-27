@@ -50,9 +50,9 @@ confusable_not_for: Not for Azure Firewall Manager (use azure-firewall-manager),
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 95
-- **Deleted Pages**: 1
+- **Updated Pages**: 0
+- **Unchanged**: 96
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-firewall/azure-firewall.csv`
 
 ## Classification Statistics
@@ -71,15 +71,6 @@ confusable_not_for: Not for Azure Firewall Manager (use azure-firewall-manager),
 | *(Unclassified)* | 28 | 29.2% |
 
 ## Changes
-
-### Updated Pages
-
-- [FAQ](https://learn.microsoft.com/en-us/azure/firewall/firewall-faq)
-  - Updated: 2026-10-14T11:44:00.000Z → 2026-12-16T23:17:00.000Z
-
-### Deleted Pages
-
-- ~~Geolocation filtering~~ (https://learn.microsoft.com/en-us/azure/firewall/geo-ip-filtering)
 
 ## Classified Pages
 

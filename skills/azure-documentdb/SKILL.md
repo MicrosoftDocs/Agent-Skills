@@ -1,9 +1,9 @@
 ---
 name: azure-documentdb
-description: Expert knowledge for Azure DocumentDB development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using MongoDB APIs, search/vector indexes, Data API, change streams, or Spark with Azure DocumentDB, and other Azure DocumentDB related development tasks. Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table Storage (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance).
+description: Expert knowledge for Azure DocumentDB development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using MongoDB APIs, Data API, search/vector indexes, change streams, or Spark on Azure DocumentDB, and other Azure DocumentDB related development tasks. Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table Storage (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure DocumentDB Skill
@@ -24,11 +24,11 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L37-L46 | Diagnosing and fixing DocumentDB issues: CMK encryption, query performance (explain), connectivity and migration networking, replication problems, and Apache Spark integration errors. |
-| Best Practices | L47-L59 | Indexing, replication, HA, and performance tuning for DocumentDB: background/ordered indexes, cross-region setup, Spark integration, query optimization, and MongoDB migration best practices. |
-| Decision Making | L60-L82 | Guides for choosing Azure DocumentDB vs other MongoDB services, planning and executing migrations, cross-region failover, pricing trade-offs, and selecting vector index/search and Spark options. |
-| Architecture & Design Patterns | L83-L92 | Patterns for scaling, HA/DR, sharding, multi‑cloud setups, and building Go/TypeScript AI agents (including autonomous travel) on Azure DocumentDB. |
-| Limits & Quotas | L93-L107 | Limits, quotas, and configuration constraints for DocumentDB: storage/compute tiers, free tier caps, indexing/text index limits, document size/batch limits, cluster/service boundaries, and feature rollout info. |
+| Troubleshooting | L37-L47 | Diagnosing and fixing DocumentDB issues: CMK encryption, connectivity and service errors, query performance (explain), migrations, replication, diagnostics/logs, and Apache Spark integration. |
+| Best Practices | L48-L60 | Indexing, replication, HA, and performance tuning for DocumentDB: background/ordered indexes, cross-region setup, Spark integration, query optimization, and MongoDB migration best practices. |
+| Decision Making | L61-L83 | Guides for choosing Azure DocumentDB vs other MongoDB services, planning and executing migrations, cross-region failover, pricing trade-offs, and selecting vector index/search and Spark options. |
+| Architecture & Design Patterns | L84-L93 | Patterns for scaling, HA/DR, sharding, multi‑cloud setups, and building Go/TypeScript AI agents (including autonomous travel) on Azure DocumentDB. |
+| Limits & Quotas | L94-L107 | Limits, quotas, and configuration constraints for DocumentDB: storage/compute tiers, free tier caps, indexing/text index limits, document size/batch limits, cluster/service boundaries, and feature rollout info. |
 | Security | L108-L120 | Securing DocumentDB clusters: encryption at rest, customer-managed keys, RBAC/native users, Entra ID auth, firewall rules, Private Link, and public network access controls. |
 | Configuration | L121-L142 | Configuring DocumentDB behavior: MongoDB compatibility, search/vector/geospatial, change streams, HA/replicas, metrics/alerts/monitoring, backups, MCP toolkit, and OpenTelemetry. |
 | Integrations & Coding Patterns | L143-L184 | Patterns for connecting apps/tools to DocumentDB, using its Data API, search (BM25, fuzzy, vector, phrase), RAG integrations, and building inventory/web APIs across multiple languages. |
@@ -38,6 +38,7 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Troubleshoot CMK encryption issues in Azure DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/how-to-database-encryption-troubleshoot |
+| Monitor Azure DocumentDB diagnostics with Log Analytics | https://learn.microsoft.com/en-us/azure/documentdb/how-to-monitor-diagnostics-logs |
 | Diagnose query performance using explain() in DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/how-to-read-explain-output |
 | Troubleshoot Azure DocumentDB connectivity and service errors | https://learn.microsoft.com/en-us/azure/documentdb/troubleshoot-common-issues |
 | Diagnose network connectivity issues in Azure DocumentDB migrations | https://learn.microsoft.com/en-us/azure/documentdb/troubleshoot-connectivity |
@@ -99,7 +100,6 @@ This skill requires **network access** to fetch documentation content:
 | Understand Azure DocumentDB Free Tier limits and features | https://learn.microsoft.com/en-us/azure/documentdb/free-tier |
 | Configure Premium SSD v2 performance for DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/high-performance-storage |
 | Configure text indexes and understand their limits in DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/how-to-create-text-index |
-| Enable diagnostic logs for Azure DocumentDB with tier constraints | https://learn.microsoft.com/en-us/azure/documentdb/how-to-monitor-diagnostics-logs |
 | Indexing behavior and constraints in Azure DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/indexing |
 | Service limits and quotas for Azure DocumentDB clusters | https://learn.microsoft.com/en-us/azure/documentdb/limitations |
 | Document size and batch write limits in Azure DocumentDB | https://learn.microsoft.com/en-us/azure/documentdb/max-document-size |

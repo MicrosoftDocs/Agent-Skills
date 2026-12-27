@@ -1,8 +1,8 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
-  security: 'Securing Container Apps: auth (Entra, social, OIDC, mTLS), secrets/managed
-    identity, domains/TLS, network egress/ingress, sandboxes, Azure Firewall/WAF,
+  security: 'Securing Container Apps: auth (Entra, social, OIDC, mTLS, certs, CORS),
+    secrets/managed identity, network controls (VNet, firewall, WAF, egress), DNS/domains,
     and security best practices.'
   decision-making: 'Guidance for planning and cost-optimizing Azure Container Apps:
     capacity, plans, workload profiles, GPUs, hosting options, and migrations from
@@ -31,17 +31,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Container Apps development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when running Java microservices, Dapr apps, GPU workloads, Arc-hosted containers,
-  or Entra/OIDC auth, and other Azure Container Apps related development tasks. Not
-  for Azure Container Instances (use azure-container-instances), Azure Kubernetes
-  Service (AKS) (use azure-kubernetes-service), Azure App Service (use azure-app-service),
-  Azure Functions (use azure-functions).
-use_when: Use when running Java microservices, Dapr apps, GPU workloads, Arc-hosted
-  containers, or Entra/OIDC auth, and other Azure Container Apps related development
-  tasks.
-confusable_not_for: Not for Azure Container Instances (use azure-container-instances),
-  Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure App Service
-  (use azure-app-service), Azure Functions (use azure-functions).
+  Use when securing ACA apps, tuning scaling/workload profiles, integrating Dapr/Spring,
+  or migrating Java/Heroku workloads, and other Azure Container Apps related development
+  tasks. Not for Azure App Service (use azure-app-service), Azure Functions (use azure-functions),
+  Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Spring Apps
+  (use azure-spring-apps).
+use_when: Use when securing ACA apps, tuning scaling/workload profiles, integrating
+  Dapr/Spring, or migrating Java/Heroku workloads, and other Azure Container Apps
+  related development tasks.
+confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Functions
+  (use azure-functions), Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
+  Azure Spring Apps (use azure-spring-apps).
 ---
 # Azure Container Apps Crawl Report
 
@@ -55,8 +55,8 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 236
+- **Updated Pages**: 4
+- **Unchanged**: 233
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-container-apps/azure-container-apps.csv`
 
@@ -79,8 +79,14 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 
 ### Updated Pages
 
-- [Modernize .NET & Java apps](https://learn.microsoft.com/en-us/azure/container-apps/modernize-ai)
-  - Updated: 2025-11-05T23:10:00.000Z → 2026-12-15T06:10:00.000Z
+- [Serverless GPUs](https://learn.microsoft.com/en-us/azure/container-apps/gpu-serverless-overview)
+  - Updated: 2026-09-24T22:17:00.000Z → 2026-12-21T08:00:00.000Z
+- [Deploy OpenAI GPT with OSS Ollama](https://learn.microsoft.com/en-us/azure/container-apps/deploy-openai-gpt-oss-ollama)
+  - Updated: 2026-02-03T23:16:00.000Z → 2026-12-21T08:00:00.000Z
+- [Use GPUs with Functions on Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/functions-gpu-container-apps)
+  - Updated: 2026-05-16T05:17:00.000Z → 2026-12-21T08:00:00.000Z
+- [Use a private endpoint](https://learn.microsoft.com/en-us/azure/container-apps/how-to-use-private-endpoint)
+  - Updated: 2025-05-19T15:23:00.000Z → 2026-12-21T12:44:00.000Z
 
 ## Classified Pages
 
@@ -191,7 +197,7 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Use Azure Front Door and Private Link](https://learn.microsoft.com/en-us/azure/container-apps/front-door-custom-virtual-network-private-link) | integrations | 0.70 | Describes using Azure Front Door Premium with a custom VNet, internal VIP, disabled public access, and Private Link to expose Container Apps. This scenario requires product-specific configuration parameters (VNet integration settings, internal ingress, Front Door Premium Private Link/origin configuration) that constitute expert integration knowledge beyond generic concepts. |
 | [Use a custom domain with rule-based routing](https://learn.microsoft.com/en-us/azure/container-apps/rule-based-routing-custom-domain) | configuration | 0.70 | Custom domain routing requires specific Container Apps HTTP route configuration fields, bindings, and possibly certificate settings—detailed configuration parameters unique to this product. |
 | [Use a custom virtual network](https://learn.microsoft.com/en-us/azure/container-apps/vnet-custom) | configuration | 0.70 | VNet integration for Container Apps typically involves product-specific network configuration parameters (subnet requirements, address ranges, delegated subnets, inbound/outbound access behaviors). These are concrete configuration details unique to Azure Container Apps networking rather than generic concepts, so it best fits configuration. |
-| [Use a private endpoint](https://learn.microsoft.com/en-us/azure/container-apps/how-to-use-private-endpoint) | security | 0.70 | Private endpoint setup for Container Apps uses Azure Private Link–specific configuration, subnet and DNS requirements, and possibly role/permission scopes—security-focused, product-specific configuration. |
+| [Use a private endpoint](https://learn.microsoft.com/en-us/azure/container-apps/how-to-use-private-endpoint) | security | 0.70 | The page provides product-specific guidance for securely accessing Azure Container Apps via Private Link and private endpoints, including environment setup, VNet/private IP usage, and plan-related considerations. This is concrete security configuration for this service rather than a generic overview. |
 | [Use mTLS](https://learn.microsoft.com/en-us/azure/container-apps/mtls) | security | 0.70 | Describes product-specific mTLS behavior and headers (e.g., how Envoy terminates mTLS, certificate handling via X-Forwarded-* headers) that are unique implementation details for Azure Container Apps security configuration. |
 | [Use premium ingress](https://learn.microsoft.com/en-us/azure/container-apps/premium-ingress) | configuration | 0.70 | Premium ingress exposes product-specific ingress configuration knobs (scaling behavior, concurrency, capacity settings) with named parameters and allowed values that go beyond generic ingress concepts. |
 | [Use storage mounts](https://learn.microsoft.com/en-us/azure/container-apps/storage-mounts) | configuration | 0.70 | Page describes product-specific storage mount behavior and constraints (e.g., unsupported backends like Azure NetApp Files/Azure Blob Storage, and naming constraints that cause deployment failures). These are concrete, implementation-specific configuration details that go beyond generic knowledge, but it does not focus on limits/quotas or troubleshooting flows. |
@@ -229,7 +235,6 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Log streaming](https://learn.microsoft.com/en-us/azure/container-apps/log-streaming) | 0.50 | How-to for viewing log streams; likely basic usage without extensive config tables or expert-only details. |
 | [Relocate to another region](https://learn.microsoft.com/en-us/azure/container-apps/relocate-region) | 0.50 | Describes a process to relocate workloads to another region by recreating resources. Summary suggests a procedural migration guide without explicit limits, configuration parameter tables, or decision matrices; more of a step-by-step tutorial than expert configuration, limits, or troubleshooting content. |
 | [Create a zone-redundant container app](https://learn.microsoft.com/en-us/azure/container-apps/how-to-zone-redundancy) | 0.45 | Primarily a how-to for creating a zone-redundant app; summary doesn’t indicate detailed limits, config tables, or security/IAM specifics beyond generic steps. |
-| [Deploy OpenAI GPT with OSS Ollama](https://learn.microsoft.com/en-us/azure/container-apps/deploy-openai-gpt-oss-ollama) | 0.45 | Tutorial for deploying gpt-oss models with Ollama; focused on one deployment pattern rather than broad expert configuration or limits. |
 | [Deploy an NVIDIA Llama3 NIM](https://learn.microsoft.com/en-us/azure/container-apps/serverless-gpu-nim) | 0.45 | Tutorial for deploying NVIDIA Llama3 NIM; scenario-specific deployment steps, not a general configuration or troubleshooting guide. |
 | [Agent skills](https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-quickstart-agent-skills) | 0.40 | Quickstart for installing an agent skill; focuses on enabling natural language control, not on detailed configuration tables, limits, or troubleshooting mappings. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/container-apps/functions-usage) | 0.40 | Quickstart-style tutorial for creating an Azure Functions app on Azure Container Apps with autoscaling; likely focuses on step-by-step commands and basic scaling rules rather than detailed limits, configuration tables, or product-specific best practices. |
@@ -251,9 +256,7 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Revisions](https://learn.microsoft.com/en-us/azure/container-apps/revisions) | 0.40 | Explains revisions conceptually and their characteristics; summary doesn’t show concrete config parameters or decision matrices. |
 | [Run event-driven and batch workloads](https://learn.microsoft.com/en-us/azure/container-apps/functions-unified-platform) | 0.40 | High-level overview of Functions on Container Apps for event-driven and batch workloads; summary doesn’t show detailed configuration or limits. |
 | [Scale a container app](https://learn.microsoft.com/en-us/azure/container-apps/tutorial-scaling) | 0.40 | Tutorial for adding an HTTP scale rule; primarily step-by-step without broad configuration reference or limits. |
-| [Serverless GPUs](https://learn.microsoft.com/en-us/azure/container-apps/gpu-serverless-overview) | 0.40 | Overview of serverless GPUs; summary indicates conceptual description of benefits and behavior, not detailed numeric limits, configuration parameter tables, or decision matrices. |
 | [Use Diagnose and Solve](https://learn.microsoft.com/en-us/azure/container-apps/diagnose-solve) | 0.40 | Explains how to use the Diagnose and solve problems experience and choose detectors; summary suggests high-level guidance without detailed error-code mappings or configuration specifics. |
-| [Use GPUs with Functions on Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/functions-gpu-container-apps) | 0.40 | From the summary, this is primarily a how-to/tutorial for creating and deploying a GPU-enabled Azure Functions app on Azure Container Apps. It doesn't clearly indicate the presence of numeric limits/quotas, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Without evidence of detailed config tables, RBAC role lists, or tier-specific constraints, it doesn't meet the expert-knowledge criteria for any sub-skill type. |
 | [Use rule-based routing](https://learn.microsoft.com/en-us/azure/container-apps/rule-based-routing) | 0.40 | Rule-based routing article describes how to route requests by path to different container apps. Based on the summary, it looks like a how-to/tutorial style guide without explicit configuration parameter tables, numeric thresholds, or product-specific error codes or limits. It doesn't clearly meet the thresholds for configuration, integrations, or other expert-knowledge categories. |
 | [Application lifecycle management](https://learn.microsoft.com/en-us/azure/container-apps/application-lifecycle-management) | 0.35 | Lifecycle overview around revisions; appears conceptual without product-specific config tables or limits. |
 | [Create and deploy a container app from code](https://learn.microsoft.com/en-us/azure/container-apps/tutorial-deploy-from-code) | 0.35 | Basic build-and-deploy-from-source tutorial; summary doesn’t indicate detailed configuration tables or quotas. |
@@ -278,6 +281,7 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Create first app](https://learn.microsoft.com/en-us/azure/container-apps/azure-arc-create-container-app) | 0.30 | A basic tutorial to create a container app on Azure Arc is introductory and task-focused; it generally shows one example deployment rather than enumerating configuration parameters, limits, or detailed troubleshooting mappings. |
 | [Custom container sessions](https://learn.microsoft.com/en-us/azure/container-apps/sessions-custom-container) | 0.30 | Explains custom container sessions and probes at a conceptual level; summary does not show detailed configuration parameters, limits, or troubleshooting content. |
 | [Deploy AI image generation with serverless GPUs](https://learn.microsoft.com/en-us/azure/container-apps/tutorial-gpu-image-generation) | 0.30 | Scenario tutorial for deploying Stable Diffusion with serverless GPUs; primarily step-by-step guidance without explicit limits, config matrices, or product-specific troubleshooting. |
+| [Deploy OpenAI GPT with OSS Ollama](https://learn.microsoft.com/en-us/azure/container-apps/deploy-openai-gpt-oss-ollama) | 0.30 | Appears to be a deployment tutorial for running gpt-oss models with Ollama on serverless GPUs; summary indicates step-by-step guidance but does not show configuration parameter tables, limits, or troubleshooting mappings that would qualify as expert knowledge under the defined categories. |
 | [Deploy using ARM or Bicep](https://learn.microsoft.com/en-us/azure/container-apps/microservices-dapr-azure-resource-manager) | 0.30 | Quickstart using ARM/Bicep; focused on example deployment rather than comprehensive configuration reference or limits. |
 | [Deploy using Azure CLI](https://learn.microsoft.com/en-us/azure/container-apps/microservices-dapr) | 0.30 | Quickstart deployment tutorial; mainly step-by-step usage of CLI without emphasis on reusable configuration matrices or expert-only details. |
 | [Dockerfile](https://learn.microsoft.com/en-us/azure/container-apps/java-get-started-dockerfile) | 0.30 | Step-by-step tutorial deploying a sample via Dockerfile; likely uses generic commands without deep config matrices or limits. |
@@ -294,6 +298,7 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Set up cluster](https://learn.microsoft.com/en-us/azure/container-apps/azure-arc-enable-cluster) | 0.30 | A step-by-step tutorial to enable Container Apps on Arc-enabled Kubernetes is procedural onboarding content; it usually lacks configuration option tables, numeric limits, or error-code-based troubleshooting, so it doesn't meet the expert-knowledge criteria. |
 | [Update a container app deployed from code](https://learn.microsoft.com/en-us/azure/container-apps/tutorial-update-from-code) | 0.30 | Tutorial for updating an app; appears to be a continuation of basic deployment steps without advanced config or limits. |
 | [Usage](https://learn.microsoft.com/en-us/azure/container-apps/sessions-usage) | 0.30 | Appears to be a how-to/tutorial style page on using dynamic sessions, without evidence of configuration tables, limits, error codes, or decision matrices. The summary focuses on what sessions are good for and that you don't need to deploy a container app resource, which is useful but not expert-level configuration, limits, or troubleshooting content per the defined categories. |
+| [Use GPUs with Functions on Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/functions-gpu-container-apps) | 0.30 | Appears to be a scenario/tutorial on deploying GPU-enabled Azure Functions to Container Apps. From the summary, it focuses on how to package and deploy rather than listing specific limits, quotas, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Without evidence of detailed config tables, RBAC role lists, or tier-specific constraints, it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [With a job](https://learn.microsoft.com/en-us/azure/container-apps/tutorial-event-driven-jobs) | 0.30 | Tutorial-style content for creating an event-driven job with Azure Container Apps; summary indicates step-by-step usage of queues and jobs but does not mention specific limits, configuration tables, error codes, or product-specific configuration parameters beyond a basic example. |
 | [Azure portal](https://learn.microsoft.com/en-us/azure/container-apps/jobs-get-started-portal) | 0.25 | Portal quickstart for jobs; describes concepts and basic creation steps, not detailed configuration or quotas. |
 | [Code repository](https://learn.microsoft.com/en-us/azure/container-apps/quickstart-repo-to-cloud) | 0.25 | Quickstart for repo-to-cloud deployment; tutorial-style without detailed settings tables or tier comparisons. |
@@ -314,6 +319,7 @@ confusable_not_for: Not for Azure Container Instances (use azure-container-insta
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/javascript-overview) | 0.20 | High-level JavaScript overview; mostly conceptual and marketing-style description of capabilities. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/migrate-overview) | 0.20 | Conceptual migration overview describing what migrating to Azure Container Apps means and general scenarios, but no detailed quotas, config parameters, error codes, or quantified decision criteria. |
 | [Overview](https://learn.microsoft.com/en-us/azure/container-apps/scale-app) | 0.20 | Appears to be a general overview of scaling behavior in Azure Container Apps and KEDA, without mention of specific numeric limits, configuration parameter tables, or detailed error/diagnostic information. |
+| [Serverless GPUs](https://learn.microsoft.com/en-us/azure/container-apps/gpu-serverless-overview) | 0.20 | Overview of serverless GPUs in Azure Container Apps; summary suggests conceptual/marketing-style description of benefits (scaling, billing, reduced overhead) without visible numeric limits, configuration tables, or error/diagnostic details. |
 | [Visual Studio](https://learn.microsoft.com/en-us/azure/container-apps/deploy-visual-studio) | 0.20 | Tutorial-style deployment walkthrough from Visual Studio without matrices, tier constraints, or detailed configuration tables; focuses on step-by-step actions rather than expert-only limits, settings, or decision criteria. |
 | [Workflow](https://learn.microsoft.com/en-us/azure/container-apps/workflows-overview) | 0.20 | High-level overview of workflow options (Durable Task SDKs, Durable Functions, Logic Apps) on Azure Container Apps without specific limits, configuration tables, error codes, or decision matrices. |
 | [Azure Developer CLI (azd) templates](https://learn.microsoft.com/en-us/azure/container-apps/container-apps-cli-templates) | 0.10 | Template catalog/listing for Azure Developer CLI and Container Apps; no numeric limits, configuration parameter tables, error codes, or decision matrices. Primarily navigation/overview of available templates rather than detailed expert configuration, troubleshooting, or best-practice content. |

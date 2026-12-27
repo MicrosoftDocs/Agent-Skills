@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 219
+- **Updated Pages**: 0
+- **Unchanged**: 220
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-repos/azure-repos.csv`
 
@@ -70,11 +70,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | *(Unclassified)* | 80 | 36.4% |
 
 ## Changes
-
-### Updated Pages
-
-- [Import repo](https://learn.microsoft.com/en-us/azure/devops/repos/git/import-git-repository?view=azure-devops)
-  - Updated: 2026-02-25T14:06:00.000Z → 2026-12-16T14:04:00.000Z
 
 ## Classified Pages
 

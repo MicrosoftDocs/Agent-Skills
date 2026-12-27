@@ -1,9 +1,9 @@
 ---
 name: azure-sql-managed-instance
-description: Expert knowledge for Azure SQL Managed Instance development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring MI networking/endpoints, failover groups, geo-replication, backups/restore, or Managed Instance link, and other Azure SQL Managed Instance related development tasks. Not for Azure SQL Database (use azure-sql-database), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Virtual Machines (use azure-virtual-machines).
+description: Expert knowledge for Azure SQL Managed Instance development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring MI networking, backups/geo-replication, client connectivity, HA/DR, or migration from SQL Server, and other Azure SQL Managed Instance related development tasks. Not for Azure SQL Database (use azure-sql-database), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure SQL Managed Instance Skill
@@ -29,9 +29,9 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L89-L105 | Guidance for choosing Azure SQL MI vs other options, selecting tiers and subnet sizes, and planning/migrating from SQL Server, Db2, Oracle, and configuring DR/standby/link scenarios. |
 | Limits & Quotas | L106-L116 | Limits, quotas, and behaviors for SQL Managed Instance: resource caps, memory/OLTP limits, free tier constraints, backups/retention, maintenance windows, operation durations, and regional feature availability. |
 | Security | L117-L171 | Configuring authentication, encryption, auditing, network access, backup immutability, and Azure Policy for securing Azure SQL Managed Instance and related Azure SQL resources. |
-| Configuration | L172-L219 | Configuring and monitoring Azure SQL Managed Instance/Database: alerts, metrics/logs, backups/restore, maintenance windows, networking/endpoints, auditing, failover groups, and zone redundancy. |
-| Integrations & Coding Patterns | L220-L243 | Client connectivity, coding patterns, data import, automation, tracing, and Managed Instance link/HA setup for Azure SQL MI across .NET, Java, Python, Node, PHP, Go, Spark, and various networks. |
-| Deployment | L244-L257 | Deploying and scaling Managed Instance: region moves, subnet/vNet setup, feature availability, resource scaling, and data migration/replication via BACPAC and transactional replication. |
+| Configuration | L172-L221 | Configuring and monitoring Azure SQL Managed Instance/Database: networking, endpoints, backups/restore, maintenance windows, alerts, metrics/logs, auditing, tempdb/time zone, and deployment options. |
+| Integrations & Coding Patterns | L222-L245 | Client connectivity, coding patterns, data import, automation, tracing, and Managed Instance link/HA setup for Azure SQL MI across .NET, Java, Python, Node, PHP, Go, Spark, and various networks. |
+| Deployment | L246-L257 | Deploying and scaling Managed Instance: region moves, subnet/vNet setup, feature availability, resource scaling, and data migration/replication via BACPAC and transactional replication. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -175,6 +175,8 @@ This skill requires **network access** to fetch documentation content:
 | Configure alerts on Azure SQL monitoring data with database watcher | https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-alerts?view=azuresql |
 | Understand Azure SQL database watcher datasets and schema | https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-data?view=azuresql |
 | Configure Azure SQL Database watcher settings | https://learn.microsoft.com/en-us/azure/azure-sql/database-watcher-manage?view=azuresql |
+| Export Azure SQL databases to BACPAC files | https://learn.microsoft.com/en-us/azure/azure-sql/database/database-export?view=azuresql |
+| Import BACPAC files into Azure SQL databases | https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import?view=azuresql |
 | Configure Intelligent Insights performance monitoring for Azure SQL | https://learn.microsoft.com/en-us/azure/azure-sql/database/intelligent-insights-overview?view=azuresql |
 | Use Intelligent Insights diagnostics logs for Azure SQL | https://learn.microsoft.com/en-us/azure/azure-sql/database/intelligent-insights-use-diagnostics-log?view=azuresql |
 | Configure long-term backup retention for Azure SQL Database | https://learn.microsoft.com/en-us/azure/azure-sql/database/long-term-backup-retention-configure?view=azuresql |
@@ -244,8 +246,6 @@ This skill requires **network access** to fetch documentation content:
 ### Deployment
 | Topic | URL |
 |-------|-----|
-| Export Azure SQL databases to BACPAC files | https://learn.microsoft.com/en-us/azure/azure-sql/database/database-export?view=azuresql |
-| Import BACPAC files to create Azure SQL databases | https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import?view=azuresql |
 | Check Azure SQL Database feature availability by region | https://learn.microsoft.com/en-us/azure/azure-sql/database/region-availability?view=azuresql |
 | Scale Azure SQL Database and Managed Instance resources | https://learn.microsoft.com/en-us/azure/azure-sql/database/scale-resources?view=azuresql |
 | Move Azure SQL Managed Instance to another region | https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/move-resources-across-regions?view=azuresql |

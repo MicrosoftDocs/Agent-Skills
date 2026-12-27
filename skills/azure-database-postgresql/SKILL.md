@@ -1,9 +1,9 @@
 ---
 name: azure-database-postgresql
-description: Expert knowledge for Azure Database for PostgreSQL development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Flexible Server, pgvector/AGE, Entra auth & Private Link, replicas, or Oracle migration, and other Azure Database for PostgreSQL related development tasks. Not for Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos DB (use azure-cosmos-db).
+description: Expert knowledge for Azure Database for PostgreSQL development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Flexible Server, read replicas, pgvector/AGE, Private Link/VNet, or Azure-integrated auth, and other Azure Database for PostgreSQL related development tasks. Not for Azure Database for MySQL (use azure-database-mysql), Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Database for PostgreSQL Skill
@@ -24,14 +24,14 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L37-L72 | Diagnosing and fixing PostgreSQL issues on Azure: connectivity/TLS, HA and replicas, performance (CPU, IOPS, memory, slow queries, autovacuum), migrations, extensions, CLI, and troubleshooting guides. |
+| Troubleshooting | L37-L72 | Diagnosing and fixing PostgreSQL issues on Azure: connectivity/TLS, HA and replicas, performance (CPU/IOPS/memory/queries), autovacuum/wraparound, migrations, extensions, and CLI/deployment errors |
 | Best Practices | L73-L93 | Performance, tuning, and migration best practices for Azure PostgreSQL: query/store tuning, pooling, extensions (pgvector, AGE), bulk load, replicas, stats, bloat removal, and Oracle-to-PostgreSQL conversion. |
-| Decision Making | L94-L109 | Guidance on sizing and scaling compute/storage, choosing hosting and PostgreSQL versions, planning upgrades, using extended support, and managing read replicas and migrations. |
+| Decision Making | L94-L109 | Guidance on sizing compute and storage, scaling, choosing hosting options, managing read replicas, and planning/versioning PostgreSQL upgrades on Azure Flexible Server. |
 | Architecture & Design Patterns | L110-L121 | Architectures and patterns for PostgreSQL on Azure: microservices, multitenancy, sharding, table design, caching with Redis, and using OpenAI for recommendations and semantic search. |
-| Limits & Quotas | L122-L141 | Limits, quotas, and performance constraints for Azure PostgreSQL Flexible Server: backup/restore behavior, storage tiers, elastic cluster/client limits, migration service and Oracle-to-PostgreSQL conversion limits. |
+| Limits & Quotas | L122-L141 | Limits, quotas, and performance caps for PostgreSQL Flexible Server: backup/restore behavior, storage tiers (SSD/Ultra), elastic cluster limits, migration constraints, and how to request increases. |
 | Security | L142-L174 | Securing Azure PostgreSQL: auth (Entra, SCRAM, RBAC, roles), managed identities, firewall/Private Link/VNet, TLS and certs, encryption/keys, audit, policy, Defender, and migration permissions. |
-| Configuration | L175-L278 | Configuring Azure PostgreSQL servers: maintenance, HA, networking, logging/metrics, tuning parameters, extensions, VS Code tooling, replication, virtual endpoints, and CLI-based monitoring. |
-| Integrations & Coding Patterns | L279-L304 | Patterns and code for integrating Azure PostgreSQL with AI/ML (Language, AML, LangChain, Foundry, MCP), vector search (pgvector, DiskANN), SDK automation, Data Factory, CLI, and VS Code/Copilot tools. |
+| Configuration | L175-L278 | Configuring Azure PostgreSQL servers: maintenance, networking, HA, logging/metrics, tuning/parameters, extensions, VS Code tools, PgBouncer, replication, WAL, virtual endpoints, and CLI-based management. |
+| Integrations & Coding Patterns | L279-L304 | Integrating Azure PostgreSQL with AI/ML and vector search, SDKs (.NET/Java/Python), VS Code/Copilot, Data Factory, storage, automation, and migration tools like pg_dump/pg_restore. |
 | Deployment | L305-L312 | Guides for deploying and migrating PostgreSQL to Azure flexible server (from Aurora, RDS, on-prem/VM, Oracle), configuring private endpoints, and point-in-time restore. |
 
 ### Troubleshooting
@@ -62,7 +62,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure telemetry sources for PostgreSQL troubleshooting guides | https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/reference-troubleshooting-guides-telemetry |
 | Fix autovacuum blockers and wraparound issues in Azure PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-autovacuum-blockers |
 | Monitor autovacuum and wraparound risk in Azure PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-autovacuum-monitoring |
-| Diagnose Azure Storage extension errors in PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-azure-storage-extension |
+| Troubleshoot Azure Storage extension errors in PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-azure-storage-extension |
 | Resolve 'Canceling statement due to conflict with recovery' on Azure Database for PostgreSQL read replicas | https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-canceling-statement-due-to-conflict-with-recovery |
 | Diagnose high CPU on Azure PostgreSQL flexible server | https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-high-cpu |
 | Investigate high IOPS on Azure PostgreSQL flexible server | https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-high-iops |
@@ -105,7 +105,7 @@ This skill requires **network access** to fetch documentation content:
 | Promote Azure PostgreSQL read replicas to primary or standalone | https://learn.microsoft.com/en-us/azure/postgresql/read-replica/concepts-read-replicas-promote |
 | Promote Azure PostgreSQL read replica to standalone server | https://learn.microsoft.com/en-us/azure/postgresql/read-replica/how-to-promote-replica-to-standalone |
 | Switch Azure PostgreSQL read replica to primary role | https://learn.microsoft.com/en-us/azure/postgresql/read-replica/how-to-switch-over-replica-to-primary |
-| Choose scaling options for PostgreSQL flexible server resources | https://learn.microsoft.com/en-us/azure/postgresql/scale/concepts-scaling-resources |
+| Choose scaling options for Azure PostgreSQL Flexible Server | https://learn.microsoft.com/en-us/azure/postgresql/scale/concepts-scaling-resources |
 
 ### Architecture & Design Patterns
 | Topic | URL |
@@ -128,7 +128,7 @@ This skill requires **network access** to fetch documentation content:
 | Migrate Azure PostgreSQL from SSD to SSDv2 via PITR | https://learn.microsoft.com/en-us/azure/postgresql/compute-storage/concepts-storage-migrate-ssd-to-ssd-v2 |
 | Premium SSD storage limits for Azure PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/compute-storage/concepts-storage-premium-ssd |
 | Ultra Disk performance limits for Azure PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/compute-storage/concepts-storage-ultra-disk |
-| Review capacity and functional limits for Azure PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/concepts-limits |
+| Capacity and functional limits for PostgreSQL flexible server | https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/concepts-limits |
 | Request quota increases for Azure PostgreSQL Flexible Server | https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/how-to-request-quota-increase |
 | Review elastic cluster limits for Azure PostgreSQL Flexible Server | https://learn.microsoft.com/en-us/azure/postgresql/elastic-clusters/concepts-elastic-clusters-limitations |
 | Configure maximum client connections in PostgreSQL elastic clusters | https://learn.microsoft.com/en-us/azure/postgresql/elastic-clusters/how-to-network-elastic-clusters-default-maximum-connections |
@@ -294,7 +294,7 @@ This skill requires **network access** to fetch documentation content:
 | Use MCP server providers in PostgreSQL VS Code extension | https://learn.microsoft.com/en-us/azure/postgresql/development/vs-code-extension/reference/mcp-server |
 | Enable and use DiskANN with Azure PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgdiskann |
 | Use pgvector for vector search on Azure PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgvector |
-| Use Azure Storage extension function reference for PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/extensions/reference-azure-storage-extension |
+| Use Azure Storage extension functions in PostgreSQL flexible server | https://learn.microsoft.com/en-us/azure/postgresql/extensions/reference-azure-storage-extension |
 | Automate start/stop for PostgreSQL flexible servers | https://learn.microsoft.com/en-us/azure/postgresql/integration/create-automation-tasks |
 | Connect Azure Data Factory to PostgreSQL flexible server | https://learn.microsoft.com/en-us/azure/postgresql/integration/how-to-connect-data-factory |
 | Use Data Factory copy activity with PostgreSQL | https://learn.microsoft.com/en-us/azure/postgresql/integration/how-to-data-factory-copy-activity-azure |

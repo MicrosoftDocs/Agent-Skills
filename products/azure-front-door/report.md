@@ -48,10 +48,10 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 - **Unclassified**: 35
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 8
-- **Unchanged**: 95
-- **Deleted Pages**: 2
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 104
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-front-door/azure-front-door.csv`
 
 ## Classification Statistics
@@ -69,34 +69,6 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 | *(Unclassified)* | 35 | 33.7% |
 
 ## Changes
-
-### New Pages
-
-- [Custom domains and HTTPS](https://learn.microsoft.com/en-us/azure/frontdoor/domain)
-
-### Updated Pages
-
-- [Edge actions](https://learn.microsoft.com/en-us/azure/frontdoor/edge-actions)
-  - Updated: 2026-11-24T18:15:00.000Z → 2026-12-18T06:13:00.000Z
-- [End-to-end TLS encryption](https://learn.microsoft.com/en-us/azure/frontdoor/end-to-end-tls)
-  - Updated: 2026-10-19T08:00:00.000Z → 2026-12-15T06:10:00.000Z
-- [Mutual TLS authentication](https://learn.microsoft.com/en-us/azure/frontdoor/mutual-tls)
-  - Updated: 2026-11-11T06:19:00.000Z → 2026-12-16T08:00:00.000Z
-- [Set up managed identity](https://learn.microsoft.com/en-us/azure/frontdoor/managed-identity)
-  - Updated: 2026-11-17T20:56:00.000Z → 2026-12-15T06:10:00.000Z
-- [WebSocket](https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/websocket)
-  - Updated: 2026-07-17T22:12:00.000Z → 2026-12-16T12:42:00.000Z
-- [Front Door best practices](https://learn.microsoft.com/en-us/azure/frontdoor/best-practices)
-  - Updated: 2026-12-10T08:00:00.000Z → 2026-12-15T06:10:00.000Z
-- [Apex domains](https://learn.microsoft.com/en-us/azure/frontdoor/apex-domain)
-  - Updated: 2026-12-10T06:18:00.000Z → 2026-12-15T06:10:00.000Z
-- [Add a root or apex domain](https://learn.microsoft.com/en-us/azure/frontdoor/apex-domain-onboard)
-  - Updated: 2026-12-10T06:18:00.000Z → 2026-12-10T08:00:00.000Z
-
-### Deleted Pages
-
-- ~~Domains in Azure Front Door~~ (https://learn.microsoft.com/en-us/azure/frontdoor/domain)
-- ~~Configure HTTPS on a custom domain~~ (https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-configure-https-custom-domain)
 
 ## Classified Pages
 

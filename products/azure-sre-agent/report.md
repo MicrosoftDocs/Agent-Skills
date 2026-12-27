@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-27'
 category_descriptions:
   configuration: Configuring SRE Agent integrations, tools, knowledge sources, incident
     platforms, telemetry, MCP/VNet, and scheduling/monitoring so the agent can run
@@ -7,15 +7,15 @@ category_descriptions:
   integrations: Patterns and guides for integrating SRE Agent with DevOps, GitHub,
     observability, alerts, incidents, MCP/Python tools, REST APIs, and cross-tenant/external
     systems.
-  security: Identity, auth, permissions, network/firewall, policy hooks, and secure
-    connector setup (GitHub, Azure DevOps, Outlook, Teams, monitoring) for protecting
-    Azure SRE Agent.
+  security: Authentication, identities, permissions, network/firewall controls, and
+    secure connector setups (GitHub, Azure DevOps, Outlook, Teams) for governing Azure
+    SRE Agent access and data.
   troubleshooting: 'Diagnosing and fixing SRE Agent issues: querying telemetry with
     KQL, filing Azure support tickets, resolving deployment/operation failures, and
     debugging Java performance on AKS.'
-  decision-making: Guidance on selecting/validating SRE Agent data sources, deciding
-    when to run deep investigations, and when to use Log Analytics vs App Insights
-    connectors for troubleshooting.
+  decision-making: Guidance on selecting data sources, investigation depth, Log Analytics/App
+    Insights connectors, AI model providers, and supported Azure regions for SRE Agent
+    operations.
   deployment: How to deploy Azure SRE Agent using Infrastructure-as-Code templates,
     including required resources, parameters, and environment configuration steps.
   best-practices: Best practices for integrating Azure Monitor, Application Insights,
@@ -30,13 +30,13 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Sre Agent development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  wiring SRE Agent to Azure Monitor/App Insights, GitHub/DevOps, Log Analytics, AKS
-  Java, or AAU metering, and other Azure Sre Agent related development tasks. Not
-  for Azure Monitor (use azure-monitor), Azure Service Health (use azure-service-health),
+  wiring SRE Agent to DevOps/GitHub, Azure Monitor/App Insights, Log Analytics, AKS,
+  or cross-tenant REST APIs, and other Azure Sre Agent related development tasks.
+  Not for Azure Monitor (use azure-monitor), Azure Service Health (use azure-service-health),
   Azure Reliability (use azure-reliability), Azure Resiliency (use azure-resiliency).
-use_when: Use when wiring SRE Agent to Azure Monitor/App Insights, GitHub/DevOps,
-  Log Analytics, AKS Java, or AAU metering, and other Azure Sre Agent related development
-  tasks.
+use_when: Use when wiring SRE Agent to DevOps/GitHub, Azure Monitor/App Insights,
+  Log Analytics, AKS, or cross-tenant REST APIs, and other Azure Sre Agent related
+  development tasks.
 confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Service Health
   (use azure-service-health), Azure Reliability (use azure-reliability), Azure Resiliency
   (use azure-resiliency).
@@ -45,16 +45,16 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Service Hea
 
 ## Summary
 
-- **Total Pages**: 128
-- **Fetched**: 128
+- **Total Pages**: 129
+- **Fetched**: 129
 - **Fetch Failed**: 0
-- **Classified**: 76
-- **Unclassified**: 52
+- **Classified**: 78
+- **Unclassified**: 51
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 128
+- **New Pages**: 1
+- **Updated Pages**: 2
+- **Unchanged**: 126
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sre-agent/azure-sre-agent.csv`
 
@@ -64,16 +64,27 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Service Hea
 |------|-------|------------|
 | architecture-patterns | 1 | 0.8% |
 | best-practices | 1 | 0.8% |
-| configuration | 24 | 18.8% |
-| decision-making | 3 | 2.3% |
+| configuration | 24 | 18.6% |
+| decision-making | 5 | 3.9% |
 | deployment | 1 | 0.8% |
-| integrations | 15 | 11.7% |
+| integrations | 15 | 11.6% |
 | limits-quotas | 2 | 1.6% |
-| security | 25 | 19.5% |
+| security | 25 | 19.4% |
 | troubleshooting | 4 | 3.1% |
-| *(Unclassified)* | 52 | 40.6% |
+| *(Unclassified)* | 51 | 39.5% |
 
 ## Changes
+
+### New Pages
+
+- [Model provider selection](https://learn.microsoft.com/en-us/azure/sre-agent/model-provider-selection)
+
+### Updated Pages
+
+- [Data privacy and residency](https://learn.microsoft.com/en-us/azure/sre-agent/data-privacy)
+  - Updated: 2026-11-17T20:56:00.000Z → 2026-12-23T23:11:00.000Z
+- [Supported regions](https://learn.microsoft.com/en-us/azure/sre-agent/supported-regions)
+  - Updated: 2026-09-18T22:43:00.000Z → 2026-12-23T23:11:00.000Z
 
 ## Classified Pages
 
@@ -88,7 +99,6 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Service Hea
 | [Cross-account ADO access](https://learn.microsoft.com/en-us/azure/sre-agent/cross-account-ado-oauth) | integrations | 0.75 | Explains a specific, non-obvious way to connect to Azure DevOps organizations across tenants using another account, explicitly without service principals, PATs, or admin approval. This is a product- and platform-specific integration pattern that an LLM wouldn’t reliably infer. |
 | [Pricing and billing](https://learn.microsoft.com/en-us/azure/sre-agent/pricing-billing) | limits-quotas | 0.75 | Pricing and billing page for AAUs and token-based metering will contain specific rates, units, and cost examples that are numeric limits/quotas unknown to generic training. |
 | [Configure network controls](https://learn.microsoft.com/en-us/azure/sre-agent/configure-network-controls) | security | 0.72 | The page is about configuring VNet egress mode, managed path toggles, and verifying routing to private endpoints for Azure SRE Agent. This is product-specific network security configuration (egress control, private endpoint access) and likely includes concrete settings/parameters unique to the SRE Agent, fitting the security sub-skill. It is not a generic networking overview. |
-| [Data privacy and residency](https://learn.microsoft.com/en-us/azure/sre-agent/data-privacy) | security | 0.72 | The page contains product-specific privacy and data residency behavior for Azure SRE Agent, including how data is processed when using Anthropic as a non-Microsoft provider, where data can be stored/processed, and provider-specific compliance implications. These are concrete, service-specific security/privacy details that go beyond generic concepts and would not be reliably known from training data. |
 | [Add a private marketplace](https://learn.microsoft.com/en-us/azure/sre-agent/add-private-marketplace) | configuration | 0.70 | How-to article for registering a private GitHub repo as a marketplace source and installing plugins. Likely includes specific configuration fields (URLs, tokens, scopes) and steps unique to SRE Agent marketplace configuration. |
 | [Allow list Key Vault firewall](https://learn.microsoft.com/en-us/azure/sre-agent/allow-list-key-vault-firewall) | security | 0.70 | Describes outbound IP addresses for the agent and how to configure Key Vault firewall rules; this is product-specific security/network configuration. |
 | [Azure DevOps Wiki knowledge](https://learn.microsoft.com/en-us/azure/sre-agent/azure-devops-wiki-knowledge) | integrations | 0.70 | Explains connecting Azure DevOps wikis with support for managed identity and PAT; this is a concrete integration with authentication configuration details. |
@@ -97,6 +107,7 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Service Hea
 | [Connect GitHub Enterprise Cloud](https://learn.microsoft.com/en-us/azure/sre-agent/connect-github-enterprise-cloud) | security | 0.70 | Describes BYO GitHub App, short-lived installation tokens, and Key Vault-backed private keys; this is product-specific security and identity configuration with concrete settings. |
 | [Connect a notification or work-tracking service](https://learn.microsoft.com/en-us/azure/sre-agent/connect-notification-service) | integrations | 0.70 | The page describes connecting Office 365 Outlook, Teams, Gmail, and Yammer/Viva Engage to Azure SRE Agent using managed connectors, focusing on authentication, operations, and governance. Such integration articles typically contain connector-specific configuration parameters, authentication settings, and operation details that are product-specific and go beyond generic tutorial content. |
 | [Connectors](https://learn.microsoft.com/en-us/azure/sre-agent/connectors) | integrations | 0.70 | Details how connectors extend the agent to Kusto clusters, repos, collaboration tools, and custom APIs, and distinguishes connectors from incident platforms. This is product-specific integration pattern guidance, likely including connector capabilities and constraints unique to SRE Agent. |
+| [Data privacy and residency](https://learn.microsoft.com/en-us/azure/sre-agent/data-privacy) | security | 0.70 | Contains product-specific data handling and residency behavior for Azure SRE Agent, including how Anthropic is managed as a non-Microsoft provider and how EU data zone selection affects inference and storage. These are service-specific privacy and data control details that go beyond generic concepts. |
 | [Kusto tools](https://learn.microsoft.com/en-us/azure/sre-agent/kusto-tools) | integrations | 0.70 | Describes deterministic KQL-based tools that run exact queries against Azure Data Explorer. Likely includes tool schema, parameter definitions, and constraints specific to SRE Agent’s Kusto integration. |
 | [Live Reports](https://learn.microsoft.com/en-us/azure/sre-agent/live-reports) | configuration | 0.70 | Live Reports article describes reusable dashboards, refresh behavior, and AAU consumption rules. The summary already includes a specific constraint (connector-only refreshes not consuming active-flow AAUs), indicating product-specific configuration and limits. |
 | [MCP server](https://learn.microsoft.com/en-us/azure/sre-agent/mcp-server) | integrations | 0.70 | Describes the Azure SRE Agent MCP server and how it integrates with MCP-compatible clients like VS Code, Copilot CLI, and Claude Desktop. This is a product-specific integration pattern exposing the agent’s capabilities into external tools. |
@@ -108,6 +119,7 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Service Hea
 | [Set up GitHub BYO App](https://learn.microsoft.com/en-us/azure/sre-agent/setup-github-byo-app) | security | 0.70 | Describes Bring Your Own GitHub App authentication with Key Vault-backed private keys; this is product-specific identity and credential configuration, fitting the security sub-skill type. |
 | [Set up Microsoft Entra Agent ID (preview)](https://learn.microsoft.com/en-us/azure/sre-agent/set-up-entra-agent-id) | security | 0.70 | Describes creating a governed Microsoft Entra Agent ID and associated agent user, and using it for native Teams integration plus Purview/Defender via Microsoft Agent 365. This is product-specific identity configuration with distinct roles (Agent ID vs UAMI) and integration behavior, matching the security sub-skill. |
 | [Set up a managed connector](https://learn.microsoft.com/en-us/azure/sre-agent/setup-managed-connector) | security | 0.70 | Managed connector setup with per-tool approval and parameter locking implies detailed security and governance configuration settings. |
+| [Supported regions](https://learn.microsoft.com/en-us/azure/sre-agent/supported-regions) | decision-making | 0.70 | The page is a product-specific reference listing exactly which Azure regions currently support Azure SRE Agent and provides guidance on selecting a region for deployment. Region availability is expert knowledge that changes over time and isn't reliably known from training data. The content helps users decide where to deploy the agent based on supported regions, fitting the decision-making category better than limits-quotas or configuration. |
 | [Tool access policies](https://learn.microsoft.com/en-us/azure/sre-agent/tool-access-policies) | security | 0.70 | Defines concrete allow/ask/deny rules (for delete commands, monitoring queries, deployments) and how they interact with run modes and governance; this is product-specific security/authorization configuration. |
 | [Troubleshoot Java applications on AKS](https://learn.microsoft.com/en-us/azure/sre-agent/troubleshoot-java-aks) | troubleshooting | 0.70 | Troubleshooting-focused article for JVM performance on AKS using Azure SRE Agent and Performance Diagnostics Tool. Likely includes specific symptoms, tool usage steps, and mappings from findings to causes/resolutions that are product- and tool-specific. |
 | [Disaster recovery](https://learn.microsoft.com/en-us/azure/sre-agent/disaster-recovery) | architecture-patterns | 0.68 | The page describes a product-specific disaster recovery pattern for Azure SRE Agent, including how to architect a cold-standby agent in a secondary region and the precise failover/failback procedure. This is expert, service-specific guidance on when and how to use a particular DR pattern for this regional service, beyond generic DR concepts. |
@@ -122,6 +134,7 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Service Hea
 | [Deploy with Infrastructure as Code](https://learn.microsoft.com/en-us/azure/sre-agent/deploy-iac) | deployment | 0.65 | A page about deploying via Bicep, Terraform, PowerShell, and Azure Developer CLI with pre-built templates is likely to include product-specific deployment requirements, supported methods, and possibly constraints per method. That aligns best with deployment-focused expert knowledge for this service. |
 | [Log Analytics & App Insights](https://learn.microsoft.com/en-us/azure/sre-agent/log-analytics-app-insights) | decision-making | 0.65 | Describes connectors as an optional optimization and when to add them (frequent queries, latency, token efficiency). This is product-specific guidance on when to use a feature for performance/cost trade-offs, fitting decision-making even though explicit numeric thresholds aren’t visible in the summary. |
 | [Managed connectors](https://learn.microsoft.com/en-us/azure/sre-agent/managed-connectors) | configuration | 0.65 | Managed connectors with per-tool governance controls imply product-specific configuration options and allowed operations for external services; likely includes settings and constraints unique to these integrations. |
+| [Model provider selection](https://learn.microsoft.com/en-us/azure/sre-agent/model-provider-selection) | decision-making | 0.65 | Provides product-specific guidance on choosing between OpenAI (Direct), Azure OpenAI, and Anthropic for SRE Agent, tied to operational workloads and data residency requirements. This is concrete provider-selection guidance unique to the service, helping users decide which option to use rather than just describing features. |
 | [Operations Hub](https://learn.microsoft.com/en-us/azure/sre-agent/operations-hub) | configuration | 0.65 | Operations Hub provides real-time metrics on incidents, automations, and integrations. Article likely details specific metrics, dashboards, and configuration options unique to SRE Agent’s monitoring experience. |
 | [PagerDuty incident indexing](https://learn.microsoft.com/en-us/azure/sre-agent/pagerduty-incidents) | integrations | 0.65 | PagerDuty incident indexing behavior; likely includes connector configuration, event handling details, and possibly polling/latency specifics unique to this integration. |
 | [Python tools](https://learn.microsoft.com/en-us/azure/sre-agent/python-code-execution) | integrations | 0.65 | Describes creating Python-based tools to reach internal and multicloud systems. Likely includes product-specific tool definitions, parameters, and patterns for wrapping HTTP endpoints and scripts, which are integration-focused and specific to SRE Agent. |
@@ -188,7 +201,6 @@ confusable_not_for: Not for Azure Monitor (use azure-monitor), Azure Service Hea
 | [Set up PagerDuty indexing](https://learn.microsoft.com/en-us/azure/sre-agent/set-up-pagerduty-indexing) | 0.30 | PagerDuty indexing setup is described as a short connection tutorial; summary does not indicate presence of config parameter tables, limits, or error-code-based troubleshooting beyond generic integration steps. |
 | [Set up Teams connector](https://learn.microsoft.com/en-us/azure/sre-agent/set-up-teams-connector) | 0.30 | Although it is a setup tutorial for a legacy Teams connector, the summary only mentions using a managed identity and a Teams channel URL, with no visible configuration parameter tables, limits, or security role definitions. Appears to be step-by-step tutorial rather than configuration reference. |
 | [Start with the SRE Azure CLI extension](https://learn.microsoft.com/en-us/azure/sre-agent/get-started-cli) | 0.30 | Quickstart for installing and using the sre Azure CLI extension; summary suggests basic commands and examples rather than detailed parameter tables, error codes, or product-specific constraints. |
-| [Supported regions](https://learn.microsoft.com/en-us/azure/sre-agent/supported-regions) | 0.30 | Page lists supported Azure regions and basic guidance on choosing a region; this is availability/coverage information, not one of the specified expert sub-skill types (no limits, configs, error codes, or decision matrices with quantified trade-offs). |
 | [Troubleshoot App Service](https://learn.microsoft.com/en-us/azure/sre-agent/troubleshoot-azure-app-service) | 0.30 | Tutorial on troubleshooting an app with SRE Agent and App Service; appears procedural without detailed error-code mappings or configuration tables. |
 | [Troubleshoot Container Apps](https://learn.microsoft.com/en-us/azure/sre-agent/troubleshoot-azure-container-apps) | 0.30 | Tutorial for Azure Container Apps; mostly step-by-step usage of the agent, not deep product-specific limits or configs. |
 | [Use code interpreter](https://learn.microsoft.com/en-us/azure/sre-agent/use-code-interpreter) | 0.30 | Code Interpreter tutorial; focuses on enabling and using the feature, not on specific quotas, config tables, or troubleshooting codes. |

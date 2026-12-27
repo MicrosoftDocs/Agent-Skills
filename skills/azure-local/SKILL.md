@@ -1,9 +1,9 @@
 ---
 name: azure-local
-description: Expert knowledge for Azure Local development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when planning Azure Local SDN/rack-aware clusters, GPUs, disconnected updates, Arc VMs, or REST/PowerShell automation, and other Azure Local related development tasks. Not for Microsoft Foundry Local (use microsoft-foundry-local), Azure Virtual Machines (use azure-virtual-machines), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Arc (use azure-arc).
+description: Expert knowledge for Azure Local development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when planning Azure Local clusters, SDN networking, disconnected/SFF edge, confidential VMs, or GPU/VM automation, and other Azure Local related development tasks. Not for Microsoft Foundry Local (use microsoft-foundry-local), Azure Virtual Machines (use azure-virtual-machines), Azure Kubernetes Service (AKS) (use azure-kubernetes-service), Azure Arc (use azure-arc).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Local Skill
@@ -26,13 +26,13 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L37-L76 | Diagnosing and fixing Azure Local issues: provisioning, SDN/network, storage, health faults, VM/Arc/Catalyst problems, disconnected mode, upgrades, and collecting logs/traces for support. |
 | Best Practices | L77-L85 | Best practices for Azure Local networking, SDN performance, Arc VM operations, and update management to ensure reliable, supported, and high‑availability deployments. |
-| Decision Making | L86-L102 | Guidance for architectural choices: deployment types/scale, hyperconverged vs disaggregated, SAN and SDN options, VM comparisons, Azure Local vs Windows Server, and disconnected update/restore planning. |
-| Architecture & Design Patterns | L103-L139 | Designing Azure Local network and infrastructure architectures: SDN routing, rack-aware clusters, storage/SAN patterns, BGP, load balancing, resilience, DR, and disconnected/SFF edge topologies. |
-| Limits & Quotas | L140-L152 | Hardware, network, capacity limits and prerequisites for Azure Local (disaggregated and SFF), including supported configs, HA SLB ports, lifecycle, known issues, and release notes. |
-| Security | L153-L206 | Securing Azure Local: identity/RBAC, NSGs/firewalls, certificates/PKI, BitLocker, Defender, confidential/Trusted launch VMs, ESUs, JIT access, SIEM/syslog, and security for disconnected/SFF. |
-| Configuration | L207-L334 | Configuring Azure Local infrastructure: networking, storage, GPUs, availability zones, private endpoints, monitoring, updates, and post-deployment tasks for connected and disconnected clusters. |
+| Decision Making | L86-L103 | Guidance for architectural choices: deployment types/scale, VM and storage options, SDN and network patterns, update/restore strategies, and orchestrator selection for Azure Local. |
+| Architecture & Design Patterns | L104-L140 | Designing Azure Local network and infrastructure architectures: SDN routing, rack-aware clusters, storage/SAN patterns, BGP, load balancing, resilience, DR, and disconnected/SFF edge topologies. |
+| Limits & Quotas | L141-L153 | Hardware, network, capacity limits and prerequisites for Azure Local (disaggregated and SFF), including supported configs, HA SLB ports, lifecycle, known issues, and release notes. |
+| Security | L154-L207 | Security hardening for Azure Local: firewalls/NSGs, identity/RBAC, certificates/ESUs, Defender/monitoring, BitLocker/Trusted launch/CVMs, and disconnected/SFF security operations. |
+| Configuration | L208-L334 | Configuring Azure Local infrastructure: networking, storage, GPUs, availability zones, private/Arc connectivity, monitoring, updates, and lifecycle tasks for clusters, VMs, and SFF devices. |
 | Integrations & Coding Patterns | L335-L341 | REST APIs and automation patterns for managing GPUs and migrating VMs in disconnected Azure Local using REST, PowerShell, CLI, and Terraform. |
-| Deployment | L342-L393 | Planning, deploying, and upgrading Azure Local clusters (hyperconverged, disaggregated, rack-aware, SFF), including SDN, disconnected setups, OS/solution updates, and workload provisioning (VMs, SQL, containers). |
+| Deployment | L342-L391 | Planning, deploying, updating, and upgrading Azure Local clusters (hyperconverged, disaggregated, SFF), SDN, disconnected setups, confidential VMs, containers, SQL, and solution/OS upgrades. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -86,7 +86,7 @@ This skill requires **network access** to fetch documentation content:
 ### Decision Making
 | Topic | URL |
 |-------|-----|
-| Select validated ISV solutions for Azure Local sovereign cloud | https://learn.microsoft.com/en-us/azure/azure-local/azure-local-validated-isv-ecosystem?view=azloc-2611 |
+| Select validated ISV solutions for Azure Local Sovereign Cloud | https://learn.microsoft.com/en-us/azure/azure-local/azure-local-validated-isv-ecosystem?view=azloc-2611 |
 | Compare VM types and management capabilities on Azure Local | https://learn.microsoft.com/en-us/azure/azure-local/concepts/compare-vm-management-capabilities?view=azloc-2611 |
 | Decide between Azure Local and Windows Server | https://learn.microsoft.com/en-us/azure/azure-local/concepts/compare-windows-server?view=azloc-2611 |
 | Plan external SAN storage integration with Azure Local | https://learn.microsoft.com/en-us/azure/azure-local/concepts/external-storage-support?view=azloc-2611 |
@@ -97,6 +97,7 @@ This skill requires **network access** to fetch documentation content:
 | Understand Azure Local hyperconverged deployment options | https://learn.microsoft.com/en-us/azure/azure-local/overview/hyperconverged-overview?view=azloc-2611 |
 | Select a disaggregated network pattern for Azure Local | https://learn.microsoft.com/en-us/azure/azure-local/plan/choose-network-pattern-disaggregated?view=azloc-2611 |
 | Select the right Azure Local deployment type | https://learn.microsoft.com/en-us/azure/azure-local/plan/find-your-deployment-type?view=azloc-2611 |
+| Understand Azure Local release builds and update paths | https://learn.microsoft.com/en-us/azure/azure-local/release-information-23h2?view=azloc-2611 |
 | Choose Azure Local deployment scale and type | https://learn.microsoft.com/en-us/azure/azure-local/scalability-deployments?view=azloc-2611 |
 | Choose container orchestrator (K3s vs Docker) on Azure Local SFF | https://learn.microsoft.com/en-us/azure/azure-local/small-form-factor/small-form-factor-container-orchestrators?view=azloc-2611 |
 
@@ -167,7 +168,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure NSGs and access policies for Azure Local VMs | https://learn.microsoft.com/en-us/azure/azure-local/manage/create-network-security-groups?view=azloc-2611 |
 | Rotate certificates and secrets for Azure Local disconnected operations | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-certificate-rotation?view=azloc-2611 |
 | Plan identity and roles for Azure Local disconnected operations | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-identity?view=azloc-2611 |
-| Configure PKI and certificates for Azure Local disconnected mode | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-pki?view=azloc-2611 |
+| Configure PKI certificates for Azure Local disconnected | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-pki?view=azloc-2611 |
 | Enforce Azure Policy in disconnected Azure Local environments | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-policy?view=azloc-2611 |
 | Apply security controls for Azure Local disconnected operations | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-security?view=azloc-2611 |
 | Configure guest attestation and secure key release for Azure Local CVMs | https://learn.microsoft.com/en-us/azure/azure-local/manage/guest-attestation-confidential-vm?view=azloc-2611 |
@@ -243,7 +244,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure GPU fabric resources in disconnected Azure Local | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-gpu-manage-fabric-resources?view=azloc-2611 |
 | Configure Grafana monitoring for Azure Local disconnected clusters | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-grafana-monitoring?view=azloc-2611 |
 | Configure monitoring integrations for Azure Local disconnected operations | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-monitoring?view=azloc-2611 |
-| Manage platform expansion packs for Azure Local disconnected operations | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-platform-expansion-packs?view=azloc-2611 |
+| Manage platform extension packs for Azure Local disconnected | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-platform-extension-packs?view=azloc-2611 |
 | Reconnect Azure Arc agents after Azure Local disconnected restore | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-post-restore-reconnect-arc?view=azloc-2611 |
 | Reconnect data clusters after Azure Local disconnected restore | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-post-restore-reconnect-cluster?view=azloc-2611 |
 | Recover Azure Arc resource bridge and cluster resources after restore | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-post-restore-recover-azure-resource-bridge-resources?view=azloc-2611 |
@@ -328,7 +329,6 @@ This skill requires **network access** to fetch documentation content:
 | Manage storage volumes on Azure Local SFF devices | https://learn.microsoft.com/en-us/azure/azure-local/small-form-factor/small-form-factor-storage?view=azloc-2611 |
 | Configure zero-touch provisioning for Azure Local SFF devices | https://learn.microsoft.com/en-us/azure/azure-local/small-form-factor/small-form-factor-zero-touch-provisioning?view=azloc-2611 |
 | Import Azure Local updates in limited connectivity | https://learn.microsoft.com/en-us/azure/azure-local/update/import-discover-updates-offline-23h2?view=azloc-2611 |
-| Manage Solution Builder Extension updates on Azure Local | https://learn.microsoft.com/en-us/azure/azure-local/update/solution-builder-extension?view=azloc-2611 |
 | Configure Azure Local update settings and behavior | https://learn.microsoft.com/en-us/azure/azure-local/update/update-settings?view=azloc-2611 |
 | Configure Network ATC on upgraded Azure Local clusters | https://learn.microsoft.com/en-us/azure/azure-local/upgrade/install-enable-network-atc?view=azloc-2611 |
 
@@ -365,11 +365,11 @@ This skill requires **network access** to fetch documentation content:
 | Protect Azure Local Hyper-V VMs with Azure Site Recovery | https://learn.microsoft.com/en-us/azure/azure-local/manage/azure-site-recovery?view=azloc-2611 |
 | Deploy a confidential VM–ready Azure Local cluster via ARM | https://learn.microsoft.com/en-us/azure/azure-local/manage/confidential-vm-deploy-cluster-via-arm-template?view=azloc-2611 |
 | Create and connect to confidential VMs on Azure Local | https://learn.microsoft.com/en-us/azure/azure-local/manage/create-connect-confidential-vm?view=azloc-2611 |
-| Acquire and set up Azure Local disconnected operations appliance | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-acquire?view=azloc-2611 |
 | Deploy and manage Azure Container Registry on disconnected Azure Local | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-azure-container-registry?view=azloc-2611 |
 | Deploy Azure Local in fully disconnected environments | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-deploy?view=azloc-2611 |
 | Prepare Azure Local nodes for disconnected deployments | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-prepare?view=azloc-2611 |
 | Register Azure Local disconnected operations for compliance | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-registration?view=azloc-2611 |
+| Deploy solution update packages to disconnected Azure Local | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-update-azure-local-instance?view=azloc-2611 |
 | Apply appliance updates for Azure Local disconnected operations | https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-update?view=azloc-2611 |
 | Update SDN infrastructure components for Azure Local | https://learn.microsoft.com/en-us/azure/azure-local/manage/update-sdn?view=azloc-2611 |
 | Upgrade SDN gateway VMs with minimal disruption | https://learn.microsoft.com/en-us/azure/azure-local/manage/upgrade-sdn-gateways?view=azloc-2611 |
@@ -383,9 +383,7 @@ This skill requires **network access** to fetch documentation content:
 | Prepare Azure subscription to deploy Azure Local SFF | https://learn.microsoft.com/en-us/azure/azure-local/small-form-factor/small-form-factor-prepare-to-deploy?view=azloc-2611 |
 | Update software on Azure Local SFF deployments | https://learn.microsoft.com/en-us/azure/azure-local/small-form-factor/small-form-factor-upgrade?view=azloc-2611 |
 | Test Azure Local SFF in Hyper-V and Azure VMs | https://learn.microsoft.com/en-us/azure/azure-local/small-form-factor/small-form-factor-vm-installation?view=azloc-2611 |
-| Use Azure Update Manager to update Azure Local systems | https://learn.microsoft.com/en-us/azure/azure-local/update/azure-update-manager-23h2?view=azloc-2611 |
 | Understand Azure Local update workflow phases | https://learn.microsoft.com/en-us/azure/azure-local/update/update-phases-23h2?view=azloc-2611 |
-| Apply Azure Local 23H2 solution updates via PowerShell | https://learn.microsoft.com/en-us/azure/azure-local/update/update-via-powershell-23h2?view=azloc-2611 |
 | Deploy Azure Local solution upgrade using ARM templates | https://learn.microsoft.com/en-us/azure/azure-local/upgrade/install-solution-upgrade-azure-resource-manager-template?view=azloc-2611 |
 | Install Azure Local solution upgrade after OS update | https://learn.microsoft.com/en-us/azure/azure-local/upgrade/install-solution-upgrade?view=azloc-2611 |
 | Run post-upgrade tasks for Azure Local OS | https://learn.microsoft.com/en-us/azure/azure-local/upgrade/post-upgrade-steps?view=azloc-2611 |

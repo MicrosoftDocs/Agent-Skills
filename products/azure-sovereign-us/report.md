@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   decision-making: Guidance for choosing Azure Government vs global, meeting FedRAMP/NERC/DOD
     requirements, using Gov Marketplace and CSP resellers, and planning secure public
@@ -39,8 +39,8 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Secur
 - **Total Pages**: 39
 - **Fetched**: 39
 - **Fetch Failed**: 0
-- **Classified**: 30
-- **Unclassified**: 9
+- **Classified**: 29
+- **Unclassified**: 10
 
 ### Incremental Update
 - **New Pages**: 0
@@ -58,15 +58,15 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Secur
 | decision-making | 9 | 23.1% |
 | deployment | 4 | 10.3% |
 | integrations | 3 | 7.7% |
-| security | 8 | 20.5% |
-| *(Unclassified)* | 9 | 23.1% |
+| security | 7 | 17.9% |
+| *(Unclassified)* | 10 | 25.6% |
 
 ## Changes
 
 ### Updated Pages
 
-- [Cloud services by audit scope](https://learn.microsoft.com/en-us/azure/azure-government/compliance/azure-services-in-fedramp-auditscope)
-  - Updated: 2026-09-21T08:00:00.000Z → 2026-12-17T08:00:00.000Z
+- [Considerations for naming Azure resources](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-concept-naming-resources)
+  - Updated: 2022-01-31T23:07:00.000Z → 2026-12-22T06:13:00.000Z
 
 ## Classified Pages
 
@@ -77,7 +77,6 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Secur
 | [Deploy with Azure Pipelines](https://learn.microsoft.com/en-us/azure/azure-government/connect-with-azure-pipelines) | deployment | 0.75 | How-to for configuring Azure Pipelines to deploy to Azure Government App Service, including environment-specific endpoints and constraints for CI/CD. |
 | [Authorized reseller list](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-csp-list) | decision-making | 0.70 | Provides authoritative list of authorized CSPs and resellers for Azure Government, used to select appropriate partners—data not inferable from training alone. |
 | [Cloud services by audit scope](https://learn.microsoft.com/en-us/azure/azure-government/compliance/azure-services-in-fedramp-auditscope) | security | 0.70 | The page details specific FedRAMP and DoD authorization scopes for Azure Commercial, Azure Government, and Azure Government Secret, including which environments and regions are covered. These compliance mappings and scopes are product- and regulator-specific information that an LLM is unlikely to know exhaustively from training, and they are directly related to security/compliance configuration and planning. |
-| [Considerations for naming Azure resources](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-concept-naming-resources) | security | 0.70 | Provides concrete guidance on avoiding sensitive data in resource names, with examples tied to specific Azure services and compliance boundaries—product-specific security practice. |
 | [Identity](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-plan-identity) | security | 0.70 | Provides planning guidance on using Microsoft Entra Public vs Government tenants and identity placement for Azure Government applications—product-specific identity/security configuration decisions. |
 | [Integrate Microsoft Entra authentication](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-aad-auth-qs) | security | 0.70 | Quickstart for integrating Microsoft Entra authentication in Azure Government with environment-specific exceptions and configuration details. |
 | [Secure Azure computing architecture](https://learn.microsoft.com/en-us/azure/azure-government/compliance/secure-azure-computing-architecture) | architecture-patterns | 0.70 | Defines a specific Azure architecture pattern (SACA) to meet DoD SCCA FRD requirements, including prescribed network and security components. |
@@ -114,5 +113,6 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Secur
 | [PowerShell](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-get-started-connect-with-ps) | 0.30 | Quickstart for connecting with PowerShell; procedural steps rather than deep configuration options or expert-only details. |
 | [Visual Studio](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-connect-vs) | 0.30 | Quickstart for connecting with Visual Studio; focuses on basic connection steps, not advanced configuration or constraints. |
 | [Azure Government product General Availability](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-product-roadmap) | 0.20 | Roadmap/availability overview by authorization level; focuses on which products are GA in which Azure Government environments, but lacks detailed limits, configuration settings, or decision criteria. |
+| [Considerations for naming Azure resources](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-concept-naming-resources) | 0.20 | Primarily guidance to avoid including sensitive information in Azure resource names; no specific limits, configuration parameters, error codes, or quantified decision criteria. Content is conceptual best-practice style without product-specific numeric or configuration details. |
 | [What is Azure Government?](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-welcome) | 0.10 | High-level overview of Azure Government capabilities and compliance posture without specific configuration parameters, limits, error codes, or decision matrices. |
 | [Export controls](https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-overview-itar) | - | Content is primarily compliance and export-control overview and references a whitepaper and FAQ. It doesn’t expose product-specific configuration parameters, RBAC roles, or technical decision matrices; it’s high-level guidance about obligations and responsibilities. |

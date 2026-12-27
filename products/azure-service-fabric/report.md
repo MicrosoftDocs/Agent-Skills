@@ -54,8 +54,8 @@ confusable_not_for: Not for Azure Cloud Services (use azure-cloud-services), Azu
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 405
+- **Updated Pages**: 0
+- **Unchanged**: 406
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-service-fabric/azure-service-fabric.csv`
 
@@ -75,11 +75,6 @@ confusable_not_for: Not for Azure Cloud Services (use azure-cloud-services), Azu
 | *(Unclassified)* | 76 | 18.7% |
 
 ## Changes
-
-### Updated Pages
-
-- [Service Fabric versions](https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-versions)
-  - Updated: 2026-10-20T17:08:00.000Z → 2026-12-15T14:16:00.000Z
 
 ## Classified Pages
 

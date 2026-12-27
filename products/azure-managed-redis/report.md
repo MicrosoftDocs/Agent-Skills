@@ -47,8 +47,8 @@ confusable_not_for: Not for Azure Cache for Redis (use azure-cache-redis).
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 83
+- **Updated Pages**: 0
+- **Unchanged**: 85
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-managed-redis/azure-managed-redis.csv`
 
@@ -67,13 +67,6 @@ confusable_not_for: Not for Azure Cache for Redis (use azure-cache-redis).
 | *(Unclassified)* | 13 | 15.3% |
 
 ## Changes
-
-### Updated Pages
-
-- [Self-service migration](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-self-service)
-  - Updated: 2026-08-18T17:12:00.000Z → 2026-12-17T12:04:00.000Z
-- [Migration using tooling](https://learn.microsoft.com/en-us/azure/redis/migrate/migrate-redis-enterprise-with-tooling)
-  - Updated: 2026-10-08T22:18:00.000Z → 2026-12-17T12:04:00.000Z
 
 ## Classified Pages
 

@@ -1,12 +1,12 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
-  decision-making: 'Guidance for architectural choices: deployment types/scale, hyperconverged
-    vs disaggregated, SAN and SDN options, VM comparisons, Azure Local vs Windows
-    Server, and disconnected update/restore planning.'
-  security: 'Securing Azure Local: identity/RBAC, NSGs/firewalls, certificates/PKI,
-    BitLocker, Defender, confidential/Trusted launch VMs, ESUs, JIT access, SIEM/syslog,
-    and security for disconnected/SFF.'
+  decision-making: 'Guidance for architectural choices: deployment types/scale, VM
+    and storage options, SDN and network patterns, update/restore strategies, and
+    orchestrator selection for Azure Local.'
+  security: 'Security hardening for Azure Local: firewalls/NSGs, identity/RBAC, certificates/ESUs,
+    Defender/monitoring, BitLocker/Trusted launch/CVMs, and disconnected/SFF security
+    operations.'
   architecture-patterns: 'Designing Azure Local network and infrastructure architectures:
     SDN routing, rack-aware clusters, storage/SAN patterns, BGP, load balancing, resilience,
     DR, and disconnected/SFF edge topologies.'
@@ -14,11 +14,11 @@ category_descriptions:
     (disaggregated and SFF), including supported configs, HA SLB ports, lifecycle,
     known issues, and release notes.
   configuration: 'Configuring Azure Local infrastructure: networking, storage, GPUs,
-    availability zones, private endpoints, monitoring, updates, and post-deployment
-    tasks for connected and disconnected clusters.'
-  deployment: Planning, deploying, and upgrading Azure Local clusters (hyperconverged,
-    disaggregated, rack-aware, SFF), including SDN, disconnected setups, OS/solution
-    updates, and workload provisioning (VMs, SQL, containers).
+    availability zones, private/Arc connectivity, monitoring, updates, and lifecycle
+    tasks for clusters, VMs, and SFF devices.'
+  deployment: Planning, deploying, updating, and upgrading Azure Local clusters (hyperconverged,
+    disaggregated, SFF), SDN, disconnected setups, confidential VMs, containers, SQL,
+    and solution/OS upgrades.
   best-practices: Best practices for Azure Local networking, SDN performance, Arc
     VM operations, and update management to ensure reliable, supported, and high‑availability
     deployments.
@@ -30,13 +30,13 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Local development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  planning Azure Local SDN/rack-aware clusters, GPUs, disconnected updates, Arc VMs,
-  or REST/PowerShell automation, and other Azure Local related development tasks.
-  Not for Microsoft Foundry Local (use microsoft-foundry-local), Azure Virtual Machines
+  planning Azure Local clusters, SDN networking, disconnected/SFF edge, confidential
+  VMs, or GPU/VM automation, and other Azure Local related development tasks. Not
+  for Microsoft Foundry Local (use microsoft-foundry-local), Azure Virtual Machines
   (use azure-virtual-machines), Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
   Azure Arc (use azure-arc).
-use_when: Use when planning Azure Local SDN/rack-aware clusters, GPUs, disconnected
-  updates, Arc VMs, or REST/PowerShell automation, and other Azure Local related development
+use_when: Use when planning Azure Local clusters, SDN networking, disconnected/SFF
+  edge, confidential VMs, or GPU/VM automation, and other Azure Local related development
   tasks.
 confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local),
   Azure Virtual Machines (use azure-virtual-machines), Azure Kubernetes Service (AKS)
@@ -49,14 +49,14 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 - **Total Pages**: 427
 - **Fetched**: 427
 - **Fetch Failed**: 0
-- **Classified**: 322
-- **Unclassified**: 105
+- **Classified**: 320
+- **Unclassified**: 107
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 16
-- **Unchanged**: 411
-- **Deleted Pages**: 0
+- **New Pages**: 1
+- **Updated Pages**: 10
+- **Unchanged**: 416
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-local/azure-local.csv`
 
 ## Classification Statistics
@@ -65,51 +65,47 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 |------|-------|------------|
 | architecture-patterns | 33 | 7.7% |
 | best-practices | 5 | 1.2% |
-| configuration | 124 | 29.0% |
-| decision-making | 13 | 3.0% |
-| deployment | 49 | 11.5% |
+| configuration | 123 | 28.8% |
+| decision-making | 14 | 3.3% |
+| deployment | 47 | 11.0% |
 | integrations | 3 | 0.7% |
 | limits-quotas | 9 | 2.1% |
 | security | 50 | 11.7% |
 | troubleshooting | 36 | 8.4% |
-| *(Unclassified)* | 105 | 24.6% |
+| *(Unclassified)* | 107 | 25.1% |
 
 ## Changes
 
+### New Pages
+
+- [Platform extension packs](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-platform-extension-packs?view=azloc-2611)
+
 ### Updated Pages
 
-- [Hyperconverged](https://learn.microsoft.com/en-us/azure/azure-local/whats-new?view=azloc-2611)
-  - Updated: 2026-12-02T08:00:00.000Z → 2026-12-16T08:00:00.000Z
 - [Release information](https://learn.microsoft.com/en-us/azure/azure-local/release-information-23h2?view=azloc-2611)
-  - Updated: 2026-12-10T23:05:00.000Z → 2026-12-16T08:00:00.000Z
-- [Known issues](https://learn.microsoft.com/en-us/azure/azure-local/known-issues?view=azloc-2611)
-  - Updated: 2026-12-10T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- [Security updates](https://learn.microsoft.com/en-us/azure/azure-local/security-update/security-update?view=azloc-2611)
-  - Updated: 2026-12-08T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- [Update via PowerShell with limited connectivity](https://learn.microsoft.com/en-us/azure/azure-local/update/import-discover-updates-offline-23h2?view=azloc-2611)
-  - Updated: 2026-12-10T08:00:00.000Z → 2026-12-18T08:00:00.000Z
-- [Suspend and resume](https://learn.microsoft.com/en-us/azure/azure-local/manage/suspend-resume-cluster-maintenance?view=azloc-2611)
-  - Updated: 2026-01-23T18:03:00.000Z → 2026-12-16T23:03:00.000Z
+  - Updated: 2026-12-16T08:00:00.000Z → 2026-12-18T08:00:00.000Z
+- [About Solution Builder Extension software updates](https://learn.microsoft.com/en-us/azure/azure-local/update/solution-builder-extension?view=azloc-2611)
+  - Updated: 2026-11-23T23:07:00.000Z → 2026-12-24T18:04:00.000Z
+- [Update via PowerShell](https://learn.microsoft.com/en-us/azure/azure-local/update/update-via-powershell-23h2?view=azloc-2611)
+  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-18T08:00:00.000Z
+- [Update via Azure portal](https://learn.microsoft.com/en-us/azure/azure-local/update/azure-update-manager-23h2?view=azloc-2611)
+  - Updated: 2026-11-30T08:00:00.000Z → 2026-12-18T08:00:00.000Z
+- [Manage GPU fabric resources](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-gpu-manage-fabric-resources?view=azloc-2611)
+  - Updated: 2026-11-20T23:00:00.000Z → 2026-12-21T23:04:00.000Z
 - [Update an Azure Local instance](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-update-azure-local-instance?view=azloc-2611)
-  - Updated: 2026-11-19T23:04:00.000Z → 2026-12-17T23:03:00.000Z
-- [Known issues](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-known-issues?view=azloc-2611)
-  - Updated: 2026-11-20T23:00:00.000Z → 2026-12-17T08:00:00.000Z
-- [Network](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-network?view=azloc-2611)
-  - Updated: 2026-02-23T23:04:00.000Z → 2026-12-16T08:00:00.000Z
-- [Identity](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-identity?view=azloc-2611)
-  - Updated: 2026-06-16T17:03:00.000Z → 2026-12-16T08:00:00.000Z
+  - Updated: 2026-12-17T23:03:00.000Z → 2026-12-22T18:04:00.000Z
+- [Validated partner solutions](https://learn.microsoft.com/en-us/azure/azure-local/azure-local-validated-isv-ecosystem?view=azloc-2611)
+  - Updated: 2026-11-19T18:05:00.000Z → 2026-12-19T08:00:00.000Z
+- [Disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-whats-new?view=azloc-2611)
+  - Updated: 2026-11-20T23:00:00.000Z → 2026-12-22T18:04:00.000Z
 - [Public key infrastructure](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-pki?view=azloc-2611)
-  - Updated: 2026-09-15T17:03:00.000Z → 2026-12-16T08:00:00.000Z
-- [Deploy disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-deploy?view=azloc-2611)
-  - Updated: 2026-11-19T23:04:00.000Z → 2026-12-16T08:00:00.000Z
-- [Monitor with Grafana](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-grafana-monitoring?view=azloc-2611)
-  - Updated: 2026-08-17T22:08:00.000Z → 2026-12-16T08:00:00.000Z
-- [Azure CLI](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-cli?view=azloc-2611)
-  - Updated: 2026-11-11T18:05:00.000Z → 2026-12-16T08:00:00.000Z
-- [Azure PowerShell](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-powershell?view=azloc-2611)
-  - Updated: 2026-11-11T18:05:00.000Z → 2026-12-16T08:00:00.000Z
-- [On-demand log collection](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-on-demand-logs?view=azloc-2611)
-  - Updated: 2026-04-16T22:02:00.000Z → 2026-12-16T08:00:00.000Z
+  - Updated: 2026-12-16T08:00:00.000Z → 2026-12-22T18:04:00.000Z
+- [Acquire disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-acquire?view=azloc-2611)
+  - Updated: 2026-11-11T18:05:00.000Z → 2026-12-21T08:00:00.000Z
+
+### Deleted Pages
+
+- ~~Platform expansion packs~~ (https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-platform-expansion-packs?view=azloc-2611)
 
 ## Classified Pages
 
@@ -193,7 +189,6 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Configure network security groups with PowerShell](https://learn.microsoft.com/en-us/azure/azure-local/manage/use-datacenter-firewall-powershell?view=azloc-2611) | security | 0.76 | Provides PowerShell scripts and parameters for NSG configuration with Datacenter Firewall, including product-specific cmdlets and settings. |
 | [Configure network security groups with Windows Admin Center](https://learn.microsoft.com/en-us/azure/azure-local/manage/use-datacenter-firewall-windows-admin-center?view=azloc-2611) | security | 0.76 | Details NSG creation and configuration for Datacenter Firewall, including Azure Local SDN-specific security options and mappings. |
 | [Manage syslog forwarding](https://learn.microsoft.com/en-us/azure/azure-local/manage/manage-syslog-forwarding?view=azloc-2611) | security | 0.76 | Describes security event forwarding via syslog, including event selection and configuration steps tailored to Azure Local and external SIEM integration. |
-| [Public key infrastructure](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-pki?view=azloc-2611) | security | 0.76 | PKI requirements for disconnected Azure Local are likely to specify certificate types, subject/issuer requirements, usage constraints, and endpoint security details. These are product-specific security configuration requirements not covered by generic PKI knowledge. |
 | [Update Network Controller certificates](https://learn.microsoft.com/en-us/azure/azure-local/manage/update-network-controller-certificates?view=azloc-2611) | security | 0.76 | Explains automatic and manual renewal processes for Network Controller certificates with product-specific procedures and constraints. |
 | [Update SDN infrastructure certificates](https://learn.microsoft.com/en-us/azure/azure-local/manage/update-sdn-infrastructure-certificates?view=azloc-2611) | security | 0.76 | Provides detailed steps for renewing SDN server and SLB multiplexer certificates, including Azure Local–specific security flows. |
 | [Upgrade via Azure portal](https://learn.microsoft.com/en-us/azure/azure-local/upgrade/install-solution-upgrade?view=azloc-2611) | deployment | 0.76 | Details solution upgrade installation with phased rollout constraints and region-specific availability, plus product-specific steps and requirements. |
@@ -237,7 +232,6 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Optimize SDN availability and performance](https://learn.microsoft.com/en-us/azure/azure-local/manage/optimize-sdn-availability-performance?view=azloc-2611) | best-practices | 0.72 | Provides concrete recommendations (VHD distribution, clustering, affinity rules, VM optimization) tailored to SDN deployments, representing product-specific best practices. |
 | [Plan Network Controller](https://learn.microsoft.com/en-us/azure/azure-local/concepts/plan-network-controller-deployment?view=azloc-2611) | deployment | 0.72 | Gives concrete planning requirements for deploying Network Controller via Windows Admin Center, including minimum VM counts and HA considerations—deployment constraints specific to Azure Local. |
 | [Security overview (disconnected)](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-security?view=azloc-2611) | security | 0.72 | Explains security considerations and compliance regulations for disconnected Azure Local VMs enabled by Azure Arc. Likely includes product-specific security settings and compliance requirements beyond generic security concepts. |
-| [Update via PowerShell](https://learn.microsoft.com/en-us/azure/azure-local/update/update-via-powershell-23h2?view=azloc-2611) | deployment | 0.72 | Gives a PowerShell-based procedure for applying OS, service, and extension updates, including constraints for single/multi-node systems—deployment workflow unique to Azure Local. |
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-cli?view=azloc-2611) | configuration | 0.71 | The article describes specific Azure CLI setup for disconnected Azure Local, including supported versions, cloud configuration, certificate trust, and extension installation. These are product-specific configuration steps and parameters beyond generic CLI usage. |
 | [Deploy using Windows Admin Center](https://learn.microsoft.com/en-us/azure/azure-local/deploy/sdn-wizard-23h2?view=azloc-2611) | deployment | 0.71 | Explains how to deploy SDN components through Windows Admin Center, including supported deployment orders and alternatives like SDN Express—Azure Local-specific deployment guidance. |
 | [1. Create a storage path](https://learn.microsoft.com/en-us/azure/azure-local/manage/create-storage-path?view=azloc-2611) | configuration | 0.70 | Explains creating storage path resources via CLI/portal, including how they are used for VM configs, images, and VHDs, which is product-specific configuration. |
@@ -289,7 +283,7 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Manage Azure Local VM resources](https://learn.microsoft.com/en-us/azure/azure-local/manage/manage-arc-virtual-machine-resources?view=azloc-2611) | configuration | 0.70 | Managing VM resources like data disks and NICs typically involves specific parameters (disk types, sizes, attachment options, NIC associations) and CLI flags unique to Azure Local. |
 | [Manage Azure Local VM resources](https://learn.microsoft.com/en-us/azure/azure-local/multi-rack/multi-rack-manage-arc-virtual-machine-resources?view=azloc-2611) | configuration | 0.70 | Includes product-specific constraints (e.g., adding NICs only when stopped, static IP not auto-configured in guest OS) which are concrete behavioral gotchas. |
 | [Manage BitLocker encryption](https://learn.microsoft.com/en-us/azure/azure-local/manage/manage-bitlocker?view=azloc-2611) | security | 0.70 | Provides Azure Local–specific procedures for enabling BitLocker, viewing status, and retrieving recovery keys. |
-| [Manage GPU fabric resources](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-gpu-manage-fabric-resources?view=azloc-2611) | configuration | 0.70 | Managing GPU fabric resources in disconnected Azure Local clusters is a niche configuration scenario. Such an article typically includes specific resource types, configuration options, and constraints for GPU fabric management that are unique to Azure Local and not broadly known. |
+| [Manage GPU fabric resources](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-gpu-manage-fabric-resources?view=azloc-2611) | configuration | 0.70 | Managing GPU fabric resources in Azure Local disconnected operations is a niche, product-specific scenario. This page is likely to include detailed portal options, resource types, and configuration parameters unique to Azure Local GPU fabric (for example, specific resource names, allocation settings, and constraints). These are configuration details an LLM wouldn't reliably know from training, and the article is not just conceptual but about how to manage and configure these resources. |
 | [Manage GPU fabric resources](https://learn.microsoft.com/en-us/azure/azure-local/manage/gpu-manage-fabric-resources?view=azloc-2611) | configuration | 0.70 | Describes Azure Local–specific GPU fabric resource views and management operations in Azure portal. |
 | [Manage GPUs using Discrete Device Assignment (multi-rack)](https://learn.microsoft.com/en-us/azure/azure-local/multi-rack/multi-rack-gpu-manage-via-device?view=azloc-2611) | configuration | 0.70 | DDA GPU management for Azure Local multi-rack VMs is highly product-specific and includes detailed steps and settings that go beyond generic GPU passthrough knowledge, fitting configuration of a specialized feature. |
 | [Manage SDN Multisite](https://learn.microsoft.com/en-us/azure/azure-local/manage/manage-sdn-multisite?view=azloc-2611) | configuration | 0.70 | Operational guidance for SDN Multisite deployment and management with Azure Local/Windows Server, including specific configuration steps and limitations. |
@@ -309,6 +303,7 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Prepare to deploy](https://learn.microsoft.com/en-us/azure/azure-local/small-form-factor/small-form-factor-prepare-to-deploy?view=azloc-2611) | deployment | 0.70 | Includes specific feature registrations, resource providers, and directory/subscription checks required before deployment, which are product-specific deployment prerequisites. |
 | [Private endpoints - with proxy, no gateway](https://learn.microsoft.com/en-us/azure/azure-local/deploy/deploy-private-endpoints-with-proxy-no-gateway?view=azloc-2611) | configuration | 0.70 | Deployment article for Azure Local with private endpoints and enterprise proxy, without Arc gateway. Likely includes specific environment variables, proxy/bypass settings, and registration parameters unique to Azure Local, which are product-specific configuration details. |
 | [Private endpoints - with proxy, with gateway](https://learn.microsoft.com/en-us/azure/azure-local/deploy/deploy-private-endpoints-with-proxy-with-gateway?view=azloc-2611) | configuration | 0.70 | Covers Azure Local deployment with enterprise proxy and Arc gateway plus private endpoints. Mentions Update-AzureLocalProxy and coordinated changes to proxy/bypass settings, implying detailed environment variable and appliance configuration parameters that are product-specific. |
+| [Public key infrastructure](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-pki?view=azloc-2611) | security | 0.70 | PKI requirements for disconnected Azure Local deployments are product- and scenario-specific security guidance. Such pages usually define certificate types, key usages, subject/issuer requirements, and endpoint security expectations—concrete security configuration details that qualify as expert knowledge under the security sub-skill. |
 | [Restore disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-restore?view=azloc-2611) | configuration | 0.70 | Restore article includes constraints (same-version restore) and parameter configurations for restore operations, which are product-specific configuration details. |
 | [Reuse Azure Arc-enabled servers](https://learn.microsoft.com/en-us/azure/azure-local/migrate/migrate-arc-reuse?view=azloc-2611) | configuration | 0.70 | Describes how to preserve existing Connected Machine agents during migration; likely includes specific configuration steps, resource identifiers, and constraints unique to Azure Arc and Azure Local. |
 | [Review requirements](https://learn.microsoft.com/en-us/azure/azure-local/concepts/rack-aware-cluster-requirements?view=azloc-2611) | limits-quotas | 0.70 | Explicitly about requirements and supported configurations. Such content typically lists exact node counts, network bandwidth, latency limits, and supported topologies, which are numeric constraints and limits. |
@@ -322,6 +317,7 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Supported operations for VMs](https://learn.microsoft.com/en-us/azure/azure-local/manage/virtual-machine-operations?view=azloc-2611) | best-practices | 0.70 | Lists supported and unsupported VM operations, including actions to avoid to prevent complications, which are product-specific gotchas and operational best practices. |
 | [Troubleshoot simplified machine provisioning](https://learn.microsoft.com/en-us/azure/azure-local/deploy/troubleshoot-simplified-machine-provisioning?view=azloc-2611) | troubleshooting | 0.70 | Explicit troubleshooting article; likely contains specific error conditions, logs, and resolution steps for the simplified provisioning feature. |
 | [Unregister and reregister machines](https://learn.microsoft.com/en-us/azure/azure-local/manage/unregister-register-machine?view=azloc-2611) | configuration | 0.70 | Provides guidance using PowerShell cmdlets to unregister and re-register machines, including constraints (only clusters not yet deployed). Contains product-specific commands and conditions. |
+| [Update an Azure Local instance](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-update-azure-local-instance?view=azloc-2611) | deployment | 0.70 | Updating an Azure Local instance in disconnected operations involves product-specific deployment mechanics: how to identify eligible solution update packages, download them, import, and install in an offline environment. This typically includes constraints and steps unique to Azure Local disconnected mode (such as required package formats, sequence, and environment requirements). These are expert deployment details beyond generic update guidance. |
 | [Update via PowerShell with limited connectivity](https://learn.microsoft.com/en-us/azure/azure-local/update/import-discover-updates-offline-23h2?view=azloc-2611) | configuration | 0.70 | The page describes a specific offline update workflow for Azure Local, including product-specific steps and PowerShell commands to download, transfer, and import update payloads in constrained connectivity scenarios. This is operational configuration guidance unique to Azure Local rather than generic update concepts. |
 | [Upgrade SDN infrastructure](https://learn.microsoft.com/en-us/azure/azure-local/manage/upgrade-sdn?view=azloc-2611) | deployment | 0.70 | Provides safe upgrade guidance and troubleshooting for SDN infrastructure with Azure Local/Windows Server–specific steps and constraints. |
 | [Use Azure Site Recovery](https://learn.microsoft.com/en-us/azure/azure-local/manage/azure-site-recovery?view=azloc-2611) | deployment | 0.70 | Describes using ASR for Azure Local workloads; includes product-specific replication configuration and constraints between Azure Local and Azure. |
@@ -333,7 +329,6 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Zero-touch provisioning](https://learn.microsoft.com/en-us/azure/azure-local/small-form-factor/small-form-factor-zero-touch-provisioning?view=azloc-2611) | configuration | 0.70 | ZTP for this hardware uses ownership vouchers and Azure identity in a product-specific way, with configuration steps and parameters beyond generic FIDO onboarding concepts. |
 | [On-demand log collection](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-on-demand-logs?view=azloc-2611) | troubleshooting | 0.69 | The article explains how to use a specific PowerShell module to collect logs for disconnected Azure Local, including commands and procedures for providing logs to support. These are product-specific diagnostic and log-collection patterns used for troubleshooting. |
 | [Plan SDN infrastructure](https://learn.microsoft.com/en-us/azure/azure-local/concepts/plan-software-defined-networking-infrastructure-23h2?view=azloc-2611) | deployment | 0.69 | Covers hardware/software prerequisites and detailed planning for physical/logical network configuration, routing, gateways, and extending SDN—deployment planning specific to Azure Local SDN. |
-| [Update via Azure portal](https://learn.microsoft.com/en-us/azure/azure-local/update/azure-update-manager-23h2?view=azloc-2611) | deployment | 0.69 | Explains how to find, install, track, and review updates via Azure Update Manager, including timing notes for feature availability—product-specific update deployment guidance. |
 | [Upgrade SDN gateway VMs](https://learn.microsoft.com/en-us/azure/azure-local/manage/upgrade-sdn-gateways?view=azloc-2611) | deployment | 0.69 | Explains controlled sequence for redundant/active gateway VM upgrades to preserve connectivity, a product-specific deployment pattern. |
 | [2. Perform post-OS upgrade tasks](https://learn.microsoft.com/en-us/azure/azure-local/upgrade/post-upgrade-steps?view=azloc-2611) | deployment | 0.68 | Post-upgrade operational steps tied to specific OS versions and Azure Local stability requirements; includes ordered tasks and product-specific commands/configs. |
 | [Assign public IP address to a VM](https://learn.microsoft.com/en-us/azure/azure-local/manage/assign-public-ip-to-vm?view=azloc-2611) | configuration | 0.68 | Step-by-step configuration of public IP assignment via Windows Admin Center with Azure Local SDN-specific options and constraints. |
@@ -343,9 +338,9 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Prepare Azure Local nodes (disconnected)](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-prepare?view=azloc-2611) | deployment | 0.68 | Describes preparing nodes, networking, and readiness for disconnected deployments. This is product-specific deployment preparation guidance beyond generic deployment commands. |
 | [Reconnect Azure Arc on cluster machines after restore](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-post-restore-reconnect-arc?view=azloc-2611) | configuration | 0.68 | Explains reinstalling Connected Machine agent, importing certificates, and re-running initialization. These are detailed, product-specific configuration procedures. |
 | [Reconnect data cluster after restore](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-post-restore-reconnect-cluster?view=azloc-2611) | configuration | 0.68 | Describes updating DNS, flushing caches, and restarting agents to reconnect clusters to a new IP after restore. These are product-specific configuration steps for cluster connectivity. |
+| [Release information](https://learn.microsoft.com/en-us/azure/azure-local/release-information-23h2?view=azloc-2611) | decision-making | 0.68 | Release information pages typically list specific OS build numbers, feature update versions, and supported upgrade paths between releases. These are product- and version-specific details that an LLM is unlikely to know from training. The content helps decide which update path is supported and when to move between builds, fitting decision-making around staying in a supported state rather than generic concepts. |
 | [Spread AKS nodes](https://learn.microsoft.com/en-us/azure/azure-local/concepts/rack-aware-cluster-aks-nodes?view=azloc-2611) | architecture-patterns | 0.68 | Describes product-specific rack-aware clustering behavior and how to distribute AKS nodes across Azure Local zones for fault tolerance; this is a deployment/architecture pattern unique to Azure Local rather than generic AKS guidance. |
 | [3. Install the OS (disaggregated)](https://learn.microsoft.com/en-us/azure/azure-local/deploy/deployment-install-os-disaggregated?view=azloc-2611) | deployment | 0.67 | Provides stepwise guidance for installing the OS using the Azure Stack HCI wizard and SConfig, including deployment-specific constraints for disaggregated machines. |
-| [Acquire disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-acquire?view=azloc-2611) | deployment | 0.66 | Covers creating a virtual appliance resource, downloading installation files, and support for deployment. This is specific to how disconnected operations are acquired and prepared, aligning with deployment patterns for this product. |
 | [Load balance multiple logical networks](https://learn.microsoft.com/en-us/azure/azure-local/manage/load-balance-multiple-networks?view=azloc-2611) | configuration | 0.66 | Guidance on configuring SLB across multiple logical networks with Azure Local–specific SDN constructs and steps. |
 | [Post-restore rehydration overview](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-post-restore-overview?view=azloc-2611) | decision-making | 0.66 | Provides recommended sequence, decision points, and validation checkpoints for rehydration after restore. This is guidance on which path to follow and when, fitting decision-making for recovery scenarios. |
 | [Re-register management cluster after restore](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-post-restore-repair-register-management-cluster?view=azloc-2611) | configuration | 0.66 | Covers re-running Arc initialization, assigning roles, creating cluster resources, and repairing registration. These are specific configuration and registration steps unique to Azure Local. |
@@ -386,12 +381,14 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Migrate via PowerShell, Azure CLI, or Terraform](https://learn.microsoft.com/en-us/azure/azure-local/migrate/migrate-via-powershell?view=azloc-2611) | integrations | 0.65 | Describes migration via PowerShell, Azure CLI, and Terraform; likely includes specific command parameters, resource types, and configuration options unique to Azure Catalyst and Azure Local. |
 | [Monitor Azure Local migrations](https://learn.microsoft.com/en-us/azure/azure-local/migrate/monitor-migration?view=azloc-2611) | configuration | 0.65 | Describes enabling diagnostic settings in Azure Catalyst for migration monitoring; likely includes specific categories, log types, and configuration options for diagnostic settings. |
 | [Network](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-network?view=azloc-2611) | architecture-patterns | 0.65 | Network planning for disconnected Azure Local is highly product-specific and likely includes concrete design requirements (endpoint reachability, port/protocol needs, topology constraints) and guidance on how to integrate with existing networks. This is specialized architecture guidance for this service beyond generic networking concepts. |
+| [Platform extension packs](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-platform-extension-packs?view=azloc-2611) | configuration | 0.65 | Managing platform extension packs post-deployment for disconnected Azure Local is a product-specific configuration topic. Such content typically includes extension identifiers, versioning, lifecycle operations, and possibly configuration options for enabling capabilities. These are detailed, service-specific configuration patterns that fit the configuration sub-skill. |
 | [Provision and place VMs](https://learn.microsoft.com/en-us/azure/azure-local/concepts/rack-aware-cluster-provision-vm-local-availability-zone?view=azloc-2611) | configuration | 0.65 | Explains how to create VMs in local availability zones and notes that updating placement of existing VMs isn’t supported. This includes product-specific configuration behavior and constraints. |
 | [Repair a node](https://learn.microsoft.com/en-us/azure/azure-local/manage/repair-server?view=azloc-2611) | configuration | 0.65 | Node repair on Azure Local 23H2 likely includes product-specific commands, workflows, and constraints not generally known. |
 | [Repair a node (disaggregated)](https://learn.microsoft.com/en-us/azure/azure-local/manage/repair-server-disaggregated?view=azloc-2611) | configuration | 0.65 | Disaggregated node repair involves Azure Local–specific procedures and configuration nuances distinct from generic cluster repair. |
 | [Review cloud deployment network considerations](https://learn.microsoft.com/en-us/azure/azure-local/plan/cloud-deployment-network-considerations?view=azloc-2611) | architecture-patterns | 0.65 | Article uses an 11-decision design framework for Azure Local networking patterns and configurations. While summary is high-level, such planning content typically includes product-specific patterns, connectivity modes, and topology guidance beyond generic networking, qualifying as architecture/design patterns. |
 | [Understand update phases](https://learn.microsoft.com/en-us/azure/azure-local/update/update-phases-23h2?view=azloc-2611) | deployment | 0.65 | Describes preparation and installation phases, including download, validation, health checks, and progress reporting—product-specific operational deployment of updates. |
 | [Use the Diagnostic Support tool](https://learn.microsoft.com/en-us/azure/azure-local/manage/support-tools?view=azloc-2611) | troubleshooting | 0.65 | Provides information to download and use diagnostic PowerShell commands; likely includes specific commands and data collection patterns tailored to Azure Local troubleshooting. |
+| [Validated partner solutions](https://learn.microsoft.com/en-us/azure/azure-local/azure-local-validated-isv-ecosystem?view=azloc-2611) | decision-making | 0.65 | A catalog of validated ISV solutions for Azure Local Sovereign Cloud, with supported configurations, is specialized decision-support content. It likely includes which partner solutions are validated for specific scenarios (security, data, BCDR, DevOps) and supported deployment models or configurations. This helps users choose between ISV options based on Azure Local-specific validation and compatibility, which is not general knowledge an LLM would have. |
 | [What are confidential VMs for Azure Local?](https://learn.microsoft.com/en-us/azure/azure-local/manage/confidential-vm-overview?view=azloc-2611) | security | 0.65 | Explains CVMs, hardware-based encryption, and attestation on Azure Local; includes platform-specific security capabilities and constraints. |
 | [What is Trusted launch for Azure Local VMs?](https://learn.microsoft.com/en-us/azure/azure-local/manage/trusted-launch-vm-overview?view=azloc-2611) | security | 0.65 | Overview of Trusted launch for Azure Local; likely includes security feature configuration options (vTPM, secure boot) specific to this platform. |
 | [Attach GPU to Linux VM](https://learn.microsoft.com/en-us/azure/azure-local/manage/attach-gpu-to-linux-vm?view=azloc-2611) | configuration | 0.64 | Attaching a GPU to a Linux VM for AI workloads on Azure Local typically requires product-specific driver, VM, and host configuration steps and parameters that go beyond generic knowledge; summary implies detailed setup guidance. |
@@ -399,13 +396,11 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Datacenter Firewall overview](https://learn.microsoft.com/en-us/azure/azure-local/concepts/datacenter-firewall-overview?view=azloc-2611) | security | 0.64 | Describes a 5-tuple, stateful, multitenant SDN firewall specific to Azure Local/Windows Server, including east-west and north-south protection patterns—product-specific network security behavior. |
 | [Physical network requirements (disaggregated)](https://learn.microsoft.com/en-us/azure/azure-local/concepts/physical-network-requirements-disaggregated?view=azloc-2611) | limits-quotas | 0.64 | Discusses fabric network requirements and switch specs for disaggregated architectures, likely including port counts, speeds, and topology constraints—numeric requirements that act as limits/quotas. |
 | [Plan updates](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-plan-updates?view=azloc-2611) | decision-making | 0.64 | Article focuses on planning and sequencing updates across control plane, data plane, management cluster, and workloads. This is guidance on update strategy and decision points rather than just commands. |
-| [Platform expansion packs](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-platform-expansion-packs?view=azloc-2611) | configuration | 0.64 | Describes discovering, acquiring, and managing lifecycle of platform expansion packs, which involves specific configuration and management steps unique to Azure Local. |
 | [Register disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-registration?view=azloc-2611) | deployment | 0.64 | Registration process for disconnected operations is a product-specific deployment/registration requirement to meet Azure Local compliance, not generic configuration. |
 | [Update disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-update?view=azloc-2611) | deployment | 0.64 | Explains how to update the disconnected operations appliance, with routine requirements to stay supported. This is product-specific update/deployment procedure. |
 | [Host network requirements (disaggregated)](https://learn.microsoft.com/en-us/azure/azure-local/concepts/host-network-requirements-disaggregated?view=azloc-2611) | limits-quotas | 0.63 | Host networking requirements typically include NIC counts, VLAN/VXLAN constraints, and bandwidth thresholds specific to Azure Local disaggregated deployments—expert numeric constraints. |
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-local/concepts/sdn-overview?view=azloc-2611) | decision-making | 0.63 | Covers SDN enabled by Arc with guidance on when to use each management method and supported/unsupported scenarios, helping users decide between approaches; content is specific to Azure Local SDN and not generic networking. |
 | [Route reflector overview](https://learn.microsoft.com/en-us/azure/azure-local/concepts/route-reflector-overview?view=azloc-2611) | architecture-patterns | 0.63 | Explains how BGP Route Reflector replaces full mesh for route synchronization in SDN deployments; this is a Microsoft-specific SDN routing pattern and topology decision. |
-| [About Solution Builder Extension software updates](https://learn.microsoft.com/en-us/azure/azure-local/update/solution-builder-extension?view=azloc-2611) | configuration | 0.62 | Explains how to identify and install Solution Builder Extension updates and describes advanced capabilities—product-specific update configuration and behavior. |
 | [Enable nested virtualization](https://learn.microsoft.com/en-us/azure/azure-local/manage/enable-nested-virtualization?view=azloc-2611) | configuration | 0.62 | Nested virtualization enablement on Azure Local involves specific configuration steps and constraints unique to this platform; article goes beyond conceptual overview to explain how to enable it. |
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-monitoring?view=azloc-2611) | configuration | 0.62 | Explains integrating with Microsoft and non-Microsoft monitoring systems for disconnected operations. Likely includes product-specific endpoints and configuration steps for monitoring. |
 | [Software-defined networking overview](https://learn.microsoft.com/en-us/azure/azure-local/concepts/software-defined-networking-23h2?view=azloc-2611) | architecture-patterns | 0.62 | Explains SDN managed by on-premises tools for Azure Local/Windows Server with deployment-specific guidance; while largely conceptual, it focuses on how to structure SDN in this environment, which is product-specific architecture guidance. |
@@ -435,7 +430,6 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Security updates](https://learn.microsoft.com/en-us/azure/azure-local/previous-releases/security-update-24?view=azloc-2611) | security | 0.60 | Lists security updates for specific Azure Local releases. While brief, such content typically includes update identifiers and applicability details that are part of product-specific security maintenance, fitting the security sub-skill type. |
 | [Update operating system](https://learn.microsoft.com/en-us/azure/azure-local/small-form-factor/small-form-factor-upgrade?view=azloc-2611) | deployment | 0.60 | Describes the update process for this preview hardware/software stack, which is product-specific deployment/maintenance guidance. |
 | [Use dashboard to manage at-scale](https://learn.microsoft.com/en-us/azure/azure-local/manage/manage-at-scale-dashboard?view=azloc-2611) | configuration | 0.60 | Describes Azure Local–specific dashboard views and management patterns in Azure portal beyond generic monitoring concepts. |
-| [Validated partner solutions](https://learn.microsoft.com/en-us/azure/azure-local/azure-local-validated-isv-ecosystem?view=azloc-2611) | decision-making | 0.60 | Summarizes validated ISV solutions and supported configurations for Azure Local sovereign environments. Such a catalog typically helps users choose partner solutions based on supported scenarios and configurations, which is specialized decision-making guidance for this ecosystem. |
 | [Workloads resiliency](https://learn.microsoft.com/en-us/azure/azure-local/manage/disaster-recovery-workloads-resiliency?view=azloc-2611) | architecture-patterns | 0.60 | Covers layered DR for specific workloads (SQL, AVD) on Azure Local; provides workload-specific resiliency patterns and choices. |
 
 ## Unclassified Pages
@@ -480,10 +474,11 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Monitor clusters with Health Service](https://learn.microsoft.com/en-us/azure/azure-local/manage/health-service-overview?view=azloc-2611) | 0.40 | Health Service overview for monitoring clusters is likely conceptual and descriptive, not focused on numeric thresholds, config tables, or error codes. |
 | [Network ATC overview](https://learn.microsoft.com/en-us/azure/azure-local/concepts/network-atc-overview?view=azloc-2611) | 0.40 | Network ATC overview is likely conceptual, explaining benefits and high-level behavior rather than detailed configuration parameters. |
 | [PCI DSS guidance](https://learn.microsoft.com/en-us/azure/azure-local/assurance/azure-stack-pci-dss-guidance?view=azloc-2611) | 0.40 | PCI DSS guidance appears to be compliance mapping and conceptual guidance, not detailed product-specific security settings or RBAC roles. |
-| [Release information](https://learn.microsoft.com/en-us/azure/azure-local/release-information-23h2?view=azloc-2611) | 0.40 | Release information page listing OS builds and supported update paths. While it may contain specific build numbers and versioning details, these are release metadata rather than reusable expert knowledge for skills like limits, configuration, security, or deployment decision-making. No clear mapping to the defined sub-skill types. |
 | [SAN storage deployment and preparation](https://learn.microsoft.com/en-us/azure/azure-local/multi-rack/multi-rack-san-storage-deployment?view=azloc-2611) | 0.40 | Describes supported SAN configurations and placement, but summary doesn’t show concrete model matrices, limits, or config parameters. |
 | [Small form factor](https://learn.microsoft.com/en-us/azure/azure-local/small-form-factor/small-form-factor-overview?view=azloc-2611) | 0.40 | Overview of small form factor deployments and scenarios; mostly conceptual and marketing-style description. |
 | [Track Health Service actions](https://learn.microsoft.com/en-us/azure/azure-local/manage/health-service-actions?view=azloc-2611) | 0.40 | Focuses on workflows and actions generated by Health Service; summary suggests behavioral description rather than error codes or config parameter tables. |
+| [Update via Azure portal](https://learn.microsoft.com/en-us/azure/azure-local/update/azure-update-manager-23h2?view=azloc-2611) | 0.40 | Explains using Azure Update Manager to update Azure Local, including finding, installing, and tracking updates. The summary suggests portal-based workflow guidance and a note about feature updates possibly taking up to a week, but not detailed numeric limits, configuration parameter tables, or decision matrices. Overall, it reads as a usage/tutorial article rather than expert-knowledge reference content. |
+| [Update via PowerShell](https://learn.microsoft.com/en-us/azure/azure-local/update/update-via-powershell-23h2?view=azloc-2611) | 0.40 | Describes how to update Azure Local 23H2 systems via PowerShell. This is primarily a procedural tutorial for running updates, not a reference of limits, quotas, configuration matrices, or troubleshooting mappings. No indication of detailed config tables, error codes, or tier-specific constraints that would qualify as expert knowledge per the defined categories. |
 | [Using Azure Compute Gallery images](https://learn.microsoft.com/en-us/azure/azure-local/manage/virtual-machine-image-azure-compute-gallery?view=azloc-2611) | 0.40 | How-to for creating VM images from Azure Compute Gallery; no explicit quotas, decision matrices, or security/RBAC specifics. |
 | [Using Azure Marketplace images](https://learn.microsoft.com/en-us/azure/azure-local/manage/virtual-machine-image-azure-marketplace?view=azloc-2611) | 0.40 | Step-by-step creation of VM images from Azure Marketplace; primarily procedural without detailed configuration matrices or limits. |
 | [Using images in Azure Storage account](https://learn.microsoft.com/en-us/azure/azure-local/manage/virtual-machine-image-storage-account?view=azloc-2611) | 0.40 | Procedural guide for using Storage account images to create Azure Local VMs; lacks expert-only configuration tables or error mappings. |
@@ -496,9 +491,10 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Trustworthy addition](https://learn.microsoft.com/en-us/azure/azure-local/security-book/trustworthy-addition?view=azloc-2611) | 0.35 | Describes 'trustworthy addition' in broad terms (security by default, application control, data protection, etc.). The summary suggests conceptual security posture guidance rather than detailed RBAC roles, config parameters, or product-specific security settings. |
 | [VM load balancing](https://learn.microsoft.com/en-us/azure/azure-local/manage/vm-load-balancing?view=azloc-2611) | 0.35 | VM load balancing article sounds like a feature configuration tutorial; summary doesn’t indicate detailed limits, config parameter tables, or troubleshooting content. |
 | [Workload security](https://learn.microsoft.com/en-us/azure/azure-local/security-book/workload-security?view=azloc-2611) | 0.35 | Workload security overview (Trusted launch, Defender for Cloud monitoring). The description is conceptual and does not clearly indicate detailed configuration parameters or product-specific security settings. |
-| [Disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-whats-new?view=azloc-2611) | 0.32 | “What’s new” release-style article; typically change log and high-level feature descriptions, not detailed limits, config matrices, or troubleshooting content. |
+| [About Solution Builder Extension software updates](https://learn.microsoft.com/en-us/azure/azure-local/update/solution-builder-extension?view=azloc-2611) | 0.30 | Appears to be an overview and procedural guide for applying Solution Builder Extension updates on Azure Local. From the summary, it doesn't indicate specific numeric limits, configuration parameter tables, error-code-based troubleshooting, or tier comparison matrices. Likely a step-by-step update process without product-specific constraints or quantified guidance. |
 | [About disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-overview?view=azloc-2611) | 0.30 | Overview of disconnected operations; summary is conceptual (compliance, security, remote deployments) without indicating detailed limits, config tables, or troubleshooting mappings. |
 | [About security features](https://learn.microsoft.com/en-us/azure/azure-local/concepts/security-features?view=azloc-2611) | 0.30 | Explicitly described as a brief conceptual overview of security features. No indication of specific RBAC roles, config parameters, or compliance settings. |
+| [Acquire disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-acquire?view=azloc-2611) | 0.30 | Described as a how-to for acquiring disconnected operations: creating a resource in the portal and downloading files. This is procedural onboarding content, not a catalog of configuration parameters, limits, or troubleshooting mappings. It likely lacks detailed tables of settings, quotas, or error codes, so it does not meet the expert-knowledge criteria. |
 | [Azure Hybrid Benefit](https://learn.microsoft.com/en-us/azure/azure-local/concepts/azure-hybrid-benefit?view=azloc-2611) | 0.30 | Explains Azure Hybrid Benefit for Azure Local and how to use it to reduce costs. This is primarily licensing/cost optimization guidance without clear evidence of detailed technical configuration or numeric thresholds for decisions. |
 | [Azure Local VMs](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-arc-vm?view=azloc-2611) | 0.30 | Described as a brief overview of management features and key differences for Azure Local VMs in disconnected operations, referencing other articles. It appears high-level without explicit mention of detailed configuration values, limits, or troubleshooting mappings. |
 | [Azure Local VMs concepts (multi-rack)](https://learn.microsoft.com/en-us/azure/azure-local/multi-rack/multi-rack-azure-arc-vm-management-overview?view=azloc-2611) | 0.30 | Brief overview of VM management workflow and components; no indication of detailed RBAC, limits, or config tables. |
@@ -526,7 +522,6 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Security updates](https://learn.microsoft.com/en-us/azure/azure-local/security-update/security-update?view=azloc-2611) | 0.30 | Lists security updates available for Azure Local, likely as a catalog of patches or CVE references. This is patch/release metadata rather than configuration guidance, RBAC role details, or security settings. Does not align with the defined security sub-skill type, which focuses on configuration and access control patterns. |
 | [Suspend and resume](https://learn.microsoft.com/en-us/azure/azure-local/manage/suspend-resume-cluster-maintenance?view=azloc-2611) | 0.30 | Maintenance procedure for suspending/resuming Azure Local machines; likely step-by-step operational guidance without specific limits, configuration tables, error-code mappings, or decision matrices that meet any sub-skill criteria. |
 | [Telemetry and diagnostics extension](https://learn.microsoft.com/en-us/azure/azure-local/concepts/telemetry-and-diagnostics-overview?view=azloc-2611) | 0.30 | Described as an overview of telemetry and diagnostics extension; likely high-level benefits and options rather than detailed config tables. |
-| [Update an Azure Local instance](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-update-azure-local-instance?view=azloc-2611) | 0.30 | Procedural guide for updating disconnected Azure Local instances; describes steps to identify, download, import, and install solution update packages but does not include numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Content is primarily workflow instructions rather than product-specific expert constraints or patterns. |
 | [VM migration](https://learn.microsoft.com/en-us/azure/azure-local/migrate/migrate-whats-new?view=azloc-2611) | 0.30 | What's new for Azure Catalyst migration; summary of features and fixes without explicit error codes, limits, or config tables. |
 | [What's new in Azure Local?](https://learn.microsoft.com/en-us/azure/azure-local/previous-releases/whats-new-23?view=azloc-2611) | 0.30 | Another 'what's new' article for 23xx releases, focused on listing features and improvements. It is release overview content without clear evidence of detailed configuration or troubleshooting mappings. |
 | [What's new in Azure Local?](https://learn.microsoft.com/en-us/azure/azure-local/previous-releases/whats-new-24?view=azloc-2611) | 0.30 | A 'what's new' feature list for 24xx releases is release-note/overview content. It typically enumerates features but not detailed configuration tables, limits, or troubleshooting flows. |
@@ -537,6 +532,7 @@ confusable_not_for: Not for Microsoft Foundry Local (use microsoft-foundry-local
 | [Azure Local security book](https://learn.microsoft.com/en-us/azure/azure-local/security-book/overview?view=azloc-2611) | 0.20 | Security book overview is meta/introductory content, not detailed configuration or error-resolution guidance. |
 | [Compute for multi-rack deployments](https://learn.microsoft.com/en-us/azure/azure-local/multi-rack/multi-rack-concepts-compute?view=azloc-2611) | 0.20 | Conceptual overview of compute resources; no specific configuration tables, limits, or troubleshooting content indicated. |
 | [Conclusion](https://learn.microsoft.com/en-us/azure/azure-local/security-book/conclusion?view=azloc-2611) | 0.20 | Conclusion chapter of the security book, summarizing design goals and future direction. It is narrative/overview content without technical expert details. |
+| [Disconnected operations](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-whats-new?view=azloc-2611) | 0.20 | A 'what's new' changelog-style page; typically lists new features and improvements without detailed limits, configuration tables, or troubleshooting mappings. Based on the summary, it references known issues elsewhere but does not itself provide specific numeric limits, config parameters, or error-code-based troubleshooting. |
 | [Hyperconverged](https://learn.microsoft.com/en-us/azure/azure-local/whats-new?view=azloc-2611) | 0.20 | A 'what's new' feature overview for Azure Local hyperconverged deployments. Likely describes new capabilities and improvements but not detailed limits, configuration tables, error codes, or decision matrices. Primarily release/marketing-style content rather than expert operational details. |
 | [Rehome a connected instance (preview)](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-rehome-overview?view=azloc-2611) | 0.20 | Described as an overview of rehoming Azure Local to disconnected operations, focusing on what it is, when to use it, and preview support. This is conceptual/behavioral information without clear evidence of detailed configuration parameters, limits, or troubleshooting mappings. |
 | [About disaggregated deployments](https://learn.microsoft.com/en-us/azure/azure-local/overview/disaggregated-overview?view=azloc-2611) | - | High-level overview of disaggregated deployments, benefits, features, and use cases; lacks detailed limits, configs, or decision matrices. |

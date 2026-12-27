@@ -48,8 +48,8 @@ confusable_not_for: Not for Azure AI Language (use azure-language-service), Azur
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 4
-- **Unchanged**: 112
+- **Updated Pages**: 0
+- **Unchanged**: 116
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-translator/azure-translator.csv`
 
@@ -68,17 +68,6 @@ confusable_not_for: Not for Azure AI Language (use azure-language-service), Azur
 | *(Unclassified)* | 37 | 31.9% |
 
 ## Changes
-
-### Updated Pages
-
-- [Service limits](https://learn.microsoft.com/en-us/azure/ai-services/translator/service-limits)
-  - Updated: 2026-08-11T08:00:00.000Z → 2026-12-17T18:10:00.000Z
-- [Status codes](https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/reference/status-response-codes)
-  - Updated: 2026-06-02T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-- [Translator container FAQ](https://learn.microsoft.com/en-us/azure/ai-services/translator/containers/faq)
-  - Updated: 2026-11-24T15:07:00.000Z → 2026-12-16T01:08:00.000Z
-- [Translator Pro FAQ](https://learn.microsoft.com/en-us/azure/ai-services/translator/solutions/translator-pro/faq)
-  - Updated: 2026-11-24T15:07:00.000Z → 2026-12-16T01:08:00.000Z
 
 ## Classified Pages
 

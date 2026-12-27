@@ -35,8 +35,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 8
-- **Unchanged**: 25
+- **Updated Pages**: 0
+- **Unchanged**: 33
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-test-plans/azure-test-plans.csv`
 
@@ -51,25 +51,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | *(Unclassified)* | 28 | 84.8% |
 
 ## Changes
-
-### Updated Pages
-
-- [What is Azure Test Plans?](https://learn.microsoft.com/en-us/azure/devops/test/overview?view=azure-devops)
-  - Updated: 2026-08-14T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-- [Navigate Test Plans](https://learn.microsoft.com/en-us/azure/devops/test/navigate-test-plans?view=azure-devops)
-  - Updated: 2026-08-14T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-- [Test different configurations](https://learn.microsoft.com/en-us/azure/devops/test/test-different-configurations?view=azure-devops)
-  - Updated: 2026-04-29T01:05:00.000Z → 2026-12-15T08:00:00.000Z
-- [Run manual tests](https://learn.microsoft.com/en-us/azure/devops/test/run-manual-tests?view=azure-devops)
-  - Updated: 2026-08-14T08:00:00.000Z → 2026-12-16T16:06:00.000Z
-- [Collect diagnostic data](https://learn.microsoft.com/en-us/azure/devops/test/collect-diagnostic-data?view=azure-devops)
-  - Updated: 2025-10-27T22:02:00.000Z → 2026-12-16T16:06:00.000Z
-- [Install the Test & Feedback extension](https://learn.microsoft.com/en-us/azure/devops/test/perform-exploratory-tests?view=azure-devops)
-  - Updated: 2026-05-07T21:03:00.000Z → 2026-12-16T16:06:00.000Z
-- [Run automated tests from test plans](https://learn.microsoft.com/en-us/azure/devops/test/run-automated-tests-from-test-hub?view=azure-devops)
-  - Updated: 2026-08-17T22:06:00.000Z → 2026-12-15T08:00:00.000Z
-- [Manual testing FAQs](https://learn.microsoft.com/en-us/azure/devops/test/reference-qa?view=azure-devops)
-  - Updated: 2026-11-03T19:17:00.000Z → 2026-12-16T16:06:00.000Z
 
 ## Classified Pages
 

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-27'
 category_descriptions:
   architecture-patterns: 'Designing Azure VPN Gateway architectures: choosing topologies,
     active-active setups, cross-region peering, and high-availability connectivity
@@ -7,8 +7,8 @@ category_descriptions:
   decision-making: 'Guidance on choosing VPN Gateway SKUs and planning migrations:
     Linux VPN client, P2S protocols (SSTP to IKEv2/OpenVPN), client types, and Classic-to-Resource
     Manager gateways.'
-  security: 'Securing Azure VPN Gateway: IPsec/IKE crypto settings, forced tunneling,
-    P2S auth (Entra ID, RADIUS, MFA, device SSO), access control, session management,
+  security: 'Securing Azure VPN Gateway: auth (Entra ID, RADIUS, MFA, device SSO),
+    IPsec/IKE crypto, access control, session management, forced tunneling, roles/permissions,
     and security best practices.'
   configuration: 'Configuring Azure VPN Gateway and clients: P2S/S2S setup, auth (cert,
     Entra, RADIUS), routing/BGP/NAT/IPsec, monitoring, maintenance, and VNet/ExpressRoute
@@ -30,15 +30,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure VPN Gateway development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  configuring P2S/S2S tunnels, BGP/NAT routing, IPsec/IKE crypto, ExpressRoute VPN,
-  or Cisco ASA/AWS BGP, and other Azure VPN Gateway related development tasks. Not
-  for Azure Virtual Network (use azure-virtual-network), Azure Virtual WAN (use azure-virtual-wan),
-  Azure ExpressRoute (use azure-expressroute), Azure NAT Gateway (use azure-nat-gateway).
-use_when: Use when configuring P2S/S2S tunnels, BGP/NAT routing, IPsec/IKE crypto,
-  ExpressRoute VPN, or Cisco ASA/AWS BGP, and other Azure VPN Gateway related development
+  designing VPN topologies, choosing SKUs, configuring P2S/S2S, securing auth/crypto,
+  or integrating ExpressRoute, and other Azure VPN Gateway related development tasks.
+  Not for Azure ExpressRoute (use azure-expressroute), Azure Virtual Network (use
+  azure-virtual-network), Azure Virtual WAN (use azure-virtual-wan), Azure NAT Gateway
+  (use azure-nat-gateway).
+use_when: Use when designing VPN topologies, choosing SKUs, configuring P2S/S2S, securing
+  auth/crypto, or integrating ExpressRoute, and other Azure VPN Gateway related development
   tasks.
-confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), Azure
-  Virtual WAN (use azure-virtual-wan), Azure ExpressRoute (use azure-expressroute),
+confusable_not_for: Not for Azure ExpressRoute (use azure-expressroute), Azure Virtual
+  Network (use azure-virtual-network), Azure Virtual WAN (use azure-virtual-wan),
   Azure NAT Gateway (use azure-nat-gateway).
 ---
 # Azure VPN Gateway Crawl Report
@@ -53,8 +54,8 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 114
+- **Updated Pages**: 2
+- **Unchanged**: 112
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-vpn-gateway/azure-vpn-gateway.csv`
 
@@ -64,16 +65,23 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 |------|-------|------------|
 | architecture-patterns | 3 | 2.6% |
 | best-practices | 1 | 0.9% |
-| configuration | 46 | 40.4% |
+| configuration | 45 | 39.5% |
 | decision-making | 6 | 5.3% |
 | deployment | 8 | 7.0% |
 | integrations | 4 | 3.5% |
 | limits-quotas | 1 | 0.9% |
-| security | 14 | 12.3% |
+| security | 15 | 13.2% |
 | troubleshooting | 3 | 2.6% |
 | *(Unclassified)* | 28 | 24.6% |
 
 ## Changes
+
+### Updated Pages
+
+- [About gateway root certificate migration](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about-gateway-certificate-migration)
+  - Updated: 2026-07-01T23:48:00.000Z → 2026-12-16T23:17:00.000Z
+- [Azure VPN Client versions](https://learn.microsoft.com/en-us/azure/vpn-gateway/azure-vpn-client-versions)
+  - Updated: 2026-07-01T23:48:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 
@@ -109,7 +117,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [About VPN devices and parameters](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpn-devices) | configuration | 0.70 | Lists validated VPN devices and specific IPsec/IKE parameter sets for Azure VPN Gateway, which are product-specific configuration details not derivable from general knowledge. |
 | [About active-active mode gateways](https://learn.microsoft.com/en-us/azure/vpn-gateway/about-active-active-gateways) | architecture-patterns | 0.70 | The article focuses on how and when to use active-active VPN gateway configurations, including design considerations and configuration details specific to Azure VPN Gateway. It goes beyond a conceptual overview by describing product-specific patterns and trade-offs for active-active versus active-standby, which aligns best with architecture-patterns. |
 | [About gateway SKUs](https://learn.microsoft.com/en-us/azure/vpn-gateway/about-gateway-skus) | decision-making | 0.70 | SKU selection guidance is inherently decision-focused. This article describes factors to consider when choosing a VPN Gateway SKU, likely including comparison of SKUs, capabilities, and trade-offs. Such SKU comparison and selection criteria qualify as decision-making expert knowledge beyond generic concepts. |
-| [About gateway root certificate migration](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about-gateway-certificate-migration) | configuration | 0.70 | Page describes Azure-managed root certificate rotation behavior for VPN gateways and its impact on P2S VPN profiles, including product-specific migration behavior, profile update requirements, and configuration implications that are not generic knowledge. Content focuses on how gateway certificates are rotated, what changes occur on the gateway and clients, and how to update client profiles, which aligns best with configuration-focused expert guidance rather than generic concepts. |
+| [About gateway root certificate migration](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about-gateway-certificate-migration) | security | 0.70 | The page describes Azure VPN Gateway root certificate rotation behavior and its impact on point-to-site VPN client profiles. This includes product-specific migration behavior, how server certificates are updated, and implications for different authentication methods—details that are operational and security-focused and not just conceptual. While the summary doesn’t show exact RBAC role names or parameter tables, the topic is tightly tied to certificate-based security configuration for Azure VPN Gateway, making 'security' the best fit among the available sub-skill types. |
 | [Advertise custom routes to P2S clients](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-p2s-advertise-custom-routes) | configuration | 0.70 | Describes how to configure custom route advertisement and forced tunneling for P2S, including specific route settings and constraints. |
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-user-groups-create-cli) | configuration | 0.70 | Page describes configuring Policy Groups and Group Members for P2S VPN, including product-specific constructs (policy groups, address pools, group priority) and Azure CLI commands/parameters unique to Azure VPN Gateway. This is detailed configuration guidance rather than generic concepts. |
 | [Azure Powershell](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-how-to-radius-ps) | security | 0.70 | PowerShell-based configuration of P2S VPN using RADIUS, with Azure-specific parameters and authentication settings that constitute product-specific security configuration details. |
@@ -191,10 +199,10 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Run Prerequisites Test](https://learn.microsoft.com/en-us/azure/vpn-gateway/azure-vpn-client-prerequisites-check) | 0.30 | Page focuses on running a prerequisites check in the Azure VPN Client UI and conceptually describes what it verifies (services, permissions, internet access, time sync). It does not expose detailed error-code mappings, configuration parameter tables, or other product-specific expert data beyond what an LLM likely knows. |
 | [What's new?](https://learn.microsoft.com/en-us/azure/vpn-gateway/whats-new) | 0.30 | Release notes/what's new page summarizing updates, issues, and changes; not focused on structured limits, configuration matrices, troubleshooting mappings, or other stable expert reference data as defined by the sub-skill types. |
 | [About point-to-site VPN](https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about) | 0.20 | High-level overview of Point-to-Site VPN connections; summary indicates conceptual description and use cases without specific limits, configuration parameter tables, or error/diagnostic details. |
-| [Azure VPN Client versions](https://learn.microsoft.com/en-us/azure/vpn-gateway/azure-vpn-client-versions) | 0.20 | Appears to be a version history/listing page for the Azure VPN Client without mention of limits, quotas, configuration matrices, or troubleshooting details. No indication of specific numeric constraints, settings tables, or error codes. |
 | [Gateway transit for VNet peering](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-peering-gateway-transit) | 0.20 | The page is a configuration tutorial for enabling gateway transit in VNet peering. Based on the summary, it focuses on how to configure the feature and conceptual explanation of gateway transit, without clear evidence of detailed configuration parameter tables, limits, or troubleshooting mappings. It reads as a standard how-to guide rather than expert-knowledge reference content. |
 | [Leveraging Azure VPN connections](https://learn.microsoft.com/en-us/azure/vpn-gateway/work-remotely-support) | 0.20 | The article describes options for remote access and scaling point-to-site VPN capacity conceptually. The summary does not indicate specific limits, configuration parameters, error codes, or tier comparisons with quantified criteria. It reads as scenario guidance and overview rather than expert configuration or troubleshooting content. |
 | [Overview of parter VPN device configurations](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-3rdparty-device-config-overview) | 0.20 | Described as an overview of partner VPN device configurations using a sample setup; likely high-level guidance without detailed parameter tables or device-specific config matrices in this summary, so it doesn’t clearly meet the configuration or integrations criteria. |
 | [Shared key](https://learn.microsoft.com/en-us/azure/vpn-gateway/tutorial-site-to-site-portal) | 0.20 | Step-by-step tutorial for creating a site-to-site VPN via the portal; primarily procedural guidance without indication of detailed configuration parameter tables, limits, or troubleshooting mappings. |
 | [What is VPN Gateway?](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-vpngateways) | 0.20 | High-level overview of Azure VPN Gateway capabilities (site-to-site, VNet-to-VNet, point-to-site). The summary does not indicate specific numeric limits, configuration parameter tables, error codes, or decision matrices; it is primarily conceptual service description. |
 | [Support and troubleshooting](https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-support-help) | 0.10 | Support/help options page; does not contain product-specific limits, configuration parameters, error-code troubleshooting, or other expert technical details. |
+| [Azure VPN Client versions](https://learn.microsoft.com/en-us/azure/vpn-gateway/azure-vpn-client-versions) | - | The page is essentially a version listing and a pointer to other documentation. The summary does not indicate specific configuration parameters, limits, error codes, or decision criteria; it mainly explains how to view the Azure VPN Client version and references another table elsewhere. This is not expert knowledge per the defined categories. |

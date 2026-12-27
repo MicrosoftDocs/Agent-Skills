@@ -1,9 +1,9 @@
 ---
 name: azure-database-mysql
-description: Expert knowledge for Azure Database for MySQL development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using MySQL Flexible Server HA/replicas, VNet/firewalls, backups/geo-restore, Entra auth/TLS, or app integrations, and other Azure Database for MySQL related development tasks. Not for Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Database for PostgreSQL (use azure-database-postgresql).
+description: Expert knowledge for Azure Database for MySQL development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using MySQL Flexible Server HA/replicas, VNet/firewall, backups/restore, Entra auth, or CI/CD deployments, and other Azure Database for MySQL related development tasks. Not for Azure Database for PostgreSQL (use azure-database-postgresql), Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Database for MySQL Skill
@@ -28,7 +28,7 @@ This skill requires **network access** to fetch documentation content:
 | Best Practices | L54-L74 | Monitoring, performance tuning, configuration, maintenance, troubleshooting, BCDR, read replicas, safe operations, and migration/post‑migration optimization for Azure Database for MySQL. |
 | Decision Making | L75-L94 | Guidance on sizing, HA/BCDR, storage choices, version policy, and planning/executing low-downtime migrations and upgrades for Azure Database for MySQL. |
 | Architecture & Design Patterns | L95-L101 | Patterns for connecting AKS to MySQL Flexible Server, designing backup/restore, data-in/out replication, high availability (zone-redundant), and read-replica-based scaling. |
-| Limits & Quotas | L102-L110 | Limits, quotas, and performance caps for MySQL Flexible Server: max connections/cores/IOPS, storage IOPS behavior, quota increase requests, restart/stop limits, and delete/restore time limits. |
+| Limits & Quotas | L102-L110 | Limits, quotas, and performance caps for MySQL Flexible Server: feature restrictions, storage IOPS behavior, quota increase process, deletion/restore windows, and stop/restart duration limits. |
 | Security | L111-L136 | Network, auth, and encryption security for Azure MySQL: private/public access, firewalls, TLS, cert rotation, audit logging, CMK/data-at-rest encryption, Entra auth, and secure user/migration setup |
 | Configuration | L137-L167 | Configuring MySQL Flexible Server: HA, networking (VNet/firewall), parameters, monitoring/metrics/alerts, logs, maintenance, scaling, replication, backups, and restore. |
 | Integrations & Coding Patterns | L168-L180 | Connecting apps/tools to MySQL Flexible Server (CLI, Java/JDBC, Power BI), managing connection strings, and migrating/replicating data from RDS, on-prem, and large MySQL via various tools. |
@@ -102,7 +102,7 @@ This skill requires **network access** to fetch documentation content:
 ### Limits & Quotas
 | Topic | URL |
 |-------|-----|
-| Service limitations for Azure MySQL Flexible Server | https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-limitations |
+| Review feature limitations for Azure MySQL Flexible Server | https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-limitations |
 | Storage IOPS performance characteristics for MySQL Flexible Server | https://learn.microsoft.com/en-us/azure/mysql/flexible-server/concepts-storage-iops |
 | Request quota increases for Azure MySQL Flexible Server | https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-request-quota-increase |
 | Restore deleted Azure MySQL flexible servers within retention limits | https://learn.microsoft.com/en-us/azure/mysql/flexible-server/how-to-restore-dropped-server |

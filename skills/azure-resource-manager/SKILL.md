@@ -1,9 +1,9 @@
 ---
 name: azure-resource-manager
-description: Expert knowledge for Azure Resource Manager development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when authoring Bicep/ARM templates, using CLI/PowerShell/REST, deploying via CI/CD, or securing with Key Vault/RBAC, and other Azure Resource Manager related development tasks. Not for Azure Policy (use azure-policy), Azure Resource Graph (use azure-resource-graph), Azure Portal (use azure-portal), Azure Networking (use azure-networking).
+description: Expert knowledge for Azure Resource Manager development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when authoring Bicep/ARM templates, using CLI/PowerShell/REST, integrating Key Vault, or running what-if/drift, and other Azure Resource Manager related development tasks. Not for Azure Policy (use azure-policy), Azure Resource Graph (use azure-resource-graph), Azure Portal (use azure-portal), Azure Role-based access control (use azure-rbac).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Resource Manager Skill
@@ -24,8 +24,8 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L37-L138 | Diagnosing and fixing Bicep/ARM deployment issues: compiler diagnostics (BCP codes), decorator/type errors, template/resource name/scope problems, policy/quota/SKU/location failures, and installation/MCP server troubles. |
-| Best Practices | L139-L196 | Best practices for authoring, validating, and maintaining Bicep/ARM templates and deployment scripts, including linting, locations, IDs, types, dependencies, stacks, and governance tagging. |
+| Troubleshooting | L37-L139 | Diagnosing and fixing Bicep/ARM deployment issues: compiler diagnostics (BCP codes), template/resource errors, policy/quota/SKU problems, installation/MCP server, and monitoring/debugging. |
+| Best Practices | L140-L196 | Best practices for authoring, validating, and maintaining Bicep/ARM templates and deployment scripts, including linting, locations, IDs, types, dependencies, stacks, and governance tagging. |
 | Decision Making | L197-L210 | Guidance on migration and relocation decisions: moving from classic/ASM to ARM/Bicep, blueprint-to-stack migration, regional move planning, resource move/tag support, and relocation strategies. |
 | Architecture & Design Patterns | L211-L219 | Bicep template design patterns: structuring configs, parameters, names, shared variables, and handling optional resources/transient failures for robust ARM deployments. |
 | Limits & Quotas | L220-L246 | ARM/Bicep limits on resources, parameters, outputs, tags, naming, deployment history, quotas, throttling, subscription/RG caps, and template spec/network move constraints. |
@@ -39,6 +39,7 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Interpret and manage Bicep diagnostic codes | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-core-diagnostics |
 | Create, monitor, and troubleshoot Bicep deployment scripts | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-script-bicep |
+| Resolve known issues for Azure deployment stacks | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-stacks-known-issues |
 | Fix BCP007 unrecognized Bicep declaration type | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/diagnostics/bcp007 |
 | Resolve BCP009 incomplete Bicep declarations | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/diagnostics/bcp009 |
 | Resolve BCP018 missing character syntax errors | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/diagnostics/bcp018 |
@@ -143,7 +144,6 @@ This skill requires **network access** to fetch documentation content:
 | Use conditional resource deployment in Bicep safely | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/conditional-resource-deployment |
 | Use ARM preflight validation to catch deployment errors early | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-preflight |
 | Develop and test deployment scripts in Bicep | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-script-develop |
-| Work around known issues in Azure deployment stacks | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-stacks-known-issues |
 | Reduce noise in deployment stack what-if results | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-stacks-what-if-noise-reduction |
 | Plan Bicep templates around evaluation phases | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/evaluation-phases |
 | Use explicit locations for Bicep module parameters | https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/linter-rule-explicit-values-for-loc-params |

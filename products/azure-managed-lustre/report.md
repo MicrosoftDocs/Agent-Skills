@@ -51,10 +51,10 @@ confusable_not_for: Not for Azure NetApp Files (use azure-netapp-files), Azure E
 - **Unclassified**: 3
 
 ### Incremental Update
-- **New Pages**: 4
-- **Updated Pages**: 5
-- **Unchanged**: 26
-- **Deleted Pages**: 7
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 35
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-managed-lustre/azure-managed-lustre.csv`
 
 ## Classification Statistics
@@ -73,36 +73,6 @@ confusable_not_for: Not for Azure NetApp Files (use azure-netapp-files), Azure E
 | *(Unclassified)* | 3 | 8.6% |
 
 ## Changes
-
-### New Pages
-
-- [Use Azure Kubernetes Service with Azure Managed Lustre](https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-introduction)
-- [Install the CSI driver](https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-install)
-- [Upgrade or uninstall the CSI driver](https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-uninstall)
-- [Driver image verification](https://learn.microsoft.com/en-us/azure/aks/azure-managed-lustre-image-security)
-
-### Updated Pages
-
-- [Prerequisites](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/amlfs-prerequisites)
-  - Updated: 2026-10-16T08:00:00.000Z → 2026-12-17T18:04:00.000Z
-- [Create file system using Azure Resource Manager](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/create-file-system-resource-manager)
-  - Updated: 2026-09-01T22:13:00.000Z → 2026-12-17T18:04:00.000Z
-- [Azure Blob Storage integration overview](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/blob-integration)
-  - Updated: 2026-10-16T22:03:00.000Z → 2026-12-17T18:04:00.000Z
-- [Restore data from Blob Storage](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/restore-data)
-  - Updated: 2026-10-16T22:03:00.000Z → 2026-12-15T18:04:00.000Z
-- [Troubleshoot cluster deployment failures](https://learn.microsoft.com/en-us/azure/azure-managed-lustre/troubleshoot-deployment)
-  - Updated: 2024-11-01T17:02:00.000Z → 2026-12-17T18:04:00.000Z
-
-### Deleted Pages
-
-- ~~Use dynamic provisioning~~ (https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-dynamic-provisioning)
-- ~~Validate CSI driver image security~~ (https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-image-security)
-- ~~Install the CSI driver~~ (https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-install)
-- ~~Plan network architecture for AKS~~ (https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-network-planning)
-- ~~Use static provisioning~~ (https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-static-provisioning)
-- ~~Upgrade or uninstall the CSI driver~~ (https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-container-storage-interface-driver-upgrade)
-- ~~Azure Lustre CSI driver overview~~ (https://learn.microsoft.com/en-us/azure/azure-managed-lustre/use-csi-driver-kubernetes)
 
 ## Classified Pages
 

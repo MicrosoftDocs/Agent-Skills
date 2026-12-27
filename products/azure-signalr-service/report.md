@@ -51,8 +51,8 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 73
+- **Updated Pages**: 0
+- **Unchanged**: 74
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-signalr-service/azure-signalr-service.csv`
 
@@ -72,11 +72,6 @@ confusable_not_for: Not for Azure Web PubSub (use azure-web-pubsub), Azure Servi
 | *(Unclassified)* | 13 | 17.6% |
 
 ## Changes
-
-### Updated Pages
-
-- [Disable local authentication](https://learn.microsoft.com/en-us/azure/azure-signalr/howto-disable-local-auth)
-  - Updated: 2023-10-13T22:42:00.000Z → 2026-12-17T06:22:00.000Z
 
 ## Classified Pages
 

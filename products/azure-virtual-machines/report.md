@@ -54,8 +54,8 @@ confusable_not_for: Not for Azure Virtual Machine Scale Sets (use azure-vm-scale
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 14
-- **Unchanged**: 913
+- **Updated Pages**: 0
+- **Unchanged**: 927
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-virtual-machines/azure-virtual-machines.csv`
 
@@ -75,37 +75,6 @@ confusable_not_for: Not for Azure Virtual Machine Scale Sets (use azure-vm-scale
 | *(Unclassified)* | 264 | 28.5% |
 
 ## Changes
-
-### Updated Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/nc-rtxpro6000-bse-v6-series-overview)
-  - Updated: 2026-09-01T22:03:00.000Z → 2026-12-15T23:18:00.000Z
-- [Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-cli-quickstart)
-  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
-- [Azure PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-powershell-quickstart)
-  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
-- [Key vault for Azure Disk Encryption](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-key-vault)
-  - Updated: 2024-08-22T17:37:00.000Z → 2026-12-16T18:05:00.000Z
-- [Disk encryption FAQ](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-faq)
-  - Updated: 2026-04-02T17:04:00.000Z → 2026-12-16T18:05:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-overview-aad)
-  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
-- [Disk encryption overview](https://learn.microsoft.com/en-us/azure/virtual-machines/disk-encryption-overview)
-  - Updated: 2026-10-29T17:04:00.000Z → 2026-12-16T18:05:00.000Z
-- [Azure CLI](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-cli-quickstart)
-  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
-- [Azure PowerShell](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-powershell-quickstart)
-  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
-- [Azure portal](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-portal-quickstart)
-  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
-- [Disk encryption on an isolated network](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-isolated-network)
-  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
-- [Disk encryption FAQ](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-faq)
-  - Updated: 2026-04-02T17:04:00.000Z → 2026-12-16T18:05:00.000Z
-- [Upgrade from previous to current version](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-upgrade)
-  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/disk-encryption-overview-aad)
-  - Updated: 2026-07-15T06:03:00.000Z → 2026-12-16T18:05:00.000Z
 
 ## Classified Pages
 

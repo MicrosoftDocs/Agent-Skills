@@ -54,9 +54,9 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 - **Unclassified**: 165
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 4
-- **Unchanged**: 420
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 425
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-backup/azure-backup.csv`
 
@@ -76,21 +76,6 @@ confusable_not_for: Not for Azure Site Recovery (use azure-site-recovery), Azure
 | *(Unclassified)* | 165 | 38.8% |
 
 ## Changes
-
-### New Pages
-
-- [Plan backup and cyber recovery for regulatory requirements with Azure Backup](https://learn.microsoft.com/en-us/azure/backup/regulatory-compliance-feature-map)
-
-### Updated Pages
-
-- [Overview](https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-concept)
-  - Updated: 2026-11-19T08:00:00.000Z → 2026-12-17T12:41:00.000Z
-- [Manage](https://learn.microsoft.com/en-us/azure/backup/backup-azure-immutable-vault-how-to-manage)
-  - Updated: 2026-11-19T12:46:00.000Z → 2026-12-17T12:41:00.000Z
-- [Support matrix](https://learn.microsoft.com/en-us/azure/backup/sap-hana-backup-support-matrix)
-  - Updated: 2026-10-09T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- [Back up SAP HANA databases using the Azure portal](https://learn.microsoft.com/en-us/azure/backup/tutorial-backup-sap-hana-db)
-  - Updated: 2026-01-29T08:00:00.000Z → 2026-12-16T08:00:00.000Z
 
 ## Classified Pages
 

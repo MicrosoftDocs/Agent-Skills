@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   integrations: SDK and tooling patterns for integrating apps, data pipelines, and
     AI with Cosmos DB (NoSQL, Mongo, Cassandra, Gremlin, PostgreSQL), including bulk
@@ -7,18 +7,18 @@ category_descriptions:
   security: 'Securing Cosmos DB across all APIs: identity/RBAC, keys and encryption,
     network isolation (firewall, Private Link, TLS), auditing, ransomware protection,
     and Azure Policy governance.'
-  architecture-patterns: Patterns and reference architectures for AI agents, change
-    feed, analytics, multi-region HA, SaaS/multi-tenant design, microservices, and
-    vector/AI search on Cosmos DB and Cosmos DB for PostgreSQL.
-  configuration: 'Configuring Cosmos DB and its APIs: throughput, indexing, backup/restore,
-    fleets, emulators, monitoring/alerts, SDK tuning, PostgreSQL/Cassandra settings,
-    and feature support.'
+  architecture-patterns: Patterns for AI agents, change feed, analytics, multi-region
+    and HA design, SaaS/multi-tenant, microservices, bulk ops, and real-time apps
+    on Cosmos DB (Core, Gremlin, PostgreSQL).
+  configuration: 'Configuring Cosmos DB and its APIs: throughput, indexing, consistency,
+    backup/restore, fleets, emulators, monitoring/alerts, SDK tuning, and PostgreSQL/Cassandra/MongoDB
+    feature and performance settings.'
   decision-making: Guides for choosing Cosmos DB deployment, scaling, consistency,
     backup, pricing, and migration options across SQL, MongoDB, Cassandra, Table,
     and PostgreSQL APIs.
-  best-practices: Performance, cost, resiliency, and SDK tuning guidance for Cosmos
-    DB (NoSQL, MongoDB, Cassandra, PostgreSQL), including partitioning, RU optimization,
-    change feed, disaster recovery, and vector search.
+  best-practices: Best practices for performance, cost, resiliency, partitioning,
+    SDK usage, consistency, change feed, and workload tuning across Cosmos DB APIs
+    (NoSQL, MongoDB, Cassandra, PostgreSQL).
   limits-quotas: Limits, quotas, and behaviors for Cosmos DB throughput, partitions,
     backup/restore, serverless, APIs (Core, Cassandra, Gremlin, Table), and PostgreSQL,
     plus related configuration and optimization.
@@ -31,17 +31,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Cosmos DB development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  using Cosmos DB APIs (SQL, Mongo, Cassandra, Gremlin, PostgreSQL), change feed,
-  multi-region HA, or vector search, and other Azure Cosmos DB related development
-  tasks. Not for Azure DocumentDB (use azure-documentdb), Azure Table Storage (use
-  azure-table-storage), Azure SQL Database (use azure-sql-database), Azure Blob Storage
-  (use azure-blob-storage).
-use_when: Use when using Cosmos DB APIs (SQL, Mongo, Cassandra, Gremlin, PostgreSQL),
-  change feed, multi-region HA, or vector search, and other Azure Cosmos DB related
-  development tasks.
-confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table Storage
-  (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure Blob
-  Storage (use azure-blob-storage).
+  using Cosmos DB APIs (NoSQL, Mongo, Cassandra, Gremlin, PostgreSQL), change feed,
+  multi-region HA, bulk ops, or vector search, and other Azure Cosmos DB related development
+  tasks. Not for Azure Table Storage (use azure-table-storage), Azure SQL Database
+  (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance),
+  Azure Data Explorer (use azure-data-explorer).
+use_when: Use when using Cosmos DB APIs (NoSQL, Mongo, Cassandra, Gremlin, PostgreSQL),
+  change feed, multi-region HA, bulk ops, or vector search, and other Azure Cosmos
+  DB related development tasks.
+confusable_not_for: Not for Azure Table Storage (use azure-table-storage), Azure SQL
+  Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance),
+  Azure Data Explorer (use azure-data-explorer).
 ---
 # Azure Cosmos DB Crawl Report
 
@@ -50,55 +50,41 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 - **Total Pages**: 739
 - **Fetched**: 739
 - **Fetch Failed**: 0
-- **Classified**: 546
-- **Unclassified**: 193
+- **Classified**: 547
+- **Unclassified**: 192
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 6
-- **Unchanged**: 732
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 3
+- **Unchanged**: 736
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cosmos-db/azure-cosmos-db.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 22 | 3.0% |
-| best-practices | 52 | 7.0% |
+| architecture-patterns | 23 | 3.1% |
+| best-practices | 53 | 7.2% |
 | configuration | 128 | 17.3% |
-| decision-making | 47 | 6.4% |
+| decision-making | 46 | 6.2% |
 | deployment | 23 | 3.1% |
 | integrations | 124 | 16.8% |
 | limits-quotas | 32 | 4.3% |
 | security | 67 | 9.1% |
 | troubleshooting | 51 | 6.9% |
-| *(Unclassified)* | 193 | 26.1% |
+| *(Unclassified)* | 192 | 26.0% |
 
 ## Changes
 
-### New Pages
-
-- [Semantic Reranker](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-reranker)
-
 ### Updated Pages
 
-- [Security overview](https://learn.microsoft.com/en-us/azure/cosmos-db/security)
-  - Updated: 2026-04-27T13:06:00.000Z → 2026-12-18T17:07:00.000Z
-- [Emulator](https://learn.microsoft.com/en-us/azure/cosmos-db/emulator)
-  - Updated: 2026-09-01T17:24:00.000Z → 2026-12-17T22:06:00.000Z
-- [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/security)
-  - Updated: 2026-06-02T20:21:00.000Z → 2026-12-18T17:07:00.000Z
-- [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/security)
-  - Updated: 2026-06-02T20:21:00.000Z → 2026-12-15T08:00:00.000Z
-- [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/security)
-  - Updated: 2026-06-02T20:21:00.000Z → 2026-12-18T17:07:00.000Z
-- [Security](https://learn.microsoft.com/en-us/azure/cosmos-db/table/security)
-  - Updated: 2026-04-29T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-
-### Deleted Pages
-
-- ~~Semantic Reranker (preview)~~ (https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-reranker)
+- [Query a container](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-query-container)
+  - Updated: 2026-04-27T13:06:00.000Z → 2026-12-24T12:04:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/global-secondary-indexes)
+  - Updated: 2026-06-02T18:53:00.000Z → 2026-12-24T12:04:00.000Z
+- [Configure global secondary indexes](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-global-secondary-indexes)
+  - Updated: 2026-06-02T18:53:00.000Z → 2026-12-24T12:04:00.000Z
 
 ## Classified Pages
 
@@ -260,7 +246,6 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 | [Configure account capabilities](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/how-to-configure-capabilities) | configuration | 0.75 | Capabilities feature implies a list of named switches and their effects; article likely lists capability names and allowed values, which are configuration parameters. |
 | [Configure conflict resolution policies](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-manage-conflicts) | configuration | 0.75 | How-to for setting last-writer-wins or custom conflict resolution policies; includes constraints like only at container creation time. |
 | [Configure customer-managed keys with Azure managed hardware security module (HSM) key vault](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-setup-customer-managed-keys-mhsm) | security | 0.75 | How-to for CMK with Managed HSM; includes Cosmos DB–specific constraints (new accounts only) and configuration steps. |
-| [Configure global secondary indexes](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-global-secondary-indexes) | configuration | 0.75 | How-to configuration article that likely includes specific settings (partition key choice, indexing policy, RU configuration) and stepwise configuration details unique to Cosmos DB GSIs. |
 | [Configure time to live](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-time-to-live) | configuration | 0.75 | How-to for TTL at container and item level; typically includes property names, allowed values (on/off/-1), and configuration paths that are product-specific. |
 | [Connection pooling (PgBouncer)](https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/concepts-connection-pool) | configuration | 0.75 | Connection pooling docs usually include PgBouncer-specific settings, recommended values, and constraints tailored to Cosmos DB for PostgreSQL, which are concrete configuration details not known generically. |
 | [Consistency levels](https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels) | decision-making | 0.75 | Explains trade-offs between five consistency levels; Cosmos-specific decision guidance with quantified availability/latency/consistency implications. |
@@ -344,6 +329,7 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 | [Compute and storage](https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/resources-compute) | decision-making | 0.70 | Compute and storage options page will compare node sizes, storage types, and scaling options, helping choose capacity and SKUs. |
 | [Configure Customer-Managed Keys](https://learn.microsoft.com/en-us/azure/managed-instance-apache-cassandra/customer-managed-keys) | security | 0.70 | Details how to use Azure Key Vault for disk encryption with customer-managed keys for this service; involves product-specific security configuration steps. |
 | [Configure distributed transactions (preview)](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-and-use-distributed-transactions) | configuration | 0.70 | The article describes how to enable distributed transactions on an Azure Cosmos DB for NoSQL account and use them via the .NET SDK, which involves product-specific configuration steps and SDK usage patterns that go beyond generic knowledge. While the summary doesn't show numeric limits or quotas, it clearly focuses on enabling a preview feature and using specific APIs/configuration unique to Cosmos DB distributed transactions, fitting best under configuration. |
+| [Configure global secondary indexes](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-configure-global-secondary-indexes) | configuration | 0.70 | This article focuses on how to create and configure a GSI (separate container, partition key choice, indexing policy, throughput) and then query it for a specific scenario (lookup by email when source is partitioned by customer ID). It contains product-specific configuration steps and parameters for GSIs, which aligns with the configuration sub-skill type. |
 | [Configure multi-region writes](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/how-to-configure-multi-region-write) | configuration | 0.70 | Multi-region write configuration content for Cosmos DB API for MongoDB typically documents specific settings, required flags, portal/CLI options, and possibly consistency or failover configuration parameters; these are product-specific configuration details rather than generic concepts. |
 | [Conflict resolution policies](https://learn.microsoft.com/en-us/azure/cosmos-db/conflict-resolution-policies) | best-practices | 0.70 | Details conflict categories and built-in/custom resolution policies specific to Cosmos DB multi-region writes; product-specific behavioral nuances. |
 | [Considerations and guidance](https://learn.microsoft.com/en-us/azure/cosmos-db/security-considerations) | security | 0.70 | Security considerations article; likely lists Cosmos DB–specific features and best practices beyond generic security advice. |
@@ -428,6 +414,7 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 | [Optimize your Azure Cosmos DB costs](https://learn.microsoft.com/en-us/azure/cosmos-db/optimize-costs) | best-practices | 0.70 | Cost optimization guidance for a specific service usually includes concrete configuration patterns (throughput modes, indexing, TTL, regions) and quantified impact, which are product-specific best practices. |
 | [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/materialized-views) | best-practices | 0.70 | Preview feature documentation for materialized views describes how they work and how to enable/use them in Cosmos DB Cassandra, including product-specific syntax/constraints beyond generic Cassandra. |
 | [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/hosted-mcp-server) | configuration | 0.70 | A hosted MCP server feature is niche and preview-only; documentation is likely to include product-specific tool definitions, permission scopes, and configuration options (for example, which read-only tools are exposed, how data access is constrained, and preview limitations). These are not broadly known and qualify as expert knowledge, fitting best under configuration because the page focuses on how the server and its tools are set up and governed. |
+| [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/global-secondary-indexes) | architecture-patterns | 0.70 | The page describes how GSIs are read-only containers with their own partition key, indexing policy, throughput, and data model, and explains when to use a GSI to reduce query fan-out by aligning the GSI partition key with query patterns. This is a Cosmos DB–specific data/partitioning pattern with trade-offs for query fan-out and performance, matching architecture-patterns. |
 | [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/per-partition-automatic-failover) | architecture-patterns | 0.70 | Explains the PPAF capability with product-specific RTO (sub-3-minute) and partition-scoped recovery behavior, and when to use it for single-write-region accounts. This is a Cosmos DB–specific resilience pattern with quantified behavior, fitting architecture-patterns. |
 | [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/ransomware-recovery-overview) | security | 0.70 | Ransomware recovery overview for Cosmos DB includes product-specific lifecycle stages, controls, and recovery flow tailored to the service. While high-level, it encodes Azure- and Cosmos-specific guidance on protection, detection, containment, restore, validation, and hardening that goes beyond generic security theory. |
 | [Partitioning for API for Apache Cassandra](https://learn.microsoft.com/en-us/azure/cosmos-db/cassandra/partitioning) | best-practices | 0.70 | Partitioning article for Cosmos DB Cassandra explains how partitioning works in this specific API and likely includes guidance on key selection and behavior differences from vanilla Cassandra, which are product-specific design best practices. |
@@ -571,11 +558,11 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 | [Monitoring](https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/concepts-monitoring) | configuration | 0.65 | Monitoring/tuning concept pages for this service typically list specific metrics, thresholds, and knobs (for example, product-specific metrics names and recommended ranges) that are unique to Cosmos DB for PostgreSQL. |
 | [Multi-tenant apps](https://learn.microsoft.com/en-us/azure/cosmos-db/postgresql/quickstart-build-scalable-apps-model-multi-tenant) | architecture-patterns | 0.65 | Multi-tenant modeling techniques for this specific distributed PostgreSQL service are product-specific architecture patterns with trade-offs for tenant isolation and distribution. |
 | [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/bulk-executor-overview) | architecture-patterns | 0.65 | Bulk executor overview describes bulk operation patterns and when to use them; likely includes product-specific guidance on throughput and scaling trade-offs. |
-| [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/global-secondary-indexes) | decision-making | 0.65 | Explains when and why to use GSIs to avoid cross-partition queries, including trade-offs around partition keys, throughput, and data model; this is product-specific decision guidance rather than generic indexing theory. |
 | [Overview](https://learn.microsoft.com/en-us/azure/cosmos-db/shell/) | configuration | 0.65 | A command reference for a product-specific shell generally lists exact command names, options, and behaviors. These are configuration/integration details unique to Azure Cosmos DB Shell that an LLM wouldn't reliably know from training, fitting the configuration sub-skill (command/parameter reference). |
 | [Premigration guide](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/pre-migration-steps) | decision-making | 0.65 | Pre-migration guide likely includes concrete checks, compatibility considerations, and decision criteria for when/how to migrate, which are product-specific migration decisions. |
 | [Prevent changes or deletion](https://learn.microsoft.com/en-us/azure/cosmos-db/resource-locks) | security | 0.65 | Explains using CanNotDelete and ReadOnly locks on Cosmos DB accounts/databases/containers; security/management configuration specifics. |
 | [Python](https://learn.microsoft.com/en-us/azure/cosmos-db/gremlin/quickstart-python) | integrations | 0.65 | Shows concrete connection strings, client options, and code patterns for the Python Gremlin driver against Cosmos DB, which are product-specific integration details. |
+| [Query a container](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-query-container) | best-practices | 0.65 | The article goes beyond basic querying and includes product-specific guidance on how in-partition vs cross-partition queries behave, how to structure queries to minimize cross-partition fan-out, and how partitioning impacts query performance and cost. These are Cosmos DB–specific gotchas and recommendations rather than generic query concepts, fitting the best-practices category. |
 | [Query a vector store with a .NET app](https://learn.microsoft.com/en-us/azure/cosmos-db/quickstart-vector-store-dotnet) | integrations | 0.65 | Provides working .NET sample app and SDK usage patterns for Cosmos DB vector search, including how to store and query embeddings. This is product-specific integration code rather than generic guidance. |
 | [Query a vector store with a Go app](https://learn.microsoft.com/en-us/azure/cosmos-db/quickstart-vector-store-go) | integrations | 0.65 | Shows Go client library usage and code patterns for vector search in Cosmos DB, including handling embeddings. These are concrete integration details specific to Cosmos DB and its Go SDK. |
 | [Query a vector store with a Java app](https://learn.microsoft.com/en-us/azure/cosmos-db/quickstart-vector-store-java) | integrations | 0.65 | Java quickstart contains concrete Cosmos DB Java SDK usage for vector search and embeddings, representing integration patterns rather than generic concepts. |
@@ -657,7 +644,6 @@ confusable_not_for: Not for Azure DocumentDB (use azure-documentdb), Azure Table
 |-----------|------------|--------|
 | [Change streams](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/change-streams) | 0.50 | Change streams overview/usage; mostly conceptual and example usage, not focused on limits, config tables, or troubleshooting mappings. |
 | [Create account - Continuous backup](https://learn.microsoft.com/en-us/azure/cosmos-db/provision-account-continuous-backup) | 0.50 | Provisioning walkthrough for enabling continuous backup and PITR via portal/CLI/PowerShell; summary only mentions 7/30/35-day tiers but no clear indication of broader numeric limits tables or configuration matrices, so it reads more like a how-to tutorial than a limits/config reference. |
-| [Query a container](https://learn.microsoft.com/en-us/azure/cosmos-db/how-to-query-container) | 0.50 | Explains in-partition vs cross-partition queries; mostly conceptual query behavior and basic examples, not detailed configuration tables or numeric thresholds. |
 | [Use multi-document transactions](https://learn.microsoft.com/en-us/azure/cosmos-db/mongodb/use-multi-document-transactions) | 0.50 | Multi-document transactions tutorial; shows how to implement a sample app, but not focused on limits, config matrices, or troubleshooting. |
 | [Create a table](https://learn.microsoft.com/en-us/azure/cosmos-db/table/how-to-dotnet-create-table) | 0.45 | Create-table article is a focused how-to; likely shows simple SDK usage rather than comprehensive configuration tables or limits. |
 | [Create an item](https://learn.microsoft.com/en-us/azure/cosmos-db/table/how-to-dotnet-create-item) | 0.45 | Create-item article is a basic CRUD how-to; mostly example code, not reference-level expert configuration or limits. |

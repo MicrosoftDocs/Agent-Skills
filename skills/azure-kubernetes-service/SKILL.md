@@ -1,9 +1,9 @@
 ---
 name: azure-kubernetes-service
-description: Expert knowledge for Azure Kubernetes Service (AKS) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring AKS with Entra/RBAC, Fleet, GPUs, KEDA/Kueue autoscaling, or AI/LLM tools like KAITO/Ray, and other Azure Kubernetes Service (AKS) related development tasks. Not for Azure Container Apps (use azure-container-apps), Azure Container Instances (use azure-container-instances), Azure Red Hat OpenShift (use azure-redhat-openshift).
+description: Expert knowledge for Azure Kubernetes Service (AKS) development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using AKS with Entra/RBAC, Fleet Manager, GPUs/LLM workloads, GitOps/CI/CD, or Istio/KEDA add-ons, and other Azure Kubernetes Service (AKS) related development tasks. Not for Azure Container Apps (use azure-container-apps), Azure Container Instances (use azure-container-instances), Azure Red Hat OpenShift (use azure-redhat-openshift), Azure Virtual Machine Scale Sets (use azure-vm-scalesets).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Kubernetes Service (AKS) Skill
@@ -24,13 +24,13 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Location | Description |
 |----------|----------|-------------|
-| Troubleshooting | L37-L63 | Diagnosing and fixing AKS cluster issues: networking, DNS, GPU, encryption, upgrades, Windows nodes, Fleet, CLI/desktop tools, logs, events, and add-ons like OSM and Inspektor Gadget. |
-| Best Practices | L64-L121 | AKS production best practices: upgrades, reliability, performance, cost, security, networking, storage/backup, multi-tenancy, GPUs, MLOps, and workload/cluster isolation and resiliency. |
-| Decision Making | L122-L185 | Guidance for AKS design and migration decisions: cluster upgrades, networking, scaling, OS/node images, GPU/LLM choices, cost optimization, compliance, and comparisons with other platforms/services. |
-| Architecture & Design Patterns | L186-L214 | AKS architecture patterns for HA/DR, multi-region and multi-cluster networking, PCI/GPU design, node/pod networking, GitOps/Fleet migration, and resilient stateful app deployments. |
-| Limits & Quotas | L215-L242 | AKS platform limits, quotas, SLAs, and scaling behavior for versions, networking, GPUs, Istio/KEDA, node pools, load balancers, identities, and Fleet Manager APIs. |
-| Security | L243-L329 | Securing AKS clusters: identity & access (Entra, RBAC, managed identities), network & API hardening, encryption & certificates, policies & PCI compliance, and secure node/workload configuration. |
-| Configuration | [configuration.md](configuration.md) | Configuring AKS and Fleet clusters: networking, storage, GPUs, autoscaling, security, node pools, extensions, ingress, encryption, and monitoring for AI, data, and app workloads. |
+| Troubleshooting | L37-L63 | Troubleshooting AKS clusters, networking, storage, encryption, GPU/Windows nodes, upgrades, Fleet, and extensions using logs, metrics, events, and specialized diagnostic tools. |
+| Best Practices | L64-L120 | AKS production best practices: upgrades, reliability, performance, cost, security, networking, storage/backup, multi-tenancy, GPUs, MLOps, and workload/cluster isolation and resiliency. |
+| Decision Making | L121-L183 | Guidance for AKS design and migration decisions: cluster upgrades, networking, scaling, OS/node images, GPU/LLM choices, cost optimization, compliance, and comparisons with other platforms/services. |
+| Architecture & Design Patterns | L184-L212 | AKS architecture patterns for HA/DR, multi-region and multi-cluster networking, PCI/GPU design, node/pod networking, GitOps/Fleet migration, and resilient stateful app deployments. |
+| Limits & Quotas | L213-L240 | AKS platform limits, quotas, SLAs, and scaling behavior for versions, networking, GPUs, Istio/KEDA, node pools, load balancers, identities, and Fleet Manager APIs. |
+| Security | L241-L327 | Securing AKS clusters and nodes: identity & access (Entra, RBAC, managed/workload identities), network & encryption, CIS/PCI hardening, policies, certificate/key management, and secure integrations. |
+| Configuration | [configuration.md](configuration.md) | Configuring AKS clusters and node pools for networking, storage, GPUs, autoscaling, security, extensions, and multi-cluster Fleet management, plus tuning add-ons and monitoring. |
 | Integrations & Coding Patterns | [integrations.md](integrations.md) | Patterns and code to integrate AKS workloads with AI/LLM tools (KAITO, Ray, AI Manager), storage, security (Key Vault, CSI), observability, autoscaling (KEDA, Kueue), and dev tools like VS Code and Telepresence. |
 | Deployment | [deployment.md](deployment.md) | Deploying and migrating AKS clusters and apps: CI/CD, GitOps, Terraform/Bicep/CLI, add-ons (Istio, KEDA, OSM, Dapr), storage/Lustre, Wasm/serverless, upgrades, multi-cluster rollout strategies. |
 
@@ -115,7 +115,6 @@ This skill requires **network access** to fetch documentation content:
 | Validate and operate PostgreSQL HA deployments on AKS | https://learn.microsoft.com/en-us/azure/aks/validate-postgresql-ha |
 | Load test and validate Valkey cluster resiliency on AKS | https://learn.microsoft.com/en-us/azure/aks/validate-valkey-cluster |
 | Apply best practices for Windows containers on AKS | https://learn.microsoft.com/en-us/azure/aks/windows-best-practices |
-| Handle workload drift with Fleet Manager applyStrategy | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-drift |
 | Define rollout strategies for Fleet Manager placements | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-rollout-strategy |
 | Control workload takeover behavior in Fleet Manager | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-placement-takeover |
 
@@ -148,7 +147,6 @@ This skill requires **network access** to fetch documentation content:
 | Assess AKS upgrade readiness in Kubernetes Center | https://learn.microsoft.com/en-us/azure/aks/kubernetes-center-upgrade-readiness |
 | Plan AKS Kubernetes long-term support strategy | https://learn.microsoft.com/en-us/azure/aks/long-term-support |
 | Plan and execute migration from NPM to Cilium in AKS | https://learn.microsoft.com/en-us/azure/aks/migrate-from-npm-to-cilium-network-policy |
-| Plan and execute legacy .NET migration to AKS | https://learn.microsoft.com/en-us/azure/aks/migrate-legacy-dotnet-to-aks |
 | Migrate AKS node pools to Azure Container Linux | https://learn.microsoft.com/en-us/azure/aks/migrate-nodes-azure-container-linux |
 | Migrate from open source Istio to AKS Istio add-on using canary strategy | https://learn.microsoft.com/en-us/azure/aks/migration-from-open-source-istio-to-addon |
 | Select MIG partition layouts for AKS GPU workloads | https://learn.microsoft.com/en-us/azure/aks/multi-instance-gpu-overview |
@@ -262,6 +260,7 @@ This skill requires **network access** to fetch documentation content:
 | Align AKS Windows node image with CIS benchmark | https://learn.microsoft.com/en-us/azure/aks/cis-windows |
 | Configure secure AKS access to Azure Container Registry | https://learn.microsoft.com/en-us/azure/aks/cluster-container-registry-integration |
 | Understand access and identity scenarios in AKS | https://learn.microsoft.com/en-us/azure/aks/concepts-identity |
+| Secure confidential inferencing on AKS with TEEs | https://learn.microsoft.com/en-us/azure/aks/confidential-inferencing-overview |
 | Restrict kubeconfig access using Azure RBAC in AKS | https://learn.microsoft.com/en-us/azure/aks/control-kubeconfig-access |
 | Configure identity-based access to Key Vault via AKS CSI driver | https://learn.microsoft.com/en-us/azure/aks/csi-secrets-store-identity-access |
 | Enable cluster-level FIPS mode for Azure AKS | https://learn.microsoft.com/en-us/azure/aks/enable-fips-cluster |
@@ -314,7 +313,6 @@ This skill requires **network access** to fetch documentation content:
 | Update AKS custom roles for external-node certificate bootstrap | https://learn.microsoft.com/en-us/azure/aks/update-custom-roles-external-node-certificate-bootstrap |
 | Use Microsoft Entra pod-managed identities in AKS | https://learn.microsoft.com/en-us/azure/aks/use-azure-ad-pod-identity |
 | Secure AKS clusters using Azure Policy add-on | https://learn.microsoft.com/en-us/azure/aks/use-azure-policy |
-| Run secure workloads with Confidential GPUs on AKS | https://learn.microsoft.com/en-us/azure/aks/use-confidential-gpus |
 | Enable GMSA for Windows nodes in AKS clusters | https://learn.microsoft.com/en-us/azure/aks/use-group-managed-service-accounts |
 | Secure AKS pod traffic with network policies | https://learn.microsoft.com/en-us/azure/aks/use-network-policies |
 | Configure OIDC issuer for secure AKS authentication | https://learn.microsoft.com/en-us/azure/aks/use-oidc-issuer |
@@ -323,6 +321,6 @@ This skill requires **network access** to fetch documentation content:
 | Enable user-assigned managed identity for AKS clusters | https://learn.microsoft.com/en-us/azure/aks/user-assigned-managed-identity |
 | Configure cross-tenant workload identity for AKS | https://learn.microsoft.com/en-us/azure/aks/workload-identity-cross-tenant |
 | Multi-cluster identity binding management | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-fleet-identity-binding |
-| Assign Azure RBAC roles for Kubernetes Fleet Manager | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-rbac |
+| Use Azure RBAC roles for Kubernetes Fleet Manager | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/concepts-rbac |
 | Configure and distribute AKS identity bindings with Fleet profiles | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/howto-identity-binding-profiles |
 | Use managed identities securely with Azure Kubernetes Fleet Manager | https://learn.microsoft.com/en-us/azure/kubernetes-fleet/use-managed-identity |

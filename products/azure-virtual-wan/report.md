@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-27'
 category_descriptions:
   limits-quotas: 'Limits and design guidance for Virtual WAN: P2S client pool sizing,
     hub routing/throughput caps, and using Private Link endpoints within scale and
@@ -8,8 +8,8 @@ category_descriptions:
     and global transit; using routing intent, static routes, BGP, firewalls/NVAs,
     SD-WAN, and ExpressRoute for secure, complex network patterns.
   configuration: Configuring Virtual WAN hubs, routing, BGP/NVA integration, P2S VPN
-    (certs, Entra ID, IPsec, client profiles), Azure Firewall/NGFW, and monitoring/maintenance
-    settings.
+    (certs, Entra ID, IPsec, client profiles), Azure Firewall/NGFW, maintenance, metrics,
+    and Intune VPN profiles.
   decision-making: 'Guidance on planning Virtual WAN changes: migrating Linux/P2S
     VPN clients, switching to Microsoft Entra apps, upgrading Basic→Standard VWAN,
     and choosing partners/hub locations.'
@@ -51,8 +51,8 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 139
+- **Updated Pages**: 2
+- **Unchanged**: 137
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-virtual-wan/azure-virtual-wan.csv`
 
@@ -72,6 +72,13 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | *(Unclassified)* | 44 | 31.7% |
 
 ## Changes
+
+### Updated Pages
+
+- [Azure VPN Client versions](https://learn.microsoft.com/en-us/azure/virtual-wan/azure-vpn-client-versions)
+  - Updated: 2026-07-01T23:48:00.000Z → 2026-12-16T23:17:00.000Z
+- [About gateway root certificate migration](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-about-gateway-certificate-migration)
+  - Updated: 2026-06-11T22:20:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 
@@ -98,7 +105,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Configure P2S - manually registered](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-point-to-site-azure-ad) | configuration | 0.72 | This page is a detailed, product-specific configuration guide for setting up Microsoft Entra ID authentication with Virtual WAN point-to-site VPN using a manually registered Azure VPN Client app ID. It includes precise settings (Audience values, app registration details, protocol requirements like OpenVPN-only), and step-by-step configuration parameters that are unique to this scenario, which qualify as expert configuration knowledge rather than generic tutorial content. |
 | [Deploy multiple third-party solutions in a Virtual WAN hub](https://learn.microsoft.com/en-us/azure/virtual-wan/deploy-multiple-network-virtual-appliance) | best-practices | 0.72 | The article provides product-specific guidance and considerations for deploying and routing traffic through multiple third-party network virtual appliances and SaaS solutions within a single Azure Virtual WAN hub. It focuses on how to structure routing, avoid conflicts, and correctly chain or separate appliances—knowledge that is specific to Azure Virtual WAN behavior and not just generic networking concepts. This aligns best with the best-practices category, as it offers concrete deployment and routing recommendations rather than just conceptual overview. |
 | [IKEv2 - strongSwan](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-vpn-client-certificate-ike-linux) | integrations | 0.72 | The article provides product-specific integration details between Azure Virtual WAN User VPN (P2S, certificate auth, IKEv2) and an Ubuntu Linux strongSwan client. It includes exact strongSwan configuration parameters, connection profiles, and Azure-specific values (e.g., IKE/ESP proposals, auth methods, key types, and required settings) that are unique to this integration and not just generic VPN setup guidance. |
-| [About gateway root certificate migration](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-about-gateway-certificate-migration) | configuration | 0.70 | Describes Azure Virtual WAN P2S VPN gateway root certificate rotation behavior and its impact on client VPN profiles, including product-specific migration behavior and required client configuration/profile updates that are not generic VPN knowledge. |
+| [About gateway root certificate migration](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-about-gateway-certificate-migration) | configuration | 0.70 | The page describes Azure's specific process for rotating Virtual WAN VPN gateway root certificates and how this impacts point-to-site user VPN profiles. While the summary doesn't show tables, this is product-specific operational guidance with concrete behaviors and required client profile updates tied to Azure's managed certificate migration process, which is not generic knowledge. It fits best under configuration because it focuses on how gateway certificates and client profiles must be updated and managed during rotation. |
 | [About user groups and client address pools](https://learn.microsoft.com/en-us/azure/virtual-wan/user-groups-about) | configuration | 0.70 | The article describes how Virtual WAN P2S VPN gateway uses specific configuration parameters (user group definitions, IP address pools, matching rules based on identity/auth attributes) to assign addresses. These are concrete, product-specific settings and behaviors, fitting configuration with expert knowledge beyond generic VPN concepts. |
 | [About virtual hub routing](https://learn.microsoft.com/en-us/azure/virtual-wan/about-virtual-hub-routing) | limits-quotas | 0.70 | Describes virtual hub router capabilities including a specific aggregate throughput limit (50 Gbps) and scope of routing; numeric limit qualifies as expert quota information. |
 | [Application Gateway and backend pools](https://learn.microsoft.com/en-us/azure/virtual-wan/scenario-secured-hub-app-gateway) | architecture-patterns | 0.70 | Scenario for inspecting traffic between Application Gateway and backend pools using Azure Firewall in a secured hub; includes distinct design patterns. |
@@ -201,7 +208,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Any-to-any routing](https://learn.microsoft.com/en-us/azure/virtual-wan/quickstart-any-to-any-template) | 0.30 | ARM template quickstart; summary indicates a single deployment example, not a catalog of configuration options or limits. |
 | [Azure VPN Client](https://learn.microsoft.com/en-us/azure/virtual-wan/point-to-site-azure-vpn-client-certificate-linux) | 0.30 | Linux Azure VPN Client configuration article focused on step-by-step setup; aside from the retirement note (covered in the dedicated retirement page), it appears to be a procedural tutorial without detailed config matrices, limits, or troubleshooting mappings. |
 | [Azure VPN Client](https://learn.microsoft.com/en-us/azure/virtual-wan/vpn-client-certificate-windows) | 0.30 | Primarily a step-by-step client configuration tutorial for Windows Azure VPN Client with certificate auth; no clear indication of detailed config parameter tables, limits, or product-specific best-practice caveats beyond generic how-to steps. |
-| [Azure VPN Client versions](https://learn.microsoft.com/en-us/azure/virtual-wan/azure-vpn-client-versions) | 0.30 | Page lists Azure VPN Client versions and associated features, but not detailed limits, configuration parameters, error codes, or decision matrices; primarily a version history/reference rather than expert-only operational knowledge. |
 | [BGP dashboard](https://learn.microsoft.com/en-us/azure/virtual-wan/monitor-bgp-dashboard) | 0.30 | How-to for using the BGP dashboard to view peers and routes; likely step-by-step UI usage without product-specific error codes, config tables, or numeric thresholds. |
 | [Connect a VNet to a virtual hub](https://learn.microsoft.com/en-us/azure/virtual-wan/howto-connect-vnet-hub) | 0.30 | Task-focused how-to for connecting a VNet to a Virtual WAN hub via portal/PowerShell. From the description it appears to be a step-by-step tutorial without detailed limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices. Lacks the specific numeric limits, RBAC role lists, or config option tables required for expert-knowledge classification. |
 | [Connection policy](https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-connection-policy) | 0.30 | The summary indicates a how-to for using Virtual WAN connection policy and notes preview/SLA status, but does not clearly show specific limits, configuration parameter tables, error codes, or decision matrices. Without evidence of detailed numeric limits, config tables, or troubleshooting mappings, it does not meet the expert-knowledge criteria for any sub-skill type. |
@@ -214,6 +220,7 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | [Certificate authentication](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-point-to-site-portal) | 0.25 | User VPN tutorial; summary shows basic how-to steps, not detailed configuration option tables or product-specific gotchas. |
 | [About ExpressRoute in Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-expressroute-about) | 0.20 | Page appears to be a conceptual overview of using ExpressRoute with Azure Virtual WAN, without clear evidence of numeric limits, detailed configuration parameter tables, error-code-based troubleshooting, or decision matrices. Based on the summary, it primarily explains what ExpressRoute connections in Virtual WAN are and points to a tutorial, so it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Azure Monitor Insights](https://learn.microsoft.com/en-us/azure/virtual-wan/azure-monitor-insights) | 0.20 | Describes Azure Monitor Insights view for Virtual WAN and its topology map; summary suggests UI overview rather than detailed configuration parameters, limits, or troubleshooting mappings. |
+| [Azure VPN Client versions](https://learn.microsoft.com/en-us/azure/virtual-wan/azure-vpn-client-versions) | 0.20 | Likely a version/features listing without specific limits, configuration parameters, or decision matrices; more of a reference/version history than expert operational details as defined by the sub-skill types. |
 | [Configure a site-to-site connection](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-site-to-site-portal) | 0.20 | Step-by-step tutorial for site-to-site VPN; summary does not mention detailed configuration parameter tables or limits. |
 | [Configure an ExpressRoute connection](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-expressroute-portal) | 0.20 | ExpressRoute association tutorial; summary is procedural without expert-level limits, quotas, or config matrices. |
 | [Monitor Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/monitor-virtual-wan) | 0.20 | General guidance on monitoring Virtual WAN with Azure Monitor; appears to be conceptual/how-to without detailed error codes, config tables, or numeric limits. |

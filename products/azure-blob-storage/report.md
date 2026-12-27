@@ -49,8 +49,8 @@ confusable_not_for: Not for Azure Files (use azure-files), Azure Queue Storage (
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 441
+- **Updated Pages**: 0
+- **Unchanged**: 442
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-blob-storage/azure-blob-storage.csv`
 
@@ -69,11 +69,6 @@ confusable_not_for: Not for Azure Files (use azure-files), Azure Queue Storage (
 | *(Unclassified)* | 108 | 24.4% |
 
 ## Changes
-
-### Updated Pages
-
-- [Use with other Azure services](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-integrate-with-services-tutorials)
-  - Updated: 2024-11-18T08:00:00.000Z → 2026-12-16T18:12:00.000Z
 
 ## Classified Pages
 

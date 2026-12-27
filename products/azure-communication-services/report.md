@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure AI Bot Service (use azure-bot-service), Azure 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 196
-- **Unchanged**: 326
+- **Updated Pages**: 0
+- **Unchanged**: 522
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-communication-services/azure-communication-services.csv`
 
@@ -70,50 +70,6 @@ confusable_not_for: Not for Azure AI Bot Service (use azure-bot-service), Azure 
 | *(Unclassified)* | 133 | 25.5% |
 
 ## Changes
-
-### Updated Pages
-
-- [Use UI components for chat](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/ui-library/get-started-chat-ui-library)
-  - Updated: 2025-04-03T22:05:00.000Z → 2026-09-23T17:12:00.000Z
-- [Add file sharing in chat](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/file-sharing-tutorial-acs-chat)
-  - Updated: 2025-04-03T22:05:00.000Z → 2026-09-23T17:12:00.000Z
-- [Add inline image support in Teams interop chat](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/inline-image-tutorial-interop-chat)
-  - Updated: 2025-04-03T22:05:00.000Z → 2026-09-23T17:12:00.000Z
-- [Enable inline image interop in your chat app](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/chat-interop/meeting-interop-features-inline-image)
-  - Updated: 2024-05-14T17:04:00.000Z → 2026-09-23T17:12:00.000Z
-- [Enable file attachment interop in your chat app](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/chat-interop/meeting-interop-features-file-attachment)
-  - Updated: 2024-05-14T17:04:00.000Z → 2026-09-23T17:12:00.000Z
-- [Enable push notifications in your chat app](https://learn.microsoft.com/en-us/azure/communication-services/tutorials/add-chat-push-notifications)
-  - Updated: 2025-04-03T22:05:00.000Z → 2026-09-23T17:12:00.000Z
-- [Integrate an OpenAI bot with chat](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/chat/openai-chat-bot-integration)
-  - Updated: 2025-05-09T11:15:00.000Z → 2026-09-28T22:12:00.000Z
-- [Create an email resource](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/create-email-communication-resource)
-  - Updated: 2025-04-17T05:15:00.000Z → 2026-09-23T17:12:00.000Z
-- [Prepare an email resource](https://learn.microsoft.com/en-us/azure/communication-services/concepts/email/prepare-email-communication-resource)
-  - Updated: 2024-04-16T22:07:00.000Z → 2026-09-23T17:12:00.000Z
-- [Get a free Azure managed domain](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/add-azure-managed-domains)
-  - Updated: 2025-04-17T05:15:00.000Z → 2026-09-23T17:12:00.000Z
-- [Add a custom domain](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/add-custom-verified-domains)
-  - Updated: 2025-04-17T05:15:00.000Z → 2026-09-23T17:12:00.000Z
-- [Troubleshooting domain configuration issues](https://learn.microsoft.com/en-us/azure/communication-services/concepts/email/email-domain-configuration-troubleshooting)
-  - Updated: 2024-04-18T05:43:00.000Z → 2026-09-23T17:12:00.000Z
-- [Add multiple sender addresses](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/add-multiple-senders)
-  - Updated: 2024-05-22T22:11:00.000Z → 2026-09-23T17:12:00.000Z
-- [Add multiple sender addresses with Management SDKs](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/add-multiple-senders-mgmt-sdks)
-  - Updated: 2025-04-17T05:15:00.000Z → 2026-09-23T17:12:00.000Z
-- [Automate email resource management](https://learn.microsoft.com/en-us/azure/communication-services/samples/email-resource-management)
-  - Updated: 2025-04-17T05:15:00.000Z → 2026-09-23T17:12:00.000Z
-- [Manually poll for email status](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/send-email-advanced/manually-poll-for-email-status)
-  - Updated: 2025-04-17T05:15:00.000Z → 2026-09-23T17:12:00.000Z
-- [Set up SMTP authentication](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/send-email-smtp/smtp-authentication)
-  - Updated: 2025-05-08T17:04:00.000Z → 2026-09-23T17:12:00.000Z
-- [Send email using SMTP](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/send-email-smtp/send-email-smtp)
-  - Updated: 2025-04-17T05:15:00.000Z → 2026-09-23T17:12:00.000Z
-- [Inline attachments](https://learn.microsoft.com/en-us/azure/communication-services/concepts/email/email-attachment-inline)
-  - Updated: 2026-09-23T17:12:00.000Z → 2026-11-26T06:13:00.000Z
-- [Send email with attachments](https://learn.microsoft.com/en-us/azure/communication-services/quickstarts/email/send-email-advanced/send-email-with-attachments)
-  - Updated: 2024-06-05T17:07:00.000Z → 2026-09-23T17:12:00.000Z
-- *...and 176 more*
 
 ## Classified Pages
 

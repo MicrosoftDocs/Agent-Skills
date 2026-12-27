@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-27'
 category_descriptions:
   configuration: 'Designing, assigning, and managing Azure Policy and Machine Configuration:
     JSON structures, effects, guest config packages, inventory, compliance, remediation,
@@ -14,8 +14,8 @@ category_descriptions:
     Machine/Guest Configuration, including PSDSC behavior changes, impact evaluation,
     and safe rollout strategies.
   troubleshooting: Diagnosing and fixing Azure Policy and Machine Configuration issues,
-    including non-compliance causes, Windows agent problems, deployment failures,
-    and common SDK/error codes.
+    including Linux/Windows agent problems, non-compliance causes, and common policy/SDK
+    error troubleshooting.
   decision-making: Guidance on planning migrations from DSC/Automanage to Machine
     Configuration/Azure Policy and choosing recommended policy definitions for managing
     and securing VMs.
@@ -29,15 +29,15 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Policy development including troubleshooting,
   best practices, decision making, architecture & design patterns, security, configuration,
   integrations & coding patterns, and deployment. Use when authoring JSON policies,
-  using deployIfNotExists, Machine Configuration, Kubernetes/Gatekeeper, or Resource
-  Graph, and other Azure Policy related development tasks. Not for Azure Blueprints
-  (use azure-blueprints), Azure Role-based access control (use azure-rbac), Azure
-  Resource Manager (use azure-resource-manager), Azure Security (use azure-security).
-use_when: Use when authoring JSON policies, using deployIfNotExists, Machine Configuration,
-  Kubernetes/Gatekeeper, or Resource Graph, and other Azure Policy related development
+  Machine Config, deployIfNotExists, Terraform/ARM assignments, or Gatekeeper/Kubernetes,
+  and other Azure Policy related development tasks. Not for Azure Blueprints (use
+  azure-blueprints), Azure Resource Manager (use azure-resource-manager), Azure Role-based
+  access control (use azure-rbac), Azure Security (use azure-security).
+use_when: Use when authoring JSON policies, Machine Config, deployIfNotExists, Terraform/ARM
+  assignments, or Gatekeeper/Kubernetes, and other Azure Policy related development
   tasks.
-confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Role-based
-  access control (use azure-rbac), Azure Resource Manager (use azure-resource-manager),
+confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Resource
+  Manager (use azure-resource-manager), Azure Role-based access control (use azure-rbac),
   Azure Security (use azure-security).
 ---
 # Azure Policy Crawl Report
@@ -52,8 +52,8 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Role-
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 226
+- **Updated Pages**: 2
+- **Unchanged**: 224
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-policy/azure-policy.csv`
 
@@ -63,15 +63,22 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Role-
 |------|-------|------------|
 | architecture-patterns | 1 | 0.4% |
 | best-practices | 4 | 1.8% |
-| configuration | 42 | 18.6% |
+| configuration | 41 | 18.1% |
 | decision-making | 4 | 1.8% |
 | deployment | 8 | 3.5% |
 | integrations | 26 | 11.5% |
 | security | 106 | 46.9% |
-| troubleshooting | 4 | 1.8% |
+| troubleshooting | 5 | 2.2% |
 | *(Unclassified)* | 31 | 13.7% |
 
 ## Changes
+
+### Updated Pages
+
+- [Overview](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/)
+  - Updated: 2026-09-30T22:11:00.000Z → 2026-12-22T06:13:00.000Z
+- [Linux agent release notes](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/linux)
+  - Updated: 2026-10-29T05:12:00.000Z → 2026-12-22T06:13:00.000Z
 
 ## Classified Pages
 
@@ -179,7 +186,7 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Role-
 | [IRS 1075 September 2016](https://learn.microsoft.com/en-us/azure/governance/policy/samples/irs-1075-sept2016) | security | 0.70 | IRS 1075 control mappings to Azure Policy initiatives; product-specific security/compliance configuration. |
 | [IRS 1075 September 2016](https://learn.microsoft.com/en-us/azure/governance/policy/samples/irs-1075-sept2016) | security | 0.70 | IRS 1075 control mappings to Azure Policy initiatives; product-specific security/compliance configuration. |
 | [Initiative structure](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/initiative-definition-structure) | configuration | 0.70 | Describes JSON elements of initiative definitions with examples; product-specific configuration schema. |
-| [Linux agent release notes](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/linux) | configuration | 0.70 | Linux agent release notes contain version-specific configuration behavior, flags, and fixes unique to the Azure machine configuration Linux extension; these are expert, time-sensitive details that map best to configuration. |
+| [Linux agent release notes](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/linux) | troubleshooting | 0.70 | Linux agent release notes pages typically include version-specific issues, fixes, and FAQs with concrete error messages, behaviors, and resolutions unique to the agent. This matches the troubleshooting pattern (symptom/issue → cause/version → fix or workaround) and constitutes product-specific expert knowledge not captured in general training. |
 | [Microsoft Cloud for Sovereignty Confidential](https://learn.microsoft.com/en-us/azure/governance/policy/samples/mcfs-baseline-confidential) | security | 0.70 | Microsoft Cloud for Sovereignty baseline control mappings to Azure Policy; specialized security/compliance configuration. |
 | [Microsoft Cloud for Sovereignty Confidential](https://learn.microsoft.com/en-us/azure/governance/policy/samples/mcfs-baseline-confidential) | security | 0.70 | Microsoft Cloud for Sovereignty baseline control mappings to Azure Policy; specialized security/compliance configuration. |
 | [Microsoft Cloud for Sovereignty Global](https://learn.microsoft.com/en-us/azure/governance/policy/samples/mcfs-baseline-global) | security | 0.70 | Similar control-to-policy mapping for global sovereignty baseline, providing expert security/compliance configuration data. |
@@ -287,7 +294,7 @@ confusable_not_for: Not for Azure Blueprints (use azure-blueprints), Azure Role-
 | [Compliance states](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/compliance-states) | 0.30 | Explains compliance states conceptually; no detailed configuration or numeric data indicated. |
 | [Deny action](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deny-action) | 0.30 | Describes the denyAction effect conceptually (currently only DELETE supported) but does not indicate detailed configuration parameters, limits, or troubleshooting mappings; primarily conceptual behavior of a single effect. |
 | [Index](https://learn.microsoft.com/en-us/azure/governance/policy/samples/) | 0.30 | Index/navigation page listing other documentation; no detailed limits, configs, or error mappings itself. |
-| [Overview](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/) | 0.30 | High-level overview page that primarily links to platform-specific release notes; no indication of concrete limits, configuration tables, error codes, or other structured expert details. |
+| [Overview](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/) | 0.30 | High-level overview page that links to platform-specific release notes; the summary does not indicate presence of specific limits, configuration parameters, error codes, or decision matrices. Likely navigation/overview rather than detailed expert guidance. |
 | [Policy rule](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/definition-structure-policy-rule) | 0.30 | Appears to be a conceptual explanation of Azure Policy rule structure (if/then, logical operators, effects) without specific limits, configuration tables, or product-unique error/diagnostic details. |
 | [Scope](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/scope) | 0.30 | Conceptual explanation of scope; no detailed config parameters or numeric thresholds. |
 | [Security baselines overview](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/assign-security-baselines/overview-page) | 0.30 | High-level overview of security baselines; summary suggests conceptual description without detailed settings or parameters. |

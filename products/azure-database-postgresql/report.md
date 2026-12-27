@@ -1,47 +1,46 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   best-practices: 'Performance, tuning, and migration best practices for Azure PostgreSQL:
     query/store tuning, pooling, extensions (pgvector, AGE), bulk load, replicas,
     stats, bloat removal, and Oracle-to-PostgreSQL conversion.'
-  configuration: 'Configuring Azure PostgreSQL servers: maintenance, HA, networking,
-    logging/metrics, tuning parameters, extensions, VS Code tooling, replication,
-    virtual endpoints, and CLI-based monitoring.'
-  integrations: Patterns and code for integrating Azure PostgreSQL with AI/ML (Language,
-    AML, LangChain, Foundry, MCP), vector search (pgvector, DiskANN), SDK automation,
-    Data Factory, CLI, and VS Code/Copilot tools.
+  configuration: 'Configuring Azure PostgreSQL servers: maintenance, networking, HA,
+    logging/metrics, tuning/parameters, extensions, VS Code tools, PgBouncer, replication,
+    WAL, virtual endpoints, and CLI-based management.'
+  integrations: Integrating Azure PostgreSQL with AI/ML and vector search, SDKs (.NET/Java/Python),
+    VS Code/Copilot, Data Factory, storage, automation, and migration tools like pg_dump/pg_restore.
   security: 'Securing Azure PostgreSQL: auth (Entra, SCRAM, RBAC, roles), managed
     identities, firewall/Private Link/VNet, TLS and certs, encryption/keys, audit,
     policy, Defender, and migration permissions.'
   architecture-patterns: 'Architectures and patterns for PostgreSQL on Azure: microservices,
     multitenancy, sharding, table design, caching with Redis, and using OpenAI for
     recommendations and semantic search.'
-  limits-quotas: 'Limits, quotas, and performance constraints for Azure PostgreSQL
-    Flexible Server: backup/restore behavior, storage tiers, elastic cluster/client
-    limits, migration service and Oracle-to-PostgreSQL conversion limits.'
-  decision-making: Guidance on sizing and scaling compute/storage, choosing hosting
-    and PostgreSQL versions, planning upgrades, using extended support, and managing
-    read replicas and migrations.
+  limits-quotas: 'Limits, quotas, and performance caps for PostgreSQL Flexible Server:
+    backup/restore behavior, storage tiers (SSD/Ultra), elastic cluster limits, migration
+    constraints, and how to request increases.'
+  decision-making: Guidance on sizing compute and storage, scaling, choosing hosting
+    options, managing read replicas, and planning/versioning PostgreSQL upgrades on
+    Azure Flexible Server.
   deployment: Guides for deploying and migrating PostgreSQL to Azure flexible server
     (from Aurora, RDS, on-prem/VM, Oracle), configuring private endpoints, and point-in-time
     restore.
   troubleshooting: 'Diagnosing and fixing PostgreSQL issues on Azure: connectivity/TLS,
-    HA and replicas, performance (CPU, IOPS, memory, slow queries, autovacuum), migrations,
-    extensions, CLI, and troubleshooting guides.'
+    HA and replicas, performance (CPU/IOPS/memory/queries), autovacuum/wraparound,
+    migrations, extensions, and CLI/deployment errors'
 skill_description: Expert knowledge for Azure Database for PostgreSQL development
   including troubleshooting, best practices, decision making, architecture & design
   patterns, limits & quotas, security, configuration, integrations & coding patterns,
-  and deployment. Use when using Flexible Server, pgvector/AGE, Entra auth & Private
-  Link, replicas, or Oracle migration, and other Azure Database for PostgreSQL related
-  development tasks. Not for Azure SQL Database (use azure-sql-database), Azure SQL
-  Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines
-  (use azure-sql-virtual-machines), Azure Cosmos DB (use azure-cosmos-db).
-use_when: Use when using Flexible Server, pgvector/AGE, Entra auth & Private Link,
-  replicas, or Oracle migration, and other Azure Database for PostgreSQL related development
+  and deployment. Use when using Flexible Server, read replicas, pgvector/AGE, Private
+  Link/VNet, or Azure-integrated auth, and other Azure Database for PostgreSQL related
+  development tasks. Not for Azure Database for MySQL (use azure-database-mysql),
+  Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance),
+  SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
+use_when: Use when using Flexible Server, read replicas, pgvector/AGE, Private Link/VNet,
+  or Azure-integrated auth, and other Azure Database for PostgreSQL related development
   tasks.
-confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure SQL
-  Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines
-  (use azure-sql-virtual-machines), Azure Cosmos DB (use azure-cosmos-db).
+confusable_not_for: Not for Azure Database for MySQL (use azure-database-mysql), Azure
+  SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance),
+  SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
 ---
 # Azure Database for PostgreSQL Crawl Report
 
@@ -54,8 +53,8 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 - **Unclassified**: 131
 
 ### Incremental Update
-- **New Pages**: 3
-- **Updated Pages**: 5
+- **New Pages**: 0
+- **Updated Pages**: 8
 - **Unchanged**: 364
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-database-postgresql/azure-database-postgresql.csv`
@@ -77,38 +76,38 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 
 ## Changes
 
-### New Pages
-
-- [Use Azure API Management with azure_ai](https://learn.microsoft.com/en-us/azure/postgresql/azure-ai/generative-ai-api-management)
-- [Configure change data capture](https://learn.microsoft.com/en-us/azure/postgresql/elastic-clusters/how-to-change-data-capture)
-- [Data migration network connectivity](https://learn.microsoft.com/en-us/azure/postgresql/migrate/oracle-data-migration/migrate-data-network-connectivity)
-
 ### Updated Pages
 
-- [Release notes](https://learn.microsoft.com/en-us/azure/postgresql/release-notes/release-notes)
-  - Updated: 2026-12-09T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-- [Premium SSD](https://learn.microsoft.com/en-us/azure/postgresql/compute-storage/concepts-storage-premium-ssd)
-  - Updated: 2026-07-08T08:00:00.000Z → 2026-12-16T18:13:00.000Z
-- [Ultra Disk](https://learn.microsoft.com/en-us/azure/postgresql/compute-storage/concepts-storage-ultra-disk)
-  - Updated: 2026-09-16T22:10:00.000Z → 2026-12-16T18:13:00.000Z
-- [Major version upgrade](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/concepts-major-version-upgrade)
-  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-- [Supported versions](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/concepts-supported-versions)
-  - Updated: 2026-12-09T23:08:00.000Z → 2026-12-15T23:05:00.000Z
+- [Configure extension](https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-configure-azure-storage-extension)
+  - Updated: 2026-07-13T22:15:00.000Z → 2026-12-24T23:05:00.000Z
+- [Quickstart examples](https://learn.microsoft.com/en-us/azure/postgresql/extensions/quickstart-azure-storage-extension)
+  - Updated: 2026-07-13T22:15:00.000Z → 2026-12-23T08:00:00.000Z
+- [Troubleshoot errors](https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-azure-storage-extension)
+  - Updated: 2026-08-26T17:50:00.000Z → 2026-12-24T18:06:00.000Z
+- [Reference](https://learn.microsoft.com/en-us/azure/postgresql/extensions/reference-azure-storage-extension)
+  - Updated: 2026-07-13T22:15:00.000Z → 2026-12-23T08:00:00.000Z
+- [Limits](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/concepts-limits)
+  - Updated: 2026-07-10T11:04:00.000Z → 2026-11-02T08:00:00.000Z
+- [Scaling resources](https://learn.microsoft.com/en-us/azure/postgresql/scale/concepts-scaling-resources)
+  - Updated: 2026-07-16T06:04:00.000Z → 2026-12-23T12:04:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/postgresql/backup-restore/concepts-business-continuity)
+  - Updated: 2026-09-15T08:00:00.000Z → 2026-11-02T08:00:00.000Z
+- [Networking with private access (virtual network Integration)](https://learn.microsoft.com/en-us/azure/postgresql/network/concepts-networking-private)
+  - Updated: 2026-07-16T06:04:00.000Z → 2026-12-23T12:04:00.000Z
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
+| [Limits](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/concepts-limits) | limits-quotas | 0.95 | A dedicated limits article for Azure Database for PostgreSQL Flexible Server. These pages typically list exact numeric limits (connections, storage sizes, IOPS, etc.) and functional constraints per tier, which are expert, product-specific values that LLMs don’t reliably know from training. |
 | [Settings](https://learn.microsoft.com/en-us/azure/postgresql/development/vs-code-extension/reference/settings) | configuration | 0.95 | Explicitly a settings reference for the PostgreSQL VS Code extension, listing 51 contributed settings from package.json. This matches the configuration sub-skill: detailed setting names, likely default values and allowed options that are product-specific expert knowledge. |
 | [Troubleshoot errors](https://learn.microsoft.com/en-us/azure/postgresql/migrate/migration-service/troubleshoot-error-codes) | troubleshooting | 0.95 | Explicit catalog of error codes, messages, and descriptions for premigration validation; directly matches troubleshooting criteria (error code → meaning → guidance). |
+| [Troubleshoot errors](https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-azure-storage-extension) | troubleshooting | 0.92 | Explicitly a troubleshooting guide: organized around specific error messages (prefixed with `azure_storage:`), likely mapping symptoms to causes and resolutions. Contains product-specific error formats and guidance that an LLM wouldn’t know from training. |
 | [Canceling statement due to conflict with recovery](https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-canceling-statement-due-to-conflict-with-recovery) | troubleshooting | 0.90 | Explicit troubleshooting article for a specific error message on read replicas, likely mapping symptom to causes and resolutions; this is product-specific troubleshooting guidance. |
 | [Copilot tools](https://learn.microsoft.com/en-us/azure/postgresql/development/vs-code-extension/reference/copilot-tools) | integrations | 0.90 | Lists language model tools registered for GitHub Copilot, including tool names and behaviors defined in package.json. These are integration-specific tool definitions and parameters unique to this extension, fitting the integrations sub-skill. |
-| [Limits](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/concepts-limits) | limits-quotas | 0.90 | Explicitly a limits article; these pages contain numeric caps (connections, storage, IOPS, etc.) and tier-specific tables, which are classic expert-only limits and quotas. |
 | [Query Tuning / Planner Cost Constants](https://learn.microsoft.com/en-us/azure/postgresql/parameters/parameters-query-tuning-planner-cost-constants) | configuration | 0.90 | Page explains how effective_cache_size default is computed based on compute product and how to adjust it when changing products; this is detailed configuration behavior specific to Azure PostgreSQL flexible server. |
 | [Replication / Sending Servers](https://learn.microsoft.com/en-us/azure/postgresql/parameters/parameters-replication-sending-servers) | configuration | 0.90 | Provides specific default value for max_replication_slots (10) and concrete guidance on required minimum (4) for HA and how to calculate needed slots for replicas and logical slots; this is detailed configuration guidance with numeric thresholds. |
 | [Restore a deleted server](https://learn.microsoft.com/en-us/azure/postgresql/backup-restore/how-to-restore-deleted-server) | limits-quotas | 0.90 | Explicitly states backups for deleted servers are retained for five days and can only be restored from the original subscription; these are precise service limits and constraints. |
-| [Troubleshoot errors](https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-azure-storage-extension) | troubleshooting | 0.90 | Page lists specific Azure Storage extension error messages, their causes (for example, missing data plane roles like Storage Blob Data Contributor), and resolution steps for Azure Database for PostgreSQL flexible server. This is product-specific symptom → cause → solution guidance with concrete role names and conditions. |
 | [Write-Ahead Log / Checkpoints](https://learn.microsoft.com/en-us/azure/postgresql/parameters/parameters-write-ahead-log-checkpoints) | configuration | 0.90 | Explains how max_wal_size default is computed based on compute product and how to adjust it when disk size changes; this is detailed, product-specific configuration behavior with numeric guidance. |
 | [Configure storage autogrow](https://learn.microsoft.com/en-us/azure/postgresql/scale/how-to-auto-grow-storage) | limits-quotas | 0.86 | The article specifies exact numerical thresholds and conditions for when storage autogrow is triggered (for example, >1 TiB servers autogrow when free space is <10% or <64 GiB, and different percentage thresholds for <1 TiB). These are product-specific limits and behaviors that depend on precise values and conditions, matching the limits-quotas criteria. |
 | [Limitations](https://learn.microsoft.com/en-us/azure/postgresql/elastic-clusters/concepts-elastic-clusters-limitations) | limits-quotas | 0.86 | A limitations FAQ for elastic clusters is specifically about capacity and functional limits. For Azure database services these pages typically list concrete constraints (for example max nodes per cluster, max databases per server, storage caps, connection limits, feature restrictions unique to elastic clusters). Those product- and tier-specific limits are not generally known from training and match the limits-quotas criteria. |
@@ -167,7 +166,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Query Tuning / Other Planner Options](https://learn.microsoft.com/en-us/azure/postgresql/parameters/parameters-query-tuning-planner-options) | configuration | 0.80 | Other planner options parameter documentation provides concrete configuration names and values that control the query planner, which are detailed product-specific settings. |
 | [Query Tuning / Planner Method Configuration](https://learn.microsoft.com/en-us/azure/postgresql/parameters/parameters-query-tuning-planner-method-configuration) | configuration | 0.80 | Planner method configuration parameter documentation lists specific options enabling/disabling planner methods, with concrete parameter names and values. |
 | [Query store best practices](https://learn.microsoft.com/en-us/azure/postgresql/monitor/concepts-query-store-best-practices) | best-practices | 0.80 | Explicitly labeled best practices for Query Store; such content typically includes product-specific recommendations (e.g., configuration values, retention settings, workload considerations) that go beyond generic database advice. |
-| [Reference](https://learn.microsoft.com/en-us/azure/postgresql/extensions/reference-azure-storage-extension) | integrations | 0.80 | Function reference for Azure Storage extension lists functions, parameters, behaviors (for adding storage accounts, keys, etc.); this is a product-specific API/SDK-style reference with parameter semantics and constraints, fitting integrations. |
+| [Reference](https://learn.microsoft.com/en-us/azure/postgresql/extensions/reference-azure-storage-extension) | integrations | 0.80 | Function reference for the azure_storage extension, describing extension-specific functions, their parameters, and behaviors (for example, how storage accounts and keys are managed). This is product-specific API/SDK-like information for integrating PostgreSQL with Azure Storage, fitting the integrations & coding patterns category. |
 | [Reporting and Logging / What to Log](https://learn.microsoft.com/en-us/azure/postgresql/parameters/parameters-reporting-logging-what-log) | configuration | 0.80 | Reporting and logging/what to log parameter documentation lists specific logging-related parameters and their values, representing detailed configuration knowledge. |
 | [Reporting and Logging / When to Log](https://learn.microsoft.com/en-us/azure/postgresql/parameters/parameters-reporting-logging-when-log) | configuration | 0.80 | Reporting and logging/when to log parameter page provides concrete configuration options controlling logging timing, with parameter names and allowed values. |
 | [Reporting and Logging / Where to Log](https://learn.microsoft.com/en-us/azure/postgresql/parameters/parameters-reporting-logging-where-log) | configuration | 0.80 | Reporting and logging/where to log parameter documentation lists specific parameters that define log destinations, which are detailed configuration settings. |
@@ -189,6 +188,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Troubleshoot high temporary files](https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/troubleshoot-high-temporary-files) | troubleshooting | 0.80 | Explains how to diagnose high temp file utilization as a symptom of memory sizing mismatch (e.g., work_mem) and guides toward query plan or configuration fixes, which is specific symptom → cause → solution troubleshooting knowledge. |
 | [Ultra Disk](https://learn.microsoft.com/en-us/azure/postgresql/compute-storage/concepts-storage-ultra-disk) | limits-quotas | 0.80 | The Ultra Disk article describes configurable storage capacity, IOPS, and throughput for Azure Database for PostgreSQL flexible server. Such pages normally include exact numeric ranges, maximums, and constraints for these parameters per disk or tier, which are expert, product-specific limits and quotas rather than generic concepts. |
 | [Adaptive autovacuum](https://learn.microsoft.com/en-us/azure/postgresql/monitor/concepts-adaptive-autovacuum) | configuration | 0.78 | The article documents adaptive_autovacuum parameters specific to Azure Database for PostgreSQL Flexible Server, including parameter names, meanings, and likely default/allowed values. These are product-specific configuration options that an LLM wouldn't reliably know from training, fitting the configuration sub-skill definition. |
+| [Configure extension](https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-configure-azure-storage-extension) | configuration | 0.78 | Configuration article for the azure_storage extension with product-specific setup steps, parameters, and behaviors unique to Azure Database for PostgreSQL Flexible Server. While the summary is high-level, this type of page typically includes detailed configuration options (such as required roles, connection settings, and extension-specific parameters) that go beyond generic PostgreSQL knowledge. |
 | [Premium SSD](https://learn.microsoft.com/en-us/azure/postgresql/compute-storage/concepts-storage-premium-ssd) | limits-quotas | 0.78 | Premium SSD storage option articles for Azure Database for PostgreSQL flexible server typically document specific IOPS, throughput, and capacity limits per tier, along with performance characteristics and constraints. These are product- and SKU-specific numerical limits that an LLM wouldn't reliably know from training, fitting the limits-quotas category. |
 | [Set the value of one or more parameters](https://learn.microsoft.com/en-us/azure/postgresql/parameters/how-to-parameters-set-value) | configuration | 0.78 | Step-by-step instructions for setting one or more parameter values, likely including exact commands, parameter names, and constraints. This is core configuration skill. |
 | [Telemetry reference](https://learn.microsoft.com/en-us/azure/postgresql/troubleshoot/reference-troubleshooting-guides-telemetry) | troubleshooting | 0.78 | Provides a telemetry reference for the guides, explaining which telemetry sources back which charts and how missing telemetry manifests, which is product-specific diagnostic/telemetry troubleshooting knowledge. |
@@ -196,7 +196,6 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Write-Ahead Log / Settings](https://learn.microsoft.com/en-us/azure/postgresql/parameters/parameters-write-ahead-log-settings) | configuration | 0.78 | Page documents product-specific PostgreSQL WAL settings (for Azure Database for PostgreSQL flexible server), including how the wal_buffers default is computed based on selected compute product and the need to manually adjust it after changing compute. This is detailed configuration behavior unique to the Azure service, not generic PostgreSQL knowledge, and fits the configuration category (specific parameter names, default behavior, and guidance on adjusting values). |
 | [Application conversion best practices](https://learn.microsoft.com/en-us/azure/postgresql/migrate/oracle-conversions-application/app-conversions-best-practices) | best-practices | 0.75 | Explicitly labeled as best practices for the Oracle application conversion skill. These recommendations are product- and tool-specific, likely including concrete workflow guidance and gotchas unique to this conversion feature. |
 | [Application conversion limitations](https://learn.microsoft.com/en-us/azure/postgresql/migrate/oracle-conversions-application/app-conversions-limitations) | limits-quotas | 0.75 | Describes scope and limitations, unsupported objects, and constraints of the application conversion feature. This is expert knowledge about what the tool can and cannot handle, fitting the limits/quotas category of product-specific constraints. |
-| [Configure extension](https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-configure-azure-storage-extension) | configuration | 0.75 | Configuration article for the Azure Storage extension; likely includes extension-specific parameters (for storage accounts, keys, containers, roles) and possibly tables of options and defaults, which are product-specific configuration details. |
 | [Connect clients with TLS](https://learn.microsoft.com/en-us/azure/postgresql/security/security-tls-how-to-connect) | security | 0.75 | TLS connection configuration; includes connection string parameters, TLS modes, and product-specific requirements for secure connectivity. |
 | [Download PostgreSQL and upgrade logs](https://learn.microsoft.com/en-us/azure/postgresql/monitor/how-to-configure-server-logs) | configuration | 0.75 | Explains how to enable, list, and download logs, including default disabled state and log retention behavior; this is product-specific logging configuration. |
 | [Drop extensions](https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-drop-extensions) | configuration | 0.75 | Describes how to drop extensions with Azure-specific constraints (such as allowlisting requirements); contains operational configuration steps for managing extensions. |
@@ -274,6 +273,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Scalable vector indexing using pg_diskann](https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgdiskann) | integrations | 0.70 | Describes enabling pg_diskann and using DiskANN for vector indexing/search; likely contains extension-specific SQL, configuration options, and Azure-specific enablement steps that qualify as integration patterns. |
 | [Scale a server](https://learn.microsoft.com/en-us/azure/postgresql/samples/sample-scale-server-up-or-down) | configuration | 0.70 | CLI script shows how to query metrics and scale compute/storage, including constraint that storage can only be scaled up; these are product-specific scaling configuration behaviors. |
 | [Scale storage performance](https://learn.microsoft.com/en-us/azure/postgresql/scale/how-to-scale-storage-performance) | limits-quotas | 0.70 | Scaling storage performance for Premium SSD and SSD v2 generally involves specific IOPS/throughput ranges tied to disk size and performance tiers. Such numeric performance limits and tier mappings are product-specific limits/quotas beyond generic knowledge. |
+| [Scaling resources](https://learn.microsoft.com/en-us/azure/postgresql/scale/concepts-scaling-resources) | decision-making | 0.70 | A scaling concepts page for a specific managed database service typically includes concrete guidance on when to use vertical vs. horizontal scaling, trade-offs between compute tiers, and possibly thresholds or resource characteristics that influence those decisions. This is product-specific decision guidance rather than generic scaling theory, so it fits the decision-making sub-skill. |
 | [Schedule maintenance](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/how-to-configure-scheduled-maintenance) | configuration | 0.70 | Describes scheduled maintenance options and notification settings; such pages typically list specific configuration parameters and allowed values for maintenance scheduling, which are product-specific. |
 | [Schema conversion best practices](https://learn.microsoft.com/en-us/azure/postgresql/migrate/oracle-conversions-schema/schema-conversions-best-practices) | best-practices | 0.70 | Explicitly a best-practices article for Oracle to Azure PostgreSQL schema conversion, likely containing product-specific recommendations, planning and validation guidance, and gotchas unique to this conversion tooling. |
 | [Script activity](https://learn.microsoft.com/en-us/azure/postgresql/integration/how-to-data-factory-script-activity-azure) | integrations | 0.70 | Shows how to configure script activity to execute PostgreSQL DML/DDL through the connector, including product-specific integration behavior and patterns. |
@@ -312,7 +312,6 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Query store](https://learn.microsoft.com/en-us/azure/postgresql/monitor/concepts-query-store) | troubleshooting | 0.65 | Query Store documentation for Azure Database for PostgreSQL flexible server typically includes product-specific catalog views, configuration parameters, and workflows to identify problematic queries, which are used for performance troubleshooting. |
 | [Query store usage scenarios](https://learn.microsoft.com/en-us/azure/postgresql/monitor/concepts-query-store-scenarios) | best-practices | 0.65 | Usage scenarios for Query Store are concrete, product-specific patterns for maintaining predictable performance, giving actionable guidance on when and how to use Query Store in specific workloads. |
 | [Restore a server](https://learn.microsoft.com/en-us/azure/postgresql/samples/sample-point-in-time-restore) | deployment | 0.65 | CLI script for point-in-time restore is a production operation with product-specific constraints and parameters, fitting deployment/operations patterns. |
-| [Scaling resources](https://learn.microsoft.com/en-us/azure/postgresql/scale/concepts-scaling-resources) | decision-making | 0.65 | Concepts article on scaling resources likely details vertical vs horizontal scaling options, tiers, and constraints; this helps decide how to scale with product-specific capabilities and trade-offs. |
 | [Secure connectivity with SSL and TLS](https://learn.microsoft.com/en-us/azure/postgresql/security/security-tls) | security | 0.65 | TLS article for this service typically includes allowed TLS versions, enforcement behavior, and possibly server parameters; these are product-specific security settings and requirements. |
 | [Supported versions](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/concepts-supported-versions) | decision-making | 0.65 | The page lists exactly which PostgreSQL major (and likely minor) versions are supported on Azure Database for PostgreSQL flexible server. These support matrices are Azure-specific and change over time, representing expert knowledge needed to decide which version to deploy or upgrade to. |
 | [Table types](https://learn.microsoft.com/en-us/azure/postgresql/elastic-clusters/concepts-elastic-clusters-table-types) | architecture-patterns | 0.65 | Describes five specific table types in elastic clusters, how data is stored on nodes, and their purposes; these table-type patterns are unique to the Citus/elastic cluster architecture and guide design choices. |
@@ -369,7 +368,6 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Overview](https://learn.microsoft.com/en-us/azure/postgresql/azure-ai/generative-ai-agents) | 0.40 | Scenario/tutorial-style guidance on building AI agents with PostgreSQL; likely step-by-step implementation but not focused on configuration tables, limits, or product-specific error mappings. |
 | [Overview Apache AGE for PostgreSQL](https://learn.microsoft.com/en-us/azure/postgresql/azure-ai/generative-ai-age-overview) | 0.40 | Overview of the Apache AGE extension and its capabilities. Based on the summary, it is conceptual and descriptive, without detailed configuration parameters, limits, or troubleshooting content. |
 | [Perform major version upgrade](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/how-to-perform-major-version-upgrade) | 0.40 | Step-by-step upgrade procedure; summary shows no explicit configuration tables, limits, or error mappings—more of an operational runbook than expert reference data. |
-| [Quickstart examples](https://learn.microsoft.com/en-us/azure/postgresql/extensions/quickstart-azure-storage-extension) | 0.40 | Quickstart examples typically show basic usage patterns and sample queries; these are more tutorial-like and less about exhaustive configuration tables or limits. |
 | [Schema conversion limitations](https://learn.microsoft.com/en-us/azure/postgresql/migrate/oracle-conversions-schema/schema-conversions-limitations) | 0.40 | Summarizes limitations and unsupported objects; description suggests qualitative constraints rather than numeric limits/quotas or detailed configuration parameters. |
 | [Use psql in the terminal](https://learn.microsoft.com/en-us/azure/postgresql/development/vs-code-extension/postgresql-terminal) | 0.40 | Appears to be a how-to/tutorial style page on using psql from the VS Code extension, without clear indication of detailed configuration tables, unique parameters, or limits; likely general usage guidance rather than expert-only configuration or troubleshooting content. |
 | [Approve private endpoint connections](https://learn.microsoft.com/en-us/azure/postgresql/network/how-to-networking-servers-deployed-public-access-approve-private-endpoint) | 0.35 | Approving private endpoints appears to be a short how-to; summary does not indicate detailed security role mappings or parameter tables. |
@@ -410,11 +408,10 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [July 2026](https://learn.microsoft.com/en-us/azure/postgresql/release-notes-maintenance/2026-july) | 0.30 | Monthly maintenance release notes focused on features, enhancements, and security patches; description does not suggest detailed limits, config parameters, or decision matrices. |
 | [Logical replication and logical decoding](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/concepts-logical) | 0.30 | Appears to be a conceptual/feature explanation of logical replication and logical decoding on Azure Database for PostgreSQL flexible servers. The summary does not indicate presence of numeric limits, detailed configuration parameter tables, error-code-based troubleshooting, or product-specific decision matrices. Without evidence of such expert details, it does not meet any sub-skill detection criteria. |
 | [March 2026](https://learn.microsoft.com/en-us/azure/postgresql/release-notes-maintenance/2026-march) | 0.30 | March 2026 maintenance release notes; content is likely a list of changes and patches, not structured best practices, limits, or troubleshooting guidance. |
-| [Networking with private access (virtual network Integration)](https://learn.microsoft.com/en-us/azure/postgresql/network/concepts-networking-private) | 0.30 | Conceptual description of private access (VNet integration); appears high-level without detailed configuration matrices or numeric thresholds. |
+| [Networking with private access (virtual network Integration)](https://learn.microsoft.com/en-us/azure/postgresql/network/concepts-networking-private) | 0.30 | Based on the description, this page is a conceptual overview of private access networking options for Azure Database for PostgreSQL Flexible Server. It likely explains virtual network integration, connectivity options, and concepts, but there's no indication of specific numeric limits, configuration parameter tables, RBAC role lists, or error-code-based troubleshooting. Without evidence of detailed settings, quotas, or decision matrices, it doesn't meet the expert-knowledge criteria for any sub-skill type. |
 | [Networking with public access (allowed IP addresses)](https://learn.microsoft.com/en-us/azure/postgresql/network/concepts-networking-public) | 0.30 | Conceptual networking overview for public access; no indication of specific limits, config tables, or security role details. |
 | [October 2025](https://learn.microsoft.com/en-us/azure/postgresql/release-notes-maintenance/2025-october) | 0.30 | October 2025 maintenance release notes; appears to be a changelog-style page, not containing structured limits, configuration, security roles, or troubleshooting content. |
 | [Optimal performance planning](https://learn.microsoft.com/en-us/azure/postgresql/compute-storage/concepts-optimal-performance) | 0.30 | Conceptual guidance on planning deployments for performance (compute, storage, IOPS, throughput, latency). Summary suggests general planning advice rather than concrete numeric limits, configuration tables, or decision matrices with thresholds. |
-| [Overview](https://learn.microsoft.com/en-us/azure/postgresql/backup-restore/concepts-business-continuity) | 0.30 | The page is an overview of business continuity concepts (RTO/RPO, backup, HA, recovery options) for Azure Database for PostgreSQL Flexible Server. From the summary, it appears conceptual and descriptive, without explicit numeric limits, configuration parameter tables, error-code-based troubleshooting, or decision matrices with quantified trade-offs. It does not clearly expose product-specific configuration values or constraints that meet the expert-knowledge criteria. |
 | [Overview](https://learn.microsoft.com/en-us/azure/postgresql/elastic-clusters/concepts-elastic-clusters) | 0.30 | Conceptual overview of elastic clusters and Citus-based sharding; summary does not indicate specific limits, configs, or product-unique patterns with quantified guidance. |
 | [Overview](https://learn.microsoft.com/en-us/azure/postgresql/extensions/concepts-extensions) | 0.30 | Conceptual overview of extensions and modules; no indication of detailed configuration tables, limits, or troubleshooting content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/postgresql/integration/concepts-fabric-mirroring) | 0.30 | Appears to be a conceptual overview of Fabric mirroring for Azure Database for PostgreSQL; summary does not indicate specific configuration tables, limits, error codes, or detailed integration parameters that meet any sub-skill detection criteria. |
@@ -425,6 +422,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Python](https://learn.microsoft.com/en-us/azure/postgresql/connectivity/connect-python) | 0.30 | Python quickstart with basic connection and CRUD examples; summary does not indicate detailed config tables, limits, or troubleshooting content. |
 | [Query editor and IntelliSense](https://learn.microsoft.com/en-us/azure/postgresql/development/vs-code-extension/query-editor-intellisense) | 0.30 | Query editor and IntelliSense article describes how to write and run queries, use results grid, and snippets; it’s a feature-usage guide rather than detailed configuration, limits, or troubleshooting content. |
 | [Query plan visualizer](https://learn.microsoft.com/en-us/azure/postgresql/development/vs-code-extension/query-plan-visualizer) | 0.30 | Describes using the query plan visualizer to inspect EXPLAIN output; likely focuses on UI usage rather than configuration tables, limits, or troubleshooting with specific error codes. |
+| [Quickstart examples](https://learn.microsoft.com/en-us/azure/postgresql/extensions/quickstart-azure-storage-extension) | 0.30 | Quickstart examples are usually tutorial-style, showing basic usage rather than exhaustive configuration tables, limits, or specialized patterns. The summary indicates example usage of the extension, not detailed parameters, limits, or troubleshooting mappings. |
 | [Release notes](https://learn.microsoft.com/en-us/azure/postgresql/release-notes/release-notes) | 0.30 | Release notes list feature additions, supported engine versions, and extensions, but are primarily chronological announcements rather than structured limits, configuration tables, troubleshooting mappings, or decision matrices. Without access to the full content, there’s no clear evidence of specific quotas, config parameter tables, error-code mappings, or tier comparison data that match any sub-skill type criteria. |
 | [Reset local administrator password](https://learn.microsoft.com/en-us/azure/postgresql/security/security-reset-admin-password) | 0.30 | The article is described as step-by-step instructions to reset the admin password. This is likely a basic operational how-to (portal/CLI steps) without detailed configuration tables, security role mappings, or other expert-only parameters. It does not clearly map to the defined sub-skill types and likely contains mostly procedural UI/CLI guidance that an LLM can infer from general product behavior. |
 | [Schema conversion FAQ](https://learn.microsoft.com/en-us/azure/postgresql/migrate/oracle-conversions-schema/schema-conversions-faq) | 0.30 | FAQ about schema conversion; likely general Q&A without structured symptom→cause→solution troubleshooting, numeric limits, or detailed configuration tables. |
@@ -452,6 +450,7 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), Azure S
 | [Object explorer](https://learn.microsoft.com/en-us/azure/postgresql/development/vs-code-extension/object-explorer) | 0.20 | Object explorer usage description; focuses on navigation and script generation without detailed configuration parameters, limits, or troubleshooting content. |
 | [October 2026](https://learn.microsoft.com/en-us/azure/postgresql/release-notes-maintenance/2026-october) | 0.20 | October 2026 maintenance release summary is high-level (new version, features, security patches, rollout timing) without specific numeric limits, configuration options, or troubleshooting details. |
 | [October 21 2026](https://learn.microsoft.com/en-us/azure/postgresql/release-notes-maintenance/2026-october-21) | 0.20 | Maintenance release note summary only mentions availability date, general enhancements, and region-by-region rollout; no concrete limits, configuration parameters, error codes, or other detailed expert guidance in the provided content. |
+| [Overview](https://learn.microsoft.com/en-us/azure/postgresql/backup-restore/concepts-business-continuity) | 0.20 | Described as an overview of business continuity concepts (backup, HA, recovery) for Azure Database for PostgreSQL Flexible Server. Overviews usually explain RTO/RPO and mechanisms conceptually without detailed limits, configuration tables, or error mappings. Based on the summary, it appears high-level and not focused on specific numeric limits, config parameters, or troubleshooting details, so it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Perform on-demand backups](https://learn.microsoft.com/en-us/azure/postgresql/backup-restore/how-to-perform-backups) | 0.20 | Step-by-step instructions for performing on-demand backups; typical how-to without detailed configuration tables or limits beyond generic portal/CLI usage. |
 | [Portal, CLI, ARM template](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/quickstart-create-server) | 0.20 | Quickstart for creating an Azure Database for PostgreSQL flexible server via portal/CLI/ARM; primarily step-by-step creation instructions without detailed limits, configuration parameter tables, error-code-based troubleshooting, or other product-specific expert details. |
 | [Prepay for reserved capacity](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/concepts-reserved-pricing) | 0.20 | Reserved capacity article is primarily pricing and purchasing guidance; summary shows no detailed technical limits, configuration parameters, or decision matrices with quantified technical trade-offs. |

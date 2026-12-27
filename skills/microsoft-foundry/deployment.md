@@ -31,7 +31,7 @@
 | Provision Microsoft Foundry resources using Terraform | https://learn.microsoft.com/en-us/azure/foundry/how-to/create-resource-terraform |
 | Deploy custom model weights on Foundry managed compute | https://learn.microsoft.com/en-us/azure/foundry/how-to/deploy-custom-weights-managed-compute |
 | Deploy and operate open-source models on Foundry managed compute | https://learn.microsoft.com/en-us/azure/foundry/how-to/deploy-models-managed |
-| Host LangGraph agents as Foundry hosted agents | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-hosted-agents |
+| Deploy and host LangGraph agents on Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-hosted-agents |
 | Run AI Red Teaming Agent scans in cloud | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/run-ai-red-teaming-cloud |
 | Build and deploy hosted agents with VS Code Toolkit | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/vs-code-agents-workflow-pro-code |
 | Run Foundry agent evaluations in Azure DevOps | https://learn.microsoft.com/en-us/azure/foundry/how-to/evaluation-azure-devops |

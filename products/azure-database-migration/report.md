@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-27'
 category_descriptions:
   security: Security guidance for Azure DMS migrations, including SQL best practices
     (network, auth, encryption) and configuring custom RBAC roles for MySQL migration
@@ -43,8 +43,8 @@ confusable_not_for: Not for Azure Migrate (use azure-migrate), Azure SQL Databas
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 31
+- **Updated Pages**: 1
+- **Unchanged**: 30
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-database-migration/azure-database-migration.csv`
 
@@ -61,6 +61,11 @@ confusable_not_for: Not for Azure Migrate (use azure-migrate), Azure SQL Databas
 | *(Unclassified)* | 16 | 51.6% |
 
 ## Changes
+
+### Updated Pages
+
+- [MySQL Schema Migration](https://learn.microsoft.com/en-us/azure/dms/concepts-migrate-azure-mysql-schema-migration)
+  - Updated: 2025-10-16T08:00:00.000Z → 2026-12-21T18:12:00.000Z
 
 ## Classified Pages
 
@@ -90,7 +95,6 @@ confusable_not_for: Not for Azure Migrate (use azure-migrate), Azure SQL Databas
 | [MySQL Login Migration](https://learn.microsoft.com/en-us/azure/dms/concepts-migrate-azure-mysql-login-migration) | 0.40 | Explains login migration capability; summary doesn’t indicate specific config parameters, limits, or error mappings. |
 | [Migrate databases at scale using automation](https://learn.microsoft.com/en-us/azure/dms/migration-dms-powershell-cli) | 0.30 | Scale migration via PowerShell/CLI tutorial; likely step-by-step commands but not focused on config matrices, limits, or troubleshooting mappings. |
 | [MySQL Replicate Changes](https://learn.microsoft.com/en-us/azure/dms/concepts-migrate-azure-mysql-replicate-changes) | 0.30 | High-level description of replicate changes scenario; no explicit expert-level configs or limits in summary. |
-| [MySQL Schema Migration](https://learn.microsoft.com/en-us/azure/dms/concepts-migrate-azure-mysql-schema-migration) | 0.30 | Conceptual description of schema migration feature; summary doesn’t show detailed parameters, limits, or troubleshooting. |
 | [to Azure DB for PostgreSQL](https://learn.microsoft.com/en-us/azure/dms/tutorial-rds-postgresql-server-azure-db-for-postgresql-online) | 0.30 | RDS PostgreSQL migration tutorial; procedural guidance, not focused on limits, configs, or troubleshooting reference. |
 | [to Azure DB for PostgreSQL (Az CLI)](https://learn.microsoft.com/en-us/azure/dms/tutorial-postgresql-azure-postgresql-online) | 0.30 | PostgreSQL online migration via CLI tutorial; likely commands and steps rather than config matrices or error mappings. |
 | [to Azure DB for PostgreSQL (Portal)](https://learn.microsoft.com/en-us/azure/dms/tutorial-postgresql-azure-postgresql-online-portal) | 0.30 | PostgreSQL online migration tutorial via portal; summary suggests a walkthrough, not expert reference (limits/configs/troubleshooting). |
@@ -102,3 +106,4 @@ confusable_not_for: Not for Azure Migrate (use azure-migrate), Azure SQL Databas
 | [to Azure Cosmos DB for MongoDB (offline)](https://learn.microsoft.com/en-us/azure/dms/tutorial-mongodb-cosmos-db) | 0.20 | MongoDB offline migration tutorial; summary is high-level and part of a series, not clearly a reference for limits/configs/errors. |
 | [to Azure Cosmos DB for MongoDB (online)](https://learn.microsoft.com/en-us/azure/dms/tutorial-mongodb-cosmos-db-online) | 0.20 | MongoDB online migration tutorial; similar to 17, mainly process-oriented. |
 | [What is Azure Database Migration Service?](https://learn.microsoft.com/en-us/azure/dms/dms-overview) | 0.10 | High-level service overview without concrete limits, configs, or error details. |
+| [MySQL Schema Migration](https://learn.microsoft.com/en-us/azure/dms/concepts-migrate-azure-mysql-schema-migration) | - | Appears to be a conceptual/feature overview of MySQL Schema Migration for Azure Database for MySQL without visible tables of limits, configuration parameter matrices, error-code-based troubleshooting, or decision matrices. No clear evidence of product-specific numeric limits, config ranges, or detailed error mappings from the provided summary. |

@@ -1,14 +1,12 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   configuration: 'Configuring Azure Files and Azure File Sync: setup, tiering, endpoints,
     DNS, redundancy, NFS mounts, and monitoring/alerts via Azure Monitor metrics,
     logs, and change feed.'
   decision-making: 'Guidance for planning and choosing Azure Files architectures:
-    costs, billing, redundancy/DR, encryption, networking, migration (SMB/NFS, GlusterFS,
-    Windows servers), and management/topology decisions.'
-  deployment: Guides for deploying Azure File Sync and migrating on-prem/NAS SMB/NFS
-    data to Azure Files using portal/PowerShell/CLI, Storage Mover, and Data Box.
+    costs, billing, redundancy/DR, encryption, networking, tiering, migration (SMB/NFS/GlusterFS),
+    and when to use Azure File Sync or NetApp Files.'
   best-practices: Best practices for Azure File Sync DR, server lifecycle and topology
     changes, cloud tiering, and tuning Azure Files (SMB/NFS) performance for Linux,
     VDI, and large directories.
@@ -24,19 +22,20 @@ category_descriptions:
   architecture-patterns: Designing Azure Virtual Desktop hybrid architectures using
     Azure Files, including storage topology, identity/permissions, performance, and
     best practices for FSLogix profiles.
+  deployment: Guides for deploying Azure File Sync and migrating on-prem/NAS SMB/NFS
+    data to Azure Files using portal/PowerShell/CLI, Storage Mover, and Data Box.
 skill_description: Expert knowledge for Azure Files development including best practices,
   decision making, architecture & design patterns, limits & quotas, security, configuration,
-  integrations & coding patterns, and deployment. Use when configuring Azure Files/File
-  Sync, NFS/SMB mounts, DR tiering, VDI/FSLogix storage, or RAG over file shares,
+  integrations & coding patterns, and deployment. Use when using Azure Files/File
+  Sync, NFS/SMB shares, FSLogix for AVD, RAG over files, or Storage Mover/Data Box,
   and other Azure Files related development tasks. Not for Azure Blob Storage (use
-  azure-blob-storage), Azure Queue Storage (use azure-queue-storage), Azure Table
-  Storage (use azure-table-storage), Azure NetApp Files (use azure-netapp-files).
-use_when: Use when configuring Azure Files/File Sync, NFS/SMB mounts, DR tiering,
-  VDI/FSLogix storage, or RAG over file shares, and other Azure Files related development
+  azure-blob-storage), Azure NetApp Files (use azure-netapp-files), Azure Virtual
+  Machines (use azure-virtual-machines).
+use_when: Use when using Azure Files/File Sync, NFS/SMB shares, FSLogix for AVD, RAG
+  over files, or Storage Mover/Data Box, and other Azure Files related development
   tasks.
-confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Queue
-  Storage (use azure-queue-storage), Azure Table Storage (use azure-table-storage),
-  Azure NetApp Files (use azure-netapp-files).
+confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure NetApp
+  Files (use azure-netapp-files), Azure Virtual Machines (use azure-virtual-machines).
 ---
 # Azure Files Crawl Report
 
@@ -45,13 +44,13 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 - **Total Pages**: 132
 - **Fetched**: 132
 - **Fetch Failed**: 0
-- **Classified**: 110
-- **Unclassified**: 22
+- **Classified**: 108
+- **Unclassified**: 24
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 131
+- **Updated Pages**: 3
+- **Unchanged**: 129
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-files/azure-files.csv`
 
@@ -63,18 +62,22 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 | best-practices | 12 | 9.1% |
 | configuration | 18 | 13.6% |
 | decision-making | 19 | 14.4% |
-| deployment | 6 | 4.5% |
-| integrations | 21 | 15.9% |
+| deployment | 5 | 3.8% |
+| integrations | 20 | 15.2% |
 | limits-quotas | 5 | 3.8% |
 | security | 28 | 21.2% |
-| *(Unclassified)* | 22 | 16.7% |
+| *(Unclassified)* | 24 | 18.2% |
 
 ## Changes
 
 ### Updated Pages
 
-- [SMB performance](https://learn.microsoft.com/en-us/azure/storage/files/smb-performance)
-  - Updated: 2026-10-06T08:00:00.000Z → 2026-12-16T18:12:00.000Z
+- [Migrate files between Azure file shares](https://learn.microsoft.com/en-us/azure/storage/files/migrate-files-between-shares)
+  - Updated: 2026-10-28T08:00:00.000Z → 2026-12-18T08:00:00.000Z
+- [Plan for an Azure File Sync deployment](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-planning)
+  - Updated: 2026-08-17T08:00:00.000Z → 2026-12-18T08:00:00.000Z
+- [Deploy Azure File Sync](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-deployment-guide)
+  - Updated: 2026-11-04T08:00:00.000Z → 2026-12-18T08:00:00.000Z
 
 ## Classified Pages
 
@@ -133,7 +136,6 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 | [Cost estimation examples](https://learn.microsoft.com/en-us/azure/storage/files/file-estimate-cost) | decision-making | 0.70 | The article walks through cost estimation for Provisioned v1 vs v2 SSD billing models in specific scenarios. Even though prices are examples, it provides structured guidance on comparing models and understanding cost implications, which is decision-making content with product-specific details. |
 | [Create a classic file share](https://learn.microsoft.com/en-us/azure/storage/files/create-classic-file-share) | configuration | 0.70 | A how-to for creating classic file shares usually includes specific configuration options (quota size, protocol selection SMB/NFS, performance tiers, redundancy options) and sometimes parameter defaults. These are product-specific configuration details for the Microsoft.Storage-based file share experience. |
 | [Create alerts](https://learn.microsoft.com/en-us/azure/storage/files/files-monitoring-alerts) | configuration | 0.70 | Covers setting alerts on throttling, capacity, egress, and latency for Azure Files; this typically includes specific metric names, thresholds, and alert configuration parameters unique to this service. |
-| [Deploy Azure File Sync](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-deployment-guide) | deployment | 0.70 | A File Sync deployment guide typically includes Azure File Sync–specific deployment requirements (supported Windows Server versions, required Azure resources, agent installation constraints, region considerations, and possibly tier-specific support). These are product-specific details that go beyond generic deployment knowledge and are needed for correct production setup, fitting the deployment sub-skill. |
 | [Get started](https://learn.microsoft.com/en-us/azure/storage/files/artificial-intelligence/retrieval-augmented-generation/open-source-frameworks/setup) | integrations | 0.70 | Focuses on authenticating to Azure file shares with Microsoft Entra ID and implementing download logic used by multiple RAG tutorials. This likely includes specific SDK calls, auth parameters, and code patterns unique to Azure Files + Entra ID integration, matching integrations & coding patterns. |
 | [Java](https://learn.microsoft.com/en-us/azure/storage/files/storage-java-how-to-use-file-storage) | integrations | 0.70 | The Java development guide for Azure Files typically includes SDK-specific classes, methods, connection string formats, and configuration parameters (e.g., share clients, directory/file operations, authentication patterns) that are concrete integration details between Java apps and Azure Files. |
 | [Large directory best practices](https://learn.microsoft.com/en-us/azure/storage/files/nfs-large-directories) | best-practices | 0.70 | Gives concrete recommendations and operational patterns for working with large directories on Azure Files NFS mounts, including mount options, commands, and operational guidance that are specific to Azure Files and Linux clients; this fits product-specific best practices rather than generic concepts. |
@@ -145,7 +147,7 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 | [NFS file shares](https://learn.microsoft.com/en-us/azure/storage/files/files-nfs-protocol) | decision-making | 0.70 | An article on NFS file shares in Azure Files that covers security, networking, feature support, and regional availability is primarily about when NFS is appropriate versus SMB, including feature support matrices and region support. This is product-specific protocol selection guidance and trade-off analysis, matching decision-making. |
 | [Networking considerations for hybrid access](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-networking-overview) | security | 0.70 | Networking considerations for Azure File Sync typically include product-specific details like required service tags, supported tunneling options (VPN/ExpressRoute), private endpoint behaviors, and SMB over QUIC constraints. These are concrete, Azure-File-Sync-specific networking/security configuration requirements that go beyond generic knowledge. |
 | [Pinecone](https://learn.microsoft.com/en-us/azure/storage/files/artificial-intelligence/retrieval-augmented-generation/open-source-frameworks/vector-databases/pinecone) | integrations | 0.70 | Describes Pinecone as vector store with Azure Files as document source and orchestration frameworks. Typically includes Pinecone index/namespace configuration and parameters specific to this integration, which qualifies as product-specific integration knowledge. |
-| [Plan for an Azure File Sync deployment](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-planning) | decision-making | 0.70 | Planning guide for Azure File Sync deployments with concrete decisions about servers, sync topologies, networking, cloud tiering policies, and Windows Server configurations. While summary text is high-level, this type of planning article typically includes scenario-based recommendations and trade-offs for different deployment choices, fitting decision-making. |
+| [Plan for an Azure File Sync deployment](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-planning) | decision-making | 0.70 | A planning guide for Azure File Sync that helps choose servers, sync topologies, networking, cloud tiering policies, and Windows Server configurations. This is product-specific decision guidance on how to structure a deployment and select options, going beyond generic concepts to concrete choices for different scenarios. |
 | [Plan for an Azure Files deployment](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-planning) | decision-making | 0.70 | A planning guide for Azure Files that covers management model, protocol, identity, networking, and media tier is focused on helping users choose between options. Such pages typically include comparison tables, scenario-based recommendations, and trade-offs between tiers/protocols, which fits the decision-making sub-skill. |
 | [Python](https://learn.microsoft.com/en-us/azure/storage/files/storage-python-how-to-use-file-storage) | integrations | 0.70 | The Python development guide for Azure Files usually documents specific SDK APIs, client types, connection/auth configuration, and code patterns for file shares, which are detailed integration patterns between Python and Azure Files rather than generic storage concepts. |
 | [Qdrant](https://learn.microsoft.com/en-us/azure/storage/files/artificial-intelligence/retrieval-augmented-generation/open-source-frameworks/vector-databases/qdrant) | integrations | 0.70 | Describes Qdrant with Azure Files and orchestration frameworks, including payload filtering for metadata-based scoping. This is a product-specific integration pattern with configuration details unique to Qdrant + Azure Files. |
@@ -181,7 +183,6 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 | [Replace an Azure File Sync server](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-replace-server) | best-practices | 0.65 | Guidance for replacing servers due to hardware/OS lifecycle; likely includes ordered steps and product-specific considerations to avoid sync issues. |
 | [Encryption at rest](https://learn.microsoft.com/en-us/azure/storage/files/files-encryption-at-rest) | decision-making | 0.64 | Explains concrete choices between Microsoft-managed keys, customer-managed keys, and infrastructure encryption, including when to use each for Azure Files. |
 | [Migrate to SMB Azure file shares](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-migration-overview) | decision-making | 0.64 | Migration overview that maps different source locations and deployment models to specific tools via a guide table, providing scenario-based selection guidance rather than just conceptual info. |
-| [Migrate files between Azure file shares](https://learn.microsoft.com/en-us/azure/storage/files/migrate-files-between-shares) | integrations | 0.63 | Describes concrete tool usage and parameters for AzCopy/Robocopy when copying between Azure file shares, including product-specific flags and patterns beyond generic copy usage. |
 | [Replace Windows file servers with Azure File Sync](https://learn.microsoft.com/en-us/azure/storage/files/windows-server-to-azure-files) | decision-making | 0.63 | Explains concrete deployment approaches and trade-offs for replacing or extending Windows file servers with Azure Files and Azure File Sync, guiding architecture choices. |
 | [Use Azure Storage Mover to migrate to Azure file shares](https://learn.microsoft.com/en-us/azure/storage/files/migrate-files-storage-mover) | deployment | 0.62 | Step-by-step migration guide for Storage Mover with Azure Files, including service-specific requirements and flows for different source types (SMB, NFS, AWS FSx) that inform production migration patterns. |
 | [Use Robocopy to migrate to SMB Azure file shares](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-migration-robocopy) | integrations | 0.61 | Provides detailed Robocopy-based migration steps and options tailored to Azure Files, including specific switches and patterns that are product- and scenario-specific. |
@@ -202,6 +203,7 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 | [Azure File Sync release notes](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-release-notes) | 0.30 | Release notes primarily list versions, features, and bug fixes. While they may mention agent version numbers, they generally don’t provide structured limits, configuration matrices, or troubleshooting mappings required by the sub-skill types. Without clear evidence of such structured expert guidance, this page is treated as non-skill documentation for this classification. |
 | [Cloud tiering overview](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-cloud-tiering-overview) | 0.30 | Explains the concept of cloud tiering and how it works, but the summary does not show concrete numeric thresholds, configuration parameter tables, or troubleshooting details; appears conceptual rather than expert configuration or limits. |
 | [Data protection overview](https://learn.microsoft.com/en-us/azure/storage/files/files-data-protection-overview) | 0.30 | High-level overview of Azure Files data protection options (soft delete, snapshots, backup, sync) without detailed numeric limits, configuration tables, or error-code-based troubleshooting. |
+| [Deploy Azure File Sync](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-deployment-guide) | 0.30 | Primarily a deployment walkthrough for Azure File Sync using portal, PowerShell, or CLI. Based on the summary, it appears to be a step-by-step tutorial rather than a reference with configuration matrices, limits, or product-specific constraints; it lacks the detailed tables or parameters required for the defined sub-skill types. |
 | [Disaster recovery and failover](https://learn.microsoft.com/en-us/azure/storage/files/files-disaster-recovery) | 0.30 | The summary indicates a conceptual description of disaster recovery and failover processes for Azure Files, but does not show specific error codes, commands, or stepwise symptom→cause→solution mappings. It appears more like a conceptual DR overview than a detailed troubleshooting or configuration guide. |
 | [File share soft delete](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-prevent-file-share-deletion) | 0.30 | Summary indicates a conceptual/feature explanation of soft delete (how it works, enable/restore/disable). Without evidence of detailed configuration tables, specific parameter names, or numeric limits/retention ranges, it appears more like a feature overview/tutorial than expert configuration, limits, or troubleshooting content. |
 | [Monitor cloud tiering](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-monitor-cloud-tiering) | 0.30 | Monitoring overview for cloud tiering using portal and Azure Monitor metrics; summary suggests conceptual guidance without detailed metric definitions, thresholds, or product-specific configuration tables. |
@@ -212,6 +214,7 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Q
 | [What's new in Azure Files?](https://learn.microsoft.com/en-us/azure/storage/files/files-whats-new) | 0.30 | A 'What's New' page mainly lists new features and enhancements at a high level. It typically lacks structured limits, configuration tables, or decision matrices; it’s more release/marketing oriented than deep technical guidance. |
 | [Customer case studies](https://learn.microsoft.com/en-us/azure/storage/files/azure-files-case-study) | 0.20 | Customer case studies are narrative/marketing-style usage stories, not technical reference with limits, configs, or error mappings. They don't provide reusable expert configuration or troubleshooting knowledge. |
 | [Extend Windows file servers with Azure File Sync](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-extend-servers) | 0.20 | Tutorial-style walkthrough for extending Windows Server storage with Azure File Sync; description suggests step-by-step usage, not detailed limits, configuration tables, error codes, or product-specific decision matrices. |
+| [Migrate files between Azure file shares](https://learn.microsoft.com/en-us/azure/storage/files/migrate-files-between-shares) | 0.20 | Appears to be a how-to guide for copying files between Azure file shares using AzCopy/Robocopy. Based on the summary, it likely focuses on procedural steps rather than detailed limits, configuration tables, error-code mappings, or decision matrices. Without evidence of specific quotas, config parameter tables, or troubleshooting mappings, it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Mount SMB file share on Windows](https://learn.microsoft.com/en-us/azure/storage/files/storage-how-to-use-files-windows) | 0.20 | Primarily a how-to tutorial for mounting SMB Azure file shares on Windows. While it may show commands, it is generic usage guidance without configuration tables, limits, or product-specific diagnostic/security details that rise to expert-knowledge level per the defined categories. |
 | [Overview of authorization and access control](https://learn.microsoft.com/en-us/azure/storage/files/storage-files-authorization-overview) | 0.20 | Authorization overview describing concepts (share-level, directory-level, file-level, RBAC) without detailed role lists, parameter tables, or other concrete configuration data; primarily conceptual. |
 | [What is Azure File Sync?](https://learn.microsoft.com/en-us/azure/storage/file-sync/file-sync-introduction) | 0.20 | High-level overview of Azure File Sync; no detailed limits, configuration tables, error codes, or product-specific numeric guidance. |

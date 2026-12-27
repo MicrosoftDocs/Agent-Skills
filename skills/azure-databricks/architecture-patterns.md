@@ -8,10 +8,6 @@
 | Topic | URL |
 |-------|-----|
 | Design cross-region disaster recovery architecture for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/admin/disaster-recovery |
-| Understand managed disaster recovery behavior and limitations in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/admin/managed-disaster-recovery |
-| Build an intelligent document processing pipeline with AI Functions | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-bricks/idp-pipeline-tutorial |
-| Choose Databricks intelligent document processing approaches | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-bricks/intelligent-document-processing |
-| Design multi-agent systems with Supervisor Agent on Databricks | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-bricks/multi-agent-supervisor |
 | Design multi-agent orchestrators on Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/multi-agent-apps |
 | Use packaged clean rooms for provider-consumer collaboration | https://learn.microsoft.com/en-us/azure/databricks/clean-rooms/packaged-clean-rooms |
 | Choose data modeling options in AI/BI dashboards | https://learn.microsoft.com/en-us/azure/databricks/dashboards/manage/data-modeling/ |
@@ -21,10 +17,9 @@
 | Design data quality monitoring with Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/ |
 | Use data profiling for table and model monitoring | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/data-profiling/ |
 | Use Genie for Industries context engines for domain AI | https://learn.microsoft.com/en-us/azure/databricks/genie-one/genie-for-industries |
-| Use Unity Catalog naming and access pattern for large organizations | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-governance-strategy/medium-large-organizations |
-| Apply Unity Catalog pattern for small Databricks organizations | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-governance-strategy/small-organizations |
+| Apply Unity Catalog pattern for medium and large orgs | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-governance-strategy/medium-large-organizations |
+| Apply Unity Catalog pattern for small organizations | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-governance-strategy/small-organizations |
 | Choose and configure continuous mode for CDC pipelines | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/continuous-integrated-cdc |
-| Understand Oracle integrated CDC connector concepts | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/oracle-concepts |
 | Design Zerobus Ingest schemas for validation and evolution | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-schema-management |
 | Understand Azure Databricks Excel Add-in architecture and security | https://learn.microsoft.com/en-us/azure/databricks/integrations/excel/architecture |
 | Apply data and AI governance architecture in Databricks | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/data-governance/ |
@@ -56,12 +51,7 @@
 | Use hardened connectivity architecture for Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/network/deployment-architecture/hardened-connectivity |
 | Design isolated environment architecture for Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/network/deployment-architecture/isolated-environment |
 | Implement managed security network architecture for Databricks | https://learn.microsoft.com/en-us/azure/databricks/security/network/deployment-architecture/managed-security |
-| Understand serverless connectivity options to on-premises networks | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/ |
-| Connect serverless to on-premises HTTP(S) via Azure Application Gateway | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/azure-app-gateway |
-| Use serverless outbound IP ranges to reach public endpoints | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/outbound-ips |
-| Design private network gateways for on-premises Databricks access | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/private-gateway |
-| Use Private Link service to connect serverless to on-premises | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/private-link-service |
-| Connect serverless to on-premises via SSH reverse tunnels | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/reverse-ssh |
+| Design Databricks private gateway for on-prem access | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/private-gateway |
 | Choose storage patterns for semi-structured data in Databricks | https://learn.microsoft.com/en-us/azure/databricks/semi-structured/ |
 | Use real-time mode for low-latency streaming on Databricks | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/real-time/concepts |
 | Use catalog commits for Databricks transactions | https://learn.microsoft.com/en-us/azure/databricks/tables/features/catalog-commits |

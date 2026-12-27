@@ -42,8 +42,8 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Face
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 22
+- **Updated Pages**: 0
+- **Unchanged**: 23
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-custom-vision/azure-custom-vision.csv`
 
@@ -60,11 +60,6 @@ confusable_not_for: Not for Azure AI Vision (use azure-ai-vision), Azure AI Face
 | *(Unclassified)* | 5 | 21.7% |
 
 ## Changes
-
-### Updated Pages
-
-- [Custom Vision FAQ](https://learn.microsoft.com/en-us/azure/ai-services/custom-vision-service/faq)
-  - Updated: 2026-11-23T23:10:00.000Z → 2026-12-16T01:08:00.000Z
 
 ## Classified Pages
 

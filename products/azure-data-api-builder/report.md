@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure API Management (use azure-api-management), Azu
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 3
-- **Unchanged**: 133
+- **Updated Pages**: 0
+- **Unchanged**: 136
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-data-api-builder/azure-data-api-builder.csv`
 
@@ -70,15 +70,6 @@ confusable_not_for: Not for Azure API Management (use azure-api-management), Azu
 | *(Unclassified)* | 45 | 33.1% |
 
 ## Changes
-
-### Updated Pages
-
-- [FAQ](https://learn.microsoft.com/en-us/azure/data-api-builder/faq)
-  - Updated: 2026-04-01T23:07:00.000Z → 2026-12-16T06:02:00.000Z
-- [Security landing](https://learn.microsoft.com/en-us/azure/data-api-builder/concept/security/)
-  - Updated: 2026-04-04T05:02:00Z → 2026-12-16T06:02:00Z
-- [Overview](https://learn.microsoft.com/en-us/azure/data-api-builder/mcp/)
-  - Updated: 2026-05-15T17:03:00Z → 2026-12-16T06:02:00Z
 
 ## Classified Pages
 

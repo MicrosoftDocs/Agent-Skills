@@ -49,8 +49,8 @@ use_when: Use when designing Azure landing zones, AI/ML data platforms, Arc/Kube
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 171
+- **Updated Pages**: 0
+- **Unchanged**: 173
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cloud-adoption-framework/azure-cloud-adoption-framework.csv`
 
@@ -70,13 +70,6 @@ use_when: Use when designing Azure landing zones, AI/ML data platforms, Arc/Kube
 | *(Unclassified)* | 9 | 5.2% |
 
 ## Changes
-
-### Updated Pages
-
-- [Monitoring Azure](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/management/monitor)
-  - Updated: 2026-12-11T21:28:00.000Z → 2026-12-16T14:21:00.000Z
-- [3. Strategy](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/secure/strategy)
-  - Updated: 2026-12-09T19:05:00.000Z → 2026-12-16T16:38:00.000Z
 
 ## Classified Pages
 

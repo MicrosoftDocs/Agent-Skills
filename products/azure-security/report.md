@@ -44,8 +44,8 @@ confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-clo
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 18
-- **Unchanged**: 111
+- **Updated Pages**: 0
+- **Unchanged**: 129
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-security/azure-security.csv`
 
@@ -62,45 +62,6 @@ confusable_not_for: Not for Azure Defender For Cloud (use azure-defender-for-clo
 | *(Unclassified)* | 64 | 49.6% |
 
 ## Changes
-
-### Updated Pages
-
-- [Azure security services](https://learn.microsoft.com/en-us/azure/security/fundamentals/services-technologies)
-  - Updated: 2026-09-18T08:00:00.000Z → 2026-12-17T08:00:00.000Z
-- [Isolation in the Azure cloud](https://learn.microsoft.com/en-us/azure/security/fundamentals/isolation-choices)
-  - Updated: 2026-07-21T05:11:00.000Z → 2026-12-17T08:00:00.000Z
-- [Security overview](https://learn.microsoft.com/en-us/azure/security/fundamentals/network-overview)
-  - Updated: 2026-07-20T08:00:00.000Z → 2026-12-17T08:00:00.000Z
-- [Dangling DNS and subdomain takeover](https://learn.microsoft.com/en-us/azure/security/fundamentals/subdomain-takeover)
-  - Updated: 2026-07-24T18:54:00.000Z → 2026-12-17T08:00:00.000Z
-- [Virtual machine security overview](https://learn.microsoft.com/en-us/azure/security/fundamentals/virtual-machines-overview)
-  - Updated: 2026-07-21T05:11:00.000Z → 2026-12-17T08:00:00.000Z
-- [Best practices - IaaS workloads](https://learn.microsoft.com/en-us/azure/security/fundamentals/iaas)
-  - Updated: 2026-07-21T05:11:00.000Z → 2026-12-18T18:13:00.000Z
-- [Best practices for protecting secrets](https://learn.microsoft.com/en-us/azure/security/fundamentals/secrets-best-practices)
-  - Updated: 2026-07-21T11:41:00.000Z → 2026-12-18T08:00:00.000Z
-- [Data security and encryption](https://learn.microsoft.com/en-us/azure/security/fundamentals/encryption-overview)
-  - Updated: 2026-12-08T18:12:00.000Z → 2026-12-18T18:13:00.000Z
-- [Key management in Azure](https://learn.microsoft.com/en-us/azure/security/fundamentals/key-management)
-  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-17T08:00:00.000Z
-- [Choosing a key management solution](https://learn.microsoft.com/en-us/azure/security/fundamentals/key-management-choose)
-  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-17T08:00:00.000Z
-- [Double encryption](https://learn.microsoft.com/en-us/azure/security/fundamentals/double-encryption)
-  - Updated: 2026-07-21T11:41:00.000Z → 2026-12-18T18:13:00.000Z
-- [Certificate Pinning](https://learn.microsoft.com/en-us/azure/security/fundamentals/certificate-pinning)
-  - Updated: 2026-08-27T09:10:00.000Z → 2026-12-18T18:13:00.000Z
-- [Best practices](https://learn.microsoft.com/en-us/azure/security/fundamentals/data-encryption-best-practices)
-  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-18T18:13:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/security/fundamentals/customer-lockbox-faq)
-  - Updated: 2026-01-22T06:12:00.000Z → 2026-12-16T23:17:00.000Z
-- [PaaS](https://learn.microsoft.com/en-us/azure/security/fundamentals/paas-deployments)
-  - Updated: 2026-05-05T08:00:00.000Z → 2026-12-17T08:00:00.000Z
-- [Azure Service Fabric security](https://learn.microsoft.com/en-us/azure/security/fundamentals/service-fabric-best-practices)
-  - Updated: 2026-07-21T05:11:00.000Z → 2026-12-18T18:13:00.000Z
-- [Introduction to Azure security](https://learn.microsoft.com/en-us/azure/security/fundamentals/overview)
-  - Updated: 2026-08-03T08:00:00.000Z → 2026-12-17T08:00:00.000Z
-- [Ransomware protection with Azure Firewall Premium](https://learn.microsoft.com/en-us/azure/security/fundamentals/ransomware-protection-with-azure-firewall)
-  - Updated: 2026-07-24T18:54:00.000Z → 2026-12-17T08:00:00.000Z
 
 ## Classified Pages
 

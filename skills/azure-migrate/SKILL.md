@@ -1,9 +1,9 @@
 ---
 name: azure-migrate
-description: Expert knowledge for Azure Migrate development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Catalyst appliances, Arc discovery, Private Link, CAST Highlight scans, or agentless VMware migrations, and other Azure Migrate related development tasks. Not for Azure Database Migration Service (use azure-database-migration), Azure Site Recovery (use azure-site-recovery), Azure Virtual Machines (use azure-virtual-machines), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
+description: Expert knowledge for Azure Migrate development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when migrating VMware/Hyper-V estates, using Azure Catalyst/Arc, Private Link, Site Recovery, or REST/PowerShell APIs, and other Azure Migrate related development tasks. Not for Azure Database Migration Service (use azure-database-migration), Azure Site Recovery (use azure-site-recovery), Azure Virtual Machines (use azure-virtual-machines), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Migrate Skill
@@ -24,15 +24,15 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L37-L58 | Diagnosing and fixing Azure Migrate/Catalyst issues: appliance setup, discovery, assessments, replication, wave execution, connectivity, RVTools import, OS upgrade, and web app migration. |
-| Best Practices | L59-L72 | Best practices for Azure migration: preparing VMs/workloads, running AppCAT/DB assessments (Oracle/PostgreSQL), testing replication, validating n-tier apps, and safely decommissioning on-prem assets. |
-| Decision Making | L73-L121 | Guidance for assessing workloads, interpreting Azure Migrate/Catalyst reports, choosing migration options/tools, and planning end‑to‑end migrations from on‑prem, AWS, or GCP to Azure. |
-| Architecture & Design Patterns | L122-L126 | Architecture and data flow for Azure Migrate using Arc-based discovery and Hyper-V, including components, connectivity, prerequisites, and how discovery/inventory works. |
-| Limits & Quotas | L127-L142 | Limits, scale, and support constraints for Azure Catalyst: supported regions, appliances, VM/physical server discovery and migration, and quotas for large estate assessments. |
-| Security | L143-L158 | Least-privilege roles, accounts, and RBAC for VMware/SQL/Oracle/PostgreSQL, secure Azure Catalyst setup (Arc, Entra, Private Link, Policy), and encrypted VM/VMware migration with CMK/SSE. |
-| Configuration | L159-L202 | Configuring Azure Migrate/Catalyst appliances, discovery, Private Link, Arc, assessments, migration waves, and server/DB/file migrations (VMware, Hyper-V, physical, SQL, PostgreSQL, Storage Mover). |
-| Integrations & Coding Patterns | L203-L209 | Using Azure Catalyst, PowerShell, and REST to integrate CAST Highlight code scans and automate agentless VMware migrations to Azure via Site Recovery. |
-| Deployment | L210-L220 | Planning and executing Azure migrations: server prerequisites, vSphere support, legacy Windows prep, DevOps pipeline setup, and cross-region moves for VMs, SQL, and other resources. |
+| Troubleshooting | L37-L58 | Diagnosing and fixing Azure Migrate/Catalyst migration issues: appliance, discovery, assessments, dependency analysis, replication, wave execution, connectivity, and OS/web app upgrade failures. |
+| Best Practices | L59-L73 | Best-practice guidance for Azure migration assessments, VM prep/validation, database (Oracle/PostgreSQL) rules, n-tier workload evaluation, and safe post-migration decommissioning. |
+| Decision Making | L74-L125 | Guidance on assessing workloads and databases, interpreting Azure Migrate/Catalyst reports, and choosing migration strategies, tools, sizing, and target Azure services across on-prem, AWS, GCP. |
+| Architecture & Design Patterns | L126-L130 | Architecture and data flow for Azure Migrate using Arc-based discovery and Hyper-V, including components, connectivity, prerequisites, and how discovery/inventory works. |
+| Limits & Quotas | L131-L146 | Limits, scale, and support constraints for Azure Catalyst: supported regions, appliances, VM/physical server discovery and migration, and quotas for large estate assessments. |
+| Security | L147-L162 | Least-privilege roles, accounts, and RBAC for VMware/SQL/Oracle/PostgreSQL, secure Azure Catalyst setup (Arc, Entra, Private Link, Policy), and encrypted VM/VMware migration with CMK/SSE. |
+| Configuration | L163-L206 | Configuring Azure Migrate/Catalyst appliances, discovery, assessments, Private Link, Arc, migration waves, and server/DB/file share migration settings across VMware, Hyper-V, physical, and multi-cloud. |
+| Integrations & Coding Patterns | L207-L214 | Using GitHub Copilot, CAST Highlight, PowerShell, and REST APIs to integrate code analysis and automate VMware-to-Azure migration workflows with Azure Catalyst and Site Recovery. |
+| Deployment | L215-L225 | Planning and executing Azure migrations: server prerequisites, vSphere support, legacy Windows prep, DevOps pipeline setup, and cross-region moves for VMs, SQL, and other resources. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -43,12 +43,12 @@ This skill requires **network access** to fetch documentation content:
 | Monitor and troubleshoot Azure Migrate wave executions | https://learn.microsoft.com/en-us/azure/migrate/track-wave-migrations?view=migrate |
 | Use Diagnose and solve for Azure Catalyst appliance issues | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-appliance-diagnostic?view=migrate |
 | Troubleshoot Azure Catalyst appliance deployment and discovery | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-appliance?view=migrate |
-| Diagnose and resolve Azure Catalyst assessment issues | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-assessment-faq?view=migrate |
+| Resolve Azure Catalyst assessment troubleshooting FAQs | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-assessment-faq?view=migrate |
 | Troubleshooting scenarios for Azure Migrate assessments | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-assessment-supported-scenarios?view=migrate |
 | Resolve common Azure Migrate assessment issues | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-assessment?view=migrate |
 | Fix agentless VMware CBT replication failures in Azure Catalyst | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-changed-block-tracking-replication?view=migrate |
 | Troubleshoot Azure Migrate dependency analysis issues | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-dependencies?view=migrate |
-| Troubleshoot Azure Migrate server and SQL discovery | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-discovery?view=migrate |
+| Diagnose Azure Catalyst server discovery issues | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-discovery?view=migrate |
 | Resolve common Azure Catalyst service issues | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-general?view=migrate |
 | Troubleshoot Azure Catalyst Private Link network connectivity | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-network-connectivity?view=migrate |
 | Troubleshoot Azure Catalyst project creation and management | https://learn.microsoft.com/en-us/azure/migrate/troubleshoot-project?view=migrate |
@@ -63,6 +63,7 @@ This skill requires **network access** to fetch documentation content:
 | Meet Azure Catalyst assessment prerequisites for accurate results | https://learn.microsoft.com/en-us/azure/migrate/assessment-prerequisites?view=migrate |
 | Apply Oracle-to-PostgreSQL assessment rules in Azure | https://learn.microsoft.com/en-us/azure/migrate/assessment-rules-for-oracle?view=migrate |
 | Apply PostgreSQL assessment rules for Azure migration | https://learn.microsoft.com/en-us/azure/migrate/assessment-rules-for-postgresql?view=migrate |
+| Create Azure VM assessments using workload-based best practices | https://learn.microsoft.com/en-us/azure/migrate/how-to-create-assessment?view=migrate |
 | Test and validate VM replication before Azure migration | https://learn.microsoft.com/en-us/azure/migrate/how-to-test-replicating-virtual-machines?view=migrate |
 | Prepare VMware VMs for agentless migration with Azure Catalyst | https://learn.microsoft.com/en-us/azure/migrate/prepare-for-agentless-migration?view=migrate |
 | Prepare on-premises and AVS machines for Azure migration | https://learn.microsoft.com/en-us/azure/migrate/prepare-for-migration?view=migrate |
@@ -77,36 +78,40 @@ This skill requires **network access** to fetch documentation content:
 | Evaluate .NET applications for Azure migration using Catalyst | https://learn.microsoft.com/en-us/azure/migrate/appcat/dotnet?view=migrate |
 | Assess Java apps for Azure migration with Catalyst | https://learn.microsoft.com/en-us/azure/migrate/appcat/java-6?view=migrate |
 | Decide when to use AppCAT 7 for Java migrations | https://learn.microsoft.com/en-us/azure/migrate/appcat/java?view=migrate |
-| Configure Azure Catalyst assessment modeling settings | https://learn.microsoft.com/en-us/azure/migrate/assessment-properties?view=migrate |
+| Use Azure Catalyst assessment report for migration planning | https://learn.microsoft.com/en-us/azure/migrate/assessment-report?view=migrate |
 | Plan Oracle discovery and assessment with Azure Migrate | https://learn.microsoft.com/en-us/azure/migrate/common-questions-oracle?view=migrate |
 | Use Azure Catalyst Migration and modernization tool | https://learn.microsoft.com/en-us/azure/migrate/common-questions-server-migration?view=migrate |
 | Use Azure Catalyst wave planning recommendations effectively | https://learn.microsoft.com/en-us/azure/migrate/common-questions-wave-planning?view=migrate |
 | Plan migration using Arc-based discovery with Azure Catalyst | https://learn.microsoft.com/en-us/azure/migrate/concepts-arc-resource-discovery?view=migrate |
 | Interpret Azure Catalyst business case formulas and reports | https://learn.microsoft.com/en-us/azure/migrate/concepts-business-case-calculation?view=migrate |
-| Evaluate performance coverage in Azure Migrate | https://learn.microsoft.com/en-us/azure/migrate/confidence-ratings?view=migrate |
+| Interpret performance coverage in Azure Catalyst assessments | https://learn.microsoft.com/en-us/azure/migrate/confidence-ratings?view=migrate |
 | Interpret Azure Catalyst assessment cost estimates | https://learn.microsoft.com/en-us/azure/migrate/cost-estimation?view=migrate |
-| Create Azure Migrate file share assessments | https://learn.microsoft.com/en-us/azure/migrate/create-file-share-assessment?view=migrate |
+| Create application assessments and select migration strategies | https://learn.microsoft.com/en-us/azure/migrate/create-application-assessment?view=migrate |
+| Create MySQL assessments for migration to Azure Database for MySQL | https://learn.microsoft.com/en-us/azure/migrate/create-mysql-assessment?view=migrate |
 | Choose appropriate Azure Catalyst discovery method | https://learn.microsoft.com/en-us/azure/migrate/discovery-methods-modes?view=migrate |
 | Build migration business case with Azure Catalyst assessments | https://learn.microsoft.com/en-us/azure/migrate/how-to-build-a-business-case?view=migrate |
 | Plan and analyze VMware migrations with Azure Catalyst agent | https://learn.microsoft.com/en-us/azure/migrate/how-to-plan-analyze-migration-with-agent?view=migrate |
 | Choose Trusted Launch or Confidential VMs when migrating | https://learn.microsoft.com/en-us/azure/migrate/migrate-to-trusted-launch-virtual-machines-with-azure-migrate?view=migrate |
 | Choose between wave and direct server migrations in Azure Migrate | https://learn.microsoft.com/en-us/azure/migrate/migration-execution-overview?view=migrate |
-| Plan Azure networking using Catalyst network assessments | https://learn.microsoft.com/en-us/azure/migrate/network-assessment?view=migrate |
+| Use Azure Catalyst network assessments for Azure networking design | https://learn.microsoft.com/en-us/azure/migrate/network-assessment?view=migrate |
 | Evaluate migration readiness and savings for Arc servers | https://learn.microsoft.com/en-us/azure/migrate/quickstart-evaluate-readiness-savings-for-arc-resources?view=migrate |
 | Use Azure Catalyst reports for migration decisions | https://learn.microsoft.com/en-us/azure/migrate/reports-overview?view=migrate |
-| Interpret and review Azure VM migration assessments | https://learn.microsoft.com/en-us/azure/migrate/review-assessment?view=migrate |
+| Review application assessments and migration strategies in Azure Catalyst | https://learn.microsoft.com/en-us/azure/migrate/review-application-assessment?view=migrate |
+| Review Azure VM assessment outputs for migration planning | https://learn.microsoft.com/en-us/azure/migrate/review-assessment?view=migrate |
 | Review Azure VMware Solution assessment outputs | https://learn.microsoft.com/en-us/azure/migrate/review-azure-vmware-solution-assessment?view=migrate |
-| Review Azure Catalyst network assessment recommendations | https://learn.microsoft.com/en-us/azure/migrate/review-network-assessment?view=migrate |
-| Interpret SQL migration assessments in Azure Migrate | https://learn.microsoft.com/en-us/azure/migrate/review-sql-assessment?view=migrate |
+| Review Azure network assessment results for VMware lift-and-shift | https://learn.microsoft.com/en-us/azure/migrate/review-network-assessment?view=migrate |
+| Review Azure Catalyst SQL assessments for target selection | https://learn.microsoft.com/en-us/azure/migrate/review-sql-assessment?view=migrate |
 | Choose agentless vs agent-based Azure migrations | https://learn.microsoft.com/en-us/azure/migrate/server-migrate-overview?view=migrate |
-| Choose performance vs as-is sizing in assessments | https://learn.microsoft.com/en-us/azure/migrate/target-right-sizing?view=migrate |
-| Review PostgreSQL assessment results in Azure Migrate | https://learn.microsoft.com/en-us/azure/migrate/tutorial-review-postgresql-report?view=migrate |
+| Choose performance vs as-is sizing in Azure Catalyst | https://learn.microsoft.com/en-us/azure/migrate/target-right-sizing?view=migrate |
+| Assess on-premises PostgreSQL for migration to Azure flexible server | https://learn.microsoft.com/en-us/azure/migrate/tutorial-assess-postgresql?view=migrate |
+| Assess SQL Server instances for migration to Azure SQL options | https://learn.microsoft.com/en-us/azure/migrate/tutorial-assess-sql?view=migrate |
+| Review PostgreSQL assessment properties and migration options | https://learn.microsoft.com/en-us/azure/migrate/tutorial-review-postgresql-report?view=migrate |
 | Choose Azure compute equivalents for AWS workloads | https://learn.microsoft.com/en-us/azure/migration/migrate-compute-from-aws |
 | Select Azure database services for AWS migrations | https://learn.microsoft.com/en-us/azure/migration/migrate-databases-from-aws |
 | Plan migration of GCP databases to Azure | https://learn.microsoft.com/en-us/azure/migration/migrate-databases-from-google-cloud |
-| Compare AWS services to Azure for migration decisions | https://learn.microsoft.com/en-us/azure/migration/migrate-from-aws |
-| Map GCP services to Azure for workload migration | https://learn.microsoft.com/en-us/azure/migration/migrate-from-google-cloud |
-| Plan and decide on-premises to Azure migration | https://learn.microsoft.com/en-us/azure/migration/migrate-from-on-premises |
+| Compare AWS services to Azure for migration planning | https://learn.microsoft.com/en-us/azure/migration/migrate-from-aws |
+| Plan migration by comparing GCP and Azure services | https://learn.microsoft.com/en-us/azure/migration/migrate-from-google-cloud |
+| Plan migration from on-premises to Azure workloads | https://learn.microsoft.com/en-us/azure/migration/migrate-from-on-premises |
 | Plan an n-tier workload migration from on-premises to Azure | https://learn.microsoft.com/en-us/azure/migration/migrate-n-tier-from-on-premises-1-plan |
 | Adopt a five-phase approach to n-tier workload migration | https://learn.microsoft.com/en-us/azure/migration/migrate-n-tier-from-on-premises-introduction |
 | Plan migration of AWS security services to Azure | https://learn.microsoft.com/en-us/azure/migration/migrate-security-from-aws |
@@ -116,7 +121,6 @@ This skill requires **network access** to fetch documentation content:
 | Execute AWS to Azure workload cutover safely | https://learn.microsoft.com/en-us/azure/migration/migrate-workload-from-aws-execute |
 | End-to-end guidance for migrating one AWS workload | https://learn.microsoft.com/en-us/azure/migration/migrate-workload-from-aws-introduction |
 | Plan an AWS to Azure workload migration | https://learn.microsoft.com/en-us/azure/migration/migrate-workload-from-aws-plan |
-| Prepare AWS workloads and Azure environment for migration | https://learn.microsoft.com/en-us/azure/migration/migrate-workload-from-aws-prepare |
 | Choose tools for moving Azure resources across regions | https://learn.microsoft.com/en-us/azure/resource-mover/select-options-to-move-resources |
 
 ### Architecture & Design Patterns
@@ -159,9 +163,9 @@ This skill requires **network access** to fetch documentation content:
 ### Configuration
 | Topic | URL |
 |-------|-----|
-| Configure GitHub Copilot code insights in Azure Catalyst | https://learn.microsoft.com/en-us/azure/migrate/add-copilot-code-insights?view=migrate |
 | Configure Azure Migrate appliance server credentials | https://learn.microsoft.com/en-us/azure/migrate/add-server-credentials?view=migrate |
 | Use AppCAT 7 CLI commands and options | https://learn.microsoft.com/en-us/azure/migrate/appcat/appcat-7-cli-guide?view=migrate |
+| Configure Azure Catalyst assessment properties and defaults | https://learn.microsoft.com/en-us/azure/migrate/assessment-properties?view=migrate |
 | Configure custom script step type in Azure Catalyst | https://learn.microsoft.com/en-us/azure/migrate/azure-catalyst-common-script-1-0?view=migrate |
 | Configure server redeployment to Azure VMs with staging | https://learn.microsoft.com/en-us/azure/migrate/azure-catalyst-server-redeploy-1-0?view=migrate |
 | Configure agent-based server migration to Azure VMs (1.1) | https://learn.microsoft.com/en-us/azure/migrate/azure-catalyst-server-rehost-agent-based-1-1?view=migrate |
@@ -203,6 +207,7 @@ This skill requires **network access** to fetch documentation content:
 ### Integrations & Coding Patterns
 | Topic | URL |
 |-------|-----|
+| Add GitHub Copilot code insights to Azure Catalyst assessments | https://learn.microsoft.com/en-us/azure/migrate/add-copilot-code-insights?view=migrate |
 | Integrate CAST Highlight code scan reports with Azure Catalyst | https://learn.microsoft.com/en-us/azure/migrate/cast-highlights-integration?view=migrate |
 | Automate agentless VMware migrations with Azure Catalyst PowerShell | https://learn.microsoft.com/en-us/azure/migrate/how-to-automate-migration?view=migrate |
 | Automate VMware to Azure migration via Site Recovery REST | https://learn.microsoft.com/en-us/azure/migrate/how-to-automate-vmware-to-azure-migration-rest-api?view=migrate |

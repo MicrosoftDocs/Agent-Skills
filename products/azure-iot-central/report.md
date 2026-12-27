@@ -53,8 +53,8 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 90
+- **Updated Pages**: 0
+- **Unchanged**: 91
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-iot-central/azure-iot-central.csv`
 
@@ -74,11 +74,6 @@ confusable_not_for: Not for Azure IoT Hub (use azure-iot-hub), Azure IoT (use az
 | *(Unclassified)* | 35 | 38.5% |
 
 ## Changes
-
-### Updated Pages
-
-- [FAQ](https://learn.microsoft.com/en-us/azure/iot-central/core/howto-faq)
-  - Updated: 2025-09-24T22:10:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 

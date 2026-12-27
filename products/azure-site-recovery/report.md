@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   decision-making: 'Guidance on planning Azure Site Recovery DR: sizing, cost estimation,
     VM/managed disk choices, migration paths (VMware/Hyper-V/classic/Windows 2008),
@@ -22,25 +22,25 @@ category_descriptions:
   integrations: Automating and integrating Azure Site Recovery using PowerShell, ARM/Bicep/Terraform,
     ExpressRoute, Traffic Manager, and runbooks, including Hyper-V, VMware, shared
     disk, and Azure VM DR setups.
-  limits-quotas: VM support limits, high data churn thresholds, shared disk constraints,
-    safe coexistence with Azure Backup, and Mobility service CPU/memory/network usage
-    for Site Recovery.
+  limits-quotas: 'Limits, quotas, and support constraints for Azure Site Recovery:
+    VM compatibility, high churn thresholds, shared disks, safe use with Azure Backup,
+    and Mobility service resource usage.'
   best-practices: Best practices for preparing on-prem disks for ASR, reducing high
     data churn on protected VMs, and monitoring/tuning process server health and performance.
 skill_description: Expert knowledge for Azure Site Recovery development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when planning ASR for VMware/Hyper‑V, Azure VM DR, SAP/SQL apps, ADE/CMK encryption,
+  Use when protecting VMware/Hyper‑V/Azure VMs, SAP/SQL apps, AVS DR, ADE/CMK encryption,
   or Terraform/PowerShell automation, and other Azure Site Recovery related development
   tasks. Not for Azure Backup (use azure-backup), Azure Migrate (use azure-migrate),
-  Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Network (use
-  azure-virtual-network).
-use_when: Use when planning ASR for VMware/Hyper‑V, Azure VM DR, SAP/SQL apps, ADE/CMK
+  Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Machine Scale
+  Sets (use azure-vm-scalesets).
+use_when: Use when protecting VMware/Hyper‑V/Azure VMs, SAP/SQL apps, AVS DR, ADE/CMK
   encryption, or Terraform/PowerShell automation, and other Azure Site Recovery related
   development tasks.
 confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use azure-migrate),
-  Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Network (use
-  azure-virtual-network).
+  Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Machine Scale
+  Sets (use azure-vm-scalesets).
 ---
 # Azure Site Recovery Crawl Report
 
@@ -54,8 +54,8 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 4
-- **Unchanged**: 176
+- **Updated Pages**: 2
+- **Unchanged**: 178
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-site-recovery/azure-site-recovery.csv`
 
@@ -78,14 +78,10 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 
 ### Updated Pages
 
-- [Migrate on-premises Windows Server 2008 servers to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/migrate-tutorial-windows-server-2008)
-  - Updated: 2026-10-15T11:42:00.000Z → 2026-11-29T06:11:00.000Z
-- [Transport Layer Security](https://learn.microsoft.com/en-us/azure/site-recovery/transport-layer-security)
-  - Updated: 2026-10-15T11:42:00.000Z → 2026-12-09T06:11:00.000Z
-- [Reprotect VMs](https://learn.microsoft.com/en-us/azure/site-recovery/avs-tutorial-reprotect)
-  - Updated: 2026-10-15T11:42:00.000Z → 2026-11-29T06:11:00.000Z
-- [Reprotection and failback of VMware VMs errors](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-failback-reprotect)
-  - Updated: 2026-10-15T11:42:00.000Z → 2026-11-29T06:11:00.000Z
+- [Release notes](https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-whats-new)
+  - Updated: 2026-10-30T08:00:00.000Z → 2026-12-12T08:00:00.000Z
+- [Azure to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-support-matrix)
+  - Updated: 2026-11-23T08:00:00.000Z → 2026-12-12T08:00:00.000Z
 
 ## Classified Pages
 
@@ -102,10 +98,10 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 | [Protection errors](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-protection-errors) | troubleshooting | 0.90 | Explicit troubleshooting guide for protection errors; will contain specific error codes/messages and their resolutions, which is classic expert troubleshooting content. |
 | [Replication errors](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-replication) | troubleshooting | 0.90 | Explicit troubleshooting for replication issues; includes common issues and specific errors with their resolutions. |
 | [Virtual Machine errors](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-virtual-machine-errors) | troubleshooting | 0.90 | Troubleshooting VM errors during replication; organized by error with causes and fixes, which is product-specific troubleshooting knowledge. |
+| [Azure to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-support-matrix) | limits-quotas | 0.86 | Support matrix pages for Azure Site Recovery list detailed, product-specific constraints: supported/unsupported VM sizes, OS versions, disk types, encryption options, networking configurations, and other prerequisites for Azure-to-Azure disaster recovery. These are expressed as exact compatibility rules and limits per scenario/feature, which are not generally known to an LLM from training and are critical for planning DR. While not always numeric quotas, the matrix is essentially a set of precise support limits and constraints for different configurations, fitting best under limits-quotas. |
 | [Reprotection and failback of VMware VMs errors](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-failback-reprotect) | troubleshooting | 0.86 | The article focuses on diagnosing and resolving specific failback and reprotection issues for VMware VM disaster recovery with Azure Site Recovery. It is organized around concrete failure scenarios during failback from Azure to on-premises, with product-specific steps and guidance unique to Azure Site Recovery, fitting the troubleshooting criteria. |
 | [VMware vCenter discovery failures](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-vcenter-discovery-failures) | troubleshooting | 0.86 | The page is a focused troubleshooting guide for VMware vCenter discovery failures in Azure Site Recovery. It is organized around specific failure scenarios and provides product-specific diagnosis and resolution steps, likely including concrete error messages, log locations, and prescribed fixes. This matches the troubleshooting criteria of symptom → cause → solution with Azure Site Recovery–specific details that go beyond generic debugging knowledge. |
 | [Azure Site Recovery Provider upgrade failures](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-azure-troubleshoot-upgrade-failures) | troubleshooting | 0.85 | Targets upgrade failures with specific causes and fixes; product-version-specific troubleshooting guidance. |
-| [Azure to Azure](https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-support-matrix) | limits-quotas | 0.85 | Support matrix pages for Azure Site Recovery typically list detailed, product-specific constraints (supported/unsupported VM types, OS versions, disk sizes, replication limits) in tabular form, which are exact values and conditions not generally known from training. |
 | [Mobility agent health](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-troubleshoot-mobility-agent-health) | troubleshooting | 0.85 | Troubleshooting guide specifically for Azure Site Recovery VMware mobility agent health issues; likely organized by health/error states with concrete causes and resolutions, including product-specific steps and possibly error messages, matching the troubleshooting criteria. |
 | [Replication appliance health](https://learn.microsoft.com/en-us/azure/site-recovery/vmware-troubleshoot-appliance-health-issue) | troubleshooting | 0.85 | Health issues for replication appliance are diagnosed with specific checks and resolutions; this is expert troubleshooting content. |
 | [Hyper-V replication errors](https://learn.microsoft.com/en-us/azure/site-recovery/hyper-v-azure-troubleshoot) | troubleshooting | 0.84 | The article describes common issues when replicating on-premises Hyper-V VMs to Azure using Azure Site Recovery and how to troubleshoot them. It is a problem-resolution guide for a specific product scenario, likely listing concrete error conditions, causes, and remediation steps unique to Hyper-V to Azure replication, which fits the troubleshooting sub-skill definition. |
@@ -274,5 +270,5 @@ confusable_not_for: Not for Azure Backup (use azure-backup), Azure Migrate (use 
 | [Setup disaster recovery on an on-premises VMware VM](https://learn.microsoft.com/en-us/azure/site-recovery/quickstart-enable-replication) | 0.20 | Quickstart for enabling VMware replication; focused on basic setup steps rather than exhaustive configuration or troubleshooting content. |
 | [Walkthrough-Set up disaster recovery for Azure Stack Hub](https://learn.microsoft.com/en-us/azure/site-recovery/azure-stack-site-recovery) | 0.20 | Appears to be a procedural/tutorial article on setting up disaster recovery for Azure Stack Hub VMs to Azure; summary shows no specific limits, configuration tables, error codes, or product-specific numeric thresholds. |
 | [Feature releases](https://learn.microsoft.com/en-us/azure/site-recovery/feature-updates-whats-new) | 0.10 | A 'what's new' feature updates page is primarily release/marketing-style change notes and high-level descriptions of new capabilities. It typically lacks detailed limits, configuration tables, error codes, or decision matrices, so it does not meet the expert-knowledge criteria for any sub-skill type. |
-| [Release notes](https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-whats-new) | 0.10 | Release notes / what's new summary without detailed limits, configs, error codes, or decision matrices. Primarily high-level feature announcements, not deep technical guidance. |
+| [Release notes](https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-whats-new) | 0.10 | Release notes and feature updates summary without detailed limits, configuration parameters, error codes, or decision matrices; primarily high-level change log rather than deep technical reference. |
 | [Deployment Planner version history](https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-deployment-planner-history) | - | Version history and release notes summaries generally list fixes and limitations at a high level without detailed configuration parameters, limits tables, or troubleshooting mappings; the description suggests no deep technical guidance beyond what an LLM would already know conceptually. |

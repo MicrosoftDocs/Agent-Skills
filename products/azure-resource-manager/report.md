@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   best-practices: Best practices for authoring, validating, and maintaining Bicep/ARM
     templates and deployment scripts, including linting, locations, IDs, types, dependencies,
@@ -11,8 +11,8 @@ category_descriptions:
     scopes, dependencies, linter, extensions, tags, policy, portal Form view, custom
     providers, monitoring, and governance.'
   troubleshooting: 'Diagnosing and fixing Bicep/ARM deployment issues: compiler diagnostics
-    (BCP codes), decorator/type errors, template/resource name/scope problems, policy/quota/SKU/location
-    failures, and installation/MCP server troubles.'
+    (BCP codes), template/resource errors, policy/quota/SKU problems, installation/MCP
+    server, and monitoring/debugging.'
   deployment: 'Deploying and moving Azure resources with ARM/Bicep: CI/CD pipelines,
     GitHub/Azure Pipelines, what-if/drift, regional/subscription relocation, and template-based
     deployment practices.'
@@ -31,17 +31,16 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Resource Manager development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when authoring Bicep/ARM templates, using CLI/PowerShell/REST, deploying via
-  CI/CD, or securing with Key Vault/RBAC, and other Azure Resource Manager related
-  development tasks. Not for Azure Policy (use azure-policy), Azure Resource Graph
-  (use azure-resource-graph), Azure Portal (use azure-portal), Azure Networking (use
-  azure-networking).
-use_when: Use when authoring Bicep/ARM templates, using CLI/PowerShell/REST, deploying
-  via CI/CD, or securing with Key Vault/RBAC, and other Azure Resource Manager related
-  development tasks.
+  Use when authoring Bicep/ARM templates, using CLI/PowerShell/REST, integrating Key
+  Vault, or running what-if/drift, and other Azure Resource Manager related development
+  tasks. Not for Azure Policy (use azure-policy), Azure Resource Graph (use azure-resource-graph),
+  Azure Portal (use azure-portal), Azure Role-based access control (use azure-rbac).
+use_when: Use when authoring Bicep/ARM templates, using CLI/PowerShell/REST, integrating
+  Key Vault, or running what-if/drift, and other Azure Resource Manager related development
+  tasks.
 confusable_not_for: Not for Azure Policy (use azure-policy), Azure Resource Graph
-  (use azure-resource-graph), Azure Portal (use azure-portal), Azure Networking (use
-  azure-networking).
+  (use azure-resource-graph), Azure Portal (use azure-portal), Azure Role-based access
+  control (use azure-rbac).
 ---
 # Azure Resource Manager Crawl Report
 
@@ -55,8 +54,8 @@ confusable_not_for: Not for Azure Policy (use azure-policy), Azure Resource Grap
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 21
-- **Unchanged**: 495
+- **Updated Pages**: 1
+- **Unchanged**: 515
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-resource-manager/azure-resource-manager.csv`
 
@@ -65,61 +64,22 @@ confusable_not_for: Not for Azure Policy (use azure-policy), Azure Resource Grap
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 5 | 1.0% |
-| best-practices | 54 | 10.5% |
+| best-practices | 53 | 10.3% |
 | configuration | 63 | 12.2% |
 | decision-making | 10 | 1.9% |
 | deployment | 45 | 8.7% |
 | integrations | 56 | 10.9% |
 | limits-quotas | 23 | 4.5% |
 | security | 29 | 5.6% |
-| troubleshooting | 98 | 19.0% |
+| troubleshooting | 99 | 19.2% |
 | *(Unclassified)* | 133 | 25.8% |
 
 ## Changes
 
 ### Updated Pages
 
-- [User-defined functions (func)](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/user-defined-functions)
-  - Updated: 2026-12-08T23:12:00.000Z → 2026-12-14T08:00:00.000Z
-- [All functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions)
-  - Updated: 2026-12-06T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [Any function](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-any)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [Array functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-array)
-  - Updated: 2026-06-03T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [CIDR functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-cidr)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [Date functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-date)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [Deployment functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-deployment)
-  - Updated: 2026-01-07T19:08:00.000Z → 2026-12-16T18:12:00.000Z
-- [File functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-files)
-  - Updated: 2026-07-15T17:11:00.000Z → 2026-12-16T18:12:00.000Z
-- [Flow-control functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-flow-control)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [Lambda functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-lambda)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [Logical functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-logical)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [Numeric functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-numeric)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [Object functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-object)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [Parameters file functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-parameters-file)
-  - Updated: 2026-12-08T23:12:00.000Z → 2026-12-16T18:12:00.000Z
-- [Resource functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-resource)
-  - Updated: 2026-12-09T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [Scope functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-scope)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [String functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-string)
-  - Updated: 2026-06-03T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Best practices](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/best-practices)
-  - Updated: 2026-07-14T22:16:00.000Z → 2026-12-16T18:12:00.000Z
-- [Modularize templates](https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/linked-templates)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- [Deploy - CLI](https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-cli)
-  - Updated: 2026-06-26T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- *...and 1 more*
+- [Known issues](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-stacks-known-issues)
+  - Updated: 2026-12-10T18:13:00.000Z → 2026-12-22T23:11:00.000Z
 
 ## Classified Pages
 
@@ -234,6 +194,7 @@ confusable_not_for: Not for Azure Policy (use azure-policy), Azure Resource Grap
 | [BCP456](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/diagnostics/bcp456) | troubleshooting | 0.78 | Diagnostic page for BCP456 includes a specific error ID/message, explains the exact condition (running compiler version not satisfying effectivebicep.versionrequirement in bicepconfig.json), and provides targeted resolution steps. This is product-specific troubleshooting knowledge that maps a concrete symptom to cause and fix. |
 | [Bicep config file](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-config) | configuration | 0.78 | The page describes the optional bicepconfig.json file, how it is discovered (same or parent directories, or via --config), and how it merges with the default configuration. This includes product-specific configuration behavior and parameters for customizing the Bicep development environment, which are not generic knowledge. It focuses on configuration mechanics rather than conceptual overview. |
 | [Bicep config inheritance](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-config-inheritance) | configuration | 0.78 | Page describes the bicepconfig.json extends feature, including specific configuration settings (such as linter rules and module aliases) and how inheritance/overrides work across files. This is product-specific configuration behavior that an LLM is unlikely to fully know from training, and it focuses on concrete config options rather than conceptual overview. |
+| [Known issues](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-stacks-known-issues) | troubleshooting | 0.78 | The page enumerates product-specific limitations and known issues for Azure Resource Manager deployment stacks, along with recommended workarounds. These are concrete, symptom-focused behaviors (for example, specific scenarios where stacks fail or behave unexpectedly) and guidance on how to mitigate them, which are not generally known from training data. The structure is effectively symptom/limitation → cause/constraint → workaround, fitting the troubleshooting category better than generic limits-quotas or best-practices. |
 | [BCP055](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/diagnostics/bcp055) | troubleshooting | 0.76 | Explains a particular Bicep error (BCP055) with its wording and context, mapping symptom to cause and fix, which is expert troubleshooting content. |
 | [BCP057](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/diagnostics/bcp057) | troubleshooting | 0.76 | Documents the exact BCP057 diagnostic, its conditions, and relation to BCP082, providing specific error-handling guidance. |
 | [BCP081](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/diagnostics/bcp081) | troubleshooting | 0.76 | Documents BCP081, including its message and implications (validation unavailable but deployment allowed), which is nuanced troubleshooting behavior. |
@@ -452,7 +413,6 @@ confusable_not_for: Not for Azure Policy (use azure-policy), Azure Resource Grap
 | [Evaluation phases](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/evaluation-phases) | best-practices | 0.65 | Explains when different Bicep values are evaluated and ties that to common errors when combining imports, modules, parameter files, and template specs; provides product-specific guidance on avoiding subtle evaluation-order issues. |
 | [Functions across scopes](https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/scope-functions) | configuration | 0.65 | Page explains how specific ARM template functions behave differently depending on deployment scope (tenant, management group, subscription, resource group). It provides detailed, product-specific rules for function resolution and scope behavior, which are configuration semantics rather than generic concepts. |
 | [Integrate Key Vault](https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/template-tutorial-use-key-vault) | security | 0.65 | Explains product-specific pattern for referencing Key Vault secrets via static IDs in parameter files; includes secure parameter handling details unique to ARM templates and Key Vault integration. |
-| [Known issues](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deployment-stacks-known-issues) | best-practices | 0.65 | Lists specific limitations and known issues for deployment stacks with recommended workarounds. These are product-specific gotchas and mitigation steps that go beyond generic knowledge. |
 | [Logical functions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/bicep-functions-logical) | integrations | 0.65 | Describes the bool() function and how logical functions map to Bicep operators. This is product-specific function behavior and mapping, fitting integrations & coding patterns. |
 | [Logical operators](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/operators-logical) | integrations | 0.65 | Details logical operators (&&, ||, ??, ?: etc.) and their behavior in Bicep; specific to this DSL. |
 | [Manage - Commands](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage-private-link-access-commands) | security | 0.65 | Documents specific API operations for getting and deleting ARM private link resources; these are security-related management operations unique to this feature. |

@@ -1,9 +1,9 @@
 ---
 name: azure-speech
-description: Expert knowledge for Azure Speech in Foundry Tools development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Speech STT/TTS, Voice Live avatars/interpreter, SSML/containers, telephony/SIP, or custom voice models, and other Azure Speech in Foundry Tools related development tasks. Not for Azure Content Understanding in Foundry Tools (use azure-content-understanding), Azure AI Language (use azure-language-service), Azure Translator (use azure-translator), Azure AI Bot Service (use azure-bot-service).
+description: Expert knowledge for Azure Speech in Foundry Tools development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Azure Speech STT/TTS, Voice Live avatars, containers/Kubernetes, telephony/SIP, or translation APIs, and other Azure Speech in Foundry Tools related development tasks. Not for Azure Content Understanding in Foundry Tools (use azure-content-understanding), Azure AI Language (use azure-language-service), Azure Translator (use azure-translator), Azure AI Immersive Reader (use azure-immersive-reader).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Speech in Foundry Tools Skill
@@ -26,11 +26,11 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L36-L44 | Diagnosing and fixing Azure Speech-to-text, SDK, and container errors, including session/transcription ID lookup, common failure patterns, and step‑by‑step troubleshooting in Foundry Tools. |
 | Best Practices | L45-L63 | Best practices for audio/video data prep, custom voice/avatars, latency and memory tuning, accuracy features (phrase lists, keywords, LID), reliability, and evaluation of Azure Speech and Voice Live. |
-| Decision Making | L64-L81 | Guidance on choosing Azure/MAI speech/voice APIs, fast transcription options, telephony vs voice agents, and step‑by‑step migrations between Speech REST and custom voice services. |
-| Limits & Quotas | L82-L93 | Limits, quotas, regions, and lifecycle rules for Azure Speech text-to-speech, custom/partner voices, multichannel transcription, and language/voice availability. |
-| Security | L94-L107 | Securing Azure AI Speech: auth (Entra, RBAC), network isolation (VNet, Private Link, sovereign clouds), encryption/BYOK/BYOS, compliance/consent, and secure custom/voice/avatar model integration. |
-| Configuration | L108-L147 | Configuring Azure Speech/Voice Live behavior: SDK/CLI inputs, logging, containers, SSML, pronunciation, avatars, Live Interpreter, and event/config references for streaming, TTS, and diarization. |
-| Integrations & Coding Patterns | L148-L177 | Patterns and APIs for integrating Azure Speech (STT, TTS, avatars, translation) with Voice Live, telephony/SIP, OpenAI chat, MCP, Power Automate, and SDK/REST clients. |
+| Decision Making | L64-L80 | Guidance on choosing Azure/MAI speech/voice APIs, fast transcription options, telephony vs voice agents, and step‑by‑step migrations between Speech REST and custom voice services. |
+| Limits & Quotas | L81-L91 | Limits, quotas, regions, and lifecycle rules for Azure Speech text-to-speech, custom/partner voices, multichannel transcription, and language/voice availability. |
+| Security | L92-L105 | Securing Azure AI Speech: auth (Entra, RBAC), network isolation (VNet, Private Link, sovereign clouds), encryption/BYOK/BYOS, compliance/consent, and secure custom/voice/avatar model integration. |
+| Configuration | L106-L147 | Configuring Azure Speech and Voice Live behavior: audio input, streaming/batch STT/TTS, regions/endpoints, logging/tracing, containers, pronunciation/SSML, avatars, and API event settings. |
+| Integrations & Coding Patterns | L148-L177 | Patterns and APIs for integrating Azure Speech and Voice Live with apps, agents, telephony/SIP, REST/SDK, avatars, translation, transcription, and function-calling workflows. |
 | Deployment | L178-L187 | Deploying and running Azure Speech services (STT, TTS, language ID) via containers, Kubernetes/Helm, and batch APIs, including custom models and on-premises setups. |
 
 ### Troubleshooting
@@ -76,7 +76,6 @@ This skill requires **network access** to fetch documentation content:
 | Migrate from v3 text-to-speech to custom voice REST API | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/migrate-to-custom-voice-api |
 | Migrate Speech-to-text REST from v3.0 to v3.1 | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/migrate-v3-0-to-v3-1 |
 | Migrate Speech to text REST API v3.1 to v3.2 | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/migrate-v3-1-to-v3-2 |
-| Choose and plan Voice Live API usage | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live |
 | Choose between Voice Live telephony and Foundry voice agents | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-telephony |
 
 ### Limits & Quotas
@@ -88,7 +87,6 @@ This skill requires **network access** to fetch documentation content:
 | Check language and voice availability in Azure Speech | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support |
 | Use Partner Voices preview and understand its constraints | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/partner-voices |
 | Custom voice endpoint limits for Speech service | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/professional-voice-deploy-endpoint |
-| Find supported Azure Speech regions and endpoints | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/regions |
 | Reference quotas and limits for Azure Speech | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-services-quotas-and-limits |
 
 ### Security
@@ -129,9 +127,11 @@ This skill requires **network access** to fetch documentation content:
 | Configure audio and transcription logging for Speech recognition | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/logging-audio-transcription |
 | Upload and validate training datasets for professional voice | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/professional-voice-create-training-set |
 | Configure Azure Speech text-to-speech avatar options | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/quickstarts/get-started-text-to-speech-avatar |
+| Use correct Azure Speech region identifiers and endpoints | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/regions |
 | Configure Azure Speech containers runtime settings | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-configuration |
 | Configure and run Azure Speech language ID containers | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-lid |
 | Configure Redis cache for speech diarization containers | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-container-speech-to-text-diarization-cache |
+| Use SSML phonetic alphabets in Azure Speech | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-ssml-phonetic-sets |
 | Control speech output using SSML configuration | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup |
 | Configure pronunciation with SSML phonemes and lexicons | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation |
 | Structure SSML documents and events for Speech | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-structure |
@@ -153,10 +153,11 @@ This skill requires **network access** to fetch documentation content:
 | Configure and call speech translation APIs | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-translate-speech |
 | Integrate Voice Live with Foundry text agents | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-agent-integration |
 | Implement function calling in Voice Live sessions | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-function-calling |
+| Call GPT-Live models through the Voice Live API | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-gpt-live |
 | Integrate Voice Live with Microsoft Foundry hosted agents | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-hosted-agent-integration |
 | Connect MCP servers to Voice Live sessions | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-mcp-server |
 | Add proactive greeting messages to Voice Live agents | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-proactive-messages |
-| Use Voice Live for real-time audio transcription | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription |
+| Run standalone Voice Live transcription sessions via SDK | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription |
 | Integrate MAI-Transcribe-2-Streaming via Realtime API | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe-2-streaming-realtime |
 | Integrate MAI-Transcribe-2-Streaming with Speech SDK | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe-2-streaming-speech-sdk |
 | Integrate Azure Speech with Azure OpenAI chat | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/openai-speech |
@@ -165,7 +166,6 @@ This skill requires **network access** to fetch documentation content:
 | Call Azure Speech-to-Text via REST API | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text |
 | Call Azure Speech-to-text short audio REST API | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text-short |
 | Call Speech text to speech REST API endpoints | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech |
-| Use SSML phonetic alphabets with Azure Speech | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-ssml-phonetic-sets |
 | Use SSML to customize Azure Speech voices | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice |
 | Generate Speech service REST clients from Swagger | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/swagger-documentation |
 | Control text to speech avatar gestures with SSML | https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/avatar-gestures-with-ssml |

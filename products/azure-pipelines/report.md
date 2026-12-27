@@ -53,8 +53,8 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 578
+- **Updated Pages**: 0
+- **Unchanged**: 579
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-pipelines/azure-pipelines.csv`
 
@@ -74,11 +74,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Boards (use a
 | *(Unclassified)* | 60 | 10.4% |
 
 ## Changes
-
-### Updated Pages
-
-- [Manage variable groups](https://learn.microsoft.com/en-us/azure/devops/pipelines/library/variable-groups?view=azure-devops)
-  - Updated: 2025-07-15T16:57:00.000Z → 2026-12-14T08:00:00.000Z
 
 ## Classified Pages
 
