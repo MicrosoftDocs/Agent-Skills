@@ -1,9 +1,9 @@
 ---
 name: azure-cost-management
-description: Expert knowledge for Cost Management development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Azure billing APIs, budgets/alerts, reservations/savings plans, exports to storage, or EA/MCA/CSP accounts, and other Cost Management related development tasks. Not for Azure Advisor (use azure-advisor), Azure Monitor (use azure-monitor), Azure Impact Reporting (use azure-impact-reporting), Azure Quotas (use azure-quotas).
+description: Expert knowledge for Cost Management development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing Azure cost views/tags, budgets/alerts, exports APIs, reservations/savings plans, or EA/MCA billing, and other Cost Management related development tasks. Not for Azure Advisor (use azure-advisor), Azure Carbon Optimization (use azure-carbon-optimization), Azure Impact Reporting (use azure-impact-reporting), Azure Monitor (use azure-monitor).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Cost Management Skill
@@ -26,7 +26,7 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L36-L65 | Diagnosing and fixing Azure billing, subscription, reservations, savings plans, payment, and portal access errors, including sign-up, student accounts, MCA/EA/CSP billing, and utilization issues. |
 | Best Practices | L66-L77 | Best practices for analyzing Azure costs, optimizing spend (reservations, Hybrid Benefit, Advisor), managing subscriptions, and planning organization-wide cost management. |
-| Decision Making | L78-L123 | Guidance on choosing Azure billing models, reservations, savings plans, cost allocation, subscription/offer transfers, and EA/MCA/CSP migrations to optimize and understand costs. |
+| Decision Making | L78-L123 | Deciding Azure cost-saving and billing strategies: reservations vs savings plans, EA/MCA/CSP migrations, subscription transfers, discounts, and cost allocation/analysis choices. |
 | Limits & Quotas | L124-L136 | Limits, quotas, and timing for Cost Management data, free account credits, subscription spending, reservations, savings plans, multiple subscriptions, and dormant billing accounts. |
 | Security | L137-L160 | Managing secure access to Azure billing, cost data, subscriptions, reservations, savings plans, tax docs, and EA/MCA roles using RBAC, admin roles, policies, and cross-tenant configurations |
 | Configuration | L161-L185 | Configuring Cost Management: tags, alerts, budgets, exports, cost views/filtering, reservation scope/renewal/amortization, SQL license/HBI setup, and subscription/billing ownership policies. |
@@ -82,7 +82,7 @@ This skill requires **network access** to fetch documentation content:
 | Plan and implement Azure cost allocation strategies | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/cost-allocation-introduction |
 | Choose and use built-in Cost Analysis views | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/cost-analysis-built-in-views |
 | Plan migration from EA to MCA Cost Management APIs | https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/migrate-cost-management-api |
-| Decide and manage Azure Enterprise Agreement billing | https://learn.microsoft.com/en-us/azure/cost-management-billing/enterprise-agreement-faq |
+| Understand Azure EA billing and account behaviors | https://learn.microsoft.com/en-us/azure/cost-management-billing/enterprise-agreement-faq |
 | Understand Azure data transfer fees and scenarios | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/data-transfer-fees |
 | Decide on Azure EA VM reserved instances savings | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/ea-portal-vm-reservations |
 | Evaluate Azure EA pricing and usage calculations | https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/ea-pricing-overview |

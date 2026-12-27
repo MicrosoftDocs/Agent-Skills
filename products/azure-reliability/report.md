@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   decision-making: Guidance on choosing Azure regions/services for resilience, using
     region pairs and multiregion features, and designing highly available Key Vault
@@ -32,13 +32,13 @@ confusable_not_for: Not for Azure Resiliency (use azure-resiliency), Azure Monit
 - **Total Pages**: 94
 - **Fetched**: 94
 - **Fetch Failed**: 0
-- **Classified**: 55
-- **Unclassified**: 39
+- **Classified**: 54
+- **Unclassified**: 40
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 3
-- **Unchanged**: 91
+- **Updated Pages**: 1
+- **Unchanged**: 93
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-reliability/azure-reliability.csv`
 
@@ -47,21 +47,17 @@ confusable_not_for: Not for Azure Resiliency (use azure-resiliency), Azure Monit
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 10 | 10.6% |
-| best-practices | 37 | 39.4% |
+| best-practices | 36 | 38.3% |
 | decision-making | 6 | 6.4% |
 | limits-quotas | 2 | 2.1% |
-| *(Unclassified)* | 39 | 41.5% |
+| *(Unclassified)* | 40 | 42.6% |
 
 ## Changes
 
 ### Updated Pages
 
-- [Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/reliability/reliability-foundry-iq)
-  - Updated: 2026-11-19T18:12:00.000Z → 2026-12-16T23:09:00.000Z
-- [Azure Key Vault](https://learn.microsoft.com/en-us/azure/reliability/reliability-key-vault)
-  - Updated: 2026-01-22T18:34:00.000Z → 2026-12-18T12:03:00.000Z
-- [Azure Key Vault Managed HSM](https://learn.microsoft.com/en-us/azure/reliability/reliability-managed-hsm)
-  - Updated: 2026-06-24T22:12:00.000Z → 2026-12-18T12:03:00.000Z
+- [Azure Monitor Logs](https://learn.microsoft.com/en-us/azure/reliability/reliability-monitor-logs)
+  - Updated: 2026-06-24T06:03:00.000Z → 2026-12-20T23:03:00.000Z
 
 ## Classified Pages
 
@@ -101,7 +97,6 @@ confusable_not_for: Not for Azure Resiliency (use azure-resiliency), Azure Monit
 | [Azure Database for MySQL](https://learn.microsoft.com/en-us/azure/reliability/reliability-database-mysql) | best-practices | 0.68 | Reliability guidance for Azure Database for MySQL typically includes product-specific recommendations (for example, how to configure HA/DR, backup/restore behavior, handling transient faults, and zone/region outage strategies) that go beyond generic concepts. These are actionable DO/DON'T patterns tied to this service’s capabilities rather than just conceptual reliability theory. |
 | [Azure Key Vault](https://learn.microsoft.com/en-us/azure/reliability/reliability-key-vault) | decision-making | 0.68 | Reliability guidance for Azure Key Vault typically includes product-specific recommendations on handling transient faults, zone and region failures, backup/restore options, and SLA implications. This goes beyond conceptual reliability and helps decide how to architect Key Vault usage (for example, region pairing, failover strategies, and recovery planning) for different outage scenarios, which aligns best with decision-making. It is not focused on numeric limits/quotas or pure configuration tables. |
 | [Azure Key Vault Managed HSM](https://learn.microsoft.com/en-us/azure/reliability/reliability-managed-hsm) | decision-making | 0.68 | The Managed HSM reliability page is focused on how to make the service resilient to transient faults, partition failures, zone and region outages, and service maintenance, plus backup/restore guidance. These are product-specific resiliency and recovery patterns that inform architectural choices (for example, deployment topology, failover strategy, and backup planning) rather than generic concepts, fitting the decision-making sub-skill. It does not primarily present numeric limits or detailed configuration parameter tables. |
-| [Azure Monitor Logs](https://learn.microsoft.com/en-us/azure/reliability/reliability-monitor-logs) | best-practices | 0.68 | Page focuses on making Log Analytics workspaces resilient to specific outage scenarios (transient faults, AZ outages, region outages) with product-specific guidance and patterns. While not about numeric limits, it provides concrete, Azure Monitor Logs–specific resiliency recommendations and configurations that go beyond generic reliability concepts, fitting best-practices. |
 | [Azure VM Image Builder](https://learn.microsoft.com/en-us/azure/reliability/reliability-vm-image-builder) | best-practices | 0.68 | The page focuses on making Azure VM Image Builder resilient to specific failure modes (transient faults, zone/region outages, service maintenance, backup/restore). It provides product-specific resiliency guidance and patterns for this service rather than generic reliability theory, fitting best under best-practices. It does not emphasize numeric limits, decision matrices, or deployment matrices. |
 | [Azure Application Gateway v2](https://learn.microsoft.com/en-us/azure/reliability/reliability-application-gateway-v2) | best-practices | 0.66 | Explains how to use AZs and multi-region deployment patterns for Application Gateway v2 to handle transient faults and outages; product-specific reliability design. |
 | [Azure Managed Redis](https://learn.microsoft.com/en-us/azure/reliability/reliability-managed-redis) | best-practices | 0.66 | Guidance for handling transient faults, AZ and region outages, maintenance, and backup/restore in Managed Redis; product-specific resiliency practices. |
@@ -164,5 +159,6 @@ confusable_not_for: Not for Azure Resiliency (use azure-resiliency), Azure Monit
 | [Redundancy, replication, and backup](https://learn.microsoft.com/en-us/azure/reliability/concept-redundancy-replication-backup) | 0.10 | General introduction to redundancy, replication, and backup as reliability concepts. The summary does not indicate product-specific parameters, limits, or detailed best-practice configurations; it’s foundational theory. |
 | [Shared responsibility for reliability](https://learn.microsoft.com/en-us/azure/reliability/concept-shared-responsibility) | 0.10 | Explains the shared responsibility model for reliability. This is conceptual guidance about roles and responsibilities, without specific configuration values, limits, or troubleshooting details. |
 | [What are Azure availability zones?](https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview) | 0.10 | High-level explanation of availability zones and resilience concepts. No indication of numeric limits, product-specific configuration tables, or detailed decision criteria; it’s a conceptual overview of what availability zones are and why they matter. |
+| [Azure Monitor Logs](https://learn.microsoft.com/en-us/azure/reliability/reliability-monitor-logs) | - | Appears to be a conceptual reliability and resiliency overview for Azure Monitor Logs and Log Analytics workspaces, without specific numeric limits, configuration tables, error-code-based troubleshooting, or detailed decision matrices. Content is about shared responsibility and general resiliency patterns rather than product-specific expert details. |
 | [Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/reliability/reliability-foundry-iq) | - | The summary indicates a reliability overview for Foundry IQ (Azure AI Search), covering shared responsibility, transient faults, zones, multiregion deployments, backups, and maintenance. It doesn't mention specific numeric limits, configuration tables, error codes, or decision matrices with thresholds. This is conceptual reliability guidance rather than detailed product-specific expert data. |
 | [How to read a service-level agreement (SLA)](https://learn.microsoft.com/en-us/azure/reliability/concept-service-level-agreements) | - | This article explains how to interpret SLAs conceptually and contractually. It is general guidance on reading SLAs, without product-specific numeric limits, configuration parameters, or decision matrices with quantified thresholds. It does not meet the expert-knowledge criteria for any sub-skill type. |

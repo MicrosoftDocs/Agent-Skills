@@ -1,9 +1,9 @@
 ---
 name: azure-defender-for-cloud
-description: Expert knowledge for Azure Defender For Cloud development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when securing VMs/containers, integrating SIEM via APIs/ARG, enabling multicloud plans, or exporting alerts, and other Azure Defender For Cloud related development tasks. Not for Azure Security (use azure-security), Azure Sentinel (use azure-sentinel), Azure DDoS Protection (use azure-ddos-protection), Azure Firewall (use azure-firewall).
+description: Expert knowledge for Azure Defender For Cloud development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when enabling Defender plans, securing containers/VMs/SQL, integrating SIEM/XDR, or automating alerts via API/CLI, and other Azure Defender For Cloud related development tasks. Not for Azure Defender For Iot (use azure-defender-for-iot), Azure DDoS Protection (use azure-ddos-protection), Azure Security (use azure-security), Azure Sentinel (use azure-sentinel).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Defender For Cloud Skill
@@ -26,13 +26,13 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L37-L85 | Diagnosing, interpreting, and responding to Defender for Cloud security alerts and deployment issues across Azure, AWS, and GCP services, plus validation, incident references, and common troubleshooting. |
 | Best Practices | L86-L103 | Guides for investigating and remediating Defender for Cloud findings: OS baselines, EDR/Endpoint, storage, SQL, VM JIT/app control, and container/image vulnerabilities. |
-| Decision Making | L104-L132 | Planning, cost estimation, migration, and plan selection for Defender for Cloud across Azure, AWS, GCP, portals, agents, secure score, CNAPP, DevOps, and multicloud ownership. |
-| Architecture & Design Patterns | L133-L141 | Multicloud security architecture for Defender for Cloud: connector auth for AWS/GCP, secure/private connectivity, container protection design, ownership models, and applying Zero Trust. |
-| Limits & Quotas | L142-L151 | Limits, quotas, and constraints for Defender for Cloud: server data ingestion, portal UX limitations, alert export caps, free trial limits, data collection extensions, and storage malware scan result behavior. |
-| Security | L152-L211 | Configuring Defender for Cloud security controls, roles, permissions, exemptions, and recommendations across VMs, containers, storage, databases, Kubernetes, identity, and regulatory compliance. |
-| Configuration | L212-L290 | Configuring Defender for Cloud features: enabling plans, sensors, agents, alerts, exports, vulnerability/malware scanning, data security, containers, SQL/Storage, and CI/CD/DevOps integrations. |
-| Integrations & Coding Patterns | L291-L324 | Integrating Defender for Cloud with SIEMs, XDR, ITSM, CI/CD, multi-cloud logs, and using APIs/CLI/ARG to query, export, and automate alerts, vulnerabilities, SBOM, and SQL VA data. |
-| Deployment | L325-L343 | Guides for planning and deploying Defender for Cloud and its plans/sensors at scale across Kubernetes, multicloud, servers, CI/CD, and automation, including prerequisites and platform support. |
+| Decision Making | L104-L133 | Planning and cost/plan decisions for Defender for Cloud: choosing portals/plans, estimating and allocating costs, migration paths (Storage, agents, FIM, BYOL), multicloud/DevOps usage, and secure score changes. |
+| Architecture & Design Patterns | L134-L142 | Multicloud security architecture for Defender for Cloud: connector auth for AWS/GCP, secure/private connectivity, container protection design, ownership models, and applying Zero Trust. |
+| Limits & Quotas | L143-L152 | Limits, quotas, and behaviors for Defender for Cloud: server data ingestion, portal UX constraints, CSV alert export limits, free trial caps, data collection extensions, and storage malware scan results. |
+| Security | L153-L211 | Configuring Defender for Cloud security: permissions/RBAC, recommendations and exemptions, Kubernetes/containers/VM/storage protection, threat detection, compliance, and secure multi-cloud integration. |
+| Configuration | L212-L289 | Configuring Defender for Cloud features: enabling plans, sensors, agents, alerts, exports, vulnerability/malware scanning, data security, containers, SQL/Storage, and CI/CD/DevOps integrations. |
+| Integrations & Coding Patterns | L290-L323 | Integrating Defender for Cloud with SIEMs, XDR, ITSM, CI/CD, multi-cloud logs, and using APIs/CLI/ARG to query, export, and automate alerts, vulnerabilities, SBOM, and SQL VA data. |
+| Deployment | L324-L342 | Guides for planning and deploying Defender for Cloud and its plans/sensors at scale across Kubernetes, multicloud, servers, CI/CD, and automation, including prerequisites and platform support. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -119,6 +119,7 @@ This skill requires **network access** to fetch documentation content:
 | Plan and choose Microsoft CNAPP with Defender for Cloud | https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-forty-eight |
 | Understand and use the new secure score in Defender for Cloud | https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-sixty-six |
 | Use GitHub Advanced Security with Defender for Cloud | https://learn.microsoft.com/en-us/azure/defender-for-cloud/github-advanced-security-overview |
+| Identify and migrate MMA-protected SQL Servers | https://learn.microsoft.com/en-us/azure/defender-for-cloud/identify-sql-servers-protected-by-monitor-agent |
 | Plan a Defender for Servers deployment across environments | https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers |
 | Plan Defender for Servers data residency and workspaces | https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-data-workspace |
 | Select the right Microsoft Defender for Servers plan | https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan |
@@ -142,7 +143,7 @@ This skill requires **network access** to fetch documentation content:
 ### Limits & Quotas
 | Topic | URL |
 |-------|-----|
-| Understand Defender for Servers data ingestion benefit | https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-ingestion-benefit |
+| Understand Defender for Servers data ingestion allowance | https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-ingestion-benefit |
 | Review known limitations of Defender portal experience | https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/known-limitations |
 | Export Defender for Cloud alerts to CSV with limits | https://learn.microsoft.com/en-us/azure/defender-for-cloud/export-alerts-to-csv |
 | Understand Defender for Cloud free trial limits | https://learn.microsoft.com/en-us/azure/defender-for-cloud/free-trial |
@@ -175,14 +176,13 @@ This skill requires **network access** to fetch documentation content:
 | Enable just-in-time access for Azure VMs | https://learn.microsoft.com/en-us/azure/defender-for-cloud/enable-just-in-time-access |
 | Configure gated Kubernetes deployments with Defender | https://learn.microsoft.com/en-us/azure/defender-for-cloud/enablement-guide-runtime-gated |
 | Analyze Kubernetes lateral movement with Defender for Cloud | https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-sixty-one |
-| Configure and manage Defender for Cloud exemptions | https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource |
+| Configure and manage Defender for Cloud recommendation exemptions | https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource |
 | Understand and assign Defender for Cloud permissions | https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-permissions |
 | Use Defender for Cloud regulatory compliance features | https://learn.microsoft.com/en-us/azure/defender-for-cloud/faq-regulatory-compliance |
 | Add end-user and app context to Defender AI alerts | https://learn.microsoft.com/en-us/azure/defender-for-cloud/gain-end-user-context-ai |
 | Configure gated AKS deployments with Defender for Cloud | https://learn.microsoft.com/en-us/azure/defender-for-cloud/gated-deployment-infrastructure-as-code |
 | Use governance rules to drive recommendation remediation | https://learn.microsoft.com/en-us/azure/defender-for-cloud/governance-rules |
 | Use attack path analysis to remediate cloud security risks | https://learn.microsoft.com/en-us/azure/defender-for-cloud/how-to-manage-attack-path |
-| Configure just-in-time VM access in Defender for Cloud | https://learn.microsoft.com/en-us/azure/defender-for-cloud/just-in-time-access-overview |
 | Configure Kubernetes misconfiguration enforcement in Defender | https://learn.microsoft.com/en-us/azure/defender-for-cloud/kubernetes-misconfiguration-enforcement |
 | Remediate Kubernetes node vulnerabilities in Defender for Cloud | https://learn.microsoft.com/en-us/azure/defender-for-cloud/kubernetes-nodes-va |
 | Enforce Kubernetes data plane hardening with Azure Policy | https://learn.microsoft.com/en-us/azure/defender-for-cloud/kubernetes-workload-protections |
@@ -269,7 +269,6 @@ This skill requires **network access** to fetch documentation content:
 | Configure Microsoft Security DevOps GitHub Action | https://learn.microsoft.com/en-us/azure/defender-for-cloud/github-action |
 | Configure IaC template-to-resource mapping in Defender | https://learn.microsoft.com/en-us/azure/defender-for-cloud/iac-template-mapping |
 | Configure IaC security scanning with Microsoft Security DevOps | https://learn.microsoft.com/en-us/azure/defender-for-cloud/iac-vulnerabilities |
-| Identify SQL Servers using legacy MMA agent | https://learn.microsoft.com/en-us/azure/defender-for-cloud/identify-sql-servers-protected-by-monitor-agent |
 | Configure Defender for Endpoint integration in Defender for Servers | https://learn.microsoft.com/en-us/azure/defender-for-cloud/integration-defender-for-endpoint |
 | Configure and manage MCSB in Defender for Cloud | https://learn.microsoft.com/en-us/azure/defender-for-cloud/manage-mcsb |
 | Migrate classic Defender for SQL API configurations | https://learn.microsoft.com/en-us/azure/defender-for-cloud/migrate-classic-defender-for-sql-apis |

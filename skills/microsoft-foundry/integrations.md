@@ -42,7 +42,7 @@
 | Integrate Teams Phone or Twilio with voice agents | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/voice-agent-telephony-channels |
 | Connect Foundry voice agents to SIP telephony | https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/voice-agent-telephony-channels-sip |
 | Call Foundry Responses API from application code | https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/responses-api |
-| Implement endpoint-based custom evaluators on your infra | https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/endpoint-based-evaluators |
+| Register and use endpoint-based evaluators in Foundry | https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/endpoint-based-evaluators |
 | Run Programmed Training reinforcement learning recipes | https://learn.microsoft.com/en-us/azure/foundry/fine-tuning/programmed-training/quickstart |
 | Use the Programmed Training Python SDK cheatsheet | https://learn.microsoft.com/en-us/azure/foundry/fine-tuning/programmed-training/sdk-cheatsheet |
 | Generate text with Foundry Models via Responses API | https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/generate-responses |
@@ -56,11 +56,11 @@
 | Route Foundry managed network traffic to on-premises | https://learn.microsoft.com/en-us/azure/foundry/how-to/access-on-premises-resources |
 | Deploy LoRA adapters on Foundry managed compute | https://learn.microsoft.com/en-us/azure/foundry/how-to/deploy-lora-managed-compute |
 | Host Microsoft Agent Framework agents on Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/framework-hosted-agents |
-| Integrate LangChain and LangGraph with Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain |
-| Connect LangGraph agents to Foundry Agent Service | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-agents |
+| Connect LangChain and LangGraph to Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain |
+| Use Foundry Agent Service with LangChain | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-agents |
 | Add Foundry long-term Memory to LangChain apps | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-memory |
 | Use LangChain with Foundry models and vector search | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-models |
-| Load Foundry Toolbox tools into LangChain agents | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-toolbox |
+| Load Foundry Toolbox tools in LangChain | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-toolbox |
 | Trace LangChain apps with Foundry and Azure Monitor | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/langchain-traces |
 | Run AI Red Teaming Agent scans locally | https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/run-scans-ai-red-teaming-agent |
 | Deploy and test CxrReportGen Premium in Foundry | https://learn.microsoft.com/en-us/azure/foundry/how-to/healthcare-ai/deploy-cxrreportgen-premium |

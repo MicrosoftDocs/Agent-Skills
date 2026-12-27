@@ -23,7 +23,7 @@
 | Use open-source models with coding agents to reduce cost | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-open-source-models |
 | Compare supported coding and work agents in Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-supported-agents |
 | Track and analyze Unity Gateway AI spend by model and user | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/cost-observability |
-| Analyze agent usage and token spend with Insights | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/insights |
+| Use Unity Gateway Insights to analyze agent usage | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/insights |
 | Optimize coding agent costs with Smart Router | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/smart-router |
 | Optimize and manage Databricks AI Search costs | https://learn.microsoft.com/en-us/azure/databricks/ai-search/cost-management |
 | Decide and migrate from dbx to Databricks bundles | https://learn.microsoft.com/en-us/azure/databricks/archive/dev-tools/dbx/dbx-migrate |
@@ -65,9 +65,10 @@
 | Choose and enable workspace vs account-level Genie One | https://learn.microsoft.com/en-us/azure/databricks/genie-one/enable-genie-one |
 | Plan enterprise Genie usage tiers and budgets | https://learn.microsoft.com/en-us/azure/databricks/genie/consumption-guide |
 | Choose between Azure Databricks Free trial and Free Edition | https://learn.microsoft.com/en-us/azure/databricks/getting-started/free-trial-vs-free-edition |
-| Plan production-ready Azure Databricks environments | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/ |
-| Plan Azure Databricks cloud tenant isolation | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/before-you-start/cloud-tenant-ready |
-| Design Unity Catalog data governance structure in Databricks | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-governance-strategy/ |
+| Plan Azure Databricks production setup journey | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/ |
+| Choose Azure Databricks cloud tenant layout | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/before-you-start/cloud-tenant-ready |
+| Decide Azure Databricks foundational layout | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/before-you-start/foundations |
+| Design Unity Catalog data governance strategy | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/data-governance-strategy/ |
 | Choose SQL vs Spark APIs for Lakeflow ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/ |
 | Choose Auto Loader file detection modes | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/auto-loader/file-detection-modes |
 | Plan migration of existing data to Delta Lake on Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/data-migration/ |
@@ -77,6 +78,7 @@
 | Plan GitLab connector usage across tiers | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/gitlab-faq |
 | Resolve common Gmail connector usage questions | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/gmail-faq |
 | Plan MySQL CDC ingestion with Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/mysql |
+| Plan Oracle CDC ingestion workflows in Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/oracle-integrated-overview |
 | Plan PostgreSQL ingestion workflow in Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/postgresql |
 | Answer SendGrid connector FAQs and plan requirements | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sendgrid-faq |
 | Answer common questions about the ServiceNow connector | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/servicenow-faq |
@@ -97,7 +99,6 @@
 | Plan production Databricks deployments on Azure | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/deployment-guide/ |
 | Design Databricks compute and workspace configuration | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/deployment-guide/compute |
 | Design workspace strategy for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/deployment-guide/workspace-strategy |
-| Size and configure SQL warehouses for Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/admin/detection-warehouse |
 | Choose Lakewatch scheduled vs streaming rules | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/detections/choose-detection-rule-type |
 | Assess MITRE ATT&CK coverage in Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/detections/mitre-coverage |
 | Choose programming languages for Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/languages/overview |
@@ -122,12 +123,11 @@
 | Upgrade workspace feature tables to Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/uc/upgrade-feature-table-to-uc |
 | Use priority pay-per-token for latency-sensitive workloads | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/priority-mode |
 | Plan and manage reserved provisioned throughput capacity | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/reserved-provisioned-throughput |
-| Review supported models and inference options in Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/supported-models |
+| Select Databricks foundation models by capabilities | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/supported-models |
 | Choose and configure external models in Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-models/external-models/ |
 | Decide and migrate models to Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/manage-model-lifecycle/migrate-to-uc |
 | Upgrade Databricks ML workflows to Unity Catalog models | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/manage-model-lifecycle/upgrade-workflows |
 | Choose Databricks options for batch model inference | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-inference/ |
-| Choose Databricks-hosted models and serving capacity | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/foundation-model-overview |
 | Migrate from legacy to serverless Databricks model serving | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/migrate-model-serving |
 | Size and load test Databricks Model Serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/what-is-load-test |
 | Decide when to use Spark vs. Ray on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/ray/spark-ray-overview |
@@ -142,6 +142,7 @@
 | Select Lakebase backend options for applications | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/build-applications |
 | Plan one-time Postgres migrations to Lakebase | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/migrations |
 | Select methods to move data in and out of Lakebase | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/move-data-in-and-out |
+| Choose and manage Postgres versions in Lakebase | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/postgres-version-support |
 | Choose Lakebase patterns and migration options | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/use-cases |
 | Understand differences between Lakebase Autoscaling and Provisioned | https://learn.microsoft.com/en-us/azure/databricks/oltp/upgrade-to-autoscaling |
 | Decide and migrate from Bloom filter indexes in Delta Lake | https://learn.microsoft.com/en-us/azure/databricks/optimizations/bloom-filters |
@@ -164,7 +165,8 @@
 | Determine Databricks Runtime and feature support lifecycle | https://learn.microsoft.com/en-us/azure/databricks/release-notes/runtime/databricks-runtime-ver |
 | Decide on Databricks Runtime versions after end-of-support | https://learn.microsoft.com/en-us/azure/databricks/release-notes/runtime/eos |
 | Understand serverless DBU consumption by Azure Databricks SKU | https://learn.microsoft.com/en-us/azure/databricks/resources/pricing |
-| Choose Databricks serverless connectivity options by target type | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/decision-options |
+| Plan serverless connectivity to on-premises resources | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/ |
+| Select Databricks serverless connectivity options | https://learn.microsoft.com/en-us/azure/databricks/security/network/onprem/decision-options |
 | Estimate and manage Azure Databricks networking costs | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/cost-management |
 | Use private network gateway for Databricks serverless connectivity | https://learn.microsoft.com/en-us/azure/databricks/security/network/serverless-network-security/private-network-gateway |
 | Choose VARIANT vs JSON strings in Databricks | https://learn.microsoft.com/en-us/azure/databricks/semi-structured/variant-json-diff |
@@ -186,3 +188,4 @@
 | Select Unity Catalog managed, external, or foreign tables | https://learn.microsoft.com/en-us/azure/databricks/tables/types |
 | Choose BI connection patterns for metric views | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/bi-tools |
 | Choose aggregated vs unaggregated metric view materializations | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/choose-materialization-type |
+| Decide between volumes and FILE tables in Databricks | https://learn.microsoft.com/en-us/azure/databricks/unstructured/volumes-or-tables |

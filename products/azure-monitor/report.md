@@ -49,13 +49,13 @@ confusable_not_for: Not for Azure Network Watcher (use azure-network-watcher), A
 - **Total Pages**: 2445
 - **Fetched**: 2445
 - **Fetch Failed**: 0
-- **Classified**: 1878
-- **Unclassified**: 567
+- **Classified**: 1879
+- **Unclassified**: 566
 
 ### Incremental Update
-- **New Pages**: 6
-- **Updated Pages**: 23
-- **Unchanged**: 2416
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 2445
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-monitor/azure-monitor.csv`
 
@@ -65,69 +65,16 @@ confusable_not_for: Not for Azure Network Watcher (use azure-network-watcher), A
 |------|-------|------------|
 | architecture-patterns | 2 | 0.1% |
 | best-practices | 35 | 1.4% |
-| configuration | 1298 | 53.1% |
+| configuration | 1299 | 53.1% |
 | decision-making | 35 | 1.4% |
 | deployment | 22 | 0.9% |
 | integrations | 325 | 13.3% |
 | limits-quotas | 24 | 1.0% |
 | security | 62 | 2.5% |
 | troubleshooting | 75 | 3.1% |
-| *(Unclassified)* | 567 | 23.2% |
+| *(Unclassified)* | 566 | 23.1% |
 
 ## Changes
-
-### New Pages
-
-- [Microsoft.NetworkSecurity/neuroShields](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-networksecurity-neuroshields-metrics)
-- [Microsoft.Communication/CommunicationServices](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/)
-- [Microsoft.Communication/CommunicationServices](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/)
-- [Microsoft.NetworkSecurity/neuroShields](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-networksecurity-neuroshields-logs)
-- [NeuroShieldFindings](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/neuroshieldfindings)
-- [SyntheticMediaDetectionEvents](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/syntheticmediadetectionevents)
-
-### Updated Pages
-
-- [Create a health model with Azure PowerShell](https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/quickstart-powershell)
-  - Updated: 2026-11-09T23:16:00.000Z → 2026-12-17T23:16:00.000Z
-- [Use the Azure CLI](https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/cli)
-  - Updated: 2026-10-19T17:06:00.000Z → 2026-12-17T23:16:00.000Z
-- [External health reports](https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/health-report-ingestion)
-  - Updated: 2026-11-09T23:16:00.000Z → 2026-12-17T23:16:00.000Z
-- [Data annotations](https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/data-annotations)
-  - Updated: 2026-11-09T23:16:00.000Z → 2026-12-17T23:16:00.000Z
-- [Supported resources and regions](https://learn.microsoft.com/en-us/azure/azure-monitor/data-collection/platform-logs-reference)
-  - Updated: 2026-08-27T08:00:00.000Z → 2026-12-16T07:07:00.000Z
-- [Data sources](https://learn.microsoft.com/en-us/azure/azure-monitor/visualize/workbooks-data-sources)
-  - Updated: 2026-04-02T08:00:00.000Z → 2026-12-18T23:15:00.000Z
-- [Supported metrics](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/metrics-index)
-  - Updated: 2026-11-23T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Supported resource log categories](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/logs-index)
-  - Updated: 2026-11-23T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Azure Monitor Logs table feature support](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables-features)
-  - Updated: 2026-11-23T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Azure Monitor supported metrics](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/metrics-index)
-  - Updated: 2026-11-23T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Microsoft.EventGrid/namespaces](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-eventgrid-namespaces-metrics)
-  - Updated: 2026-07-31T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Microsoft.CloudHealth/healthmodels](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-cloudhealth-healthmodels-metrics)
-  - Updated: 2026-10-20T17:17:00.000Z → 2026-12-14T08:00:00.000Z
-- [Microsoft.CognitiveServices/accounts](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-cognitiveservices-accounts-metrics)
-  - Updated: 2026-10-27T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Microsoft.CognitiveServices/accounts/projects](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-cognitiveservices-accounts-projects-metrics)
-  - Updated: 2026-11-16T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Microsoft.Compute/virtualMachines](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-compute-virtualmachines-metrics)
-  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Microsoft.Compute/virtualmachineScaleSets](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-compute-virtualmachinescalesets-metrics)
-  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-18T07:07:00.000Z
-- [Microsoft.Compute/virtualMachineScaleSets/virtualMachines](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-compute-virtualmachinescalesets-virtualmachines-metrics)
-  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Microsoft.Search/searchServices](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-search-searchservices-metrics)
-  - Updated: 2026-08-14T22:11:00.000Z → 2026-12-18T07:07:00.000Z
-- [Microsoft.Sql/servers/databases](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-sql-servers-databases-metrics)
-  - Updated: 2026-07-31T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Microsoft.Storage/storageAccounts/blobServices](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/microsoft-storage-storageaccounts-blobservices-metrics)
-  - Updated: 2026-11-09T23:16:00.000Z → 2026-12-17T08:00:00.000Z
-- *...and 3 more*
 
 ## Classified Pages
 
@@ -1581,6 +1528,7 @@ confusable_not_for: Not for Azure Network Watcher (use azure-network-watcher), A
 | [Microsoft.Cdn/profiles/endpoints](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-cdn-profiles-endpoints-logs) | configuration | 0.70 | Defines log categories for Microsoft.Cdn/profiles/endpoints; endpoint-specific logging configuration. |
 | [Microsoft.CognitiveServices/accounts/projects](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-cognitiveservices-accounts-projects-logs) | configuration | 0.70 | Defines log categories for Microsoft.CognitiveServices/accounts/projects; project-scoped logging configuration. |
 | [Microsoft.Communication/CommunicationServices](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/) | configuration | 0.70 | The page is a hub for detailed reference docs about Azure Monitor data: supported metrics, resource log categories, and Log Analytics tables. These underlying references typically include product-specific schema details, field names, and configuration-relevant information that go beyond generic concepts. While this index page itself is brief, its purpose and linked content are configuration-focused (data types and structures used for queries and monitoring setups), so it best aligns with the configuration sub-skill. |
+| [Microsoft.Communication/CommunicationServices](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/) | configuration | 0.70 | The page is a hub for detailed reference docs about Azure Monitor data: supported metrics, resource log categories, and Log Analytics tables. These underlying references typically include product-specific schema details, field names, and configuration-relevant information that go beyond generic concepts. While this index page itself is brief, its purpose and linked content are configuration-focused (data types and structures used for queries and monitoring setups), so it best aligns with the configuration sub-skill. |
 | [Microsoft.Compute/virtualMachines](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-compute-virtualmachines-logs) | configuration | 0.70 | Provides the supported log categories for Microsoft.Compute/virtualMachines; product-specific monitoring configuration. |
 | [Microsoft.ContainerService/fleets](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-containerservice-fleets-logs) | configuration | 0.70 | Reference of log categories for Microsoft.ContainerService/fleets. Even though summary is repetitive, it indicates multiple resource log groupings, which are product-specific logging configuration details. |
 | [Microsoft.ContainerService/managedClusters](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-containerservice-managedclusters-logs) | configuration | 0.70 | Lists log categories for Microsoft.ContainerService/managedClusters. These are specific to AKS monitoring and represent configuration of which logs are available. |
@@ -2512,7 +2460,6 @@ confusable_not_for: Not for Azure Network Watcher (use azure-network-watcher), A
 | [Log search alert](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-log-alert-rule) | 0.20 | Procedural how-to for creating/editing Azure Monitor log search alert rules; no clear indication of numeric limits, detailed configuration parameter tables, error-code-based troubleshooting, or decision matrices. Appears to be a step-by-step UI/tutorial-style article rather than expert reference content. |
 | [Manage alert rules](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-manage-alert-rules) | 0.20 | General management of alert rules via portal/CLI/PowerShell; appears to be procedural without detailed configuration tables, limits, or error mappings. |
 | [Metrics](https://learn.microsoft.com/en-us/azure/azure-monitor/app/metrics-overview) | 0.20 | Metrics overview explaining types of metrics (standard, log-based, custom) and conceptual differences. It focuses on what each metric type is and when to use them at a high level, without detailed numeric thresholds, configuration tables, or product-specific parameters; thus it lacks the required expert configuration/limits detail. |
-| [Microsoft.Communication/CommunicationServices](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/) | 0.20 | This is a high-level navigation/reference overview for Azure Monitor data types (metrics, logs, tables) without the detailed metric or log definitions themselves. It mainly routes to other pages and does not contain the expert-level specifics. |
 | [Microsoft.DesktopVirtualization/repositoryfolders](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-desktopvirtualization-repositoryfolders-logs) | 0.20 | Repositoryfolders log categories reference; only lists log types. |
 | [Microsoft.Network/networkSecurityPerimeters/profiles](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-network-networksecurityperimeters-profiles-logs) | 0.20 | Profiles page only states that it lists log categories; summary shows no detailed expert information. |
 | [Microsoft.NetworkAnalytics/DataProducts](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-networkanalytics-dataproducts-logs) | 0.20 | NetworkAnalytics DataProducts page only notes that it lists log categories; no detailed expert information in summary. |

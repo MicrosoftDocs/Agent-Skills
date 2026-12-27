@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   configuration: 'Configuring HorizonDB clusters: AI calls, backups/restore, networking/firewalls,
     extensions, logging/metrics, and detailed PostgreSQL parameter tuning (performance,
@@ -43,16 +43,16 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 
 ## Summary
 
-- **Total Pages**: 148
-- **Fetched**: 148
+- **Total Pages**: 149
+- **Fetched**: 149
 - **Fetch Failed**: 0
 - **Classified**: 119
-- **Unclassified**: 29
+- **Unclassified**: 30
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 1
-- **Unchanged**: 145
+- **New Pages**: 1
+- **Updated Pages**: 0
+- **Unchanged**: 148
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-horizondb/azure-horizondb.csv`
 
@@ -61,27 +61,21 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 5 | 3.4% |
-| best-practices | 9 | 6.1% |
-| configuration | 60 | 40.5% |
+| best-practices | 9 | 6.0% |
+| configuration | 60 | 40.3% |
 | decision-making | 3 | 2.0% |
 | deployment | 4 | 2.7% |
 | integrations | 15 | 10.1% |
 | limits-quotas | 5 | 3.4% |
 | security | 15 | 10.1% |
 | troubleshooting | 3 | 2.0% |
-| *(Unclassified)* | 29 | 19.6% |
+| *(Unclassified)* | 30 | 20.1% |
 
 ## Changes
 
 ### New Pages
 
-- [Use Azure API Management with azure_ai](https://learn.microsoft.com/en-us/azure/horizondb/ai/ai-api-management)
-- [Azure HorizonDB reserved capacity](https://learn.microsoft.com/en-us/azure/horizondb/configure-maintain/concepts-reserved-pricing)
-
-### Updated Pages
-
-- [PostgreSQL to Azure HorizonDB using DMS](https://learn.microsoft.com/en-us/azure/horizondb/migrate/how-to-migrate-postgresql-using-database-migration-service)
-  - Updated: 2026-11-17T19:48:00.000Z → 2026-12-16T12:06:00.000Z
+- [Stop, start, or restart compute](https://learn.microsoft.com/en-us/azure/horizondb/configure-maintain/how-to-start-stop-restart-compute)
 
 ## Classified Pages
 
@@ -237,6 +231,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure SQL Dat
 | [Overview](https://learn.microsoft.com/en-us/azure/horizondb/development/vs-code-extension/vs-code-overview) | 0.30 | VS Code extension overview; summary suggests conceptual description of capabilities without detailed configuration tables or constraints. |
 | [Release notes for Azure HorizonDB](https://learn.microsoft.com/en-us/azure/horizondb/release-notes/release-notes) | 0.30 | Release notes list features and changes but not organized as limits, configuration tables, or troubleshooting mappings. |
 | [Reset local administrator password](https://learn.microsoft.com/en-us/azure/horizondb/security/security-reset-admin-password) | 0.30 | Described as step-by-step password reset; likely a basic portal or CLI walkthrough without product-unique parameters or security roles. |
+| [Stop, start, or restart compute](https://learn.microsoft.com/en-us/azure/horizondb/configure-maintain/how-to-start-stop-restart-compute) | 0.30 | Page appears to be a procedural guide for starting, stopping, and restarting Azure HorizonDB compute pools via the portal, with high-level notes about impact on connections and parameter changes. The summary does not indicate presence of specific numeric limits, configuration tables, error codes, or detailed settings; it mainly explains what the operations do and their scope. Without evidence of tables of parameters, quotas, or product-specific diagnostic details, it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Version policy](https://learn.microsoft.com/en-us/azure/horizondb/overview/version-policy) | 0.30 | Versioning policy is likely conceptual (support windows, upgrade cadence) without numeric limits or detailed configuration parameters. |
 | [Connect and query](https://learn.microsoft.com/en-us/azure/horizondb/connectivity/how-to-connect-query-guide) | 0.20 | Navigation page linking to quickstarts; conceptual description of endpoints and compatibility, not detailed expert configuration. |
 | [What is Azure HorizonDB?](https://learn.microsoft.com/en-us/azure/horizondb/overview/overview) | 0.20 | High-level product overview without numeric limits, configuration tables, or detailed patterns; mostly conceptual and marketing-style description. |

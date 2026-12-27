@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   configuration: 'Configuring DocumentDB behavior: MongoDB compatibility, search/vector/geospatial,
     change streams, HA/replicas, metrics/alerts/monitoring, backups, MCP toolkit,
@@ -21,21 +21,21 @@ category_descriptions:
   security: 'Securing DocumentDB clusters: encryption at rest, customer-managed keys,
     RBAC/native users, Entra ID auth, firewall rules, Private Link, and public network
     access controls.'
-  troubleshooting: 'Diagnosing and fixing DocumentDB issues: CMK encryption, query
-    performance (explain), connectivity and migration networking, replication problems,
-    and Apache Spark integration errors.'
+  troubleshooting: 'Diagnosing and fixing DocumentDB issues: CMK encryption, connectivity
+    and service errors, query performance (explain), migrations, replication, diagnostics/logs,
+    and Apache Spark integration.'
   deployment: Guides for deploying and upgrading Azure DocumentDB clusters, including
     MongoDB version upgrades, near-instant small-tier provisioning, and Bicep/Terraform
     deployment templates.
 skill_description: Expert knowledge for Azure DocumentDB development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  using MongoDB APIs, search/vector indexes, Data API, change streams, or Spark with
+  using MongoDB APIs, Data API, search/vector indexes, change streams, or Spark on
   Azure DocumentDB, and other Azure DocumentDB related development tasks. Not for
   Azure Cosmos DB (use azure-cosmos-db), Azure Table Storage (use azure-table-storage),
   Azure SQL Database (use azure-sql-database), Azure SQL Managed Instance (use azure-sql-managed-instance).
-use_when: Use when using MongoDB APIs, search/vector indexes, Data API, change streams,
-  or Spark with Azure DocumentDB, and other Azure DocumentDB related development tasks.
+use_when: Use when using MongoDB APIs, Data API, search/vector indexes, change streams,
+  or Spark on Azure DocumentDB, and other Azure DocumentDB related development tasks.
 confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table Storage
   (use azure-table-storage), Azure SQL Database (use azure-sql-database), Azure SQL
   Managed Instance (use azure-sql-managed-instance).
@@ -52,8 +52,8 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table S
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 5
-- **Unchanged**: 160
+- **Updated Pages**: 1
+- **Unchanged**: 164
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-documentdb/azure-documentdb.csv`
 
@@ -67,25 +67,17 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table S
 | decision-making | 19 | 11.5% |
 | deployment | 4 | 2.4% |
 | integrations | 38 | 23.0% |
-| limits-quotas | 11 | 6.7% |
+| limits-quotas | 10 | 6.1% |
 | security | 9 | 5.5% |
-| troubleshooting | 6 | 3.6% |
+| troubleshooting | 7 | 4.2% |
 | *(Unclassified)* | 45 | 27.3% |
 
 ## Changes
 
 ### Updated Pages
 
-- [Migration options](https://learn.microsoft.com/en-us/azure/documentdb/migration-options)
-  - Updated: 2026-11-23T08:00:00.000Z → 2026-12-10T08:00:00.000Z
-- [Migrate using Visual Studio Code extension](https://learn.microsoft.com/en-us/azure/documentdb/how-to-migrate-vs-code-extension)
-  - Updated: 2026-12-09T08:00:00.000Z → 2026-12-18T12:05:00.000Z
-- [Migrate using Azure portal](https://learn.microsoft.com/en-us/azure/documentdb/how-to-migrate-dms-portal)
-  - Updated: 2026-12-09T08:00:00.000Z → 2026-12-18T12:05:00.000Z
-- [Migration scenarios](https://learn.microsoft.com/en-us/azure/documentdb/migration-scenarios)
-  - Updated: 2026-11-23T08:00:00.000Z → 2026-12-18T08:00:00.000Z
-- [Troubleshoot connectivity](https://learn.microsoft.com/en-us/azure/documentdb/troubleshoot-connectivity)
-  - Updated: 2026-10-06T12:05:00.000Z → 2026-12-18T12:05:00.000Z
+- [Monitor diagnostics logs](https://learn.microsoft.com/en-us/azure/documentdb/how-to-monitor-diagnostics-logs)
+  - Updated: 2026-04-27T13:06:00.000Z → 2026-12-25T17:06:00.000Z
 
 ## Classified Pages
 
@@ -113,7 +105,6 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table S
 | [Indexing overview](https://learn.microsoft.com/en-us/azure/documentdb/indexing) | limits-quotas | 0.80 | Includes specific constraints such as only _id indexed by default and a maximum field size of 2 KB, plus product-specific indexing recommendations and behaviors that qualify as limits/quotas and best-practices; limits-quotas is the dominant aspect. |
 | [Microsoft Fabric](https://learn.microsoft.com/en-us/azure/documentdb/how-to-connect-from-fabric) | integrations | 0.80 | Contains step-by-step, product-specific configuration for Fabric Spark notebooks, MongoDB Spark connector installation, and connection settings to Azure DocumentDB, including parameters and examples unique to this integration. |
 | [Migrate to ordered indexes](https://learn.microsoft.com/en-us/azure/documentdb/how-to-migrate-ordered-indexes) | best-practices | 0.80 | Provides detailed, product-specific migration guidance (audit queries, create replacement indexes, hide/drop indexes, performance validation) and gotchas like ordered compound index filter behavior, which are concrete best practices unique to Azure DocumentDB. |
-| [Monitor diagnostics logs](https://learn.microsoft.com/en-us/azure/documentdb/how-to-monitor-diagnostics-logs) | limits-quotas | 0.80 | States feature unavailability for compute tier M30 or lower and free-tier SKUs, indicating tier-specific support limits for diagnostics. |
 | [Python](https://learn.microsoft.com/en-us/azure/documentdb/quickstart-python-select-algorithm) | decision-making | 0.80 | Compares DiskANN, HNSW, IVF and similarity functions with code, guiding index selection and tuning for workloads—clear decision-making guidance with product-specific behavior. |
 | [Read and write collections](https://learn.microsoft.com/en-us/azure/documentdb/how-to-use-apache-spark) | integrations | 0.80 | Shows explicit schema usage, secure connection settings, and verification steps for Apache Spark batch operations against Azure DocumentDB, including connector options and parameters specific to this product. |
 | [Role based access control overview](https://learn.microsoft.com/en-us/azure/documentdb/secondary-users) | security | 0.80 | Explains how to configure read and read/write secondary native users, including role behaviors, replication characteristics, and management constraints specific to Azure DocumentDB authentication. |
@@ -171,6 +162,7 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table S
 | [Migrate from self-hosted MongoDB (IaaS)](https://learn.microsoft.com/en-us/azure/documentdb/migrate-self-hosted-mongodb) | decision-making | 0.70 | Focuses on why and how to move from self-hosted MongoDB to Azure DocumentDB, including when this migration is a good fit and operational trade-offs; this is migration-focused decision guidance. |
 | [Migration options](https://learn.microsoft.com/en-us/azure/documentdb/migration-options) | decision-making | 0.70 | The article describes multiple migration options, phases, and best practices specific to moving MongoDB workloads to Azure DocumentDB. It provides product-specific guidance on when to use particular tools/approaches and how to minimize downtime and risk, which aligns with migration-focused decision-making. While the summary doesn’t show numeric limits, it indicates detailed, scenario-based recommendations beyond generic concepts. |
 | [MongoDB driver compatibility](https://learn.microsoft.com/en-us/azure/documentdb/compatibility-drivers) | configuration | 0.70 | Driver compatibility matrix and version guidance are product-specific configuration details (supported driver/library versions) that qualify as expert knowledge. |
+| [Monitor diagnostics logs](https://learn.microsoft.com/en-us/azure/documentdb/how-to-monitor-diagnostics-logs) | troubleshooting | 0.70 | The page describes how to capture and query Azure DocumentDB diagnostic logs using Azure Monitor Log Analytics, including product-specific log categories and fields that are needed to diagnose issues. This is concrete, service-specific monitoring and diagnostics guidance rather than a generic overview, fitting the troubleshooting sub-skill. |
 | [Native tools](https://learn.microsoft.com/en-us/azure/documentdb/how-to-migrate-native-tools) | integrations | 0.70 | Describes using mongoexport/mongoimport and mongodump/mongorestore with DocumentDB connection strings, including product-specific connection and compatibility details. |
 | [Near-instant Azure DocumentDB clusters](https://learn.microsoft.com/en-us/azure/documentdb/near-instant-clusters) | deployment | 0.70 | Describes specific tiers (M10–M30) with special provisioning behavior and approximate timing; these tier-specific deployment characteristics are product-specific expert knowledge. |
 | [Node.js web application](https://learn.microsoft.com/en-us/azure/documentdb/tutorial-nodejs-web-app) | integrations | 0.70 | Shows how a Node.js/MERN app connects to DocumentDB, including connection configuration and document management patterns specific to the service. |

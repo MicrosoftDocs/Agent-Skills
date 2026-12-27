@@ -44,8 +44,8 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 58
+- **Updated Pages**: 0
+- **Unchanged**: 59
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-private-link/azure-private-link.csv`
 
@@ -62,11 +62,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | *(Unclassified)* | 31 | 52.5% |
 
 ## Changes
-
-### Updated Pages
-
-- [Configure an application security group](https://learn.microsoft.com/en-us/azure/private-link/configure-asg-private-endpoint)
-  - Updated: 2026-08-12T05:20:00.000Z → 2026-12-16T06:11:00.000Z
 
 ## Classified Pages
 

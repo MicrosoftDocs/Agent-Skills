@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
-  security: Configuring Defender for Cloud security controls, roles, permissions,
-    exemptions, and recommendations across VMs, containers, storage, databases, Kubernetes,
-    identity, and regulatory compliance.
+  security: 'Configuring Defender for Cloud security: permissions/RBAC, recommendations
+    and exemptions, Kubernetes/containers/VM/storage protection, threat detection,
+    compliance, and secure multi-cloud integration.'
   integrations: Integrating Defender for Cloud with SIEMs, XDR, ITSM, CI/CD, multi-cloud
     logs, and using APIs/CLI/ARG to query, export, and automate alerts, vulnerabilities,
     SBOM, and SQL VA data.
@@ -19,28 +19,29 @@ category_descriptions:
   architecture-patterns: 'Multicloud security architecture for Defender for Cloud:
     connector auth for AWS/GCP, secure/private connectivity, container protection
     design, ownership models, and applying Zero Trust.'
-  decision-making: Planning, cost estimation, migration, and plan selection for Defender
-    for Cloud across Azure, AWS, GCP, portals, agents, secure score, CNAPP, DevOps,
-    and multicloud ownership.
+  decision-making: 'Planning and cost/plan decisions for Defender for Cloud: choosing
+    portals/plans, estimating and allocating costs, migration paths (Storage, agents,
+    FIM, BYOL), multicloud/DevOps usage, and secure score changes.'
   deployment: Guides for planning and deploying Defender for Cloud and its plans/sensors
     at scale across Kubernetes, multicloud, servers, CI/CD, and automation, including
     prerequisites and platform support.
-  limits-quotas: 'Limits, quotas, and constraints for Defender for Cloud: server data
-    ingestion, portal UX limitations, alert export caps, free trial limits, data collection
-    extensions, and storage malware scan result behavior.'
+  limits-quotas: 'Limits, quotas, and behaviors for Defender for Cloud: server data
+    ingestion, portal UX constraints, CSV alert export limits, free trial caps, data
+    collection extensions, and storage malware scan results.'
 skill_description: Expert knowledge for Azure Defender For Cloud development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when securing VMs/containers, integrating SIEM via APIs/ARG, enabling multicloud
-  plans, or exporting alerts, and other Azure Defender For Cloud related development
-  tasks. Not for Azure Security (use azure-security), Azure Sentinel (use azure-sentinel),
-  Azure DDoS Protection (use azure-ddos-protection), Azure Firewall (use azure-firewall).
-use_when: Use when securing VMs/containers, integrating SIEM via APIs/ARG, enabling
-  multicloud plans, or exporting alerts, and other Azure Defender For Cloud related
+  Use when enabling Defender plans, securing containers/VMs/SQL, integrating SIEM/XDR,
+  or automating alerts via API/CLI, and other Azure Defender For Cloud related development
+  tasks. Not for Azure Defender For Iot (use azure-defender-for-iot), Azure DDoS Protection
+  (use azure-ddos-protection), Azure Security (use azure-security), Azure Sentinel
+  (use azure-sentinel).
+use_when: Use when enabling Defender plans, securing containers/VMs/SQL, integrating
+  SIEM/XDR, or automating alerts via API/CLI, and other Azure Defender For Cloud related
   development tasks.
-confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel (use
-  azure-sentinel), Azure DDoS Protection (use azure-ddos-protection), Azure Firewall
-  (use azure-firewall).
+confusable_not_for: Not for Azure Defender For Iot (use azure-defender-for-iot), Azure
+  DDoS Protection (use azure-ddos-protection), Azure Security (use azure-security),
+  Azure Sentinel (use azure-sentinel).
 ---
 # Azure Defender For Cloud Crawl Report
 
@@ -49,14 +50,14 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 - **Total Pages**: 465
 - **Fetched**: 465
 - **Fetch Failed**: 0
-- **Classified**: 272
-- **Unclassified**: 193
+- **Classified**: 271
+- **Unclassified**: 194
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 3
-- **Unchanged**: 461
-- **Deleted Pages**: 2
+- **New Pages**: 0
+- **Updated Pages**: 7
+- **Unchanged**: 458
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-defender-for-cloud/azure-defender-for-cloud.csv`
 
 ## Classification Statistics
@@ -65,34 +66,33 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 |------|-------|------------|
 | architecture-patterns | 5 | 1.1% |
 | best-practices | 14 | 3.0% |
-| configuration | 75 | 16.1% |
-| decision-making | 25 | 5.4% |
+| configuration | 74 | 15.9% |
+| decision-making | 26 | 5.6% |
 | deployment | 16 | 3.4% |
 | integrations | 30 | 6.5% |
 | limits-quotas | 6 | 1.3% |
-| security | 56 | 12.0% |
+| security | 55 | 11.8% |
 | troubleshooting | 45 | 9.7% |
-| *(Unclassified)* | 193 | 41.5% |
+| *(Unclassified)* | 194 | 41.7% |
 
 ## Changes
 
-### New Pages
-
-- [Manage exemptions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource)
-
 ### Updated Pages
 
-- [Connect Azure environments](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/connect-azure-environments-defender-portal)
-  - Updated: 2026-10-20T12:39:00.000Z → 2026-12-17T13:34:00.000Z
-- [Regional availability for Defender for Cloud plans](https://learn.microsoft.com/en-us/azure/defender-for-cloud/regional-availability)
-  - Updated: 2026-11-15T08:00:00.000Z → 2026-12-19T08:00:00.000Z
-- [Transition from disable rules to exemptions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/transition-disable-rules-exemptions)
-  - Updated: 2026-09-16T17:36:00.000Z → 2026-12-17T18:35:00.000Z
-
-### Deleted Pages
-
-- ~~Exempt resources from recommendations~~ (https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource)
-- ~~Exempt resources at scale~~ (https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resources-at-scale)
+- [What's new in Defender for Cloud features](https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes)
+  - Updated: 2026-12-11T08:00:00.000Z → 2026-12-23T08:00:00.000Z
+- [Set up the free data ingestion benefit](https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-ingestion-benefit)
+  - Updated: 2026-09-29T17:34:00.000Z → 2026-12-15T08:00:00.000Z
+- [Identify SQL Servers protected by Microsoft Monitoring Agent](https://learn.microsoft.com/en-us/azure/defender-for-cloud/identify-sql-servers-protected-by-monitor-agent)
+  - Updated: 2026-11-25T18:37:00.000Z → 2026-12-23T18:35:00.000Z
+- [Explore risks to sensitive data](https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-security-review-risks)
+  - Updated: 2026-09-29T22:36:00.000Z → 2026-12-24T23:37:00.000Z
+- [Overview Cloud Security Posture Management (CSPM)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-cloud-security-posture-management)
+  - Updated: 2026-09-30T17:37:00.000Z → 2026-12-21T18:34:00.000Z
+- [Overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/just-in-time-access-overview)
+  - Updated: 2026-09-23T17:00:00.000Z → 2026-12-23T13:34:00.000Z
+- [Manage exemptions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource)
+  - Updated: 2026-12-17T08:00:00.000Z → 2026-12-20T13:35:00.000Z
 
 ## Classified Pages
 
@@ -108,7 +108,6 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Get started with the unified SQL Vulnerability Assessment REST API](https://learn.microsoft.com/en-us/azure/defender-for-cloud/powershell-unified-api-quickstart) | integrations | 0.85 | Quickstart for unified SQL Vulnerability Assessment REST API; includes specific API operations, parameters, and flows unique to this product, fitting integrations & coding patterns. |
 | [Manage with Azure CLI](https://learn.microsoft.com/en-us/azure/defender-for-cloud/express-configuration-azure-commands) | integrations | 0.85 | Lists Azure CLI commands for SQL VA Express configuration with examples and parameter usage—product-specific CLI integration patterns. |
 | [Resolve Domain Restricted Sharing policy](https://learn.microsoft.com/en-us/azure/defender-for-cloud/resolve-gcp-sharing-policy) | troubleshooting | 0.85 | Addresses a specific GCP policy (Domain Restricted Sharing) that blocks Defender connector deployment, with symptom → cause → resolution guidance. This is a product-specific troubleshooting scenario tied to GCP IAM behavior. |
-| [Set up the free data ingestion benefit](https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-ingestion-benefit) | limits-quotas | 0.85 | Explains that Defender for Servers Plan 2 includes 500 MB of free daily data ingestion per node and how it’s calculated/applied. This is a precise, plan-specific numerical limit that qualifies as limits-quotas expert knowledge. |
 | [Supported sensitive data information types](https://learn.microsoft.com/en-us/azure/defender-for-cloud/sensitive-info-types) | configuration | 0.85 | Contains a detailed table of sensitive info types and whether each is scanned by default—product-specific configuration reference not inferable from training. |
 | [Troubleshoot connectors guide](https://learn.microsoft.com/en-us/azure/defender-for-cloud/troubleshoot-connectors) | troubleshooting | 0.85 | Explicit troubleshooting guide for connectors; likely organized by symptoms and includes error messages and resolution steps. |
 | [Troubleshoot express or classic configuration](https://learn.microsoft.com/en-us/azure/defender-for-cloud/troubleshoot-vulnerability-findings) | troubleshooting | 0.85 | Explicit troubleshooting article for express/classic configuration; likely maps configuration issues to causes and resolutions, which is product-specific troubleshooting knowledge. |
@@ -130,6 +129,7 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Prerequisites](https://learn.microsoft.com/en-us/azure/defender-for-cloud/support-matrix-defender-for-storage) | security | 0.80 | Support/prerequisites matrix will list specific permissions and roles required, which are product-specific security configuration details. |
 | [Resolve VPC Service Controls restriction issues](https://learn.microsoft.com/en-us/azure/defender-for-cloud/resolve-vpc-service-controls-issues) | troubleshooting | 0.80 | Page explains how to resolve issues caused by GCP VPC Service Controls perimeters that block Defender for Cloud scanning. It involves configuring ingress/egress policies for Defender service accounts, mapping specific connectivity issues to configuration fixes, which is detailed troubleshooting content. |
 | [Set up baselines for vulnerability assessments on Azure SQL databases](https://learn.microsoft.com/en-us/azure/defender-for-cloud/powershell-sample-vulnerability-assessment-baselines) | integrations | 0.80 | PowerShell script sample to set baselines based on latest scan results; includes specific cmdlets, parameters, and patterns unique to SQL VA. |
+| [Set up the free data ingestion benefit](https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-ingestion-benefit) | limits-quotas | 0.80 | Explains that Defender for Servers Plan 2 includes 500 MB of free daily data ingestion per node and how it is calculated and applied. This is a concrete, plan-specific numerical limit that affects billing and capacity, fitting the limits-quotas category. |
 | [Syntax](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-cli-syntax) | integrations | 0.80 | Describes CLI commands, syntax, and parameters for image and SBOM scanning; includes product-specific flags, parameter names, and usage patterns for integrations with container registries and scanners. |
 | [Troubleshoot SQL machine protection configuration](https://learn.microsoft.com/en-us/azure/defender-for-cloud/troubleshoot-sql-machines-guide) | troubleshooting | 0.80 | Explicitly a troubleshooting guide for configuration and protection issues. Such articles typically map specific symptoms and error messages to causes and resolutions, often including product-specific diagnostic steps and commands. This fits the troubleshooting sub-skill definition with expert knowledge about error conditions and fixes unique to Defender for SQL on Machines. |
 | [Troubleshooting guide](https://learn.microsoft.com/en-us/azure/defender-for-cloud/troubleshooting-guide) | troubleshooting | 0.80 | Explicit troubleshooting guide; likely organized by problem symptoms with product-specific diagnostics and resolutions. |
@@ -231,7 +231,6 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Express configuration](https://learn.microsoft.com/en-us/azure/defender-for-cloud/configure-vulnerability-findings-express) | configuration | 0.70 | Page describes product-specific configuration for handling vulnerability assessment findings (remediation vs. disabling findings) in Microsoft Defender for Cloud for Azure SQL, including concrete options and workflows that go beyond generic concepts. |
 | [Get started](https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers) | decision-making | 0.70 | A planning guide for Defender for Servers deployments typically includes scenario-based guidance, environment considerations (on-premises, multicloud), and recommendations on how to design the deployment. This is service-specific decision-making content helping choose approaches and architectures for protection, beyond generic concepts. |
 | [Handle Defender for Resource Manager alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-resource-manager-usage) | troubleshooting | 0.70 | Alert-response guidance for Defender for Resource Manager typically includes specific alert types/messages, investigation steps, and remediation actions unique to this product’s signals, fitting a symptom → investigation → resolution pattern beyond generic security advice. |
-| [Identify SQL Servers protected by Microsoft Monitoring Agent](https://learn.microsoft.com/en-us/azure/defender-for-cloud/identify-sql-servers-protected-by-monitor-agent) | configuration | 0.70 | The page describes how to detect SQL Server instances still using the legacy Microsoft Monitoring Agent in Defender for SQL Server on Machines, tied to the specific retirement date and the requirement to deploy Azure Arc. This is product- and date-specific operational guidance that an LLM is unlikely to know from training, and it focuses on identifying and transitioning configuration of agents rather than general concepts. |
 | [Integrate Defender for Cloud CLI with CI/CD pipelines](https://learn.microsoft.com/en-us/azure/defender-for-cloud/ci-cd-pipeline-scanning-with-defender-cli) | integrations | 0.70 | Focuses on embedding a product-specific CLI into CI/CD workflows, likely with command parameters, exit codes, and SARIF output options. |
 | [Integrate GCP logging](https://learn.microsoft.com/en-us/azure/defender-for-cloud/logging-ingestion) | integrations | 0.70 | Integration of GCP Cloud Logging using Pub/Sub; includes product-specific ingestion configuration and constraints. |
 | [Investigate Defender for SQL security alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-sql-alerts) | troubleshooting | 0.70 | Focuses on exploring and investigating security alerts. Such content typically maps specific alert types/messages to suspicious activities and recommended actions, providing symptom → investigation → remediation guidance that is product-specific troubleshooting knowledge. |
@@ -241,7 +240,6 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Known limitations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/known-limitations) | limits-quotas | 0.70 | Lists current limitations and known issues for Defender for Cloud in the Defender portal; these are product-specific constraints and edge cases that function as practical limits not generally known from training. |
 | [Kubernetes data plane hardening](https://learn.microsoft.com/en-us/azure/defender-for-cloud/kubernetes-workload-protections) | security | 0.70 | Describes specific Kubernetes hardening recommendations and Azure Policy parameters; includes product-specific security policies and configuration parameters for enforcing secure workloads. |
 | [Manage MCSB recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/manage-mcsb) | configuration | 0.70 | Describes how to manage Microsoft Cloud Security Benchmark within Defender for Cloud, including configuration of parameters and handling policy conflicts—product-specific configuration behavior not captured by generic knowledge. |
-| [Manage exemptions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource) | security | 0.70 | The page describes how to create and manage exemptions for resources and recommendations in Microsoft Defender for Cloud, which is a product-specific security/authorization mechanism. While the summary doesn’t show exact RBAC role names, it focuses on a concrete security configuration feature (exempting recommendations at resource/subscription scope) that is unique to Defender for Cloud and not generic security theory. |
 | [Multicloud support matrices](https://learn.microsoft.com/en-us/azure/defender-for-cloud/multicloud-support-matrix) | deployment | 0.70 | Multicloud support matrix for Azure, AWS, and GCP; includes which workload protection and posture features are supported per cloud, a product-specific deployment constraint matrix. |
 | [Networking recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-networking) | security | 0.70 | Contains a catalog of Defender for Cloud networking security recommendations with concrete conditions and remediation steps, representing detailed product-specific security guidance. |
 | [Onboard 42Crunch (preview)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/onboarding-guide-42crunch) | integrations | 0.70 | Technical onboarding guide for integrating 42Crunch with Defender for Cloud; likely includes specific connection settings, configuration steps, and parameter details unique to this integration. |
@@ -290,12 +288,12 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Review and remediate malware alerts for Kubernetes nodes](https://learn.microsoft.com/en-us/azure/defender-for-cloud/kubernetes-nodes-malware) | troubleshooting | 0.69 | Explains how to review and remediate malware alerts generated by Defender for Containers, likely mapping specific alert types/messages, prerequisites, and remediation steps, which fits product-specific symptom → remediation troubleshooting patterns. |
 | [Detecting EDR solutions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/detect-endpoint-detection-response-solutions) | security | 0.68 | Operational, product-specific guidance for checking whether machines are connected to supported EDR solutions in Defender for Cloud, likely including specific portal locations, setting names, and status indicators that go beyond generic concepts. |
 | [Determine ownership requirements](https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-multicloud-security-determine-ownership-requirements) | decision-making | 0.68 | The page is about determining ownership requirements in a multicloud deployment with Defender for Cloud. While not limits/quotas or configuration, it likely contains product-specific guidance on which teams or roles should own particular responsibilities (for example, security operations vs. platform teams vs. subscription owners) and how that affects deployment and governance. This is decision-oriented guidance unique to Defender for Cloud’s multicloud model, helping organizations choose appropriate ownership structures and responsibilities, which fits the decision-making category better than generic conceptual content. |
+| [Identify SQL Servers protected by Microsoft Monitoring Agent](https://learn.microsoft.com/en-us/azure/defender-for-cloud/identify-sql-servers-protected-by-monitor-agent) | decision-making | 0.68 | The page contains product-specific guidance for identifying SQL Server instances still using the legacy Microsoft Monitoring Agent and deciding when/how to migrate them to Azure Arc and the updated agent before a specific retirement date. It focuses on migration and plan requirements rather than generic concepts, fitting decision-making around agent/plan selection and migration paths. |
 | [On-demand malware scanning](https://learn.microsoft.com/en-us/azure/defender-for-cloud/on-demand-malware-scanning) | configuration | 0.68 | Describes how to run on-demand scans with filters (by blob, container, path prefix); likely includes API/parameter names and configuration options for targeting scans, which are detailed configuration patterns. |
 | [Remediate recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/implement-security-recommendations) | best-practices | 0.68 | Operational, product-specific guidance on how to interpret and remediate Defender for Cloud security recommendations across Azure, AWS, and GCP, including concrete steps and workflows that go beyond generic security concepts. |
 | [Transition from grouped to individual recommendations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/transition-grouped-individual-recommendations) | decision-making | 0.68 | The page provides product-specific guidance on how and when to move from grouped to individual recommendations in Microsoft Defender for Cloud, including operational impacts and recommended approaches for different scenarios. This is decision guidance rather than generic concepts, helping users choose and plan the appropriate transition strategy, but it does not focus on numeric limits, configuration parameter tables, or error-code-based troubleshooting. |
 | [Understand data collection](https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-agents) | configuration | 0.68 | A data collection article for Defender for Servers typically details exactly which agents/extensions are installed per OS, what data types are collected, and how specific configuration settings affect collection behavior. These are product-specific configuration details (for example, which Azure VM extensions, registry settings, or agent modes are used) that go beyond generic concepts and are not just high-level marketing or overview content. |
 | [Overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/auto-deploy-vulnerability-assessment) | configuration | 0.66 | A vulnerability scanning article for Defender for Servers generally specifies which scanners are used, how they are provisioned (agentless vs agent-based), what configuration options exist, and how they behave per plan or environment. These are product-specific configuration details and options, not just conceptual vulnerability management content. |
-| [Overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/just-in-time-access-overview) | security | 0.66 | Although described as an overview, JIT access configuration typically involves specific port, policy, and access request settings in Defender for Cloud and Azure; these are product-specific security configuration patterns not captured by generic knowledge. |
 | [Add Defender for Cloud data to Power BI](https://learn.microsoft.com/en-us/azure/defender-for-cloud/add-data-power-bi) | integrations | 0.65 | Shows how to link Defender for Cloud to Power BI with service-specific prerequisites and data usage patterns, which go beyond generic BI integration knowledge. |
 | [Alerts for Azure DDoS Protection](https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-azure-ddos-protection) | troubleshooting | 0.65 | Lists DDoS Protection alerts with product-specific semantics, supporting diagnosis of DDoS-related events. |
 | [Alerts for Defender for APIs](https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-defender-for-apis) | troubleshooting | 0.65 | API-focused alert reference with specific alert types and meanings, used to troubleshoot API security issues. |
@@ -321,6 +319,7 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [FAQ](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/integration-faq) | troubleshooting | 0.65 | Integration FAQ for migration and compatibility; likely includes specific symptoms and resolutions for integration and migration scenarios, mapping issues to guidance. |
 | [Gain application and end-user context for AI alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/gain-end-user-context-ai) | security | 0.65 | Page is about configuring Microsoft Defender for Cloud to enrich AI alerts with application and end-user context for Azure AI API calls. This is product-specific security configuration for threat protection on AI services, likely including concrete configuration steps and parameters unique to Defender for Cloud, which qualifies as security-focused expert knowledge rather than a generic overview. |
 | [Incidents reference list](https://learn.microsoft.com/en-us/azure/defender-for-cloud/incidents-reference) | troubleshooting | 0.65 | Incident reference listing incident types and management details, mapping correlated alerts into incidents for investigation workflows. |
+| [Manage exemptions](https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource) | security | 0.65 | Page likely contains product-specific exemption types, scopes, and configuration details unique to Microsoft Defender for Cloud (such as how to exempt specific recommendations/resources, scope behavior, and impact on secure score). These are security-configuration behaviors not generally known from training, but it does not focus on limits, deployment, or troubleshooting patterns. |
 | [Manage user data](https://learn.microsoft.com/en-us/azure/defender-for-cloud/privacy) | security | 0.65 | Covers how to access, delete, or export user data and mentions role requirements; includes product-specific steps and possibly RBAC details. |
 | [Map IaC templates from code to cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/iac-template-mapping) | configuration | 0.65 | Describes how to map IaC templates to cloud resources in Defender for Cloud. Such mapping guidance usually includes product-specific settings, required resource metadata, and configuration flows that are not generic IaC concepts. |
 | [Map container images from code to runtime](https://learn.microsoft.com/en-us/azure/defender-for-cloud/container-image-mapping) | configuration | 0.65 | Explains how Defender for Cloud maps container images from CI/CD pipelines to registries and Kubernetes runtime. This typically involves product-specific configuration steps and parameters for enabling mapping and associating pipeline context. |
@@ -476,7 +475,6 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Enable Defender for Cloud for a management group](https://learn.microsoft.com/en-us/azure/defender-for-cloud/onboard-management-group) | 0.30 | The page is a how-to guide for enabling Defender for Cloud on all subscriptions in a management group using a supplied Azure Policy definition. It focuses on onboarding steps and navigation, without detailed configuration parameter tables, security role matrices, limits, or troubleshooting error mappings. It does not meet the thresholds for the defined expert-knowledge sub-skill types. |
 | [Enhanced workload protection features in Defender for Servers](https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-twelve) | 0.30 | Explains enhanced Defender for Servers capabilities and Arc onboarding; description does not show detailed deployment matrices or config ranges. |
 | [Explore risks to pre-deployment generative AI artifacts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/explore-ai-risk) | 0.30 | Focuses on exploring risks to generative AI artifacts via cloud security explorer; appears to be a procedural walkthrough rather than detailed limits, configuration parameters, or troubleshooting mappings. |
-| [Explore risks to sensitive data](https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-security-review-risks) | 0.30 | Summary indicates a usage walkthrough of attack paths, Cloud Security Explorer, and exporting findings. It appears more like a feature-usage guide without explicit error codes, configuration tables, or numeric thresholds; likely no detailed expert-only data. |
 | [External attack surface management in Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-easm) | 0.30 | Overview of external attack surface management integration; mostly conceptual without detailed configuration parameters or limits. |
 | [Generate threat intelligence reports](https://learn.microsoft.com/en-us/azure/defender-for-cloud/threat-intelligence-reports) | 0.30 | Threat intelligence reports usage guidance for investigations, but summary suggests high-level workflow and conceptual usage rather than concrete error codes, configuration parameters, or numeric limits. |
 | [Improve regulatory compliance](https://learn.microsoft.com/en-us/azure/defender-for-cloud/regulatory-compliance-dashboard) | 0.30 | Explains how to use the Regulatory compliance dashboard; mostly navigation and conceptual compliance mapping, not expert configuration or limits. |
@@ -533,6 +531,7 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Disable plans](https://learn.microsoft.com/en-us/azure/defender-for-cloud/disable-plans) | 0.20 | Page appears to be a how-to for disabling Defender for Cloud plans to manage costs. The summary does not indicate presence of detailed configuration parameter tables, RBAC role lists, or other product-specific expert details; it mainly describes the effect of disabling plans and references pricing pages. |
 | [Discover AI models (Preview)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-model-security) | 0.20 | Preview/plan description and high-level AI model security overview; no specific limits, configuration parameters, error codes, or detailed diagnostic/decision matrices. |
 | [Edit DevOps connectors](https://learn.microsoft.com/en-us/azure/defender-for-cloud/edit-devops-connector) | 0.20 | Summary indicates a procedural guide for updating connector authorization and scopes, but does not clearly suggest detailed configuration tables, parameter ranges, or product-specific limits/roles. It appears more like a step-by-step UI/tutorial without the kind of expert configuration or troubleshooting data required by the sub-skill types. |
+| [Explore risks to sensitive data](https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-security-review-risks) | 0.20 | Page appears to describe how to explore and prioritize sensitive data risks using attack paths and Cloud Security Explorer, but based on the summary it doesn't mention specific RBAC roles, configuration parameters, limits, or error codes. It is primarily workflow/feature usage guidance rather than detailed, product-specific expert configuration, limits, or troubleshooting content. |
 | [Integrate with Azure Purview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-two) | 0.20 | Episode-style overview of Purview–Defender for Cloud integration and use cases; no concrete configuration tables, limits, or error mappings. |
 | [Live from Microsoft Ignite 2023](https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-forty) | 0.20 | Ignite 2023 recap and MVP perspectives; primarily marketing/experience content without technical reference details. |
 | [Microsoft Cloud Security Benchmark (MCSB)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-regulatory-compliance) | 0.20 | Conceptual overview of Microsoft Cloud Security Benchmark and regulatory compliance; no concrete RBAC roles, config parameters, limits, or error codes. |
@@ -542,6 +541,7 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-databases-overview) | 0.20 | Described as an overview of Defender for Databases capabilities and advantages. Overviews and plan descriptions are largely conceptual/marketing and don’t usually include detailed limits, configuration tables, or error codes. |
 | [Overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-resource-manager-introduction) | 0.20 | Described as benefits and features of Defender for Resource Manager; this is primarily conceptual/marketing-style overview of what the product does and why, without clear indication of error codes, limits, or detailed configuration tables. |
 | [Overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-storage-introduction) | 0.20 | Introductory overview of Defender for Storage benefits and capabilities; no specific limits, configuration parameters, error codes, or decision matrices with quantified trade-offs. |
+| [Overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/just-in-time-access-overview) | 0.20 | The page is an overview of just-in-time VM access in Defender for Cloud, describing concepts and benefits of reducing attack surface. From the summary, it doesn't show specific configuration parameters, limits, RBAC roles, or error codes. It appears to be conceptual/introductory rather than containing product-specific expert details. |
 | [Protect resources with Defender CSPM](https://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-enable-cspm-plan) | 0.20 | Tutorial on enabling Defender CSPM and understanding secure score; primarily conceptual and procedural without clear evidence of detailed limits, configs, or error mappings. |
 | [Review data security alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/review-data-security-alerts) | 0.20 | Page appears to be a how-to guide for reviewing and triaging data security alerts in the Defender for Cloud Data and AI security dashboard. Based on the summary, it likely focuses on UI navigation and conceptual use of alerts rather than specific error codes, configuration parameters, or numeric limits. No clear evidence of troubleshooting mappings, security role details, or other expert-only specifics. |
 | [Review workload protection](https://learn.microsoft.com/en-us/azure/defender-for-cloud/workload-protections-dashboard) | 0.20 | Page describes how to review workload protection information in the Defender for Cloud Workload protections dashboard. The summary suggests a conceptual/operational overview of the dashboard to detect threats and protect resources, without mention of detailed error codes, configuration tables, limits, or decision matrices. Likely not containing the kind of product-specific expert knowledge required. |
@@ -550,7 +550,7 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Updates from Microsoft Ignite 2024](https://learn.microsoft.com/en-us/azure/defender-for-cloud/episode-fifty-four) | 0.20 | Ignite 2024 updates and vision are high-level roadmap/marketing style content; no detailed limits, configs, or troubleshooting mappings are indicated. |
 | [Vulnerability assessment](https://learn.microsoft.com/en-us/azure/defender-for-cloud/sql-azure-vulnerability-assessment-overview) | 0.20 | Described as an overview of SQL vulnerability assessment and how to interpret reports. This is primarily conceptual/feature overview content; no indication of detailed limits, configuration tables, error codes, or decision matrices. |
 | [What is Serverless protection?](https://learn.microsoft.com/en-us/azure/defender-for-cloud/serverless-protection) | 0.20 | High-level overview of Defender for Cloud serverless protection; describes supported resources and conceptual capabilities without specific limits, configuration parameter tables, RBAC role lists, or error-code-based troubleshooting. No detailed, product-specific expert data that meets any sub-skill detection criteria. |
-| [What's new in Defender for Cloud features](https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes) | 0.20 | Release notes summary for Defender for Cloud features; primarily high-level descriptions of new/updated capabilities without detailed limits, configs, error codes, or decision matrices. |
+| [What's new in Defender for Cloud features](https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes) | 0.20 | Release notes summarize new and changed features but are primarily timeline and marketing/overview style updates, not structured limits, configuration matrices, or troubleshooting mappings with error codes. |
 | [What's new in recommendations, alerts, and incidents](https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes-recommendations-alerts) | 0.20 | Release notes for recommendations, alerts, and incidents; focuses on listing changes rather than providing detailed troubleshooting mappings, configuration tables, or limits. |
 | [Zero Trust and Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/zero-trust) | 0.20 | The Zero Trust article is described as strategy and integration guidance at a conceptual level (principles, high-level integrations with SIEM/SOAR/EDR/ITSM). There’s no indication of specific RBAC roles, configuration parameters, error codes, limits, or decision matrices with quantified trade-offs, so it doesn’t meet the expert-knowledge criteria for any sub-skill type. |
 | [DevOps security overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-devops-introduction) | 0.15 | DevOps security benefits/features overview; mostly conceptual and marketing without detailed settings or troubleshooting mappings. |
@@ -559,7 +559,6 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Handle Defender for Key Vault alerts](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-key-vault-introduction) | 0.10 | Benefits/features introduction for Defender for Key Vault; marketing/overview without concrete limits, configs, or error mappings. |
 | [Integrate partner integrations](https://learn.microsoft.com/en-us/azure/defender-for-cloud/integrate-partner-integrations) | 0.10 | High-level overview of partner integrations in Defender for Cloud, describing benefits and available integrations without detailed configuration parameters, limits, or error mappings. Lacks the specific expert-level details required for any sub-skill type. |
 | [Overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-dns-introduction) | 0.10 | High-level benefits/features overview for Defender for DNS; no detailed limits, configs, or error codes indicated. |
-| [Overview Cloud Security Posture Management (CSPM)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-cloud-security-posture-management) | 0.10 | Conceptual overview of Cloud Security Posture Management in Defender for Cloud. Describes what CSPM is and how it assesses infrastructure, but no indication of specific limits, configuration tables, error codes, or other expert-level details. |
 | [Overview of Defender for Cloud in Defender portal](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/defender-for-cloud-defender-portal) | 0.10 | Overview of Defender for Cloud in the Defender portal; navigation and conceptual description of unified experience, not detailed technical guidance or configuration. |
 | [What is Microsoft Defender for Cloud?](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction) | 0.10 | High-level overview of Microsoft Defender for Cloud (CNAPP, CSPM, CWPP) and portal changes; no specific limits, configs, error codes, or decision matrices with quantified criteria. |
 | [Alerts for Resource Manager](https://learn.microsoft.com/en-us/azure/defender-for-cloud/alerts-resource-manager) | - | This is described as an overview of detection families and coverage for Microsoft Defender for Resource Manager. Based on the summary, it explains what types of threats are detected and how, but does not indicate detailed error codes, alert catalogs, or configuration specifics. It appears conceptual rather than a concrete troubleshooting or configuration reference, so it does not meet the expert-knowledge criteria. |
@@ -568,3 +567,4 @@ confusable_not_for: Not for Azure Security (use azure-security), Azure Sentinel 
 | [Discover sensitive data in cloud resources](https://learn.microsoft.com/en-us/azure/defender-for-cloud/discover-sensitive-data) | - | Appears to be a feature usage/how-to article for discovering sensitive data findings in Defender for Cloud’s Data and AI security dashboard. Based on the summary, it likely explains navigation and investigation steps, not product-specific limits, configuration tables, error codes, or detailed security/RBAC settings. No clear indication of expert-knowledge style content per the defined categories. |
 | [Manage cloud security plans](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-portal/manage-plans-defender-portal) | - | Page describes how to use the Defender portal to configure cloud security plans conceptually. The summary doesn't indicate detailed configuration parameter tables, RBAC role lists, limits, or troubleshooting content, so it doesn't meet any sub-skill detection criteria. |
 | [Overview](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-databases-introduction) | - | Described as an overview of benefits and features; likely conceptual without detailed limits, configs, or error mappings. |
+| [Overview Cloud Security Posture Management (CSPM)](https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-cloud-security-posture-management) | - | Primarily a conceptual overview of CSPM in Defender for Cloud without specific configuration parameters, limits, error codes, or decision matrices. |

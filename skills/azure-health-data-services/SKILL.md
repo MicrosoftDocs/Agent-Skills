@@ -1,9 +1,9 @@
 ---
 name: azure-health-data-services
-description: Expert knowledge for Azure Health Data Services development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using FHIR/DICOM APIs, bulk import/export, de-identification, event workflows, or Synapse/Data Lake integrations, and other Azure Health Data Services related development tasks. Not for Azure Health Bot (use azure-health-bot), Azure Data Manager for Agriculture (use azure-data-manager-for-agri), Azure Energy Data Services (use azure-energy-data-services).
+description: Expert knowledge for Azure Health Data Services development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using FHIR/DICOM APIs, bulk import/export, de-identification, event workflows, or Synapse/Data Lake integration, and other Azure Health Data Services related development tasks. Not for Azure Health Bot (use azure-health-bot), Azure Data Manager for Agriculture (use azure-data-manager-for-agri), Azure Energy Data Services (use azure-energy-data-services).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Health Data Services Skill
@@ -28,7 +28,7 @@ This skill requires **network access** to fetch documentation content:
 | Best Practices | L47-L54 | BCDR planning, CMK encryption for FHIR/DICOM, FHIR performance tuning, and safe configuration/operation of FHIR reindex jobs |
 | Decision Making | L55-L60 | Guidance for planning and executing migrations from Azure API for FHIR to Azure Health Data Services, including architecture, data, and operational considerations. |
 | Architecture & Design Patterns | L61-L68 | BCDR planning, reliable de-identification deployments, and reference architectures for integrating DICOM service with Azure Data Lake and digital pathology workflows. |
-| Limits & Quotas | L69-L77 | Autoscaling, capacity, DR behavior, deprecation impacts, de-identification language/locale support, and DICOM service requirements, quotas, and limits. |
+| Limits & Quotas | L69-L77 | Capacity, autoscale, disaster recovery, deprecation behavior, language support for de-identification, and DICOM service limits/requirements for Azure Health Data Services. |
 | Security | L78-L118 | Configuring auth, RBAC, keys, policies, network/Private Link, SMART on FHIR, and Entra/identity setup for secure access to FHIR, DICOM, and de-identification services. |
 | Configuration | L119-L166 | Configuring Azure FHIR/DICOM services: CORS, logging, profiles, search, history, bulk import/export, de-identification, CARIN/Da Vinci tests, and event/audit settings. |
 | Integrations & Coding Patterns | L167-L204 | Patterns and examples for calling FHIR/DICOM APIs, bulk import/export, search and update, de-identification, event workflows, and integrating with tools like Synapse, Data Lake, Logic Apps, and SDKs. |
@@ -72,7 +72,7 @@ This skill requires **network access** to fetch documentation content:
 | Configure autoscale and capacity for Azure API for FHIR | https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/autoscale-azure-api-fhir |
 | Configure disaster recovery for Azure API for FHIR | https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/disaster-recovery |
 | Understand Azure API for FHIR deprecation behavior | https://learn.microsoft.com/en-us/azure/healthcare-apis/azure-api-for-fhir/fhir-faq |
-| Language and locale support for de-identification service | https://learn.microsoft.com/en-us/azure/healthcare-apis/deidentification/languages-supported |
+| Use supported languages in Health Data de-identification | https://learn.microsoft.com/en-us/azure/healthcare-apis/deidentification/languages-supported |
 | Understand DICOM service requirements and limits | https://learn.microsoft.com/en-us/azure/healthcare-apis/dicom/dicom-services-faqs |
 
 ### Security

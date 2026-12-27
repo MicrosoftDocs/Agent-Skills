@@ -1,9 +1,9 @@
 ---
 name: azure-sre-agent
-description: Expert knowledge for Azure Sre Agent development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when wiring SRE Agent to Azure Monitor/App Insights, GitHub/DevOps, Log Analytics, AKS Java, or AAU metering, and other Azure Sre Agent related development tasks. Not for Azure Monitor (use azure-monitor), Azure Service Health (use azure-service-health), Azure Reliability (use azure-reliability), Azure Resiliency (use azure-resiliency).
+description: Expert knowledge for Azure Sre Agent development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when wiring SRE Agent to DevOps/GitHub, Azure Monitor/App Insights, Log Analytics, AKS, or cross-tenant REST APIs, and other Azure Sre Agent related development tasks. Not for Azure Monitor (use azure-monitor), Azure Service Health (use azure-service-health), Azure Reliability (use azure-reliability), Azure Resiliency (use azure-resiliency).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Sre Agent Skill
@@ -26,13 +26,13 @@ This skill requires **network access** to fetch documentation content:
 |----------|-------|-------------|
 | Troubleshooting | L37-L44 | Diagnosing and fixing SRE Agent issues: querying telemetry with KQL, filing Azure support tickets, resolving deployment/operation failures, and debugging Java performance on AKS. |
 | Best Practices | L45-L49 | Best practices for integrating Azure Monitor, Application Insights, and related observability tools with SRE Agent to collect, analyze, and act on telemetry and alerts. |
-| Decision Making | L50-L56 | Guidance on selecting/validating SRE Agent data sources, deciding when to run deep investigations, and when to use Log Analytics vs App Insights connectors for troubleshooting. |
-| Architecture & Design Patterns | L57-L61 | Designing cold-standby disaster recovery for Azure SRE Agent, including architecture choices, failover strategy, RPO/RTO considerations, and environment replication. |
-| Limits & Quotas | L62-L67 | Monitoring Azure SRE Agent unit (AAU) usage, quotas, and allocation limits, plus understanding pricing, metering, and how consumption is calculated and controlled. |
-| Security | L68-L96 | Identity, auth, permissions, network/firewall, policy hooks, and secure connector setup (GitHub, Azure DevOps, Outlook, Teams, monitoring) for protecting Azure SRE Agent. |
-| Configuration | L97-L124 | Configuring SRE Agent integrations, tools, knowledge sources, incident platforms, telemetry, MCP/VNet, and scheduling/monitoring so the agent can run queries, runbooks, and incident workflows. |
-| Integrations & Coding Patterns | L125-L143 | Patterns and guides for integrating SRE Agent with DevOps, GitHub, observability, alerts, incidents, MCP/Python tools, REST APIs, and cross-tenant/external systems. |
-| Deployment | L144-L147 | How to deploy Azure SRE Agent using Infrastructure-as-Code templates, including required resources, parameters, and environment configuration steps. |
+| Decision Making | L50-L58 | Guidance on selecting data sources, investigation depth, Log Analytics/App Insights connectors, AI model providers, and supported Azure regions for SRE Agent operations. |
+| Architecture & Design Patterns | L59-L63 | Designing cold-standby disaster recovery for Azure SRE Agent, including architecture choices, failover strategy, RPO/RTO considerations, and environment replication. |
+| Limits & Quotas | L64-L69 | Monitoring Azure SRE Agent unit (AAU) usage, quotas, and allocation limits, plus understanding pricing, metering, and how consumption is calculated and controlled. |
+| Security | L70-L98 | Authentication, identities, permissions, network/firewall controls, and secure connector setups (GitHub, Azure DevOps, Outlook, Teams) for governing Azure SRE Agent access and data. |
+| Configuration | L99-L126 | Configuring SRE Agent integrations, tools, knowledge sources, incident platforms, telemetry, MCP/VNet, and scheduling/monitoring so the agent can run queries, runbooks, and incident workflows. |
+| Integrations & Coding Patterns | L127-L145 | Patterns and guides for integrating SRE Agent with DevOps, GitHub, observability, alerts, incidents, MCP/Python tools, REST APIs, and cross-tenant/external systems. |
+| Deployment | L146-L149 | How to deploy Azure SRE Agent using Infrastructure-as-Code templates, including required resources, parameters, and environment configuration steps. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -53,6 +53,8 @@ This skill requires **network access** to fetch documentation content:
 | Choose and validate Azure SRE Agent data sources | https://learn.microsoft.com/en-us/azure/sre-agent/complete-setup |
 | Decide when to use deep investigation in Azure SRE Agent | https://learn.microsoft.com/en-us/azure/sre-agent/deep-investigation |
 | Decide when to use Log Analytics and App Insights connectors in SRE Agent | https://learn.microsoft.com/en-us/azure/sre-agent/log-analytics-app-insights |
+| Select AI model providers for Azure SRE Agent operations | https://learn.microsoft.com/en-us/azure/sre-agent/model-provider-selection |
+| Choose supported Azure regions for SRE Agent | https://learn.microsoft.com/en-us/azure/sre-agent/supported-regions |
 
 ### Architecture & Design Patterns
 | Topic | URL |

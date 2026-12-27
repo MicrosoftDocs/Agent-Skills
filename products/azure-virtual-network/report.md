@@ -47,8 +47,8 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 133
+- **Updated Pages**: 0
+- **Unchanged**: 134
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-virtual-network/azure-virtual-network.csv`
 
@@ -66,11 +66,6 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 | *(Unclassified)* | 74 | 55.2% |
 
 ## Changes
-
-### Updated Pages
-
-- [Virtual machine](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-vm)
-  - Updated: 2025-10-08T22:11:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 

@@ -1,7 +1,7 @@
 # Generation Summary
 
-**Generated**: 2026-12-20 02:02:46
-**Total Duration**: 0m 28s
+**Generated**: 2026-12-27 02:02:26
+**Total Duration**: 0m 25s
 
 ## Product Crawl Summary
 
@@ -9,16 +9,16 @@ Quick overview for reviewers. See individual product reports for details.
 
 | # | Product | Pages | Classified | New | Updated | Deleted | Status |
 |---|---------|-------|------------|-----|---------|---------|--------|
-| 1 | Azure Architecture | 507 | 352 | 3 | 5 | 0 | OK |
+| 1 | Azure Architecture | 506 | 352 | 0 | 4 | 1 | OK |
 
 ### Totals
 
 - **Products Processed**: 1 success, 0 failed
-- **Total Pages**: 507
+- **Total Pages**: 506
 - **Total Classified**: 352
-- **Total New Pages**: 3
-- **Total Updated Pages**: 5
-- **Total Deleted Pages**: 0
+- **Total New Pages**: 0
+- **Total Updated Pages**: 4
+- **Total Deleted Pages**: 1
 
 ### Classification by Type (All Products)
 
@@ -26,12 +26,12 @@ Quick overview for reviewers. See individual product reports for details.
 |------|-------|
 | anti-patterns | 11 |
 | architecture-styles | 8 |
-| best-practices | 58 |
+| best-practices | 59 |
 | design-patterns | 47 |
 | example-workloads | 83 |
 | migration-guides | 28 |
 | reference-architectures | 50 |
-| solution-ideas | 36 |
+| solution-ideas | 35 |
 | technology-choices | 31 |
 
 ---

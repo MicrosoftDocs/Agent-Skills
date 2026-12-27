@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   deployment: 'Deploying and managing Automanage/Update Manager at scale: onboarding
     VMs/Arc, moving configs/VMs across regions, upgrading/repairing setups, enabling
@@ -7,9 +7,8 @@ category_descriptions:
   best-practices: Best practices for configuring Automanage and guest patching on
     Windows/Linux/Arc VMs, handling SQL Server and Ubuntu/Ubuntu Pro updates, and
     managing SMB over QUIC in Update Manager.
-  troubleshooting: Diagnosing and fixing onboarding, extension, and update deployment
-    failures in Azure Update Manager and Automanage, including common error causes
-    and resolution steps.
+  troubleshooting: Diagnosing and fixing Automanage onboarding failures, Change Tracking
+    extension problems, and common Azure Update Manager errors and misconfigurations.
   security: Configuring disk encryption for Automanaged VMs and setting up RBAC roles/permissions
     to securely manage and control access to Azure Update Manager.
   integrations: Using SDKs (Go/Java/JS/Python) and REST APIs to assign Automanage
@@ -25,13 +24,13 @@ category_descriptions:
     migrating patch management from Configuration Manager to Azure Update Manager
 skill_description: Expert knowledge for Azure Update Manager development including
   troubleshooting, best practices, decision making, limits & quotas, security, configuration,
-  integrations & coding patterns, and deployment. Use when managing VM/Arc patching,
-  Automanage profiles, ESU, SDK/REST automation, or RBAC-secured access, and other
-  Azure Update Manager related development tasks. Not for Azure Automation (use azure-automation),
+  integrations & coding patterns, and deployment. Use when configuring VM/Arc patch
+  profiles, ESU, schedules, RBAC, or SDK/REST-based update automation, and other Azure
+  Update Manager related development tasks. Not for Azure Automation (use azure-automation),
   Azure Monitor (use azure-monitor), Azure Policy (use azure-policy), Azure Resource
   Manager (use azure-resource-manager).
-use_when: Use when managing VM/Arc patching, Automanage profiles, ESU, SDK/REST automation,
-  or RBAC-secured access, and other Azure Update Manager related development tasks.
+use_when: Use when configuring VM/Arc patch profiles, ESU, schedules, RBAC, or SDK/REST-based
+  update automation, and other Azure Update Manager related development tasks.
 confusable_not_for: Not for Azure Automation (use azure-automation), Azure Monitor
   (use azure-monitor), Azure Policy (use azure-policy), Azure Resource Manager (use
   azure-resource-manager).
@@ -71,14 +70,14 @@ confusable_not_for: Not for Azure Automation (use azure-automation), Azure Monit
 
 ### Updated Pages
 
-- [Azure Change Tracking and Inventory release notes](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/extension-version-details)
-  - Updated: 2026-09-24T08:00:00.000Z → 2026-12-17T08:00:00.000Z
+- [Troubleshoot issues](https://learn.microsoft.com/en-us/azure/update-manager/troubleshoot)
+  - Updated: 2025-11-18T18:43:00.000Z → 2026-12-22T08:00:00.000Z
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Troubleshoot issues](https://learn.microsoft.com/en-us/azure/update-manager/troubleshoot) | troubleshooting | 0.90 | The page is a troubleshooting guide for Azure Update Manager, describing specific errors that can occur during deployment or use, along with how to resolve them and known issues/limitations. This matches the troubleshooting category, which is defined by symptom → cause → solution mappings and product-specific error details. |
+| [Troubleshoot issues](https://learn.microsoft.com/en-us/azure/update-manager/troubleshoot) | troubleshooting | 0.86 | The page is explicitly focused on known issues and troubleshooting for Azure Update Manager. It describes specific errors that can occur during deployment or use, along with how to resolve them, and includes known limitations of scheduled patching. This matches the troubleshooting sub-skill definition: symptom → cause → solution mappings and product-specific error/issue guidance that go beyond generic debugging knowledge. |
 | [Troubleshoot onboarding errors](https://learn.microsoft.com/en-us/azure/automanage/common-errors) | troubleshooting | 0.85 | Explicit troubleshooting article for onboarding; will map specific errors and causes to mitigation steps, matching troubleshooting criteria. |
 | [Roles and Permissions](https://learn.microsoft.com/en-us/azure/update-manager/roles-permissions) | security | 0.80 | Roles and permissions article will list specific Azure RBAC role names and required actions/scopes for Update Manager, which is product-specific security configuration. |
 | [Azure Change Tracking and Inventory release notes](https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/extension-version-details) | troubleshooting | 0.78 | Release notes and known issues for specific extension versions typically include product-specific error behaviors, edge cases, and fixes that aren't captured in general training data. While the summary doesn't show exact error codes, 'known issues' for a specific Azure extension version are troubleshooting-focused expert knowledge unique to that product and version. |

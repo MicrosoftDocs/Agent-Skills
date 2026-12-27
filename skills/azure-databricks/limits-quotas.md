@@ -12,6 +12,7 @@
 | Configure Unity Gateway budgets and spend limits | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/budgets |
 | Test Databricks model services in AI Playground | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/query-models-playground |
 | Set Unity Gateway rate limits for AI services | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/rate-limits |
+| Send client-side OpenTelemetry traces to Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/send-client-side-traces |
 | Scale Databricks AI Search endpoints with high QPS targets | https://learn.microsoft.com/en-us/azure/databricks/ai-search/high-qps |
 | Understand Databricks online tables limits and regions | https://learn.microsoft.com/en-us/azure/databricks/archive/machine-learning/feature-store/online-tables |
 | Collaborate in Databricks clean rooms as invited users | https://learn.microsoft.com/en-us/azure/databricks/clean-rooms/clean-room-collaborator |
@@ -26,18 +27,17 @@
 | ABAC row and column policy requirements and quotas | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/requirements |
 | Use time travel with ABAC-protected tables | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/time-travel |
 | Review Unity Catalog requirements, limits, and constraints | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/requirements |
-| Authenticate to Azure Databricks with personal access tokens | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/pat |
+| Manage Azure Databricks PAT lifetimes and limits | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/auth/pat |
 | Manage Unity Catalog resource quotas using CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/resource-quotas-commands |
 | Configure Unity Gateway model services for Databricks Apps | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-apps/unity-gateway |
 | Understand Databricks Connect for Python limitations | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-connect/python/limitations |
 | Understand Databricks Connect for Scala limitations | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-connect/scala/limitations |
-| Configure and manage Genie Agents capacity limits | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/set-up |
+| Create and manage Genie Agents with usage limits | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/set-up |
 | Configure Genie Agent quality inputs and limits | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/tune-quality |
 | Manage Genie One skills structure and limits | https://learn.microsoft.com/en-us/azure/databricks/genie-one/skills |
 | Manage Genie Code budgets and usage limits | https://learn.microsoft.com/en-us/azure/databricks/genie/budgets |
 | Analyze Genie usage, free DBUs, and billing data | https://learn.microsoft.com/en-us/azure/databricks/genie/monitor-cost |
 | Understand Databricks Free Edition quotas and constraints | https://learn.microsoft.com/en-us/azure/databricks/getting-started/free-edition-limitations |
-| Configure Databricks budgets and spend alert thresholds | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/cost-monitoring/budget-alerts |
 | Understand Adobe Analytics connector capabilities and limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/adobe-analytics-faq |
 | Review Adobe Analytics connector report limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/adobe-analytics-limits |
 | Adobe Commerce connector support and history behavior | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/adobe-commerce-faq |
@@ -74,8 +74,7 @@
 | Review GitLab Lakeflow connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/gitlab-limits |
 | Understand Gmail connector ingestion limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/gmail-limits |
 | Understand GA Aggregated connector report and quota limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/google-analytics-aggregated-limits |
-| Understand Google Drive connector constraints and formats | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/google-drive-faq |
-| Google Drive connector limits for Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/google-drive-limits |
+| Understand Google Drive connector limits in Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/google-drive-limits |
 | Understand Google Search Console connector capabilities | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/google-search-console-faq |
 | Review Google Search Console connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/google-search-console-limits |
 | Check Google Workspace connector plan requirements | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/google-workspace-faq |
@@ -104,9 +103,10 @@
 | Review Notion connector limitations and constraints | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/notion-limits |
 | Understand Okta connector data history limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/okta-limits |
 | Review Okta System Logs data retention limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/okta-system-logs-limits |
-| Review OneDrive connector limitations for Lakeflow ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/onedrive-limits |
+| Understand OneDrive connector ingestion limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/onedrive-limits |
 | Review OpenAI connector known limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/openai-limits |
 | Understand Oracle Eloqua connector sync limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/oracle-eloqua-limits |
+| Understand Oracle CDC connector limitations in Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/oracle-limits |
 | Understand Outlook connector ingestion limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/outlook-limits |
 | Understand limitations of query-based Lakeflow connectors | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/query-based-limits |
 | Review Databricks RabbitMQ connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/rabbitmq-limits |
@@ -117,14 +117,14 @@
 | Review SentinelOne Activity Logs connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sentinel-one-activity-logs-limits |
 | Review ServiceNow connector ingestion limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/servicenow-limits |
 | Review Salesforce Marketing Cloud connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sfmc-limits |
-| SharePoint connector limits and ingestion constraints | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sharepoint-limits |
+| Review SharePoint connector ingestion limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sharepoint-limits |
 | Review Shopify Lakeflow connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/shopify-limits |
 | Understand Smartsheet Lakeflow connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/smartsheet-limits |
 | Review Snyk Audit Logs connector limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/snyk-audit-logs-limits |
 | Review Square Lakeflow connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/square-limits |
 | Understand Strac Lakeflow connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/strac-limits |
 | Recognize TeamDesk connector refresh limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/teamdesk-limits |
-| Understand TikTok Ads connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/tiktok-ads-limits |
+| Understand TikTok Ads connector limits in Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/tiktok-ads-limits |
 | Understand Veeva Vault connector limitations in Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/veeva-vault-limits |
 | Review Verkada connector known limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/verkada-limits |
 | Understand Vimeo connector plan and history limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/vimeo-faq |
@@ -143,7 +143,7 @@
 | Review Zoho Books connector ingestion limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zoho-books-limits |
 | Zoho CRM connector FAQs and API limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zoho-crm-faq |
 | Zoho CRM Lakeflow connector limitations | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/zoho-crm-limits |
-| Zerobus Ingest quotas and Delta table limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-quotas |
+| Understand Zerobus Ingest quotas and table limits | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-quotas |
 | Schedule automatic Databricks data refreshes in Excel | https://learn.microsoft.com/en-us/azure/databricks/integrations/excel/schedule-refresh |
 | Run queries with Databricks JDBC driver limits | https://learn.microsoft.com/en-us/azure/databricks/integrations/jdbc-oss/example |
 | Handle Lakeflow Jobs with up to 1000 tasks | https://learn.microsoft.com/en-us/azure/databricks/jobs/large-jobs |
@@ -156,7 +156,7 @@
 | Understand Databricks Runtime ML maintenance and library support | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/databricks-runtime-ml-maintenance |
 | Use Databricks Online Feature Stores for low-latency data | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/online-feature-store |
 | Understand Databricks Foundation Model API limits | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/ |
-| Databricks Foundation Model API limits and quotas | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/limits |
+| Foundation Model APIs limits and quotas reference | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/limits |
 | Understand model units and throughput capacity for Foundation Model APIs | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-model-apis/model-units |
 | Review Databricks Model Serving limits and regions | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-limits |
 | Understand and configure Databricks model serving timeouts | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-timeouts |
@@ -165,7 +165,6 @@
 | Review Lakebase Postgres compatibility differences | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/compatibility |
 | Use Lakebase PgBouncer connection pooling at scale | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/connection-pooling |
 | Database limits per Lakebase project branch | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/manage-databases |
-| Understand Lakebase Postgres version support | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/postgres-version-support |
 | Configure protected branches in Lakebase projects | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/protected-branches |
 | Configure Lakebase scale-to-zero inactivity thresholds | https://learn.microsoft.com/en-us/azure/databricks/oltp/projects/scale-to-zero |
 | Configure default read limits for streaming sources | https://learn.microsoft.com/en-us/azure/databricks/pyspark/reference/classes/datasourcestreamreader/getdefaultreadlimit |
@@ -181,7 +180,7 @@
 | Plan Azure Databricks subnet sizes and node capacity | https://learn.microsoft.com/en-us/azure/databricks/security/network/classic/network-sizing |
 | Check regional availability limits for Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/get-started/ |
 | Configure Databricks SQL statement timeout limits | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/parameters/statement_timeout |
-| Understand Unity Catalog object naming rules | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-names |
+| Reference Databricks SQL data type ranges | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-datatypes |
 | Manage Unity Catalog recovery period and dropped catalogs | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-catalogs-dropped |
 | List recoverable dropped schemas and recovery period | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-schemas-dropped |
 | Show recoverable dropped tables and recovery limits | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-aux-show-tables-dropped |
@@ -199,4 +198,3 @@
 | Use shallow clone for Unity Catalog tables | https://learn.microsoft.com/en-us/azure/databricks/tables/operations/clone-unity-catalog |
 | Use temporary tables with session-scoped retention | https://learn.microsoft.com/en-us/azure/databricks/tables/temporary-tables |
 | Check runtime and spec requirements for metric view features | https://learn.microsoft.com/en-us/azure/databricks/uc-semantics/metric-views/feature-availability |
-| Check Unity Gateway model availability by region and option | https://learn.microsoft.com/en-us/azure/databricks/unity-gateway/model-region-availability |

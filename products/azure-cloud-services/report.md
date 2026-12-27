@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   limits-quotas: Guest OS versions, retirement timelines, upgrade planning, and VM
     size/capacity options for Azure Cloud Services deployments
@@ -49,8 +49,8 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 2
-- **Unchanged**: 43
+- **Updated Pages**: 1
+- **Unchanged**: 44
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cloud-services/azure-cloud-services.csv`
 
@@ -72,10 +72,8 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 
 ### Updated Pages
 
-- [Guest OS release news](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/cloud-services-guestos-update-matrix)
-  - Updated: 2026-12-10T08:00:00.000Z → 2026-12-18T08:00:00.000Z
 - [Guest OS patches](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/cloud-services-guestos-microsoft-security-response-center-releases)
-  - Updated: 2026-12-10T08:00:00.000Z → 2026-12-18T08:00:00.000Z
+  - Updated: 2026-12-18T08:00:00.000Z → 2026-12-23T08:00:00.000Z
 
 ## Classified Pages
 
@@ -123,7 +121,6 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 | [Deploy the cloud service - PowerShell](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/deploy-powershell) | 0.40 | PowerShell deployment tutorial; uses Az.CloudService but appears as a how-to guide rather than a constraints/matrix-focused deployment reference. |
 | [Deploy the cloud service - SDK](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/deploy-sdk) | 0.40 | SDK deployment how-to; focuses on creating a deployment and RDP extension usage, but framed as a tutorial rather than a config/options reference. |
 | [Generate ARM template using the portal](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/generate-template-portal) | 0.40 | Portal-based template generation how-to; mainly procedural without deep configuration option tables or constraints. |
-| [Guest OS patches](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/cloud-services-guestos-microsoft-security-response-center-releases) | 0.40 | The page is primarily a listing of MSRC security updates applied to Azure Cloud Services Guest OS families. While it likely contains detailed patch/version information, it does not fit any defined sub-skill type: it is not about limits/quotas, architecture, best practices, troubleshooting, decision-making, security configuration (no RBAC or auth settings), integrations, configuration parameters, or deployment constraints. It functions as a release/update catalog rather than actionable expert guidance in the specified categories. |
 | [Migrate using PowerShell](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/in-place-migration-powershell) | 0.40 | PowerShell migration tutorial; step-by-step commands without strong indication of decision matrices or config parameter tables. |
 | [Migrate using the Azure portal](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/in-place-migration-portal) | 0.40 | Portal-based migration how-to; primarily procedural steps rather than decision matrices or detailed configuration references. |
 | [Deploy the cloud service - Portal](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/deploy-portal) | 0.30 | Portal deployment walkthrough; primarily step-by-step UI instructions without deployment matrices or tier-specific constraints. |
@@ -131,3 +128,4 @@ confusable_not_for: Not for Azure Networking (use azure-networking), Azure Virtu
 | [Prerequisites for deployment](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/deploy-prerequisite) | 0.30 | Prerequisites are likely procedural (resource creation, permissions) without detailed config parameter tables or numeric limits. |
 | [About Cloud Services (extended support)](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/overview) | 0.20 | High-level overview of Cloud Services (extended support) and deprecation; no detailed limits, configuration tables, or error mappings. |
 | [Support and troubleshooting](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/support-help) | 0.20 | A support/help options page typically lists channels like docs, forums, and support plans without technical configuration, limits, or error-code-based troubleshooting. It is more navigational/assistive than expert technical content, so no sub-skill type applies. |
+| [Guest OS patches](https://learn.microsoft.com/en-us/azure/cloud-services-extended-support/cloud-services-guestos-microsoft-security-response-center-releases) | - | The page is primarily a changelog/list of MSRC security updates applied to Azure Cloud Services Guest OS families. It does not focus on limits, configuration parameters, deployment constraints, or troubleshooting mappings; instead it enumerates which security updates are included in each Guest OS version. This is product-specific information but doesn't match any defined sub-skill type. |

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-27'
 category_descriptions:
   deployment: Designing, running, and analyzing Availability Zone Down Drills, configuring
     zone failover with Recovery Orchestration Plans, and using the resiliency support
@@ -30,13 +30,13 @@ confusable_not_for: Not for Azure Reliability (use azure-reliability), Azure Sit
 - **Total Pages**: 43
 - **Fetched**: 43
 - **Fetch Failed**: 0
-- **Classified**: 16
-- **Unclassified**: 27
+- **Classified**: 15
+- **Unclassified**: 28
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 43
+- **Updated Pages**: 1
+- **Unchanged**: 42
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-resiliency/azure-resiliency.csv`
 
@@ -45,12 +45,17 @@ confusable_not_for: Not for Azure Reliability (use azure-reliability), Azure Sit
 | Type | Count | Percentage |
 |------|-------|------------|
 | configuration | 5 | 11.6% |
-| deployment | 6 | 14.0% |
+| deployment | 5 | 11.6% |
 | limits-quotas | 1 | 2.3% |
 | security | 4 | 9.3% |
-| *(Unclassified)* | 27 | 62.8% |
+| *(Unclassified)* | 28 | 65.1% |
 
 ## Changes
+
+### Updated Pages
+
+- [Stay Resilient - Recovery orchestration](https://learn.microsoft.com/en-us/azure/resiliency/recovery-orchestration-plan-about)
+  - Updated: 2026-11-10T17:43:00.000Z → 2026-12-23T12:47:00.000Z
 
 ## Classified Pages
 
@@ -71,7 +76,6 @@ confusable_not_for: Not for Azure Reliability (use azure-reliability), Azure Sit
 | [Security levels](https://learn.microsoft.com/en-us/azure/resiliency/security-levels-concept) | security | 0.70 | Concept article on security levels in Resiliency; likely defines specific security level names, behaviors, and requirements unique to the product. |
 | [Execute failover and reprotect](https://learn.microsoft.com/en-us/azure/resiliency/recovery-orchestration-plan-execute) | configuration | 0.65 | Describes executing failover, reprotecting resources, and readiness checks; likely includes specific operational configuration steps and constraints unique to this service. |
 | [Stay Resilient - Availability Zone Down Drills](https://learn.microsoft.com/en-us/azure/resiliency/availability-zone-down-drills-about) | deployment | 0.65 | Support for paid advanced capability with usage plan enrollment and subscription charging implies product-specific deployment/usage constraints; article likely details supported scenarios and limitations for running drills. |
-| [Stay Resilient - Recovery orchestration](https://learn.microsoft.com/en-us/azure/resiliency/recovery-orchestration-plan-about) | deployment | 0.65 | Describes a paid advanced capability tied to usage plans and service groups; likely includes product-specific constraints and supported patterns for orchestrated recovery operations. |
 
 ## Unclassified Pages
 
@@ -102,5 +106,6 @@ confusable_not_for: Not for Azure Reliability (use azure-reliability), Azure Sit
 | [View protected items and perform actions](https://learn.microsoft.com/en-us/azure/resiliency/tutorial-view-protected-items-and-perform-actions) | 0.30 | Tutorial on viewing protected items and performing actions; operational walkthrough without expert-level configuration or troubleshooting content. |
 | [View resilience posture at scale](https://learn.microsoft.com/en-us/azure/resiliency/goals-recommendations-review-recommendations) | 0.30 | Describes how to review recommendations and resiliency at scale; likely UI-driven guidance without detailed product-specific configuration or limits. |
 | [Infrastructure Resiliency Manager overview](https://learn.microsoft.com/en-us/azure/resiliency/infrastructure-resiliency-manager-overview) | 0.20 | Service overview for Infrastructure Resiliency Manager; describes journeys and capabilities but not detailed settings, limits, or matrices. |
+| [Stay Resilient - Recovery orchestration](https://learn.microsoft.com/en-us/azure/resiliency/recovery-orchestration-plan-about) | 0.20 | The summary indicates a conceptual overview of Azure Recovery Orchestration Plan, its purpose, and billing via usage plans, but does not show specific limits, configuration parameters, error codes, or decision matrices. Without detailed tables, numeric thresholds, or product-specific settings, it does not meet any sub-skill expert-knowledge criteria. |
 | [Overview](https://learn.microsoft.com/en-us/azure/resiliency/resiliency-overview) | 0.10 | High-level conceptual overview of Resiliency in Azure without specific limits, configs, error codes, or matrices. |
 | [What's new](https://learn.microsoft.com/en-us/azure/resiliency/resiliency-whats-new) | 0.10 | What's new page describing features at a high level; no detailed configuration, limits, or troubleshooting content. |

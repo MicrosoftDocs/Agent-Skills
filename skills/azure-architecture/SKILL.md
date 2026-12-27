@@ -1,9 +1,9 @@
 ---
 name: azure-architecture
-description: Expert guidance for designing Azure solutions using Azure Architecture. Covers reference architectures, solution ideas, design patterns, technology choices, architecture styles, best practices, anti-patterns, example workloads, and migration guides. Use when designing AKS/microservices, SAP/mainframe migration, GenAI/RAG, hybrid/IoT, or mission-critical Azure workloads, and other Azure Architecture related development tasks.
+description: Expert guidance for designing Azure solutions using Azure Architecture. Covers reference architectures, solution ideas, design patterns, technology choices, architecture styles, best practices, anti-patterns, example workloads, and migration guides. Use when designing AKS microservices, IoT/edge, SAP/mainframe, generative AI/RAG, or hybrid network topologies, and other Azure Architecture related development tasks.
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Architecture Skill
@@ -25,13 +25,13 @@ This skill requires **network access** to fetch documentation content:
 | Category | Lines | Description |
 |----------|-------|-------------|
 | Reference Architectures | L37-L90 | End-to-end Azure solution blueprints: network/topology, hybrid, security, data, ML, AKS/microservices, SAP, VMs, and mission-critical architectures for enterprise deployments. |
-| Solution Ideas | L91-L130 | End-to-end solution patterns for AI, data, security, and migration on Azure: real-time inferencing, MLOps, analytics, multi-agent systems, DevSecOps, and mainframe/SAP integration. |
-| Design Patterns | L131-L181 | Patterns for resilient, scalable, secure app design on Azure: messaging, transactions, routing, identity, caching, sharding, legacy migration, and distributed systems best practices. |
-| Technology Choices | L182-L216 | Guides for choosing Azure/Fabric services (AI/ML, data, analytics, storage, compute, containers, networking, messaging, search) and matching technologies to workload and deployment needs. |
-| Architecture Styles | L217-L228 | Guidance on Azure architecture styles (big compute, big data, event-driven, microservices, N-tier, web-queue-worker) and how to design, choose, and implement them for cloud solutions. |
-| Best Practices | L229-L290 | Best-practice patterns for Azure solutions: GenAI/RAG, REST APIs, autoscaling, caching, multitenancy, AKS ops, networking, DR, security, monitoring, and Event Hubs/Functions integration. |
+| Solution Ideas | L91-L129 | End-to-end solution patterns for AI, data, security, and migration on Azure: real-time inferencing, MLOps, analytics, multi-agent systems, DevSecOps, and mainframe/SAP integration. |
+| Design Patterns | L130-L180 | Patterns for resilient, scalable, secure app design on Azure: messaging, transactions, routing, identity, caching, sharding, legacy migration, and distributed systems best practices. |
+| Technology Choices | L181-L215 | Guides for choosing Azure/Fabric services (AI/ML, data, analytics, storage, compute, containers, networking, messaging, search) and matching technologies to workload and deployment needs. |
+| Architecture Styles | L216-L227 | Guidance on Azure architecture styles (big compute, big data, event-driven, microservices, N-tier, web-queue-worker) and how to design, choose, and implement them for cloud solutions. |
+| Best Practices | L228-L290 | Best-practice patterns for Azure apps: generative AI/RAG, REST APIs, AKS, IoT, multitenancy, networking, DR, monitoring, security, scaling, caching, and Event Hubs/Functions integration. |
 | Anti-patterns | L291-L305 | Diagnosing and fixing common cloud performance anti-patterns (busy tiers, chatty I/O, no caching, noisy neighbors, retry storms, sync I/O) and applying scalable Azure design practices. |
-| Example Workloads | L306-L392 | End-to-end reference architectures and implementation guides for real-world Azure workloads: data platforms, caching, AKS, hybrid/IoT, mainframe/SAP migrations, security, BCDR, and observability. |
+| Example Workloads | L306-L392 | End-to-end reference architectures and implementation guides for real-world Azure workloads (data, AI, IoT, SAP/mainframe, AKS, networking, security, BCDR, and hybrid integration). |
 | Migration Guides | L393-L423 | Guides for mapping AWS/Google Cloud services to Azure, comparing AKS/EKS, and planning migrations of Kubernetes, Oracle, Kafka, and security setups to Azure. |
 
 ### Reference Architectures
@@ -92,7 +92,6 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Run real-time AI inferencing with Silk virtual SAN on Azure IaaS | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/ai-inferencing-on-azure-iaas |
-| Generate AI-assisted documents from enterprise data | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/generate-documents-from-your-data |
 | Design image classification apps using Azure services | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/intelligent-apps-image-processing |
 | Implement a many-models machine learning architecture on Azure | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/many-models-machine-learning-azure-machine-learning |
 | Process multimodal content with Azure AI services | https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/multi-modal-content-processing |
@@ -256,7 +255,8 @@ This skill requires **network access** to fetch documentation content:
 | Handle resource readiness in Bicep deployments | https://learn.microsoft.com/en-us/azure/architecture/guide/devops/deployment-scripts-property-check |
 | Scale Azure IoT Hub solutions to millions of devices | https://learn.microsoft.com/en-us/azure/architecture/guide/iot/scale-iot-solution-azure |
 | Implement cost management and allocation in multitenant Azure solutions | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/cost-management-allocation |
-| Design storage and data strategies for multitenant Azure systems | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/storage-data |
+| Design storage and data strategies for multitenant solutions | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/storage-data |
+| Choose and manage domain names for multitenant web apps | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/considerations/domain-names |
 | Design multitenant data isolation with Azure Blob Storage | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/blob-storage |
 | Design multitenant partitioning with Azure Cosmos DB | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/cosmos-db |
 | Build multitenant event-driven systems with Event Hubs | https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/event-hubs |
@@ -321,7 +321,7 @@ This skill requires **network access** to fetch documentation content:
 | Implement MongoDB Atlas to Microsoft Fabric sync | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/analytics/sync-mongodb-atlas-fabric-analytics |
 | Migrate legacy web apps using Azure API Management | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/apim-api-scenario |
 | Deploy IBM Maximo Application Suite on Azure OpenShift | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/deploy-ibm-maximo-application-suite |
-| Implement securely managed web apps with App Service Environment | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/fully-managed-secure-apps |
+| Implement securely managed web apps with ASE and WAF | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/fully-managed-secure-apps |
 | Implement SCI-based sustainability scoring for Azure apps | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/measure-azure-app-sustainability-sci-score |
 | Deploy SAP NetWeaver with Oracle DB on Azure | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/sap-production |
 | Apply SRE principles to scalable Azure APIs | https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/scalable-apps-performance-modeling-site-reliability |

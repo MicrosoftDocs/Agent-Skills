@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   integrations: Patterns and code samples for integrating Azure Maps via Web/REST
     SDKs, migrating from Bing/Google, rendering and styling data (layers, drawing,
@@ -10,74 +10,89 @@ category_descriptions:
   security: 'Securing Azure Maps: auth methods (keys, Entra ID, SAS), SPA/web/daemon/device
     scenarios, Power BI visual access/residency, and private network access via Private
     Link.'
-  limits-quotas: Coverage limits, data availability, and QPS rate caps for Azure Maps
-    services (geocoding, rendering, routing, traffic, weather), including regional
-    support and tile resolution.
+  limits-quotas: Rate limits per Azure Maps service and regional coverage details
+    for geocoding, map tiles (render/zoom), and weather APIs, including where each
+    capability is available.
   configuration: 'Configuring Azure Maps Web SDK behavior: map styles, layers, markers,
     popups, zoom/tiles, localization, routing models, spatial formats, browser support,
     and API version migrations.'
   architecture-patterns: Designing Azure architectures for elevation data services
     and multi-itinerary route optimization using Azure Maps, open DEM data, and NVIDIA
     cuOpt for scalable geospatial solutions
-  decision-making: Guidance on Azure Maps pricing, cost planning, coverage, and how
-    to migrate or replace Bing/Google Maps, Bing SDS, and Power BI maps with Azure
-    Maps services.
+  decision-making: Guidance on pricing, billing, coverage, and migration from Bing/Google/Power
+    BI to Azure Maps, including routing, imagery, tiles, traffic, and SDS replacement
+    decisions.
 skill_description: Expert knowledge for Azure Maps development including best practices,
   decision making, architecture & design patterns, limits & quotas, security, configuration,
-  and integrations & coding patterns. Use when using Azure Maps Web/REST SDKs, geocoding,
-  routing, traffic, weather tiles, or Power BI visual integrations, and other Azure
-  Maps related development tasks. Not for Azure AI Search (use azure-cognitive-search),
-  Azure IoT (use azure-iot), Azure IoT Central (use azure-iot-central), Azure IoT
-  Edge (use azure-iot-edge).
-use_when: Use when using Azure Maps Web/REST SDKs, geocoding, routing, traffic, weather
-  tiles, or Power BI visual integrations, and other Azure Maps related development
-  tasks.
-confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure IoT
-  (use azure-iot), Azure IoT Central (use azure-iot-central), Azure IoT Edge (use
-  azure-iot-edge).
+  and integrations & coding patterns. Use when using Maps Web/REST SDKs, routing/search,
+  tiles & imagery, geocoding, or multi-stop route optimization, and other Azure Maps
+  related development tasks. Not for Azure AI Search (use azure-cognitive-search),
+  Azure Data Explorer (use azure-data-explorer), Azure Synapse Analytics (use azure-synapse-analytics),
+  Azure Digital Twins (use azure-digital-twins).
+use_when: Use when using Maps Web/REST SDKs, routing/search, tiles & imagery, geocoding,
+  or multi-stop route optimization, and other Azure Maps related development tasks.
+confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure Data
+  Explorer (use azure-data-explorer), Azure Synapse Analytics (use azure-synapse-analytics),
+  Azure Digital Twins (use azure-digital-twins).
 ---
 # Azure Maps Crawl Report
 
 ## Summary
 
-- **Total Pages**: 147
-- **Fetched**: 147
+- **Total Pages**: 151
+- **Fetched**: 151
 - **Fetch Failed**: 0
 - **Classified**: 112
-- **Unclassified**: 35
+- **Unclassified**: 39
 
 ### Incremental Update
-- **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 146
-- **Deleted Pages**: 0
+- **New Pages**: 5
+- **Updated Pages**: 3
+- **Unchanged**: 143
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-maps/azure-maps.csv`
 
 ## Classification Statistics
 
 | Type | Count | Percentage |
 |------|-------|------------|
-| architecture-patterns | 2 | 1.4% |
-| best-practices | 6 | 4.1% |
-| configuration | 24 | 16.3% |
-| decision-making | 11 | 7.5% |
-| integrations | 54 | 36.7% |
-| limits-quotas | 4 | 2.7% |
-| security | 11 | 7.5% |
-| *(Unclassified)* | 35 | 23.8% |
+| architecture-patterns | 2 | 1.3% |
+| best-practices | 6 | 4.0% |
+| configuration | 24 | 15.9% |
+| decision-making | 11 | 7.3% |
+| integrations | 54 | 35.8% |
+| limits-quotas | 4 | 2.6% |
+| security | 11 | 7.3% |
+| *(Unclassified)* | 39 | 25.8% |
 
 ## Changes
+
+### New Pages
+
+- [Intro - Connect your data to Azure Maps](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-intro)
+- [1 - Set up a spatial database](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-setup-spatial-database)
+- [2 - Create a spatial REST API](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-create-spatial-rest-api)
+- [3 - Integrate with Azure Maps](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-integration)
+- [Understand Azure Maps Transactions](https://learn.microsoft.com/en-us/azure/azure-maps/understanding-azure-maps-transactions)
 
 ### Updated Pages
 
 - [Map control](https://learn.microsoft.com/en-us/azure/azure-maps/release-notes-map-control)
-  - Updated: 2026-07-01T08:00:00.000Z → 2026-12-15T08:00:00.000Z
+  - Updated: 2026-12-15T08:00:00.000Z → 2026-12-21T08:00:00.000Z
+- [Bing Maps migration overview](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-bing-maps-overview)
+  - Updated: 2024-05-17T00:05:00.000Z → 2026-12-22T23:11:00.000Z
+- [Azure Maps QPS Rate Limits](https://learn.microsoft.com/en-us/azure/azure-maps/azure-maps-qps-rate-limits)
+  - Updated: 2026-09-15T22:13:00.000Z → 2026-12-22T23:11:00.000Z
+
+### Deleted Pages
+
+- ~~Understanding Azure Maps Transactions~~ (https://learn.microsoft.com/en-us/azure/azure-maps/understanding-azure-maps-transactions)
 
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Azure Maps QPS Rate Limits](https://learn.microsoft.com/en-us/azure/azure-maps/azure-maps-qps-rate-limits) | limits-quotas | 0.95 | Explicitly documents per-service QPS limits in tables, describes HTTP 429 behavior when limits are hit, and explains support process for limit increases; these numeric limits and behaviors are product-specific and not generally known from training. |
+| [Azure Maps QPS Rate Limits](https://learn.microsoft.com/en-us/azure/azure-maps/azure-maps-qps-rate-limits) | limits-quotas | 0.95 | Defines exact queries-per-second limits per Azure Maps service in a table, describes HTTP 429 behavior when limits are hit, and notes eligibility for limit increases via support; this is precise, tiered limit information that an LLM would not know from training. |
 | [Best practices](https://learn.microsoft.com/en-us/azure/azure-maps/web-sdk-best-practices) | best-practices | 0.85 | Provides concrete, product-specific recommendations (e.g., which layer types to use for large datasets, configuration choices) that impact performance and behavior. |
 | [Best Practices using Route Service](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-best-practices-for-routing) | best-practices | 0.80 | Explicitly a best practices article for Azure Maps Route service; such content usually includes product-specific recommendations, configuration options, and edge cases for routing and ETA calculations. |
 | [Best Practices using Search Service](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-best-practices-for-search) | best-practices | 0.80 | Explicitly a best-practices article for Azure Maps Search with product-specific DOs/DON’Ts and recommended usage patterns for search endpoints. These are actionable, service-specific recommendations beyond generic search or API usage concepts. |
@@ -121,7 +136,7 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Add tile layers](https://learn.microsoft.com/en-us/azure/azure-maps/map-add-tile-layer) | integrations | 0.70 | Explains Azure Maps tile layer usage, URL conventions, and interaction with the platform’s tiling system—SDK-specific integration patterns beyond generic map tiles. |
 | [Authentication best practices](https://learn.microsoft.com/en-us/azure/azure-maps/authentication-best-practices) | best-practices | 0.70 | Provides concrete, product-specific recommendations and tips for securing Azure Maps authentication beyond generic security concepts. |
 | [Authentication with Azure Maps](https://learn.microsoft.com/en-us/azure/azure-maps/azure-maps-authentication) | security | 0.70 | Describes specific Azure Maps authentication methods (Shared Key, Entra ID, SAS), account controls like disabling local auth, and CORS/TLS requirements, which are product-specific security configurations. |
-| [Bing Maps migration overview](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-bing-maps-overview) | decision-making | 0.70 | Provides platform comparisons, migration guides, and best practices to decide how to move from Bing Maps to Azure Maps; this is explicit migration and selection guidance. |
+| [Bing Maps migration overview](https://learn.microsoft.com/en-us/azure/azure-maps/migrate-bing-maps-overview) | decision-making | 0.70 | The overview focuses on migration from Bing Maps Enterprise to Azure Maps, including platform comparisons and best practices for choosing equivalent APIs/SDKs and planning the migration before the 2028 retirement date. This is product-specific decision guidance about how and when to move between services, rather than just a conceptual overview. |
 | [Cluster point data](https://learn.microsoft.com/en-us/azure/azure-maps/clustering-point-data-web-sdk) | integrations | 0.70 | Provides concrete clustering configuration and event-handling patterns using Azure Maps data sources and layers, which are product-specific coding details. |
 | [Geocoding coverage](https://learn.microsoft.com/en-us/azure/azure-maps/geocoding-coverage) | limits-quotas | 0.70 | Provides detailed coverage levels (address points, house numbers, etc.) per country/region; effectively a capability matrix with region-specific support details that are not generic knowledge. |
 | [Get shape data](https://learn.microsoft.com/en-us/azure/azure-maps/map-get-shape-data) | integrations | 0.70 | Uses drawingManager.getSource() and related APIs to retrieve shape data, a concrete coding pattern specific to Azure Maps drawing tools. |
@@ -141,6 +156,7 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Show traffic](https://learn.microsoft.com/en-us/azure/azure-maps/map-show-traffic) | integrations | 0.70 | Contains Azure Maps–specific traffic options (trafficflow values and behavior) and configuration patterns for incident and flow data layers. |
 | [The Azure Maps Power BI visual](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-get-started) | integrations | 0.70 | Explains how to configure and use the Azure Maps Power BI visual with service-specific options and requirements (e.g., license, environment). |
 | [Traffic coverage](https://learn.microsoft.com/en-us/azure/azure-maps/traffic-coverage) | decision-making | 0.70 | Page provides detailed, region-specific coverage tables indicating where traffic flow and incident data is available or unavailable. This is expert, product-specific knowledge used to decide whether Azure Maps traffic features can be used in a given country/region. |
+| [Understand Azure Maps Transactions](https://learn.microsoft.com/en-us/azure/azure-maps/understanding-azure-maps-transactions) | decision-making | 0.70 | Explains which Azure Maps API requests generate billable vs nonbillable transactions and how they are calculated; this is product-specific cost and usage guidance that helps with planning and budgeting, fitting decision-making around service usage. |
 | [Understanding layers](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-understanding-layers) | integrations | 0.70 | Details available layer types and their behaviors within the Azure Maps visual, which are specific configuration and usage patterns. |
 | [Use the drawing tools module](https://learn.microsoft.com/en-us/azure/azure-maps/set-drawing-options) | configuration | 0.70 | Describes drawing manager and DrawingToolbar options for Azure Maps Web SDK, including specific option names and behaviors, which are product-specific configuration details. |
 | [Web SDK migration guide](https://learn.microsoft.com/en-us/azure/azure-maps/web-sdk-migration-guide) | configuration | 0.70 | Version migration guide for a specific SDK typically details breaking changes, new configuration options, and code adjustments unique to Azure Maps Web SDK Map Control versions. |
@@ -171,7 +187,6 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Render coverage](https://learn.microsoft.com/en-us/azure/azure-maps/render-coverage) | limits-quotas | 0.65 | Includes specific numeric details about tile coverage and resolution (for example, highest resolution tile size in square meters), which are service-specific constraints not generally known. |
 | [Show right attribution](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-show-attribution) | best-practices | 0.65 | Specifies where and how attribution must be displayed when using the Render API (e.g., lower right corner, per-tile updates); these are product-specific compliance requirements and DO/DON'T guidance. |
 | [Supported map styles](https://learn.microsoft.com/en-us/azure/azure-maps/supported-map-styles) | configuration | 0.65 | Describes supported map style identifiers (road, satellite_road_labels, etc.); these are specific configuration values for the service. |
-| [Understanding Azure Maps Transactions](https://learn.microsoft.com/en-us/azure/azure-maps/understanding-azure-maps-transactions) | decision-making | 0.65 | Explains which Azure Maps API calls generate billable vs non-billable transactions and how they’re calculated for cost planning; this is product-specific billing/usage guidance that informs service usage decisions and is unlikely to be fully known from training. |
 | [Use the Azure Maps map control](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-map-control) | configuration | 0.65 | How-to for using the web map control likely includes specific initialization options, parameters, and configuration patterns (including deprecation timelines) unique to Azure Maps Web SDK. |
 | [Use the Azure Maps npm package](https://learn.microsoft.com/en-us/azure/azure-maps/how-to-use-npm-package) | configuration | 0.65 | Describes using the azure-maps-control npm package, which typically involves specific package names, import patterns, and configuration options unique to this library. |
 | [Weather coverage](https://learn.microsoft.com/en-us/azure/azure-maps/weather-coverage) | limits-quotas | 0.65 | Weather coverage page defines where weather data is available; region-by-region capability is a form of service limit not inferable generically. |
@@ -201,6 +216,9 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Open source projects](https://learn.microsoft.com/en-us/azure/azure-maps/open-source-projects) | 0.35 | Lists community open-source projects and samples; catalog-style content rather than configuration, limits, or troubleshooting guidance. |
 | [REST SDK Developer Guide](https://learn.microsoft.com/en-us/azure/azure-maps/rest-sdk-developer-guide) | 0.35 | Acts as a navigation/developer guide listing SDKs and linking to other how-to articles; does not itself contain detailed configuration tables or error mappings. |
 | [Show real-time traffic](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-show-real-time-traffic) | 0.35 | Real-time traffic layer usage; summary mentions a slider and settings but not detailed parameter tables, limits, or error mappings. |
+| [1 - Set up a spatial database](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-setup-spatial-database) | 0.30 | Step-by-step tutorial for choosing and configuring a spatial database; likely contains generic setup instructions and sample queries rather than Azure Maps–specific limits, quotas, or specialized configuration tables. |
+| [2 - Create a spatial REST API](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-create-spatial-rest-api) | 0.30 | Tutorial for creating a spatial REST API with Azure Functions; focuses on project creation and basic connection settings, not detailed product-specific configuration matrices, limits, or troubleshooting error-code mappings. |
+| [3 - Integrate with Azure Maps](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-integration) | 0.30 | Tutorial for integrating the custom REST API with Azure Maps Web SDK; mainly shows usage patterns and a note about preferring secure auth in production, without detailed RBAC roles, security config parameters, or other expert-only details. |
 | [Add a 3D column layer](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-add-3d-column-layer) | 0.30 | How-to/tutorial for using 3D column layer in Azure Maps Power BI visual; no config tables, limits, or product-specific expert patterns beyond general UI usage. |
 | [Add a filled map](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-filled-map) | 0.30 | Filled map feature tutorial; focuses on visualization concept and example, not on product-specific limits, config matrices, or troubleshooting. |
 | [Add a heat map layer](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-add-heat-map-layer) | 0.30 | Describes adding a heat map layer in Azure Maps Power BI visual; appears to be a usage tutorial without numeric limits, config matrices, or deep product-specific patterns. |
@@ -218,7 +236,8 @@ confusable_not_for: Not for Azure AI Search (use azure-cognitive-search), Azure 
 | [Drawing Tools module](https://learn.microsoft.com/en-us/azure/azure-maps/release-notes-drawing-tools-module) | 0.20 | This is a release notes page for the Azure Maps Drawing Tools Module. It mainly describes feature additions and changes, not product-specific limits, configuration parameters, troubleshooting mappings, or decision criteria that match any sub-skill type. |
 | [Geocoding in Azure Maps Power BI Visual](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-geocode) | 0.20 | Page appears to explain how geocoding works in the Azure Maps Power BI visual and how to use the Location field with address data. From the summary, it does not indicate specific numeric limits, configuration parameter tables, error-code-based troubleshooting, or other product-specific expert details as defined in the sub-skill types. It is primarily conceptual/feature-usage guidance rather than expert-knowledge reference content. |
 | [Geographic coverage](https://learn.microsoft.com/en-us/azure/azure-maps/geographic-coverage) | 0.20 | Described as providing links to geographic coverage information. Likely a navigation/overview page pointing to external coverage details rather than containing concrete limits, configuration parameters, or decision matrices itself. Does not clearly match any expert-knowledge sub-skill type from the summary. |
-| [Map control](https://learn.microsoft.com/en-us/azure/azure-maps/release-notes-map-control) | 0.20 | Release notes list features and changes over time but do not focus on limits, configuration matrices, error codes, or other structured expert knowledge types defined. They are primarily change logs rather than actionable technical reference content. |
+| [Intro - Connect your data to Azure Maps](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-connect-data-azure-maps-intro) | 0.20 | Introductory tutorial overview for connecting spatial data to Azure Maps; primarily conceptual and step-summary content without product-specific limits, configs tables, or error mappings. |
+| [Map control](https://learn.microsoft.com/en-us/azure/azure-maps/release-notes-map-control) | 0.20 | Release notes primarily list features and changes over time; they typically don't focus on limits, configuration matrices, error-code-based troubleshooting, or other structured expert knowledge types defined here. |
 | [Maps API](https://learn.microsoft.com/en-us/azure/azure-maps/rest-api-azure-maps) | 0.20 | Page is a link/navigation overview of Azure Maps REST APIs without detailed limits, configuration parameters, or error-code-based troubleshooting; primarily conceptual and catalog-style content. |
 | [Multiple routes by mode of travel](https://learn.microsoft.com/en-us/azure/azure-maps/tutorial-prioritized-routes) | 0.20 | Tutorial for multiple travel modes; appears as example usage without detailed configuration matrices or limits. |
 | [On-object interaction](https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-on-object-interaction) | 0.20 | On-object interaction article describes UI formatting interactions; no indication of detailed configuration parameters or expert constraints. |

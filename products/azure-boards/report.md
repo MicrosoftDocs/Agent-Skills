@@ -43,10 +43,10 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 - **Unclassified**: 91
 
 ### Incremental Update
-- **New Pages**: 2
-- **Updated Pages**: 1
-- **Unchanged**: 121
-- **Deleted Pages**: 2
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 124
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-boards/azure-boards.csv`
 
 ## Classification Statistics
@@ -63,21 +63,6 @@ confusable_not_for: Not for Azure DevOps (use azure-devops), Azure Pipelines (us
 | *(Unclassified)* | 91 | 73.4% |
 
 ## Changes
-
-### New Pages
-
-- [Bulk add or modify (Excel Plugin)](https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/office/bulk-add-modify-work-items-excel?view=azure-devops)
-- [Bulk import or update](https://learn.microsoft.com/en-us/azure/devops/boards/queries/import-work-items-from-csv?view=azure-devops)
-
-### Updated Pages
-
-- [Connect Azure Boards (cloud)](https://learn.microsoft.com/en-us/azure/devops/boards/github/connect-to-github?view=azure-devops)
-  - Updated: 2026-09-15T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-
-### Deleted Pages
-
-- ~~Bulk add or modify  (Excel)~~ (https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/office/bulk-add-modify-work-items-excel?view=azure-devops)
-- ~~Bulk import or update  (CSV)~~ (https://learn.microsoft.com/en-us/azure/devops/boards/queries/import-work-items-from-csv?view=azure-devops)
 
 ## Classified Pages
 

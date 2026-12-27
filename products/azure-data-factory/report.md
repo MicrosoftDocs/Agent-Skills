@@ -52,8 +52,8 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 504
+- **Updated Pages**: 0
+- **Unchanged**: 505
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-data-factory/azure-data-factory.csv`
 
@@ -73,11 +73,6 @@ confusable_not_for: Not for Azure Synapse Analytics (use azure-synapse-analytics
 | *(Unclassified)* | 113 | 22.4% |
 
 ## Changes
-
-### Updated Pages
-
-- [Secure your Azure Data Factory](https://learn.microsoft.com/en-us/azure/data-factory/secure-your-azure-data-factory)
-  - Updated: 2026-09-02T22:13:00.000Z → 2026-12-15T08:00:00.000Z
 
 ## Classified Pages
 

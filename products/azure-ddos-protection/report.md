@@ -48,8 +48,8 @@ confusable_not_for: Not for Azure Firewall (use azure-firewall), Azure Firewall 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 39
+- **Updated Pages**: 0
+- **Unchanged**: 40
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-ddos-protection/azure-ddos-protection.csv`
 
@@ -67,11 +67,6 @@ confusable_not_for: Not for Azure Firewall (use azure-firewall), Azure Firewall 
 | *(Unclassified)* | 7 | 17.5% |
 
 ## Changes
-
-### Updated Pages
-
-- [FAQ](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-faq)
-  - Updated: 2026-11-18T06:23:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 

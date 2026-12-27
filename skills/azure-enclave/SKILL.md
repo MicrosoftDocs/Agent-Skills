@@ -1,9 +1,9 @@
 ---
 name: azure-enclave
-description: Expert knowledge for Azure Enclave development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when deploying AVD/App Service, configuring enclave communities/endpoints, or securing AKS/SQL/Storage workloads, and other Azure Enclave related development tasks. Not for Azure Confidential Computing (use azure-confidential-computing), Azure Attestation (use azure-attestation), Azure Dedicated HSM (use azure-dedicated-hsm), Azure Cloud Hsm (use azure-cloud-hsm).
+description: Expert knowledge for Azure Enclave development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and deployment. Use when deploying VMs/AKS/AVD into Enclave, configuring communities/endpoints, or securing AKS/SQL/Storage/Key Vault, and other Azure Enclave related development tasks. Not for Azure Confidential Computing (use azure-confidential-computing), Azure Attestation (use azure-attestation), Azure Dedicated HSM (use azure-dedicated-hsm), Azure Cloud Hsm (use azure-cloud-hsm).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Enclave Skill
@@ -31,7 +31,7 @@ This skill requires **network access** to fetch documentation content:
 | Limits & Quotas | L59-L64 | Naming rules for Azure Enclave resources plus quota limits, capacity constraints, and which regions/supporting SKUs are available. |
 | Security | L65-L88 | Securing Azure Enclave: RBAC, approvals, identities, encryption, guardrails, and security policies for AKS, App Service, SQL, Storage, Key Vault, Cosmos DB, ACR, PostgreSQL, Service Bus, and monitoring. |
 | Configuration | L89-L107 | Configuring Azure Enclave setup and governance: enclaves/communities, endpoints, networking/DNS, approvals, policies, maintenance, observability, and service catalog resources. |
-| Deployment | L108-L120 | Deploying and migrating Azure resources into Enclave workloads using catalog templates, Bicep/ARM, CLI, including AVD, App Service, VPN/ExpressRoute, and common dependencies. |
+| Deployment | L108-L132 | How to plan, deploy, and migrate Azure workloads (VMs, AVD, AKS, databases, AI, storage, networking) into Enclave using catalog templates, Bicep/ARM, and CLI. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -109,12 +109,24 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Deploy Azure resources from Enclave service catalog into workloads | https://learn.microsoft.com/en-us/azure/enclave/1-4-use-service-catalog-create-azure-resources-workloads |
-| Install applications on Azure Enclave RemoteApp VMs | https://learn.microsoft.com/en-us/azure/enclave/application-deployment-using-remote-app-vm |
 | Use Azure Enclave Bicep and ARM deployment templates | https://learn.microsoft.com/en-us/azure/enclave/azure-enclave-templates |
 | Plan Azure Virtual Desktop workloads in Azure Enclave | https://learn.microsoft.com/en-us/azure/enclave/create-azure-virtual-desktop-workloads |
-| Deploy App Service web apps via Azure Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-app-service-web-app-service-catalog |
-| Deploy common dependency templates to Enclave workloads | https://learn.microsoft.com/en-us/azure/enclave/deploy-common-dependencies-service-catalog |
-| Deploy ExpressRoute connections in Azure Enclave workloads | https://learn.microsoft.com/en-us/azure/enclave/deploy-express-route-connection-service-catalog |
+| Deploy Azure AI Foundry via Enclave service catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-ai-foundry-service-catalog |
+| Deploy Azure AI Search using Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-ai-search-service-catalog |
+| Deploy App Service Function App using Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-app-service-function-app-service-catalog |
+| Deploy App Service Web App using Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-app-service-web-app-service-catalog |
+| Deploy Azure Container Registry via Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-azure-container-registry-service-catalog |
+| Deploy Azure Cosmos DB using Enclave service catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-azure-cosmos-db-service-catalog |
+| Deploy Azure Kubernetes Service via Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-azure-kubernetes-service-service-catalog |
+| Deploy Azure OpenAI via Enclave service catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-azure-openai-service-catalog |
+| Deploy Azure SQL resources using Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-azure-sql-service-catalog |
+| Deploy common dependency resources via Azure Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-common-dependencies-service-catalog |
+| Deploy Azure Key Vault via Enclave service catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-key-vault-service-catalog |
+| Deploy Azure Machine Learning using Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-machine-learning-service-catalog |
+| Deploy Azure Database for PostgreSQL via Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-postgresql-service-catalog |
+| Deploy Azure Cache for Redis using Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-redis-cache-service-catalog |
+| Deploy Azure Service Bus using Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-service-bus-service-catalog |
+| Deploy Azure Storage Account via Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-storage-account-service-catalog |
 | Deploy catalog templates with Azure CLI in Enclave | https://learn.microsoft.com/en-us/azure/enclave/deploy-template-service-catalog-azure-cli |
-| Deploy VPN connections for Azure Enclave transit hubs | https://learn.microsoft.com/en-us/azure/enclave/deploy-vpn-connection-service-catalog |
+| Deploy virtual machines and optional domain join via Enclave catalog | https://learn.microsoft.com/en-us/azure/enclave/deploy-virtual-machine-service-catalog |
 | Migrate Azure resources into Azure Enclave safely | https://learn.microsoft.com/en-us/azure/enclave/migrate-azure-resources-azure-enclave |

@@ -1,18 +1,18 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
-  security: 'Securing AKS Edge/Hybrid/Arc: auth (Entra ID, AD, gMSA, SSO), RBAC, SSH
-    hardening, cert and key management, etcd/image encryption, and container security
-    best practices.'
+  security: Identity, RBAC, SSH, certificates, keys, and container security for AKS
+    Edge/Hybrid/Arc, including Entra/AD auth, workload identity, image validation,
+    and security bulletins.
   troubleshooting: 'Diagnosing and fixing AKS Edge/Hybrid/Arc issues: cluster creation/upgrade
-    failures, networking, storage, auth, encryption, logs, node health, and control
-    plane errors.'
+    failures, networking, storage, encryption, auth, logs, node health, and control
+    plane/etcd problems.'
   limits-quotas: System requirements, scale and IP limits, supported versions, and
-    support policies for AKS Edge Essentials, AKS on Azure Local/bare metal, AKS Hybrid,
-    AKS Arc, and Windows Server clusters.
+    support policies for AKS Edge Essentials, AKS on Azure Local, AKS on bare metal,
+    and AKS on Windows Server.
   configuration: 'Configuring AKS Edge/Hybrid/Arc clusters: networking, storage, load
-    balancers, autoscaling, GPU, proxies, Arc connectivity, templates/Bicep, and update/installation
-    settings.'
+    balancers, autoscaling, GPU, proxies, Arc connectivity, templates (ARM/Bicep),
+    and online/offline updates.'
   integrations: Integrations, APIs, and PowerShell for connecting AKS Edge/Hybrid
     to Arc, IoT/OPC/ONVIF, TPM, storage/backup, metrics, AI models, CSI plugins, and
     Key Vault secrets.
@@ -31,14 +31,14 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Kubernetes Service Edge Essentials development
   including troubleshooting, best practices, decision making, architecture & design
   patterns, limits & quotas, security, configuration, integrations & coding patterns,
-  and deployment. Use when using AKS Edge/Hybrid with Arc, Entra ID auth, IoT/OPC/ONVIF,
-  TPM, Key Vault secrets, or GPU workloads, and other Azure Kubernetes Service Edge
-  Essentials related development tasks. Not for Azure Kubernetes Service (AKS) (use
-  azure-kubernetes-service), Azure Container Apps (use azure-container-apps), Azure
-  Red Hat OpenShift (use azure-redhat-openshift), Azure Stack Edge (use azure-stack-edge).
-use_when: Use when using AKS Edge/Hybrid with Arc, Entra ID auth, IoT/OPC/ONVIF, TPM,
-  Key Vault secrets, or GPU workloads, and other Azure Kubernetes Service Edge Essentials
-  related development tasks.
+  and deployment. Use when managing AKS Edge/Arc clusters, Arc connectivity, IoT/OPC/ONVIF
+  workloads, TPM/Key Vault, or SDN VNet designs, and other Azure Kubernetes Service
+  Edge Essentials related development tasks. Not for Azure Kubernetes Service (AKS)
+  (use azure-kubernetes-service), Azure Container Apps (use azure-container-apps),
+  Azure Red Hat OpenShift (use azure-redhat-openshift), Azure Stack Edge (use azure-stack-edge).
+use_when: Use when managing AKS Edge/Arc clusters, Arc connectivity, IoT/OPC/ONVIF
+  workloads, TPM/Key Vault, or SDN VNet designs, and other Azure Kubernetes Service
+  Edge Essentials related development tasks.
 confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes-service),
   Azure Container Apps (use azure-container-apps), Azure Red Hat OpenShift (use azure-redhat-openshift),
   Azure Stack Edge (use azure-stack-edge).

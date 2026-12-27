@@ -153,6 +153,7 @@
 | Configure BYOS storage for Profiler and Snapshot Debugger | https://learn.microsoft.com/en-us/azure/azure-monitor/profiler/profiler-bring-your-own-storage |
 | Configure .NET Profiler settings in Azure portal | https://learn.microsoft.com/en-us/azure/azure-monitor/profiler/profiler-settings |
 | Reference Azure Monitor metrics, logs, and tables | https://learn.microsoft.com/en-us/azure/azure-monitor/reference/ |
+| Reference Azure Monitor metrics, logs, and tables | https://learn.microsoft.com/en-us/azure/azure-monitor/reference/ |
 | Reference supported Azure Monitor resource log categories | https://learn.microsoft.com/en-us/azure/azure-monitor/reference/logs-index |
 | Identify Azure Monitor resource log categories and schemas | https://learn.microsoft.com/en-us/azure/azure-monitor/reference/logs-index |
 | Reference Azure Monitor metrics by resource type | https://learn.microsoft.com/en-us/azure/azure-monitor/reference/metrics-index |

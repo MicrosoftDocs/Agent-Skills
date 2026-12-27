@@ -1,42 +1,42 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   limits-quotas: 'Limits, quotas, and performance characteristics of Azure NetApp
     Files: volume sizes, throughput, cache, max files, backups/replication, SAP/Oracle/AVS
     benchmarks, and user/group/directory constraints.'
-  deployment: Deploying and configuring Azure NetApp Files for SAP HANA and Oracle
-    (AVGs, HSR, DR, backups), managing cross-region replication, zone changes, ONTAP
-    migration, and regional access.
+  deployment: Guides for deploying and configuring Azure NetApp Files for SAP HANA
+    and Oracle, setting up backups/DR (AzAcSnap, HSR, cross-region replication), migrations,
+    and requesting regional access.
   architecture-patterns: Designing and deploying Azure NetApp Files for SAP HANA/Oracle,
     AVS datastores, VNet and AD topology, and high‑performance, multi-volume application
     architectures.
   configuration: 'Configuring Azure NetApp Files: volume groups for SAP/Oracle, AzAcSnap
-    backups, NFS/SMB/LDAP/AD, networking and WAN, caching/replication, QoS, logging,
-    and performance monitoring.'
+    backups, NFS/SMB/LDAP/AD, networking and Virtual WAN, caching/FlexCache, QoS,
+    logging, and performance monitoring.'
   integrations: Using azacsnap with Azure NetApp Files, REST API and PowerShell operations,
     and integrating ANF with SAP HANA/Oracle AVGs, S3 clients, Databricks, and OneLake
     via object REST API.
-  best-practices: 'Performance and configuration best practices for Azure NetApp Files:
-    NFS/SMB tuning, Linux/Oracle/AVD/AVS optimization, benchmarking, quotas, cloning,
-    AzAcSnap, AD, Terraform, and VM SKU selection.'
-  troubleshooting: 'Diagnosing and fixing Azure NetApp Files issues: latency, locks,
-    cache, SMB/LDAP/Kerberos auth, networking/peering, replication, snapshots, capacity
-    pools, volume errors, and data restore.'
+  best-practices: 'Performance, tuning, and operational best practices for Azure NetApp
+    Files: NFS/SMB, Linux/Oracle, AVS/AVD, replication/DR, quotas, AD DS, AzAcSnap,
+    Terraform, and benchmarking.'
+  troubleshooting: 'Diagnosing and fixing Azure NetApp Files issues: performance/latency,
+    networking/peering, cache/volume errors, locks, SMB/LDAP/Kerberos auth, replication,
+    snapshots, migration, and encryption.'
   decision-making: Guidance on choosing ANF service levels, volume types, replication
     and data protection, plus cost/TCO optimization, reservations, migration, and
     performance trade-offs.
-  security: 'Security, encryption, identity, and access control for Azure NetApp Files:
-    Kerberos/LDAP/AD, ACLs and permissions (NFS/SMB), Azure Policy, CMKs/double encryption,
-    ransomware protection, and data plane/control plane security.'
+  security: 'Security, encryption, and access control for Azure NetApp Files: keys
+    (CMK/HSM/cross-tenant), Kerberos/LDAP/ACLs/permissions, ransomware protection,
+    and data plane/control plane hardening.'
 skill_description: Expert knowledge for Azure NetApp Files development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  deploying ANF for SAP HANA/Oracle, AVS datastores, AzAcSnap backups, REST/PowerShell
-  APIs, or S3/Object REST, and other Azure NetApp Files related development tasks.
-  Not for Azure Blob Storage (use azure-blob-storage), Azure Files (use azure-files),
-  Azure Elastic SAN (use azure-elastic-san), Azure Managed Lustre (use azure-managed-lustre).
-use_when: Use when deploying ANF for SAP HANA/Oracle, AVS datastores, AzAcSnap backups,
-  REST/PowerShell APIs, or S3/Object REST, and other Azure NetApp Files related development
+  designing ANF for SAP/Oracle, AVS datastores, AzAcSnap backups, FlexCache, or REST/PowerShell
+  APIs, and other Azure NetApp Files related development tasks. Not for Azure Blob
+  Storage (use azure-blob-storage), Azure Files (use azure-files), Azure Elastic SAN
+  (use azure-elastic-san), Azure Managed Lustre (use azure-managed-lustre).
+use_when: Use when designing ANF for SAP/Oracle, AVS datastores, AzAcSnap backups,
+  FlexCache, or REST/PowerShell APIs, and other Azure NetApp Files related development
   tasks.
 confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure Files
   (use azure-files), Azure Elastic SAN (use azure-elastic-san), Azure Managed Lustre
@@ -49,13 +49,13 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 - **Total Pages**: 247
 - **Fetched**: 247
 - **Fetch Failed**: 0
-- **Classified**: 169
-- **Unclassified**: 78
+- **Classified**: 172
+- **Unclassified**: 75
 
 ### Incremental Update
-- **New Pages**: 8
-- **Updated Pages**: 3
-- **Unchanged**: 236
+- **New Pages**: 0
+- **Updated Pages**: 6
+- **Unchanged**: 241
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-netapp-files/azure-netapp-files.csv`
 
@@ -64,37 +64,32 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | Type | Count | Percentage |
 |------|-------|------------|
 | architecture-patterns | 5 | 2.0% |
-| best-practices | 18 | 7.3% |
+| best-practices | 20 | 8.1% |
 | configuration | 32 | 13.0% |
 | decision-making | 11 | 4.5% |
-| deployment | 9 | 3.6% |
+| deployment | 8 | 3.2% |
 | integrations | 11 | 4.5% |
 | limits-quotas | 25 | 10.1% |
-| security | 33 | 13.4% |
-| troubleshooting | 25 | 10.1% |
-| *(Unclassified)* | 78 | 31.6% |
+| security | 34 | 13.8% |
+| troubleshooting | 26 | 10.5% |
+| *(Unclassified)* | 75 | 30.4% |
 
 ## Changes
 
-### New Pages
-
-- [Understand Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-origin-volumes)
-- [Requirements and considerations for Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-origin-requirements)
-- [Manage SMB open files in Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/manage-smb-open-files)
-- [Configure a cache origin volume for Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-cache-origin-volume)
-- [Monitor Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/monitor-cache-origin-volumes)
-- [Troubleshoot cache origin volume errors](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-cache-origin-volumes)
-- [Troubleshoot peering errors](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-peering)
-- [Troubleshoot volume relocation](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-volume-relocation)
-
 ### Updated Pages
 
-- [Understand Azure NetApp Files advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/advanced-ransomware-protection)
-  - Updated: 2026-10-30T11:41:00.000Z → 2026-12-17T18:19:00.000Z
+- [Migrate volumes to Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/migrate-volumes)
+  - Updated: 2026-07-08T06:10:00.000Z → 2026-12-23T12:47:00.000Z
 - [Requirements and considerations for Azure NetApp Files advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/ransomware-protection-requirements)
-  - Updated: 2026-04-23T11:10:00.000Z → 2026-12-17T18:19:00.000Z
-- [Manage advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/ransomware-configure)
-  - Updated: 2026-07-08T06:10:00.000Z → 2026-12-17T18:19:00.000Z
+  - Updated: 2026-12-17T18:19:00.000Z → 2026-12-21T12:44:00.000Z
+- [Display health and monitor status of replication relationship](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cross-region-replication-display-health-status)
+  - Updated: 2026-03-03T08:00:00.000Z → 2026-12-23T12:47:00.000Z
+- [Manage disaster recovery](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cross-region-replication-manage-disaster-recovery)
+  - Updated: 2026-04-20T08:00:00.000Z → 2026-12-22T06:13:00.000Z
+- [Re-establish volume replication relationships](https://learn.microsoft.com/en-us/azure/azure-netapp-files/reestablish-deleted-volume-relationships)
+  - Updated: 2026-09-28T17:14:00.000Z → 2026-12-23T12:47:00.000Z
+- [Data migration and protection FAQs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-data-migration-protection)
+  - Updated: 2026-06-12T06:12:00.000Z → 2026-12-22T06:13:00.000Z
 
 ## Classified Pages
 
@@ -145,6 +140,7 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | [Linux NFS mount options best practices](https://learn.microsoft.com/en-us/azure/azure-netapp-files/performance-linux-mount-options) | best-practices | 0.78 | A page on Linux NFS mount options best practices for Azure NetApp Files will contain product-specific recommendations such as concrete mount options (e.g., rsize/wsize values, hard/soft, timeo, retrans) tuned for this service, including which combinations to use or avoid. These are actionable, service-specific DO/DON'T guidelines and configuration values that constitute best-practices expert knowledge. |
 | [Manage Microsoft Entra Kerberos authentication](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-entra-kerberos-authentication-for-hybrid-cloud-identities) | security | 0.78 | Configuration-focused guide for Microsoft Entra Kerberos with Azure NetApp Files, likely containing product-specific security settings (e.g., required Entra/AD objects, SPNs, DNS/KDC details, and exact configuration parameters) that go beyond generic Kerberos concepts. |
 | [Performance FAQs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-performance) | limits-quotas | 0.78 | A performance FAQ for a storage service typically documents concrete throughput, IOPS, latency expectations, and per-volume or per-capacity-pool limits (for example, MB/s per TiB, max IOPS per volume, or performance caps by service level). These are numeric, product-specific constraints that an LLM is unlikely to know precisely from training, fitting the limits-quotas category. |
+| [Requirements and considerations for Azure NetApp Files advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/ransomware-protection-requirements) | security | 0.78 | The page describes product-specific requirements and considerations for enabling Azure NetApp Files advanced ransomware protection, including mandatory configurations, supported volumes/features, and security-related constraints unique to this capability. These are not generic security concepts and are needed to correctly and securely use the feature. |
 | [Service levels for Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-service-levels) | decision-making | 0.78 | The page describes how Azure NetApp Files service levels map to specific throughput characteristics based on volume quota. This is used to decide which service level to choose for a workload. While the summary doesn’t show the exact numbers, the full doc is known to contain concrete throughput formulas/values per service level (Standard, Premium, Ultra) and guidance on selecting levels based on performance needs, which is product-specific decision-making information. |
 | [Understand Azure NetApp Files control plane security](https://learn.microsoft.com/en-us/azure/azure-netapp-files/control-plane-security) | security | 0.78 | Control-plane security documentation for Azure NetApp Files is likely to include specific RBAC roles, permission scopes, and possibly required Azure AD configurations that govern who can create, modify, or delete NetApp resources. These are product-specific security settings and role names that an LLM would not reliably know from training, so this is expert security configuration knowledge. |
 | [--runbefore or --runafter](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azacsnap-cmd-ref-runbefore-runafter) | integrations | 0.75 | Documents the --runbefore and --runafter options of azacsnap, which are specific integration parameters and patterns for coordinating snapshots with workloads. |
@@ -190,6 +186,7 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | [Create a dual-protocol volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/create-volumes-dual-protocol) | configuration | 0.70 | Covers dual-protocol volume creation with LDAP user mapping; such docs usually enumerate specific configuration fields (UNIX/Windows user mapping options, LDAP server settings, allowed values) that are detailed and product-specific. |
 | [Create an NFS volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-create-volumes) | best-practices | 0.70 | The article goes beyond basic creation steps and includes Azure NetApp Files–specific considerations and best practices (for example, guidance on NFS version choice, capacity consumption behavior against the capacity pool, and product-specific recommendations). These are actionable, product-specific usage details rather than generic NFS concepts. |
 | [Create and manage Active Directory connections](https://learn.microsoft.com/en-us/azure/azure-netapp-files/create-active-directory-connections) | configuration | 0.70 | A how-to article on creating and managing AD connections for Azure NetApp Files will typically list specific configuration fields (DNS servers, domain names, OU paths, service accounts, encryption/Kerberos options) and allowed values unique to this service. Those concrete parameters and their required combinations constitute product-specific configuration knowledge rather than generic AD concepts. |
+| [Data migration and protection FAQs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-data-migration-protection) | troubleshooting | 0.70 | FAQ for a specific storage service’s data migration and protection typically includes product-specific behaviors, constraints, and resolutions (for example, how snapshots, backups, or replication behave during migration, supported tools and scenarios, and edge cases). These are concrete, service-unique details that go beyond generic concepts and are often structured as symptom → explanation → recommended action, fitting the troubleshooting category more than general overview. |
 | [Disable showmount](https://learn.microsoft.com/en-us/azure/azure-netapp-files/disable-showmount) | security | 0.70 | Explains ANF’s default showmount behavior and how to disable it due to security scanner concerns; product-specific security configuration and behavior. |
 | [Install AzAcSnap](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azacsnap-installation) | deployment | 0.70 | Detailed installation guidance including distributed installation requirement for Azure Large Instances and version-specific behavior, which are product-specific deployment constraints. |
 | [Linux concurrency best practices](https://learn.microsoft.com/en-us/azure/azure-netapp-files/performance-linux-concurrency-session-slots) | best-practices | 0.70 | A page focused on Linux concurrency best practices for Azure NetApp Files NFS session slots and slot table entries is likely to include concrete, product-specific recommendations (for example, suggested values or ranges for session slots, slot table entries, and mount options) and gotchas unique to Azure NetApp Files’ NFS implementation. These are actionable, configuration-level guidelines beyond generic NFS knowledge, matching the best-practices sub-skill. |
@@ -198,8 +195,9 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | [Manage a manual QoS capacity pool](https://learn.microsoft.com/en-us/azure/azure-netapp-files/manage-manual-qos-capacity-pool) | configuration | 0.70 | Explains managing manual QoS pools, including settings that control per-volume throughput and behavior, which are product-specific configuration details. |
 | [Manage advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/ransomware-configure) | security | 0.70 | Focuses on configuring a product-specific security feature (advanced ransomware protection) for Azure NetApp Files volumes, likely including concrete settings, options, and behavior details that are not generic security concepts. |
 | [Manage cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-cache-volumes) | configuration | 0.70 | How-to article for creating cache volumes; likely includes product-specific parameters (origin volume types, peering requirements, cache settings) and step-by-step configuration details that go beyond generic knowledge, but not focused on limits, troubleshooting, or architecture. |
+| [Manage disaster recovery](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cross-region-replication-manage-disaster-recovery) | best-practices | 0.70 | The article describes how to handle disaster recovery workflows using cross-zone and cross-region replication, including when and how to stop replication so the destination volume can take over production. This is actionable, product-specific operational guidance (DO/DO NOT style) for Azure NetApp Files disaster recovery rather than a generic DR overview. |
 | [Metrics for Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-metrics) | configuration | 0.70 | Metrics documentation typically lists specific metric names, dimensions, and units unique to Azure NetApp Files, which are configuration/monitoring details not generally known from training. The page focuses on how to interpret and use these product-specific metrics rather than conceptual overview, fitting the configuration sub-skill for monitoring/metrics settings. |
-| [Migrate volumes to Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/migrate-volumes) | deployment | 0.70 | Migration assistant guidance for peering and moving on-premises or Cloud Volumes ONTAP volumes into Azure NetApp Files is product-specific deployment/migration know-how that goes beyond generic concepts, fitting the deployment sub-skill. |
+| [Migrate volumes to Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/migrate-volumes) | deployment | 0.70 | Describes product-specific migration assistant usage and steps to peer and migrate on-premises or Cloud Volumes ONTAP volumes to Azure NetApp Files, which is specialized deployment/migration guidance beyond generic knowledge. |
 | [Migrate volumes to the Flexible service level](https://learn.microsoft.com/en-us/azure/azure-netapp-files/migrate-volumes-flexible-service-level) | decision-making | 0.70 | The article provides product-specific migration guidance for moving volumes from Standard/Premium/Ultra to the Flexible service level, including constraints (you can't convert existing pools or move volumes directly), required steps (create new Flexible pools and copy data), and selection of data movement methods. This is expert, decision-oriented guidance about how and when to choose specific migration approaches for Azure NetApp Files rather than just a conceptual overview. |
 | [Networking FAQs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-networking) | troubleshooting | 0.70 | Networking FAQ for a storage service typically includes concrete, product-specific troubleshooting guidance (for example, required subnet configurations, service endpoint behaviors, and specific error/symptom explanations). As an FAQ, it is likely organized around common networking problems and their resolutions, which fits the troubleshooting category better than generic concepts. |
 | [Performance benchmark test recommendations for Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-performance-metrics-volumes) | best-practices | 0.70 | Benchmark recommendations usually include specific fio/diskspd parameters, I/O patterns, and volume settings tailored to Azure NetApp Files, which are concrete testing patterns. |
@@ -242,13 +240,14 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | [Create an SMB volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-create-volumes-smb) | configuration | 0.65 | The page covers how to create SMB3 volumes with Azure NetApp Files, including specific requirements for Active Directory connections and Domain Services. It likely includes product-specific configuration parameters and constraints for SMB volume setup that are not generic and qualify as expert configuration knowledge. |
 | [Deploy application volume group for Oracle using Azure Resource Manager](https://learn.microsoft.com/en-us/azure/azure-netapp-files/configure-application-volume-oracle-azure-resource-manager) | deployment | 0.65 | ARM template-based deployment for Oracle AVGs; likely includes template parameters and deployment constraints specific to this product and scenario. |
 | [Deploy the first SAP HANA host](https://learn.microsoft.com/en-us/azure/azure-netapp-files/application-volume-group-deploy-first-host) | configuration | 0.65 | The article provides detailed, product-specific guidance on how to configure and deploy the initial set of SAP HANA volumes (data, log, shared, backup) using Azure NetApp Files application volume groups. This is configuration-oriented expert knowledge for a specialized integration scenario. |
-| [Display health and monitor status of replication relationship](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cross-region-replication-display-health-status) | configuration | 0.65 | A page about displaying replication health and setting Azure Monitor alert rules is likely to contain specific monitoring/alert configuration details (metric names, dimensions, thresholds, and example alert rule parameters) that are product-specific configuration knowledge rather than generic monitoring concepts. |
+| [Display health and monitor status of replication relationship](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cross-region-replication-display-health-status) | configuration | 0.65 | The page goes beyond a conceptual overview and describes concrete, product-specific steps and options for viewing replication health on source and destination volumes and configuring Azure Monitor alert rules for replication status. These are operational, configuration-focused details specific to Azure NetApp Files replication rather than generic monitoring guidance. |
 | [Enable Continuous Availability on existing SMB volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/enable-continuous-availability-existing-smb) | decision-making | 0.65 | Contains explicit workload restrictions and supported scenarios (Citrix App Layering, FSLogix, etc.) and guidance on when to enable CA; this is product-specific decision guidance. |
 | [Manage default and individual user and group quotas for a volume](https://learn.microsoft.com/en-us/azure/azure-netapp-files/manage-default-individual-user-group-quotas) | limits-quotas | 0.65 | User/group quota management is inherently about capacity limits per identity; article likely includes concrete quota behaviors and constraints for ANF volumes. |
 | [Manage file access logs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/manage-file-access-logs) | configuration | 0.65 | The article explains how to enable and manage file access logging for individual volumes, capturing specific file system operations. It likely includes service-specific logging configuration options, parameters, and usage patterns that constitute expert configuration details beyond general logging concepts. |
 | [Modify Active Directory connections](https://learn.microsoft.com/en-us/azure/azure-netapp-files/modify-active-directory-connections) | configuration | 0.65 | Guidance on modifying existing AD connections generally specifies which properties are mutable vs immutable, and may reference particular settings tied to Azure NetApp Files behavior and AD site design. These constraints on configuration changes are product-specific and go beyond generic directory management knowledge. |
 | [Oracle database performance on Azure NetApp Files multiple volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/performance-oracle-multiple-volumes) | architecture-patterns | 0.65 | Describes how to migrate Exadata-grade workloads using multiple volumes; likely includes layout patterns, volume counts, and sizing guidance specific to this architecture. |
 | [Oracle database performance on Azure NetApp Files single volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/performance-oracle-single-volumes) | limits-quotas | 0.65 | Oracle performance results on a single volume will include measured throughput/latency and configuration details, effectively documenting tested performance boundaries for that scenario. |
+| [Re-establish volume replication relationships](https://learn.microsoft.com/en-us/azure/azure-netapp-files/reestablish-deleted-volume-relationships) | best-practices | 0.65 | The page explains how to restore a previously deleted replication relationship between specific source and destination volumes, including in scenarios like disaster recovery workflows and replication direction reversals. This is detailed, product-specific operational guidance for a nuanced recovery scenario, fitting best-practices rather than generic conceptual content. |
 | [Troubleshoot using diagnose and solve problems tool](https://learn.microsoft.com/en-us/azure/azure-netapp-files/troubleshoot-diagnose-solve-problems) | troubleshooting | 0.65 | Troubleshooting-focused article on using a specific tool; likely maps common issues to diagnostics and resolutions unique to this service. |
 | [Understand LDAP schemas](https://learn.microsoft.com/en-us/azure/azure-netapp-files/lightweight-directory-access-protocol-schemas) | security | 0.65 | Explains required LDAP schema attributes for Azure NetApp Files to resolve users (for example UID attributes); product-specific identity configuration. |
 | [Understand NAS share permissions](https://learn.microsoft.com/en-us/azure/azure-netapp-files/network-attached-storage-permissions) | security | 0.65 | Product-specific description of NAS share permission behaviors and precedence rules; security-focused with concrete behavior (most restrictive wins) that is implementation-specific. |
@@ -263,7 +262,6 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | [Add volumes for an SAP HANA system as a secondary database in HSR](https://learn.microsoft.com/en-us/azure/azure-netapp-files/application-volume-group-add-volume-secondary) | deployment | 0.60 | Describes using ANF application volume groups to provision secondary HANA systems for HSR; deployment pattern and volume roles are product-specific. |
 | [Disaster recovery using AzAcSnap](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azacsnap-disaster-recovery) | deployment | 0.60 | Describes DR workflow specifically for Azure Large Instance using AzAcSnap, including ordered steps and platform-specific requirements. |
 | [Join a Linux VM to an Active Directory Domain](https://learn.microsoft.com/en-us/azure/azure-netapp-files/join-active-directory-domain) | security | 0.60 | Step-by-step domain join for Linux VMs to Entra Domain Services, including commands and configuration values for secure domain integration. |
-| [Manage disaster recovery](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cross-region-replication-manage-disaster-recovery) | deployment | 0.60 | Managing disaster recovery with cross-region replication for a specific storage service typically includes product-specific operational steps and constraints (for example, failover/failback sequences, replication state requirements, timing or ordering constraints) that align with deployment/DR runbook patterns rather than generic DR theory. |
 | [Overall workflow](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azacsnap-get-started) | deployment | 0.60 | Get-started installation guide for a backup tool; likely includes environment and platform-specific installation requirements and constraints unique to AzAcSnap. |
 | [Register for NetApp Resource Provider](https://learn.microsoft.com/en-us/azure/azure-netapp-files/azure-netapp-files-register) | configuration | 0.60 | Shows exact Azure CLI/PowerShell commands and parameters (including --wait) to register the provider, which are concrete configuration steps. |
 | [Request region access](https://learn.microsoft.com/en-us/azure/azure-netapp-files/request-region-access) | deployment | 0.60 | Describes process and constraints for enabling service in specific regions, which is a deployment prerequisite unique to this service. |
@@ -316,8 +314,6 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | [Manage a backup vault](https://learn.microsoft.com/en-us/azure/azure-netapp-files/backup-vault-manage) | 0.30 | From the summary, the page appears to be a how-to guide for managing backup vaults (create, migrate, manage) without clear evidence of numeric limits, configuration parameter tables, error-code-based troubleshooting, or other product-specific expert details. It mainly describes that backup vaults store backups, recommends a single vault, and notes that existing backups must be migrated before operations, which is procedural rather than expert configuration or limits content. |
 | [Manage billing by using tags](https://learn.microsoft.com/en-us/azure/azure-netapp-files/manage-billing-tags) | 0.30 | Billing tags usage is generic Azure functionality; summary shows no product-specific limits, configs, or error mappings. |
 | [Monitor Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/monitor-cache-origin-volumes) | 0.30 | Monitoring states and statuses are described conceptually; summary does not indicate specific diagnostic commands, error codes, or configuration parameters unique enough to qualify as expert troubleshooting or configuration knowledge. |
-| [Re-establish volume replication relationships](https://learn.microsoft.com/en-us/azure/azure-netapp-files/reestablish-deleted-volume-relationships) | 0.30 | The page appears to be a procedural guide on re-establishing a deleted replication relationship between Azure NetApp Files volumes. From the available summary, it does not clearly expose specific limits, configuration parameter tables, error-code-based troubleshooting, or quantified decision matrices. It reads as an operational how-to rather than containing product-specific expert details that match any defined sub-skill type. |
-| [Requirements and considerations for Azure NetApp Files advanced ransomware protection](https://learn.microsoft.com/en-us/azure/azure-netapp-files/ransomware-protection-requirements) | 0.30 | Requirements and considerations page, but summary does not show concrete limits, RBAC role lists, or configuration parameter tables; likely general prerequisites rather than detailed expert settings. |
 | [Requirements and considerations for Azure NetApp Files cache origin volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-origin-requirements) | 0.30 | Described as requirements and considerations, but summary does not indicate specific numeric limits, configuration parameter tables, or tier constraints; likely high-level guidance rather than detailed expert configuration or limits. |
 | [SMB FAQs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-smb) | 0.30 | The page is an SMB FAQ for Azure NetApp Files. Based on the description, it likely contains general questions and answers about SMB protocol behavior rather than structured troubleshooting with error codes or configuration tables. Without clear indication of specific error codes, diagnostic steps, or configuration parameters, it appears more like conceptual/behavioral FAQ content than expert troubleshooting or configuration guidance. |
 | [Security FAQs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-security) | 0.30 | Security FAQ is summarized generically; without explicit RBAC role lists, parameter tables, or detailed security configs in the description, it’s treated as high-level FAQ content. |
@@ -328,7 +324,6 @@ confusable_not_for: Not for Azure Blob Storage (use azure-blob-storage), Azure F
 | [Azure NetApp Files tools](https://learn.microsoft.com/en-us/azure/azure-netapp-files/tools-reference) | 0.20 | Overview of tools (price estimator, monitoring, etc.) is primarily descriptive/marketing; summary doesn’t indicate detailed configuration parameters or limits. |
 | [Benefits of using Azure NetApp Files for Electronic Design Automation (EDA)](https://learn.microsoft.com/en-us/azure/azure-netapp-files/solutions-benefits-azure-netapp-files-electronic-design-automation) | 0.20 | Page appears to be a solution/benefits and benchmark overview for using Azure NetApp Files with EDA workloads; description suggests marketing/solution narrative and high-level benchmark discussion without clear evidence of numeric limits, configuration tables, error codes, or product-specific configuration parameters that would qualify as expert knowledge under the defined sub-skill types. |
 | [Create a short-term clone](https://learn.microsoft.com/en-us/azure/azure-netapp-files/create-short-term-clone) | 0.20 | Describes the concept and usage of short-term clone volumes in Azure NetApp Files, but the summary does not indicate presence of numeric limits, tier-specific constraints, configuration parameter tables, or error-code-based troubleshooting. It reads as a feature explanation and basic usage, not expert-level reference content. |
-| [Data migration and protection FAQs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-data-migration-protection) | 0.20 | FAQ page on data migration and protection; based on the description it likely contains general Q&A and conceptual guidance rather than structured limits, configuration parameter tables, or error-code-based troubleshooting. Insufficient evidence of detailed numeric limits, config parameters, or diagnostic mappings required for expert-knowledge classification. |
 | [Enable backup by default for new volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/protect-volumes) | 0.20 | From the summary, this appears to be a feature/how-to page about enabling backup protection for new Azure NetApp Files volumes. There’s no indication of specific limits, configuration parameter tables, error codes, or decision matrices with quantified trade-offs. Likely a conceptual/step-by-step enablement guide rather than expert-knowledge details as defined. |
 | [Migrating data into Azure NetApp Files](https://learn.microsoft.com/en-us/azure/azure-netapp-files/migrate-data) | 0.20 | Describes migration options and strategies conceptually; no evidence of numeric limits, configuration parameter tables, or detailed troubleshooting content. |
 | [NFS FAQs](https://learn.microsoft.com/en-us/azure/azure-netapp-files/faq-nfs) | 0.20 | The page is an FAQ about NFS usage with Azure NetApp Files. Based on the description, it likely contains general Q&A rather than structured limits, configuration tables, error-code-based troubleshooting, or decision matrices with quantified criteria. Without clear evidence of specific expert-only details, it doesn't meet the thresholds for the defined sub-skill types. |

@@ -1,9 +1,9 @@
 ---
 name: azure-site-recovery
-description: Expert knowledge for Azure Site Recovery development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when planning ASR for VMware/Hyper‑V, Azure VM DR, SAP/SQL apps, ADE/CMK encryption, or Terraform/PowerShell automation, and other Azure Site Recovery related development tasks. Not for Azure Backup (use azure-backup), Azure Migrate (use azure-migrate), Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Network (use azure-virtual-network).
+description: Expert knowledge for Azure Site Recovery development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when protecting VMware/Hyper‑V/Azure VMs, SAP/SQL apps, AVS DR, ADE/CMK encryption, or Terraform/PowerShell automation, and other Azure Site Recovery related development tasks. Not for Azure Backup (use azure-backup), Azure Migrate (use azure-migrate), Azure Virtual Machines (use azure-virtual-machines), Azure Virtual Machine Scale Sets (use azure-vm-scalesets).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Site Recovery Skill
@@ -28,7 +28,7 @@ This skill requires **network access** to fetch documentation content:
 | Best Practices | L63-L69 | Best practices for preparing on-prem disks for ASR, reducing high data churn on protected VMs, and monitoring/tuning process server health and performance. |
 | Decision Making | L70-L88 | Guidance on planning Azure Site Recovery DR: sizing, cost estimation, VM/managed disk choices, migration paths (VMware/Hyper-V/classic/Windows 2008), and comparing ASR with Azure Catalyst. |
 | Architecture & Design Patterns | L89-L100 | Design patterns and reference architectures for using Azure Site Recovery to protect networks and complex apps (SAP, SharePoint, IIS, Dynamics AX, SQL, file servers) and build end-to-end DR solutions. |
-| Limits & Quotas | L101-L109 | VM support limits, high data churn thresholds, shared disk constraints, safe coexistence with Azure Backup, and Mobility service CPU/memory/network usage for Site Recovery. |
+| Limits & Quotas | L101-L109 | Limits, quotas, and support constraints for Azure Site Recovery: VM compatibility, high churn thresholds, shared disks, safe use with Azure Backup, and Mobility service resource usage. |
 | Security | L110-L122 | Encrypting and securing Site Recovery: VM disk encryption (ADE/CMK), NSGs, trusted launch, TLS 1.2, RBAC, managed identities, and secure VMware-to-Azure replication. |
 | Configuration | L123-L163 | Configuring Azure Site Recovery for VMware/Hyper-V/Azure VMs: networking, IPs, disks, appliances, policies, monitoring, and DR setup for AVS, Extended Zones, and shared/clustered workloads. |
 | Integrations & Coding Patterns | L164-L180 | Automating and integrating Azure Site Recovery using PowerShell, ARM/Bicep/Terraform, ExpressRoute, Traffic Manager, and runbooks, including Hyper-V, VMware, shared disk, and Azure VM DR setups. |

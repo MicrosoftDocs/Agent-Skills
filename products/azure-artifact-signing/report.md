@@ -1,9 +1,9 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-27'
 category_descriptions:
-  security: Managing signing certificates securely, RBAC roles and resources, identity
-    validation lifecycle, and using Artifact Signing to sign Windows code integrity
-    policies and control access.
+  security: 'Managing Artifact Signing security: cert protection, identity validation
+    lifecycle, RBAC roles/resources, access control, and signing Windows code integrity
+    policies.'
   decision-making: Pricing and SKU selection for Azure Artifact Signing and guidance
     to migrate from DGSSv2, including plan changes and transition steps.
   configuration: Configuring diagnostic settings for Artifact Signing, enabling and
@@ -14,13 +14,12 @@ category_descriptions:
     signing into build and release pipelines.
 skill_description: Expert knowledge for Azure Artifact Signing development including
   decision making, security, configuration, and integrations & coding patterns. Use
-  when managing signing certs, RBAC, DGSSv2 migration, diagnostics/logs, or CI/CD
-  signing integrations, and other Azure Artifact Signing related development tasks.
-  Not for Azure Key Vault (use azure-key-vault), Azure Artifacts (use azure-artifacts),
-  Azure Information Protection (use azure-information-protection).
-use_when: Use when managing signing certs, RBAC, DGSSv2 migration, diagnostics/logs,
-  or CI/CD signing integrations, and other Azure Artifact Signing related development
+  when securing certs, managing RBAC, migrating from DGSSv2, configuring diagnostics,
+  or integrating CI/CD signing, and other Azure Artifact Signing related development
   tasks.
+use_when: Use when securing certs, managing RBAC, migrating from DGSSv2, configuring
+  diagnostics, or integrating CI/CD signing, and other Azure Artifact Signing related
+  development tasks.
 confusable_not_for: Not for Azure Key Vault (use azure-key-vault), Azure Artifacts
   (use azure-artifacts), Azure Information Protection (use azure-information-protection).
 ---
@@ -36,8 +35,8 @@ confusable_not_for: Not for Azure Key Vault (use azure-key-vault), Azure Artifac
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 14
+- **Updated Pages**: 1
+- **Unchanged**: 13
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-artifact-signing/azure-artifact-signing.csv`
 
@@ -53,6 +52,11 @@ confusable_not_for: Not for Azure Key Vault (use azure-key-vault), Azure Artifac
 
 ## Changes
 
+### Updated Pages
+
+- [Renew or delete Artifact Signing identity validation](https://learn.microsoft.com/en-us/azure/artifact-signing/how-to-renew-identity-validation)
+  - Updated: 2026-08-07T22:20:00.000Z → 2026-12-22T23:11:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
@@ -61,7 +65,7 @@ confusable_not_for: Not for Azure Key Vault (use azure-key-vault), Azure Artifac
 | [Access signed transactions in Artifact Signing](https://learn.microsoft.com/en-us/azure/artifact-signing/how-to-sign-history) | configuration | 0.70 | Explains diagnostic settings and routing to Storage, Event Hubs, and Log Analytics; typically includes resource log categories and configuration options specific to Artifact Signing. |
 | [Artifact Signing certificate management](https://learn.microsoft.com/en-us/azure/artifact-signing/concept-certificate-management) | security | 0.70 | The page describes product-specific certificate attributes and lifecycle behavior for Azure Artifact Signing, including short-lived certificates, certificate profile-specific EKU values, timestamp countersignatures, and Microsoft's revocation and threat monitoring actions. These are concrete, service-specific security and certificate management details that go beyond generic X.509 knowledge and qualify as expert knowledge about how this Azure service secures artifacts. |
 | [Device Guard Signing Service Migration](https://learn.microsoft.com/en-us/azure/artifact-signing/how-to-device-guard-signing-service-migration) | decision-making | 0.70 | Migration-focused article with concrete requirements (Azure tenant ID, subscription ID, new EKU) and steps; fits migration/upgrade decision and planning guidance. |
-| [Renew or delete Artifact Signing identity validation](https://learn.microsoft.com/en-us/azure/artifact-signing/how-to-renew-identity-validation) | security | 0.70 | How-to guidance for renewing and deleting Artifact Signing Identity Validations, likely including product-specific roles (Artifact Signing Identity Verifier) and permission requirements that are not generic knowledge. |
+| [Renew or delete Artifact Signing identity validation](https://learn.microsoft.com/en-us/azure/artifact-signing/how-to-renew-identity-validation) | security | 0.70 | The page describes how to renew and delete Artifact Signing Identity Validations and references the specific 'Artifact Signing Identity Verifier' role, which is a product-specific RBAC role. This is concrete security configuration guidance rather than a conceptual overview. |
 | [Sign a CI policy by using Artifact Signing](https://learn.microsoft.com/en-us/azure/artifact-signing/how-to-sign-ci-policy) | security | 0.70 | The article is a how-to for signing CI (code integrity) policies using Azure Artifact Signing. It contains product-specific security configuration steps and parameters (e.g., how to prepare and submit CI policy files, required signing operations, and service-specific options) that are unique to this service and not just conceptual security guidance, fitting the security sub-skill. |
 | [Artifact Signing resources and roles](https://learn.microsoft.com/en-us/azure/artifact-signing/concept-resources-roles) | security | 0.65 | Introduces Artifact Signing-specific resources and roles, including the Identity Verifier role; contains product-specific role semantics and access patterns. |
 | [Set up signing integrations to use Artifact Signing](https://learn.microsoft.com/en-us/azure/artifact-signing/how-to-signing-integrations) | integrations | 0.65 | How-to article focused on setting up specific signing integrations. Likely includes integration-specific configuration steps, parameter names, and possibly settings unique to Artifact Signing integrations, which qualify as product-specific integration patterns beyond generic tutorials. |

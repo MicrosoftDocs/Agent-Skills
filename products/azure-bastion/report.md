@@ -46,8 +46,8 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 40
+- **Updated Pages**: 0
+- **Unchanged**: 41
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-bastion/azure-bastion.csv`
 
@@ -65,11 +65,6 @@ confusable_not_for: Not for Azure Virtual Network (use azure-virtual-network), A
 | *(Unclassified)* | 16 | 39.0% |
 
 ## Changes
-
-### Updated Pages
-
-- [Bastion SKU comparison](https://learn.microsoft.com/en-us/azure/bastion/bastion-sku-comparison)
-  - Updated: 2026-03-17T17:17:00.000Z → 2026-12-16T23:17:00.000Z
 
 ## Classified Pages
 

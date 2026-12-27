@@ -49,9 +49,9 @@ confusable_not_for: Not for Azure Dedicated HSM (use azure-dedicated-hsm), Azure
 - **Unclassified**: 88
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 6
-- **Unchanged**: 178
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 185
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-key-vault/azure-key-vault.csv`
 
@@ -70,25 +70,6 @@ confusable_not_for: Not for Azure Dedicated HSM (use azure-dedicated-hsm), Azure
 | *(Unclassified)* | 88 | 47.6% |
 
 ## Changes
-
-### New Pages
-
-- [Control plane preview API retirement](https://learn.microsoft.com/en-us/azure/key-vault/general/control-plane-api-retirement)
-
-### Updated Pages
-
-- [Prepare for Azure RBAC as default](https://learn.microsoft.com/en-us/azure/key-vault/general/access-control-default)
-  - Updated: 2026-09-18T17:40:00.000Z → 2026-12-18T00:41:00.000Z
-- [Update the API version you use](https://learn.microsoft.com/en-us/azure/key-vault/general/migrate-api-version)
-  - Updated: 2026-11-14T00:40:00.000Z → 2026-12-18T00:41:00.000Z
-- [What's new](https://learn.microsoft.com/en-us/azure/key-vault/general/whats-new)
-  - Updated: 2026-11-06T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- [Secure your Key Vault certificates](https://learn.microsoft.com/en-us/azure/key-vault/certificates/secure-certificates)
-  - Updated: 2026-07-10T22:34:00.000Z → 2026-12-15T08:00:00.000Z
-- [Secure your Key Vault keys](https://learn.microsoft.com/en-us/azure/key-vault/keys/secure-keys)
-  - Updated: 2026-07-10T22:34:00.000Z → 2026-12-18T00:41:00.000Z
-- [Secure your managed HSM](https://learn.microsoft.com/en-us/azure/key-vault/managed-hsm/secure-managed-hsm)
-  - Updated: 2026-07-10T22:34:00.000Z → 2026-12-15T08:00:00.000Z
 
 ## Classified Pages
 

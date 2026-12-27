@@ -1,9 +1,9 @@
 ---
 name: azure-policy
-description: Expert knowledge for Azure Policy development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, integrations & coding patterns, and deployment. Use when authoring JSON policies, using deployIfNotExists, Machine Configuration, Kubernetes/Gatekeeper, or Resource Graph, and other Azure Policy related development tasks. Not for Azure Blueprints (use azure-blueprints), Azure Role-based access control (use azure-rbac), Azure Resource Manager (use azure-resource-manager), Azure Security (use azure-security).
+description: Expert knowledge for Azure Policy development including troubleshooting, best practices, decision making, architecture & design patterns, security, configuration, integrations & coding patterns, and deployment. Use when authoring JSON policies, Machine Config, deployIfNotExists, Terraform/ARM assignments, or Gatekeeper/Kubernetes, and other Azure Policy related development tasks. Not for Azure Blueprints (use azure-blueprints), Azure Resource Manager (use azure-resource-manager), Azure Role-based access control (use azure-rbac), Azure Security (use azure-security).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Policy Skill
@@ -24,12 +24,12 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L36-L43 | Diagnosing and fixing Azure Policy and Machine Configuration issues, including non-compliance causes, Windows agent problems, deployment failures, and common SDK/error codes. |
-| Best Practices | L44-L51 | Best practices for safely testing and deploying Azure Policy and Machine/Guest Configuration, including PSDSC behavior changes, impact evaluation, and safe rollout strategies. |
-| Decision Making | L52-L59 | Guidance on planning migrations from DSC/Automanage to Machine Configuration/Azure Policy and choosing recommended policy definitions for managing and securing VMs. |
-| Architecture & Design Patterns | L60-L64 | Designing Azure Policy-as-Code workflows, integrating with CI/CD, GitOps, and approvals, and structuring policy repos, environments, and automation for scalable governance. |
-| Security | L65-L174 | Using Azure Policy for security baselines, guest/machine configuration, and mapping built‑in policies to regulatory/compliance frameworks (CIS, NIST, FedRAMP, PCI, ISO, HIPAA, etc.) across clouds. |
-| Configuration | L175-L220 | Designing, assigning, and managing Azure Policy and Machine Configuration: JSON structures, effects, guest config packages, inventory, compliance, remediation, and programmatic policy operations. |
+| Troubleshooting | L36-L44 | Diagnosing and fixing Azure Policy and Machine Configuration issues, including Linux/Windows agent problems, non-compliance causes, and common policy/SDK error troubleshooting. |
+| Best Practices | L45-L52 | Best practices for safely testing and deploying Azure Policy and Machine/Guest Configuration, including PSDSC behavior changes, impact evaluation, and safe rollout strategies. |
+| Decision Making | L53-L60 | Guidance on planning migrations from DSC/Automanage to Machine Configuration/Azure Policy and choosing recommended policy definitions for managing and securing VMs. |
+| Architecture & Design Patterns | L61-L65 | Designing Azure Policy-as-Code workflows, integrating with CI/CD, GitOps, and approvals, and structuring policy repos, environments, and automation for scalable governance. |
+| Security | L66-L175 | Using Azure Policy for security baselines, guest/machine configuration, and mapping built‑in policies to regulatory/compliance frameworks (CIS, NIST, FedRAMP, PCI, ISO, HIPAA, etc.) across clouds. |
+| Configuration | L176-L220 | Designing, assigning, and managing Azure Policy and Machine Configuration: JSON structures, effects, guest config packages, inventory, compliance, remediation, and programmatic policy operations. |
 | Integrations & Coding Patterns | L221-L250 | Patterns and integrations for using Azure Policy: authoring reusable definitions (effects, operators, fields, parameters, tags), grouping into initiatives, Terraform-based assignment, Kubernetes/Gatekeeper, VS Code aliases, deployIfNotExists, and querying/compliance via Resource Graph/Event Grid. |
 | Deployment | L251-L261 | How to deploy and assign Machine Configuration packages via ARM/Bicep/Terraform/REST, publish them to storage, export policy for policy-as-code, and enforce Azure Policy in DevOps pipelines |
 
@@ -37,6 +37,7 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Troubleshoot Azure Machine Configuration deployments | https://learn.microsoft.com/en-us/azure/governance/machine-configuration/overview/04-operations-troubleshooting |
+| Troubleshoot Azure machine configuration Linux agent | https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/linux |
 | Diagnose and resolve issues with Azure machine configuration Windows agent | https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/windows |
 | Diagnose causes of Azure Policy non-compliance | https://learn.microsoft.com/en-us/azure/governance/policy/how-to/determine-non-compliance |
 | Troubleshoot common Azure Policy errors and SDK issues | https://learn.microsoft.com/en-us/azure/governance/policy/troubleshoot/general |
@@ -188,7 +189,6 @@ This skill requires **network access** to fetch documentation content:
 | View and analyze Machine Configuration compliance results | https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/view-compliance |
 | Configure prerequisites for Azure Machine Configuration | https://learn.microsoft.com/en-us/azure/governance/machine-configuration/overview/02-setup-prerequisites |
 | Configure network and endpoints for Machine Configuration | https://learn.microsoft.com/en-us/azure/governance/machine-configuration/overview/03-network-requirements |
-| Review Linux guest configuration agent changes | https://learn.microsoft.com/en-us/azure/governance/machine-configuration/whats-new/agent/linux |
 | Configure Azure Policy assignment JSON structure | https://learn.microsoft.com/en-us/azure/governance/policy/concepts/assignment-structure |
 | Define Azure Policy attestations with ARM, CLI, PowerShell | https://learn.microsoft.com/en-us/azure/governance/policy/concepts/attestation-structure |
 | Use Azure Policy aliases for resource properties | https://learn.microsoft.com/en-us/azure/governance/policy/concepts/definition-structure-alias |

@@ -1,20 +1,20 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   solution-ideas: 'End-to-end solution patterns for AI, data, security, and migration
     on Azure: real-time inferencing, MLOps, analytics, multi-agent systems, DevSecOps,
     and mainframe/SAP integration.'
-  example-workloads: 'End-to-end reference architectures and implementation guides
-    for real-world Azure workloads: data platforms, caching, AKS, hybrid/IoT, mainframe/SAP
-    migrations, security, BCDR, and observability.'
+  example-workloads: End-to-end reference architectures and implementation guides
+    for real-world Azure workloads (data, AI, IoT, SAP/mainframe, AKS, networking,
+    security, BCDR, and hybrid integration).
   reference-architectures: 'End-to-end Azure solution blueprints: network/topology,
     hybrid, security, data, ML, AKS/microservices, SAP, VMs, and mission-critical
     architectures for enterprise deployments.'
   technology-choices: Guides for choosing Azure/Fabric services (AI/ML, data, analytics,
     storage, compute, containers, networking, messaging, search) and matching technologies
     to workload and deployment needs.
-  best-practices: 'Best-practice patterns for Azure solutions: GenAI/RAG, REST APIs,
-    autoscaling, caching, multitenancy, AKS ops, networking, DR, security, monitoring,
+  best-practices: 'Best-practice patterns for Azure apps: generative AI/RAG, REST
+    APIs, AKS, IoT, multitenancy, networking, DR, monitoring, security, scaling, caching,
     and Event Hubs/Functions integration.'
   anti-patterns: Diagnosing and fixing common cloud performance anti-patterns (busy
     tiers, chatty I/O, no caching, noisy neighbors, retry storms, sync I/O) and applying
@@ -31,28 +31,28 @@ category_descriptions:
 skill_description: Expert guidance for designing Azure solutions using Azure Architecture.
   Covers reference architectures, solution ideas, design patterns, technology choices,
   architecture styles, best practices, anti-patterns, example workloads, and migration
-  guides. Use when designing AKS/microservices, SAP/mainframe migration, GenAI/RAG,
-  hybrid/IoT, or mission-critical Azure workloads, and other Azure Architecture related
-  development tasks.
-use_when: Use when designing AKS/microservices, SAP/mainframe migration, GenAI/RAG,
-  hybrid/IoT, or mission-critical Azure workloads, and other Azure Architecture related
-  development tasks.
+  guides. Use when designing AKS microservices, IoT/edge, SAP/mainframe, generative
+  AI/RAG, or hybrid network topologies, and other Azure Architecture related development
+  tasks.
+use_when: Use when designing AKS microservices, IoT/edge, SAP/mainframe, generative
+  AI/RAG, or hybrid network topologies, and other Azure Architecture related development
+  tasks.
 ---
 # Azure Architecture Crawl Report
 
 ## Summary
 
-- **Total Pages**: 507
-- **Fetched**: 507
+- **Total Pages**: 506
+- **Fetched**: 506
 - **Fetch Failed**: 0
 - **Classified**: 352
-- **Unclassified**: 155
+- **Unclassified**: 154
 
 ### Incremental Update
-- **New Pages**: 3
-- **Updated Pages**: 5
-- **Unchanged**: 499
-- **Deleted Pages**: 0
+- **New Pages**: 0
+- **Updated Pages**: 4
+- **Unchanged**: 502
+- **Deleted Pages**: 1
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-architecture/azure-architecture.csv`
 
 ## Classification Statistics
@@ -61,35 +61,31 @@ use_when: Use when designing AKS/microservices, SAP/mainframe migration, GenAI/R
 |------|-------|------------|
 | anti-patterns | 11 | 2.2% |
 | architecture-styles | 8 | 1.6% |
-| best-practices | 58 | 11.4% |
+| best-practices | 59 | 11.7% |
 | design-patterns | 47 | 9.3% |
 | example-workloads | 83 | 16.4% |
 | migration-guides | 28 | 5.5% |
 | reference-architectures | 50 | 9.9% |
-| solution-ideas | 36 | 7.1% |
+| solution-ideas | 35 | 6.9% |
 | technology-choices | 31 | 6.1% |
-| *(Unclassified)* | 155 | 30.6% |
+| *(Unclassified)* | 154 | 30.4% |
 
 ## Changes
 
-### New Pages
-
-- [Manage secrets and certificates across Azure regions](https://learn.microsoft.com/en-us/azure/architecture/security/multiregion-secrets-certificates)
-- [Manage encryption keys across Azure regions](https://learn.microsoft.com/en-us/azure/architecture/security/multiregion-keys)
-- [Service-specific recovery requirements for customer-managed keys](https://learn.microsoft.com/en-us/azure/architecture/security/multiregion-service-requirements)
-
 ### Updated Pages
 
-- [Partition around limits](https://learn.microsoft.com/en-us/azure/architecture/guide/design-principles/partition)
-  - Updated: 2026-02-25T06:04:00.000Z → 2026-12-17T06:05:00.000Z
-- [Teamcenter with Azure NetApp Files](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/manufacturing/teamcenter-plm-netapp-files)
-  - Updated: 2025-10-30T05:03:00Z → 2026-12-16T18:35:00Z
-- [Get started](https://learn.microsoft.com/en-us/azure/architecture/security/security-get-started)
-  - Updated: 2026-12-10T06:02:00.000Z → 2026-12-18T06:05:00.000Z
-- [Resources](https://learn.microsoft.com/en-us/azure/architecture/aws-professional/resources)
-  - Updated: 2026-11-13T06:04:00.000Z → 2026-12-17T18:34:00.000Z
-- [Overview](https://learn.microsoft.com/en-us/azure/architecture/gcp-professional/)
-  - Updated: 2026-06-24T05:04:00.000Z → 2026-12-17T18:34:00.000Z
+- [Domain names](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/considerations/domain-names)
+  - Updated: 2025-07-04T05:03:00.000Z → 2026-12-21T18:32:00.000Z
+- [Storage and data](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/storage-data)
+  - Updated: 2026-08-21T08:00:00.000Z → 2026-12-21T18:32:00.000Z
+- [What's new](https://learn.microsoft.com/en-us/azure/architecture/changelog)
+  - Updated: 2026-12-14T18:34:00.000Z → 2026-12-20T08:00:00.000Z
+- [Securely managed web apps](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/fully-managed-secure-apps)
+  - Updated: 2026-06-03T05:05:00Z → 2026-12-21T18:32:00Z
+
+### Deleted Pages
+
+- ~~Generate documents from your data~~ (https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/generate-documents-from-your-data)
 
 ## Classified Pages
 
@@ -202,7 +198,6 @@ use_when: Use when designing AKS/microservices, SAP/mainframe migration, GenAI/R
 | [Azure Data Factory enterprise hardened architecture](https://learn.microsoft.com/en-us/azure/architecture/databases/architecture/azure-data-factory-enterprise-hardened) | reference-architectures | 0.88 | URL path includes 'architecture/azure-data-factory-enterprise-hardened', and the article explicitly extends a baseline architecture to an 'enterprise-hardened workload'. It focuses on nonfunctional requirements, extra capabilities, and a domain-based federated model, incorporating Cloud Adoption Framework best practices. This is a production-ready architecture evolution with detailed implementation and configuration guidance, fitting the reference-architectures category rather than a high-level solution idea. |
 | [Connect using ExpressRoute with VPN failover](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/hybrid-networking/expressroute-vpn-failover) | reference-architectures | 0.88 | Describes a specific hybrid connectivity architecture using ExpressRoute private peering as primary and S2S VPN as failover, with guidance on when this pattern is appropriate and constraints for latency-sensitive workloads. It’s a concrete, deployable architecture under reference-architectures, not just a conceptual pattern. |
 | [Integrate IBM MQs with Azure](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/mainframe/integrate-ibm-message-queues-azure) | solution-ideas | 0.88 | Explicitly labeled as a solution idea and describes a data-first approach to integrating IBM MQ with Azure; fits solution-ideas criteria with conceptual architecture diagrams and scenario-specific guidance, but less detailed than full reference architectures. |
-| [Securely managed web apps](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/fully-managed-secure-apps) | example-workloads | 0.88 | URL contains example-scenario/apps; provides a detailed implementation for secure web apps using App Service Environment, Application Gateway, WAF, and CI/CD, targeted at industries like banking and insurance. |
 | [Storage](https://learn.microsoft.com/en-us/azure/architecture/aws-professional/storage) | migration-guides | 0.88 | URL path contains aws-professional/, explicitly targets organizations migrating from AWS to Azure and provides detailed service comparisons (Azure Storage vs S3, EBS, EFS, Glacier), fitting the migration-guides definition. |
 | [Monitoring and diagnostics](https://learn.microsoft.com/en-us/azure/architecture/best-practices/monitoring) | best-practices | 0.87 | URL contains best-practices/, and the article provides concrete recommendations on what telemetry to collect, how to structure logs and metrics, and how to monitor distributed Azure applications. It includes actionable DO/DON'T style guidance and cross-cutting monitoring practices. |
 | [AI and machine learning](https://learn.microsoft.com/en-us/azure/architecture/aws-professional/data-ai) | migration-guides | 0.86 | Provides detailed mapping of AWS machine learning and AI services (vision, speech, language, generative AI, etc.) to Azure services. URL is under aws-professional and content is explicitly cross-cloud comparison for migration/selection, which fits migration-guides and contains specific equivalence details. |
@@ -245,7 +240,6 @@ use_when: Use when designing AKS/microservices, SAP/mainframe migration, GenAI/R
 | [Choose a compute option](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/compute-options) | technology-choices | 0.85 | Article compares Azure compute options for microservices, with selection criteria and trade-offs; it is a decision guide between multiple Azure services, matching the technology-choices category. |
 | [Customer order forecasting](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/next-order-forecasting) | solution-ideas | 0.85 | Solution idea URL and labeling; provides scenario-specific architecture for SKU-level demand forecasting using Azure ML services. |
 | [Extract and map information from unstructured content](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/multi-modal-content-processing) | solution-ideas | 0.85 | Explicitly a solution idea for multimodal content processing with architecture diagram and scenario-specific guidance. |
-| [Generate documents from your data](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/idea/generate-documents-from-your-data) | solution-ideas | 0.85 | Solution idea for document generation using retrieval, summarization, and generation; conceptual multi-service architecture. |
 | [Ingestion, ETL, and stream processing](https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/ingest-etl-stream-with-adb) | solution-ideas | 0.85 | URL path contains solution-ideas and the article is explicitly labeled a solution idea. It describes an architecture using multiple Azure services for batch and streaming ETL, with a conceptual diagram and scenario-specific guidance but not full deployment details, matching solution-ideas. |
 | [Load balancing options](https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/load-balancing-overview) | technology-choices | 0.85 | Load-balancing-overview under technology-choices/ that compares Azure load balancing services and when to use each, including trade-offs. |
 | [Migrate an Oracle database to Azure](https://learn.microsoft.com/en-us/azure/architecture/databases/idea/topic-migrate-oracle-azure) | migration-guides | 0.85 | Explicit migration guidance from on-premises Oracle to Azure VMs or OD@A, with considerations and recommendations; matches migration-guides criteria. |
@@ -352,6 +346,7 @@ use_when: Use when designing AKS/microservices, SAP/mainframe migration, GenAI/R
 | [Resources](https://learn.microsoft.com/en-us/azure/architecture/aws-professional/resources) | migration-guides | 0.78 | Compares AWS and Azure resource management constructs with concrete, platform-specific details (resource groups, management interfaces). URL path includes aws-professional/, and content provides migration-relevant conceptual and practical differences that go beyond generic knowledge. |
 | [SAP landscape architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/sap/sap-whole-landscape) | best-practices | 0.78 | The page is explicitly described as best practices and recommendations for architecting an entire SAP landscape on Azure, focusing on secure, high-performing, and resilient network design across hub, production, nonproduction, and DR environments. This is implementation-focused guidance with concrete do/don't style recommendations for a specific but broad scenario (SAP on Azure networking), matching the best-practices category more than reference architectures or solution ideas. |
 | [Second layer of defense: Defender](https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/microsoft-defender-xdr-build-second-layer-defense) | solution-ideas | 0.78 | URL path includes solution-ideas and article describes a scenario-specific architecture showing how Microsoft Defender XDR and related security services integrate to build a layered defense. It includes a conceptual architecture diagram and guidance on how multiple services work together, but is positioned as a starting blueprint rather than a fully detailed, deployable reference architecture. |
+| [Securely managed web apps](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/fully-managed-secure-apps) | example-workloads | 0.78 | URL contains example-scenario/apps, and the description indicates a concrete implementation using App Service Environment, Application Gateway, WAF, and CI/CD with Azure DevOps. Example scenarios typically include detailed technical guidance (network isolation, access restrictions, CI/CD integration) beyond generic concepts, matching the example-workloads criteria and providing deployment-focused expert knowledge. |
 | [Teamcenter with Azure NetApp Files](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/manufacturing/teamcenter-plm-netapp-files) | example-workloads | 0.78 | URL contains example-scenario/, and the page focuses on a specific manufacturing PLM workload (Siemens Teamcenter) using Azure NetApp Files. These example-scenario pages typically include detailed implementation guidance such as storage configuration choices, performance and sizing considerations, and deployment specifics tailored to this workload—information that goes beyond generic product docs and constitutes expert, scenario-specific knowledge. It is more detailed than a solution idea but not a generic reference architecture. |
 | [Technology choices](https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/technology-choices-overview) | technology-choices | 0.78 | Page is a central entry point for Azure technology choice guidance, explicitly describing curated comparison matrices, flowcharts, and decision trees across compute, data, networking, and AI. It fits the technology-choices category because it focuses on how to select between Azure services and links to detailed comparison resources that contain expert selection criteria and trade-offs. |
 | [Use Microsoft Fabric to design an enterprise BI solution](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/analytics/enterprise-bi-microsoft-fabric) | example-workloads | 0.78 | URL contains example-scenario/analytics, and the description indicates a detailed, scenario-specific implementation for moving data from an on-premises data warehouse into Microsoft Fabric and building an enterprise BI model. This goes beyond a high-level solution idea and provides concrete guidance for a specific workload (enterprise BI modernization), matching the example-workloads criteria. |
@@ -408,6 +403,7 @@ use_when: Use when designing AKS/microservices, SAP/mainframe migration, GenAI/R
 | [Deploy an Azure Arc-enabled SQL managed instance for DR](https://learn.microsoft.com/en-us/azure/architecture/hybrid/arc-sql-managed-instance-disaster-recovery) | example-workloads | 0.70 | Describes a concrete, deployable disaster recovery implementation for Azure Arc-enabled SQL Managed Instance across two non-Azure sites, based on a specific Jumpstart ArcBox scenario. This is a detailed, scenario-specific workload rather than a generic reference architecture or pattern. |
 | [Design a hybrid Domain Name System (DNS) solution by using Azure](https://learn.microsoft.com/en-us/azure/architecture/hybrid/hybrid-dns-infra) | best-practices | 0.70 | Hybrid DNS design for Azure landing zones typically includes concrete name resolution flows, Private Link DNS behavior, and configuration guidance for integrating Azure DNS with on-premises DNS. This is implementation-focused guidance with specific recommendations rather than just conceptual overview, fitting cross-cutting networking best practices. |
 | [Design a secure multitenant RAG inferencing solution](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/secure-multitenant-rag) | best-practices | 0.70 | Focused guidance for securing a multitenant RAG inferencing solution, with concrete recommendations and considerations around tenants, data isolation, orchestration, and Azure services. This is implementation-oriented security guidance (DOs/DON’Ts and scenario-specific recommendations) rather than a generic overview, fitting best-practices. |
+| [Domain names](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/considerations/domain-names) | best-practices | 0.70 | Focused, scenario-specific guidance for multitenant domain naming (subdomains vs custom domains), routing, branding, and trade-offs. Contains actionable recommendations and considerations beyond generic concepts, but is not a pattern, architecture, or technology comparison. |
 | [Enhanced-security hybrid: client access](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/hybrid/secure-hybrid-messaging-client) | example-workloads | 0.70 | Example-scenario/hybrid URL with multiple concrete architectures for securing Outlook desktop access to Exchange using Entra MFA, including detailed component interactions and hybrid identity specifics. |
 | [Enhanced-security hybrid: mobile access](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/hybrid/secure-hybrid-messaging-mobile) | example-workloads | 0.70 | Example-scenario/hybrid URL describing specific architectures for Outlook mobile access to Exchange with Entra MFA, providing detailed, scenario-specific hybrid implementation guidance. |
 | [Firewall protection for an AKS cluster](https://learn.microsoft.com/en-us/azure/architecture/guide/aks/aks-firewall) | reference-architectures | 0.70 | Guide describes a deployable AKS architecture in a hub-spoke topology using Azure Firewall, Terraform, and Azure DevOps; includes concrete implementation details and is part of the Architecture Center, aligning closest with reference architectures even though URL lacks the exact segment. |
@@ -432,7 +428,7 @@ use_when: Use when designing AKS/microservices, SAP/mainframe migration, GenAI/R
 | [Scalable cloud applications and site reliability engineering (SRE)](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/scalable-apps-performance-modeling-site-reliability) | example-workloads | 0.70 | URL path contains 'example-scenario/apps', which maps to example-workloads. The summary indicates a concrete demonstration of applying SRE principles to a scalable API platform, implying detailed technical implementation for a specific workload rather than a generic best-practices or architecture-style overview. |
 | [Scale your IoT Hub solutions](https://learn.microsoft.com/en-us/azure/architecture/guide/iot/scale-iot-solution-azure) | best-practices | 0.70 | Provides concrete guidance on scaling IoT Hub-based solutions, including scale-out patterns, deployment models (low-touch, zero-touch), and how to stay within Azure service and subscription limits. Contains actionable recommendations and DO/DON'T style guidance for a cross-cutting concern (scalability), aligning best with the best-practices category. |
 | [Secure AKS workloads with Azure Front Door](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/aks-front-door/aks-front-door) | example-workloads | 0.70 | Example scenario URL path contains example-scenario/ and focuses on a concrete AKS security/exposure implementation using Front Door, WAF, Private Link, and Gateway API with end-to-end TLS. Provides scenario-specific architecture and implementation details beyond a high-level solution idea. |
-| [Storage and data](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/storage-data) | best-practices | 0.70 | Provides detailed guidance on approaches, patterns, and antipatterns for tenant data sharing and isolation in multitenant solutions. Includes concrete considerations and recommendations for implementing storage/data components, aligning with best-practices for a cross-cutting concern rather than a single named pattern or architecture. |
+| [Storage and data](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/storage-data) | best-practices | 0.70 | Provides detailed guidance on approaches, patterns, and antipatterns for tenant data sharing and isolation in multitenant systems, with concrete considerations and recommendations. This is implementation-focused best-practice content rather than a named pattern, architecture, or migration guide. |
 | [Virtual Network security options](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/gateway/firewall-application-gateway) | example-workloads | 0.70 | URL contains example-scenario/, and the description mentions options and best practices for combining Azure Firewall, Application Gateway, DDoS Protection, and other virtual network security services. Example-scenario pages typically include concrete architectures, configuration guidance, and scenario-specific recommendations that go beyond generic concepts. |
 | [Virtual hub extension pattern](https://learn.microsoft.com/en-us/azure/architecture/networking/guide/private-link-virtual-wan-dns-virtual-hub-extension-pattern) | design-patterns | 0.70 | Explicitly describes a named pattern for exposing shared services in Virtual WAN hub-spoke; includes context, solution, and applicability. |
 | [Web-queue-worker](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/web-queue-worker) | architecture-styles | 0.70 | Focuses on the Web-Queue-Worker architecture style, explaining benefits, challenges, and how to implement it using Azure App Service, Azure Functions, queues, caches, and databases. URL path is under architecture-styles/, and content covers characteristics and implementation guidance for this style. |
@@ -498,7 +494,6 @@ use_when: Use when designing AKS/microservices, SAP/mainframe migration, GenAI/R
 | [Data considerations](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/data-considerations) | 0.40 | Data considerations for microservices is conceptual/implementation guidance; does not match any of the specific categorized types (no patterns/, best-practices/, or technology-choices/ markers). |
 | [Deploy highly available NVAs](https://learn.microsoft.com/en-us/azure/architecture/networking/guide/network-virtual-appliance-high-availability) | 0.40 | The page describes common ways to deploy NVAs for high availability and assumes basic networking knowledge, but the URL path is 'networking/guide/' rather than any of the specified classification paths (reference-architectures, solution-ideas, patterns, technology-choices, architecture-styles, best-practices, antipatterns, example-scenario, migration). It appears to be a general guidance article rather than a formal reference architecture, pattern, or best-practices page as defined by the categories, so it does not clearly fit any sub-skill type under the given rules. |
 | [Design for operations](https://learn.microsoft.com/en-us/azure/architecture/guide/design-principles/design-for-operations) | 0.40 | Design for operations is conceptual/role guidance; not a pattern, style, best-practices/ article, or technology-choice comparison. |
-| [Domain names](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/considerations/domain-names) | 0.40 | Domain name strategy trade-offs for multitenant apps; conceptual and policy-level, not detailed Azure implementation guidance. |
 | [Extract and analyze call center data](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/call-center-openai-analytics) | 0.40 | Batch processing architecture for call center analytics using Foundry Tools and Models, but the description is high-level and focused on what the solution does, not on detailed deployment, configuration, or trade-off tables. Does not clearly meet expert-knowledge criteria for any sub-skill type. |
 | [Foundry Models](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/foundry-models) | 0.40 | Provides guidance on using Foundry Models in multitenant SaaS architectures, focusing on isolation and operational trade-offs. However, it is a multitenant guidance article under /guide/multitenant/service/ and does not conform to the URL patterns or structural requirements for design-patterns, best-practices, reference-architectures, or solution-ideas as defined. |
 | [Get started](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-start-here) | 0.40 | Although under reference-architectures/containers, this specific page is a planning and journey overview for AKS rather than a concrete deployable reference architecture with diagrams, SKUs, and GitHub deployment assets. The summary emphasizes planning, roles, and adoption path, which is more conceptual guidance than the detailed, production-ready architecture content required for classification. |
@@ -594,7 +589,6 @@ use_when: Use when designing AKS/microservices, SAP/mainframe migration, GenAI/R
 | [Get started](https://learn.microsoft.com/en-us/azure/architecture/analytics/analytics-get-started) | 0.10 | This is an overview page for analytics architecture design, describing Azure analytics tools and general solution guidance. It is explicitly a 'get started' overview, without indication of detailed deployment configurations, comparison tables, or pattern structures. It is primarily conceptual and navigational, so it does not contain the kind of expert implementation detail required for classification. |
 | [Get started](https://learn.microsoft.com/en-us/azure/architecture/integration/integration-get-started) | 0.10 | Get Started with Integration Architecture Design is a conceptual introduction to integration scenarios (APIs, messaging, events, orchestration). The summary indicates high-level explanation of integration concepts, not detailed deployment guidance, service comparisons, or named patterns with trade-offs. The /integration/integration-get-started path further suggests a general overview rather than expert-level implementation content. |
 | [Related resources](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/related-resources) | 0.10 | The page is a collection of links and resources about multitenant solutions, not a detailed architecture, pattern, or implementation guide. It does not itself provide specific configurations, deployment guidance, comparison tables, or pattern structure, so it lacks the kind of expert, implementation-level knowledge required for classification. |
-| [What's new](https://learn.microsoft.com/en-us/azure/architecture/changelog) | 0.10 | Changelog/navigation page listing new and updated Azure Architecture Center articles. It does not itself provide architectural guidance, patterns, or implementation details; it only links to other content. |
 | [Architecture icons](https://learn.microsoft.com/en-us/azure/architecture/icons/) | - | Icon download and diagram assets page; no architecture guidance, patterns, or implementation details. |
 | [Connect Azure Managed Grafana to the reference solution](https://learn.microsoft.com/en-us/azure/architecture/guide/iot/how-to-connect-grafana-to-solution) | - | How-to guide for wiring Azure Managed Grafana to an existing OPC UA reference solution. Focuses on service-specific setup and dashboard creation, not on architecture, patterns, or cross-cutting best practices. Does not match any defined sub-skill category. |
 | [Connect Microsoft Power BI to the reference solution](https://learn.microsoft.com/en-us/azure/architecture/guide/iot/how-to-connect-power-bi-to-the-solution) | - | How-to guide for wiring Power BI into an existing OPC UA reference solution; focused on service-specific configuration rather than architecture, patterns, or cross-cutting best practices. Does not match any defined sub-skill type. |
@@ -607,3 +601,4 @@ use_when: Use when designing AKS/microservices, SAP/mainframe migration, GenAI/R
 | [SD-WAN integration](https://learn.microsoft.com/en-us/azure/architecture/networking/guide/sd-wan-integration-hub-spoke-network-topologies) | - | Networking design guide for SD-WAN with Azure hub-and-spoke; URL path is /networking/guide/ not one of the specified skill paths (reference-architectures, solution-ideas, patterns, technology-choices, architecture-styles, best-practices, antipatterns, example-scenario, industries, migration). Does not match required structural cues for any defined sub-skill type. |
 | [Troubleshoot networking](https://learn.microsoft.com/en-us/azure/architecture/operator-guides/aks/troubleshoot-network-aks) | - | Operator troubleshooting guide for AKS networking; service-specific diagnostics and steps, but does not match any defined sub-skill URL patterns (no reference-architectures/, solution-ideas/, patterns/, technology-choices/, architecture-styles/, best-practices/, antipatterns/, example-scenario/, industries/, migration/). |
 | [VM baseline](https://learn.microsoft.com/en-us/azure/architecture/virtual-machines/baseline) | - | Parse error: Expecting value: line 1 column 1 (char 0) |
+| [What's new](https://learn.microsoft.com/en-us/azure/architecture/changelog) | - | Changelog/navigation page listing new and updated Azure Architecture Center articles; does not itself contain detailed architectural guidance, patterns, or implementation specifics. |

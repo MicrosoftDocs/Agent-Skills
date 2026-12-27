@@ -56,7 +56,7 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 - **New Pages**: 0
 - **Updated Pages**: 0
 - **Unchanged**: 84
-- **Deleted Pages**: 1
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-app-testing/azure-app-testing.csv`
 
 ## Classification Statistics
@@ -75,10 +75,6 @@ confusable_not_for: Not for Azure Test Plans (use azure-test-plans), Azure DevOp
 | *(Unclassified)* | 21 | 25.0% |
 
 ## Changes
-
-### Deleted Pages
-
-- ~~Optimize Azure Functions~~ (https://learn.microsoft.com/en-us/azure/app-testing/load-testing/how-to-optimize-azure-functions)
 
 ## Classified Pages
 

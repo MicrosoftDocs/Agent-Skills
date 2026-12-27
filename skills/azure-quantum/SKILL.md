@@ -1,9 +1,9 @@
 ---
 name: azure-quantum
-description: Expert knowledge for Azure Quantum development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when using Azure Quantum workspaces, QDK/Q#, OpenQASM/QIR jobs, IonQ/Quantinuum/Rigetti targets, or hybrid workflows, and other Azure Quantum related development tasks. Not for Azure HDInsight (use azure-hdinsight), Azure Databricks (use azure-databricks), Azure Synapse Analytics (use azure-synapse-analytics), Azure Machine Learning (use azure-machine-learning).
+description: Expert knowledge for Azure Quantum development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, and integrations & coding patterns. Use when using QDK/QIR APIs, Q# in VS Code, OpenQASM jobs, Rigetti/IonQ/Quantinuum targets, or hybrid workflows, and other Azure Quantum related development tasks. Not for Azure HDInsight (use azure-hdinsight), Azure Databricks (use azure-databricks), Azure Machine Learning (use azure-machine-learning), Azure Synapse Analytics (use azure-synapse-analytics).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Quantum Skill
@@ -29,9 +29,9 @@ This skill requires **network access** to fetch documentation content:
 | Decision Making | L50-L58 | Guidance on choosing job submission methods, regions and data migration, provider pricing and availability, and supported quantum languages in Azure Quantum. |
 | Architecture & Design Patterns | L59-L63 | Guidance on designing hybrid quantum-classical workflows in Azure Quantum, including architecture options, orchestration patterns, and when to offload tasks to quantum hardware. |
 | Limits & Quotas | L64-L71 | Managing Azure Quantum API lifecycles, usage quotas, session limits/timeouts, and Rigetti hardware target constraints and capacity. |
-| Security | L72-L84 | Managing secure access to Azure Quantum workspaces: RBAC roles, bulk assignment, authentication (managed identity/service principals), access keys, resource locks, and workspace/storage isolation. |
+| Security | L72-L84 | Securing Azure Quantum workspaces: authentication (keys, RBAC, managed identity, service principals), access role configuration, bulk assignment, locks, and workspace/storage isolation. |
 | Configuration | L85-L104 | Configuring Azure Quantum workspaces, QDK tools (VS Code, Python, chemistry, error correction, simulators, visualizers), hardware/architecture models, resource estimation, and Q# syntax. |
-| Integrations & Coding Patterns | L105-L121 | Patterns for coding, integrating, and simulating quantum programs with QDK/Python/OpenQASM, including QIR jobs, noise/error models, QEC, Stim, and resource estimation. |
+| Integrations & Coding Patterns | L105-L121 | Coding patterns for QDK/QIR/OpenQASM, Python/Q# integration, job submission, circuit/noise modeling, and quantum error correction/resource estimation workflows. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -73,13 +73,13 @@ This skill requires **network access** to fetch documentation content:
 | Topic | URL |
 |-------|-----|
 | Bulk assign Azure Quantum workspace access via CSV | https://learn.microsoft.com/en-us/azure/quantum/bulk-add-users-to-a-workspace |
-| Configure Azure Quantum workspace access roles | https://learn.microsoft.com/en-us/azure/quantum/how-to-connect-workspace |
+| Authenticate and connect to Azure Quantum workspaces | https://learn.microsoft.com/en-us/azure/quantum/how-to-connect-workspace |
 | Protect Azure Quantum resources with ARM locks | https://learn.microsoft.com/en-us/azure/quantum/how-to-set-resource-locks |
-| Share Azure Quantum workspace using RBAC roles | https://learn.microsoft.com/en-us/azure/quantum/how-to-share-access-quantum-workspace |
+| Manage Azure Quantum workspace access with RBAC roles | https://learn.microsoft.com/en-us/azure/quantum/how-to-share-access-quantum-workspace |
 | Configure Azure Quantum workspace access roles | https://learn.microsoft.com/en-us/azure/quantum/manage-workspace-access |
 | Authenticate to Azure Quantum using managed identity | https://learn.microsoft.com/en-us/azure/quantum/optimization-authenticate-managed-identity |
 | Authenticate to Azure Quantum using service principals | https://learn.microsoft.com/en-us/azure/quantum/optimization-authenticate-service-principal |
-| Manage Azure Quantum workspace access keys securely | https://learn.microsoft.com/en-us/azure/quantum/security-manage-access-keys |
+| Configure Azure Quantum workspace access keys and connection strings | https://learn.microsoft.com/en-us/azure/quantum/security-manage-access-keys |
 | Secure Azure Quantum workspace and storage boundaries | https://learn.microsoft.com/en-us/azure/quantum/security-workspace-storage-boundaries |
 
 ### Configuration

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   configuration: 'Configuring Azure Arc components: agents, data services, Kubernetes,
     networking, storage, monitoring, VM extensions, and multicloud connectors, plus
@@ -54,9 +54,9 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 - **Unclassified**: 169
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 3
-- **Unchanged**: 474
+- **New Pages**: 0
+- **Updated Pages**: 2
+- **Unchanged**: 476
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-arc/azure-arc.csv`
 
@@ -77,18 +77,12 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 
 ## Changes
 
-### New Pages
-
-- [Prechecks](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting-prerequisites)
-
 ### Updated Pages
 
-- [FAQ](https://learn.microsoft.com/en-us/azure/azure-arc/container-storage/faq)
-  - Updated: 2026-12-03T18:12:00.000Z → 2026-12-16T18:13:00.000Z
-- [Platform issues](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/troubleshooting)
-  - Updated: 2026-03-31T06:03:00.000Z → 2026-12-14T08:00:00.000Z
-- [Manage proxy settings](https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-agent-proxy-settings)
-  - Updated: 2026-09-25T17:06:00.000Z → 2026-12-17T23:14:00.000Z
+- [Deploy applications using GitOps (Flux v2)](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-use-gitops-flux2)
+  - Updated: 2026-08-24T08:00:00.000Z → 2026-12-21T08:00:00.000Z
+- [Deploy configurations using GitOps (Flux v1)](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-use-gitops-flux2)
+  - Updated: 2026-08-24T08:00:00.000Z → 2026-12-21T08:00:00.000Z
 
 ## Classified Pages
 
@@ -502,7 +496,6 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Deploy a basic solution](https://learn.microsoft.com/en-us/azure/azure-arc/workload-orchestration/solution-without-common-configuration) | 0.30 | Basic solution creation guide; summary suggests a tutorial flow without explicit mention of detailed configuration tables, limits, or troubleshooting content. |
 | [Deploy a simple application using Argo CD extension](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/quickstart-deploy-gitops-argo-cd) | 0.30 | Quickstart focuses on installing the Argo CD extension and deploying a sample app. It is primarily a step-by-step tutorial and does not emphasize configuration parameter matrices, limits, error-code-based troubleshooting, or other detailed expert references as defined by the sub-skill types. |
 | [Deploy applications using GitOps (Argo CD)](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-use-gitops-argocd) | 0.30 | Tutorial-style GitOps/Argo CD walkthrough for Azure Arc/AKS without clear evidence of detailed limits, configuration parameter tables, or product-specific error/diagnostic mappings; appears to be procedural guidance rather than expert reference content. |
-| [Deploy applications using GitOps (Flux v2)](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-use-gitops-flux2) | 0.30 | Tutorial-style GitOps/Flux v2 walkthrough for Azure Arc/AKS without clear evidence of detailed configuration tables, limits, or product-specific error/diagnostic mappings; primarily procedural guidance rather than expert reference content. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/azure-arc/data/faq) | 0.30 | FAQ pages often mix conceptual and general guidance; based on the description, it doesn't clearly focus on numeric limits, detailed configuration tables, or error-code-based troubleshooting, so it doesn't meet the expert-knowledge criteria for any sub-skill type. |
 | [Features](https://learn.microsoft.com/en-us/azure/azure-arc/data/managed-instance-features) | 0.30 | Features and capabilities list; mostly conceptual/marketing without detailed config, limits, or troubleshooting mappings. |
 | [Guide](https://learn.microsoft.com/en-us/azure/azure-arc/data/troubleshoot-guide) | 0.30 | Introductory page that just links to troubleshooting resources; no direct error-code or diagnostic detail. |
@@ -539,6 +532,8 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Create, use, delete, and modify an Arc site](https://learn.microsoft.com/en-us/azure/azure-arc/site-manager/how-to-crud-site) | 0.20 | CRUD operations for Arc sites via portal are step-by-step instructions without configuration parameter tables, limits, or error-code-based troubleshooting. |
 | [Data collection and reporting](https://learn.microsoft.com/en-us/azure/azure-arc/data/privacy-data-collection-and-reporting) | 0.20 | Describes telemetry/data collection behavior; policy/behavioral info rather than configuration parameters, limits, or troubleshooting mappings. |
 | [Data exchange between cluster and Azure](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-data-exchange) | 0.20 | Appears to be a conceptual description of data exchanged and connectivity behavior for Arc-enabled Kubernetes; no clear evidence of numeric limits, config tables, error codes, or other detailed expert-only data. |
+| [Deploy applications using GitOps (Flux v2)](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-use-gitops-flux2) | 0.20 | Tutorial-style GitOps/Flux v2 walkthrough for Azure Arc/AKS clusters. Based on the summary, it focuses on how to install the microsoft.flux extension and create fluxConfigurations, but does not indicate presence of detailed configuration tables, limits/quotas, error-code-based troubleshooting, or product-specific decision matrices. Likely a step-by-step usage guide rather than expert reference content. |
+| [Deploy configurations using GitOps (Flux v1)](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-use-gitops-flux2) | 0.20 | Duplicate of index 0: same GitOps with Flux v2 tutorial for Azure Arc/AKS. As with the first entry, the description and summary suggest a procedural tutorial without specific limits, configuration parameter tables, error codes, or decision matrices that would qualify as expert knowledge under the defined sub-skill types. |
 | [Explore multi-cluster workload management](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/workload-management) | 0.20 | Described as exploring typical use cases and challenges for multi-cluster Kubernetes workload management with GitOps; appears to be conceptual/overview guidance without mention of concrete limits, configuration parameter tables, error codes, or decision matrices with quantified trade-offs. |
 | [GitOps Overview](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/gitops-overview) | 0.20 | Page is an overview of GitOps-based deployment for AKS and Azure Arc-enabled Kubernetes. It describes concepts and benefits but, based on the summary, does not expose specific limits, configuration parameter tables, error codes, or product-specific decision matrices. |
 | [Identity and access overview](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/identity-access-overview) | 0.20 | Identity and access overview focuses on conceptual options (cluster connect, Azure RBAC) without specific RBAC role lists, permission scopes, or configuration parameter details. |
@@ -569,7 +564,6 @@ confusable_not_for: Not for Azure Kubernetes Service (AKS) (use azure-kubernetes
 | [Azure Arc-enabled PostgreSQL](https://learn.microsoft.com/en-us/azure/azure-arc/data/what-is-azure-arc-enabled-postgresql) | 0.10 | Retirement notice/overview; no indication of detailed configs, limits, or troubleshooting. |
 | [Azure Arc-enabled VMware vSphere >](https://learn.microsoft.com/en-us/azure/azure-arc/vmware-vsphere/overview) | 0.10 | High-level overview of Azure Arc-enabled VMware vSphere capabilities and scenarios; no detailed limits, configuration tables, error codes, or decision matrices with quantified trade-offs. |
 | [Cluster extensions](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-extensions) | 0.10 | Described as a conceptual overview of cluster extensions; focuses on what extensions are and how they relate to Helm, not on concrete limits, configuration parameter tables, or troubleshooting mappings. |
-| [Deploy configurations using GitOps (Flux v1)](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/tutorial-use-gitops-flux2) | 0.10 | Tutorial content showing how to use GitOps with Flux v2; primarily step-by-step guidance without configuration parameter tables, limits, or detailed troubleshooting mappings, so it does not qualify as expert knowledge under the defined sub-skill types. |
 | [Multi-cluster workload management with GitOps](https://learn.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-workload-management) | 0.10 | Conceptual overview of workload management with GitOps in multi-cluster environments; discusses structure and processes at a high level without specific numeric thresholds, configuration values, or error-resolution guidance. |
 | [Overview](https://learn.microsoft.com/en-us/azure/azure-arc/workload-orchestration/overview) | 0.10 | High-level conceptual overview of workload orchestration; no numeric limits, configuration tables, or product-specific error/security details. |
 | [SDK](https://learn.microsoft.com/en-us/azure/azure-arc/workload-orchestration/workload-orchestration-sdk) | 0.10 | An SDK overview page is typically conceptual and descriptive, explaining capabilities rather than listing detailed configuration parameters, limits, or troubleshooting mappings. The summary indicates high-level information only. |

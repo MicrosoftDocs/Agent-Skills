@@ -42,8 +42,8 @@ confusable_not_for: Not for Azure Relay (use azure-relay), Azure Web PubSub (use
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 23
-- **Unchanged**: 2
+- **Updated Pages**: 0
+- **Unchanged**: 25
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-fluid-relay/azure-fluid-relay.csv`
 
@@ -60,50 +60,6 @@ confusable_not_for: Not for Azure Relay (use azure-relay), Azure Web PubSub (use
 | *(Unclassified)* | 10 | 40.0% |
 
 ## Changes
-
-### Updated Pages
-
-- [Azure Fluid Relay overview](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/overview/overview)
-  - Updated: 2022-07-29T22:02:00.000Z → 2026-12-15T06:10:00.000Z
-- [Quickstart: Dice Roller](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/quickstarts/quickstart-dice-roll)
-  - Updated: 2023-03-13T00:00:00.000Z → 2026-12-15T06:10:00.000Z
-- [Architecture](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/concepts/architecture)
-  - Updated: 2022-07-29T22:02:00.000Z → 2026-12-15T06:10:00.000Z
-- [Container management](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/concepts/container-management)
-  - Updated: 2022-07-29T22:02:00.000Z → 2026-12-15T06:10:00.000Z
-- [Distributed data structures](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/concepts/data-structures)
-  - Updated: 2022-07-29T22:02:00.000Z → 2026-12-15T06:10:00.000Z
-- [Data storage in Azure Fluid Relay](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/concepts/data-storage)
-  - Updated: 2022-07-29T22:02:00.000Z → 2026-12-15T06:10:00.000Z
-- [Data encryption in Azure Fluid Relay](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/concepts/data-encryption)
-  - Updated: 2022-07-29T22:02:00.000Z → 2026-12-15T06:10:00.000Z
-- [Authentication and authorization in your app](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/concepts/authentication-authorization)
-  - Updated: 2022-07-29T22:02:00.000Z → 2026-12-15T06:10:00.000Z
-- [Version compatibility](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/concepts/version-compatibility)
-  - Updated: 2024-01-03T23:07:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Provision an Azure Fluid Relay service](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/provision-fluid-azure-portal)
-  - Updated: 2023-01-30T18:05:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Connect to an Azure Fluid Relay service](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/connect-fluid-azure-service)
-  - Updated: 2023-02-03T23:03:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Use AzureClient for local testing](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/local-mode-with-azure-client)
-  - Updated: 2022-07-29T22:02:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Write a TokenProvider with an Azure Function](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/azure-function-token-provider)
-  - Updated: 2023-03-12T00:00:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Deploy Fluid applications using Azure Static Web Apps](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/deploy-fluid-static-web-apps)
-  - Updated: 2022-09-16T17:04:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Use JWT tokens](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/fluid-json-web-token)
-  - Updated: 2022-11-21T23:04:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Use test automation with Azure Fluid Relay](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/test-automation)
-  - Updated: 2022-09-21T17:04:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Delete a Fluid container](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/container-deletion)
-  - Updated: 2022-09-19T17:11:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Validate a User Created a Document](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/validate-document-creator)
-  - Updated: 2024-01-03T23:07:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Recover Container data](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/container-recovery)
-  - Updated: 2024-06-24T22:06:00.000Z → 2026-12-15T06:10:00.000Z
-- [How to: Rotate Azure Fluid Relay access keys](https://learn.microsoft.com/en-us/azure/azure-fluid-relay/how-tos/rotate-fluid-relay-access-keys)
-  - Updated: 2024-08-15T05:40:00.000Z → 2026-12-15T06:10:00.000Z
-- *...and 3 more*
 
 ## Classified Pages
 

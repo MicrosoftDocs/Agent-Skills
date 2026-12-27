@@ -53,10 +53,10 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 - **Unclassified**: 62
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 11
-- **Unchanged**: 330
-- **Deleted Pages**: 1
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 342
+- **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-functions/azure-functions.csv`
 
 ## Classification Statistics
@@ -75,39 +75,6 @@ confusable_not_for: Not for Azure App Service (use azure-app-service), Azure Log
 | *(Unclassified)* | 62 | 18.1% |
 
 ## Changes
-
-### New Pages
-
-- [Hosted skills](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills)
-
-### Updated Pages
-
-- [Storage considerations](https://learn.microsoft.com/en-us/azure/azure-functions/storage-considerations)
-  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-02T08:00:00.000Z
-- [Functions overview](https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview)
-  - Updated: 2026-09-21T22:12:00.000Z → 2026-12-14T08:00:00.000Z
-- [Scenarios](https://learn.microsoft.com/en-us/azure/azure-functions/functions-scenarios)
-  - Updated: 2026-09-18T05:11:00.000Z → 2026-12-14T08:00:00.000Z
-- [AI-enabled functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-ai-enabled-apps)
-  - Updated: 2026-09-23T22:40:00.000Z → 2026-12-14T08:00:00.000Z
-- [Developer reference guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
-  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- [Triggers and bindings](https://learn.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings)
-  - Updated: 2026-10-12T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Developer reference guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python)
-  - Updated: 2026-09-10T08:00:00.000Z → 2026-12-14T08:00:00.000Z
-- [Package management](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
-  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- [Managing dependencies](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
-  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- [Flex Consumption plan](https://learn.microsoft.com/en-us/azure/azure-functions/flex-consumption-plan)
-  - Updated: 2026-11-17T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-- [Migrate from AWS Lambda](https://learn.microsoft.com/en-us/azure/azure-functions/migration/migrate-aws-lambda-to-azure-functions)
-  - Updated: 2026-11-09T08:00:00.000Z → 2026-12-16T08:00:00.000Z
-
-### Deleted Pages
-
-- ~~What are hosted skills?~~ (https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills)
 
 ## Classified Pages
 

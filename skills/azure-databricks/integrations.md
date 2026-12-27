@@ -11,9 +11,7 @@
 | Analyze serverless compute costs via billing system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/serverless-billing |
 | Monitor Databricks default storage costs via system tables | https://learn.microsoft.com/en-us/azure/databricks/admin/usage/default-storage |
 | Query Databricks billable usage system table for costs | https://learn.microsoft.com/en-us/azure/databricks/admin/usage/system-tables |
-| Migrate Azure Databricks SCIM scripts to IAM v2 | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/scim/migrate-to-iam-v2 |
-| Create custom text LLM agents with Databricks Custom LLM | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-bricks/custom-llm |
-| Build information extraction agents in Databricks | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-bricks/key-info-extraction |
+| Migrate SCIM identity scripts to Azure Databricks IAM v2 | https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/scim/migrate-to-iam-v2 |
 | Add Databricks sessions and memory to existing Python agents | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/existing-agent-tutorial |
 | Use Databricks legacy managed memory REST API | https://learn.microsoft.com/en-us/azure/databricks/agents/agent-memory/memory-store-api |
 | Enable code execution tools via sandbox MCP | https://learn.microsoft.com/en-us/azure/databricks/agents/custom-agents/code-interpreter-tools |
@@ -43,7 +41,6 @@
 | Connect Pi agents to Unity Gateway models and skills | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-pi |
 | Run coding agents through Unity Gateway CLI | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-quickstart |
 | Query Databricks model services via unified APIs | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/query-model-services |
-| Send client-side OpenTelemetry traces to Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/send-client-side-traces |
 | Manage Unity Catalog skills via APIs and SDKs | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/skill-reference |
 | Integrate Claude OpenTelemetry traces with Databricks | https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/trace-claude-requests |
 | Use AI Search example notebooks for integrations | https://learn.microsoft.com/en-us/azure/databricks/ai-search/example-notebooks |
@@ -120,7 +117,7 @@
 | Manage Databricks dashboard permissions via Workspace API | https://learn.microsoft.com/en-us/azure/databricks/dashboards/tutorials/manage-permissions |
 | Automate Databricks dashboards with Workspace APIs | https://learn.microsoft.com/en-us/azure/databricks/dashboards/tutorials/workspace-dashboard-api |
 | Apply ABAC policies to OpenSharing data recipients | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/abac/opensharing |
-| Create Databricks data profiles using APIs | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/data-profiling/create-monitor-api |
+| Create Databricks data profiles using SDK and API | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/data-quality-monitoring/data-profiling/create-monitor-api |
 | Update Databricks jobs after upgrading to Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/jobs-update |
 | Configure external guardrail enforcement via Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/service-policies/external-policies |
 | External guardrail HTTP API contract for Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/service-policies/external-policy-api |
@@ -178,7 +175,6 @@
 | Manage Unity Catalog schemas with Databricks CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/schemas-commands |
 | Create and manage Databricks serving endpoints via CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/serving-endpoints-commands |
 | Manage Unity Catalog shares using Databricks CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/shares-commands |
-| Use Databricks CLI ssh command group | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/ssh-commands |
 | Configure storage credentials via Databricks CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/storage-credentials-commands |
 | Sync local files to Databricks workspace using CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/sync-commands |
 | Manage system schemas using Databricks CLI | https://learn.microsoft.com/en-us/azure/databricks/dev-tools/cli/reference/system-schemas-commands |
@@ -235,12 +231,10 @@
 | Manage Genie Agents programmatically with API | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/manage-using-api |
 | Configure GitHub search integration for Genie Code | https://learn.microsoft.com/en-us/azure/databricks/genie-code/github-mcp |
 | Integrate applications with Genie One API for data Q&A | https://learn.microsoft.com/en-us/azure/databricks/genie-one/api |
-| Configure Databricks Genie app integration for Slack | https://learn.microsoft.com/en-us/azure/databricks/genie-one/genie-slack |
-| Connect external data sources to Databricks via Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/ |
-| Ingest database and SaaS data with Lakeflow Connect managed connectors | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/managed-connectors/ |
-| Build CDC ingestion pipelines from databases into Unity Catalog | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/managed-connectors/cdc |
-| Configure query-based Lakeflow Connect pipelines with cursor columns | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/managed-connectors/query-based |
-| Install Databricks cost forecasting dashboards | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/cost-monitoring/additional-dashboards |
+| Connect Azure Databricks to governed data sources | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/ |
+| Ingest databases and SaaS data with Lakeflow Connect | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/managed-connectors/ |
+| Ingest database changes via Lakeflow CDC connectors | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/managed-connectors/cdc |
+| Ingest database rows with query-based Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/getting-started/starter-journey/access-your-data/managed-connectors/query-based |
 | Auto Loader patterns for common data formats | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/auto-loader/patterns |
 | Use COPY INTO to load cloud storage data into Delta | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/copy-into/ |
 | Load data with COPY INTO using Unity Catalog volumes | https://learn.microsoft.com/en-us/azure/databricks/ingestion/cloud-object-storage/copy-into/unity-catalog |
@@ -253,7 +247,6 @@
 | Use Gmail connector reference tables and schemas | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/gmail-reference |
 | Configure GA4 and BigQuery for Databricks ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/google-analytics-source-setup |
 | Configure OAuth for HubSpot Databricks ingestion | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/hubspot-source-setup |
-| Configure and use Databricks OneDrive connector | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/onedrive-reference |
 | Build integrated SQL Server CDC pipelines in Lakeflow | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sql-server-integrated-pipeline |
 | Use Databricks Lakeflow Connect SQL Server connector | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/sql-server-reference |
 | Use Lakeflow Connect Twilio connector with Databricks | https://learn.microsoft.com/en-us/azure/databricks/ingestion/lakeflow-connect/twilio |
@@ -263,14 +256,15 @@
 | Ingest SharePoint files with Databricks APIs | https://learn.microsoft.com/en-us/azure/databricks/ingestion/sharepoint |
 | Ingest semi-structured data with VARIANT type | https://learn.microsoft.com/en-us/azure/databricks/ingestion/variant |
 | Ingest data via Arrow Flight into Zerobus Ingest | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-arrow-flight |
+| Ingest data into Unity Catalog with Zerobus | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-ingest |
 | Configure Cribl Stream destination for Zerobus Ingest | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/cribl-stream |
-| Send Datadog Observability Pipelines logs to Zerobus | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/datadog-observability-pipelines |
+| Configure Datadog pipelines to send logs via Zerobus | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/datadog-observability-pipelines |
 | Stream Debezium Server CDC events to Zerobus Ingest | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/debezium |
 | Load dltHub pipelines into Zerobus Ingest via Python SDK | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/dlt |
 | Replicate source tables to Zerobus Ingest with Filament | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/filament |
 | Forward Google ADK agent traces to Zerobus via OTLP | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/google-adk |
 | Send telemetry to Zerobus Ingest using Grafana Alloy | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/grafana-alloy |
-| Stream Hightouch events to Zerobus Unity Catalog tables | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/hightouch |
+| Stream Hightouch events to Unity Catalog via Zerobus | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/hightouch |
 | Send LangChain and LangGraph traces to Zerobus via OpenInference | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/langchain-openinference |
 | Log LiteLLM Gateway requests to Zerobus Ingest tables | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/litellm |
 | Configure Litmus Edge to send data to Zerobus Ingest | https://learn.microsoft.com/en-us/azure/databricks/ingestion/zerobus-integrations/litmus-edge |
@@ -322,12 +316,15 @@
 | Create and use Lakeflow Integrations tasks in jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/lakeflow-integrations |
 | Author Lakeflow Integrations with Python API and YAML | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/lakeflow-integrations-reference |
 | Orchestrate Power BI semantic model refresh with Lakeflow Jobs | https://learn.microsoft.com/en-us/azure/databricks/jobs/tasks/powerbi |
-| Configure Lakewatch alert destinations to external systems | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/alerts/alert-destinations/ |
+| Configure Lakewatch alert export destinations | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/alerts/alert-destinations/ |
 | Export Lakewatch alerts and errors to Jira | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/alerts/alert-destinations/jira |
+| Open PagerDuty incidents from Lakewatch alerts | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/alerts/alert-destinations/pagerduty |
 | Export Lakewatch alerts to ServiceNow incidents | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/alerts/alert-destinations/servicenow |
 | Send Lakewatch alerts to Slack channels | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/alerts/alert-destinations/slack |
+| Send Lakewatch alerts to Microsoft Teams | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/alerts/alert-destinations/teams |
 | Trigger Tines stories from Lakewatch alerts | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/alerts/alert-destinations/tines |
 | Export Lakewatch alerts via HTTPS webhooks | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/alerts/alert-destinations/webhook |
+| Use Lakewatch API connectors with Unity Catalog connections | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/ingestion-methods/api-connectors |
 | Configure Netskope log ingestion with Lakewatch API | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/supported-logs/netskope |
 | Ingest SentinelOne activity logs into Lakewatch | https://learn.microsoft.com/en-us/azure/databricks/lakewatch/ingest-data/supported-logs/sentinelone |
 | Use ai_query function with Databricks models | https://learn.microsoft.com/en-us/azure/databricks/large-language-models/ai-query |
@@ -352,6 +349,7 @@
 | Create temporary views with @temporary_view | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/ldp-python-ref-view |
 | Apply CDC to streaming tables with AUTO CDC INTO | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/ldp-sql-ref-apply-changes-into |
 | Create temporary views with SQL in pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/ldp-sql-ref-create-temporary-view |
+| Use partial schema inference in Python Lakeflow pipelines | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/partial-schema-inference |
 | Develop Lakeflow pipelines using Python APIs | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/python-dev |
 | Generate Lakeflow pipelines from metadata with sdp-meta | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/sdp-meta |
 | Develop Lakeflow pipelines using SQL statements | https://learn.microsoft.com/en-us/azure/databricks/ldp/developer/sql-dev |
@@ -396,6 +394,7 @@
 | Use automatic feature lookup in Model Serving | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/automatic-feature-lookup |
 | Deploy and query Databricks feature serving endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/feature-serving-tutorial |
 | Define Databricks Feature Views from diverse sources | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/feature-views |
+| Use Databricks Feature Views API for ML features | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/feature-views-api-reference |
 | Implement on-demand feature computation in Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/on-demand-features |
 | Publish features to external online stores | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/publish-features |
 | Use the Databricks Feature Engineering Python client | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/feature-store/python-api |
@@ -410,7 +409,9 @@
 | Save Spark DataFrames as TFRecord files on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/load-data/tfrecords-save-load |
 | Save Model Serving telemetry to Unity Catalog tables | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/custom-model-serving-uc-logs |
 | Package custom Python models with MLflow pyfunc | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/deploy-custom-python-code |
-| Implement OpenAI-compatible function calling on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/function-calling |
+| Implement OpenAI-style function calling on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/function-calling |
+| Send Databricks endpoint metrics to Datadog or New Relic | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/metrics-export-datadog-new-relic |
+| Export Azure Databricks serving metrics to monitoring tools | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/metrics-export-serving-endpoint |
 | Fine-tune and serve BERT classifiers on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-example-bert-classifier |
 | Serve embedding models for search on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-example-embeddings |
 | Deploy Hugging Face image classifiers on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/model-serving-example-image-classification |
@@ -424,14 +425,14 @@
 | Use Google Gemini API with Databricks model serving | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/query-gemini-api |
 | Call Databricks Open Responses API across providers | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/query-open-responses-models |
 | Query Databricks models with OpenAI Responses API | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/query-openai-responses |
-| Query reasoning-optimized models via Databricks APIs | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/query-reason-models |
-| Query System One models using TypeSafe API on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/query-systemone-models |
-| Query vision foundation models via Databricks Model Serving | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/query-vision-models |
+| Query reasoning-optimized models via Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/query-reason-models |
+| Query System One models via TypeSafe API | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/query-systemone-models |
+| Send vision model queries through Unity Gateway | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/query-vision-models |
 | Query custom model serving endpoints via UI, CLI, SDK, and SQL | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/score-custom-model-endpoints |
-| Send queries to Databricks foundation model endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/score-foundation-models |
+| Send requests to Databricks foundation model endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/score-foundation-models |
 | Send protobuf requests to Databricks custom model endpoints | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/send-protobuf-requests |
 | Generate structured JSON outputs with Databricks models | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/structured-outputs |
-| Integrate web search tools with Databricks MCP services | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/web-search |
+| Integrate web search via MCP on Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/model-serving/web-search |
 | Featurize data for transfer learning with pandas UDFs | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/preprocess-data/transfer-learning-tensorflow |
 | Connect Ray and Spark in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/ray/connect-spark-ray |
 | Integrate MLflow tracking with Ray workloads | https://learn.microsoft.com/en-us/azure/databricks/machine-learning/ray/ray-mlflow |
@@ -452,7 +453,6 @@
 | Log model dependencies for Databricks MLflow deployments | https://learn.microsoft.com/en-us/azure/databricks/mlflow/log-model-dependencies |
 | Configure Databricks Model Registry webhooks for integrations | https://learn.microsoft.com/en-us/azure/databricks/mlflow/model-registry-webhooks |
 | Log, load, and register MLflow models on Databricks | https://learn.microsoft.com/en-us/azure/databricks/mlflow/models |
-| Reference MLflow GenAI APIs on Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/api-reference |
 | Use MLflow code-based scorer examples | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/code-based-scorer-examples |
 | Evaluate agents with mlflow.genai.evaluate | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/concepts/eval-harness |
 | Implement MLflow custom LLM judges with make_judge() | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/eval-monitor/custom-judge/ |
@@ -473,36 +473,37 @@
 | Track prompt and app versions with MLflow lineage | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/prompt-version-mgmt/prompt-registry/track-prompts-app-versions |
 | Use MLflow prompt registry in deployed agents | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/prompt-version-mgmt/prompt-registry/use-prompts-in-deployed-apps |
 | Enable automatic MLflow tracing for GenAI frameworks | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/automatic-tracing |
-| Use MLflow Tracing with GenAI frameworks | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/ |
-| Enable MLflow tracing for AG2 multiagent runs | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/ag2 |
-| Trace Agno agents with MLflow autolog | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/agno |
-| Trace Anthropic LLM calls with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/anthropic |
-| Enable MLflow tracing for AutoGen multi-agent runs | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/autogen |
-| Trace Amazon Bedrock calls with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/bedrock |
-| Trace Claude Code sessions with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/claude-code |
-| Enable MLflow tracing for CrewAI workflows | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/crewai |
-| Trace Databricks Foundation Models via MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/databricks-foundation-models |
-| Trace DeepSeek models using MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/deepseek |
-| Trace DSPy modules with MLflow autolog | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/dspy |
-| Enable MLflow Tracing for Google Gemini on Databricks | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/gemini |
-| Enable MLflow Tracing for Groq SDK usage | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/groq |
-| Trace Haystack pipelines and components in MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/haystack |
-| Trace Instructor-based structured LLM outputs with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/instructor |
-| Integrate LangChain with MLflow Tracing | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/langchain |
-| Export Langfuse traces to Databricks via OTLP | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/langfuse |
-| Trace LangGraph workflows via MLflow LangChain integration | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/langgraph |
-| Enable MLflow auto-tracing for LiteLLM gateway | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/litellm |
-| Trace LlamaIndex engines and workflows in MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/llama_index |
-| Configure MLflow tracing for Mistral SDK calls | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/mistral |
-| Trace local Ollama LLM calls via MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/ollama |
-| Trace OpenAI model calls using MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/openai |
+| Use MLflow Tracing integrations with GenAI frameworks | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/ |
+| Enable MLflow Tracing for AG2 multi-agent workflows | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/ag2 |
+| Integrate Agno agents with MLflow Tracing | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/agno |
+| Trace Anthropic LLM calls using MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/anthropic |
+| Enable MLflow Tracing for AutoGen multi-agent runs | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/autogen |
+| Trace Amazon Bedrock LLMs with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/bedrock |
+| Trace Claude Code agents with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/claude-code |
+| Integrate CrewAI multi-agent flows with MLflow Tracing | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/crewai |
+| Trace Databricks Foundation Models using MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/databricks-foundation-models |
+| Enable MLflow tracing for DeepSeek via OpenAI SDK | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/deepseek |
+| Enable MLflow tracing for DSPy workflows | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/dspy |
+| Configure MLflow tracing for Google Gemini SDK | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/gemini |
+| Integrate Groq SDK with MLflow tracing | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/groq |
+| Trace Haystack pipelines with MLflow autologging | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/haystack |
+| Trace Instructor structured outputs with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/instructor |
+| Enable MLflow tracing for LangChain chains | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/langchain |
+| Export Langfuse OpenTelemetry traces to Databricks | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/langfuse |
+| Trace LangGraph executions via MLflow LangChain autolog | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/langgraph |
+| Configure MLflow tracing for LiteLLM gateway calls | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/litellm |
+| Enable MLflow tracing for LlamaIndex engines | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/llama_index |
+| Integrate Mistral SDK with MLflow tracing | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/mistral |
+| Trace local Ollama LLM endpoints via MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/ollama |
+| Export MLflow traces using OpenTelemetry formats | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/open-telemetry |
+| Enable MLflow tracing for OpenAI LLM invocations | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/openai |
 | Trace OpenAI Agents SDK with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/openai-agent |
 | Trace PydanticAI agents and tools with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/pydantic-ai |
-| Trace Semantic Kernel workflows using MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/semantic-kernel |
+| Integrate Semantic Kernel with MLflow tracing | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/semantic-kernel |
 | Trace Smolagents workflows with MLflow autolog | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/smolagents |
-| Enable MLflow auto-tracing for Strands agents | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/strands |
-| Trace deprecated OpenAI Swarm with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/swarm |
-| Trace txtai semantic workflows using MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/txtai |
+| Trace Strands Agents SDK with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/strands |
+| Trace deprecated OpenAI Swarm agents with MLflow | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/swarm |
+| Enable MLflow tracing for txtai embeddings and search | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/integrations/txtai |
 | Implement manual and custom MLflow tracing | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/manual-tracing |
 | Use the MLflow MCP server with agents | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/mlflow-mcp |
 | Query MLflow traces via Python SDK and SQL | https://learn.microsoft.com/en-us/azure/databricks/mlflow3/genai/tracing/observe-with-traces/query-via-sdk |
@@ -1263,11 +1264,12 @@
 | Use CSV read/write options in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/query/formats/csv |
 | Read and stream Excel files in Databricks | https://learn.microsoft.com/en-us/azure/databricks/query/formats/excel |
 | Load image files using Databricks image source | https://learn.microsoft.com/en-us/azure/databricks/query/formats/image |
-| Load MLflow experiment runs into DataFrames | https://learn.microsoft.com/en-us/azure/databricks/query/formats/mlflow-experiment |
+| Load MLflow experiment runs via DataFrameReader | https://learn.microsoft.com/en-us/azure/databricks/query/formats/mlflow-experiment |
 | Query OpenSharing shared tables with Spark DataFrames | https://learn.microsoft.com/en-us/azure/databricks/query/formats/opensharing |
 | Read and write ORC files in Databricks | https://learn.microsoft.com/en-us/azure/databricks/query/formats/orc |
 | Read and write text files in Databricks | https://learn.microsoft.com/en-us/azure/databricks/query/formats/text |
 | Use XML data with Azure Databricks and Spark | https://learn.microsoft.com/en-us/azure/databricks/query/formats/xml |
+| Use Databricks Account SCIM v2.1 API | https://learn.microsoft.com/en-us/azure/databricks/reference/scim-2-1 |
 | Manage Databricks Git folders with Terraform | https://learn.microsoft.com/en-us/azure/databricks/repos/automate-with-terraform |
 | Set up Git provider credentials for Databricks | https://learn.microsoft.com/en-us/azure/databricks/repos/get-access-tokens-from-git-provider |
 | Manage Databricks Git folders and repository operations | https://learn.microsoft.com/en-us/azure/databricks/repos/git-operations-with-repos |
@@ -1279,13 +1281,13 @@
 | Use sparklyr with Azure Databricks from R | https://learn.microsoft.com/en-us/azure/databricks/sparkr/sparklyr |
 | Map SparkR APIs to sparklyr in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sparkr/sparkr-migration |
 | Migrate to latest Databricks SQL REST API | https://learn.microsoft.com/en-us/azure/databricks/sql/dbsql-api-latest |
+| Use Databricks-specific SQL syntax and features | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/ |
 | Use BEGIN END compound blocks in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/control-flow/compound-stmt |
 | Fetch cursor rows with Databricks SQL FETCH | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/control-flow/fetch-stmt |
 | Iterate query results with Databricks SQL FOR | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/control-flow/for-stmt |
 | Control loop iterations with Databricks SQL ITERATE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/control-flow/iterate-stmt |
 | Exit loops and blocks with Databricks SQL LEAVE | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/control-flow/leave-stmt |
 | Open and use cursors with Databricks SQL OPEN | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/control-flow/open-stmt |
-| Use CACHE SELECT for Delta cache in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-cache |
 | Use DELETE FROM on Delta tables in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-delete-from |
 | Merge data into Delta tables using Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-merge-into |
 | Update rows in Delta tables with Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/delta-update |
@@ -1297,7 +1299,7 @@
 | Aggregate arrays with custom reducer in SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/aggregate |
 | Use ai_analyze_sentiment in Databricks SQL queries | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_analyze_sentiment |
 | Use ai_classify SQL function for text labeling | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_classify |
-| Apply ai_decide SQL function for scoring decisions | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_decide |
+| Use ai_decide SQL function in Azure Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_decide |
 | Detect time series anomalies with ai_detect_anomalies | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_detect_anomalies |
 | Use ai_embed for Databricks SQL embeddings | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_embed |
 | Enrich data rows using ai_enrich SQL function | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_enrich |
@@ -1306,8 +1308,8 @@
 | Forecast time series using ai_forecast function | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_forecast |
 | Invoke ai_gen SQL function for text generation | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_gen |
 | Generate text with deprecated ai_generate_text | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_generate_text |
-| Mask sensitive text entities with ai_mask | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_mask |
-| Use ai_parse_document in Databricks SQL queries | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_parse_document |
+| Apply ai_mask SQL function for text redaction | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_mask |
+| Parse documents with ai_parse_document in SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_parse_document |
 | Train and use ai_predict_class in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_predict_class |
 | Train and use ai_predict_value in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_predict_value |
 | Prepare content for RAG using ai_prep_search | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ai_prep_search |
@@ -1330,7 +1332,8 @@
 | Aggregate values into arrays with array_agg | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/array_agg |
 | Append elements to arrays with array_append | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/array_append |
 | Remove NULLs from arrays with array_compact | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/array_compact |
-| Use copy_file function in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/copy_file |
+| Use copy_file in Databricks SQL for file handling | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/copy_file |
+| Apply counter_diff window function in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/counter_diff |
 | Create files with create_file in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/create_file |
 | Use current_snapshot_version in AUTO CDC flows | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/current_snapshot_version |
 | Use data_skipping_summary in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/data_skipping_summary |
@@ -1399,7 +1402,7 @@
 | Measure string length with len in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/len |
 | Measure string length with length in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/length |
 | Compute Levenshtein distance in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/levenshtein |
-| List files with Databricks SQL list_files | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/list_files |
+| Use list_files table-valued function in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/list_files |
 | Compute natural logarithms with ln in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/ln |
 | Find substring positions with locate in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/locate |
 | Compute logarithms with custom base in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/log |
@@ -1435,7 +1438,7 @@
 | Generate row positions with posexplode in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/posexplode |
 | Apply posexplode_outer with Databricks named parameters | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/posexplode_outer |
 | Format strings with printf using Java Formatter in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/printf |
-| Use read_files TVF to ingest files in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/read_files |
+| Use read_files table function in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/read_files |
 | Ingest Kafka data using read_kafka in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/read_kafka |
 | Use read_kinesis in Databricks SQL for Kinesis streams | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/read_kinesis |
 | Use read_pubsub to stream from Google Pub/Sub | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/read_pubsub |
@@ -1582,18 +1585,19 @@
 | Get minimum Z extent of geometry with st_zmin | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/st_zmin |
 | Use streaming_batch_id in Databricks SQL streaming | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/streaming_batch_id |
 | Use table_changes for Delta Lake change data feed in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/table_changes |
+| Use time_bucket in Databricks SQL queries | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/time_bucket |
 | Convert microseconds since epoch to Databricks timestamp | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/timestamp_micros |
 | Convert milliseconds since epoch to Databricks timestamp | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/timestamp_millis |
 | Convert seconds since epoch to Databricks timestamp | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/timestamp_seconds |
 | Use Databricks SQL to_date for date casting | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/to_date |
-| Reference files with to_file in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/to_file |
+| Use to_file function in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/to_file |
 | Convert structs to Protobuf with Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/to_protobuf |
 | Cast expressions to TIME in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/to_time |
 | Cast expressions to TIMESTAMP in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/to_timestamp |
 | Use timestamp with local time zone in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/to_timestamp_ltz |
 | Use timestamp without time zone in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/to_timestamp_ntz |
 | Safely cast values with try_cast in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_cast |
-| Use try_copy_file to copy files in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_copy_file |
+| Use try_copy_file in Databricks SQL for file BLOB handling | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_copy_file |
 | Handle division safely with try_divide in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_divide |
 | Safely access array and map elements with try_element_at | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_element_at |
 | Convert IP addresses to binary with try_ip_as_binary | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_ip_as_binary |
@@ -1612,7 +1616,7 @@
 | Perform overflow-safe subtraction with try_subtract | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_subtract |
 | Cast values to BINARY safely with try_to_binary | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_to_binary |
 | Use try_to_date for safe date casting in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_to_date |
-| Use try_to_file to reference files in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_to_file |
+| Use try_to_file in Databricks SQL for file references | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_to_file |
 | Parse geographies safely with try_to_geography in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_to_geography |
 | Parse geometries safely with try_to_geometry in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_to_geometry |
 | Cast formatted strings to DECIMAL with try_to_number | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/try_to_number |
@@ -1672,7 +1676,7 @@
 | Merge arrays with zip_with in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/zip_with |
 | Compress data with zstd_compress in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/zstd_compress |
 | Decompress data with zstd_decompress in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/zstd_decompress |
-| Use FILE type functions for unstructured data in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-file-functions-quickstart |
+| Use Databricks SQL FILE functions for unstructured data | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-file-functions-quickstart |
 | Browse Databricks SQL built-in functions alphabetically | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-functions-builtin-alpha |
 | Create user-defined aggregate functions in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-functions-udf-aggregate |
 | Integrate Hive UDFs, UDAFs, and UDTFs with Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-functions-udf-hive |
@@ -1725,6 +1729,7 @@
 | Inspect query plans with EXPLAIN in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-explain |
 | Check materialized view incrementalization with EXPLAIN CREATE MATERIALIZED VIEW | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-explain-materialized-view |
 | Compose queries with SQL pipeline syntax in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-pipeline |
+| Use BIN BY for time-range binning in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-bin-by |
 | Select columns and expressions with SELECT clause in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-column-list |
 | Use Databricks SQL query hints for optimization | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-hints |
 | Perform JOIN operations in Databricks SQL queries | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-join |
@@ -1737,13 +1742,10 @@
 | Define reusable WINDOW specifications in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-named-window |
 | Use NEAREST BY clause for similarity joins in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-nearest-by |
 | Use ORDER BY in Databricks SQL queries | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-orderby |
-| Apply piped operations to Databricks SQL query results | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-pipeop |
 | Transform rows to columns with PIVOT in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-pivot |
 | Filter window function results with QUALIFY in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-qualify |
 | Sample tables with TABLESAMPLE in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-sampling |
-| Combine query results with set operators in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-setops |
 | Use SORT BY and partition ordering in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-sortby |
-| Use table references in Databricks SQL queries | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-table-reference |
 | Invoke table-valued functions in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-tvf |
 | Create inline tables with VALUES clause in Databricks SQL | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-values |
 | Configure WATERMARK clause for streaming queries in Databricks | https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/sql-ref-syntax-qry-select-watermark |
@@ -1754,13 +1756,13 @@
 | Use Python to manage Databricks standalone pipelines | https://learn.microsoft.com/en-us/azure/databricks/sql/mv-st/using-python |
 | Consume Databricks SQL alert webhook payloads | https://learn.microsoft.com/en-us/azure/databricks/sql/user/alerts/webhook-payload |
 | Build custom stateful apps with transformWithState | https://learn.microsoft.com/en-us/azure/databricks/stateful-applications/ |
-| Implement async transformWithState processing in Databricks | https://learn.microsoft.com/en-us/azure/databricks/stateful-applications/async |
+| Use async transformWithState for higher throughput | https://learn.microsoft.com/en-us/azure/databricks/stateful-applications/async |
 | Example Databricks transformWithState stateful applications | https://learn.microsoft.com/en-us/azure/databricks/stateful-applications/examples |
 | Use legacy mapGroupsWithState stateful operators | https://learn.microsoft.com/en-us/azure/databricks/stateful-applications/legacy |
 | Use Avro with Kafka and Schema Registry in Databricks | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/avro-dataframe |
 | Stream to and from Delta Lake tables with Structured Streaming | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/delta-lake |
 | Use Databricks Structured Streaming with external systems | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/examples |
-| Use foreachBatch for custom Structured Streaming sinks | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/foreach |
+| Use foreachBatch to write custom streaming sinks | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/foreach |
 | Write Structured Streaming data to Lakebase/PostgreSQL | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/lakebase |
 | Process protobuf data with Databricks Structured Streaming | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/protocol-buffers |
 | Implement Databricks real-time mode with Kafka and Lakebase | https://learn.microsoft.com/en-us/azure/databricks/structured-streaming/real-time/examples |
@@ -1782,7 +1784,6 @@
 | Connect Workday as Genie One people source | https://learn.microsoft.com/en-us/azure/databricks/unity-ontology/connect-people-source |
 | Integrate external BI knowledge sources into Unity Ontology | https://learn.microsoft.com/en-us/azure/databricks/unity-ontology/external-knowledge-sources/ |
 | Connect Power BI semantic models as Unity Ontology source | https://learn.microsoft.com/en-us/azure/databricks/unity-ontology/external-knowledge-sources/power-bi |
-| Set up Unity Search with Google, Jira, Confluence, SharePoint | https://learn.microsoft.com/en-us/azure/databricks/unity-ontology/search-index |
-| Process Azure Databricks FILE columns with UDFs | https://learn.microsoft.com/en-us/azure/databricks/unstructured/file-udfs |
+| Process FILE columns with Python/Scala/SQL UDFs | https://learn.microsoft.com/en-us/azure/databricks/unstructured/file-udfs |
 | Use Azure Databricks Files API with volumes | https://learn.microsoft.com/en-us/azure/databricks/volumes/files-api |
-| Manage Unity Catalog volume files across tools | https://learn.microsoft.com/en-us/azure/databricks/volumes/volume-files |
+| Manage and access files in Unity Catalog volumes | https://learn.microsoft.com/en-us/azure/databricks/volumes/volume-files |

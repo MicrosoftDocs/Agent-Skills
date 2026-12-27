@@ -51,9 +51,9 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 - **Unclassified**: 59
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 3
-- **Unchanged**: 226
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 230
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-operator-nexus/azure-operator-nexus.csv`
 
@@ -72,19 +72,6 @@ confusable_not_for: Not for Azure Operator Insights (use azure-operator-insights
 | *(Unclassified)* | 59 | 25.7% |
 
 ## Changes
-
-### New Pages
-
-- [Troubleshoot unresponsive Nexus Kubernetes workloads](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-kubernetes-cluster-data-plane-loss)
-
-### Updated Pages
-
-- [Storage for Nexus Kubernetes](https://learn.microsoft.com/en-us/azure/operator-nexus/concepts-storage-kubernetes)
-  - Updated: 2026-09-24T22:09:00.000Z → 2026-12-17T08:00:00.000Z
-- [Troubleshoot NAKS Cluster Node Packet Loss](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-packet-loss)
-  - Updated: 2025-09-17T16:51:00.000Z → 2026-12-17T23:03:00.000Z
-- [Troubleshoot Nexus Kubernetes Cluster pods stuck in ContainerCreating](https://learn.microsoft.com/en-us/azure/operator-nexus/troubleshoot-nexus-kubernetes-cluster-pods)
-  - Updated: 2025-09-17T16:51:00.000Z → 2026-12-17T23:03:00.000Z
 
 ## Classified Pages
 

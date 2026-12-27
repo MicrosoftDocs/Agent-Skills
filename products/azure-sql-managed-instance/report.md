@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   security: Configuring authentication, encryption, auditing, network access, backup
     immutability, and Azure Policy for securing Azure SQL Managed Instance and related
@@ -8,36 +8,34 @@ category_descriptions:
     connectivity, capacity, backups, geo-replication, security/ransomware, auth (Kerberos),
     and transaction log/memory errors.'
   configuration: 'Configuring and monitoring Azure SQL Managed Instance/Database:
-    alerts, metrics/logs, backups/restore, maintenance windows, networking/endpoints,
-    auditing, failover groups, and zone redundancy.'
+    networking, endpoints, backups/restore, maintenance windows, alerts, metrics/logs,
+    auditing, tempdb/time zone, and deployment options.'
   best-practices: Performance, HA/DR, security, ransomware resilience, monitoring,
     maintenance, and query tuning best practices for designing, operating, and troubleshooting
     Azure SQL Managed Instance.
   integrations: Client connectivity, coding patterns, data import, automation, tracing,
     and Managed Instance link/HA setup for Azure SQL MI across .NET, Java, Python,
     Node, PHP, Go, Spark, and various networks.
-  deployment: 'Deploying and scaling Managed Instance: region moves, subnet/vNet setup,
-    feature availability, resource scaling, and data migration/replication via BACPAC
-    and transactional replication.'
   limits-quotas: 'Limits, quotas, and behaviors for SQL Managed Instance: resource
     caps, memory/OLTP limits, free tier constraints, backups/retention, maintenance
     windows, operation durations, and regional feature availability.'
   decision-making: Guidance for choosing Azure SQL MI vs other options, selecting
     tiers and subnet sizes, and planning/migrating from SQL Server, Db2, Oracle, and
     configuring DR/standby/link scenarios.
+  deployment: 'Deploying and scaling Managed Instance: region moves, subnet/vNet setup,
+    feature availability, resource scaling, and data migration/replication via BACPAC
+    and transactional replication.'
 skill_description: Expert knowledge for Azure SQL Managed Instance development including
   troubleshooting, best practices, decision making, limits & quotas, security, configuration,
-  integrations & coding patterns, and deployment. Use when configuring MI networking/endpoints,
-  failover groups, geo-replication, backups/restore, or Managed Instance link, and
-  other Azure SQL Managed Instance related development tasks. Not for Azure SQL Database
-  (use azure-sql-database), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines),
-  Azure Virtual Machines (use azure-virtual-machines).
-use_when: Use when configuring MI networking/endpoints, failover groups, geo-replication,
-  backups/restore, or Managed Instance link, and other Azure SQL Managed Instance
-  related development tasks.
+  integrations & coding patterns, and deployment. Use when configuring MI networking,
+  backups/geo-replication, client connectivity, HA/DR, or migration from SQL Server,
+  and other Azure SQL Managed Instance related development tasks. Not for Azure SQL
+  Database (use azure-sql-database), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines).
+use_when: Use when configuring MI networking, backups/geo-replication, client connectivity,
+  HA/DR, or migration from SQL Server, and other Azure SQL Managed Instance related
+  development tasks.
 confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Server
-  on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Virtual Machines
-  (use azure-virtual-machines).
+  on Azure Virtual Machines (use azure-sql-virtual-machines).
 ---
 # Azure SQL Managed Instance Crawl Report
 
@@ -61,9 +59,9 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Ser
 | Type | Count | Percentage |
 |------|-------|------------|
 | best-practices | 26 | 10.2% |
-| configuration | 44 | 17.2% |
+| configuration | 46 | 18.0% |
 | decision-making | 13 | 5.1% |
-| deployment | 11 | 4.3% |
+| deployment | 9 | 3.5% |
 | integrations | 20 | 7.8% |
 | limits-quotas | 7 | 2.7% |
 | security | 51 | 19.9% |
@@ -74,10 +72,10 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Ser
 
 ### Updated Pages
 
-- [Node.js](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-nodejs?view=azuresql)
-  - Updated: 2025-06-17T22:32:00.000Z → 2026-12-08T08:00:00.000Z
-- [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql)
-  - Updated: 2026-11-02T08:00:00.000Z → 2026-12-16T23:38:00.000Z
+- [Import a database from a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import?view=azuresql)
+  - Updated: 2026-03-02T23:44:00.000Z → 2026-12-21T18:39:00.000Z
+- [Export a database to a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-export?view=azuresql)
+  - Updated: 2026-03-02T23:44:00.000Z → 2026-12-21T18:39:00.000Z
 
 ## Classified Pages
 
@@ -194,10 +192,10 @@ confusable_not_for: Not for Azure SQL Database (use azure-sql-database), SQL Ser
 | [Disaster recovery drills](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/disaster-recovery-drills?view=azuresql) | best-practices | 0.70 | Guidance for DR drills usually contains concrete, product-specific steps, recommended configurations, and gotchas for testing failover and validating applications, which qualify as best practices. |
 | [Distributed transactions with DTC](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/distributed-transaction-coordinator-dtc?view=azuresql) | integrations | 0.70 | Explains how to run distributed transactions across Managed Instance, SQL Server, and other participants; includes product-specific DTC integration patterns and constraints. |
 | [Event file walkthrough](https://learn.microsoft.com/en-us/azure/azure-sql/database/xevent-code-event-file?view=azuresql) | integrations | 0.70 | Walkthrough for Extended Events using Azure Storage as event_file target; includes Azure-specific configuration (storage account, container, credential, target options) and T-SQL/parameter details unique to this integration. |
-| [Export a database to a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-export?view=azuresql) | deployment | 0.70 | Covers exporting schema/data to BACPAC with Azure-specific storage options and tooling; relates to database deployment/migration patterns. |
+| [Export a database to a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-export?view=azuresql) | configuration | 0.70 | The page provides detailed, product-specific instructions for exporting Azure SQL Database and Managed Instance to BACPAC using multiple tools (portal, PowerShell, VS Code, SSMS) and Azure Blob/local storage. This includes concrete operational guidance and tool-specific options that go beyond generic export concepts, aligning best with configuration even though the summary snippet doesn’t expose full option tables. |
 | [Extended events](https://learn.microsoft.com/en-us/azure/azure-sql/database/xevent-db-diff-from-svr?view=azuresql) | configuration | 0.70 | Page focuses on how Extended Events behave differently in Azure SQL Database, Managed Instance, and Fabric compared to SQL Server. These are product-specific behavioral and configuration differences (which events/targets/actions are supported or not, how to configure them in this environment), which constitute expert knowledge not inferable from general training. This aligns best with configuration, as it describes concrete feature availability and usage differences rather than generic concepts. |
 | [Feature comparison](https://learn.microsoft.com/en-us/azure/azure-sql/database/features-comparison?view=azuresql) | decision-making | 0.70 | Feature comparison between Azure SQL Database and Managed Instance is product-specific decision guidance. These pages typically include detailed feature tables that help choose between services and deployment options, going beyond generic conceptual comparison. |
-| [Import a database from a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import?view=azuresql) | deployment | 0.70 | Describes importing databases from BACPAC, including storage requirements (Azure Blob standard only) and guidance on scaling tiers during import, which are deployment-time constraints and recommendations. |
+| [Import a database from a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import?view=azuresql) | configuration | 0.70 | The page goes beyond a conceptual overview and includes product-specific, step-by-step import guidance with Azure SQL Database and Managed Instance nuances (such as using standard Azure Blob storage, service tier scaling recommendations, and platform-specific options). These are concrete, implementation-focused details that are not generic knowledge, fitting best under configuration, even though the summary snippet doesn’t show full parameter tables. |
 | [Internal connectivity tests](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/connectivity-testing-overview?view=azuresql) | security | 0.70 | Describes automatic internal connectivity tests, including failed login signatures and security considerations. Likely includes product-specific security behaviors and constraints around how tests authenticate and what security implications they have, which fits the security sub-skill type. |
 | [Key differences](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/machine-learning-services-differences?view=azuresql) | decision-making | 0.70 | The page describes key functional differences between Machine Learning Services in Azure SQL Managed Instance and SQL Server Machine Learning Services. Such a comparison is used to decide which environment to use and likely includes specific feature availability and behavioral differences. This aligns with decision-making guidance (service comparison and trade-offs) rather than generic overview, and these product-specific differences qualify as expert knowledge. |
 | [LTR backup immutability](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/backup-immutability?view=azuresql) | security | 0.70 | Backup immutability and legal hold are security/compliance features. Such a page typically includes specific configuration options (immutability modes, retention behavior, lock semantics), possibly API/portal settings and constraints unique to Azure SQL Managed Instance LTR backups. These product-specific security settings qualify as expert knowledge under security. |

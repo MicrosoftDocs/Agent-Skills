@@ -51,9 +51,9 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 - **Unclassified**: 38
 
 ### Incremental Update
-- **New Pages**: 1
-- **Updated Pages**: 6
-- **Unchanged**: 152
+- **New Pages**: 0
+- **Updated Pages**: 0
+- **Unchanged**: 159
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-virtual-desktop/azure-virtual-desktop.csv`
 
@@ -73,25 +73,6 @@ confusable_not_for: Not for Azure Virtual Machines (use azure-virtual-machines),
 | *(Unclassified)* | 38 | 23.9% |
 
 ## Changes
-
-### New Pages
-
-- [Connection Reliability](https://learn.microsoft.com/en-us/azure/virtual-desktop/connection-reliability-insights)
-
-### Updated Pages
-
-- [Clipboard](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-clipboard)
-  - Updated: 2026-11-17T18:25:00.000Z → 2026-12-18T06:45:00.000Z
-- [Drives and storage](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-drives-storage)
-  - Updated: 2026-11-17T18:25:00.000Z → 2026-12-18T06:45:00.000Z
-- [Printers](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-printers)
-  - Updated: 2026-08-11T08:00:00.000Z → 2026-12-18T06:45:00.000Z
-- [USB](https://learn.microsoft.com/en-us/azure/virtual-desktop/redirection-configure-usb)
-  - Updated: 2025-06-20T03:01:00.000Z → 2026-12-18T06:45:00.000Z
-- [Fast Reconnect](https://learn.microsoft.com/en-us/azure/virtual-desktop/fast-reconnect)
-  - Updated: 2026-08-13T17:50:00.000Z → 2026-12-18T21:29:00.000Z
-- [Browser Extension](https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new-multimedia-redirection-extension)
-  - Updated: 2026-11-13T00:46:00.000Z → 2026-12-18T03:30:00.000Z
 
 ## Classified Pages
 

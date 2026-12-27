@@ -1,18 +1,18 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-27'
 category_descriptions:
   security: 'Configuring and tuning Azure WAF/Front Door security: bot/AI rules, DDoS,
     IP/geo rules, rule sets (DRS/CRS), CAPTCHA, governance, and log scrubbing for
     sensitive data protection.'
-  configuration: Configuring Azure WAF/Front Door/Application Gateway policies, rules
-    (geo, rate limit, bot, JA4, ASN), exclusions, custom responses, logging/metrics,
-    and central management via Firewall Manager.
+  configuration: Configuring Azure WAF/Front Door/Application Gateway policies and
+    rules (geo, ASN, JA4, rate limit, bot protection, exclusions, custom responses),
+    plus logging, metrics, and central management.
   integrations: 'Using WAF with other Azure services: integrating logs with Sentinel/Log
     Analytics, automating incident response, investigating events, and protecting
     APIM/Azure OpenAI via Front Door WAF.'
-  troubleshooting: Diagnosing and fixing Azure Front Door and Application Gateway
-    WAF issues, including blocked requests, misconfigured rules/policies, and common
-    error scenarios.
+  troubleshooting: Diagnosing and fixing Azure WAF issues on Front Door and Application
+    Gateway, including rule/policy misconfigurations, false positives, blocked traffic,
+    and logging/monitoring for troubleshooting.
   best-practices: Best practices for configuring and tuning Azure WAF (Front Door
     & App Gateway), reducing false positives, using geomatch, and mitigating application-layer
     DDoS attacks.
@@ -26,14 +26,14 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Web Application Firewall development
   including troubleshooting, best practices, decision making, limits & quotas, security,
   configuration, integrations & coding patterns, and deployment. Use when configuring
-  Front Door/App Gateway WAF rules, rate limits, CAPTCHA, Sentinel logging, or IaC
-  deployments, and other Azure Web Application Firewall related development tasks.
-  Not for Azure Application Gateway (use azure-application-gateway), Azure Front Door
-  (use azure-front-door), Azure Firewall (use azure-firewall), Azure DDoS Protection
-  (use azure-ddos-protection).
-use_when: Use when configuring Front Door/App Gateway WAF rules, rate limits, CAPTCHA,
-  Sentinel logging, or IaC deployments, and other Azure Web Application Firewall related
-  development tasks.
+  Front Door/App Gateway WAF rules, bot/geo controls, rate limits, Sentinel logging,
+  or APIM/OpenAI protection, and other Azure Web Application Firewall related development
+  tasks. Not for Azure Application Gateway (use azure-application-gateway), Azure
+  Front Door (use azure-front-door), Azure Firewall (use azure-firewall), Azure DDoS
+  Protection (use azure-ddos-protection).
+use_when: Use when configuring Front Door/App Gateway WAF rules, bot/geo controls,
+  rate limits, Sentinel logging, or APIM/OpenAI protection, and other Azure Web Application
+  Firewall related development tasks.
 confusable_not_for: Not for Azure Application Gateway (use azure-application-gateway),
   Azure Front Door (use azure-front-door), Azure Firewall (use azure-firewall), Azure
   DDoS Protection (use azure-ddos-protection).
@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 88
+- **Updated Pages**: 3
+- **Unchanged**: 85
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-web-application-firewall/azure-web-application-firewall.csv`
 
@@ -60,16 +60,25 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 | Type | Count | Percentage |
 |------|-------|------------|
 | best-practices | 4 | 4.5% |
-| configuration | 22 | 25.0% |
+| configuration | 23 | 26.1% |
 | decision-making | 2 | 2.3% |
 | deployment | 3 | 3.4% |
 | integrations | 6 | 6.8% |
 | limits-quotas | 2 | 2.3% |
-| security | 19 | 21.6% |
+| security | 18 | 20.5% |
 | troubleshooting | 2 | 2.3% |
 | *(Unclassified)* | 28 | 31.8% |
 
 ## Changes
+
+### Updated Pages
+
+- [FAQ](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-waf-faq)
+  - Updated: 2026-11-29T06:11:00.000Z → 2026-12-21T23:11:00.000Z
+- [Custom rules overview](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/custom-waf-rules-overview)
+  - Updated: 2026-05-01T11:12:00.000Z → 2026-12-17T08:00:00.000Z
+- [IPv6 geo-based custom rules (preview)](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/custom-rules-geo-based-ipv6)
+  - Updated: 2026-10-03T05:11:00.000Z → 2026-12-21T23:11:00.000Z
 
 ## Classified Pages
 
@@ -91,6 +100,7 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 | [Configure WAF v2 custom rule - PowerShell](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/configure-waf-custom-rules) | configuration | 0.75 | Shows PowerShell configuration of custom rules including actions, match conditions, and operators; includes concrete example (User-Agent 'evilbot') that illustrates product-specific rule syntax. |
 | [Configure exclusion lists](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-exclusion-configure) | configuration | 0.75 | Step-by-step configuration of exclusion lists for an existing endpoint, including specific fields and rule parameters; product-specific configuration guidance. |
 | [Create rate limiting rules](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/rate-limiting-configure) | configuration | 0.75 | How-to for configuring rate limit custom rules, including thresholds and actions; product-specific configuration parameters and semantics. |
+| [IPv6 geo-based custom rules (preview)](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/custom-rules-geo-based-ipv6) | configuration | 0.75 | The page focuses on enabling and using IPv6 geo-based custom rules, including a specific feature registration flag (AllowAppGwWafIpv6Geo) and dual-stack requirements. This is product-specific configuration knowledge (feature registration name, behavior of validation, and requirements for IPv6 geo matching) that an LLM would not reliably know from general training, fitting the configuration sub-skill. |
 | [Using Microsoft Sentinel with Web Application Firewall](https://learn.microsoft.com/en-us/azure/web-application-firewall/waf-sentinel) | integrations | 0.75 | Shows how to use Sentinel workbooks and Log Analytics with WAF; includes product-specific integration steps and configuration of data sources. |
 | [HTTP DDoS protection](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/http-ddos-ruleset) | security | 0.72 | Page describes Azure Front Door WAF’s HTTP DDoS ruleset behavior and configuration specifics (how it baselines traffic per client IP, bot classification, country/region handling, and automated protection model). These are product-specific security controls and behaviors that go beyond generic WAF/DDoS concepts and qualify as expert security configuration knowledge. |
 | [Secure your Azure Web Application Firewall](https://learn.microsoft.com/en-us/azure/web-application-firewall/secure-web-application-firewall) | security | 0.72 | Page focuses on securing Azure Web Application Firewall deployments with concrete, product-specific security recommendations (network security, IAM, data protection, logging, compliance, recovery). This aligns with security sub-skill guidance, and such WAF-specific hardening steps and configurations are more detailed than generic security concepts an LLM would know. |
@@ -109,8 +119,7 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 | [Exception lists](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/front-door-exceptions) | security | 0.70 | Page describes how to configure WAF exception lists in Azure Front Door, including product-specific policy behavior and exception configuration details that go beyond generic WAF concepts. |
 | [Exclusion lists](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-exclusion) | security | 0.70 | Page describes detailed, product-specific WAF exclusion configuration for Azure Front Door (e.g., which request attributes/fields can be excluded, how to tune rules for specific scenarios like Entra ID tokens). This is concrete security configuration guidance with specific setting names and behaviors that go beyond generic WAF concepts. |
 | [FAQ](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-faq) | troubleshooting | 0.70 | Azure Front Door WAF FAQ content commonly covers detailed questions about policy scopes, managed rule behavior, rate limiting specifics, and supported features. These answers provide product-specific guidance on diagnosing and resolving configuration and behavior issues (for example, why a request is blocked or how a rule applies), matching the troubleshooting sub-skill with expert, service-specific knowledge. |
-| [FAQ](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-waf-faq) | troubleshooting | 0.70 | FAQ pages for WAF on Application Gateway typically include product-specific behaviors, error/symptom explanations, and clarifications (for example, how certain rules trigger, how exclusions work, and what specific messages mean). These are organized as Q&A that map scenarios/symptoms to causes and resolutions, which fits the troubleshooting pattern more than generic overview content. |
-| [IPv6 geo-based custom rules (preview)](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/custom-rules-geo-based-ipv6) | security | 0.70 | Page describes product-specific WAF behavior for IPv6 geo-based custom rules, including preview feature registration, dual-stack requirements, and validation behavior. These are concrete, configuration-level security details (how geomatch works with IPv6, prerequisites, and behavior) that go beyond generic concepts and would not be reliably known from training data. |
+| [FAQ](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-waf-faq) | troubleshooting | 0.70 | A WAF FAQ for Application Gateway typically includes product-specific error behaviors, mode interactions (Detection vs Prevention), rule-set nuances, and concrete guidance for resolving common problems (for example, why certain requests are blocked, how exclusions affect specific rules, and how to interpret WAF logs). These symptom→cause→solution details and references to specific WAF behaviors are not generic web security knowledge and qualify as expert troubleshooting guidance. |
 | [JavaScript challenge](https://learn.microsoft.com/en-us/azure/web-application-firewall/waf-javascript-challenge) | configuration | 0.70 | Explains JS challenge feature, availability by platform/tier, and how it is configured as an action; includes product-specific settings and constraints. |
 | [Log Analytics](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/log-analytics) | integrations | 0.70 | Shows how to use Log Analytics with WAF logs, including workspace setup and queries; integration-specific patterns and query usage. |
 | [Managed rules overview](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-crs-rulegroups-rules) | security | 0.70 | Lists specific Azure-managed WAF rule sets, rule groups, and individual rules (CRS/DRS) with product-specific identifiers and configuration behavior, which are detailed security configuration references beyond generic WAF knowledge. |
@@ -140,7 +149,6 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 
 | TOC Title | Confidence | Reason |
 |-----------|------------|--------|
-| [Custom rules overview](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/custom-waf-rules-overview) | 0.40 | Overview of WAF v2 custom rules; describes capabilities and actions (block/allow/log) but not detailed rule syntax tables or numeric criteria. |
 | [Customize managed rules - Azure CLI](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-customize-waf-rules-cli) | 0.40 | CLI customization guide; tutorial-style instructions without detailed numeric limits, config matrices, or troubleshooting mappings. |
 | [Customize managed rules - Azure PowerShell](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-customize-waf-rules-powershell) | 0.40 | PowerShell customization guide; similar to portal version, focused on procedure, not exhaustive configuration parameters or limits. |
 | [Customize managed rules - Azure portal](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-customize-waf-rules-portal) | 0.40 | Portal-based customization guide; likely shows how to enable/disable rules but summary suggests tutorial-style content rather than full config reference. |
@@ -159,6 +167,7 @@ confusable_not_for: Not for Azure Application Gateway (use azure-application-gat
 | [Create WAF - Azure PowerShell](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/tutorial-restrict-web-traffic-powershell) | 0.20 | PowerShell tutorial to restrict web traffic; focuses on how-to steps, not detailed config matrices, limits, or troubleshooting mappings. |
 | [Create WAF - Azure portal](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-web-application-firewall-portal) | 0.20 | Portal tutorial for creating an Application Gateway with WAF; typical step-by-step guidance, not configuration reference or limits. |
 | [Create Web Application Firewall v2 - Terraform](https://learn.microsoft.com/en-us/azure/web-application-firewall/quickstart-web-application-firewall-terraform) | 0.20 | Terraform quickstart for WAF v2 on Application Gateway; primarily deployment example, not a comprehensive configuration or limits reference. |
+| [Custom rules overview](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/custom-waf-rules-overview) | 0.20 | Described explicitly as an overview of WAF v2 custom rules. Overviews of custom rule capabilities (block/allow/log, matching criteria, CRS augmentation) are conceptual and do not typically include detailed configuration tables, numeric thresholds, or product-specific edge-case behaviors. Without evidence of such specifics, it does not meet the bar for expert-knowledge sub-skills. |
 | [WAF insights dashboards](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/insights) | 0.20 | Similar to index 0 but for Azure Front Door. Explains how to access and use WAF Insights, focusing on monitoring and investigation concepts. Does not include specific limits/quotas, error codes, configuration parameter tables, or security role details. Content is high-level and not aligned with the expert, product-specific patterns required for the defined sub-skill types. |
 | [WAF insights dashboards](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/insights) | 0.20 | Primarily a conceptual/usage overview of WAF Insights workbook for Application Gateway. Describes tabs and how to open/use the workbook, but no specific limits, error codes, configuration parameter tables, RBAC roles, or product-specific diagnostic mappings. Lacks the detailed, numeric, or configuration-focused expert knowledge required by any sub-skill type. |
 | [Web Application Firewall on Application Gateway for Containers](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/waf-application-gateway-for-containers-overview) | 0.20 | High-level overview of WAF on Application Gateway for Containers; no specific limits, configs, rules, or error details. |

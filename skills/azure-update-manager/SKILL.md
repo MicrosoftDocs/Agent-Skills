@@ -1,9 +1,9 @@
 ---
 name: azure-update-manager
-description: Expert knowledge for Azure Update Manager development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when managing VM/Arc patching, Automanage profiles, ESU, SDK/REST automation, or RBAC-secured access, and other Azure Update Manager related development tasks. Not for Azure Automation (use azure-automation), Azure Monitor (use azure-monitor), Azure Policy (use azure-policy), Azure Resource Manager (use azure-resource-manager).
+description: Expert knowledge for Azure Update Manager development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring VM/Arc patch profiles, ESU, schedules, RBAC, or SDK/REST-based update automation, and other Azure Update Manager related development tasks. Not for Azure Automation (use azure-automation), Azure Monitor (use azure-monitor), Azure Policy (use azure-policy), Azure Resource Manager (use azure-resource-manager).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Update Manager Skill
@@ -24,7 +24,7 @@ This skill requires **network access** to fetch documentation content:
 
 | Category | Lines | Description |
 |----------|-------|-------------|
-| Troubleshooting | L36-L42 | Diagnosing and fixing onboarding, extension, and update deployment failures in Azure Update Manager and Automanage, including common error causes and resolution steps. |
+| Troubleshooting | L36-L42 | Diagnosing and fixing Automanage onboarding failures, Change Tracking extension problems, and common Azure Update Manager errors and misconfigurations. |
 | Best Practices | L43-L53 | Best practices for configuring Automanage and guest patching on Windows/Linux/Arc VMs, handling SQL Server and Ubuntu/Ubuntu Pro updates, and managing SMB over QUIC in Update Manager. |
 | Decision Making | L54-L59 | Planning patch strategies across subscriptions and guidance for migrating patch management from Configuration Manager to Azure Update Manager |
 | Limits & Quotas | L60-L67 | Limits, regions, and constraints for Update Manager: supported/unsupported workloads, Change Tracking limits, regional availability, and handling customized VM images. |
@@ -38,7 +38,7 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Troubleshoot Azure Automanage onboarding failures and errors | https://learn.microsoft.com/en-us/azure/automanage/common-errors |
 | Resolve Azure Change Tracking extension issues | https://learn.microsoft.com/en-us/azure/azure-change-tracking-inventory/extension-version-details |
-| Troubleshoot errors and issues in Azure Update Manager | https://learn.microsoft.com/en-us/azure/update-manager/troubleshoot |
+| Diagnose and resolve Azure Update Manager issues | https://learn.microsoft.com/en-us/azure/update-manager/troubleshoot |
 
 ### Best Practices
 | Topic | URL |

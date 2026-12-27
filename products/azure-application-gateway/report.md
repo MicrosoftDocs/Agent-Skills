@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   integrations: Patterns and scripts for integrating App Gateway with AKS/containers,
     MCP, vLLM, Key Vault, Istio, Prometheus/Grafana, Sentinel/Defender, header rewrites,
@@ -8,16 +8,16 @@ category_descriptions:
     (multi-team, private, inference) with Azure Application Gateway and Application
     Gateway for Containers.
   configuration: 'Configuring Application Gateway and App Gateway for Containers:
-    listeners, routing, probes, health, TLS/mTLS, header/URL rewrite, session affinity,
-    IPv4/IPv6, Private Link, monitoring, and AKS ingress.'
+    listeners, routing, probes, headers/URL rewrite, TLS/mTLS, IPv4/IPv6, Private
+    Link, monitoring, session affinity, and AKS ingress.'
   limits-quotas: Autoscaling, zone redundancy, multi-site hosting setup, and FAQs
     on Application Gateway v2 behaviors, limits, and capacity constraints
   troubleshooting: Diagnosing backend health and metrics, using diagnostic logs and
     health dashboards, and resolving common issues/errors in Azure Application Gateway
     and Application Gateway for Containers.
-  security: Configuring TLS/SSL, certificates, mTLS, JWT/OIDC auth, WAF, HSTS, private
-    access, and Key Vault integration to secure Azure Application Gateway and its
-    container/Ingress variants.
+  security: Configuring TLS/SSL, certificates, mTLS, JWT/OIDC auth, WAF, HSTS, and
+    private access controls to secure Azure Application Gateway and App Gateway for
+    Containers.
   deployment: 'Deploying and scaling Application Gateway and AGIC: portal/ARM/PowerShell
     setup, IPv6 frontends, AKS add-on enable/disable, migrations, and Helm-based upgrades.'
   best-practices: Tuning health probes, understanding probe behavior, and planning
@@ -28,17 +28,17 @@ category_descriptions:
 skill_description: Expert knowledge for Azure Application Gateway development including
   troubleshooting, best practices, decision making, architecture & design patterns,
   limits & quotas, security, configuration, integrations & coding patterns, and deployment.
-  Use when configuring App Gateway listeners/TLS, AKS ingress/AGIC, WAF/JWT auth,
-  Private Link, or autoscaling/capacity, and other Azure Application Gateway related
-  development tasks. Not for Azure Front Door (use azure-front-door), Azure Load Balancer
-  (use azure-load-balancer), Azure Virtual Network (use azure-virtual-network), Azure
-  Web Application Firewall (use azure-web-application-firewall).
-use_when: Use when configuring App Gateway listeners/TLS, AKS ingress/AGIC, WAF/JWT
-  auth, Private Link, or autoscaling/capacity, and other Azure Application Gateway
-  related development tasks.
-confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load Balancer
-  (use azure-load-balancer), Azure Virtual Network (use azure-virtual-network), Azure
-  Web Application Firewall (use azure-web-application-firewall).
+  Use when configuring App Gateway/AGIC for AKS ingress, WAF/TLS, Private Link, IPv6,
+  autoscaling, or v2 capacity, and other Azure Application Gateway related development
+  tasks. Not for Azure Load Balancer (use azure-load-balancer), Azure Front Door (use
+  azure-front-door), Azure Web Application Firewall (use azure-web-application-firewall),
+  Azure Virtual Network (use azure-virtual-network).
+use_when: Use when configuring App Gateway/AGIC for AKS ingress, WAF/TLS, Private
+  Link, IPv6, autoscaling, or v2 capacity, and other Azure Application Gateway related
+  development tasks.
+confusable_not_for: Not for Azure Load Balancer (use azure-load-balancer), Azure Front
+  Door (use azure-front-door), Azure Web Application Firewall (use azure-web-application-firewall),
+  Azure Virtual Network (use azure-virtual-network).
 ---
 # Azure Application Gateway Crawl Report
 
@@ -52,8 +52,8 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 7
-- **Unchanged**: 194
+- **Updated Pages**: 5
+- **Unchanged**: 196
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-application-gateway/azure-application-gateway.csv`
 
@@ -76,20 +76,16 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 
 ### Updated Pages
 
-- [Application Gateway for Containers](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/overview)
-  - Updated: 2026-11-03T06:10:00.000Z → 2026-11-03T08:00:00.000Z
-- [FAQ](https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-faq)
-  - Updated: 2026-12-02T12:42:00.000Z → 2026-12-16T23:17:00.000Z
-- [Azure portal](https://learn.microsoft.com/en-us/azure/application-gateway/ipv6-application-gateway-portal)
-  - Updated: 2026-08-04T08:00:00.000Z → 2026-12-17T08:00:00.000Z
-- [Azure PowerShell](https://learn.microsoft.com/en-us/azure/application-gateway/ipv6-application-gateway-powershell)
-  - Updated: 2024-03-28T22:05:00.000Z → 2026-12-18T18:13:00.000Z
-- [MCP gateway](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/mcp-gateway)
-  - Updated: 2026-11-03T06:10:00.000Z → 2026-11-03T08:00:00.000Z
-- [Frequently Asked Questions (FAQ)](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/faq)
-  - Updated: 2026-08-03T05:10:00.000Z → 2026-12-16T23:17:00.000Z
-- [Multi-team shared gateway](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-multi-team-listeners-gateway-api)
-  - Updated: 2026-11-03T06:10:00.000Z → 2026-11-03T08:00:00.000Z
+- [Deploy Application Gateway for Containers ALB Controller - Helm](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-deploy-application-gateway-for-containers-alb-controller-helm)
+  - Updated: 2026-11-25T08:00:00.000Z → 2026-12-23T08:00:00.000Z
+- [ALB Controller release notes](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/alb-controller-release-notes)
+  - Updated: 2026-11-25T08:00:00.000Z → 2026-12-23T08:00:00.000Z
+- [JWT validation](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-jwt-validation-gateway-api)
+  - Updated: 2026-11-03T06:10:00.000Z → 2026-12-21T08:00:00.000Z
+- [Private ingress](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-private-ingress-gateway-api)
+  - Updated: 2026-11-04T06:21:00.000Z → 2026-12-23T23:11:00.000Z
+- [WebSockets](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-websockets-gateway-api)
+  - Updated: 2026-02-09T06:11:00.000Z → 2026-12-23T23:11:00.000Z
 
 ## Classified Pages
 
@@ -126,7 +122,6 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Cross-Origin Resource Sharing (CORS)](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-cors-gateway-api) | configuration | 0.75 | How-to page for configuring CORS via Gateway API; likely includes specific Gateway API resource fields, allowed values, and example manifests. These are product-specific configuration parameters and patterns that qualify as expert configuration knowledge. |
 | [ECDSA and RSA certificates](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/ecdsa-rsa-certificates) | security | 0.75 | Details how to attach and use ECDSA and RSA certificates on listeners, including security-related configuration parameters. |
 | [FIPS 140 support on V2](https://learn.microsoft.com/en-us/azure/application-gateway/fips) | security | 0.75 | Explains how to run v2 SKUs in FIPS 140-approved mode and which cryptographic modules are used; product-specific security compliance configuration. |
-| [JWT validation](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-jwt-validation-gateway-api) | security | 0.75 | Shows how to require and validate JWTs using the AuthPolicy custom resource for HTTPRoute. This likely includes specific policy fields, token validation parameters, and OAuth discovery settings unique to Application Gateway for Containers, matching product-specific security configuration guidance. |
 | [Metrics](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/application-gateway-for-containers-metrics) | configuration | 0.75 | Defines AGC metric names, intervals, and meanings, and how to configure monitoring; this is detailed metric configuration reference. |
 | [Migrate from Helm deployment to AKS add-on](https://learn.microsoft.com/en-us/azure/application-gateway/ingress-controller-migration) | deployment | 0.75 | Provides a migration path between two deployment models (Helm vs AKS add-on) with concrete steps and considerations, which is product-specific deployment and upgrade guidance. |
 | [Private ingress](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/private-ingress) | architecture-patterns | 0.75 | Discusses private ingress via private frontends and Private Link, plus trade-offs when placing firewalls or CDNs; this is product-specific architecture guidance with patterns and considerations for internal-only Kubernetes workloads. |
@@ -162,6 +157,7 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Inference gateway for AI workloads](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/inference-gateway) | architecture-patterns | 0.70 | Focuses on AI inference workloads with non-standard behavior and how the inference gateway integrates with Gateway API Inference Extension and endpoint pickers; likely includes product-specific patterns and trade-offs for routing long-running, model-specific requests. |
 | [Ingress for AKS via Helm (Greenfield)](https://learn.microsoft.com/en-us/azure/application-gateway/ingress-controller-install-new) | deployment | 0.70 | Covers deploying the Application Gateway Ingress Controller in a fresh environment; typically includes Helm/manifest parameters and Azure resource relationships, which are product-specific deployment patterns. |
 | [JSON Web Token (JWT) Configuration](https://learn.microsoft.com/en-us/azure/application-gateway/json-web-token-overview) | security | 0.70 | Page describes product-specific JWT validation behavior and configuration in Application Gateway, including how tokens from Microsoft Entra ID are validated before reaching backends. This is concrete, service-specific security configuration rather than a generic JWT overview. |
+| [JWT validation](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-jwt-validation-gateway-api) | security | 0.70 | How-to article for configuring JWT validation via AuthPolicy on Application Gateway for Containers Gateway API. Likely includes product-specific CRD fields, configuration parameters, and example YAML manifests for JWT validation (issuer, audiences, header locations, etc.), which are concrete security configuration details unique to this service rather than generic JWT concepts. |
 | [Keyless TLS and Managed HSM](https://learn.microsoft.com/en-us/azure/application-gateway/keyless-tls) | configuration | 0.70 | Tutorial for configuring keyless TLS termination with Managed HSM-backed certificates is likely to include product-specific configuration steps, parameter names, and settings unique to Application Gateway and Azure Key Vault Managed HSM (for example, specific resource settings, identifiers, and configuration values), which qualifies as configuration-focused expert knowledge beyond generic TLS setup. |
 | [Listener specific SSL policy](https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-configure-listener-specific-ssl-policy) | security | 0.70 | Describes how to apply different SSL policies per listener in Application Gateway via the portal, including product-specific behavior (default vs listener-specific policy override) and configuration steps unique to this service. |
 | [Listeners](https://learn.microsoft.com/en-us/azure/application-gateway/configuration-listeners) | configuration | 0.70 | Listener configuration article describes specific listener settings (port, protocol, host, IP, HTTP/2, WebSockets, certificates). These are concrete configuration parameters and patterns unique to Application Gateway, fitting the configuration sub-skill. |
@@ -177,7 +173,6 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Mutual authentication - Template](https://learn.microsoft.com/en-us/azure/application-gateway/mutual-authentication-arm-template) | configuration | 0.70 | The page is an ARM template-based quickstart that defines specific resource properties and configuration fields for enabling mutual TLS passthrough on Azure Application Gateway using a particular API version. It includes product-specific configuration details (template schema, resource types, and property names/values) that go beyond generic knowledge and are needed to correctly configure mTLS behavior, fitting the configuration sub-skill. |
 | [Path, header, and query string based routing](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-path-header-query-string-routing-gateway-api) | configuration | 0.70 | Routing based on path, headers, and query strings will include concrete rule definitions, field names, and allowed patterns in Gateway API resources, which are product-specific configuration details. |
 | [Private Deployment](https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-private-deployment) | security | 0.70 | Focused on restricting access to Application Gateway; likely includes network isolation patterns, NSG rules, private endpoints, and possibly RBAC or specific configuration parameters for private deployment, matching security configuration guidance. |
-| [Private ingress](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-private-ingress-gateway-api) | configuration | 0.70 | Walkthrough for configuring private ingress, including private frontends, private endpoints, and validation from a VM. This likely contains specific resource names, configuration fields, and connectivity settings unique to Application Gateway for Containers, aligning with detailed configuration guidance. |
 | [Prometheus and Grafana Configuration](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/prometheus-grafana) | integrations | 0.70 | Configuration-focused integration article for sending metrics to Prometheus and visualizing in Grafana. Likely includes product-specific metric endpoints, scrape configurations, and parameter values unique to Application Gateway for Containers, fitting the integrations & coding patterns category. |
 | [Proxy buffer configuration](https://learn.microsoft.com/en-us/azure/application-gateway/proxy-buffers) | configuration | 0.70 | Explains how to configure request/response buffers on Standard v2 SKU to control packet delivery speed; includes product-specific buffer settings and behavior. |
 | [Renew certificates](https://learn.microsoft.com/en-us/azure/application-gateway/renew-certificates) | security | 0.70 | Explains renewal behavior for certificates in Key Vault vs uploaded to the gateway and notes no-downtime behavior; these are product-specific security/operational details. |
@@ -218,6 +213,7 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Multi-site hosting](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-multiple-site-hosting-ingress-api) | configuration | 0.65 | Multi-site hosting via Ingress requires concrete host/path rules and possibly annotations specific to this gateway implementation, which are expert configuration details. |
 | [Multi-team shared gateway](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-multi-team-listeners-gateway-api) | configuration | 0.65 | The article describes how to configure a multi-team shared gateway using Gateway API ListenerSet and HTTPRoute for Azure Application Gateway for Containers. This is product-specific configuration guidance that defines ownership boundaries, attachment controls, and how different namespaces interact with a centrally managed Gateway. It focuses on concrete resource types and configuration patterns rather than generic concepts, fitting the configuration sub-skill. |
 | [Private Link](https://learn.microsoft.com/en-us/azure/application-gateway/private-link) | security | 0.65 | Private Link overview for Application Gateway covers configuring private endpoints in VNets and securing backend access over private connections; this is product-specific network security and access configuration, fitting the security sub-skill. |
+| [Private ingress](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-private-ingress-gateway-api) | configuration | 0.65 | Step-by-step configuration of private ingress using Gateway API, including private frontend creation, private endpoint connectivity, and validation from a VM. This likely contains specific resource/field names, configuration parameters, and required settings for private endpoints and frontends that are unique to Application Gateway for Containers, going beyond generic networking concepts. |
 | [Request mirroring](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-request-mirroring-gateway-api) | integrations | 0.65 | How-to for configuring request mirroring via Gateway API; likely includes resource/route config fields, annotations, and parameter names specific to Application Gateway for Containers and Kubernetes Gateway API, which are product-specific integration patterns beyond generic knowledge. |
 | [Request routing rules](https://learn.microsoft.com/en-us/azure/application-gateway/configuration-request-routing-rules) | configuration | 0.65 | Describes how to configure request routing rules by binding listeners, backend settings, and backend pools. Likely includes specific rule properties, parameter names, and allowed values unique to Application Gateway, which are configuration-focused and product-specific rather than generic HTTP routing concepts. |
 | [Rewrite HTTP headers and URL](https://learn.microsoft.com/en-us/azure/application-gateway/rewrite-http-headers-url) | configuration | 0.65 | Explains rewrite feature availability limited to v2 SKU and conditional rewrite behavior; likely includes specific rule configuration parameters and conditions unique to this product. |
@@ -239,7 +235,7 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Health probe](https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-probe-overview) | best-practices | 0.60 | Health monitoring overview for probes typically includes recommended probe settings, default behaviors, and product-specific gotchas (for example how unhealthy detection works and when servers are removed/added back), which are actionable best-practice style details rather than generic theory. |
 | [Redirection](https://learn.microsoft.com/en-us/azure/application-gateway/redirect-overview) | configuration | 0.60 | Describes redirect capability between listeners and to external sites, including HTTP-to-HTTPS scenarios; involves product-specific rule configuration. |
 | [URL routing](https://learn.microsoft.com/en-us/azure/application-gateway/url-route-overview) | configuration | 0.60 | Covers UrlPathMap and PathBasedRouting rule configuration with concrete routing behavior, which is product-specific configuration knowledge. |
-| [WebSockets](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-websockets-gateway-api) | configuration | 0.60 | WebSocket usage with this gateway will involve specific annotations or configuration fields to enable/route WebSocket traffic, which are product-specific configuration details. |
+| [WebSockets](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/how-to-websockets-gateway-api) | configuration | 0.60 | Focused on enabling and using WebSocket protocol with Application Gateway for Containers. While summary is brief, such how-to content typically includes product-specific annotations, route settings, or Gateway API configuration fields required for WebSocket support, which are detailed configuration patterns not covered by generic WebSocket knowledge. |
 
 ## Unclassified Pages
 
@@ -251,6 +247,7 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Create Application Gateway for Containers - managed by ALB Controller](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-create-application-gateway-for-containers-managed-by-alb-controller) | 0.40 | Quickstart for ALB-managed deployment; mostly tutorial content, not deep reference or troubleshooting. |
 | [Server-sent events](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/server-sent-events) | 0.40 | Explains how server-sent events interact with Application Gateway for Containers; summary suggests conceptual behavior and use cases, not detailed product-specific configuration values, limits, or troubleshooting mappings. |
 | [Overview](https://learn.microsoft.com/en-us/azure/application-gateway/tcp-tls-proxy-overview) | 0.35 | Overview of TCP/TLS proxy capability; likely conceptual without detailed parameter tables or limits in the summary provided. |
+| [ALB Controller release notes](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/alb-controller-release-notes) | 0.30 | Release notes typically list version changes, fixes, and compatibility info but not structured limits, configuration matrices, or troubleshooting mappings as defined. The summary only indicates helm chart and Kubernetes version per release, without clear evidence of numeric limits, config tables, or error-resolution content. |
 | [Application Gateway Confidential Compute Overview - Preview](https://learn.microsoft.com/en-us/azure/application-gateway/confidential-compute-overview) | 0.30 | Content is an overview of Confidential Compute for Application Gateway, focusing on conceptual architecture and security model. The summary does not indicate detailed configuration parameters, limits, or specific security settings beyond high-level explanation. |
 | [Application Gateway v2](https://learn.microsoft.com/en-us/azure/application-gateway/overview-v2) | 0.30 | Overview of Application Gateway v2 and deprecation notice for v1; primarily conceptual and lifecycle information without detailed limits, configs, or troubleshooting mappings. |
 | [Create Application Gateway - PowerShell](https://learn.microsoft.com/en-us/azure/application-gateway/quick-create-powershell) | 0.30 | PowerShell quickstart for creating an Application Gateway; focuses on basic setup and testing, not on detailed configuration options, limits, troubleshooting mappings, or decision criteria. |
@@ -278,6 +275,7 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Create Application Gateway - Bicep](https://learn.microsoft.com/en-us/azure/application-gateway/quick-create-bicep) | 0.20 | Bicep quickstart for a simple gateway deployment; no configuration parameter catalog, limits, or troubleshooting guidance. |
 | [Create Application Gateway - Portal](https://learn.microsoft.com/en-us/azure/application-gateway/quick-create-portal) | 0.20 | Quickstart walkthrough for creating an Application Gateway via portal; focuses on step-by-step creation and basic configuration without detailed limits, quotas, specialized config tables, or troubleshooting error mappings. |
 | [Create Application Gateway - Terraform](https://learn.microsoft.com/en-us/azure/application-gateway/quick-create-terraform) | 0.20 | Terraform quickstart; focuses on basic deployment steps rather than exhaustive configuration or product-specific constraints. |
+| [Deploy Application Gateway for Containers ALB Controller - Helm](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-deploy-application-gateway-for-containers-alb-controller-helm) | 0.20 | Quickstart Helm deployment guide for the Application Gateway for Containers ALB Controller. It focuses on step-by-step provisioning in AKS, not on detailed configuration tables, limits, quotas, error codes, or product-specific settings with ranges/constraints. Lacks numerical limits, RBAC role tables, or decision matrices, so it doesn't meet any sub-skill expert-knowledge criteria. |
 | [Host multiple sites](https://learn.microsoft.com/en-us/azure/application-gateway/create-multiple-sites-portal) | 0.20 | Step-by-step portal tutorial for hosting multiple sites on Application Gateway; no tables of limits, specific config ranges, error codes, or product-specific gotchas beyond generic setup. |
 | [Ingress Controller add-on for AKS (Greenfield)](https://learn.microsoft.com/en-us/azure/application-gateway/tutorial-ingress-controller-add-on-new) | 0.20 | Tutorial-style walkthrough for enabling AGIC on a new AKS cluster and deploying a sample app. It focuses on step-by-step commands rather than configuration reference tables, limits, error-code mappings, or decision matrices. No product-specific limits, quotas, RBAC role catalogs, or detailed config parameter tables are indicated, so it doesn't meet the expert-knowledge criteria for any sub-skill type. |
 | [Keyless TLS and Managed HSM](https://learn.microsoft.com/en-us/azure/application-gateway/keyless-tls-overview) | 0.20 | Page is an overview of keyless TLS concepts for Application Gateway and Managed HSM; the summary indicates conceptual explanation without specific limits, configuration parameter tables, error codes, or detailed security role/permission mappings. |
@@ -294,10 +292,8 @@ confusable_not_for: Not for Azure Front Door (use azure-front-door), Azure Load 
 | [Autoscaling and zone redundant](https://learn.microsoft.com/en-us/azure/application-gateway/tutorial-autoscale-ps) | 0.10 | Autoscale and zone-redundant tutorial; mostly procedural creation steps, not a limits table, decision matrix, or detailed config reference. |
 | [Azure CLI](https://learn.microsoft.com/en-us/azure/application-gateway/tutorial-manage-web-traffic-cli) | 0.10 | CLI tutorial mirroring the PowerShell version; focuses on creation steps, not expert-level configuration or troubleshooting content. |
 | [Azure PowerShell](https://learn.microsoft.com/en-us/azure/application-gateway/tutorial-manage-web-traffic-powershell) | 0.10 | PowerShell tutorial to create gateway and VM scale set; generic provisioning steps without detailed limits, security roles, or config matrices. |
-| [Deploy Application Gateway for Containers ALB Controller - Helm](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/quickstart-deploy-application-gateway-for-containers-alb-controller-helm) | 0.10 | Quickstart for deploying the ALB Controller via Helm is a step-by-step tutorial, not a catalog of configuration options, limits, or troubleshooting mappings. It doesn’t emphasize product-specific parameters, constraints, or error handling beyond generic deployment steps. |
 | [Ingress for AKS](https://learn.microsoft.com/en-us/azure/application-gateway/ingress-controller-overview) | 0.10 | Conceptual overview of Application Gateway Ingress Controller; describes what it is and how it works at a high level without numeric limits, decision matrices, configuration parameter tables, or troubleshooting mappings. |
 | [Redirect web traffic](https://learn.microsoft.com/en-us/azure/application-gateway/tutorial-url-redirect-cli) | 0.10 | CLI tutorial for URL path-based redirection; focuses on example commands, not on exhaustive configuration options or error mappings. |
 | [Support and troubleshooting for Application Gateway](https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-support-help) | 0.10 | Support/help options page; no technical limits, configuration parameters, error codes, or product-specific patterns. Primarily guidance on where to get help. |
-| [ALB Controller release notes](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/alb-controller-release-notes) | - | Release notes typically list version changes, fixes, and compatibility information but not structured limits, configuration matrices, error-code troubleshooting, or decision guidance as defined by the sub-skill types. The summary indicates version and Helm/Kubernetes support info, but without detailed tables of limits, config parameters, or troubleshooting mappings. |
 | [MCP gateway](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/mcp-gateway) | - | From the summary, this appears to be a conceptual overview of using Application Gateway for Containers as an MCP gateway and what MCP is. There’s no evidence of specific limits, configuration tables, error codes, or detailed settings/parameters; likely high-level integration/overview content rather than expert, product-specific reference details. |
 | [TLS policy](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/tls-policy) | - | The summary indicates a high-level TLS policy overview with mention of predefined policies, but no specific cipher suite lists, protocol version matrices, or configuration parameters are shown. Without detailed policy definitions or settings, it doesn't meet the expert-knowledge criteria for security or configuration. |

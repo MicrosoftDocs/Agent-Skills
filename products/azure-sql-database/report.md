@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   security: 'Securing Azure SQL: auth (Entra, MFA, managed identities), network/firewall,
     auditing & threat detection, TDE & Key Vault CMK, backup immutability, compliance,
@@ -10,9 +10,9 @@ category_descriptions:
   troubleshooting: 'Diagnosing and fixing Azure SQL issues: performance (CPU, memory,
     deadlocks, blocking), capacity/log, import/export, connectivity, geo-replication,
     Data Sync, Elastic Scale, and security attacks.'
-  configuration: 'Configuring Azure SQL behavior: monitoring, backups, security (encryption,
-    TLS, audit), scaling, geo-replication/failover, maintenance windows, elastic jobs/pools,
-    and CLI/PowerShell setup tasks.'
+  configuration: 'Configuring Azure SQL databases and pools: monitoring, backups,
+    replication/failover, scaling, security/encryption, alerts, maintenance windows,
+    Data Sync, and CLI/PowerShell setup tasks.'
   best-practices: 'Operational guidance for Azure SQL: monitoring, performance, HA/DR,
     maintenance, security and ransomware protection, connectivity, read replicas,
     Data Sync, and T‑SQL adaptation.'
@@ -30,14 +30,14 @@ category_descriptions:
 skill_description: Expert knowledge for Azure SQL Database development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
   security, configuration, integrations & coding patterns, and deployment. Use when
-  using Hyperscale, geo‑replication/DR, elastic pools/sharding, serverless tiers,
-  or CI/CD/Terraform deployments, and other Azure SQL Database related development
-  tasks. Not for Azure SQL Managed Instance (use azure-sql-managed-instance), SQL
-  Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos
-  DB (use azure-cosmos-db), Azure Data Factory (use azure-data-factory).
-use_when: Use when using Hyperscale, geo‑replication/DR, elastic pools/sharding, serverless
-  tiers, or CI/CD/Terraform deployments, and other Azure SQL Database related development
-  tasks.
+  using Hyperscale, geo-replication/Data Sync, managed identities, serverless/vCore
+  tiers, or CI/CD/Terraform, and other Azure SQL Database related development tasks.
+  Not for Azure SQL Managed Instance (use azure-sql-managed-instance), SQL Server
+  on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos DB (use
+  azure-cosmos-db), Azure Data Factory (use azure-data-factory).
+use_when: Use when using Hyperscale, geo-replication/Data Sync, managed identities,
+  serverless/vCore tiers, or CI/CD/Terraform, and other Azure SQL Database related
+  development tasks.
 confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-instance),
   SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos
   DB (use azure-cosmos-db), Azure Data Factory (use azure-data-factory).
@@ -49,13 +49,13 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 - **Total Pages**: 385
 - **Fetched**: 385
 - **Fetch Failed**: 0
-- **Classified**: 260
-- **Unclassified**: 125
+- **Classified**: 262
+- **Unclassified**: 123
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 3
-- **Unchanged**: 382
+- **Updated Pages**: 2
+- **Unchanged**: 383
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-sql-database/azure-sql-database.csv`
 
@@ -65,25 +65,23 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 |------|-------|------------|
 | architecture-patterns | 12 | 3.1% |
 | best-practices | 21 | 5.5% |
-| configuration | 69 | 17.9% |
+| configuration | 71 | 18.4% |
 | decision-making | 23 | 6.0% |
 | deployment | 9 | 2.3% |
 | integrations | 26 | 6.8% |
 | limits-quotas | 13 | 3.4% |
 | security | 65 | 16.9% |
 | troubleshooting | 22 | 5.7% |
-| *(Unclassified)* | 125 | 32.5% |
+| *(Unclassified)* | 123 | 31.9% |
 
 ## Changes
 
 ### Updated Pages
 
-- [Node.js](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-nodejs?view=azuresql)
-  - Updated: 2025-06-17T22:32:00.000Z → 2026-12-08T08:00:00.000Z
-- [Migrate a Node.js application](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-passwordless-migration-nodejs?view=azuresql)
-  - Updated: 2025-08-06T17:40:00.000Z → 2026-12-08T08:00:00.000Z
-- [Azure SQL Managed Instance](https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/region-availability?view=azuresql)
-  - Updated: 2026-11-02T08:00:00.000Z → 2026-12-16T23:38:00.000Z
+- [Import a database from a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import?view=azuresql)
+  - Updated: 2026-03-02T23:44:00.000Z → 2026-12-21T18:39:00.000Z
+- [Export a database to a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-export?view=azuresql)
+  - Updated: 2026-03-02T23:44:00.000Z → 2026-12-21T18:39:00.000Z
 
 ## Classified Pages
 
@@ -226,11 +224,13 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 | [Elastic tools FAQ](https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-scale-faq?view=azuresql) | troubleshooting | 0.70 | FAQ content for Elastic Scale typically includes product-specific behaviors, limitations, and resolutions for common issues (for example, sharding behaviors, split/merge constraints, and operational caveats). These are organized around specific questions and answers that map symptoms or scenarios to causes and guidance, which aligns best with troubleshooting. While it may also touch on limits and best practices, the FAQ format is primarily about resolving or understanding concrete, product-specific problems. |
 | [Enable performance monitoring (preview)](https://learn.microsoft.com/en-us/azure/azure-sql/database/enable-performance-monitoring-sql-database?view=azuresql) | configuration | 0.70 | Page describes how to enable, verify, and disable a specific Azure SQL Database performance monitoring feature and how to query its collected data. This typically includes product-specific configuration steps, options, and possibly DMV/table names and query patterns that go beyond generic knowledge, fitting the configuration sub-skill. |
 | [Enable zone redundancy](https://learn.microsoft.com/en-us/azure/azure-sql/database/enable-zone-redundancy?view=azuresql) | configuration | 0.70 | Describes enabling zone redundancy with Azure SQL–specific settings and constraints, including how databases and pools are replicated across zones. |
+| [Export a database to a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-export?view=azuresql) | configuration | 0.70 | The page provides detailed, product-specific instructions for exporting Azure SQL Database and Managed Instance to BACPAC using multiple tools (portal, PowerShell, VS Code, SSMS) and Azure Blob/local storage. This includes concrete operational guidance and tool-specific options that go beyond generic export concepts, aligning best with configuration even though the summary snippet doesn’t expose full option tables. |
 | [Extended events](https://learn.microsoft.com/en-us/azure/azure-sql/database/xevent-db-diff-from-svr?view=azuresql) | configuration | 0.70 | Page focuses on how Extended Events behave differently in Azure SQL Database, Managed Instance, and Fabric compared to SQL Server. These are product-specific behavioral and configuration differences (which events/targets/actions are supported or not, how to configure them in this environment), which constitute expert knowledge not inferable from general training. This aligns best with configuration, as it describes concrete feature availability and usage differences rather than generic concepts. |
 | [Feature comparison](https://learn.microsoft.com/en-us/azure/azure-sql/database/features-comparison?view=azuresql) | decision-making | 0.70 | Feature comparison between Azure SQL Database and Managed Instance is product-specific decision guidance. These pages typically include detailed feature tables that help choose between services and deployment options, going beyond generic conceptual comparison. |
 | [Fix shard map problems](https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-database-recovery-manager?view=azuresql) | troubleshooting | 0.70 | Explicitly about detecting and correcting inconsistencies between global and local shard maps; this is a symptom→diagnosis→repair flow specific to Elastic Scale. |
 | [Frequently asked questions](https://learn.microsoft.com/en-us/azure/azure-sql/database/free-tier-faq?view=azuresql) | limits-quotas | 0.70 | A free tier FAQ typically documents exact allowances, constraints, and non-obvious behaviors (such as max number of free databases, compute quotas, what happens when limits are exceeded, and irreversibility of certain changes). These are specific limits/quotas and edge-case behaviors that qualify as expert knowledge. |
 | [Hyperscale architecture](https://learn.microsoft.com/en-us/azure/azure-sql/database/hyperscale-architecture?view=azuresql) | architecture-patterns | 0.70 | Details the specific distributed architecture of Hyperscale (separate storage/compute, read scale-out, backup/restore behavior), which is a product-specific architectural pattern not generally known; focuses on how this pattern supports scaling and performance. |
+| [Import a database from a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import?view=azuresql) | configuration | 0.70 | The page goes beyond a conceptual overview and includes product-specific, step-by-step import guidance with Azure SQL Database and Managed Instance nuances (such as using standard Azure Blob storage, service tier scaling recommendations, and platform-specific options). These are concrete, implementation-focused details that are not generic knowledge, fitting best under configuration, even though the summary snippet doesn’t show full parameter tables. |
 | [Import from BACPAC](https://learn.microsoft.com/en-us/azure/azure-sql/database/scripts/import-from-bacpac-powershell?view=azuresql) | integrations | 0.70 | Includes specific PowerShell cmdlets and configuration parameters for importing BACPAC files into Azure SQL, which are product-specific integration patterns. |
 | [Import or export database with managed identity authentication](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import-export-managed-identity?view=azuresql) | security | 0.70 | Shows how to configure managed identity authentication for BACPAC import/export, including identity assignments and access control settings. |
 | [Job automation overview](https://learn.microsoft.com/en-us/azure/azure-sql/database/job-automation-overview?view=azuresql) | decision-making | 0.70 | Summarizes job automation technologies (elastic jobs, SQL Agent, etc.) across platforms, helping decide which to use in which scenario with product-specific criteria. |
@@ -467,9 +467,7 @@ confusable_not_for: Not for Azure SQL Managed Instance (use azure-sql-managed-in
 | [Enable Microsoft Entra-only authentication](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-azure-ad-only-authentication-tutorial?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
 | [Enforce Microsoft Entra-only authentication using Azure Policy](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-azure-ad-only-authentication-policy-how-to?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
 | [Event file walkthrough](https://learn.microsoft.com/en-us/azure/azure-sql/database/xevent-code-event-file?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
-| [Export a database to a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-export?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
 | [Identify query performance issues](https://learn.microsoft.com/en-us/azure/azure-sql/identify-query-performance-issues?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
-| [Import a database from a BACPAC file](https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
 | [Load data with BCP](https://learn.microsoft.com/en-us/azure/azure-sql/load-from-csv-with-bcp?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
 | [Log diagnostic telemetry](https://learn.microsoft.com/en-us/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |
 | [PHP](https://learn.microsoft.com/en-us/azure/azure-sql/database/connect-query-php?view=azuresql) | - | Parse error: Expecting value: line 12 column 13 (char 351) |

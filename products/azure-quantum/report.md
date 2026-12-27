@@ -1,20 +1,19 @@
 ---
-generated_at: '2026-12-15'
+generated_at: '2026-12-27'
 category_descriptions:
   limits-quotas: Managing Azure Quantum API lifecycles, usage quotas, session limits/timeouts,
     and Rigetti hardware target constraints and capacity.
   troubleshooting: 'Troubleshooting Azure Quantum provider issues: diagnosing job
     failures and support/escalation policies and limits for IonQ, Quantinuum, and
     Rigetti hardware on Azure Quantum.'
-  security: 'Managing secure access to Azure Quantum workspaces: RBAC roles, bulk
-    assignment, authentication (managed identity/service principals), access keys,
-    resource locks, and workspace/storage isolation.'
+  security: 'Securing Azure Quantum workspaces: authentication (keys, RBAC, managed
+    identity, service principals), access role configuration, bulk assignment, locks,
+    and workspace/storage isolation.'
   best-practices: Debugging and testing Q# and OpenQASM programs in VS Code and QDK,
     including setting breakpoints, inspecting state, writing unit tests, and validating
     quantum algorithms.
-  integrations: Patterns for coding, integrating, and simulating quantum programs
-    with QDK/Python/OpenQASM, including QIR jobs, noise/error models, QEC, Stim, and
-    resource estimation.
+  integrations: Coding patterns for QDK/QIR/OpenQASM, Python/Q# integration, job submission,
+    circuit/noise modeling, and quantum error correction/resource estimation workflows.
   configuration: Configuring Azure Quantum workspaces, QDK tools (VS Code, Python,
     chemistry, error correction, simulators, visualizers), hardware/architecture models,
     resource estimation, and Q# syntax.
@@ -25,17 +24,16 @@ category_descriptions:
     when to offload tasks to quantum hardware.
 skill_description: Expert knowledge for Azure Quantum development including troubleshooting,
   best practices, decision making, architecture & design patterns, limits & quotas,
-  security, configuration, and integrations & coding patterns. Use when using Azure
-  Quantum workspaces, QDK/Q#, OpenQASM/QIR jobs, IonQ/Quantinuum/Rigetti targets,
-  or hybrid workflows, and other Azure Quantum related development tasks. Not for
-  Azure HDInsight (use azure-hdinsight), Azure Databricks (use azure-databricks),
-  Azure Synapse Analytics (use azure-synapse-analytics), Azure Machine Learning (use
-  azure-machine-learning).
-use_when: Use when using Azure Quantum workspaces, QDK/Q#, OpenQASM/QIR jobs, IonQ/Quantinuum/Rigetti
+  security, configuration, and integrations & coding patterns. Use when using QDK/QIR
+  APIs, Q# in VS Code, OpenQASM jobs, Rigetti/IonQ/Quantinuum targets, or hybrid workflows,
+  and other Azure Quantum related development tasks. Not for Azure HDInsight (use
+  azure-hdinsight), Azure Databricks (use azure-databricks), Azure Machine Learning
+  (use azure-machine-learning), Azure Synapse Analytics (use azure-synapse-analytics).
+use_when: Use when using QDK/QIR APIs, Q# in VS Code, OpenQASM jobs, Rigetti/IonQ/Quantinuum
   targets, or hybrid workflows, and other Azure Quantum related development tasks.
 confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databricks
-  (use azure-databricks), Azure Synapse Analytics (use azure-synapse-analytics), Azure
-  Machine Learning (use azure-machine-learning).
+  (use azure-databricks), Azure Machine Learning (use azure-machine-learning), Azure
+  Synapse Analytics (use azure-synapse-analytics).
 ---
 # Azure Quantum Crawl Report
 
@@ -49,8 +47,8 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 0
-- **Unchanged**: 150
+- **Updated Pages**: 4
+- **Unchanged**: 146
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-quantum/azure-quantum.csv`
 
@@ -70,16 +68,27 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 
 ## Changes
 
+### Updated Pages
+
+- [OpenQASM in the QDK](https://learn.microsoft.com/en-us/azure/quantum/qdk-openqasm-integration)
+  - Updated: 2026-06-22T08:00:00.000Z → 2026-12-22T23:04:00.000Z
+- [Connect to your Azure Quantum workspace](https://learn.microsoft.com/en-us/azure/quantum/how-to-connect-workspace)
+  - Updated: 2026-11-06T01:04:00.000Z → 2026-12-22T23:04:00.000Z
+- [Share access to your Azure Quantum workspace](https://learn.microsoft.com/en-us/azure/quantum/how-to-share-access-quantum-workspace)
+  - Updated: 2025-01-07T23:18:00.000Z → 2026-12-22T23:04:00.000Z
+- [Authenticate using Access Keys](https://learn.microsoft.com/en-us/azure/quantum/security-manage-access-keys)
+  - Updated: 2025-12-24T22:34:00.000Z → 2026-12-22T23:04:00.000Z
+
 ## Classified Pages
 
 | TOC Title | Type | Confidence | Reason |
 |-----------|------|------------|--------|
-| [Authenticate using Access Keys](https://learn.microsoft.com/en-us/azure/quantum/security-manage-access-keys) | security | 0.90 | Covers enabling, disabling, regenerating access keys and connection strings; includes security recommendations and key usage patterns specific to Azure Quantum. |
 | [Azure Quantum quotas](https://learn.microsoft.com/en-us/azure/quantum/azure-quantum-quotas) | limits-quotas | 0.90 | A quotas FAQ for a specific service is very likely to list concrete numeric limits (for example, job counts, shot limits, provider-specific caps) and how to request increases, which are product-specific values not inferable from general training data. |
-| [Share access to your Azure Quantum workspace](https://learn.microsoft.com/en-us/azure/quantum/how-to-share-access-quantum-workspace) | security | 0.85 | Explicitly discusses assigning roles like Contributor and Quantum Workspace Data Contributor with differing permissions, which are product-specific security details. |
+| [Authenticate using Access Keys](https://learn.microsoft.com/en-us/azure/quantum/security-manage-access-keys) | security | 0.85 | Describes Azure Quantum–specific authentication via access keys, including primary/secondary keys and workspace-identifying fields in connection strings (subscription ID, resource group, workspace name), which are product-specific security configuration details. |
 | [Azure Quantum workspace and storage security boundaries](https://learn.microsoft.com/en-us/azure/quantum/security-workspace-storage-boundaries) | security | 0.82 | Explains how workspace access applies to associated storage accounts, including product-specific constraints (for example, no per-job ACLs) and security boundary behavior, which are detailed security semantics unique to Azure Quantum. |
 | [Authenticate using a managed identity](https://learn.microsoft.com/en-us/azure/quantum/optimization-authenticate-managed-identity) | security | 0.80 | Describes configuring managed identities for Azure Quantum job submission; includes product-specific authentication scopes and configuration steps. |
 | [Authenticate using a service principal](https://learn.microsoft.com/en-us/azure/quantum/optimization-authenticate-service-principal) | security | 0.80 | Details how to configure service principal authentication for Azure Quantum; includes specific Azure AD app and permission settings relevant to this service. |
+| [Share access to your Azure Quantum workspace](https://learn.microsoft.com/en-us/azure/quantum/how-to-share-access-quantum-workspace) | security | 0.80 | Provides concrete, product-specific RBAC role names (Contributor, Quantum Workspace Data Contributor, etc.) and their permission scopes for Azure Quantum workspaces, which are security configuration details unique to this service. |
 | [Troubleshooting Azure Quantum](https://learn.microsoft.com/en-us/azure/quantum/azure-quantum-common-issues) | troubleshooting | 0.80 | Explicitly described as troubleshooting guidance for Azure Quantum; such pages typically map specific connection/job symptoms and service-specific errors to causes and resolutions, which qualifies as expert troubleshooting knowledge. |
 | [Manage the access to your Azure Quantum workspace](https://learn.microsoft.com/en-us/azure/quantum/manage-workspace-access) | security | 0.78 | Page is focused on managing access to Azure Quantum workspaces and likely lists specific Azure RBAC roles, security principal types, and their scopes/permissions, which are product-specific security configuration details. |
 | [Build error correction models](https://learn.microsoft.com/en-us/azure/quantum/qre-build-error-correction-models) | configuration | 0.75 | Details how to build QEC code and magic state factory models and construct ISA queries for the resource estimator. This involves specific model parameters and query configuration unique to the product, matching configuration of estimator behavior. |
@@ -93,7 +102,7 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | [Build noise models for neutral atom device simulations](https://learn.microsoft.com/en-us/azure/quantum/neutral-atom-noise-models) | integrations | 0.70 | Uses the NoiseConfig class to build neutral atom noise models; this implies specific API members, parameters, and usage patterns, fitting integrations & coding patterns. |
 | [Build noise models for simulations](https://learn.microsoft.com/en-us/azure/quantum/qdk-simulator-noise-models) | integrations | 0.70 | Describes using the NoiseConfig API to build custom noise models; this implies API parameters, structures, and usage patterns that are product-specific coding/integration details. |
 | [Build supported application models](https://learn.microsoft.com/en-us/azure/quantum/qre-supported-applications) | integrations | 0.70 | Explains how to import programs from multiple quantum programming frameworks into the Microsoft Quantum resource estimator and create application models. This is a product-specific integration pattern (framework-to-estimator) likely including concrete API usage and parameters unique to the estimator. |
-| [Connect to your Azure Quantum workspace](https://learn.microsoft.com/en-us/azure/quantum/how-to-connect-workspace) | security | 0.70 | Contains product-specific RBAC role names (Quantum Workspace Data Reader, Quantum Workspace Data Contributor) and a dated requirement for viewing job results and submitting jobs. This is concrete, service-specific security configuration guidance that an LLM is unlikely to know from training. |
+| [Connect to your Azure Quantum workspace](https://learn.microsoft.com/en-us/azure/quantum/how-to-connect-workspace) | security | 0.70 | Contains product-specific authentication and role requirements (Quantum Workspace Data Reader/Contributor) with a dated enforcement change that affects how to securely connect and submit jobs; these RBAC details are unique to Azure Quantum and not generic knowledge. |
 | [Debug quantum programs](https://learn.microsoft.com/en-us/azure/quantum/debug-quantum-code) | best-practices | 0.70 | Describes how to debug quantum programs with the QDK in VS Code, including use of QDK dump functions and Python helpers. This is product-specific debugging guidance with concrete operations and patterns, fitting best-practices for troubleshooting quantum state and execution behavior. |
 | [Develop and validate a QEC protocol](https://learn.microsoft.com/en-us/azure/quantum/develop-validate-qec-protocol) | integrations | 0.70 | The article walks through defining codes, building qodecs, auditing declarations, and analyzing gadget faults using specific APIs and data structures. These are concrete coding and integration patterns with QDK’s error-correction stack, including specialized examples like the [[4,2,2]] C4 code. |
 | [How to use Q# callables in Python](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-qsharp-callables-python) | integrations | 0.70 | The article explains how to pass Q# functions, operations, and closures between Q# and Python, and use them with QDK simulation, compilation, and circuit APIs. This is a product-specific integration pattern with concrete callable usage, argument passing, and API behavior that goes beyond generic language interop knowledge. |
@@ -103,6 +112,7 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | [IonQ provider and targets](https://learn.microsoft.com/en-us/azure/quantum/provider-ionq) | configuration | 0.70 | Technical details of IonQ provider and targets; likely includes target IDs, supported operations, and constraints specific to IonQ integration. |
 | [Manage sessions](https://learn.microsoft.com/en-us/azure/quantum/how-to-work-with-sessions) | limits-quotas | 0.70 | Article focuses on managing sessions, job failure policies, and avoiding session timeouts; this typically includes concrete timeout durations, failure policy behaviors, and possibly maximum session lifetimes, which are numeric, product-specific limits not generally known from training. |
 | [Noise models for multi-qubit gates](https://learn.microsoft.com/en-us/azure/quantum/qdk-multi-qubit-noise-models) | integrations | 0.70 | Focuses on flexible noise models for multi-qubit gates; likely details API usage, parameterization, and patterns for modeling correlated errors, which are specific integration/coding patterns. |
+| [OpenQASM in the QDK](https://learn.microsoft.com/en-us/azure/quantum/qdk-openqasm-integration) | integrations | 0.70 | The page describes product-specific integration details between OpenQASM, the Microsoft Quantum Development Kit, and Azure Quantum, including how Q# and OpenQASM callables are passed as Python objects and compiled. These are concrete, tool-specific coding and integration patterns rather than generic concepts. |
 | [Protect Azure Quantum with resource locks](https://learn.microsoft.com/en-us/azure/quantum/how-to-set-resource-locks) | security | 0.70 | Shows how to apply ARM resource locks to workspaces and storage; product-specific security hardening guidance with concrete lock types and scenarios. |
 | [QDK Python modules and extras](https://learn.microsoft.com/en-us/azure/quantum/qdk-python-package-reference) | configuration | 0.70 | Reference-style page describing which QDK Python modules are included in the base package and which optional extras are required for specific features and Azure Quantum integrations. This is product-specific configuration knowledge (extras names, how they combine) that goes beyond generic Python packaging concepts. |
 | [Rigetti provider and targets](https://learn.microsoft.com/en-us/azure/quantum/provider-rigetti) | limits-quotas | 0.70 | Provider technical details pages for specific quantum hardware typically list device-specific characteristics such as qubit counts, connectivity, gate times, sampling rates, and other numeric constraints that function as practical limits/quotas for jobs and circuits. These are expert, provider-specific values not inferable from general training data. |
@@ -116,7 +126,6 @@ confusable_not_for: Not for Azure HDInsight (use azure-hdinsight), Azure Databri
 | [How to use the molecule visualizer](https://learn.microsoft.com/en-us/azure/quantum/how-to-use-molecule-visualizer) | configuration | 0.65 | Explains how to use the molecule visualizer in Jupyter with QDK/Chemistry. Likely includes specific options, parameters, and usage patterns for visualizing molecular structures and orbitals, which are product-specific configuration/usage details. |
 | [Job submission overview](https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs) | decision-making | 0.65 | Described as comparing available options for submitting jobs (VS Code vs Python). This suggests guidance on when to use each submission method and trade-offs between interactive and programmatic workflows, which fits decision-making for technology/approach selection. |
 | [Migrate your Azure Quantum job data](https://learn.microsoft.com/en-us/azure/quantum/migration-guide) | decision-making | 0.65 | The migration guide explains how to move an Azure Quantum workspace to a new region and explicitly differentiates behavior based on managed vs unmanaged storage, including what data is preserved (job input/output) and what is lost (job history visibility). This is migration-focused decision guidance with product-specific consequences and constraints, which aligns with the decision-making sub-skill. |
-| [OpenQASM in the QDK](https://learn.microsoft.com/en-us/azure/quantum/qdk-openqasm-integration) | integrations | 0.65 | Page describes product-specific integration of OpenQASM with the Microsoft Quantum Development Kit and Azure Quantum, including environment-specific behavior (VS Code extension vs Python library), how Q# and OpenQASM callables are passed as Python objects, and QDK-specific compilation/execution details. These are concrete integration patterns and capabilities unique to this product rather than generic tutorial content. |
 | [QDK language support overview](https://learn.microsoft.com/en-us/azure/quantum/qdk-language-support-overview) | decision-making | 0.65 | Explains which quantum programming languages, frameworks, and circuit formats are supported in VS Code and the QDK Python package. Likely includes product-specific support matrices and guidance on which combinations to use, which is specialized decision-making information for QDK workflows. |
 | [Stim support for quantum error correction](https://learn.microsoft.com/en-us/azure/quantum/qdk-stim-overview) | integrations | 0.65 | A page on Stim support in the QDK will typically describe how to compile and simulate Stim circuits, including specific configuration parameters, supported gate sets, options for loss/post-selection, and how to invoke these via QDK APIs. These are concrete integration patterns and API-level details unique to this product. |
 | [Submit a job with the QDK extension for VS Code](https://learn.microsoft.com/en-us/azure/quantum/how-to-submit-jobs-vscode) | configuration | 0.65 | Submitting jobs via the VS Code QDK extension typically requires product-specific configuration: connecting to an Azure Quantum workspace, selecting provider targets, and possibly setting parameters unique to Azure Quantum. These are concrete configuration patterns (targets, workspace settings) rather than generic IDE usage, fitting the configuration sub-skill. |

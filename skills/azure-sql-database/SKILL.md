@@ -1,9 +1,9 @@
 ---
 name: azure-sql-database
-description: Expert knowledge for Azure SQL Database development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Hyperscale, geo‑replication/DR, elastic pools/sharding, serverless tiers, or CI/CD/Terraform deployments, and other Azure SQL Database related development tasks. Not for Azure SQL Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos DB (use azure-cosmos-db), Azure Data Factory (use azure-data-factory).
+description: Expert knowledge for Azure SQL Database development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Hyperscale, geo-replication/Data Sync, managed identities, serverless/vCore tiers, or CI/CD/Terraform, and other Azure SQL Database related development tasks. Not for Azure SQL Managed Instance (use azure-sql-managed-instance), SQL Server on Azure Virtual Machines (use azure-sql-virtual-machines), Azure Cosmos DB (use azure-cosmos-db), Azure Data Factory (use azure-data-factory).
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure SQL Database Skill
@@ -30,9 +30,9 @@ This skill requires **network access** to fetch documentation content:
 | Architecture & Design Patterns | L115-L130 | Patterns for scaling, sharding, geo-replication, DR/BC, multitenancy, caching, elastic queries, and Hyperscale architecture design in Azure SQL Database. |
 | Limits & Quotas | L131-L147 | Limits and quotas for Azure SQL: free tier usage, DTU/vCore resource caps, serverless billing rules, maintenance windows, and backup/restore and long-term retention constraints. |
 | Security | L148-L216 | Securing Azure SQL: auth (Entra, MFA, managed identities), network/firewall, auditing & threat detection, TDE & Key Vault CMK, backup immutability, compliance, and best‑practice hardening. |
-| Configuration | L217-L289 | Configuring Azure SQL behavior: monitoring, backups, security (encryption, TLS, audit), scaling, geo-replication/failover, maintenance windows, elastic jobs/pools, and CLI/PowerShell setup tasks. |
-| Integrations & Coding Patterns | L290-L319 | Connecting to Azure SQL from various languages/tools, managing auditing, sharding, geo-replication, scaling, and automating operations via PowerShell, CLI, REST, Spark, and Stream Analytics. |
-| Deployment | L320-L331 | Deploying and migrating Azure SQL: CI/CD with GitHub Actions, Terraform provisioning, scaling tiers/pools, Hyperscale setup, region moves, and checking regional feature availability. |
+| Configuration | L217-L291 | Configuring Azure SQL databases and pools: monitoring, backups, replication/failover, scaling, security/encryption, alerts, maintenance windows, Data Sync, and CLI/PowerShell setup tasks. |
+| Integrations & Coding Patterns | L292-L321 | Connecting to Azure SQL from various languages/tools, managing auditing, sharding, geo-replication, scaling, and automating operations via PowerShell, CLI, REST, Spark, and Stream Analytics. |
+| Deployment | L322-L333 | Deploying and migrating Azure SQL: CI/CD with GitHub Actions, Terraform provisioning, scaling tiers/pools, Hyperscale setup, region moves, and checking regional feature availability. |
 
 ### Troubleshooting
 | Topic | URL |
@@ -236,6 +236,8 @@ This skill requires **network access** to fetch documentation content:
 | Configure MAXDOP for Azure SQL and Fabric databases | https://learn.microsoft.com/en-us/azure/azure-sql/database/configure-max-degree-of-parallelism?view=azuresql |
 | Configure TLS and connectivity for Azure SQL | https://learn.microsoft.com/en-us/azure/azure-sql/database/connectivity-settings?view=azuresql |
 | Configure and execute Azure SQL database copy operations | https://learn.microsoft.com/en-us/azure/azure-sql/database/database-copy?view=azuresql |
+| Export Azure SQL databases to BACPAC files | https://learn.microsoft.com/en-us/azure/azure-sql/database/database-export?view=azuresql |
+| Import BACPAC files into Azure SQL databases | https://learn.microsoft.com/en-us/azure/azure-sql/database/database-import?view=azuresql |
 | Configure and use soft delete for Azure SQL logical servers | https://learn.microsoft.com/en-us/azure/azure-sql/database/deleted-logical-server-restore?view=azuresql |
 | Understand DTU benchmark characteristics for Azure SQL Database | https://learn.microsoft.com/en-us/azure/azure-sql/database/dtu-benchmark?view=azuresql |
 | Use performance counters for Azure SQL shard maps | https://learn.microsoft.com/en-us/azure/azure-sql/database/elastic-database-perf-counters?view=azuresql |

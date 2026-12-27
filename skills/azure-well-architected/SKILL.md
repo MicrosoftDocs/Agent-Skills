@@ -1,9 +1,9 @@
 ---
 name: azure-well-architected
-description: Expert guidance for designing, assessing, and optimizing Azure workloads using Azure Well Architected. Covers design review checklists, recommendations, design principles, tradeoffs, service guides, workload patterns, and assessment questions. Use when architecting AI/HPC or mission-critical SaaS, assessing WAF pillars, or optimizing Azure compute/data services, and other Azure Well Architected related development tasks.
+description: Expert guidance for designing, assessing, and optimizing Azure workloads using Azure Well Architected. Covers design review checklists, recommendations, design principles, tradeoffs, service guides, workload patterns, and assessment questions. Use when designing AI, HPC, SaaS workloads, AVD/AVS setups, CI/CD/monitoring, or Azure compute/data/networking services, and other Azure Well Architected related development tasks.
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-20"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Well Architected Skill
@@ -25,9 +25,9 @@ This skill requires **network access** to fetch documentation content:
 | Category | Lines | Description |
 |----------|-------|-------------|
 | Design Review Checklists | L35-L43 | Checklists to review Azure workloads for cost, operations, performance, reliability, and security best practices and identify gaps against Well-Architected guidance. |
-| Recommendations | L44-L116 | Guidance on cost optimization, operational excellence, performance, reliability, and security best practices for architecting and running Azure workloads sustainably. |
+| Recommendations | L44-L116 | Guidance on cost, operations, performance, reliability, and security best practices in Azure workloads, including CI/CD, monitoring, scaling, DR, incident response, and sustainable cloud usage. |
 | Design Principles | L117-L132 | Design principles for Azure workloads: cost, reliability, performance, security/zero trust, ops excellence, sustainability, mission-critical, AI, SaaS, HPC, and capacity resilience. |
-| Tradeoffs | L133-L142 | Guidance on weighing cost, reliability, performance, security, and operations tradeoffs in Azure architectures, including regions/AZ choices and cross-pillar design decisions. |
+| Tradeoffs | L133-L142 | Guidance on how cost, reliability, performance, security, regions/Zones, and operations influence each other, and how to balance these tradeoffs when designing Azure workloads. |
 | Service Guides | L143-L181 | Service-specific Azure Well-Architected guidance: how to design, configure, and optimize individual services (compute, data, networking, integration) for reliability, performance, and security. |
 | Workload Patterns | L182-L226 | Designing, operating, and governing AI, HPC, mission-critical, and SaaS workloads on Azure: architecture patterns, platforms, data, MLOps/DevOps, security, resilience, and responsible/sustainable AI. |
 | Assessment Questions | L227-L238 | Guided assessments and maturity models to evaluate AI, SaaS, AVD, AVS, and other Azure workloads against WAF pillars: cost, reliability, security, performance, and operations. |
@@ -72,8 +72,8 @@ This skill requires **network access** to fetch documentation content:
 | Design an observability and monitoring system in Azure | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/observability |
 | Implement safe deployment practices for Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/safe-deployments |
 | Implement testing practices for Azure operational excellence | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/testing |
-| Standardize development tools and processes for OpEx | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/tools-processes |
-| Implement CI/CD-based workload development supply chains | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/workload-supply-chain |
+| Standardize development tools and processes for Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/tools-processes |
+| Design CI/CD-based workload development supply chains | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/workload-supply-chain |
 | Implement capacity planning for Azure performance efficiency | https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/capacity-planning |
 | Continuously optimize performance efficiency in Azure | https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/continuous-performance-optimize |
 | Implement multi-layer performance monitoring for Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/monitoring |
@@ -97,8 +97,8 @@ This skill requires **network access** to fetch documentation content:
 | Design self-healing and self-preservation capabilities in Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/reliability/self-preservation |
 | Implement simplicity and efficiency for reliable Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/reliability/simplify |
 | Securely manage and store application secrets in Azure | https://learn.microsoft.com/en-us/azure/well-architected/security/application-secrets |
-| Implement data classification for secure Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/security/data-classification |
-| Implement encryption and secret management in Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/security/encryption |
+| Implement WAF-aligned data classification controls | https://learn.microsoft.com/en-us/azure/well-architected/security/data-classification |
+| Apply encryption strategies for Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/security/encryption |
 | Establish and apply a security baseline in Azure | https://learn.microsoft.com/en-us/azure/well-architected/security/establish-baseline |
 | Harden Azure resources to reduce attack surface | https://learn.microsoft.com/en-us/azure/well-architected/security/harden-resources |
 | Design identity and access management for workloads | https://learn.microsoft.com/en-us/azure/well-architected/security/identity-access |
@@ -138,7 +138,7 @@ This skill requires **network access** to fetch documentation content:
 | Evaluate operational excellence tradeoffs in Azure workloads | https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/tradeoffs |
 | Analyze performance efficiency tradeoffs across WAF pillars | https://learn.microsoft.com/en-us/azure/well-architected/performance-efficiency/tradeoffs |
 | Analyze reliability tradeoffs across WAF pillars | https://learn.microsoft.com/en-us/azure/well-architected/reliability/tradeoffs |
-| Evaluate security tradeoffs in Azure architectures | https://learn.microsoft.com/en-us/azure/well-architected/security/tradeoffs |
+| Analyze security tradeoffs across WAF pillars | https://learn.microsoft.com/en-us/azure/well-architected/security/tradeoffs |
 
 ### Service Guides
 | Topic | URL |

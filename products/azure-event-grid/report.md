@@ -50,8 +50,8 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Servi
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 1
-- **Unchanged**: 265
+- **Updated Pages**: 0
+- **Unchanged**: 266
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-event-grid/azure-event-grid.csv`
 
@@ -70,11 +70,6 @@ confusable_not_for: Not for Azure Event Hubs (use azure-event-hubs), Azure Servi
 | *(Unclassified)* | 88 | 33.1% |
 
 ## Changes
-
-### Updated Pages
-
-- [Event handlers](https://learn.microsoft.com/en-us/azure/event-grid/kubernetes/event-handlers)
-  - Updated: 2026-06-10T08:00:00.000Z → 2026-12-17T06:22:00.000Z
 
 ## Classified Pages
 

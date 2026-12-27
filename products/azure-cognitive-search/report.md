@@ -54,8 +54,8 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table S
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 7
-- **Unchanged**: 320
+- **Updated Pages**: 0
+- **Unchanged**: 327
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cognitive-search/azure-cognitive-search.csv`
 
@@ -75,23 +75,6 @@ confusable_not_for: Not for Azure Cosmos DB (use azure-cosmos-db), Azure Table S
 | *(Unclassified)* | 39 | 11.9% |
 
 ## Changes
-
-### Updated Pages
-
-- [What's new](https://learn.microsoft.com/en-us/azure/search/whats-new)
-  - Updated: 2026-11-25T08:00:00.000Z → 2026-12-17T08:00:00.000Z
-- [Plan and manage costs](https://learn.microsoft.com/en-us/azure/search/search-sku-manage-costs)
-  - Updated: 2026-12-11T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-- [Pricing models and service tiers](https://learn.microsoft.com/en-us/azure/search/search-sku-tier)
-  - Updated: 2026-11-24T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-- [Supported regions](https://learn.microsoft.com/en-us/azure/search/search-region-support)
-  - Updated: 2026-11-26T04:15:00.000Z → 2026-12-16T08:00:00.000Z
-- [Multi-tenancy](https://learn.microsoft.com/en-us/azure/search/search-modeling-multitenant-saas-applications)
-  - Updated: 2026-11-17T19:54:00.000Z → 2026-12-18T23:14:00.000Z
-- [Page through list results](https://learn.microsoft.com/en-us/azure/search/search-how-to-page-list-results)
-  - Updated: 2026-11-17T19:54:00.000Z → 2026-12-18T23:14:00.000Z
-- [What is document-level security?](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview)
-  - Updated: 2026-12-08T23:12:00.000Z → 2026-12-16T08:00:00.000Z
 
 ## Classified Pages
 

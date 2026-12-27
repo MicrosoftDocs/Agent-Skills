@@ -1,9 +1,9 @@
 ---
 name: azure-artifact-signing
-description: Expert knowledge for Azure Artifact Signing development including decision making, security, configuration, and integrations & coding patterns. Use when managing signing certs, RBAC, DGSSv2 migration, diagnostics/logs, or CI/CD signing integrations, and other Azure Artifact Signing related development tasks. Not for Azure Key Vault (use azure-key-vault), Azure Artifacts (use azure-artifacts), Azure Information Protection (use azure-information-protection).
+description: Expert knowledge for Azure Artifact Signing development including decision making, security, configuration, and integrations & coding patterns. Use when securing certs, managing RBAC, migrating from DGSSv2, configuring diagnostics, or integrating CI/CD signing, and other Azure Artifact Signing related development tasks.
 compatibility: Requires network access. Uses mcp_microsoftdocs:microsoft_docs_fetch or fetch_webpage to retrieve documentation.
 metadata:
-  generated_at: "2026-12-15"
+  generated_at: "2026-12-27"
   generator: "docs2skills/1.0.0"
 ---
 # Azure Artifact Signing Skill
@@ -25,7 +25,7 @@ This skill requires **network access** to fetch documentation content:
 | Category | Lines | Description |
 |----------|-------|-------------|
 | Decision Making | L32-L37 | Pricing and SKU selection for Azure Artifact Signing and guidance to migrate from DGSSv2, including plan changes and transition steps. |
-| Security | L38-L46 | Managing signing certificates securely, RBAC roles and resources, identity validation lifecycle, and using Artifact Signing to sign Windows code integrity policies and control access. |
+| Security | L38-L46 | Managing Artifact Signing security: cert protection, identity validation lifecycle, RBAC roles/resources, access control, and signing Windows code integrity policies. |
 | Configuration | L47-L51 | Configuring diagnostic settings for Artifact Signing, enabling and routing logs to destinations like Log Analytics, Storage, and Event Hubs for monitoring and analysis. |
 | Integrations & Coding Patterns | L52-L55 | Configuring Artifact Signing with supported tools and workflows (e.g., CI/CD systems, package managers), including setup steps and patterns for integrating signing into build and release pipelines. |
 
@@ -40,7 +40,7 @@ This skill requires **network access** to fetch documentation content:
 |-------|-----|
 | Manage Azure Artifact Signing certificates securely | https://learn.microsoft.com/en-us/azure/artifact-signing/concept-certificate-management |
 | Understand Artifact Signing resources and RBAC roles | https://learn.microsoft.com/en-us/azure/artifact-signing/concept-resources-roles |
-| Manage Artifact Signing identity validation lifecycle | https://learn.microsoft.com/en-us/azure/artifact-signing/how-to-renew-identity-validation |
+| Manage Azure Artifact Signing identity validation lifecycle | https://learn.microsoft.com/en-us/azure/artifact-signing/how-to-renew-identity-validation |
 | Sign Windows code integrity policies with Artifact Signing | https://learn.microsoft.com/en-us/azure/artifact-signing/how-to-sign-ci-policy |
 | Assign Azure RBAC roles for Artifact Signing access | https://learn.microsoft.com/en-us/azure/artifact-signing/tutorial-assign-roles |
 

@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   security: Managing secure access to Azure billing, cost data, subscriptions, reservations,
     savings plans, tax docs, and EA/MCA roles using RBAC, admin roles, policies, and
@@ -13,9 +13,9 @@ category_descriptions:
   limits-quotas: Limits, quotas, and timing for Cost Management data, free account
     credits, subscription spending, reservations, savings plans, multiple subscriptions,
     and dormant billing accounts.
-  decision-making: Guidance on choosing Azure billing models, reservations, savings
-    plans, cost allocation, subscription/offer transfers, and EA/MCA/CSP migrations
-    to optimize and understand costs.
+  decision-making: 'Deciding Azure cost-saving and billing strategies: reservations
+    vs savings plans, EA/MCA/CSP migrations, subscription transfers, discounts, and
+    cost allocation/analysis choices.'
   configuration: 'Configuring Cost Management: tags, alerts, budgets, exports, cost
     views/filtering, reservation scope/renewal/amortization, SQL license/HBI setup,
     and subscription/billing ownership policies.'
@@ -27,17 +27,16 @@ category_descriptions:
     ongoing cost analysis.
 skill_description: Expert knowledge for Cost Management development including troubleshooting,
   best practices, decision making, limits & quotas, security, configuration, integrations
-  & coding patterns, and deployment. Use when managing Azure billing APIs, budgets/alerts,
-  reservations/savings plans, exports to storage, or EA/MCA/CSP accounts, and other
-  Cost Management related development tasks. Not for Azure Advisor (use azure-advisor),
-  Azure Monitor (use azure-monitor), Azure Impact Reporting (use azure-impact-reporting),
-  Azure Quotas (use azure-quotas).
-use_when: Use when managing Azure billing APIs, budgets/alerts, reservations/savings
-  plans, exports to storage, or EA/MCA/CSP accounts, and other Cost Management related
-  development tasks.
-confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (use
-  azure-monitor), Azure Impact Reporting (use azure-impact-reporting), Azure Quotas
-  (use azure-quotas).
+  & coding patterns, and deployment. Use when managing Azure cost views/tags, budgets/alerts,
+  exports APIs, reservations/savings plans, or EA/MCA billing, and other Cost Management
+  related development tasks. Not for Azure Advisor (use azure-advisor), Azure Carbon
+  Optimization (use azure-carbon-optimization), Azure Impact Reporting (use azure-impact-reporting),
+  Azure Monitor (use azure-monitor).
+use_when: Use when managing Azure cost views/tags, budgets/alerts, exports APIs, reservations/savings
+  plans, or EA/MCA billing, and other Cost Management related development tasks.
+confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Carbon Optimization
+  (use azure-carbon-optimization), Azure Impact Reporting (use azure-impact-reporting),
+  Azure Monitor (use azure-monitor).
 ---
 # Cost Management Crawl Report
 
@@ -51,8 +50,8 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 
 ### Incremental Update
 - **New Pages**: 0
-- **Updated Pages**: 13
-- **Unchanged**: 273
+- **Updated Pages**: 1
+- **Unchanged**: 285
 - **Deleted Pages**: 0
 - **Compared With**: `/home/runner/work/1/s/Agent-Skills/products/azure-cost-management/azure-cost-management.csv`
 
@@ -74,32 +73,8 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 
 ### Updated Pages
 
-- [Copy MCA billing roles across tenants](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-role-migration)
-  - Updated: 2025-12-29T08:00:00.000Z → 2026-12-08T08:00:00.000Z
-- [Azure billing product transfers](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/subscription-transfer)
-  - Updated: 2026-11-09T18:14:00.000Z → 2026-12-08T08:00:00.000Z
-- [Transfer MOSP subscription ownership](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/billing-subscription-transfer)
-  - Updated: 2025-12-29T08:00:00.000Z → 2026-12-08T08:00:00.000Z
-- [Transfer subscriptions between partners](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/azure-plan-subscription-transfer-partners)
-  - Updated: 2026-06-23T22:12:00.000Z → 2026-12-08T08:00:00.000Z
-- [Transfer subscription to EA](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mosp-ea-transfer)
-  - Updated: 2025-12-29T08:00:00.000Z → 2026-12-08T08:00:00.000Z
-- [Transfer MCA-Online subscriptions to EA](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-online-ea-transfer)
-  - Updated: 2026-10-23T17:13:00.000Z → 2026-12-08T08:00:00.000Z
-- [Transfer CSP subscriptions](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/transfer-subscriptions-subscribers-csp)
-  - Updated: 2026-08-20T17:12:00.000Z → 2026-12-18T23:11:00.000Z
-- [Transfer Microsoft Customer Agreement ownership](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/mca-request-billing-ownership)
-  - Updated: 2026-10-30T08:00:00.000Z → 2026-12-18T23:11:00.000Z
-- [Discover cloud footprint FAQ](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/discover-cloud-footprint)
-  - Updated: 2025-12-29T08:00:00.000Z → 2026-12-08T08:00:00.000Z
-- [Copilot Credit Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/copilot-credit-p3)
-  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-16T18:12:00.000Z
-- [GitHub AI Credits Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/github-ai-credits-pre-purchase-plan)
-  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-- [GitHub Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/github-pre-purchase)
-  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-15T08:00:00.000Z
-- [Microsoft Agent Pre-Purchase](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/agent-pre-purchase)
-  - Updated: 2026-12-07T08:00:00.000Z → 2026-12-15T08:00:00.000Z
+- [Enterprise Agreement (EA) FAQ](https://learn.microsoft.com/en-us/azure/cost-management-billing/enterprise-agreement-faq)
+  - Updated: 2026-07-24T22:16:00.000Z → 2026-12-22T23:11:00.000Z
 
 ## Classified Pages
 
@@ -170,7 +145,7 @@ confusable_not_for: Not for Azure Advisor (use azure-advisor), Azure Monitor (us
 | [Data transfer fees](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/data-transfer-fees) | decision-making | 0.70 | Describes specific regional billing rules (for Europe and UK), conditions for at-cost transfer, and scenario-based applicability, which are concrete, policy-level details used to decide how to architect or route data transfers. |
 | [Declined card](https://learn.microsoft.com/en-us/azure/cost-management-billing/troubleshoot-billing/troubleshoot-declined-card) | troubleshooting | 0.70 | Troubleshooting guide for declined cards at Azure sign-up or during subscription use; organized by error scenarios and resolutions, likely including specific error messages and causes, fitting the troubleshooting criteria. |
 | [EA billing administration](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/direct-ea-administration) | security | 0.70 | Article covers common tasks for Enterprise Agreement administrators in the Azure portal, including billing role assignments and constraints (e.g., requirement for Work or School accounts from a specific date). This involves product-specific access control and role management details, fitting the security sub-skill type. |
-| [Enterprise Agreement (EA) FAQ](https://learn.microsoft.com/en-us/azure/cost-management-billing/enterprise-agreement-faq) | decision-making | 0.70 | The EA FAQ contains product-specific, contract-bound details about how Enterprise Agreement billing, enrollment, account structures, and cost management behave, including when to use specific constructs and how they impact billing and reporting. These are decision-oriented details that are not generic cloud knowledge and help users choose and manage EA constructs; they fit best under decision-making rather than generic FAQ or limits. |
+| [Enterprise Agreement (EA) FAQ](https://learn.microsoft.com/en-us/azure/cost-management-billing/enterprise-agreement-faq) | decision-making | 0.70 | The EA FAQ includes detailed, product-specific behaviors and rules for Enterprise Agreement billing and account management (for example, how charges are applied, how departments and accounts work, and specific conditions for cost allocation and transitions). While it’s not focused on numeric limits/quotas, it provides expert operational and decision-relevant guidance unique to EA customers that an LLM is unlikely to know from training. This aligns best with decision-making, as it helps organizations understand implications of EA structures and make informed choices about how to organize and manage their EA billing. |
 | [Export cost data with a Storage SAS key](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/export-cost-data-storage-account-sas-key) | configuration | 0.70 | Explains how partners export cost data to a storage account in another tenant using a SAS key. Involves product-specific configuration of SAS-based exports and billing account roles. |
 | [Grant access to billing](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/manage-billing-access) | security | 0.70 | Page is about managing access to billing information; for each billing account type it defines specific billing roles and how to grant them. This is product-specific security/authorization configuration (role names, scopes) that an LLM is unlikely to fully know from training. |
 | [Group and allocate costs using tag inheritance](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/enable-tag-inheritance) | configuration | 0.70 | Explains the product-specific 'tag inheritance' setting in Cost Management, including how it applies billing, resource group, and subscription tags to child resource usage records. This is a concrete configuration behavior unique to Cost Management rather than a generic tagging concept. |

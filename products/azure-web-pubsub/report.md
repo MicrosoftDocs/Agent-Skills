@@ -1,5 +1,5 @@
 ---
-generated_at: '2026-12-20'
+generated_at: '2026-12-27'
 category_descriptions:
   security: 'Securing Web PubSub: authN/authZ for clients (Entra, keys, certs, roles),
     network controls (private endpoints, firewall, tags), key rotation, and compliance
@@ -46,8 +46,8 @@ confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), A
 - **Total Pages**: 122
 - **Fetched**: 122
 - **Fetch Failed**: 0
-- **Classified**: 84
-- **Unclassified**: 38
+- **Classified**: 83
+- **Unclassified**: 39
 
 ### Incremental Update
 - **New Pages**: 0
@@ -63,20 +63,20 @@ confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), A
 | architecture-patterns | 3 | 2.5% |
 | best-practices | 1 | 0.8% |
 | configuration | 12 | 9.8% |
-| decision-making | 3 | 2.5% |
+| decision-making | 2 | 1.6% |
 | deployment | 3 | 2.5% |
 | integrations | 28 | 23.0% |
 | limits-quotas | 2 | 1.6% |
 | security | 25 | 20.5% |
 | troubleshooting | 7 | 5.7% |
-| *(Unclassified)* | 38 | 31.1% |
+| *(Unclassified)* | 39 | 32.0% |
 
 ## Changes
 
 ### Updated Pages
 
-- [Disable local authentication](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-disable-local-auth)
-  - Updated: 2024-08-27T22:05:00.000Z → 2026-12-17T06:22:00.000Z
+- [SDKs and REST API](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-reference-sdk-and-rest)
+  - Updated: 2026-11-23T12:43:00.000Z → 2026-12-22T06:13:00.000Z
 
 ## Classified Pages
 
@@ -141,7 +141,6 @@ confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), A
 | [Move across regions](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-move-across-regions) | deployment | 0.70 | Describes region move constraints and ARM-template-based recreation; includes product-specific deployment limitations and steps. |
 | [Performance considerations](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/concept-performance) | limits-quotas | 0.70 | Performance guide and benchmarks typically include concrete throughput, connection counts, and latency metrics per unit/tier, which are numeric limits and planning thresholds. |
 | [Rotate access keys](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-secure-rotate-access-key) | security | 0.70 | Describes key rotation process and constraints (primary/secondary behavior); product-specific security operation guidance. |
-| [SDKs and REST API](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-reference-sdk-and-rest) | decision-making | 0.70 | The page provides product-specific guidance on when to choose the client SDK, service SDKs, or data-plane REST API based on where code runs and what operations are needed. This is concrete decision-making content about surfaces and usage scenarios, not just a conceptual overview, but it doesn’t focus on limits, configuration tables, or error troubleshooting. |
 | [Secure outbound traffic to Functions through shared private endpoints](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-secure-shared-private-endpoints) | security | 0.70 | Shows how to configure outbound private endpoints from Web PubSub to Functions; product-specific secure networking configuration. |
 | [Secure outbound traffic to Private Link service through shared private endpoints](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-secure-shared-private-endpoints-private-link-service) | security | 0.70 | Configures outbound shared private endpoints to Private Link Service; detailed secure networking setup specific to Web PubSub. |
 | [Use a managed identity](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/howto-use-managed-identity) | security | 0.70 | Explains managed identity support (only one identity, system- or user-assigned) and how to configure it; product-specific identity behavior. |
@@ -201,6 +200,7 @@ confusable_not_for: Not for Azure SignalR Service (use azure-signalr-service), A
 | [Publish and subscribe messages](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/tutorial-pub-sub-messages) | 0.20 | Tutorial combining WebSocket API and SDK; step-by-step app build, not configuration or limits reference. |
 | [Push message from server](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/quickstarts-push-messages-from-server) | 0.20 | Tutorial on pushing messages from server; focuses on pattern demonstration, not detailed product-specific configs. |
 | [Run an app with Web PubSub Chat](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/tutorial-build-chat-client) | 0.20 | Tutorial for running a sample chat app with Azure Web PubSub Chat and JS SDK; primarily step-by-step usage, no detailed configuration tables, limits, error-code mappings, or product-specific best-practice guidance. |
+| [SDKs and REST API](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-reference-sdk-and-rest) | 0.20 | Page is a high-level reference/selection guide for Azure Web PubSub Chat SDKs and REST API surfaces. It explains when to use client vs service SDK vs REST, but does not include numeric limits, detailed configuration tables, error-code-based troubleshooting, or product-specific parameters with values. The content is primarily conceptual decision guidance without quantified trade-offs or matrices, so it does not meet the expert-knowledge criteria for any sub-skill type. |
 | [Tutorial](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/chat-tutorial) | 0.20 | Tutorial-style chat app walkthrough; primarily step-by-step usage of Web PubSub chat hub without configuration tables, limits, error-code mappings, or product-specific best-practice guidance beyond what an LLM likely knows. |
 | [Use playground to explore](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/quickstarts-playground) | 0.20 | Quickstart/tutorial for using the Azure Web PubSub playground; focuses on trying capabilities without code and explaining concepts like connections, groups, and messages. It does not present numeric limits, configuration parameter tables, error-code-based troubleshooting, or other product-specific expert details. |
 | [About hubs, groups, and connections](https://learn.microsoft.com/en-us/azure/azure-web-pubsub/key-concepts) | 0.10 | Page is a basic concepts overview (hubs, groups, connections) for Azure Web PubSub without numeric limits, configuration tables, error codes, or product-specific decision matrices; it does not meet any expert-knowledge criteria. |
